@@ -1,0 +1,28 @@
+# Lege · datos
+
+Los textos legales que publica [Lege](https://lege.morachimo.workers.dev): las leyes principales del Perú, con el historial de versiones de cada artículo. El piloto es la Constitución Política del Perú de 1993.
+
+Este repositorio solo tiene datos. El sitio web se genera a partir de ellos en un repositorio aparte; cada cambio aquí vuelve a publicar el sitio automáticamente.
+
+## Archivos
+
+| Archivo | Contenido |
+|---|---|
+| `constitucion.json` | Constitución Política del Perú de 1993: títulos, capítulos, artículos e incisos, con cada versión desde el texto original y la norma que la introdujo. |
+
+El formato todavía puede cambiar mientras se termina el piloto.
+
+## Fuentes
+
+- **El Peruano** tiene la última palabra sobre el texto vigente.
+- Los textos se toman del **SPIJ** (Ministerio de Justicia y Derechos Humanos).
+- Las fechas de vigencia marcadas como aproximadas (`"approx": true`, «≈» en el sitio) están pendientes de verificar.
+- Las notas y anotaciones son de Lege; no se copian las remisiones del SPIJ.
+
+## ¿Encontraste un error?
+
+[Abre un issue](../../issues/new) indicando el artículo, qué dice el texto y qué debería decir, con la fuente si la tienes.
+
+## Licencia
+
+[CC0 1.0](LICENSE): puedes copiar, modificar y reutilizar estos datos para cualquier fin, sin pedir permiso ni citar la fuente. Los textos oficiales de las normas no están protegidos por derecho de autor en el Perú (Decreto Legislativo 822, art. 9).

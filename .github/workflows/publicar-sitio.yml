@@ -1,0 +1,17 @@
+# Cada cambio en main vuelve a publicar el sitio en Cloudflare.
+# Necesita el secreto CLOUDFLARE_DEPLOY_HOOK: la dirección del "deploy hook" del sitio en Cloudflare.
+name: Publicar sitio
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Avisar a Cloudflare
+        env:
+          HOOK: ${{ secrets.CLOUDFLARE_DEPLOY_HOOK }}
+        run: |
+          if [ -z "$HOOK" ]; then echo "Falta el secreto CLOUDFLARE_DEPLOY_HOOK"; exit 1; fi
+          curl -fsS -X POST "$HOOK"
