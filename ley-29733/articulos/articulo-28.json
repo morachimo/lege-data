@@ -1,0 +1,156 @@
+{
+  "id": "art-28",
+  "label": "Artículo 28",
+  "heading": {
+    "text": "Obligaciones",
+    "official": true,
+    "checked": "2026-12-21"
+  },
+  "versions": [
+    {
+      "from": "2013-05-08",
+      "norm": "original",
+      "text": [
+        "El titular y el encargado del banco de datos personales, según sea el caso, tienen las siguientes obligaciones:"
+      ],
+      "checked": "2026-12-21"
+    },
+    {
+      "from": "2017-09-16",
+      "norm": "dleg-1353",
+      "text": [
+        "El titular y el encargado de tratamiento de datos personales, según sea el caso, tienen las siguientes obligaciones:"
+      ],
+      "note": "Cambia «encargado del banco de datos personales» por «encargado de tratamiento de datos personales». Las obligaciones no cambian.",
+      "checked": "2026-12-21"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-28-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2013-05-08",
+          "norm": "original",
+          "text": [
+            "1. Efectuar el tratamiento de datos personales, solo previo consentimiento informado, expreso e inequívoco del titular de los datos personales, salvo ley autoritativa, con excepción de los supuestos consignados en el artículo 14 de la presente Ley."
+          ],
+          "checked": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "art-28-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2013-05-08",
+          "norm": "original",
+          "text": [
+            "2. No recopilar datos personales por medios fraudulentos, desleales o ilícitos."
+          ],
+          "checked": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "art-28-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "2013-05-08",
+          "norm": "original",
+          "text": [
+            "3. Recopilar datos personales que sean actualizados, necesarios, pertinentes y adecuados, con relación a finalidades determinadas, explícitas y lícitas para las que se hayan obtenido."
+          ],
+          "checked": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "art-28-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "2013-05-08",
+          "norm": "original",
+          "text": [
+            "4. No utilizar los datos personales objeto de tratamiento para finalidades distintas de aquellas que motivaron su recopilación, salvo que medie procedimiento de anonimización o disociación."
+          ],
+          "checked": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "art-28-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "2013-05-08",
+          "norm": "original",
+          "text": [
+            "5. Almacenar los datos personales de manera que se posibilite el ejercicio de los derechos de su titular."
+          ],
+          "checked": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "art-28-inc-6",
+      "label": "Numeral 6",
+      "versions": [
+        {
+          "from": "2013-05-08",
+          "norm": "original",
+          "text": [
+            "6. Suprimir y sustituir o, en su caso, completar los datos personales objeto de tratamiento cuando tenga conocimiento de su carácter inexacto o incompleto, sin perjuicio de los derechos del titular al respecto."
+          ],
+          "checked": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "art-28-inc-7",
+      "label": "Numeral 7",
+      "versions": [
+        {
+          "from": "2013-05-08",
+          "norm": "original",
+          "text": [
+            "7. Suprimir los datos personales objeto de tratamiento cuando hayan dejado de ser necesarios o pertinentes a la finalidad para la cual hubiesen sido recopilados o hubiese vencido el plazo para su tratamiento, salvo que medie procedimiento de anonimización o disociación."
+          ],
+          "checked": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "art-28-inc-8",
+      "label": "Numeral 8",
+      "versions": [
+        {
+          "from": "2013-05-08",
+          "norm": "original",
+          "text": [
+            "8. Proporcionar a la Autoridad Nacional de Protección de Datos Personales la información relativa al tratamiento de datos personales que esta le requiera y permitirle el acceso a los bancos de datos personales que administra, para el ejercicio de sus funciones, en el marco de un procedimiento administrativo en curso solicitado por la parte afectada."
+          ],
+          "checked": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "art-28-inc-9",
+      "label": "Numeral 9",
+      "versions": [
+        {
+          "from": "2013-05-08",
+          "norm": "original",
+          "text": [
+            "9. Otras establecidas en esta Ley y en su reglamento."
+          ],
+          "checked": "2026-12-21"
+        }
+      ]
+    }
+  ]
+}
