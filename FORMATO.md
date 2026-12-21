@@ -4,8 +4,8 @@ Cada ley vive en su propia carpeta. La Constitución está en `constitucion/`:
 
 ```
 constitucion/
-  obra.json            datos de la norma y su estructura (títulos y capítulos)
-  normas.json          las normas que la modifican: leyes de reforma, sentencias del TC, leyes interpretativas
+  norma.json           datos de la norma y su estructura (títulos y capítulos)
+  modificatorias.json  las normas que la modifican: leyes de reforma, sentencias del TC, leyes interpretativas
   articulos/
     articulo-1.json    un archivo por artículo, con sus incisos y todas sus versiones
     articulo-2.json
@@ -16,7 +16,7 @@ Un archivo por artículo hace que cada corrección sea un cambio pequeño y fác
 
 Las claves están en inglés porque las lee el código del sitio; los textos están en castellano.
 
-## `obra.json`
+## `norma.json`
 
 | Clave | Qué es |
 |---|---|
@@ -27,9 +27,9 @@ Las claves están en inglés porque las lee el código del sitio; los textos est
 
 Los epígrafes de títulos y capítulos (`heading`) se copian tal como están en el texto oficial.
 
-## `normas.json`
+## `modificatorias.json`
 
-Una entrada por norma, con una clave corta que usan los artículos:
+Una entrada por cada norma que cambia el texto, con una clave corta que usan los artículos. La primera entrada, `original`, es el propio texto de 1993, para que la primera versión de cada artículo también tenga de dónde viene:
 
 ```json
 "ley-31988": {
@@ -106,7 +106,7 @@ Los artículos incorporados después de 1993 («7-A») también llevan sumilla d
 | Clave | Qué es |
 |---|---|
 | `from` | Desde cuándo rige esta versión (`AAAA-MM-DD`). Normalmente el día siguiente a la publicación en El Peruano; puede ser otra fecha si la norma lo dice. |
-| `norm` | Clave en `normas.json` de la norma que introdujo esta versión |
+| `norm` | Clave en `modificatorias.json` de la norma que introdujo esta versión |
 | `text` | Un elemento por párrafo, copiado literalmente. Sin el rótulo «Artículo N.-». Los incisos sí llevan su número al inicio («5. A solicitar…»), tal como aparece en el texto oficial. |
 | `approx` | `true` si `from` está pendiente de verificar. El sitio muestra «≈». |
 | `status` | `void`: la norma fue declarada inconstitucional o no surtió efectos; la versión se conserva en el historial pero no cuenta como reforma. `restored`: vuelve el texto anterior. |
@@ -153,4 +153,4 @@ La exportación a Akoma Ntoso (estándar OASIS LegalDocML) deriva sus identifica
 node scripts/validar.mjs
 ```
 
-Revisa que cada archivo siga este formato: fechas válidas y en orden, normas que existen en `normas.json`, `id` coherentes y artículos listados en `obra.json`. Se ejecuta también en cada cambio.
+Revisa que cada archivo siga este formato: fechas válidas y en orden, normas que existen en `modificatorias.json`, `id` coherentes y artículos listados en `norma.json`. Se ejecuta también en cada cambio.

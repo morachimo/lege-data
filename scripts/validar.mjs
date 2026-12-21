@@ -13,13 +13,13 @@ const only = (obj, keys, where) => Object.keys(obj).forEach(k => { if (!keys.inc
 for (const work of ['constitucion']) {
   const dir = join(root, work);
   if (!existsSync(dir)) continue;
-  const obra = load(join(dir, 'obra.json'));
-  const normas = load(join(dir, 'normas.json'));
-  if (!obra || !normas) continue;
+  const norma = load(join(dir, 'norma.json'));
+  const modif = load(join(dir, 'modificatorias.json'));
+  if (!norma || !modif) continue;
 
   const NORM_KINDS = ['constitucion', 'ley-reforma', 'sentencia-tc', 'ley-interpretativa'];
-  for (const [k, n] of Object.entries(normas)) {
-    const w = `${work}/normas.json ${k}`;
+  for (const [k, n] of Object.entries(modif)) {
+    const w = `${work}/modificatorias.json ${k}`;
     only(n, ['kind', 'label', 'title', 'published', 'approx'], w);
     if (!NORM_KINDS.includes(n.kind)) fail(w, `kind "${n.kind}" no es válido`);
     for (const f of ['label', 'title']) if (!n[f]) fail(w, `falta ${f}`);
@@ -33,7 +33,7 @@ for (const work of ['constitucion']) {
     (n.articles || []).forEach(a => listed.push(String(a)));
     walk(n.children, w);
   });
-  walk(obra.structure, `${work}/obra.json`);
+  walk(norma.structure, `${work}/norma.json`);
 
   const usedNorms = new Set();
   const checkVersions = (vs, w) => {
@@ -45,7 +45,7 @@ for (const work of ['constitucion']) {
       if (!isDate(v.from)) fail(wv, `from "${v.from}" no es una fecha AAAA-MM-DD`);
       else if (v.from < prev) fail(wv, `from ${v.from} es anterior a la versión previa (${prev})`);
       prev = v.from || prev;
-      if (!normas[v.norm]) fail(wv, `la norma "${v.norm}" no está en normas.json`);
+      if (!modif[v.norm]) fail(wv, `la norma "${v.norm}" no está en modificatorias.json`);
       usedNorms.add(v.norm);
       if (!Array.isArray(v.text) || v.text.some(t => typeof t !== 'string' || t !== t.trim() || !t)) fail(wv, 'text debe ser una lista de párrafos sin espacios sobrantes');
       if (v.status && !['void', 'restored'].includes(v.status)) fail(wv, `status "${v.status}" no es válido`);
@@ -81,14 +81,14 @@ for (const work of ['constitucion']) {
     checkParts(a.parts, a.id, w);
     (a.notes || []).forEach((n, i) => {
       if (!['interpretacion-autentica', 'nota'].includes(n.kind)) fail(w, `nota ${i + 1}: kind "${n.kind}" no es válido`);
-      if (n.norm && !normas[n.norm]) fail(w, `nota ${i + 1}: la norma "${n.norm}" no está en normas.json`);
+      if (n.norm && !modif[n.norm]) fail(w, `nota ${i + 1}: la norma "${n.norm}" no está en modificatorias.json`);
       if (!n.text) fail(w, `nota ${i + 1}: falta text`);
     });
-    if (!listed.includes(num)) fail(w, 'no está listado en ningún capítulo de obra.json');
+    if (!listed.includes(num)) fail(w, 'no está listado en ningún capítulo de norma.json');
   }
-  listed.filter(n => !found.includes(n)).forEach(n => fail(`${work}/obra.json`, `lista el artículo ${n}, pero falta articulos/articulo-${n}.json`));
-  if (listed.length !== new Set(listed).size) fail(`${work}/obra.json`, 'hay artículos repetidos');
-  console.log(`${work}: ${found.length} artículos, ${Object.keys(normas).length} normas`);
+  listed.filter(n => !found.includes(n)).forEach(n => fail(`${work}/norma.json`, `lista el artículo ${n}, pero falta articulos/articulo-${n}.json`));
+  if (listed.length !== new Set(listed).size) fail(`${work}/norma.json`, 'hay artículos repetidos');
+  console.log(`${work}: ${found.length} artículos, ${Object.keys(modif).length} entradas en modificatorias.json`);
 }
 
 if (errors.length) { console.error(errors.map(e => '✗ ' + e).join('\n')); process.exit(1); }

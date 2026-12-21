@@ -8,8 +8,8 @@ Este repositorio solo tiene datos. El sitio web se genera a partir de ellos en u
 
 | Archivo | Contenido |
 |---|---|
-| `constitucion/obra.json` | Constitución Política del Perú de 1993: datos generales, títulos y capítulos. |
-| `constitucion/normas.json` | Las normas que la han modificado (leyes de reforma, sentencias del Tribunal Constitucional, leyes interpretativas). |
+| `constitucion/norma.json` | Constitución Política del Perú de 1993: datos generales, títulos y capítulos. |
+| `constitucion/modificatorias.json` | Las normas que la han modificado (leyes de reforma, sentencias del Tribunal Constitucional, leyes interpretativas). |
 | `constitucion/articulos/` | Un archivo por artículo, con sus incisos y cada versión desde el texto original. |
 
 El formato está descrito en [FORMATO.md](FORMATO.md). Todavía puede cambiar mientras se termina el piloto.
