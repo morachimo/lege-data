@@ -1,0 +1,104 @@
+{
+  "original": {
+    "kind": "constitucion",
+    "label": "Texto original",
+    "title": "Constitución Política del Perú de 1993",
+    "published": "1993-12-30"
+  },
+  "ley-26657": {
+    "kind": "ley-interpretativa",
+    "label": "Ley 26657",
+    "title": "Interpreta el artículo 112 sobre la reelección presidencial",
+    "published": "1996-08-23"
+  },
+  "ley-27365": {
+    "kind": "ley-reforma",
+    "label": "Ley 27365",
+    "title": "Elimina la reelección presidencial inmediata",
+    "published": "2000-11-05"
+  },
+  "ley-28480": {
+    "kind": "ley-reforma",
+    "label": "Ley 28480",
+    "title": "Voto de militares y policías",
+    "published": "2005-03-30"
+  },
+  "ley-29402": {
+    "kind": "ley-reforma",
+    "label": "Ley 29402",
+    "title": "Ciento treinta congresistas",
+    "published": "2009-09-08"
+  },
+  "ley-30558": {
+    "kind": "ley-reforma",
+    "label": "Ley 30558",
+    "title": "Plazo de detención de cuarenta y ocho horas",
+    "published": "2017-05-09"
+  },
+  "ley-30588": {
+    "kind": "ley-reforma",
+    "label": "Ley 30588",
+    "title": "Derecho de acceso al agua",
+    "published": "2017-06-22"
+  },
+  "ley-30904": {
+    "kind": "ley-reforma",
+    "label": "Ley 30904",
+    "title": "Crea la Junta Nacional de Justicia",
+    "published": "2019-01-10"
+  },
+  "ley-30906": {
+    "kind": "ley-reforma",
+    "label": "Ley 30906",
+    "title": "Prohíbe la reelección inmediata de parlamentarios",
+    "published": "2019-01-10"
+  },
+  "ley-31042": {
+    "kind": "ley-reforma",
+    "label": "Ley 31042",
+    "title": "Impide postular a condenados por delito doloso",
+    "published": "2020-09-15"
+  },
+  "ley-31280": {
+    "kind": "ley-reforma",
+    "label": "Ley 31280",
+    "title": "Reforma del artículo 112",
+    "published": "2021-07-16"
+  },
+  "ley-31305": {
+    "kind": "ley-reforma",
+    "label": "Ley 31305",
+    "title": "Reforma del secreto bancario y la reserva tributaria",
+    "published": "2021-07-23"
+  },
+  "ley-31507": {
+    "kind": "ley-reforma",
+    "label": "Ley 31507",
+    "title": "Levantamiento del secreto bancario y la reserva tributaria",
+    "published": "2022-07-03"
+  },
+  "ley-31878": {
+    "kind": "ley-reforma",
+    "label": "Ley 31878",
+    "title": "Tecnologías de la información y la comunicación",
+    "published": "2023-09-23"
+  },
+  "ley-31988": {
+    "kind": "ley-reforma",
+    "label": "Ley 31988",
+    "title": "Restablece la bicameralidad en el Congreso",
+    "published": "2024-03-20"
+  },
+  "ley-32188": {
+    "kind": "ley-reforma",
+    "label": "Ley 32188",
+    "title": "Persona con discapacidad",
+    "published": "2024-12-11"
+  },
+  "tc-00019-2021": {
+    "kind": "sentencia-tc",
+    "label": "STC 00019-2021-PI/TC",
+    "title": "Declara inconstitucionales las Leyes 31280, 31304 y 31305",
+    "published": "2021-11-26"
+  }
+}

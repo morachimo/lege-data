@@ -1,0 +1,25 @@
+{
+  "id": "art-90-a",
+  "label": "Artículo 90-A",
+  "heading": {
+    "text": "Sin reelección inmediata de parlamentarios",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "2019-01-11",
+      "norm": "ley-30906",
+      "text": [
+        "Los parlamentarios no pueden ser reelegidos para un nuevo período, de manera inmediata, en el mismo cargo."
+      ],
+      "note": "Aprobada por referéndum en diciembre de 2018."
+    },
+    {
+      "from": "2026-07-27",
+      "norm": "ley-31988",
+      "approx": true,
+      "text": [],
+      "note": "Derogado por la Ley 31988, que permite la reelección inmediata de senadores y diputados (artículo 90). La reforma entró en vigor a partir de las elecciones generales de 2026; la fecha exacta está por confirmar."
+    }
+  ]
+}

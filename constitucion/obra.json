@@ -1,0 +1,92 @@
+{
+  "id": "constitucion",
+  "title": "Constitución Política del Perú",
+  "subtitle": "de 1993",
+  "published": "1993-12-30",
+  "inForce": "1993-12-31",
+  "structure": [
+    {
+      "id": "titulo-1",
+      "kind": "titulo",
+      "label": "Título I",
+      "heading": "De la persona y de la sociedad",
+      "children": [
+        {
+          "id": "titulo-1-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Derechos fundamentales de la persona",
+          "articles": [
+            "1",
+            "2"
+          ]
+        },
+        {
+          "id": "titulo-1-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "De los derechos sociales y económicos",
+          "articles": [
+            "7",
+            "7-a"
+          ]
+        },
+        {
+          "id": "titulo-1-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "De los derechos políticos y de los deberes",
+          "articles": [
+            "34",
+            "34-a"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-4",
+      "kind": "titulo",
+      "label": "Título IV",
+      "heading": "De la estructura del Estado",
+      "children": [
+        {
+          "id": "titulo-4-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Poder Legislativo",
+          "articles": [
+            "90",
+            "90-a"
+          ]
+        },
+        {
+          "id": "titulo-4-cap-4",
+          "kind": "capitulo",
+          "label": "Capítulo IV",
+          "heading": "Poder Ejecutivo",
+          "articles": [
+            "112"
+          ]
+        },
+        {
+          "id": "titulo-4-cap-9",
+          "kind": "capitulo",
+          "label": "Capítulo IX",
+          "heading": "Del Consejo Nacional de la Magistratura",
+          "articles": [
+            "154"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-6",
+      "kind": "titulo",
+      "label": "Título VI",
+      "heading": "De la reforma de la Constitución",
+      "articles": [
+        "206"
+      ]
+    }
+  ]
+}

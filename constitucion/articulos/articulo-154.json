@@ -1,0 +1,135 @@
+{
+  "id": "art-154",
+  "label": "Artículo 154",
+  "heading": {
+    "text": "Funciones del Consejo Nacional de la Magistratura",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1993-12-31",
+      "norm": "original",
+      "text": [
+        "Son funciones del Consejo Nacional de la Magistratura:"
+      ]
+    },
+    {
+      "from": "2019-01-11",
+      "norm": "ley-30904",
+      "text": [
+        "Son funciones de la Junta Nacional de Justicia:"
+      ],
+      "note": "La Junta Nacional de Justicia reemplaza al Consejo Nacional de la Magistratura. Reforma aprobada por referéndum en diciembre de 2018.",
+      "heading": "Funciones de la Junta Nacional de Justicia"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-154-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "1. Nombrar, previo concurso público de méritos y evaluación personal, a los jueces y fiscales de todos los niveles. Dichos nombramientos requieren el voto conforme de los dos tercios del número legal de sus miembros."
+          ]
+        },
+        {
+          "from": "2019-01-11",
+          "norm": "ley-30904",
+          "text": [
+            "1. Nombrar, previo concurso público de méritos y evaluación personal, a los jueces y fiscales de todos los niveles. Dichos nombramientos requieren el voto público y motivado conforme de los dos tercios del número legal de sus miembros."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-154-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "2. Ratificar a los jueces y fiscales de todos los niveles cada siete años. Los no ratificados no pueden reingresar al Poder Judicial ni al Ministerio Público. El proceso de ratificación es independiente de las medidas disciplinarias."
+          ]
+        },
+        {
+          "from": "2019-01-11",
+          "norm": "ley-30904",
+          "text": [
+            "2. Ratificar, con voto público y motivado, a los jueces y fiscales de todos los niveles cada siete años; y ejecutar conjuntamente con la Academia de la Magistratura la evaluación parcial de desempeño de los jueces y fiscales de todos los niveles cada tres años seis meses. Los no ratificados o destituidos no pueden reingresar al Poder Judicial ni al Ministerio Público."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-154-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "3. Aplicar la sanción de destitución a los Vocales de la Corte Suprema y Fiscales Supremos y, a solicitud de la Corte Suprema o de la Junta de Fiscales Supremos, respectivamente, a los jueces y fiscales de todas las instancias. La resolución final, motivada y con previa audiencia del interesado, es inimpugnable."
+          ]
+        },
+        {
+          "from": "2019-01-11",
+          "norm": "ley-30904",
+          "text": [
+            "3. Aplicar la sanción de destitución a los jueces de la Corte Suprema y fiscales supremos; y, de oficio o a solicitud de la Corte Suprema o de la Junta de Fiscales Supremos, respectivamente, a los jueces y fiscales de todas las instancias. En el caso de los jueces supremos y fiscales supremos también será posible la aplicación de amonestación o suspensión de hasta ciento veinte (120) días calendario, aplicando criterios de razonabilidad y proporcionalidad. La resolución final debe ser motivada y con previa audiencia del interesado. Tiene naturaleza de inimpugnable."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-154-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "4. Extender a los jueces y fiscales el título oficial que los acredita."
+          ]
+        },
+        {
+          "from": "2019-01-11",
+          "norm": "ley-30904",
+          "text": [
+            "4. Registrar, custodiar, mantener actualizado y publicar el Registro de Sanciones Disciplinarias de Jueces y Fiscales."
+          ],
+          "note": "El antiguo inciso 4 pasa a ser el inciso 5."
+        }
+      ]
+    },
+    {
+      "id": "art-154-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2019-01-11",
+          "norm": "ley-30904",
+          "text": [
+            "5. Extender a los jueces y fiscales el título oficial que los acredita."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-154-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "2019-01-11",
+          "norm": "ley-30904",
+          "text": [
+            "6. Presentar un informe anual al Pleno del Congreso."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "art-34",
+  "label": "Artículo 34",
+  "heading": {
+    "text": "Militares y policías en actividad no votan ni son elegidos",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1993-12-31",
+      "norm": "original",
+      "text": [
+        "Los miembros de las Fuerzas Armadas y de la Policía Nacional en actividad no pueden elegir ni ser elegidos. No existen ni pueden crearse otras inhabilitaciones."
+      ]
+    },
+    {
+      "from": "2005-03-31",
+      "norm": "ley-28480",
+      "text": [
+        "Los miembros de las Fuerzas Armadas y de la Policía Nacional tienen derecho al voto y a la participación ciudadana, regulados por ley. No pueden postular a cargos de elección popular, participar en actividades partidarias o manifestaciones ni realizar actos de proselitismo, mientras no hayan pasado a la situación de retiro, de acuerdo a ley."
+      ],
+      "note": "Militares y policías en actividad pueden votar desde esta reforma; siguen sin poder postular mientras no pasen al retiro.",
+      "heading": "Voto de militares y policías en actividad"
+    }
+  ]
+}

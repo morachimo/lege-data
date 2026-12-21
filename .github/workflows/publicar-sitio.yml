@@ -1,12 +1,25 @@
-# Cada cambio en main vuelve a publicar el sitio en Cloudflare.
+# Cada cambio comprueba el formato de los datos (FORMATO.md).
+# Cada cambio en main, si los datos están en orden, vuelve a publicar el sitio en Cloudflare.
 # Necesita el secreto CLOUDFLARE_DEPLOY_HOOK: la dirección del "deploy hook" del sitio en Cloudflare.
 name: Publicar sitio
 on:
   push:
     branches: [main]
+  pull_request:
   workflow_dispatch:
 jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Comprobar el formato
+        run: node scripts/validar.mjs
   publicar:
+    needs: validar
+    if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     steps:
       - name: Avisar a Cloudflare
