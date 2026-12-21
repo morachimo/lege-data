@@ -73,6 +73,7 @@ La clave se forma así: `ley-NNNNN`, `tc-EEEEE-AAAA` (número de expediente y a�
 | `heading` | La sumilla. Ver abajo. |
 | `versions` | Todas las versiones del texto del artículo, de la más antigua a la vigente. En un artículo con incisos, es el texto que va antes de ellos («Toda persona tiene derecho:»). |
 | `parts` | Los incisos, cada uno con sus propias versiones. Un inciso puede tener a su vez `parts` (los literales del inciso 24 del artículo 2). |
+| `closing` | El párrafo que va después de los incisos, si lo hay («No pueden someterse a referéndum…» en el artículo 32). Tiene sus propias versiones. `id`: `art-N-cierre`; `label`: «Párrafo final». |
 | `notes` | Notas de Lege que no dependen de una versión (por ejemplo, una ley de interpretación auténtica). |
 
 ### Sumillas
@@ -109,12 +110,18 @@ Los artículos incorporados después de 1993 («7-A») también llevan sumilla d
 | `norm` | Clave en `modificatorias.json` de la norma que introdujo esta versión |
 | `text` | Un elemento por párrafo, copiado literalmente. Sin el rótulo «Artículo N.-». Los incisos sí llevan su número al inicio («5. A solicitar…»), tal como aparece en el texto oficial. |
 | `approx` | `true` si `from` está pendiente de verificar. El sitio muestra «≈». |
-| `status` | `void`: la norma fue declarada inconstitucional o no surtió efectos; la versión se conserva en el historial pero no cuenta como reforma. `restored`: vuelve el texto anterior. |
+| `status` | `void`: la norma fue declarada inconstitucional o no surtió efectos; la versión se conserva en el historial pero no cuenta como reforma. `restored`: vuelve el texto anterior. `replaced`: la norma sustituyó la disposición entera por otra sobre una materia distinta, conservando el número; el sitio no compara palabra por palabra con el texto anterior. Se usa en el Capítulo XIV, que la Ley 27680 reemplazó completo en 2002. |
 | `note` | Nota de Lege sobre esta versión, en sus propias palabras. Nunca se copian las notas ni remisiones del SPIJ. |
 | `heading` | Solo si con esta versión cambia la sumilla |
 | `checked` | Fecha en que se verificó la versión: el texto contra el SPIJ y la fecha contra El Peruano |
 
 Cuando un artículo o inciso se incorpora después de 1993, su primera versión es la de la norma que lo creó (`from` posterior a 1993). Cuando se deroga, la última versión lleva `"text": []` y una `note`.
+
+Cuando, en el texto original, un artículo tiene incisos seguidos de un párrafo de cierre, ese párrafo va en `closing`, no en el último inciso ni en `versions`.
+
+### Capítulo XIV: disposiciones sustituidas
+
+La Ley 27680 (2002) reemplazó todo el Capítulo XIV (artículos 188 a 199) con un texto nuevo que reutiliza los números para otras materias. Cada artículo conserva una sola línea de tiempo: su primera versión es el texto de 1993 y la de 2002 lleva `"status": "replaced"`, su propia sumilla (`heading`) y una `note` que lo explica. Las reformas posteriores a 2002 siguen como versiones normales.
 
 Los incisos con sub-numerales (los numerales 1 a 5 dentro del inciso 5 del artículo 2) quedan como párrafos del inciso; solo los literales del inciso 24 son `parts` propias, porque cambian por separado.
 
@@ -137,7 +144,7 @@ Los `id` (`art-2`, `art-2-inc-24-a`, `titulo-1-cap-2`) forman las direcciones de
 - Si se renumera, el `id` sigue siendo el original y el cambio se explica en una `note`.
 - Un `id` derogado no se reutiliza para otra disposición.
 
-La exportación a Akoma Ntoso (estándar OASIS LegalDocML) deriva sus identificadores (`eId`) de estos, sin cambiarlos. Por ejemplo, `art-2` → `art_2`, `art-2-inc-1` → `art_2__para_1`, `art-2-inc-24-a` → `art_2__para_24__point_a`.
+La exportación a Akoma Ntoso (estándar OASIS LegalDocML) deriva sus identificadores (`eId`) de estos, sin cambiarlos. Por ejemplo, `art-2` → `art_2`, `art-2-inc-1` → `art_2__para_1`, `art-2-inc-24-a` → `art_2__para_24__point_a`, `art-32-cierre` → `art_32__wrapUp`.
 
 ## Fuentes y verificación
 
