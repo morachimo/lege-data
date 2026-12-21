@@ -15,15 +15,14 @@
       ]
     },
     {
-      "from": "2026-07-27",
+      "from": "2026-04-12",
       "norm": "ley-31988",
       "text": [
         "La Comisión Permanente está conformada por igual número de senadores y diputados elegidos por sus respectivas cámaras. Funciona durante el receso del Senado y de la Cámara de Diputados. Es presidida por el presidente del Congreso.",
         "Su número tiende a ser proporcional al de los representantes de cada grupo parlamentario y no excede del veinte por ciento del número total de miembros del Congreso.",
         "Son atribuciones de la Comisión Permanente:"
       ],
-      "approx": true,
-      "note": "La Comisión Permanente tiene igual número de senadores y diputados y funciona durante el receso. Deja de designar al Contralor General y de ratificar al presidente del Banco Central y al superintendente de banca, tareas que pasan al Senado. La reforma entró en vigor a partir de las elecciones generales de 2026; la fecha exacta está por confirmar."
+      "note": "La Comisión Permanente tiene igual número de senadores y diputados y funciona durante el receso. Deja de designar al Contralor General y de ratificar al presidente del Banco Central y al superintendente de banca, tareas que pasan al Senado. La ley rige a partir de las elecciones generales de 2026, sin fijar un día; Lege toma el de la votación."
     }
   ],
   "parts": [
@@ -39,12 +38,11 @@
           ]
         },
         {
-          "from": "2026-07-27",
+          "from": "2026-04-12",
           "norm": "ley-31988",
           "text": [
             "1. Aprobar los créditos suplementarios, las transferencias y habilitaciones del presupuesto, durante el receso parlamentario."
           ],
-          "approx": true,
           "status": "replaced",
           "note": "La Ley 31988 renumeró los incisos: el antiguo inciso 3 pasó a ser el inciso 1."
         }
@@ -70,13 +68,12 @@
           "note": "Actualiza el nombre de la Superintendencia de Banca, Seguros y AFP."
         },
         {
-          "from": "2026-07-27",
+          "from": "2026-04-12",
           "norm": "ley-31988",
           "text": [
             "2. Ejercitar la delegación de facultades legislativas que el Congreso le otorgue.",
             "No pueden delegarse a la Comisión Permanente materias relativas a reforma constitucional, ni a la aprobación de tratados internacionales, leyes orgánicas, leyes autoritativas de delegación de facultades al Poder Ejecutivo, Ley de Presupuesto y Ley de la Cuenta General de la República."
           ],
-          "approx": true,
           "status": "replaced",
           "note": "La Ley 31988 renumeró los incisos: el antiguo inciso 4 pasó a ser el inciso 2. Añade las leyes autoritativas a lo que no se puede delegar."
         }
@@ -94,12 +91,11 @@
           ]
         },
         {
-          "from": "2026-07-27",
+          "from": "2026-04-12",
           "norm": "ley-31988",
           "text": [
             "3. Autorizar al presidente de la República para salir del país en el receso parlamentario."
           ],
-          "approx": true,
           "status": "replaced",
           "note": "Atribución nueva. La Ley 31988 renumeró los incisos: el antiguo inciso 3 pasó a ser el inciso 1."
         }
@@ -118,12 +114,11 @@
           ]
         },
         {
-          "from": "2026-07-27",
+          "from": "2026-04-12",
           "norm": "ley-31988",
           "text": [
             "4. Las demás que le asigna la Constitución y las que le señala el Reglamento del Congreso."
           ],
-          "approx": true,
           "status": "replaced",
           "note": "La Ley 31988 renumeró los incisos: el antiguo inciso 5 pasó a ser el inciso 4."
         }
@@ -141,10 +136,9 @@
           ]
         },
         {
-          "from": "2026-07-27",
+          "from": "2026-04-12",
           "norm": "ley-31988",
           "text": [],
-          "approx": true,
           "note": "La Ley 31988 renumeró los incisos: el antiguo inciso 5 pasó a ser el inciso 4."
         }
       ]

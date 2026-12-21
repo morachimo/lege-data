@@ -114,7 +114,7 @@ Los artículos incorporados después de 1993 («7-A») también llevan sumilla d
 
 | Clave | Qué es |
 |---|---|
-| `from` | Desde cuándo rige esta versión (`AAAA-MM-DD`). Normalmente el día siguiente a la publicación en El Peruano; puede ser otra fecha si la norma lo dice. |
+| `from` | Desde cuándo rige esta versión (`AAAA-MM-DD`). Normalmente el día siguiente a la publicación en El Peruano; puede ser otra fecha si la norma lo dice. Si la norma remite a unas elecciones sin fijar un día (leyes 29402 y 31988), se toma el día de la votación y la `note` lo explica. |
 | `norm` | Clave en `modificatorias.json` de la norma que introdujo esta versión |
 | `text` | Un elemento por párrafo, copiado literalmente. Sin el rótulo «Artículo N.-». Los incisos sí llevan su número al inicio («5. A solicitar…»), tal como aparece en el texto oficial. |
 | `approx` | `true` si `from` está pendiente de verificar. El sitio muestra «≈». |

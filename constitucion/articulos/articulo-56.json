@@ -14,13 +14,12 @@
       ]
     },
     {
-      "from": "2026-07-27",
+      "from": "2026-04-12",
       "norm": "ley-31988",
       "text": [
         "Los tratados deben ser aprobados por el Senado, con el voto de la mitad más uno del número legal de sus miembros, antes de su ratificación por el presidente de la República, siempre que versen sobre las siguientes materias:"
       ],
-      "approx": true,
-      "note": "La aprobación pasa del Congreso al Senado, con el voto de la mitad más uno del número legal de senadores. La reforma entró en vigor a partir de las elecciones generales de 2026; la fecha exacta está por confirmar.",
+      "note": "La aprobación pasa del Congreso al Senado, con el voto de la mitad más uno del número legal de senadores. La ley rige a partir de las elecciones generales de 2026, sin fijar un día; Lege toma el de la votación.",
       "heading": "Tratados que necesitan aprobación del Senado"
     }
   ],
@@ -90,12 +89,11 @@
         ]
       },
       {
-        "from": "2026-07-27",
+        "from": "2026-04-12",
         "norm": "ley-31988",
         "text": [
           "También deben ser aprobados con la misma votación, los tratados que crean, modifican o suprimen tributos; los que exigen modificación o derogación de alguna ley y los que requieren medidas legislativas para su ejecución."
-        ],
-        "approx": true
+        ]
       }
     ]
   }
