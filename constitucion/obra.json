@@ -1,0 +1,62 @@
+{
+  "id": "constitucion",
+  "title": "Constitución Política del Perú",
+  "subtitle": "de 1993",
+  "published": "1993-12-30",
+  "inForce": "1993-12-31",
+  "structure": [
+    {
+      "id": "titulo-1",
+      "kind": "titulo",
+      "label": "Título I",
+      "heading": "De la persona y de la sociedad",
+      "children": [
+        {
+          "id": "cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Derechos fundamentales de la persona",
+          "articles": [
+            "1",
+            "2"
+          ]
+        },
+        {
+          "id": "cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "De los derechos sociales y económicos",
+          "articles": [
+            "7"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-4",
+      "kind": "titulo",
+      "label": "Título IV",
+      "heading": "De la estructura del Estado",
+      "children": [
+        {
+          "id": "cap-4-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Poder Legislativo",
+          "articles": [
+            "90"
+          ]
+        },
+        {
+          "id": "cap-4-4",
+          "kind": "capitulo",
+          "label": "Capítulo IV",
+          "heading": "Poder Ejecutivo",
+          "articles": [
+            "112"
+          ]
+        }
+      ]
+    }
+  ]
+}

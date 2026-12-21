@@ -1,0 +1,68 @@
+{
+  "original": {
+    "kind": "constitucion",
+    "label": "Texto original",
+    "title": "Constitución Política del Perú de 1993",
+    "published": "1993-12-30"
+  },
+  "ley-27365": {
+    "kind": "ley-reforma",
+    "label": "Ley 27365",
+    "title": "Elimina la reelección presidencial inmediata",
+    "published": "2000-11-05"
+  },
+  "ley-29402": {
+    "kind": "ley-reforma",
+    "label": "Ley 29402",
+    "title": "Reforma del artículo 90: 130 congresistas",
+    "published": "2009-09-08"
+  },
+  "ley-31280": {
+    "kind": "ley-reforma",
+    "label": "Ley 31280",
+    "title": "Reforma del artículo 112",
+    "published": "2021-07-16"
+  },
+  "ley-31305": {
+    "kind": "ley-reforma",
+    "label": "Ley 31305",
+    "title": "Reforma del inciso 5 del artículo 2",
+    "published": "2021-07-23"
+  },
+  "ley-31507": {
+    "kind": "ley-reforma",
+    "label": "Ley 31507",
+    "title": "Reforma del inciso 5 del artículo 2 (secreto bancario)",
+    "published": "2022-07-03"
+  },
+  "ley-31878": {
+    "kind": "ley-reforma",
+    "label": "Ley 31878",
+    "title": "Reforma del inciso 4 del artículo 2 (tecnologías de la información)",
+    "published": "2023-09-23"
+  },
+  "ley-31988": {
+    "kind": "ley-reforma",
+    "label": "Ley 31988",
+    "title": "Restablece la bicameralidad en el Congreso",
+    "published": "2024-03-20"
+  },
+  "ley-32188": {
+    "kind": "ley-reforma",
+    "label": "Ley 32188",
+    "title": "Reforma de los artículos 7 y 23 (persona con discapacidad)",
+    "published": "2024-12-11"
+  },
+  "tc-00019-2021": {
+    "kind": "sentencia-tc",
+    "label": "STC 00019-2021-PI/TC",
+    "title": "Declara inconstitucionales las Leyes 31280, 31304 y 31305",
+    "published": "2021-11-26"
+  },
+  "ley-26657": {
+    "kind": "ley-interpretativa",
+    "label": "Ley 26657",
+    "title": "Interpreta el artículo 112 sobre la reelección presidencial",
+    "published": "1996-08-23"
+  }
+}

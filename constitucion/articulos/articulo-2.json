@@ -1,0 +1,166 @@
+{
+  "id": "art-2",
+  "label": "Artículo 2",
+  "heading": {
+    "text": "Derechos fundamentales de la persona",
+    "official": true
+  },
+  "versions": [
+    {
+      "text": [
+        "Toda persona tiene derecho:"
+      ],
+      "from": "1993-12-31",
+      "norm": "original"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-2-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "text": [
+            "1. A la vida, a su identidad, a su integridad moral, psíquica y física y a su libre desarrollo y bienestar. El concebido es sujeto de derecho en todo cuanto le favorece."
+          ],
+          "from": "1993-12-31",
+          "norm": "original"
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "text": [
+            "2. A la igualdad ante la ley. Nadie debe ser discriminado por motivo de origen, raza, sexo, idioma, religión, opinión, condición económica o de cualquiera otra índole."
+          ],
+          "from": "1993-12-31",
+          "norm": "original"
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "text": [
+            "3. A la libertad de conciencia y de religión, en forma individual o asociada. No hay persecución por razón de ideas o creencias. No hay delito de opinión. El ejercicio público de todas las confesiones es libre, siempre que no ofenda la moral ni altere el orden público."
+          ],
+          "from": "1993-12-31",
+          "norm": "original"
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "text": [
+            "4. A las libertades de información, opinión, expresión y difusión del pensamiento mediante la palabra oral o escrita o la imagen, por cualquier medio de comunicación social, sin previa autorización ni censura ni impedimento algunos, bajo las responsabilidades de ley",
+            "Los delitos cometidos por medio del libro, la prensa y demás medios de comunicación social se tipifican en el Código Penal y se juzgan en el fuero común.",
+            "Es delito toda acción que suspende o clausura algún órgano de expresión o le impide circular libremente. Los derechos de informar y opinar comprenden los de fundar medios de comunicación."
+          ],
+          "from": "1993-12-31",
+          "norm": "original"
+        },
+        {
+          "text": [
+            "4. A las libertades de información, opinión, expresión y difusión del pensamiento mediante la palabra oral o escrita o la imagen, por cualquier medio de comunicación social, sin previa autorización ni censura ni impedimento algunos, bajo las responsabilidades de ley.",
+            "El Estado promueve el uso de las tecnologías de la información y la comunicación en todo el país.",
+            "Los delitos cometidos por medio del libro, la prensa y demás medios de comunicación social se tipifican en el Código Penal y se juzgan en el fuero común.",
+            "Es delito toda acción que suspende o clausura algún órgano de expresión o le impide circular libremente. Los derechos de informar y opinar comprenden los de fundar medios de comunicación."
+          ],
+          "from": "2023-09-24",
+          "norm": "ley-31878"
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "text": [
+            "5. A solicitar sin expresión de causa la información que requiera y a recibirla de cualquier entidad pública, en el plazo legal, con el costo que suponga el pedido. Se exceptúan las informaciones que afectan la intimidad personal y las que expresamente se excluyan por ley o por razones de seguridad nacional.",
+            "El secreto bancario y la reserva tributaria pueden levantarse a pedido del Juez, del Fiscal de la Nación, o de una comisión investigadora del Congreso con arreglo a ley y siempre que se refieran al caso investigado."
+          ],
+          "from": "1993-12-31",
+          "norm": "original"
+        },
+        {
+          "text": [
+            "5. A solicitar sin expresión de causa la información que requiera y a recibirla de cualquier entidad pública, en el plazo legal, con el costo que suponga el pedido. Se exceptúan las informaciones que afectan la intimidad personal y las que expresamente se excluyan por ley o por razones de seguridad nacional.",
+            "Toda persona tiene derecho al secreto bancario y la reserva tributaria. Su levantamiento solo puede efectuarse a pedido:",
+            "1. Del juez.",
+            "2. Del Fiscal de la Nación.",
+            "3. De una comisión investigadora del Congreso con arreglo a ley y siempre que se refieran al caso investigado.",
+            "4. Del Contralor General de la República respecto de funcionarios y servidores públicos que administren o manejen fondos del Estado o de organismos sostenidos por éste, en los tres niveles de gobierno, en el marco de una acción de control.",
+            "5. Del Superintendente de Banca, Seguros y Administradoras Privadas de Fondos de Pensiones para los fines específicos de la inteligencia financiera.",
+            "El levantamiento de estos derechos fundamentales se efectúa de acuerdo a ley, que incluye decisión motivada y bajo responsabilidad de su titular."
+          ],
+          "from": "2021-07-24",
+          "norm": "ley-31305",
+          "status": "void",
+          "note": "Declarada inconstitucional por el Tribunal Constitucional (Exp. 00019-2021-PI/TC y acumulados, publicado el 26 nov. 2021)."
+        },
+        {
+          "text": [
+            "5. A solicitar sin expresión de causa la información que requiera y a recibirla de cualquier entidad pública, en el plazo legal, con el costo que suponga el pedido. Se exceptúan las informaciones que afectan la intimidad personal y las que expresamente se excluyan por ley o por razones de seguridad nacional.",
+            "El secreto bancario y la reserva tributaria pueden levantarse a pedido del Juez, del Fiscal de la Nación, o de una comisión investigadora del Congreso con arreglo a ley y siempre que se refieran al caso investigado."
+          ],
+          "from": "2021-11-27",
+          "norm": "tc-00019-2021",
+          "status": "restored",
+          "note": "Texto anterior restablecido. Según el Informe N.° 014-2022-JUS/DGDNCR-DDJCR, la modificación de la Ley 31305 carece de efectos jurídicos."
+        },
+        {
+          "text": [
+            "5. A solicitar sin expresión de causa la información que requiera y a recibirla de cualquier entidad pública, en el plazo legal, con el costo que suponga el pedido. Se exceptúan las informaciones que afectan la intimidad personal y las que expresamente se excluyan por ley o por razones de seguridad nacional.",
+            "Toda persona tiene derecho al secreto bancario y la reserva tributaria. Su levantamiento puede efectuarse a pedido:",
+            "1. Del juez.",
+            "2. Del Fiscal de la Nación.",
+            "3. De una comisión investigadora del Congreso con arreglo a ley y siempre que se refieran al caso investigado.",
+            "4. Del Contralor General de la República respecto de funcionarios y servidores públicos que administren o manejen fondos del Estado o de organismos sostenidos por este, en los tres niveles de gobierno, en el marco de una acción de control.",
+            "5. Del Superintendente de Banca, Seguros y Administradoras Privadas de Fondos de Pensiones para los fines específicos de la inteligencia financiera.",
+            "El levantamiento de estos derechos fundamentales se efectúa de acuerdo a ley, que incluye decisión motivada y bajo responsabilidad de su titular."
+          ],
+          "from": "2022-07-04",
+          "norm": "ley-31507"
+        },
+        {
+          "text": [
+            "5. A solicitar sin expresión de causa la información que requiera y a recibirla de cualquier entidad pública, en el plazo legal, con el costo que suponga el pedido. Se exceptúan las informaciones que afectan la intimidad personal y las que expresamente se excluyan por ley o por razones de seguridad nacional.",
+            "Toda persona tiene derecho al secreto bancario y la reserva tributaria. Su levantamiento puede efectuarse a pedido:",
+            "1. Del juez.",
+            "2. Del Fiscal de la Nación.",
+            "3. De una comisión investigadora de la Cámara de Diputados con arreglo a ley y siempre que se refieran al caso investigado.",
+            "4. Del Contralor General de la República respecto de funcionarios y servidores públicos que administren o manejen fondos del Estado o de organismos sostenidos por este, en los tres niveles de gobierno, en el marco de una acción de control.",
+            "5. Del Superintendente de Banca, Seguros y Administradoras Privadas de Fondos de Pensiones para los fines específicos de la inteligencia financiera.",
+            "El levantamiento de estos derechos fundamentales se efectúa de acuerdo a ley, que incluye decisión motivada y bajo responsabilidad de su titular."
+          ],
+          "from": "2026-07-27",
+          "norm": "ley-31988",
+          "approx": true,
+          "note": "Numeral 3 modificado. La reforma entró en vigor a partir de las elecciones generales de 2026 (instalación del Congreso bicameral, julio de 2026)."
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "text": [
+            "6. A que los servicios informáticos, computarizados o no, públicos o privados, no suministren informaciones que afecten la intimidad personal y familiar."
+          ],
+          "from": "1993-12-31",
+          "norm": "original"
+        }
+      ]
+    }
+  ]
+}

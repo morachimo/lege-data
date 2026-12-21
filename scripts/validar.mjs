@@ -1,0 +1,95 @@
+// Comprueba que los datos sigan FORMATO.md. Sin dependencias: `node scripts/validar.mjs`.
+import { readFileSync, readdirSync, existsSync } from 'node:fs';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const root = join(dirname(fileURLToPath(import.meta.url)), '..');
+const errors = [];
+const fail = (where, msg) => errors.push(`${where}: ${msg}`);
+const load = p => { try { return JSON.parse(readFileSync(p, 'utf8')); } catch (e) { fail(p, `no es JSON válido (${e.message})`); return null; } };
+const isDate = s => typeof s === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(s) && !isNaN(Date.parse(s));
+const only = (obj, keys, where) => Object.keys(obj).forEach(k => { if (!keys.includes(k)) fail(where, `clave desconocida "${k}"`); });
+
+for (const work of ['constitucion']) {
+  const dir = join(root, work);
+  if (!existsSync(dir)) continue;
+  const obra = load(join(dir, 'obra.json'));
+  const normas = load(join(dir, 'normas.json'));
+  if (!obra || !normas) continue;
+
+  const NORM_KINDS = ['constitucion', 'ley-reforma', 'sentencia-tc', 'ley-interpretativa'];
+  for (const [k, n] of Object.entries(normas)) {
+    const w = `${work}/normas.json ${k}`;
+    only(n, ['kind', 'label', 'title', 'published', 'approx'], w);
+    if (!NORM_KINDS.includes(n.kind)) fail(w, `kind "${n.kind}" no es válido`);
+    for (const f of ['label', 'title']) if (!n[f]) fail(w, `falta ${f}`);
+    if (!isDate(n.published)) fail(w, `published "${n.published}" no es una fecha AAAA-MM-DD`);
+  }
+
+  const listed = [];
+  const walk = (nodes, w) => (nodes || []).forEach(n => {
+    if (!['titulo', 'capitulo'].includes(n.kind)) fail(w, `${n.id}: kind "${n.kind}" no es válido`);
+    if (!n.id || !n.label || !n.heading) fail(w, `${n.id || '?'}: faltan id, label o heading`);
+    (n.articles || []).forEach(a => listed.push(String(a)));
+    walk(n.children, w);
+  });
+  walk(obra.structure, `${work}/obra.json`);
+
+  const usedNorms = new Set();
+  const checkVersions = (vs, w) => {
+    if (!Array.isArray(vs) || !vs.length) return fail(w, 'faltan versiones');
+    let prev = '';
+    vs.forEach((v, i) => {
+      const wv = `${w} versión ${i + 1}`;
+      only(v, ['from', 'norm', 'text', 'approx', 'status', 'note', 'heading', 'checked'], wv);
+      if (!isDate(v.from)) fail(wv, `from "${v.from}" no es una fecha AAAA-MM-DD`);
+      else if (v.from < prev) fail(wv, `from ${v.from} es anterior a la versión previa (${prev})`);
+      prev = v.from || prev;
+      if (!normas[v.norm]) fail(wv, `la norma "${v.norm}" no está en normas.json`);
+      usedNorms.add(v.norm);
+      if (!Array.isArray(v.text) || v.text.some(t => typeof t !== 'string' || t !== t.trim() || !t)) fail(wv, 'text debe ser una lista de párrafos sin espacios sobrantes');
+      if (v.status && !['void', 'restored'].includes(v.status)) fail(wv, `status "${v.status}" no es válido`);
+      if (v.checked && !isDate(v.checked)) fail(wv, 'checked no es una fecha');
+      if (i === 0 && v.status) fail(wv, 'la primera versión no puede tener status');
+    });
+  };
+  const checkParts = (parts, parentId, w) => (parts || []).forEach(p => {
+    const wp = `${w} ${p.id}`;
+    only(p, ['id', 'label', 'versions', 'parts'], wp);
+    if (!p.id || !p.id.startsWith(parentId + '-')) fail(wp, `el id debe empezar por "${parentId}-"`);
+    if (!p.label) fail(wp, 'falta label');
+    checkVersions(p.versions, wp);
+    checkParts(p.parts, p.id, w);
+  });
+
+  const files = readdirSync(join(dir, 'articulos')).filter(f => f.endsWith('.json'));
+  const found = [];
+  for (const f of files) {
+    const w = `${work}/articulos/${f}`;
+    const a = load(join(dir, 'articulos', f));
+    if (!a) continue;
+    const num = f.replace(/^articulo-|\.json$/g, '');
+    found.push(num);
+    only(a, ['id', 'label', 'heading', 'versions', 'parts', 'notes'], w);
+    if (a.id !== `art-${num}`) fail(w, `el id debería ser "art-${num}"`);
+    if (a.label !== `Artículo ${num}`) fail(w, `el label debería ser "Artículo ${num}"`);
+    if (a.heading) {
+      only(a.heading, ['text', 'official', 'note', 'checked'], `${w} heading`);
+      if (!a.heading.text || typeof a.heading.official !== 'boolean') fail(w, 'heading necesita text y official');
+    }
+    checkVersions(a.versions, w);
+    checkParts(a.parts, a.id, w);
+    (a.notes || []).forEach((n, i) => {
+      if (!['interpretacion-autentica', 'nota'].includes(n.kind)) fail(w, `nota ${i + 1}: kind "${n.kind}" no es válido`);
+      if (n.norm && !normas[n.norm]) fail(w, `nota ${i + 1}: la norma "${n.norm}" no está en normas.json`);
+      if (!n.text) fail(w, `nota ${i + 1}: falta text`);
+    });
+    if (!listed.includes(num)) fail(w, 'no está listado en ningún capítulo de obra.json');
+  }
+  listed.filter(n => !found.includes(n)).forEach(n => fail(`${work}/obra.json`, `lista el artículo ${n}, pero falta articulos/articulo-${n}.json`));
+  if (listed.length !== new Set(listed).size) fail(`${work}/obra.json`, 'hay artículos repetidos');
+  console.log(`${work}: ${found.length} artículos, ${Object.keys(normas).length} normas`);
+}
+
+if (errors.length) { console.error(errors.map(e => '✗ ' + e).join('\n')); process.exit(1); }
+console.log('✓ Todo en orden');
