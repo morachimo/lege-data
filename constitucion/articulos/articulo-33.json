@@ -1,0 +1,58 @@
+{
+  "id": "art-33",
+  "label": "Artículo 33",
+  "heading": {
+    "text": "Cuándo se suspende la ciudadanía",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1993-12-31",
+      "norm": "original",
+      "text": [
+        "El ejercicio de la ciudadanía se suspende:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-33-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "1. Por resolución judicial de interdicción."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-33-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "2. Por sentencia con pena privativa de la libertad."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-33-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "3. Por sentencia con inhabilitación de los derechos políticos."
+          ]
+        }
+      ]
+    }
+  ]
+}
