@@ -65,6 +65,12 @@
     "title": "Unifica las superintendencias de banca y de AFP, y las de tributos y aduanas",
     "published": "2005-04-05"
   },
+  "tc-00050-2004": {
+    "kind": "sentencia-tc",
+    "label": "STC 00050-2004-AI/TC",
+    "title": "Interpreta la reforma de pensiones de 2004",
+    "published": "2005-06-12"
+  },
   "ley-28607": {
     "kind": "ley-reforma",
     "label": "Ley 28607",
@@ -214,6 +220,12 @@
     "label": "Ley 31988",
     "title": "Restablece la bicameralidad en el Congreso",
     "published": "2024-03-20"
+  },
+  "ley-32135": {
+    "kind": "ley-reforma",
+    "label": "Ley 32135",
+    "title": "Permite aprobar los reglamentos de las nuevas cámaras",
+    "published": "2024-10-15"
   },
   "ley-32145": {
     "kind": "ley-reforma",

@@ -10,6 +10,10 @@ constitucion/
     articulo-1.json    un archivo por artículo, con sus incisos y todas sus versiones
     articulo-2.json
     ...
+  disposiciones/
+    preambulo.json     lo que no es un artículo: preámbulo, disposiciones finales y especiales, declaración
+    disposicion-final-1.json
+    ...
 ```
 
 Un archivo por artículo hace que cada corrección sea un cambio pequeño y fácil de revisar, y que cada artículo coincida con su página en el sitio (`/constitucion/articulo-N/`).
@@ -23,7 +27,7 @@ Las claves están en inglés porque las lee el código del sitio; los textos est
 | `title`, `subtitle` | «Constitución Política del Perú», «de 1993» |
 | `published` | Fecha de publicación en El Peruano |
 | `inForce` | Fecha de entrada en vigencia del texto original |
-| `structure` | Títulos (`kind: "titulo"`) con sus capítulos (`kind: "capitulo"`). Cada capítulo lista sus artículos en orden (`articles: ["1", "2"]`). Un título sin capítulos lista sus artículos directamente. |
+| `structure` | Títulos (`kind: "titulo"`) con sus capítulos (`kind: "capitulo"`). Cada capítulo lista sus artículos en orden (`articles: ["1", "2"]`). Un título sin capítulos lista sus artículos directamente. Los grupos `kind: "disposiciones"` listan archivos de `disposiciones/` por su nombre; su `heading` es opcional (el preámbulo y la declaración no lo llevan). |
 
 Los epígrafes de títulos y capítulos (`heading`) se copian tal como están en el texto oficial vigente. Si una reforma cambió el epígrafe, `note` dice qué norma lo hizo y cómo decía antes.
 
@@ -75,6 +79,10 @@ La clave se forma así: `ley-NNNNN`, `tc-EEEEE-AAAA` (número de expediente y a�
 | `parts` | Los incisos, cada uno con sus propias versiones. Un inciso puede tener a su vez `parts` (los literales del inciso 24 del artículo 2). |
 | `closing` | El párrafo que va después de los incisos, si lo hay («No pueden someterse a referéndum…» en el artículo 32). Tiene sus propias versiones. `id`: `art-N-cierre`; `label`: «Párrafo final». |
 | `notes` | Notas de Lege que no dependen de una versión (por ejemplo, una ley de interpretación auténtica). |
+
+### Preámbulo, disposiciones y declaración
+
+Los textos que no son artículos van en `disposiciones/`, con las mismas claves que un artículo. El `id` es igual al nombre del archivo y a su página: `disposicion-final-1` está en `disposiciones/disposicion-final-1.json` y en `/constitucion/disposicion-final-1/`. El `label` es el nombre completo («Primera disposición final y transitoria») y el texto no repite el rótulo «Primera.-». El preámbulo no lleva sumilla.
 
 ### Sumillas
 

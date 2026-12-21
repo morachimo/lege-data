@@ -6,6 +6,13 @@
   "inForce": "1993-12-31",
   "structure": [
     {
+      "id": "texto-preambulo",
+      "kind": "disposiciones",
+      "disposiciones": [
+        "preambulo"
+      ]
+    },
+    {
       "id": "titulo-1",
       "kind": "titulo",
       "label": "Título I",
@@ -475,6 +482,47 @@
       "heading": "De la reforma de la Constitución",
       "articles": [
         "206"
+      ]
+    },
+    {
+      "id": "disposiciones-finales",
+      "kind": "disposiciones",
+      "heading": "Disposiciones finales y transitorias",
+      "disposiciones": [
+        "disposicion-final-1",
+        "disposicion-final-2",
+        "disposicion-final-3",
+        "disposicion-final-4",
+        "disposicion-final-5",
+        "disposicion-final-6",
+        "disposicion-final-7",
+        "disposicion-final-8",
+        "disposicion-final-9",
+        "disposicion-final-10",
+        "disposicion-final-11",
+        "disposicion-final-12",
+        "disposicion-final-13",
+        "disposicion-final-14",
+        "disposicion-final-15",
+        "disposicion-final-16"
+      ]
+    },
+    {
+      "id": "disposiciones-especiales",
+      "kind": "disposiciones",
+      "heading": "Disposiciones transitorias especiales",
+      "disposiciones": [
+        "disposicion-especial-1",
+        "disposicion-especial-2",
+        "disposicion-especial-3",
+        "disposicion-especial-4"
+      ]
+    },
+    {
+      "id": "texto-declaracion",
+      "kind": "disposiciones",
+      "disposiciones": [
+        "declaracion"
       ]
     }
   ]

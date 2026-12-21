@@ -1,0 +1,77 @@
+{
+  "id": "disposicion-final-1",
+  "label": "Primera disposición final y transitoria",
+  "heading": {
+    "text": "Derechos de los regímenes de pensiones 19990 y 20530",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1993-12-31",
+      "norm": "original",
+      "text": [
+        "Los nuevos regímenes sociales obligatorios, que sobre materia de pensiones de los trabajadores públicos, se establezcan, no afectan los derechos legalmente obtenidos, en particular el correspondiente a los regímenes de los decretos leyes 19990 y 20530 y sus modificatorias."
+      ]
+    },
+    {
+      "from": "2004-11-18",
+      "norm": "ley-28389",
+      "text": [
+        "Declárase cerrado definitivamente el régimen pensionario del Decreto Ley Nº 20530. En consecuencia a partir de la entrada en vigencia de esta Reforma Constitucional:"
+      ],
+      "note": "La disposición de 1993 protegía los derechos obtenidos en esos regímenes. La reforma de 2004 cierra el régimen 20530 y elimina la nivelación de sus pensiones.",
+      "heading": "Cierre del régimen de pensiones del Decreto Ley 20530"
+    }
+  ],
+  "parts": [
+    {
+      "id": "disposicion-final-1-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-11-18",
+          "norm": "ley-28389",
+          "text": [
+            "1. No están permitidas las nuevas incorporaciones o reincorporaciones al régimen pensionario del Decreto Ley Nº 20530."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "disposicion-final-1-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-11-18",
+          "norm": "ley-28389",
+          "text": [
+            "2. Los trabajadores que, perteneciendo a dicho régimen, no hayan cumplido con los requisitos para obtener la pensión correspondiente, deberán optar entre el Sistema Nacional de Pensiones o el Sistema Privado de Administradoras de Fondos de Pensiones."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "disposicion-final-1-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2004-11-18",
+        "norm": "ley-28389",
+        "text": [
+          "Por razones de interés social, las nuevas reglas pensionarias establecidas por ley se aplicarán inmediatamente a los trabajadores y pensionistas de los regímenes pensionarios a cargo del Estado, según corresponda. No se podrá prever en ellas la nivelación de las pensiones con las remuneraciones, ni la reducción del importe de las pensiones que sean inferiores a una Unidad Impositiva Tributaria.",
+          "La ley dispondrá la aplicación progresiva de topes a las pensiones que excedan de una Unidad Impositiva Tributaria.",
+          "El ahorro presupuestal que provenga de la aplicación de nuevas reglas pensionarias será destinado a incrementar las pensiones más bajas, conforme a ley. Las modificaciones que se introduzcan en los regímenes pensionarios actuales, así como los nuevos regímenes pensionarios que se establezcan en el futuro, deberán regirse por los criterios de sostenibilidad financiera y no nivelación.",
+          "Autorízase a la entidad competente del Gobierno Nacional a iniciar las acciones legales correspondientes para que se declare la nulidad de las pensiones obtenidas ilegalmente, salvo los casos definidos por sentencias con carácter de cosa juzgada que se hayan pronunciado expresamente sobre el fondo del asunto o que las respectivas acciones hubieran prescrito."
+        ]
+      }
+    ]
+  },
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "tc-00050-2004",
+      "text": "El Tribunal Constitucional precisó cómo se lee el párrafo sobre el ahorro presupuestal: todo el ahorro que dejen las nuevas reglas debe servir para mejorar la seguridad social en su conjunto, no solo las pensiones."
+    }
+  ]
+}
