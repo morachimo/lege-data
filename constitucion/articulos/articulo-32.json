@@ -10,13 +10,75 @@
       "from": "1993-12-31",
       "norm": "original",
       "text": [
-        "Pueden ser sometidas a referéndum:",
-        "1. La reforma total o parcial de la Constitución;",
-        "2. La aprobación de normas con rango de ley;",
-        "3. Las ordenanzas municipales; y",
-        "4. Las materias relativas al proceso de descentralización.",
-        "No pueden someterse a referéndum la supresión o la disminución de los derechos fundamentales de la persona, ni las normas de carácter tributario y presupuestal, ni los tratados internacionales en vigor."
+        "Pueden ser sometidas a referéndum:"
       ]
     }
-  ]
+  ],
+  "parts": [
+    {
+      "id": "art-32-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "1. La reforma total o parcial de la Constitución;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-32-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "2. La aprobación de normas con rango de ley;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-32-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "3. Las ordenanzas municipales; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-32-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "4. Las materias relativas al proceso de descentralización."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-32-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1993-12-31",
+        "norm": "original",
+        "text": [
+          "No pueden someterse a referéndum la supresión o la disminución de los derechos fundamentales de la persona, ni las normas de carácter tributario y presupuestal, ni los tratados internacionales en vigor."
+        ]
+      }
+    ]
+  }
 }

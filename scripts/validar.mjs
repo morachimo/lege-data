@@ -48,7 +48,7 @@ for (const work of ['constitucion']) {
       if (!modif[v.norm]) fail(wv, `la norma "${v.norm}" no está en modificatorias.json`);
       usedNorms.add(v.norm);
       if (!Array.isArray(v.text) || v.text.some(t => typeof t !== 'string' || t !== t.trim() || !t)) fail(wv, 'text debe ser una lista de párrafos sin espacios sobrantes');
-      if (v.status && !['void', 'restored'].includes(v.status)) fail(wv, `status "${v.status}" no es válido`);
+      if (v.status && !['void', 'restored', 'replaced'].includes(v.status)) fail(wv, `status "${v.status}" no es válido`);
       if (v.checked && !isDate(v.checked)) fail(wv, 'checked no es una fecha');
       if (i === 0 && v.status) fail(wv, 'la primera versión no puede tener status');
     });
@@ -70,7 +70,7 @@ for (const work of ['constitucion']) {
     if (!a) continue;
     const num = f.replace(/^articulo-|\.json$/g, '');
     found.push(num);
-    only(a, ['id', 'label', 'heading', 'versions', 'parts', 'notes'], w);
+    only(a, ['id', 'label', 'heading', 'versions', 'parts', 'closing', 'notes'], w);
     if (a.id !== `art-${num}`) fail(w, `el id debería ser "art-${num}"`);
     if (a.label !== `Artículo ${num.toUpperCase()}`) fail(w, `el label debería ser "Artículo ${num.toUpperCase()}"`);
     if (a.heading) {
@@ -79,6 +79,14 @@ for (const work of ['constitucion']) {
     }
     checkVersions(a.versions, w);
     checkParts(a.parts, a.id, w);
+    if (a.closing) {
+      const wc = `${w} closing`;
+      only(a.closing, ['id', 'label', 'versions'], wc);
+      if (!a.parts || !a.parts.length) fail(wc, 'closing solo tiene sentido en un artículo con incisos (parts)');
+      if (a.closing.id !== `${a.id}-cierre`) fail(wc, `el id debería ser "${a.id}-cierre"`);
+      if (a.closing.label !== 'Párrafo final') fail(wc, 'el label debería ser "Párrafo final"');
+      checkVersions(a.closing.versions, wc);
+    }
     (a.notes || []).forEach((n, i) => {
       if (!['interpretacion-autentica', 'nota'].includes(n.kind)) fail(w, `nota ${i + 1}: kind "${n.kind}" no es válido`);
       if (n.norm && !modif[n.norm]) fail(w, `nota ${i + 1}: la norma "${n.norm}" no está en modificatorias.json`);
