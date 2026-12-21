@@ -57,9 +57,8 @@ La clave se forma así: `ley-NNNNN`, `tc-EEEEE-AAAA` (número de expediente y a�
   "id": "art-90",
   "label": "Artículo 90",
   "heading": {
-    "text": "Unicameralidad",
-    "official": true,
-    "note": "La Ley 31988 reemplazó el texto del artículo sin cambiar la sumilla, que se conserva tal como fue promulgada."
+    "text": "Congreso de cámara única con ciento veinte miembros",
+    "official": false
   },
   "versions": [ … ],
   "parts": [ … ],
@@ -69,7 +68,7 @@ La clave se forma así: `ley-NNNNN`, `tc-EEEEE-AAAA` (número de expediente y a�
 
 | Clave | Qué es |
 |---|---|
-| `id` | `art-N` (`art-2`, `art-200`). Es la base de los `id` de sus incisos. |
+| `id` | `art-N` (`art-2`, `art-7-a`). Es la base de los `id` de sus incisos. El archivo se llama igual: `articulo-7-a.json`, y su página `/constitucion/articulo-7-a/`. |
 | `label` | «Artículo 90» |
 | `heading` | La sumilla. Ver abajo. |
 | `versions` | Todas las versiones del texto del artículo, de la más antigua a la vigente. En un artículo con incisos, es el texto que va antes de ellos («Toda persona tiene derecho:»). |
@@ -78,16 +77,18 @@ La clave se forma así: `ley-NNNNN`, `tc-EEEEE-AAAA` (número de expediente y a�
 
 ### Sumillas
 
-La sumilla es parte del texto oficial y se conserva **exactamente como fue promulgada**. Si una ley de reforma cambia el texto pero no dice nada de la sumilla, la sumilla se queda igual, aunque ya no coincida con el texto.
+El texto de la Constitución de 1993 no tiene sumillas: las que muestra el SPIJ son referenciales, puestas por el propio SPIJ. Por eso **las sumillas de la Constitución las escribe Lege**, con sus propias palabras, y no se copian las del SPIJ. Otras normas sí traen sumillas oficiales; en ese caso se copian tal como fueron promulgadas y solo cambian si una ley de reforma las cambia.
 
 | Clave | Qué es |
 |---|---|
-| `text` | La sumilla tal como está en el texto oficial |
-| `official` | `true` si la sumilla es parte del texto oficial. `false` si la puso Lege porque el original no tiene (se mostrará distinta). |
-| `note` | Nota de Lege sobre la sumilla, por ejemplo cuando una reforma la dejó desfasada |
-| `checked` | Fecha en que se comparó con el SPIJ. Si falta, el sitio marca la sumilla como «por verificar» cuando tiene `note`. |
+| `text` | La sumilla de la primera versión del artículo |
+| `official` | `true` si la sumilla es parte del texto oficial de la norma. `false` si la escribió Lege (toda la Constitución). |
+| `note` | Nota de Lege sobre la sumilla, si hace falta |
+| `checked` | Solo para sumillas oficiales: fecha en que se comparó con el SPIJ |
 
-Si una ley de reforma **sí** cambia la sumilla, la nueva va en esa versión: `"heading": "Nueva sumilla"`. Las versiones siguientes la heredan.
+Cuando una reforma cambia lo que dice el artículo, la versión que la introduce lleva su propia sumilla: `"heading": "Nueva sumilla"`. Las versiones siguientes la heredan. Una sumilla de Lege describe el contenido en pocas palabras («Congreso de dos cámaras: Senado y Cámara de Diputados»); una sumilla oficial solo cambia si la ley de reforma la cambia.
+
+Los artículos incorporados después de 1993 («7-A») también llevan sumilla de Lege.
 
 ### Versiones
 
@@ -110,10 +111,12 @@ Si una ley de reforma **sí** cambia la sumilla, la nueva va en esa versión: `"
 | `approx` | `true` si `from` está pendiente de verificar. El sitio muestra «≈». |
 | `status` | `void`: la norma fue declarada inconstitucional o no surtió efectos; la versión se conserva en el historial pero no cuenta como reforma. `restored`: vuelve el texto anterior. |
 | `note` | Nota de Lege sobre esta versión, en sus propias palabras. Nunca se copian las notas ni remisiones del SPIJ. |
-| `heading` | Solo si esta norma cambió la sumilla |
+| `heading` | Solo si con esta versión cambia la sumilla |
 | `checked` | Fecha en que se verificó la versión: el texto contra el SPIJ y la fecha contra El Peruano |
 
-Cuando un inciso se incorpora después de 1993, su primera versión es la de la norma que lo creó. Cuando un inciso o artículo se deroga, la última versión lleva `"text": []` y una `note`.
+Cuando un artículo o inciso se incorpora después de 1993, su primera versión es la de la norma que lo creó (`from` posterior a 1993). Cuando se deroga, la última versión lleva `"text": []` y una `note`.
+
+Los incisos con sub-numerales (los numerales 1 a 5 dentro del inciso 5 del artículo 2) quedan como párrafos del inciso; solo los literales del inciso 24 son `parts` propias, porque cambian por separado.
 
 ### Notas
 

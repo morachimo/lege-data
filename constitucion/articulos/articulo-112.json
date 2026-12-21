@@ -2,42 +2,43 @@
   "id": "art-112",
   "label": "Artículo 112",
   "heading": {
-    "text": "Duración del mandato presidencial",
-    "official": true
+    "text": "Mandato presidencial de cinco años, con reelección inmediata",
+    "official": false
   },
   "versions": [
     {
+      "from": "1993-12-31",
+      "norm": "original",
       "text": [
         "El mandato presidencial es de cinco años. El Presidente puede ser reelegido de inmediato para un período adicional. Transcurrido otro período constitucional, como mínimo, el ex presidente puede volver a postular, sujeto a las mismas condiciones."
-      ],
-      "from": "1993-12-31",
-      "norm": "original"
+      ]
     },
     {
+      "from": "2000-11-06",
+      "norm": "ley-27365",
       "text": [
         "El mandato presidencial es de cinco años, no hay reelección inmediata. Transcurrido otro período constitucional, como mínimo, el ex presidente puede volver a postular, sujeto a las mismas condiciones."
       ],
-      "from": "2000-11-06",
-      "norm": "ley-27365"
+      "heading": "Mandato presidencial de cinco años, sin reelección inmediata"
     },
     {
+      "from": "2021-07-17",
+      "norm": "ley-31280",
       "text": [
         "El mandato presidencial es de cinco años, no hay reelección inmediata. Transcurrido otro periodo constitucional, como mínimo, el expresidente puede volver a postular, sujeto a las mismas condiciones.",
         "Culminado el mandato presidencial, el expresidente de la República, o quien hubiese ocupado el cargo, permanece dentro del territorio nacional por el periodo mínimo de un año, salvo autorización de salida aprobada por el Congreso de la República, con más de la mitad del número legal de sus miembros, considerando las razones objetivas que hubiesen motivado la solicitud."
       ],
-      "from": "2021-07-17",
-      "norm": "ley-31280",
       "status": "void",
-      "note": "Declarada inconstitucional por el Tribunal Constitucional (Exp. 00019-2021-PI/TC y acumulados, publicado el 26 nov. 2021)."
+      "note": "Ley declarada inconstitucional por el Tribunal Constitucional (Exp. 00019-2021-PI/TC y acumulados, publicado el 26 nov. 2021)."
     },
     {
+      "from": "2021-11-27",
+      "norm": "tc-00019-2021",
       "text": [
         "El mandato presidencial es de cinco años, no hay reelección inmediata. Transcurrido otro período constitucional, como mínimo, el ex presidente puede volver a postular, sujeto a las mismas condiciones."
       ],
-      "from": "2021-11-27",
-      "norm": "tc-00019-2021",
       "status": "restored",
-      "note": "Se conserva la redacción anterior a la Ley 31280 (Informe N.° 014-2022-JUS/DGDNCR-DDJCR)."
+      "note": "Vuelve la redacción anterior a la Ley 31280: según el Ministerio de Justicia (Informe N.° 014-2022-JUS/DGDNCR-DDJCR), esa ley no surtió efectos."
     }
   ],
   "notes": [

@@ -72,7 +72,7 @@ for (const work of ['constitucion']) {
     found.push(num);
     only(a, ['id', 'label', 'heading', 'versions', 'parts', 'notes'], w);
     if (a.id !== `art-${num}`) fail(w, `el id debería ser "art-${num}"`);
-    if (a.label !== `Artículo ${num}`) fail(w, `el label debería ser "Artículo ${num}"`);
+    if (a.label !== `Artículo ${num.toUpperCase()}`) fail(w, `el label debería ser "Artículo ${num.toUpperCase()}"`);
     if (a.heading) {
       only(a.heading, ['text', 'official', 'note', 'checked'], `${w} heading`);
       if (!a.heading.text || typeof a.heading.official !== 'boolean') fail(w, 'heading necesita text y official');

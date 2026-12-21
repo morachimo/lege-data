@@ -2,16 +2,16 @@
   "id": "art-1",
   "label": "Artículo 1",
   "heading": {
-    "text": "Defensa de la persona humana",
-    "official": true
+    "text": "La dignidad de la persona, fin supremo de la sociedad y del Estado",
+    "official": false
   },
   "versions": [
     {
+      "from": "1993-12-31",
+      "norm": "original",
       "text": [
         "La defensa de la persona humana y el respeto de su dignidad son el fin supremo de la sociedad y del Estado."
-      ],
-      "from": "1993-12-31",
-      "norm": "original"
+      ]
     }
   ]
 }

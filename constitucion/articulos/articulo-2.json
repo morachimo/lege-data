@@ -2,16 +2,16 @@
   "id": "art-2",
   "label": "Artículo 2",
   "heading": {
-    "text": "Derechos fundamentales de la persona",
-    "official": true
+    "text": "Derechos de toda persona",
+    "official": false
   },
   "versions": [
     {
+      "from": "1993-12-31",
+      "norm": "original",
       "text": [
         "Toda persona tiene derecho:"
-      ],
-      "from": "1993-12-31",
-      "norm": "original"
+      ]
     }
   ],
   "parts": [
@@ -20,11 +20,11 @@
       "label": "Inciso 1",
       "versions": [
         {
+          "from": "1993-12-31",
+          "norm": "original",
           "text": [
             "1. A la vida, a su identidad, a su integridad moral, psíquica y física y a su libre desarrollo y bienestar. El concebido es sujeto de derecho en todo cuanto le favorece."
-          ],
-          "from": "1993-12-31",
-          "norm": "original"
+          ]
         }
       ]
     },
@@ -33,11 +33,11 @@
       "label": "Inciso 2",
       "versions": [
         {
+          "from": "1993-12-31",
+          "norm": "original",
           "text": [
             "2. A la igualdad ante la ley. Nadie debe ser discriminado por motivo de origen, raza, sexo, idioma, religión, opinión, condición económica o de cualquiera otra índole."
-          ],
-          "from": "1993-12-31",
-          "norm": "original"
+          ]
         }
       ]
     },
@@ -46,11 +46,11 @@
       "label": "Inciso 3",
       "versions": [
         {
+          "from": "1993-12-31",
+          "norm": "original",
           "text": [
             "3. A la libertad de conciencia y de religión, en forma individual o asociada. No hay persecución por razón de ideas o creencias. No hay delito de opinión. El ejercicio público de todas las confesiones es libre, siempre que no ofenda la moral ni altere el orden público."
-          ],
-          "from": "1993-12-31",
-          "norm": "original"
+          ]
         }
       ]
     },
@@ -59,23 +59,24 @@
       "label": "Inciso 4",
       "versions": [
         {
+          "from": "1993-12-31",
+          "norm": "original",
           "text": [
             "4. A las libertades de información, opinión, expresión y difusión del pensamiento mediante la palabra oral o escrita o la imagen, por cualquier medio de comunicación social, sin previa autorización ni censura ni impedimento algunos, bajo las responsabilidades de ley",
             "Los delitos cometidos por medio del libro, la prensa y demás medios de comunicación social se tipifican en el Código Penal y se juzgan en el fuero común.",
             "Es delito toda acción que suspende o clausura algún órgano de expresión o le impide circular libremente. Los derechos de informar y opinar comprenden los de fundar medios de comunicación."
-          ],
-          "from": "1993-12-31",
-          "norm": "original"
+          ]
         },
         {
+          "from": "2023-09-24",
+          "norm": "ley-31878",
           "text": [
             "4. A las libertades de información, opinión, expresión y difusión del pensamiento mediante la palabra oral o escrita o la imagen, por cualquier medio de comunicación social, sin previa autorización ni censura ni impedimento algunos, bajo las responsabilidades de ley.",
             "El Estado promueve el uso de las tecnologías de la información y la comunicación en todo el país.",
             "Los delitos cometidos por medio del libro, la prensa y demás medios de comunicación social se tipifican en el Código Penal y se juzgan en el fuero común.",
             "Es delito toda acción que suspende o clausura algún órgano de expresión o le impide circular libremente. Los derechos de informar y opinar comprenden los de fundar medios de comunicación."
           ],
-          "from": "2023-09-24",
-          "norm": "ley-31878"
+          "note": "Se añade el deber del Estado de promover las tecnologías de la información y la comunicación."
         }
       ]
     },
@@ -84,14 +85,16 @@
       "label": "Inciso 5",
       "versions": [
         {
+          "from": "1993-12-31",
+          "norm": "original",
           "text": [
             "5. A solicitar sin expresión de causa la información que requiera y a recibirla de cualquier entidad pública, en el plazo legal, con el costo que suponga el pedido. Se exceptúan las informaciones que afectan la intimidad personal y las que expresamente se excluyan por ley o por razones de seguridad nacional.",
             "El secreto bancario y la reserva tributaria pueden levantarse a pedido del Juez, del Fiscal de la Nación, o de una comisión investigadora del Congreso con arreglo a ley y siempre que se refieran al caso investigado."
-          ],
-          "from": "1993-12-31",
-          "norm": "original"
+          ]
         },
         {
+          "from": "2021-07-24",
+          "norm": "ley-31305",
           "text": [
             "5. A solicitar sin expresión de causa la información que requiera y a recibirla de cualquier entidad pública, en el plazo legal, con el costo que suponga el pedido. Se exceptúan las informaciones que afectan la intimidad personal y las que expresamente se excluyan por ley o por razones de seguridad nacional.",
             "Toda persona tiene derecho al secreto bancario y la reserva tributaria. Su levantamiento solo puede efectuarse a pedido:",
@@ -102,22 +105,22 @@
             "5. Del Superintendente de Banca, Seguros y Administradoras Privadas de Fondos de Pensiones para los fines específicos de la inteligencia financiera.",
             "El levantamiento de estos derechos fundamentales se efectúa de acuerdo a ley, que incluye decisión motivada y bajo responsabilidad de su titular."
           ],
-          "from": "2021-07-24",
-          "norm": "ley-31305",
           "status": "void",
-          "note": "Declarada inconstitucional por el Tribunal Constitucional (Exp. 00019-2021-PI/TC y acumulados, publicado el 26 nov. 2021)."
+          "note": "Ley declarada inconstitucional por el Tribunal Constitucional (Exp. 00019-2021-PI/TC y acumulados, publicado el 26 nov. 2021)."
         },
         {
+          "from": "2021-11-27",
+          "norm": "tc-00019-2021",
           "text": [
             "5. A solicitar sin expresión de causa la información que requiera y a recibirla de cualquier entidad pública, en el plazo legal, con el costo que suponga el pedido. Se exceptúan las informaciones que afectan la intimidad personal y las que expresamente se excluyan por ley o por razones de seguridad nacional.",
             "El secreto bancario y la reserva tributaria pueden levantarse a pedido del Juez, del Fiscal de la Nación, o de una comisión investigadora del Congreso con arreglo a ley y siempre que se refieran al caso investigado."
           ],
-          "from": "2021-11-27",
-          "norm": "tc-00019-2021",
           "status": "restored",
-          "note": "Texto anterior restablecido. Según el Informe N.° 014-2022-JUS/DGDNCR-DDJCR, la modificación de la Ley 31305 carece de efectos jurídicos."
+          "note": "Vuelve la redacción anterior a la Ley 31305: según el Ministerio de Justicia (Informe N.° 014-2022-JUS/DGDNCR-DDJCR), esa ley no surtió efectos."
         },
         {
+          "from": "2022-07-04",
+          "norm": "ley-31507",
           "text": [
             "5. A solicitar sin expresión de causa la información que requiera y a recibirla de cualquier entidad pública, en el plazo legal, con el costo que suponga el pedido. Se exceptúan las informaciones que afectan la intimidad personal y las que expresamente se excluyan por ley o por razones de seguridad nacional.",
             "Toda persona tiene derecho al secreto bancario y la reserva tributaria. Su levantamiento puede efectuarse a pedido:",
@@ -128,10 +131,12 @@
             "5. Del Superintendente de Banca, Seguros y Administradoras Privadas de Fondos de Pensiones para los fines específicos de la inteligencia financiera.",
             "El levantamiento de estos derechos fundamentales se efectúa de acuerdo a ley, que incluye decisión motivada y bajo responsabilidad de su titular."
           ],
-          "from": "2022-07-04",
-          "norm": "ley-31507"
+          "note": "El Contralor General y el Superintendente de Banca y Seguros también pueden pedir el levantamiento del secreto bancario y la reserva tributaria."
         },
         {
+          "from": "2026-07-27",
+          "norm": "ley-31988",
+          "approx": true,
           "text": [
             "5. A solicitar sin expresión de causa la información que requiera y a recibirla de cualquier entidad pública, en el plazo legal, con el costo que suponga el pedido. Se exceptúan las informaciones que afectan la intimidad personal y las que expresamente se excluyan por ley o por razones de seguridad nacional.",
             "Toda persona tiene derecho al secreto bancario y la reserva tributaria. Su levantamiento puede efectuarse a pedido:",
@@ -142,10 +147,7 @@
             "5. Del Superintendente de Banca, Seguros y Administradoras Privadas de Fondos de Pensiones para los fines específicos de la inteligencia financiera.",
             "El levantamiento de estos derechos fundamentales se efectúa de acuerdo a ley, que incluye decisión motivada y bajo responsabilidad de su titular."
           ],
-          "from": "2026-07-27",
-          "norm": "ley-31988",
-          "approx": true,
-          "note": "Numeral 3 modificado. La reforma entró en vigor a partir de las elecciones generales de 2026 (instalación del Congreso bicameral, julio de 2026)."
+          "note": "Cambia el numeral 3: la comisión investigadora pasa a ser de la Cámara de Diputados. La reforma entró en vigor a partir de las elecciones generales de 2026; la fecha exacta está por confirmar."
         }
       ]
     },
@@ -154,11 +156,368 @@
       "label": "Inciso 6",
       "versions": [
         {
+          "from": "1993-12-31",
+          "norm": "original",
           "text": [
             "6. A que los servicios informáticos, computarizados o no, públicos o privados, no suministren informaciones que afecten la intimidad personal y familiar."
-          ],
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
           "from": "1993-12-31",
-          "norm": "original"
+          "norm": "original",
+          "text": [
+            "7. Al honor y a la buena reputación, a la intimidad personal y familiar así como a la voz y a la imagen propias.",
+            "Toda persona afectada por afirmaciones inexactas o agraviada en cualquier medio de comunicación social tiene derecho a que éste se rectifique en forma gratuita, inmediata y proporcional, sin perjuicio de las responsabilidades de ley."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-8",
+      "label": "Inciso 8",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "8. A la libertad de creación intelectual, artística, técnica y científica, así como a la propiedad sobre dichas creaciones y a su producto. El Estado propicia el acceso a la cultura y fomenta su desarrollo y difusión."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-9",
+      "label": "Inciso 9",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "9. A la inviolabilidad del domicilio. Nadie puede ingresar en él ni efectuar investigaciones o registros sin autorización de la persona que lo habita o sin mandato judicial, salvo flagrante delito o muy grave peligro de su perpetración. Las excepciones por motivos de sanidad o de grave riesgo son reguladas por la ley."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-10",
+      "label": "Inciso 10",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "10. Al secreto y a la inviolabilidad de sus comunicaciones y documentos privados.",
+            "Las comunicaciones, telecomunicaciones o sus instrumentos sólo pueden ser abiertos, incautados, interceptados o intervenidos por mandamiento motivado del juez, con las garantías previstas en la ley. Se guarda secreto de los asuntos ajenos al hecho que motiva su examen.",
+            "Los documentos privados obtenidos con violación de este precepto no tienen efecto legal.",
+            "Los libros, comprobantes y documentos contables y administrativos están sujetos a inspección o fiscalización de la autoridad competente, de conformidad con la ley. Las acciones que al respecto se tomen no pueden incluir su sustracción o incautación, salvo por orden judicial."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-11",
+      "label": "Inciso 11",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "11. A elegir su lugar de residencia, a transitar por el territorio nacional y a salir de él y entrar en él, salvo limitaciones por razones de sanidad o por mandato judicial o por aplicación de la ley de extranjería."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-12",
+      "label": "Inciso 12",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "12. A reunirse pacíficamente sin armas. Las reuniones en locales privados o abiertos al público no requieren aviso previo. Las que se convocan en plazas y vías públicas exigen anuncio anticipado a la autoridad, la que puede prohibirlas solamente por motivos probados de seguridad o de sanidad públicas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-13",
+      "label": "Inciso 13",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "13. A asociarse y a constituir fundaciones y diversas formas de organización jurídica sin fines de lucro, sin autorización previa y con arreglo a ley. No pueden ser disueltas por resolución administrativa."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-14",
+      "label": "Inciso 14",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "14. A contratar con fines lícitos, siempre que no se contravengan leyes de orden público."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-15",
+      "label": "Inciso 15",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "15. A trabajar libremente, con sujeción a ley."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-16",
+      "label": "Inciso 16",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "16. A la propiedad y a la herencia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-17",
+      "label": "Inciso 17",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "17. A participar, en forma individual o asociada, en la vida política, económica, social y cultural de la Nación. Los ciudadanos tienen, conforme a ley, los derechos de elección, de remoción o revocación de autoridades, de iniciativa legislativa y de referéndum."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-18",
+      "label": "Inciso 18",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "18. A mantener reserva sobre sus convicciones políticas, filosóficas, religiosas o de cualquiera otra índole, así como a guardar el secreto profesional."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-19",
+      "label": "Inciso 19",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "19. A su identidad étnica y cultural. El Estado reconoce y protege la pluralidad étnica y cultural de la Nación.",
+            "Todo peruano tiene derecho a usar su propio idioma ante cualquier autoridad mediante un intérprete. Los extranjeros tienen este mismo derecho cuando son citados por cualquier autoridad."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-20",
+      "label": "Inciso 20",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "20. A formular peticiones, individual o colectivamente, por escrito ante la autoridad competente, la que está obligada a dar al interesado una respuesta también por escrito dentro del plazo legal, bajo responsabilidad.",
+            "Los miembros de las Fuerzas Armadas y de la Policía Nacional sólo pueden ejercer individualmente el derecho de petición."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-21",
+      "label": "Inciso 21",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "21. A su nacionalidad. Nadie puede ser despojado de ella. Tampoco puede ser privado del derecho de obtener o de renovar su pasaporte dentro o fuera del territorio de la República."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-22",
+      "label": "Inciso 22",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "22. A la paz, a la tranquilidad, al disfrute del tiempo libre y al descanso, así como a gozar de un ambiente equilibrado y adecuado al desarrollo de su vida."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-23",
+      "label": "Inciso 23",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "23. A la legítima defensa."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-24",
+      "label": "Inciso 24",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "24. A la libertad y a la seguridad personales. En consecuencia:"
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "art-2-inc-24-a",
+          "label": "Literal a",
+          "versions": [
+            {
+              "from": "1993-12-31",
+              "norm": "original",
+              "text": [
+                "a. Nadie está obligado a hacer lo que la ley no manda, ni impedido de hacer lo que ella no prohíbe."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "art-2-inc-24-b",
+          "label": "Literal b",
+          "versions": [
+            {
+              "from": "1993-12-31",
+              "norm": "original",
+              "text": [
+                "b. No se permite forma alguna de restricción de la libertad personal, salvo en los casos previstos por la ley. Están prohibidas la esclavitud, la servidumbre y la trata de seres humanos en cualquiera de sus formas."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "art-2-inc-24-c",
+          "label": "Literal c",
+          "versions": [
+            {
+              "from": "1993-12-31",
+              "norm": "original",
+              "text": [
+                "c. No hay prisión por deudas. Este principio no limita el mandato judicial por incumplimiento de deberes alimentarios."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "art-2-inc-24-d",
+          "label": "Literal d",
+          "versions": [
+            {
+              "from": "1993-12-31",
+              "norm": "original",
+              "text": [
+                "d. Nadie será procesado ni condenado por acto u omisión que al tiempo de cometerse no esté previamente calificado en la ley, de manera expresa e inequívoca, como infracción punible; ni sancionado con pena no prevista en la ley."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "art-2-inc-24-e",
+          "label": "Literal e",
+          "versions": [
+            {
+              "from": "1993-12-31",
+              "norm": "original",
+              "text": [
+                "e. Toda persona es considerada inocente mientras no se haya declarado judicialmente su responsabilidad."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "art-2-inc-24-f",
+          "label": "Literal f",
+          "versions": [
+            {
+              "from": "1993-12-31",
+              "norm": "original",
+              "text": [
+                "f. Nadie puede ser detenido sino por mandamiento escrito y motivado del juez o por las autoridades policiales en caso de flagrante delito.",
+                "El detenido debe ser puesto a disposición del juzgado correspondiente, dentro de las veinticuatro horas o en el término de la distancia.",
+                "Estos plazos no se aplican a los casos de terrorismo, espionaje y tráfico ilícito de drogas. En tales casos, las autoridades policiales pueden efectuar la detención preventiva de los presuntos implicados por un término no mayor de quince días naturales. Deben dar cuenta al Ministerio Público y al juez, quien puede asumir jurisdicción antes de vencido dicho término."
+              ]
+            },
+            {
+              "from": "2017-05-10",
+              "norm": "ley-30558",
+              "text": [
+                "f. Nadie puede ser detenido sino por mandamiento escrito y motivado del juez o por las autoridades policiales en caso de flagrante delito. La detención no durará más del tiempo estrictamente necesario para la realización de las investigaciones y, en todo caso, el detenido debe ser puesto a disposición del juzgado correspondiente, dentro del plazo máximo de cuarenta y ocho horas o en el término de la distancia.",
+                "Estos plazos no se aplican a los casos de terrorismo, espionaje, tráfico ilícito de drogas y a los delitos cometidos por organizaciones criminales. En tales casos, las autoridades policiales pueden efectuar la detención preventiva de los presuntos implicados por un término no mayor de quince días naturales. Deben dar cuenta al Ministerio Público y al juez, quien puede asumir jurisdicción antes de vencido dicho término."
+              ],
+              "note": "El plazo para poner al detenido ante el juez pasa de veinticuatro a cuarenta y ocho horas, y la excepción se extiende a las organizaciones criminales."
+            }
+          ]
+        },
+        {
+          "id": "art-2-inc-24-g",
+          "label": "Literal g",
+          "versions": [
+            {
+              "from": "1993-12-31",
+              "norm": "original",
+              "text": [
+                "g. Nadie puede ser incomunicado sino en caso indispensable para el esclarecimiento de un delito, y en la forma y por el tiempo previstos por la ley. La autoridad está obligada bajo responsabilidad a señalar, sin dilación y por escrito, el lugar donde se halla la persona detenida."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "art-2-inc-24-h",
+          "label": "Literal h",
+          "versions": [
+            {
+              "from": "1993-12-31",
+              "norm": "original",
+              "text": [
+                "h. Nadie debe ser víctima de violencia moral, psíquica o física, ni sometido a tortura o a tratos inhumanos o humillantes. Cualquiera puede pedir de inmediato el examen médico de la persona agraviada o de aquélla imposibilitada de recurrir por sí misma a la autoridad. Carecen de valor las declaraciones obtenidas por la violencia. Quien la emplea incurre en responsabilidad."
+              ]
+            }
+          ]
         }
       ]
     }
