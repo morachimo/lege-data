@@ -1,0 +1,27 @@
+{
+  "id": "art-52",
+  "label": "Artículo 52",
+  "heading": {
+    "text": "Quiénes son peruanos",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1993-12-31",
+      "norm": "original",
+      "text": [
+        "Son peruanos por nacimiento los nacidos en el territorio de la República. También lo son los nacidos en el exterior de padre o madre peruanos, inscritos en el registro correspondiente durante su minoría de edad.",
+        "Son asimismo peruanos los que adquieren la nacionalidad por naturalización o por opción, siempre que tengan residencia en el Perú."
+      ]
+    },
+    {
+      "from": "2018-03-15",
+      "norm": "ley-30738",
+      "text": [
+        "Son peruanos por nacimiento los nacidos en el territorio de la República. También lo son los nacidos en el exterior de padre o madre peruanos, inscritos en el registro correspondiente, conforme a ley.",
+        "Son asimismo peruanos los que adquieren la nacionalidad por naturalización o por opción, siempre que tengan residencia en el Perú."
+      ],
+      "note": "Los hijos de peruanos nacidos en el exterior ya no tienen que inscribirse antes de cumplir la mayoría de edad."
+    }
+  ]
+}

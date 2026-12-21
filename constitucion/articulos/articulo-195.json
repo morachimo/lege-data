@@ -1,0 +1,161 @@
+{
+  "id": "art-195",
+  "label": "Artículo 195",
+  "heading": {
+    "text": "Policía Nacional y seguridad ciudadana",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1993-12-31",
+      "norm": "original",
+      "text": [
+        "La ley regula la cooperación de la Policía Nacional con las municipalidades en materia de seguridad ciudadana."
+      ],
+      "note": "Texto original de 1993, vigente hasta 2002. El SPIJ solo muestra el capítulo reemplazado, así que está tomado de otras ediciones; falta cotejarlo con El Peruano."
+    },
+    {
+      "from": "2002-03-08",
+      "norm": "ley-27680",
+      "text": [
+        "Los gobiernos locales promueven el desarrollo y la economía local, y la prestación de los servicios públicos de su responsabilidad, en armonía con las políticas y planes nacionales y regionales de desarrollo.",
+        "Son competentes para:"
+      ],
+      "status": "replaced",
+      "note": "La Ley 27680 reemplazó en 2002 todo el capítulo sobre descentralización. La cooperación de la Policía Nacional pasó al artículo 197.",
+      "heading": "Competencias de las municipalidades"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-195-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2002-03-08",
+          "norm": "ley-27680",
+          "text": [
+            "1. Aprobar su organización interna y su presupuesto."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-195-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2002-03-08",
+          "norm": "ley-27680",
+          "text": [
+            "2. Aprobar el plan de desarrollo local concertado con la sociedad civil."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-195-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2002-03-08",
+          "norm": "ley-27680",
+          "text": [
+            "3. Administrar sus bienes y rentas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-195-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2002-03-08",
+          "norm": "ley-27680",
+          "text": [
+            "4. Crear, modificar y suprimir contribuciones, tasas, arbitrios, licencias y derechos municipales, conforme a ley."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-195-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2002-03-08",
+          "norm": "ley-27680",
+          "text": [
+            "5. Organizar, reglamentar y administrar los servicios públicos locales de su responsabilidad."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-195-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "2002-03-08",
+          "norm": "ley-27680",
+          "text": [
+            "6. Planificar el desarrollo urbano y rural de sus circunscripciones, incluyendo la zonificación, urbanismo y el acondicionamiento territorial."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-195-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "2002-03-08",
+          "norm": "ley-27680",
+          "text": [
+            "7. Fomentar la competitividad, las inversiones y el financiamiento para la ejecución de proyectos y obras de infraestructura local."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-195-inc-8",
+      "label": "Inciso 8",
+      "versions": [
+        {
+          "from": "2002-03-08",
+          "norm": "ley-27680",
+          "text": [
+            "8. Desarrollar y regular actividades y/o servicios en materia de educación, salud, vivienda, saneamiento, medio ambiente, sustentabilidad de los recursos naturales, transporte colectivo, circulación y tránsito, turismo, conservación de monumentos arqueológicos e históricos, cultura, recreación y deporte, conforme a ley."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-195-inc-9",
+      "label": "Inciso 9",
+      "versions": [
+        {
+          "from": "2002-03-08",
+          "norm": "ley-27680",
+          "text": [
+            "9. Presentar iniciativas legislativas en materias y asuntos de su competencia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-195-inc-10",
+      "label": "Inciso 10",
+      "versions": [
+        {
+          "from": "2002-03-08",
+          "norm": "ley-27680",
+          "text": [
+            "10. Ejercer las demás atribuciones inherentes a su función, conforme a ley."
+          ]
+        }
+      ]
+    }
+  ]
+}

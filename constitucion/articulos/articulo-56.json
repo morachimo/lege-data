@@ -1,0 +1,102 @@
+{
+  "id": "art-56",
+  "label": "Artículo 56",
+  "heading": {
+    "text": "Tratados que necesitan aprobación del Congreso",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1993-12-31",
+      "norm": "original",
+      "text": [
+        "Los tratados deben ser aprobados por el Congreso antes de su ratificación por el Presidente de la República, siempre que versen sobre las siguientes materias:"
+      ]
+    },
+    {
+      "from": "2026-07-27",
+      "norm": "ley-31988",
+      "text": [
+        "Los tratados deben ser aprobados por el Senado, con el voto de la mitad más uno del número legal de sus miembros, antes de su ratificación por el presidente de la República, siempre que versen sobre las siguientes materias:"
+      ],
+      "approx": true,
+      "note": "La aprobación pasa del Congreso al Senado, con el voto de la mitad más uno del número legal de senadores. La reforma entró en vigor a partir de las elecciones generales de 2026; la fecha exacta está por confirmar.",
+      "heading": "Tratados que necesitan aprobación del Senado"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-56-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "1. Derechos Humanos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-56-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "2. Soberanía, dominio o integridad del Estado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-56-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "3. Defensa Nacional."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-56-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "4. Obligaciones financieras del Estado."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-56-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1993-12-31",
+        "norm": "original",
+        "text": [
+          "También deben ser aprobados por el Congreso los tratados que crean, modifican o suprimen tributos; los que exigen modificación o derogación de alguna ley y los que requieren medidas legislativas para su ejecución."
+        ]
+      },
+      {
+        "from": "2026-07-27",
+        "norm": "ley-31988",
+        "text": [
+          "También deben ser aprobados con la misma votación, los tratados que crean, modifican o suprimen tributos; los que exigen modificación o derogación de alguna ley y los que requieren medidas legislativas para su ejecución."
+        ],
+        "approx": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "art-132",
+  "label": "Artículo 132",
+  "heading": {
+    "text": "Censura y rechazo de la confianza",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1993-12-31",
+      "norm": "original",
+      "text": [
+        "El Congreso hace efectiva la responsabilidad política del Consejo de Ministros, o de los ministros por separado, mediante el voto de censura o el rechazo de la cuestión de confianza. Esta última sólo se plantea por iniciativa ministerial.",
+        "Toda moción de censura contra el Consejo de Ministros, o contra cualquiera de los ministros, debe ser presentada por no menos del veinticinco por ciento del número legal de congresistas. Se debate y vota entre el cuarto y el décimo día natural después de su presentación. Su aprobación requiere del voto de más de la mitad del número legal de miembros del Congreso.",
+        "El Consejo de Ministros, o el ministro censurado, debe renunciar.",
+        "El Presidente de la República acepta la dimisión dentro de las setenta y dos horas siguientes.",
+        "La desaprobación de una iniciativa ministerial no obliga al ministro a dimitir, salvo que haya hecho cuestión de confianza de la aprobación."
+      ]
+    },
+    {
+      "from": "2026-07-27",
+      "norm": "ley-31988",
+      "text": [
+        "La Cámara de Diputados hace efectiva la responsabilidad política del Consejo de Ministros, o de los ministros por separado, mediante el voto de censura o el rechazo de la cuestión de confianza. Esta última sólo se plantea por iniciativa ministerial.",
+        "Toda moción de censura contra el Consejo de Ministros, o contra cualquiera de los ministros, debe ser presentada por no menos del veinticinco por ciento del número legal de miembros de la Cámara de Diputados. Se debate y vota entre el cuarto y décimo día natural después de su presentación. Su aprobación requiere del voto de más de la mitad del número legal de sus miembros.",
+        "El Consejo de Ministros, o el ministro censurado, debe renunciar.",
+        "El Presidente de la República acepta la dimisión dentro de las setenta y dos horas siguientes.",
+        "La desaprobación de una iniciativa ministerial no obliga al ministro a dimitir, salvo que haya hecho cuestión de confianza de la aprobación."
+      ],
+      "approx": true,
+      "note": "La censura y la confianza se deciden en la Cámara de Diputados. La reforma entró en vigor a partir de las elecciones generales de 2026; la fecha exacta está por confirmar."
+    }
+  ],
+  "notes": [
+    {
+      "kind": "interpretacion-autentica",
+      "norm": "ley-31355",
+      "text": "La cuestión de confianza solo puede tratar de asuntos propios del Poder Ejecutivo y ligados directamente a su política general de gobierno. No puede tratar de reformas constitucionales ni de competencias exclusivas del Congreso o de otros organismos autónomos. Solo el Congreso puede interpretar el sentido de su propia votación."
+    }
+  ]
+}

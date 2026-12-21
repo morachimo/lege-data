@@ -1,0 +1,26 @@
+{
+  "id": "art-11",
+  "label": "Artículo 11",
+  "heading": {
+    "text": "Libre acceso a la salud y a las pensiones",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1993-12-31",
+      "norm": "original",
+      "text": [
+        "El Estado garantiza el libre acceso a prestaciones de salud y a pensiones, a través de entidades públicas, privadas o mixtas. Supervisa asimismo su eficaz funcionamiento."
+      ]
+    },
+    {
+      "from": "2004-11-18",
+      "norm": "ley-28389",
+      "text": [
+        "El Estado garantiza el libre acceso a prestaciones de salud y a pensiones, a través de entidades públicas, privadas o mixtas. Supervisa asimismo su eficaz funcionamiento.",
+        "La ley establece la entidad del Gobierno Nacional que administra los regímenes de pensiones a cargo del Estado."
+      ],
+      "note": "Añade que una entidad del Gobierno Nacional, fijada por ley, administra los regímenes de pensiones del Estado."
+    }
+  ]
+}

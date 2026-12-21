@@ -26,10 +26,12 @@ for (const work of ['constitucion']) {
     if (!isDate(n.published)) fail(w, `published "${n.published}" no es una fecha AAAA-MM-DD`);
   }
 
-  const listed = [];
+  const listed = [], listedDisp = [];
   const walk = (nodes, w) => (nodes || []).forEach(n => {
-    if (!['titulo', 'capitulo'].includes(n.kind)) fail(w, `${n.id}: kind "${n.kind}" no es válido`);
-    if (!n.id || !n.label || !n.heading) fail(w, `${n.id || '?'}: faltan id, label o heading`);
+    if (!['titulo', 'capitulo', 'disposiciones'].includes(n.kind)) fail(w, `${n.id}: kind "${n.kind}" no es válido`);
+    if (!n.id || (n.kind !== 'disposiciones' && (!n.label || !n.heading))) fail(w, `${n.id || '?'}: faltan id, label o heading`);
+    only(n, ['id', 'kind', 'label', 'heading', 'note', 'articles', 'disposiciones', 'children'], `${w} ${n.id}`);
+    (n.disposiciones || []).forEach(d => listedDisp.push(d));
     (n.articles || []).forEach(a => listed.push(String(a)));
     walk(n.children, w);
   });
@@ -62,17 +64,9 @@ for (const work of ['constitucion']) {
     checkParts(p.parts, p.id, w);
   });
 
-  const files = readdirSync(join(dir, 'articulos')).filter(f => f.endsWith('.json'));
-  const found = [];
-  for (const f of files) {
-    const w = `${work}/articulos/${f}`;
-    const a = load(join(dir, 'articulos', f));
-    if (!a) continue;
-    const num = f.replace(/^articulo-|\.json$/g, '');
-    found.push(num);
+  // lo que comparten los artículos y las disposiciones
+  const checkProvision = (a, w) => {
     only(a, ['id', 'label', 'heading', 'versions', 'parts', 'closing', 'notes'], w);
-    if (a.id !== `art-${num}`) fail(w, `el id debería ser "art-${num}"`);
-    if (a.label !== `Artículo ${num.toUpperCase()}`) fail(w, `el label debería ser "Artículo ${num.toUpperCase()}"`);
     if (a.heading) {
       only(a.heading, ['text', 'official', 'note', 'checked'], `${w} heading`);
       if (!a.heading.text || typeof a.heading.official !== 'boolean') fail(w, 'heading necesita text y official');
@@ -92,11 +86,37 @@ for (const work of ['constitucion']) {
       if (n.norm && !modif[n.norm]) fail(w, `nota ${i + 1}: la norma "${n.norm}" no está en modificatorias.json`);
       if (!n.text) fail(w, `nota ${i + 1}: falta text`);
     });
+  };
+
+  const files = readdirSync(join(dir, 'articulos')).filter(f => f.endsWith('.json'));
+  const found = [];
+  for (const f of files) {
+    const w = `${work}/articulos/${f}`;
+    const a = load(join(dir, 'articulos', f));
+    if (!a) continue;
+    const num = f.replace(/^articulo-|\.json$/g, '');
+    found.push(num);
+    checkProvision(a, w);
+    if (a.id !== `art-${num}`) fail(w, `el id debería ser "art-${num}"`);
+    if (a.label !== `Artículo ${num.toUpperCase()}`) fail(w, `el label debería ser "Artículo ${num.toUpperCase()}"`);
     if (!listed.includes(num)) fail(w, 'no está listado en ningún capítulo de norma.json');
   }
   listed.filter(n => !found.includes(n)).forEach(n => fail(`${work}/norma.json`, `lista el artículo ${n}, pero falta articulos/articulo-${n}.json`));
   if (listed.length !== new Set(listed).size) fail(`${work}/norma.json`, 'hay artículos repetidos');
-  console.log(`${work}: ${found.length} artículos, ${Object.keys(modif).length} entradas en modificatorias.json`);
+  const foundDisp = [], dispDir = join(dir, 'disposiciones');
+  for (const f of existsSync(dispDir) ? readdirSync(dispDir).filter(f => f.endsWith('.json')) : []) {
+    const w = `${work}/disposiciones/${f}`, name = f.replace(/\.json$/, '');
+    const a = load(join(dispDir, f));
+    if (!a) continue;
+    foundDisp.push(name);
+    checkProvision(a, w);
+    if (a.id !== name) fail(w, `el id debería ser "${name}"`);
+    if (!a.label) fail(w, 'falta label');
+    if (!listedDisp.includes(name)) fail(w, 'no está listada en norma.json');
+  }
+  listedDisp.filter(n => !foundDisp.includes(n)).forEach(n => fail(`${work}/norma.json`, `lista ${n}, pero falta disposiciones/${n}.json`));
+  if (listedDisp.length !== new Set(listedDisp).size) fail(`${work}/norma.json`, 'hay disposiciones repetidas');
+  console.log(`${work}: ${found.length} artículos, ${foundDisp.length} disposiciones y otros textos, ${Object.keys(modif).length} entradas en modificatorias.json`);
 }
 
 if (errors.length) { console.error(errors.map(e => '✗ ' + e).join('\n')); process.exit(1); }

@@ -1,0 +1,28 @@
+{
+  "id": "art-136",
+  "label": "Artículo 136",
+  "heading": {
+    "text": "Si no se convoca a elecciones, vuelve el Congreso disuelto",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1993-12-31",
+      "norm": "original",
+      "text": [
+        "Si las elecciones no se efectúan dentro del plazo señalado, el Congreso disuelto se reúne de pleno derecho, recobra sus facultades, y destituye al Consejo de Ministros. Ninguno de los miembros de éste puede ser nombrado nuevamente ministro durante el resto del período presidencial.",
+        "El Congreso extraordinariamente así elegido sustituye al anterior, incluida la Comisión Permanente, y completa el período constitucional del Congreso disuelto."
+      ]
+    },
+    {
+      "from": "2026-07-27",
+      "norm": "ley-31988",
+      "text": [
+        "Si las elecciones no se efectúan dentro del plazo señalado, la Cámara de Diputados disuelta se reúne de pleno derecho, recobra sus facultades, y destituye al Consejo de Ministros. Ninguno de los miembros de éste puede ser nombrado nuevamente ministro durante el resto del período presidencial."
+      ],
+      "approx": true,
+      "note": "El párrafo sobre el nuevo Congreso que completa el período pasa, adaptado, al artículo 134. La reforma entró en vigor a partir de las elecciones generales de 2026; la fecha exacta está por confirmar.",
+      "heading": "Si no hay elecciones, vuelve la Cámara disuelta"
+    }
+  ]
+}

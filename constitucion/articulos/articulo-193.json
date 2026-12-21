@@ -1,0 +1,190 @@
+{
+  "id": "art-193",
+  "label": "Artículo 193",
+  "heading": {
+    "text": "Bienes y rentas de las municipalidades",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1993-12-31",
+      "norm": "original",
+      "text": [
+        "Son bienes y rentas de las municipalidades:"
+      ],
+      "note": "Texto original de 1993, vigente hasta 2002. El SPIJ solo muestra el capítulo reemplazado, así que está tomado de otras ediciones; falta cotejarlo con El Peruano."
+    },
+    {
+      "from": "2002-03-08",
+      "norm": "ley-27680",
+      "text": [
+        "Son bienes y rentas de los gobiernos regionales:"
+      ],
+      "status": "replaced",
+      "note": "La Ley 27680 reemplazó en 2002 todo el capítulo sobre descentralización. Los bienes y rentas de las municipalidades, que estaban en este artículo, pasaron al artículo 196.",
+      "heading": "Bienes y rentas de los gobiernos regionales"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-193-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "1. Los bienes e ingresos propios."
+          ]
+        },
+        {
+          "from": "2002-03-08",
+          "norm": "ley-27680",
+          "text": [
+            "1. Los bienes muebles e inmuebles de su propiedad."
+          ],
+          "status": "replaced"
+        }
+      ]
+    },
+    {
+      "id": "art-193-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "2. Los impuestos creados por ley a su favor."
+          ]
+        },
+        {
+          "from": "2002-03-08",
+          "norm": "ley-27680",
+          "text": [
+            "2. Las transferencias específicas que les asigne la Ley Anual de Presupuesto."
+          ],
+          "status": "replaced"
+        }
+      ]
+    },
+    {
+      "id": "art-193-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "3. Las contribuciones, tasas, arbitrios, licencias y derechos de su competencia, creados por su Concejo."
+          ]
+        },
+        {
+          "from": "2002-03-08",
+          "norm": "ley-27680",
+          "text": [
+            "3. Los tributos creados por ley a su favor."
+          ],
+          "status": "replaced"
+        }
+      ]
+    },
+    {
+      "id": "art-193-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "4. Los recursos asignados del Fondo de Compensación Municipal que se crea por ley según los tributos municipales."
+          ]
+        },
+        {
+          "from": "2002-03-08",
+          "norm": "ley-27680",
+          "text": [
+            "4. Los derechos económicos que generen por las privatizaciones, concesiones y servicios que otorguen, conforme a ley."
+          ],
+          "status": "replaced"
+        }
+      ]
+    },
+    {
+      "id": "art-193-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "5. Las transferencias presupuestales del Gobierno Central."
+          ]
+        },
+        {
+          "from": "2002-03-08",
+          "norm": "ley-27680",
+          "text": [
+            "5. Los recursos asignados del Fondo de Compensación Regional, que tiene carácter redistributivo, conforme a ley."
+          ],
+          "status": "replaced"
+        }
+      ]
+    },
+    {
+      "id": "art-193-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "6. Los recursos que les correspondan por concepto de canon."
+          ]
+        },
+        {
+          "from": "2002-03-08",
+          "norm": "ley-27680",
+          "text": [
+            "6. Los recursos asignados por concepto de canon."
+          ],
+          "status": "replaced"
+        }
+      ]
+    },
+    {
+      "id": "art-193-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "7. Los demás recursos que determine la ley."
+          ]
+        },
+        {
+          "from": "2002-03-08",
+          "norm": "ley-27680",
+          "text": [
+            "7. Los recursos provenientes de sus operaciones financieras, incluyendo aquellas que realicen con el aval del Estado, conforme a ley."
+          ],
+          "status": "replaced"
+        }
+      ]
+    },
+    {
+      "id": "art-193-inc-8",
+      "label": "Inciso 8",
+      "versions": [
+        {
+          "from": "2002-03-08",
+          "norm": "ley-27680",
+          "text": [
+            "8. Los demás que determine la ley."
+          ]
+        }
+      ]
+    }
+  ]
+}

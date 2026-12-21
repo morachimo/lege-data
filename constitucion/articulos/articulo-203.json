@@ -1,0 +1,200 @@
+{
+  "id": "art-203",
+  "label": "Artículo 203",
+  "heading": {
+    "text": "Quiénes pueden demandar la inconstitucionalidad de una ley",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1993-12-31",
+      "norm": "original",
+      "text": [
+        "Están facultados para interponer acción de inconstitucionalidad:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-203-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "1. El Presidente de la República;"
+          ]
+        },
+        {
+          "from": "2017-08-21",
+          "norm": "ley-30651",
+          "text": [
+            "1. El Presidente de la República."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-203-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "2. El Fiscal de la Nación;"
+          ]
+        },
+        {
+          "from": "2017-08-21",
+          "norm": "ley-30651",
+          "text": [
+            "2. El Fiscal de la Nación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-203-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "3. El Defensor del Pueblo;"
+          ]
+        },
+        {
+          "from": "2017-08-21",
+          "norm": "ley-30651",
+          "text": [
+            "3. El Presidente del Poder Judicial, con acuerdo de la Sala Plena de la Corte Suprema de Justicia."
+          ],
+          "status": "replaced",
+          "note": "Añade al Presidente del Poder Judicial. La Ley 30651 renumeró los incisos: el antiguo inciso 3 pasó a ser el inciso 4."
+        }
+      ]
+    },
+    {
+      "id": "art-203-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "4. El veinticinco por ciento del número legal de congresistas;"
+          ]
+        },
+        {
+          "from": "2017-08-21",
+          "norm": "ley-30651",
+          "text": [
+            "4. El Defensor del Pueblo."
+          ],
+          "status": "replaced",
+          "note": "La Ley 30651 renumeró los incisos: el antiguo inciso 3 pasó a ser el inciso 4."
+        }
+      ]
+    },
+    {
+      "id": "art-203-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "5. Cinco mil ciudadanos con firmas comprobadas por el Jurado Nacional de Elecciones. Si la norma es una ordenanza municipal, está facultado para impugnarla el uno por ciento de los ciudadanos del respectivo ámbito territorial, siempre que este porcentaje no exceda del número de firmas anteriormente señalado;"
+          ]
+        },
+        {
+          "from": "2017-08-21",
+          "norm": "ley-30651",
+          "text": [
+            "5. El veinticinco por ciento del número legal de congresistas."
+          ],
+          "status": "replaced",
+          "note": "La Ley 30651 renumeró los incisos: el antiguo inciso 4 pasó a ser el inciso 5."
+        },
+        {
+          "from": "2026-07-27",
+          "norm": "ley-31988",
+          "text": [
+            "5. El veinticinco por ciento del número legal de miembros de la Cámara de Diputados o del Senado."
+          ],
+          "approx": true,
+          "note": "El porcentaje se cuenta en la Cámara de Diputados o en el Senado. La reforma entró en vigor a partir de las elecciones generales de 2026; la fecha exacta está por confirmar."
+        }
+      ]
+    },
+    {
+      "id": "art-203-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "6. Los presidentes de Región con acuerdo del Consejo de Coordinación Regional, o los alcaldes provinciales con acuerdo de su Concejo, en materias de su competencia."
+          ]
+        },
+        {
+          "from": "2015-03-11",
+          "norm": "ley-30305",
+          "text": [
+            "6. Los Gobernadores Regionales con acuerdo del Consejo Regional, o los alcaldes provinciales con acuerdo de su Concejo, en materias de su competencia."
+          ],
+          "note": "Los presidentes de región pasan a llamarse gobernadores regionales, y actúan con acuerdo del Consejo Regional."
+        },
+        {
+          "from": "2017-08-21",
+          "norm": "ley-30651",
+          "text": [
+            "6. Cinco mil ciudadanos con firmas comprobadas por el Jurado Nacional de Elecciones. Si la norma es una ordenanza municipal, está facultado para impugnarla el uno por ciento de los ciudadanos del respectivo ámbito territorial, siempre que este porcentaje no exceda del número de firmas anteriormente señalado."
+          ],
+          "status": "replaced",
+          "note": "La Ley 30651 renumeró los incisos: el antiguo inciso 5 pasó a ser el inciso 6."
+        }
+      ]
+    },
+    {
+      "id": "art-203-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "7. Los colegios profesionales, en materias de su especialidad."
+          ]
+        },
+        {
+          "from": "2017-08-21",
+          "norm": "ley-30651",
+          "text": [
+            "7. Los Gobernadores Regionales con acuerdo del Consejo Regional, o los alcaldes provinciales con acuerdo de su Concejo, en materias de su competencia."
+          ],
+          "status": "replaced",
+          "note": "La Ley 30651 renumeró los incisos: el antiguo inciso 6 pasó a ser el inciso 7."
+        }
+      ]
+    },
+    {
+      "id": "art-203-inc-8",
+      "label": "Inciso 8",
+      "versions": [
+        {
+          "from": "2017-08-21",
+          "norm": "ley-30651",
+          "text": [
+            "8. Los colegios profesionales, en materias de su especialidad."
+          ],
+          "note": "La Ley 30651 renumeró los incisos: el antiguo inciso 7 pasó a ser el inciso 8."
+        }
+      ]
+    }
+  ]
+}

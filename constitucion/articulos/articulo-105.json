@@ -1,0 +1,31 @@
+{
+  "id": "art-105",
+  "label": "Artículo 105",
+  "heading": {
+    "text": "Dictamen previo y proyectos urgentes",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1993-12-31",
+      "norm": "original",
+      "text": [
+        "Ningún proyecto de ley puede sancionarse sin haber sido previamente aprobado por la respectiva Comisión dictaminadora, salvo excepción señalada en el Reglamento del Congreso. Tienen preferencia del Congreso los proyectos enviados por el Poder Ejecutivo con carácter de urgencia."
+      ]
+    },
+    {
+      "from": "2026-07-27",
+      "norm": "ley-31988",
+      "text": [
+        "Ningún proyecto de ley puede sancionarse sin haber sido previamente aprobado por las respectivas comisiones dictaminadoras, salvo excepción señalada en los reglamentos. Toda ley debe ser votada en su respectiva cámara. Tienen preferencia los proyectos enviados por el Poder Ejecutivo con carácter de urgencia.",
+        "Aprobada la propuesta de ley por la Cámara de Diputados, su presidente da cuenta en el plazo establecido en su reglamento, al presidente del Senado, el cual lo somete a revisión. Rechazado el proyecto de ley por la Cámara de Diputados, este se archiva.",
+        "Dentro del plazo establecido en su reglamento, el Senado aprueba o modifica la propuesta legislativa remitida por la Cámara de Diputados y remite la autógrafa de ley al presidente de la República para su promulgación.",
+        "Vencido el plazo para su revisión en el Senado, el presidente del Congreso remite al presidente de la República, la autógrafa de ley aprobada por la Cámara de Diputados.",
+        "Rechazada la propuesta por el Senado, esta se archiva."
+      ],
+      "approx": true,
+      "note": "Los proyectos se votan primero en la Cámara de Diputados y después los revisa el Senado. La reforma entró en vigor a partir de las elecciones generales de 2026; la fecha exacta está por confirmar.",
+      "heading": "Camino de un proyecto de ley en las dos cámaras"
+    }
+  ]
+}

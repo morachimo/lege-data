@@ -1,0 +1,32 @@
+{
+  "id": "art-198",
+  "label": "Artículo 198",
+  "heading": {
+    "text": "Autoridades de las regiones",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1993-12-31",
+      "norm": "original",
+      "text": [
+        "La estructura organizada de las Regiones y sus funciones específicas se establecen por ley orgánica.",
+        "Son las máximas autoridades de la Región el Presidente y el Consejo de Coordinación Regional.",
+        "El Presidente de la Región es elegido por sufragio directo por un período de cinco años. Puede ser reelegido. Su mandato es revocable, pero irrenunciable. Goza de las prerrogativas que le señala la ley.",
+        "El Consejo de Coordinación Regional está integrado por el número de miembros que señala la ley. Los alcaldes provinciales o sus representantes son, de pleno derecho, miembros de dicho Consejo."
+      ],
+      "note": "Texto original de 1993, vigente hasta 2002. El SPIJ solo muestra el capítulo reemplazado, así que está tomado de otras ediciones; falta cotejarlo con El Peruano."
+    },
+    {
+      "from": "2002-03-08",
+      "norm": "ley-27680",
+      "text": [
+        "La Capital de la República no integra ninguna región. Tiene régimen especial en las leyes de descentralización y en la Ley Orgánica de Municipalidades. La Municipalidad Metropolitana de Lima ejerce sus competencias dentro del ámbito de la provincia de Lima.",
+        "Las municipalidades de frontera tienen, asimismo, régimen especial en la Ley Orgánica de Municipalidades."
+      ],
+      "status": "replaced",
+      "note": "La Ley 27680 reemplazó en 2002 todo el capítulo sobre descentralización. Las autoridades regionales pasaron al artículo 191.",
+      "heading": "Régimen especial de Lima y las municipalidades de frontera"
+    }
+  ]
+}

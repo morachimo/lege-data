@@ -1,0 +1,33 @@
+{
+  "id": "art-133",
+  "label": "Artículo 133",
+  "heading": {
+    "text": "Crisis total del gabinete",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1993-12-31",
+      "norm": "original",
+      "text": [
+        "El Presidente del Consejo de Ministros puede plantear ante el Congreso una cuestión de confianza a nombre del Consejo. Si la confianza le es rehusada, o si es censurado, o si renuncia o es removido por el Presidente de la República, se produce la crisis total del gabinete."
+      ]
+    },
+    {
+      "from": "2026-07-27",
+      "norm": "ley-31988",
+      "text": [
+        "El presidente del Consejo de Ministros puede plantear ante la Cámara de Diputados una cuestión de confianza a nombre del Consejo. Si la confianza le es rehusada, o si es censurado, o si renuncia o es removido por el presidente de la República, se produce la crisis total del gabinete."
+      ],
+      "approx": true,
+      "note": "La cuestión de confianza se plantea ante la Cámara de Diputados. La reforma entró en vigor a partir de las elecciones generales de 2026; la fecha exacta está por confirmar."
+    }
+  ],
+  "notes": [
+    {
+      "kind": "interpretacion-autentica",
+      "norm": "ley-31355",
+      "text": "La cuestión de confianza solo puede tratar de asuntos propios del Poder Ejecutivo y ligados directamente a su política general de gobierno. No puede tratar de reformas constitucionales ni de competencias exclusivas del Congreso o de otros organismos autónomos."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "art-26",
+  "label": "Artículo 26",
+  "heading": {
+    "text": "Principios de la relación laboral",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1993-12-31",
+      "norm": "original",
+      "text": [
+        "En la relación laboral se respetan los siguientes principios:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-26-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "1. Igualdad de oportunidades sin discriminación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-26-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "2. Carácter irrenunciable de los derechos reconocidos por la Constitución y la ley."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-26-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "3. Interpretación favorable al trabajador en caso de duda insalvable sobre el sentido de una norma."
+          ]
+        }
+      ]
+    }
+  ]
+}

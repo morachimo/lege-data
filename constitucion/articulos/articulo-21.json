@@ -1,0 +1,51 @@
+{
+  "id": "art-21",
+  "label": "Artículo 21",
+  "heading": {
+    "text": "Patrimonio cultural de la Nación",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1993-12-31",
+      "norm": "original",
+      "text": [
+        "Los yacimientos y restos arqueológicos, construcciones, monumentos, lugares, documentos bibliográficos y de archivo, objetos artísticos y testimonios de valor histórico, expresamente declarados bienes culturales, y provisionalmente los que se presumen como tales, son patrimonio cultural de la Nación, independientemente de su condición de propiedad privada o pública. Están protegidos por el Estado.",
+        "La ley garantiza la propiedad de dicho patrimonio.",
+        "Fomenta conforme a ley, la participación privada en la conservación, restauración, exhibición y difusión del mismo, así como su restitución al país cuando hubiere sido ilegalmente trasladado fuera del territorio nacional."
+      ]
+    },
+    {
+      "from": "2021-07-24",
+      "norm": "ley-31304",
+      "text": [
+        "Los yacimientos y restos arqueológicos, construcciones monumentos, lugares, documentos bibliográficos y de archivo, objetos artísticos y testimonios de valor histórico, expresamente declarados bienes culturales, y provisionalmente los que se presumen como tales, son patrimonio cultural de la Nación, independientemente de su condición de propiedad privada o pública. Están protegidos por el Estado.",
+        "En el caso de los bienes culturales no descubiertos ubicados en el subsuelo y en zonas subacuáticas del territorio nacional, la propiedad de estos es del Estado, la que es inalienable e imprescriptible.",
+        "Todos los bienes integrantes del patrimonio cultural de la Nación ya sean de carácter público o privado, se encuentran subordinados al interés general. El Estado fomenta conforme a ley, la participación privada en la conservación, restauración, exhibición y difusión del mismo, así como la restitución al país cuando hubiere sido ilegalmente trasladado fuera del territorio nacional."
+      ],
+      "status": "void",
+      "note": "Ley declarada inconstitucional por el Tribunal Constitucional (Exp. 00019-2021-PI/TC y acumulados, publicado el 26 nov. 2021)."
+    },
+    {
+      "from": "2021-11-27",
+      "norm": "tc-00019-2021",
+      "text": [
+        "Los yacimientos y restos arqueológicos, construcciones, monumentos, lugares, documentos bibliográficos y de archivo, objetos artísticos y testimonios de valor histórico, expresamente declarados bienes culturales, y provisionalmente los que se presumen como tales, son patrimonio cultural de la Nación, independientemente de su condición de propiedad privada o pública. Están protegidos por el Estado.",
+        "La ley garantiza la propiedad de dicho patrimonio.",
+        "Fomenta conforme a ley, la participación privada en la conservación, restauración, exhibición y difusión del mismo, así como su restitución al país cuando hubiere sido ilegalmente trasladado fuera del territorio nacional."
+      ],
+      "status": "restored",
+      "note": "Vuelve el texto de 1993."
+    },
+    {
+      "from": "2022-02-13",
+      "norm": "ley-31414",
+      "text": [
+        "Los yacimientos y restos arqueológicos, construcciones, monumentos, lugares, documentos bibliográficos y de archivo, objetos artísticos y testimonios de valor histórico, expresamente declarados bienes culturales, y provisionalmente los que se presumen como tales, son patrimonio cultural de la Nación, independientemente de su condición de propiedad privada o pública. Están protegidos por el Estado.",
+        "En el caso de los bienes culturales no descubiertos ubicados en el subsuelo y en zonas subacuáticas del territorio nacional, la propiedad de estos es del Estado, la que es inalienable e imprescriptible.",
+        "Todos los bienes integrantes del patrimonio cultural de la Nación ya sean de carácter público o privado, se encuentran subordinados al interés general. El Estado fomenta conforme a ley, la participación privada en la conservación, restauración, exhibición y difusión del mismo, así como la restitución al país cuando hubiere sido ilegalmente trasladado fuera del territorio nacional."
+      ],
+      "note": "Los bienes culturales no descubiertos, bajo tierra o bajo el agua, son del Estado. Repite la reforma de 2021 que el Tribunal Constitucional había declarado inconstitucional."
+    }
+  ]
+}

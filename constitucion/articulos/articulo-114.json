@@ -1,0 +1,45 @@
+{
+  "id": "art-114",
+  "label": "Artículo 114",
+  "heading": {
+    "text": "Suspensión del ejercicio de la Presidencia",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1993-12-31",
+      "norm": "original",
+      "text": [
+        "El ejercicio de la Presidencia de la República se suspende por:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-114-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "1. Incapacidad temporal del Presidente, declarada por el Congreso, o"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-114-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "2. Hallarse éste sometido a proceso judicial, conforme al artículo 117 de la Constitución."
+          ]
+        }
+      ]
+    }
+  ]
+}

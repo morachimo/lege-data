@@ -1,0 +1,217 @@
+{
+  "id": "art-192",
+  "label": "Artículo 192",
+  "heading": {
+    "text": "Competencias de las municipalidades",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1993-12-31",
+      "norm": "original",
+      "text": [
+        "Las municipalidades tienen competencia para:"
+      ],
+      "note": "Texto original de 1993, vigente hasta 2002. El SPIJ solo muestra el capítulo reemplazado, así que está tomado de otras ediciones; falta cotejarlo con El Peruano."
+    },
+    {
+      "from": "2002-03-08",
+      "norm": "ley-27680",
+      "text": [
+        "Los gobiernos regionales promueven el desarrollo y la economía regional, fomentan las inversiones, actividades y servicios públicos de su responsabilidad, en armonía con las políticas y planes nacionales y locales de desarrollo.",
+        "Son competentes para:"
+      ],
+      "status": "replaced",
+      "note": "La Ley 27680 reemplazó en 2002 todo el capítulo sobre descentralización. Las competencias de las municipalidades, que estaban en este artículo, pasaron al artículo 195.",
+      "heading": "Competencias de los gobiernos regionales"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-192-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "1. Aprobar su organización interna y su presupuesto."
+          ]
+        },
+        {
+          "from": "2002-03-08",
+          "norm": "ley-27680",
+          "text": [
+            "1. Aprobar su organización interna y su presupuesto."
+          ],
+          "status": "replaced"
+        }
+      ]
+    },
+    {
+      "id": "art-192-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "2. Administrar sus bienes y rentas."
+          ]
+        },
+        {
+          "from": "2002-03-08",
+          "norm": "ley-27680",
+          "text": [
+            "2. Formular y aprobar el plan de desarrollo regional concertado con las municipalidades y la sociedad civil."
+          ],
+          "status": "replaced"
+        }
+      ]
+    },
+    {
+      "id": "art-192-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "3. Crear, modificar y suprimir contribuciones, tasas, arbitrios, licencias y derechos municipales."
+          ]
+        },
+        {
+          "from": "2002-03-08",
+          "norm": "ley-27680",
+          "text": [
+            "3. Administrar sus bienes y rentas."
+          ],
+          "status": "replaced"
+        }
+      ]
+    },
+    {
+      "id": "art-192-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "4. Organizar, reglamentar y administrar los servicios públicos locales de su responsabilidad."
+          ]
+        },
+        {
+          "from": "2002-03-08",
+          "norm": "ley-27680",
+          "text": [
+            "4. Regular y otorgar las autorizaciones, licencias y derechos sobre los servicios de su responsabilidad."
+          ],
+          "status": "replaced"
+        }
+      ]
+    },
+    {
+      "id": "art-192-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "5. Planificar el desarrollo urbano y rural de sus circunscripciones, y ejecutar los planes y programas correspondientes."
+          ]
+        },
+        {
+          "from": "2002-03-08",
+          "norm": "ley-27680",
+          "text": [
+            "5. Promover el desarrollo socioeconómico regional y ejecutar los planes y programas correspondientes."
+          ],
+          "status": "replaced"
+        }
+      ]
+    },
+    {
+      "id": "art-192-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "6. Participar en la gestión de las actividades y servicios inherentes al Estado, conforme a ley. Y"
+          ]
+        },
+        {
+          "from": "2002-03-08",
+          "norm": "ley-27680",
+          "text": [
+            "6. Dictar las normas inherentes a la gestión regional."
+          ],
+          "status": "replaced"
+        }
+      ]
+    },
+    {
+      "id": "art-192-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "7. Lo demás que determine la Ley."
+          ]
+        },
+        {
+          "from": "2002-03-08",
+          "norm": "ley-27680",
+          "text": [
+            "7. Promover y regular actividades y/o servicios en materia de agricultura, pesquería, industria, agroindustria, comercio, turismo, energía, minería, vialidad, comunicaciones, educación, salud y medio ambiente, conforme a ley."
+          ],
+          "status": "replaced"
+        }
+      ]
+    },
+    {
+      "id": "art-192-inc-8",
+      "label": "Inciso 8",
+      "versions": [
+        {
+          "from": "2002-03-08",
+          "norm": "ley-27680",
+          "text": [
+            "8. Fomentar la competitividad, las inversiones y el financiamiento para la ejecución de proyectos y obras de infraestructura de alcance e impacto regional."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-192-inc-9",
+      "label": "Inciso 9",
+      "versions": [
+        {
+          "from": "2002-03-08",
+          "norm": "ley-27680",
+          "text": [
+            "9. Presentar iniciativas legislativas en materias y asuntos de su competencia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-192-inc-10",
+      "label": "Inciso 10",
+      "versions": [
+        {
+          "from": "2002-03-08",
+          "norm": "ley-27680",
+          "text": [
+            "10. Ejercer las demás atribuciones inherentes a su función, conforme a ley."
+          ]
+        }
+      ]
+    }
+  ]
+}

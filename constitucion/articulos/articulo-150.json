@@ -1,0 +1,29 @@
+{
+  "id": "art-150",
+  "label": "Artículo 150",
+  "heading": {
+    "text": "Consejo Nacional de la Magistratura: nombra a jueces y fiscales",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1993-12-31",
+      "norm": "original",
+      "text": [
+        "El Consejo Nacional de la Magistratura se encarga de la selección y el nombramiento de los jueces y fiscales, salvo cuando éstos provengan de elección popular.",
+        "El Consejo Nacional de la Magistratura es independiente y se rige por su Ley Orgánica."
+      ]
+    },
+    {
+      "from": "2026-07-27",
+      "norm": "ley-31988",
+      "text": [
+        "La Junta Nacional de Justicia se encarga de la selección y el nombramiento de los jueces y fiscales, salvo cuando éstos provengan de elección popular.",
+        "La Junta Nacional de Justicia es independiente y se rige por su Ley Orgánica."
+      ],
+      "approx": true,
+      "note": "Pone en el texto el nombre de la Junta Nacional de Justicia, que reemplazó al Consejo Nacional de la Magistratura en 2019. La reforma entró en vigor a partir de las elecciones generales de 2026; la fecha exacta está por confirmar.",
+      "heading": "Junta Nacional de Justicia: nombra a jueces y fiscales"
+    }
+  ]
+}

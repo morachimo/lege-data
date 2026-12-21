@@ -1,0 +1,190 @@
+{
+  "id": "art-155",
+  "label": "Artículo 155",
+  "heading": {
+    "text": "Quiénes integran el Consejo Nacional de la Magistratura",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1993-12-31",
+      "norm": "original",
+      "text": [
+        "Son miembros del Consejo Nacional de la Magistratura, conforme a la ley de la materia:"
+      ]
+    },
+    {
+      "from": "2019-01-11",
+      "norm": "ley-30904",
+      "text": [
+        "La Junta Nacional de Justicia está conformada por siete miembros titulares seleccionados mediante concurso público de méritos, por un período de cinco años. Está prohibida la reelección. Los suplentes son convocados por estricto orden de mérito obtenido en el concurso.",
+        "El concurso público de méritos está a cargo de una Comisión Especial, conformada por:"
+      ],
+      "note": "Los miembros ya no los eligen distintas instituciones: se seleccionan por concurso público de méritos, a cargo de la Comisión Especial que forman los incisos. Reforma aprobada por referéndum en diciembre de 2018.",
+      "heading": "Miembros de la Junta Nacional de Justicia y cómo se eligen"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-155-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "1. Uno elegido por la Corte Suprema, en votación secreta en Sala Plena."
+          ]
+        },
+        {
+          "from": "2019-01-11",
+          "norm": "ley-30904",
+          "text": [
+            "1) El Defensor del Pueblo, quien la preside;"
+          ],
+          "status": "replaced"
+        }
+      ]
+    },
+    {
+      "id": "art-155-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "2. Uno elegido, en votación secreta, por la Junta de Fiscales Supremos."
+          ]
+        },
+        {
+          "from": "2019-01-11",
+          "norm": "ley-30904",
+          "text": [
+            "2) El Presidente del Poder Judicial;"
+          ],
+          "status": "replaced"
+        }
+      ]
+    },
+    {
+      "id": "art-155-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "3. Uno elegido por los miembros de los Colegios de Abogados del país, en votación secreta."
+          ]
+        },
+        {
+          "from": "2019-01-11",
+          "norm": "ley-30904",
+          "text": [
+            "3) El Fiscal de la Nación;"
+          ],
+          "status": "replaced"
+        }
+      ]
+    },
+    {
+      "id": "art-155-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "4. Dos elegidos, en votación secreta, por los miembros de los demás Colegios Profesionales del país, conforme a ley."
+          ]
+        },
+        {
+          "from": "2019-01-11",
+          "norm": "ley-30904",
+          "text": [
+            "4) El Presidente del Tribunal Constitucional;"
+          ],
+          "status": "replaced"
+        }
+      ]
+    },
+    {
+      "id": "art-155-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "5. Uno elegido en votación secreta, por los rectores de las universidades nacionales."
+          ]
+        },
+        {
+          "from": "2019-01-11",
+          "norm": "ley-30904",
+          "text": [
+            "5) El Contralor General de la República;"
+          ],
+          "status": "replaced"
+        }
+      ]
+    },
+    {
+      "id": "art-155-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "6. Uno elegido, en votación secreta, por los rectores de las universidades particulares."
+          ]
+        },
+        {
+          "from": "2019-01-11",
+          "norm": "ley-30904",
+          "text": [
+            "6) Un rector elegido en votación por los rectores de las universidades públicas licenciadas con más de cincuenta años de antigüedad; y,"
+          ],
+          "status": "replaced"
+        }
+      ]
+    },
+    {
+      "id": "art-155-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "2019-01-11",
+          "norm": "ley-30904",
+          "text": [
+            "7) Un rector elegido en votación por los rectores de las universidades privadas licenciadas con más de cincuenta años de antigüedad."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-155-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1993-12-31",
+        "norm": "original",
+        "text": [
+          "El número de miembros del Consejo Nacional de la Magistratura puede ser ampliado por éste a nueve, con dos miembros adicionales elegidos en votación secreta por el mismo Consejo, entre sendas listas propuestas por las instituciones representativas del sector laboral y del empresarial.",
+          "Los miembros titulares del Consejo Nacional de la Magistratura son elegidos, conjuntamente con los suplentes, por un período de cinco años."
+        ]
+      },
+      {
+        "from": "2019-01-11",
+        "norm": "ley-30904",
+        "text": [
+          "La Comisión Especial debe instalarse, a convocatoria del Defensor del Pueblo, seis meses antes del vencimiento del mandato de los miembros de la Junta Nacional de Justicia y cesa con la juramentación de los miembros elegidos.",
+          "La selección de los miembros es realizada a través de un procedimiento de acuerdo a ley, para lo cual, la Comisión Especial cuenta con el apoyo de una Secretaría Técnica Especializada. El procedimiento brinda las garantías de probidad, imparcialidad, publicidad y transparencia."
+        ]
+      }
+    ]
+  }
+}
