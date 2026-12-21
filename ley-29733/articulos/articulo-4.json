@@ -1,0 +1,19 @@
+{
+  "id": "art-4",
+  "label": "Artículo 4",
+  "heading": {
+    "text": "Principio de legalidad",
+    "official": true,
+    "checked": "2026-12-21"
+  },
+  "versions": [
+    {
+      "from": "2013-05-08",
+      "norm": "original",
+      "text": [
+        "El tratamiento de los datos personales se hace conforme a lo establecido en la ley. Se prohíbe la recopilación de los datos personales por medios fraudulentos, desleales o ilícitos."
+      ],
+      "checked": "2026-12-21"
+    }
+  ]
+}
