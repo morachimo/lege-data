@@ -128,6 +128,17 @@ Los incisos con sub-numerales (los numerales 1 a 5 dentro del inciso 5 del artí
 
 `kind` puede ser `interpretacion-autentica` o `nota`. El texto es siempre de Lege.
 
+## Identificadores estables
+
+Los `id` (`art-2`, `art-2-inc-24-a`, `titulo-1-cap-2`) forman las direcciones del sitio (`/constitucion/articulo-2/`, `#art-2-inc-24-a`) y los enlaces que la gente comparte. Por eso **un `id` publicado no cambia nunca**:
+
+- Se forman siempre igual: `art-N` para el artículo (`art-7-a` para el 7-A), `-inc-N` para el inciso y `-L` para el literal (`art-2-inc-24-a`), en minúsculas y con guiones.
+- Si un artículo o inciso se deroga, conserva su `id` y su archivo; su última versión lleva `"text": []`.
+- Si se renumera, el `id` sigue siendo el original y el cambio se explica en una `note`.
+- Un `id` derogado no se reutiliza para otra disposición.
+
+La exportación a Akoma Ntoso (estándar OASIS LegalDocML) deriva sus identificadores (`eId`) de estos, sin cambiarlos. Por ejemplo, `art-2` → `art_2`, `art-2-inc-1` → `art_2__para_1`, `art-2-inc-24-a` → `art_2__para_24__point_a`.
+
 ## Fuentes y verificación
 
 - El **SPIJ** (Sistema Peruano de Información Jurídica, Ministerio de Justicia y Derechos Humanos) tiene la última palabra sobre el texto. A veces una norma no se publica completa en El Peruano y su texto íntegro solo está en el SPIJ.
