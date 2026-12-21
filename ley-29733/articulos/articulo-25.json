@@ -1,0 +1,28 @@
+{
+  "id": "art-25",
+  "label": "Artículo 25",
+  "heading": {
+    "text": "Derecho a ser indemnizado",
+    "official": true,
+    "checked": "2026-12-21"
+  },
+  "versions": [
+    {
+      "from": "2013-05-08",
+      "norm": "original",
+      "text": [
+        "El titular de datos personales que sea afectado a consecuencia del incumplimiento de la presente Ley por el titular o por el encargado del banco de datos personales o por terceros, tiene derecho a obtener la indemnización correspondiente, conforme a ley."
+      ],
+      "checked": "2026-12-21"
+    },
+    {
+      "from": "2017-09-16",
+      "norm": "dleg-1353",
+      "text": [
+        "El titular de datos personales que sea afectado a consecuencia del incumplimiento de la presente Ley por el titular o por el encargado de tratamiento de datos personales o por terceros, tiene derecho a obtener la indemnización correspondiente, conforme a ley."
+      ],
+      "note": "Cambia «encargado del banco de datos personales» por «encargado de tratamiento de datos personales».",
+      "checked": "2026-12-21"
+    }
+  ]
+}

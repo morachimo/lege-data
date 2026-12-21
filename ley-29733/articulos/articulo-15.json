@@ -1,0 +1,146 @@
+{
+  "id": "art-15",
+  "label": "Artículo 15",
+  "heading": {
+    "text": "Flujo transfronterizo de datos personales",
+    "official": true,
+    "checked": "2026-12-21"
+  },
+  "versions": [
+    {
+      "from": "2011-07-04",
+      "norm": "original",
+      "text": [
+        "El titular y el encargado del banco de datos personales deben realizar el flujo transfronterizo de datos personales solo si el país destinatario mantiene niveles de protección adecuados conforme a la presente Ley.",
+        "En caso de que el país destinatario no cuente con un nivel de protección adecuado, el emisor del flujo transfronterizo de datos personales debe garantizar que el tratamiento de los datos personales se efectúe conforme a lo dispuesto por la presente Ley.",
+        "No se aplica lo dispuesto en el segundo párrafo en los siguientes casos:"
+      ],
+      "checked": "2026-12-21"
+    },
+    {
+      "from": "2017-09-16",
+      "norm": "dleg-1353",
+      "text": [
+        "El titular y el encargado de tratamiento de datos personales deben realizar el flujo transfronterizo de datos personales solo si el país destinatario mantiene niveles de protección adecuados conforme a la presente Ley.",
+        "En caso de que el país destinatario no cuente con un nivel de protección adecuado, el emisor del flujo transfronterizo de datos personales debe garantizar que el tratamiento de los datos personales se efectúe conforme a lo dispuesto por la presente Ley.",
+        "No se aplica lo dispuesto en el segundo párrafo en los siguientes casos:"
+      ],
+      "note": "Cambia «encargado del banco de datos personales» por «encargado de tratamiento de datos personales».",
+      "checked": "2026-12-21"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-15-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2011-07-04",
+          "norm": "original",
+          "text": [
+            "1. Acuerdos en el marco de tratados internacionales sobre la materia en los cuales la República del Perú sea parte."
+          ],
+          "checked": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "art-15-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2011-07-04",
+          "norm": "original",
+          "text": [
+            "2. Cooperación judicial internacional."
+          ],
+          "checked": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "art-15-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "2011-07-04",
+          "norm": "original",
+          "text": [
+            "3. Cooperación internacional entre organismos de inteligencia para la lucha contra el terrorismo, tráfico ilícito de drogas, lavado de activos, corrupción, trata de personas y otras formas de criminalidad organizada."
+          ],
+          "checked": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "art-15-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "2011-07-04",
+          "norm": "original",
+          "text": [
+            "4. Cuando los datos personales sean necesarios para la ejecución de una relación contractual en la que el titular de datos personales sea parte, incluyendo lo necesario para actividades como la autentificación de usuario, mejora y soporte del servicio, monitoreo de la calidad del servicio, soporte para el mantenimiento y facturación de la cuenta y aquellas actividades que el manejo de la relación contractual requiera."
+          ],
+          "checked": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "art-15-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "2011-07-04",
+          "norm": "original",
+          "text": [
+            "5. Cuando se trate de transferencias bancarias o bursátiles, en lo relativo a las transacciones respectivas y conforme a la ley aplicable."
+          ],
+          "checked": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "art-15-inc-6",
+      "label": "Numeral 6",
+      "versions": [
+        {
+          "from": "2011-07-04",
+          "norm": "original",
+          "text": [
+            "6. Cuando el flujo transfronterizo de datos personales se realice para la protección, prevención, diagnóstico o tratamiento médico o quirúrgico de su titular; o cuando sea necesario para la realización de estudios epidemiológicos o análogos, en tanto se apliquen procedimientos de disociación adecuados."
+          ],
+          "checked": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "art-15-inc-7",
+      "label": "Numeral 7",
+      "versions": [
+        {
+          "from": "2011-07-04",
+          "norm": "original",
+          "text": [
+            "7. Cuando el titular de los datos personales haya dado su consentimiento previo, informado, expreso e inequívoco."
+          ],
+          "checked": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "art-15-inc-8",
+      "label": "Numeral 8",
+      "versions": [
+        {
+          "from": "2011-07-04",
+          "norm": "original",
+          "text": [
+            "8. Otros que establezca el reglamento de la presente Ley, con sujeción a lo dispuesto en el artículo 12."
+          ],
+          "checked": "2026-12-21"
+        }
+      ]
+    }
+  ]
+}

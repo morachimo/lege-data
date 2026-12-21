@@ -10,14 +10,15 @@ const load = p => { try { return JSON.parse(readFileSync(p, 'utf8')); } catch (e
 const isDate = s => typeof s === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(s) && !isNaN(Date.parse(s));
 const only = (obj, keys, where) => Object.keys(obj).forEach(k => { if (!keys.includes(k)) fail(where, `clave desconocida "${k}"`); });
 
-for (const work of ['constitucion']) {
+// cada carpeta con norma.json es una ley
+const works = readdirSync(root, { withFileTypes: true }).filter(d => d.isDirectory() && existsSync(join(root, d.name, 'norma.json'))).map(d => d.name);
+for (const work of works) {
   const dir = join(root, work);
-  if (!existsSync(dir)) continue;
   const norma = load(join(dir, 'norma.json'));
   const modif = load(join(dir, 'modificatorias.json'));
   if (!norma || !modif) continue;
 
-  const NORM_KINDS = ['constitucion', 'ley-reforma', 'sentencia-tc', 'ley-interpretativa'];
+  const NORM_KINDS = ['constitucion', 'ley', 'ley-reforma', 'decreto-legislativo', 'sentencia-tc', 'ley-interpretativa'];
   for (const [k, n] of Object.entries(modif)) {
     const w = `${work}/modificatorias.json ${k}`;
     only(n, ['kind', 'label', 'title', 'published', 'approx'], w);
@@ -71,7 +72,8 @@ for (const work of ['constitucion']) {
       only(a.heading, ['text', 'official', 'note', 'checked'], `${w} heading`);
       if (!a.heading.text || typeof a.heading.official !== 'boolean') fail(w, 'heading necesita text y official');
     }
-    checkVersions(a.versions, w);
+    // un artículo sin texto propio antes de sus incisos (art. 13 de la Ley 29733) no lleva versions
+    if (a.versions || !(a.parts || []).length) checkVersions(a.versions, w);
     checkParts(a.parts, a.id, w);
     if (a.closing) {
       const wc = `${w} closing`;

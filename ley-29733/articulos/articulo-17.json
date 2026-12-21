@@ -1,0 +1,20 @@
+{
+  "id": "art-17",
+  "label": "Artículo 17",
+  "heading": {
+    "text": "Confidencialidad de datos personales",
+    "official": true,
+    "checked": "2026-12-21"
+  },
+  "versions": [
+    {
+      "from": "2011-07-04",
+      "norm": "original",
+      "text": [
+        "El titular del banco de datos personales, el encargado y quienes intervengan en cualquier parte de su tratamiento están obligados a guardar confidencialidad respecto de los mismos y de sus antecedentes. Esta obligación subsiste aun después de finalizadas las relaciones con el titular del banco de datos personales.",
+        "El obligado puede ser relevado de la obligación de confidencialidad cuando medie consentimiento previo, informado, expreso e inequívoco del titular de los datos personales, resolución judicial consentida o ejecutoriada, o cuando medien razones fundadas relativas a la defensa nacional, seguridad pública o la sanidad pública, sin perjuicio del derecho a guardar el secreto profesional."
+      ],
+      "checked": "2026-12-21"
+    }
+  ]
+}

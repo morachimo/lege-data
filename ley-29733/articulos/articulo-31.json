@@ -1,0 +1,28 @@
+{
+  "id": "art-31",
+  "label": "Artículo 31",
+  "heading": {
+    "text": "Códigos de conducta",
+    "official": true,
+    "checked": "2026-12-21"
+  },
+  "versions": [
+    {
+      "from": "2013-05-08",
+      "norm": "original",
+      "text": [
+        "Las entidades representativas de los titulares o encargados de bancos de datos personales de administración privada pueden elaborar códigos de conducta que establezcan normas para el tratamiento de datos personales que tiendan a asegurar y mejorar las condiciones de operación de los sistemas de información en función de los principios rectores establecidos en esta Ley."
+      ],
+      "checked": "2026-12-21"
+    },
+    {
+      "from": "2017-09-16",
+      "norm": "dleg-1353",
+      "text": [
+        "31.1 Las entidades representativas de los titulares o encargados de tratamiento de datos personales administración privada pueden elaborar códigos de conducta que establezcan normas para el tratamiento de datos personales que tiendan a asegurar y mejorar las condiciones de operación de los sistemas de información en función de los principios rectores establecidos en esta Ley."
+      ],
+      "note": "El artículo pasa a llevar el número 31.1, aunque no tiene un 31.2. En el SPIJ falta la palabra «de» antes de «administración privada»; Lege lo copia igual.",
+      "checked": "2026-12-21"
+    }
+  ]
+}

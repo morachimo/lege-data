@@ -1,0 +1,132 @@
+{
+  "id": "ley-29733",
+  "title": "Ley de Protección de Datos Personales",
+  "subtitle": "Ley 29733",
+  "published": "2011-07-03",
+  "inForce": "2011-07-04",
+  "structure": [
+    {
+      "id": "titulo-preliminar",
+      "kind": "titulo",
+      "label": "Título Preliminar",
+      "heading": "Disposiciones generales",
+      "articles": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "id": "titulo-1",
+      "kind": "titulo",
+      "label": "Título I",
+      "heading": "Principios rectores",
+      "articles": [
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ]
+    },
+    {
+      "id": "titulo-2",
+      "kind": "titulo",
+      "label": "Título II",
+      "heading": "Tratamiento de datos personales",
+      "articles": [
+        "13",
+        "14",
+        "15",
+        "16",
+        "17"
+      ]
+    },
+    {
+      "id": "titulo-3",
+      "kind": "titulo",
+      "label": "Título III",
+      "heading": "Derechos del titular de datos personales",
+      "articles": [
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27"
+      ]
+    },
+    {
+      "id": "titulo-4",
+      "kind": "titulo",
+      "label": "Título IV",
+      "heading": "Obligaciones del titular y del encargado de tratamiento de datos personales",
+      "note": "El Decreto Legislativo 1353 cambió el epígrafe. Antes decía «Obligaciones del titular y del encargado del banco de datos personales».",
+      "articles": [
+        "28"
+      ]
+    },
+    {
+      "id": "titulo-5",
+      "kind": "titulo",
+      "label": "Título V",
+      "heading": "Bancos de datos personales",
+      "articles": [
+        "29",
+        "30",
+        "31"
+      ]
+    },
+    {
+      "id": "titulo-6",
+      "kind": "titulo",
+      "label": "Título VI",
+      "heading": "Autoridad Nacional de Protección de Datos Personales",
+      "articles": [
+        "32",
+        "33",
+        "34",
+        "35",
+        "36"
+      ]
+    },
+    {
+      "id": "titulo-7",
+      "kind": "titulo",
+      "label": "Título VII",
+      "heading": "Infracciones y sanciones administrativas",
+      "articles": [
+        "37",
+        "38",
+        "39",
+        "40"
+      ]
+    },
+    {
+      "id": "disposiciones-complementarias-finales",
+      "kind": "disposiciones",
+      "heading": "Disposiciones complementarias finales",
+      "disposiciones": [
+        "disposicion-complementaria-final-1",
+        "disposicion-complementaria-final-2",
+        "disposicion-complementaria-final-3",
+        "disposicion-complementaria-final-4",
+        "disposicion-complementaria-final-5",
+        "disposicion-complementaria-final-6",
+        "disposicion-complementaria-final-7",
+        "disposicion-complementaria-final-8",
+        "disposicion-complementaria-final-9",
+        "disposicion-complementaria-final-10",
+        "disposicion-complementaria-final-12"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "art-34",
+  "label": "Artículo 34",
+  "heading": {
+    "text": "Registro Nacional de Protección de Datos Personales",
+    "official": true,
+    "checked": "2026-12-21"
+  },
+  "versions": [
+    {
+      "from": "2013-05-08",
+      "norm": "original",
+      "text": [
+        "Créase el Registro Nacional de Protección de Datos Personales como registro de carácter administrativo a cargo de la Autoridad Nacional de Protección de Datos Personales, con la finalidad de inscribir en forma diferenciada, a nivel nacional, lo siguiente:"
+      ],
+      "checked": "2026-12-21"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-34-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2013-05-08",
+          "norm": "original",
+          "text": [
+            "1. Los bancos de datos personales de administración pública o privada, así como los datos relativos a estos que sean necesarios para el ejercicio de los derechos que corresponden a los titulares de datos personales, conforme a lo dispuesto en esta Ley y en su reglamento.",
+            "El ejercicio de esta función no posibilita el conocimiento del contenido de los bancos de datos personales por parte de la Autoridad Nacional de Protección de Datos Personales, salvo procedimiento administrativo en curso."
+          ],
+          "checked": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "art-34-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2013-05-08",
+          "norm": "original",
+          "text": [
+            "2. Las autorizaciones emitidas conforme al reglamento de la presente Ley."
+          ],
+          "checked": "2026-12-21"
+        },
+        {
+          "from": "2017-09-16",
+          "norm": "dleg-1353",
+          "text": [
+            "2. Las comunicaciones de flujo transfronterizo de datos personales."
+          ],
+          "status": "replaced",
+          "note": "Antes este numeral se refería a las autorizaciones emitidas conforme al reglamento.",
+          "checked": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "art-34-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "2013-05-08",
+          "norm": "original",
+          "text": [
+            "3. Las sanciones, medidas cautelares o correctivas impuestas por la Autoridad Nacional de Protección de Datos Personales conforme a esta Ley y a su reglamento."
+          ],
+          "checked": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "art-34-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "2013-05-08",
+          "norm": "original",
+          "text": [
+            "4. Los códigos de conducta de las entidades representativas de los titulares o encargados de bancos de datos personales de administración privada."
+          ],
+          "checked": "2026-12-21"
+        },
+        {
+          "from": "2017-09-16",
+          "norm": "dleg-1353",
+          "text": [],
+          "note": "El Decreto Legislativo 1353 retiró este numeral de la lista.",
+          "checked": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "art-34-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "2013-05-08",
+          "norm": "original",
+          "text": [
+            "5. Otros actos materia de inscripción conforme al reglamento."
+          ],
+          "checked": "2026-12-21"
+        },
+        {
+          "from": "2017-09-16",
+          "norm": "dleg-1353",
+          "text": [],
+          "note": "El Decreto Legislativo 1353 retiró este numeral de la lista.",
+          "checked": "2026-12-21"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-34-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2013-05-08",
+        "norm": "original",
+        "text": [
+          "Cualquier persona puede consultar en el Registro Nacional de Protección de Datos Personales la existencia de bancos de datos personales, sus finalidades, así como la identidad y domicilio de sus titulares y, de ser el caso, de sus encargados."
+        ],
+        "checked": "2026-12-21"
+      }
+    ]
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "id": "art-14",
+  "label": "Artículo 14",
+  "heading": {
+    "text": "Limitaciones al consentimiento para el tratamiento de datos personales",
+    "official": true,
+    "checked": "2026-12-21"
+  },
+  "versions": [
+    {
+      "from": "2011-07-04",
+      "norm": "original",
+      "text": [
+        "No se requiere el consentimiento del titular de datos personales, para los efectos de su tratamiento, en los siguientes casos:"
+      ],
+      "checked": "2026-12-21"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-14-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2011-07-04",
+          "norm": "original",
+          "text": [
+            "1. Cuando los datos personales se recopilen o transfieran para el ejercicio de las funciones de las entidades públicas en el ámbito de sus competencias."
+          ],
+          "checked": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "art-14-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2011-07-04",
+          "norm": "original",
+          "text": [
+            "2. Cuando se trate de datos personales contenidos o destinados a ser contenidos en fuentes accesibles para el público."
+          ],
+          "checked": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "art-14-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "2011-07-04",
+          "norm": "original",
+          "text": [
+            "3. Cuando se trate de datos personales relativos a la solvencia patrimonial y de crédito, conforme a ley."
+          ],
+          "checked": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "art-14-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "2011-07-04",
+          "norm": "original",
+          "text": [
+            "4. Cuando medie norma para la promoción de la competencia en los mercados regulados emitida en ejercicio de la función normativa por los organismos reguladores a que se refiere la Ley 27332, Ley Marco de los Organismos Reguladores de la Inversión Privada en los Servicios Públicos, o la que haga sus veces, siempre que la información brindada no sea utilizada en perjuicio de la privacidad del usuario."
+          ],
+          "checked": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "art-14-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "2011-07-04",
+          "norm": "original",
+          "text": [
+            "5. Cuando los datos personales sean necesarios para la ejecución de una relación contractual en la que el titular de datos personales sea parte, o cuando se trate de datos personales que deriven de una relación científica o profesional del titular y sean necesarios para su desarrollo o cumplimiento."
+          ],
+          "checked": "2026-12-21"
+        },
+        {
+          "from": "2017-09-16",
+          "norm": "dleg-1353",
+          "text": [
+            "5. Cuando los datos personales sean necesarios para la preparación, celebración y ejecución de una relación contractual en la que el titular de datos personales sea parte, o cuando se trate de datos personales que deriven de una relación científica o profesional del titular y sean necesarios para su desarrollo o cumplimiento."
+          ],
+          "checked": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "art-14-inc-6",
+      "label": "Numeral 6",
+      "versions": [
+        {
+          "from": "2011-07-04",
+          "norm": "original",
+          "text": [
+            "6. Cuando se trate de datos personales relativos a la salud y sea necesario, en circunstancia de riesgo, para la prevención, diagnóstico y tratamiento médico o quirúrgico del titular, siempre que dicho tratamiento sea realizado en establecimientos de salud o por profesionales en ciencias de la salud, observando el secreto profesional; o cuando medien razones de interés público previstas por ley o cuando deban tratarse por razones de salud pública, ambas razones deben ser calificadas como tales por el Ministerio de Salud; o para la realización de estudios epidemiológicos o análogos, en tanto se apliquen procedimientos de disociación adecuados."
+          ],
+          "checked": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "art-14-inc-7",
+      "label": "Numeral 7",
+      "versions": [
+        {
+          "from": "2011-07-04",
+          "norm": "original",
+          "text": [
+            "7. Cuando el tratamiento sea efectuado por organismos sin fines de lucro cuya finalidad sea política, religiosa o sindical y se refiera a los datos personales recopilados de sus respectivos miembros, los que deben guardar relación con el propósito a que se circunscriben sus actividades, no pudiendo ser transferidos sin consentimiento de aquellos."
+          ],
+          "checked": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "art-14-inc-8",
+      "label": "Numeral 8",
+      "versions": [
+        {
+          "from": "2011-07-04",
+          "norm": "original",
+          "text": [
+            "8. Cuando se hubiera aplicado un procedimiento de anonimización o disociación."
+          ],
+          "checked": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "art-14-inc-9",
+      "label": "Numeral 9",
+      "versions": [
+        {
+          "from": "2011-07-04",
+          "norm": "original",
+          "text": [
+            "9. Cuando el tratamiento de los datos personales sea necesario para salvaguardar intereses legítimos del titular de datos personales por parte del titular de datos personales o por el encargado de datos personales."
+          ],
+          "checked": "2026-12-21"
+        },
+        {
+          "from": "2017-09-16",
+          "norm": "dleg-1353",
+          "text": [
+            "9. Cuando el tratamiento de los datos personales sea necesario para salvaguardar intereses legítimos del titular de datos personales por parte del titular de datos personales o por el encargado de tratamiento de datos personales."
+          ],
+          "checked": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "art-14-inc-10",
+      "label": "Numeral 10",
+      "versions": [
+        {
+          "from": "2011-07-04",
+          "norm": "original",
+          "text": [
+            "10. Otros establecidos por ley, o por el reglamento otorgado de conformidad con la presente Ley."
+          ],
+          "checked": "2026-12-21"
+        },
+        {
+          "from": "2017-09-16",
+          "norm": "dleg-1353",
+          "text": [
+            "10. Cuando el tratamiento sea para fines vinculados al sistema de prevención de lavado de activos y financiamiento del terrorismo u otros que respondan a un mandato legal."
+          ],
+          "status": "replaced",
+          "note": "El Decreto Legislativo 1353 renumeró la lista: el contenido anterior de este numeral pasó, con otra redacción, al numeral 13.",
+          "checked": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "art-14-inc-11",
+      "label": "Numeral 11",
+      "versions": [
+        {
+          "from": "2017-09-16",
+          "norm": "dleg-1353",
+          "text": [
+            "11. En el caso de grupos económicos conformados por empresas que son consideradas sujetos obligados a informar, conforme a las normas que regulan a la Unidad de Inteligencia Financiera, que éstas puedan compartir información entre sí de sus respectivos clientes para fines de prevención de lavado de activos y financiamiento del terrorismo, así como otros de cumplimiento regulatorio, estableciendo las salvaguardas adecuadas sobre la confidencialidad y uso de la información intercambiada."
+          ],
+          "checked": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "art-14-inc-12",
+      "label": "Numeral 12",
+      "versions": [
+        {
+          "from": "2017-09-16",
+          "norm": "dleg-1353",
+          "text": [
+            "12. Cuando el tratamiento se realiza en ejercicio constitucionalmente válido del derecho fundamental a la libertad de información."
+          ],
+          "checked": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "art-14-inc-13",
+      "label": "Numeral 13",
+      "versions": [
+        {
+          "from": "2017-09-16",
+          "norm": "dleg-1353",
+          "text": [
+            "13. Otros que deriven del ejercicio de competencias expresamente establecidas por Ley."
+          ],
+          "note": "Sustituye, con otra redacción, al anterior numeral 10.",
+          "checked": "2026-12-21"
+        }
+      ]
+    }
+  ]
+}

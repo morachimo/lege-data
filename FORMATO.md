@@ -1,6 +1,6 @@
 # Formato de los datos
 
-Cada ley vive en su propia carpeta. La Constitución está en `constitucion/`:
+Cada ley vive en su propia carpeta, que se llama igual que su dirección en el sitio: `constitucion/`, `ley-29733/` (Ley de Protección de Datos Personales). Todas siguen el mismo formato. Este es el de la Constitución:
 
 ```
 constitucion/
@@ -24,9 +24,9 @@ Las claves están en inglés porque las lee el código del sitio; los textos est
 
 | Clave | Qué es |
 |---|---|
-| `title`, `subtitle` | «Constitución Política del Perú», «de 1993» |
+| `title`, `subtitle` | «Constitución Política del Perú», «de 1993»; «Ley de Protección de Datos Personales», «Ley 29733» |
 | `published` | Fecha de publicación en El Peruano |
-| `inForce` | Fecha de entrada en vigencia del texto original |
+| `inForce` | Fecha de entrada en vigencia del texto original. Si la ley entró en vigencia por partes, la primera de esas fechas. |
 | `structure` | Títulos (`kind: "titulo"`) con sus capítulos (`kind: "capitulo"`). Cada capítulo lista sus artículos en orden (`articles: ["1", "2"]`). Un título sin capítulos lista sus artículos directamente. Los grupos `kind: "disposiciones"` listan archivos de `disposiciones/` por su nombre; su `heading` es opcional (el preámbulo y la declaración no lo llevan). |
 
 Los epígrafes de títulos y capítulos (`heading`) se copian tal como están en el texto oficial vigente. Si una reforma cambió el epígrafe, `note` dice qué norma lo hizo y cómo decía antes.
@@ -46,13 +46,13 @@ Una entrada por cada norma que cambia el texto, con una clave corta que usan los
 
 | Clave | Qué es |
 |---|---|
-| `kind` | `constitucion` (el texto original), `ley-reforma`, `sentencia-tc`, `ley-interpretativa` |
+| `kind` | `constitucion` o `ley` (el texto original), `ley-reforma`, `decreto-legislativo`, `sentencia-tc`, `ley-interpretativa` |
 | `label` | Cómo se cita: «Ley 31988», «STC 00019-2021-PI/TC» |
 | `title` | Resumen propio de Lege, corto. No es el título oficial de la norma. |
 | `published` | Fecha de publicación en El Peruano |
 | `approx` | `true` si la fecha de publicación está pendiente de verificar |
 
-La clave se forma así: `ley-NNNNN`, `tc-EEEEE-AAAA` (número de expediente y año), y `original` para el texto de 1993.
+La clave se forma así: `ley-NNNNN`, `dleg-NNNN` (decreto legislativo), `tc-EEEEE-AAAA` (número de expediente y año), y `original` para el primer texto de la ley.
 
 ## Un artículo: `articulos/articulo-N.json`
 
@@ -75,7 +75,7 @@ La clave se forma así: `ley-NNNNN`, `tc-EEEEE-AAAA` (número de expediente y a�
 | `id` | `art-N` (`art-2`, `art-7-a`). Es la base de los `id` de sus incisos. El archivo se llama igual: `articulo-7-a.json`, y su página `/constitucion/articulo-7-a/`. |
 | `label` | «Artículo 90» |
 | `heading` | La sumilla. Ver abajo. |
-| `versions` | Todas las versiones del texto del artículo, de la más antigua a la vigente. En un artículo con incisos, es el texto que va antes de ellos («Toda persona tiene derecho:»). |
+| `versions` | Todas las versiones del texto del artículo, de la más antigua a la vigente. En un artículo con incisos, es el texto que va antes de ellos («Toda persona tiene derecho:»). Si el artículo empieza directamente con sus numerales (artículo 13 de la Ley 29733), no lleva `versions`. |
 | `parts` | Los incisos, cada uno con sus propias versiones. Un inciso puede tener a su vez `parts` (los literales del inciso 24 del artículo 2). |
 | `closing` | El párrafo que va después de los incisos, si lo hay («No pueden someterse a referéndum…» en el artículo 32). Tiene sus propias versiones. `id`: `art-N-cierre`; `label`: «Párrafo final». |
 | `notes` | Notas de Lege que no dependen de una versión (por ejemplo, una ley de interpretación auténtica). |
@@ -83,6 +83,14 @@ La clave se forma así: `ley-NNNNN`, `tc-EEEEE-AAAA` (número de expediente y a�
 ### Preámbulo, disposiciones y declaración
 
 Los textos que no son artículos van en `disposiciones/`, con las mismas claves que un artículo. El `id` es igual al nombre del archivo y a su página: `disposicion-final-1` está en `disposiciones/disposicion-final-1.json` y en `/constitucion/disposicion-final-1/`. El `label` es el nombre completo («Primera disposición final y transitoria») y el texto no repite el rótulo «Primera.-». El preámbulo no lleva sumilla.
+
+En las leyes ordinarias, el nombre del archivo sigue el nombre que la ley da a sus disposiciones: `disposicion-complementaria-final-1` («Primera disposición complementaria final»). La numeración es la oficial, aunque tenga saltos: la Ley 29733 pasa de la décima a la duodécima. La fórmula de promulgación y las firmas no se incluyen.
+
+### Numerales
+
+Cada ley nombra a su manera los elementos de sus listas. El `label` usa el nombre de la propia ley («Inciso 5» en la Constitución, «Numeral 5» o «Numeral 13.5» en la Ley 29733); el `id` siempre se forma con `-inc-` y el último número (`art-13-inc-5`).
+
+Si una reforma convierte una lista en texto corrido (artículo 38 de la Ley 29733), todas las versiones van completas en `versions`, sin `parts`, para que se puedan comparar. Un artículo que una norma vuelve a publicar sin cambios no lleva una versión nueva, sino una nota (artículo 3 de la Ley 29733).
 
 ### Sumillas
 
@@ -114,11 +122,11 @@ Los artículos incorporados después de 1993 («7-A») también llevan sumilla d
 
 | Clave | Qué es |
 |---|---|
-| `from` | Desde cuándo rige esta versión (`AAAA-MM-DD`). Normalmente el día siguiente a la publicación en El Peruano; puede ser otra fecha si la norma lo dice. Si la norma remite a unas elecciones sin fijar un día (leyes 29402 y 31988), se toma el día de la votación y la `note` lo explica. |
+| `from` | Desde cuándo rige esta versión (`AAAA-MM-DD`). Normalmente el día siguiente a la publicación en El Peruano; puede ser otra fecha si la norma lo dice. Si la norma remite a unas elecciones sin fijar un día (leyes 29402 y 31988), se toma el día de la votación y la `note` lo explica. Si la ley original entró en vigencia por partes, cada artículo lleva su propia fecha; si solo lo hizo un párrafo, el artículo lleva la primera fecha y una nota. |
 | `norm` | Clave en `modificatorias.json` de la norma que introdujo esta versión |
 | `text` | Un elemento por párrafo, copiado literalmente. Sin el rótulo «Artículo N.-». Los incisos sí llevan su número al inicio («5. A solicitar…»), tal como aparece en el texto oficial. |
 | `approx` | `true` si `from` está pendiente de verificar. El sitio muestra «≈». |
-| `status` | `void`: la norma fue declarada inconstitucional o no surtió efectos; la versión se conserva en el historial pero no cuenta como reforma. `restored`: vuelve el texto anterior. `replaced`: la norma sustituyó la disposición entera por otra sobre una materia distinta, conservando el número; el sitio no compara palabra por palabra con el texto anterior. Se usa en el Capítulo XIV, que la Ley 27680 reemplazó completo en 2002, y en los incisos que cambian de materia cuando una reforma renumera la lista (artículos 101, 102, 154, 155 y 203). En ese caso, la `note` dice a qué número pasó el inciso anterior. |
+| `status` | `void`: la norma fue declarada inconstitucional o no surtió efectos; la versión se conserva en el historial pero no cuenta como reforma. `restored`: vuelve el texto anterior. `replaced`: la norma sustituyó la disposición entera por otra sobre una materia distinta, conservando el número; el sitio no compara palabra por palabra con el texto anterior. Se usa en el Capítulo XIV, que la Ley 27680 reemplazó completo en 2002, y en los incisos que cambian de materia cuando una reforma renumera la lista (artículos 101, 102, 154, 155 y 203). En ese caso, la `note` dice a qué número pasó el inciso anterior. También se usa cuando la redacción es nueva de principio a fin y compararla no ayuda (artículo 38 de la Ley 29733). |
 | `note` | Nota de Lege sobre esta versión, en sus propias palabras. Nunca se copian las notas ni remisiones del SPIJ. |
 | `heading` | Solo si con esta versión cambia la sumilla |
 | `checked` | Fecha en que se verificó la versión: el texto contra el SPIJ y la fecha contra El Peruano |
