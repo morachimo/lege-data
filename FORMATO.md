@@ -85,7 +85,7 @@ La sumilla es parte del texto oficial y se conserva **exactamente como fue promu
 | `text` | La sumilla tal como está en el texto oficial |
 | `official` | `true` si la sumilla es parte del texto oficial. `false` si la puso Lege porque el original no tiene (se mostrará distinta). |
 | `note` | Nota de Lege sobre la sumilla, por ejemplo cuando una reforma la dejó desfasada |
-| `checked` | Fecha en que se comparó con El Peruano. Si falta, el sitio marca la sumilla como «por verificar» cuando tiene `note`. |
+| `checked` | Fecha en que se comparó con el SPIJ. Si falta, el sitio marca la sumilla como «por verificar» cuando tiene `note`. |
 
 Si una ley de reforma **sí** cambia la sumilla, la nueva va en esa versión: `"heading": "Nueva sumilla"`. Las versiones siguientes la heredan.
 
@@ -111,7 +111,7 @@ Si una ley de reforma **sí** cambia la sumilla, la nueva va en esa versión: `"
 | `status` | `void`: la norma fue declarada inconstitucional o no surtió efectos; la versión se conserva en el historial pero no cuenta como reforma. `restored`: vuelve el texto anterior. |
 | `note` | Nota de Lege sobre esta versión, en sus propias palabras. Nunca se copian las notas ni remisiones del SPIJ. |
 | `heading` | Solo si esta norma cambió la sumilla |
-| `checked` | Fecha en que el texto y la fecha se compararon con El Peruano |
+| `checked` | Fecha en que se verificó la versión: el texto contra el SPIJ y la fecha contra El Peruano |
 
 Cuando un inciso se incorpora después de 1993, su primera versión es la de la norma que lo creó. Cuando un inciso o artículo se deroga, la última versión lleva `"text": []` y una `note`.
 
@@ -127,8 +127,10 @@ Cuando un inciso se incorpora después de 1993, su primera versión es la de la 
 
 ## Fuentes y verificación
 
-- **El Peruano** tiene la última palabra. Un texto o una fecha se dan por buenos cuando se comparan con la publicación en El Peruano; entonces se agrega `checked`.
-- El texto se toma del **SPIJ**. Las notas del SPIJ sirven para ubicar las reformas, pero no se copian.
+- El **SPIJ** (Sistema Peruano de Información Jurídica, Ministerio de Justicia y Derechos Humanos) tiene la última palabra sobre el texto. A veces una norma no se publica completa en El Peruano y su texto íntegro solo está en el SPIJ.
+- **El Peruano** se usa para las fechas de publicación y como contraste del texto.
+- Una versión se da por verificada cuando su texto coincide con el SPIJ y su fecha con El Peruano; entonces se agrega `checked`.
+- Las notas y remisiones del SPIJ sirven para ubicar las reformas, pero no se copian: las notas de Lege son propias.
 - Una fecha que no se ha podido confirmar lleva `approx: true` hasta que alguien la verifique.
 
 ## Comprobar los datos

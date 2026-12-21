@@ -16,8 +16,8 @@ El formato está descrito en [FORMATO.md](FORMATO.md). Todavía puede cambiar mi
 
 ## Fuentes
 
-- **El Peruano** tiene la última palabra sobre el texto vigente.
-- Los textos se toman del **SPIJ** (Ministerio de Justicia y Derechos Humanos).
+- El **SPIJ** (Sistema Peruano de Información Jurídica, Ministerio de Justicia y Derechos Humanos) tiene la última palabra sobre el texto: de ahí se toman los textos.
+- **El Peruano** se usa para las fechas de publicación y como contraste.
 - Las fechas de vigencia marcadas como aproximadas (`"approx": true`, «≈» en el sitio) están pendientes de verificar.
 - Las notas y anotaciones son de Lege; no se copian las remisiones del SPIJ.
 
