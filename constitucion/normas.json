@@ -23,6 +23,18 @@
     "title": "Voto de militares y policías",
     "published": "2005-03-30"
   },
+  "ley-28484": {
+    "kind": "ley-reforma",
+    "label": "Ley 28484",
+    "title": "Unifica las superintendencias en el artículo 91",
+    "published": "2005-04-05"
+  },
+  "ley-28607": {
+    "kind": "ley-reforma",
+    "label": "Ley 28607",
+    "title": "Renuncia previa para postular a cargos de elección",
+    "published": "2005-10-04"
+  },
   "ley-29402": {
     "kind": "ley-reforma",
     "label": "Ley 29402",
@@ -59,6 +71,12 @@
     "title": "Impide postular a condenados por delito doloso",
     "published": "2020-09-15"
   },
+  "ley-31118": {
+    "kind": "ley-reforma",
+    "label": "Ley 31118",
+    "title": "Elimina la inmunidad parlamentaria",
+    "published": "2021-02-06"
+  },
   "ley-31280": {
     "kind": "ley-reforma",
     "label": "Ley 31280",
@@ -70,6 +88,12 @@
     "label": "Ley 31305",
     "title": "Reforma del secreto bancario y la reserva tributaria",
     "published": "2021-07-23"
+  },
+  "tc-00019-2021": {
+    "kind": "sentencia-tc",
+    "label": "STC 00019-2021-PI/TC",
+    "title": "Declara inconstitucionales las Leyes 31280, 31304 y 31305",
+    "published": "2021-11-26"
   },
   "ley-31507": {
     "kind": "ley-reforma",
@@ -94,11 +118,5 @@
     "label": "Ley 32188",
     "title": "Persona con discapacidad",
     "published": "2024-12-11"
-  },
-  "tc-00019-2021": {
-    "kind": "sentencia-tc",
-    "label": "STC 00019-2021-PI/TC",
-    "title": "Declara inconstitucionales las Leyes 31280, 31304 y 31305",
-    "published": "2021-11-26"
   }
 }

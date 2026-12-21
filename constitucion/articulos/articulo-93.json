@@ -1,0 +1,44 @@
+{
+  "id": "art-93",
+  "label": "Artículo 93",
+  "heading": {
+    "text": "Inmunidad y prerrogativas de los congresistas",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1993-12-31",
+      "norm": "original",
+      "text": [
+        "Los congresistas representan a la Nación. No están sujetos a mandato imperativo ni a interpelación.",
+        "No son responsables ante autoridad ni órgano jurisdiccional alguno por las opiniones y votos que emiten en el ejercicio de sus funciones.",
+        "No pueden ser procesados ni presos sin previa autorización del Congreso o de la Comisión Permanente, desde que son elegidos hasta un mes después de haber cesado en sus funciones, excepto por delito flagrante, caso en el cual son puestos a disposición del Congreso o de la Comisión Permanente dentro de las veinticuatro horas, a fin de que se autorice o no la privación de la libertad y el enjuiciamiento."
+      ]
+    },
+    {
+      "from": "2021-02-07",
+      "norm": "ley-31118",
+      "text": [
+        "Los congresistas representan a la Nación. No están sujetos a mandato imperativo ni a interpelación.",
+        "No son responsables ante autoridad ni órgano jurisdiccional alguno por las opiniones y votos que emiten en el ejercicio de sus funciones. Los magistrados del Tribunal Constitucional y el Defensor del Pueblo gozan de las mismas prerrogativas que los congresistas.",
+        "El procesamiento por la comisión de delitos comunes imputados a congresistas de la República durante el ejercicio de su mandato es de competencia de la Corte Suprema de Justicia.",
+        "En caso de comisión de delitos antes de asumir el mandato, es competente el juez penal ordinario."
+      ],
+      "note": "Elimina la inmunidad parlamentaria: los congresistas ya no necesitan autorización del Congreso para ser procesados. Los delitos comunes durante el mandato los ve la Corte Suprema.",
+      "heading": "Prerrogativas de los congresistas, sin inmunidad para ser procesados"
+    },
+    {
+      "from": "2026-07-27",
+      "norm": "ley-31988",
+      "approx": true,
+      "text": [
+        "Los senadores y diputados representan a la Nación. No están sujetos a mandato imperativo ni a interpelación.",
+        "No son responsables ante autoridad ni órgano jurisdiccional alguno por las opiniones y votos que emiten en el ejercicio de sus funciones. Los magistrados del Tribunal Constitucional y el defensor del pueblo gozan de las mismas prerrogativas que los senadores y diputados.",
+        "El procesamiento por la comisión de delitos comunes imputados a los senadores o diputados durante el ejercicio de su mandato es de competencia de la Corte Suprema de Justicia.",
+        "En caso de comisión de delitos antes de asumir el mandato, es competente el juez penal ordinario."
+      ],
+      "note": "La reforma entró en vigor a partir de las elecciones generales de 2026; la fecha exacta está por confirmar.",
+      "heading": "Prerrogativas de senadores y diputados"
+    }
+  ]
+}
