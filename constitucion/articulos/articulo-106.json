@@ -1,0 +1,28 @@
+{
+  "id": "art-106",
+  "label": "Artículo 106",
+  "heading": {
+    "text": "Leyes orgánicas",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1993-12-31",
+      "norm": "original",
+      "text": [
+        "Mediante leyes orgánicas se regulan la estructura y el funcionamiento de las entidades del Estado previstas en la Constitución, así como también las otras materias cuya regulación por ley orgánica está establecida en la Constitución.",
+        "Los proyectos de ley orgánica se tramitan como cualquiera otra ley. Para su aprobación o modificación, se requiere el voto de más de la mitad del número legal de miembros del Congreso."
+      ]
+    },
+    {
+      "from": "2026-07-27",
+      "norm": "ley-31988",
+      "text": [
+        "Mediante leyes orgánicas se regulan la estructura y el funcionamiento de las entidades del Estado previstas en la Constitución, así como también las otras materias cuya regulación por ley orgánica está establecida en la Constitución.",
+        "Los proyectos de ley orgánica se tramitan como cualquiera otra ley. Para su aprobación o modificación, se requiere el voto de más de la mitad del número legal de miembros en ambas cámaras."
+      ],
+      "approx": true,
+      "note": "La mayoría exigida se cuenta en cada una de las dos cámaras. La reforma entró en vigor a partir de las elecciones generales de 2026; la fecha exacta está por confirmar."
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "id": "art-196",
+  "label": "Artículo 196",
+  "heading": {
+    "text": "Ciudades con régimen especial",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1993-12-31",
+      "norm": "original",
+      "text": [
+        "La capital de la República, las capitales de provincias con rango metropolitano y las capitales de departamento de ubicación fronteriza tienen régimen especial en la Ley Orgánica de Municipalidades.",
+        "El mismo tratamiento rige para la Provincia Constitucional del Callao y las provincias de frontera."
+      ],
+      "note": "Texto original de 1993, vigente hasta 2002. El SPIJ solo muestra el capítulo reemplazado, así que está tomado de otras ediciones; falta cotejarlo con El Peruano."
+    },
+    {
+      "from": "2002-03-08",
+      "norm": "ley-27680",
+      "text": [
+        "Son bienes y rentas de las municipalidades:"
+      ],
+      "status": "replaced",
+      "note": "La Ley 27680 reemplazó en 2002 todo el capítulo sobre descentralización. El régimen especial de la capital y las fronteras pasó al artículo 198.",
+      "heading": "Bienes y rentas de las municipalidades"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-196-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2002-03-08",
+          "norm": "ley-27680",
+          "text": [
+            "1. Los bienes muebles e inmuebles de su propiedad."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-196-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2002-03-08",
+          "norm": "ley-27680",
+          "text": [
+            "2. Los tributos creados por ley a su favor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-196-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2002-03-08",
+          "norm": "ley-27680",
+          "text": [
+            "3. Las contribuciones, tasas, arbitrios, licencias y derechos creados por Ordenanzas Municipales, conforme a ley."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-196-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2002-03-08",
+          "norm": "ley-27680",
+          "text": [
+            "4. Los derechos económicos que generen por las privatizaciones, concesiones y servicios que otorguen, conforme a ley."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-196-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2002-03-08",
+          "norm": "ley-27680",
+          "text": [
+            "5. Los recursos asignados del Fondo de Compensación Municipal, que tiene carácter redistributivo, conforme a ley."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-196-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "2002-03-08",
+          "norm": "ley-27680",
+          "text": [
+            "6. Las transferencias específicas que les asigne la Ley Anual de Presupuesto."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-196-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "2002-03-08",
+          "norm": "ley-27680",
+          "text": [
+            "7. Los recursos asignados por concepto de canon."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-196-inc-8",
+      "label": "Inciso 8",
+      "versions": [
+        {
+          "from": "2002-03-08",
+          "norm": "ley-27680",
+          "text": [
+            "8. Los recursos provenientes de sus operaciones financieras, incluyendo aquellas que requieran el aval del Estado, conforme a ley."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-196-inc-9",
+      "label": "Inciso 9",
+      "versions": [
+        {
+          "from": "2002-03-08",
+          "norm": "ley-27680",
+          "text": [
+            "9. Los demás que determine la ley."
+          ]
+        }
+      ]
+    }
+  ]
+}

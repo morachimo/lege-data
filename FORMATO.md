@@ -25,7 +25,7 @@ Las claves están en inglés porque las lee el código del sitio; los textos est
 | `inForce` | Fecha de entrada en vigencia del texto original |
 | `structure` | Títulos (`kind: "titulo"`) con sus capítulos (`kind: "capitulo"`). Cada capítulo lista sus artículos en orden (`articles: ["1", "2"]`). Un título sin capítulos lista sus artículos directamente. |
 
-Los epígrafes de títulos y capítulos (`heading`) se copian tal como están en el texto oficial.
+Los epígrafes de títulos y capítulos (`heading`) se copian tal como están en el texto oficial vigente. Si una reforma cambió el epígrafe, `note` dice qué norma lo hizo y cómo decía antes.
 
 ## `modificatorias.json`
 
@@ -110,7 +110,7 @@ Los artículos incorporados después de 1993 («7-A») también llevan sumilla d
 | `norm` | Clave en `modificatorias.json` de la norma que introdujo esta versión |
 | `text` | Un elemento por párrafo, copiado literalmente. Sin el rótulo «Artículo N.-». Los incisos sí llevan su número al inicio («5. A solicitar…»), tal como aparece en el texto oficial. |
 | `approx` | `true` si `from` está pendiente de verificar. El sitio muestra «≈». |
-| `status` | `void`: la norma fue declarada inconstitucional o no surtió efectos; la versión se conserva en el historial pero no cuenta como reforma. `restored`: vuelve el texto anterior. `replaced`: la norma sustituyó la disposición entera por otra sobre una materia distinta, conservando el número; el sitio no compara palabra por palabra con el texto anterior. Se usa en el Capítulo XIV, que la Ley 27680 reemplazó completo en 2002. |
+| `status` | `void`: la norma fue declarada inconstitucional o no surtió efectos; la versión se conserva en el historial pero no cuenta como reforma. `restored`: vuelve el texto anterior. `replaced`: la norma sustituyó la disposición entera por otra sobre una materia distinta, conservando el número; el sitio no compara palabra por palabra con el texto anterior. Se usa en el Capítulo XIV, que la Ley 27680 reemplazó completo en 2002, y en los incisos que cambian de materia cuando una reforma renumera la lista (artículos 101, 102, 154, 155 y 203). En ese caso, la `note` dice a qué número pasó el inciso anterior. |
 | `note` | Nota de Lege sobre esta versión, en sus propias palabras. Nunca se copian las notas ni remisiones del SPIJ. |
 | `heading` | Solo si con esta versión cambia la sumilla |
 | `checked` | Fecha en que se verificó la versión: el texto contra el SPIJ y la fecha contra El Peruano |
@@ -121,7 +121,7 @@ Cuando, en el texto original, un artículo tiene incisos seguidos de un párrafo
 
 ### Capítulo XIV: disposiciones sustituidas
 
-La Ley 27680 (2002) reemplazó todo el Capítulo XIV (artículos 188 a 199) con un texto nuevo que reutiliza los números para otras materias. Cada artículo conserva una sola línea de tiempo: su primera versión es el texto de 1993 y la de 2002 lleva `"status": "replaced"`, su propia sumilla (`heading`) y una `note` que lo explica. Las reformas posteriores a 2002 siguen como versiones normales.
+La Ley 27680 (2002) reemplazó todo el Capítulo XIV (artículos 188 a 199) con un texto nuevo que reutiliza los números para otras materias. Cada artículo conserva una sola línea de tiempo: su primera versión es el texto de 1993 y la de 2002 lleva `"status": "replaced"`, su propia sumilla (`heading`) y una `note` que lo explica. Las reformas posteriores a 2002 siguen como versiones normales. El SPIJ solo muestra el capítulo reemplazado, así que los textos de 1993 se tomaron de otras ediciones (Universidad de Georgetown y Acnur) y su `note` avisa que falta cotejarlos con El Peruano.
 
 Los incisos con sub-numerales (los numerales 1 a 5 dentro del inciso 5 del artículo 2) quedan como párrafos del inciso; solo los literales del inciso 24 son `parts` propias, porque cambian por separado.
 
@@ -141,7 +141,7 @@ Los `id` (`art-2`, `art-2-inc-24-a`, `titulo-1-cap-2`) forman las direcciones de
 
 - Se forman siempre igual: `art-N` para el artículo (`art-7-a` para el 7-A), `-inc-N` para el inciso y `-L` para el literal (`art-2-inc-24-a`), en minúsculas y con guiones.
 - Si un artículo o inciso se deroga, conserva su `id` y su archivo; su última versión lleva `"text": []`.
-- Si se renumera, el `id` sigue siendo el original y el cambio se explica en una `note`.
+- El `id` sigue al número, no a la materia. Si una reforma renumera una lista, cada inciso conserva el `id` de su número y una `note` explica qué cambió de lugar.
 - Un `id` derogado no se reutiliza para otra disposición.
 
 La exportación a Akoma Ntoso (estándar OASIS LegalDocML) deriva sus identificadores (`eId`) de estos, sin cambiarlos. Por ejemplo, `art-2` → `art_2`, `art-2-inc-1` → `art_2__para_1`, `art-2-inc-24-a` → `art_2__para_24__point_a`, `art-32-cierre` → `art_32__wrapUp`.

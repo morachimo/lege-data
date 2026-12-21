@@ -1,0 +1,26 @@
+{
+  "id": "art-99",
+  "label": "Artículo 99",
+  "heading": {
+    "text": "Acusación constitucional a altos funcionarios",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1993-12-31",
+      "norm": "original",
+      "text": [
+        "Corresponde a la Comisión Permanente acusar ante el Congreso: al Presidente de la República; a los representantes a Congreso; a los Ministros de Estado; a los miembros del Tribunal Constitucional; a los miembros del Consejo Nacional de la Magistratura; a los vocales de la Corte Suprema; a los fiscales supremos; al Defensor del Pueblo y al Contralor General por infracción de la Constitución y por todo delito que cometan en el ejercicio de sus funciones y hasta cinco años después de que hayan cesado en éstas."
+      ]
+    },
+    {
+      "from": "2026-07-27",
+      "norm": "ley-31988",
+      "text": [
+        "Corresponde a la Cámara de Diputados, de acuerdo con su reglamento, acusar ante el Senado: al presidente de la República; a los senadores; a los diputados; a los ministros de Estado; a los magistrados del Tribunal Constitucional; a los miembros de la Junta Nacional de Justicia; a los jueces de la Corte Suprema; a los fiscales supremos; al defensor del pueblo y al contralor general por infracción de la Constitución y por todo delito que cometan en el ejercicio de sus funciones y hasta cinco años después de que hayan cesado en éstas."
+      ],
+      "approx": true,
+      "note": "Acusa la Cámara de Diputados ante el Senado, en lugar de la Comisión Permanente ante el Congreso. La reforma entró en vigor a partir de las elecciones generales de 2026; la fecha exacta está por confirmar."
+    }
+  ]
+}

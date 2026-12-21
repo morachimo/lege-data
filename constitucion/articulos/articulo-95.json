@@ -1,0 +1,28 @@
+{
+  "id": "art-95",
+  "label": "Artículo 95",
+  "heading": {
+    "text": "El mandato es irrenunciable; sanciones disciplinarias",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1993-12-31",
+      "norm": "original",
+      "text": [
+        "El mandato legislativo es irrenunciable.",
+        "Las sanciones disciplinarias que impone el Congreso a los representantes y que implican suspensión de funciones no pueden exceder de ciento veinte días de legislatura."
+      ]
+    },
+    {
+      "from": "2026-07-27",
+      "norm": "ley-31988",
+      "text": [
+        "El mandato legislativo de senador o diputado es irrenunciable.",
+        "Las sanciones disciplinarias que imponen las cámaras a sus representantes y que implican suspensión de funciones no pueden exceder de ciento veinte días de legislatura."
+      ],
+      "approx": true,
+      "note": "Adapta el texto a las dos cámaras. La reforma entró en vigor a partir de las elecciones generales de 2026; la fecha exacta está por confirmar."
+    }
+  ]
+}

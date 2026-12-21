@@ -1,0 +1,30 @@
+{
+  "id": "art-197",
+  "label": "Artículo 197",
+  "heading": {
+    "text": "Autonomía y funciones de las regiones",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1993-12-31",
+      "norm": "original",
+      "text": [
+        "Las Regiones tienen autonomía política, económica y administrativa en los asuntos de su competencia.",
+        "Les corresponden, dentro de su jurisdicción, la coordinación y ejecución de los planes y programas socio-económicos regionales, así como la gestión de actividades y servicios inherentes al Estado, conforme a ley. Sus bienes y rentas propias se establecen en la ley.",
+        "Las Regiones apoyan a los gobiernos locales. No los sustituyen ni duplican su acción ni su competencia."
+      ],
+      "note": "Texto original de 1993, vigente hasta 2002. El SPIJ solo muestra el capítulo reemplazado, así que está tomado de otras ediciones; falta cotejarlo con El Peruano."
+    },
+    {
+      "from": "2002-03-08",
+      "norm": "ley-27680",
+      "text": [
+        "Las municipalidades promueven, apoyan y reglamentan la participación vecinal en el desarrollo local. Asimismo brindan servicios de seguridad ciudadana, con la cooperación de la Policía Nacional del Perú, conforme a ley."
+      ],
+      "status": "replaced",
+      "note": "La Ley 27680 reemplazó en 2002 todo el capítulo sobre descentralización. La autonomía de las regiones pasó a los artículos 191 y 192.",
+      "heading": "Participación vecinal y seguridad ciudadana"
+    }
+  ]
+}

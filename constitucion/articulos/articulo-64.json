@@ -1,0 +1,17 @@
+{
+  "id": "art-64",
+  "label": "Artículo 64",
+  "heading": {
+    "text": "Moneda extranjera",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1993-12-31",
+      "norm": "original",
+      "text": [
+        "El Estado garantiza la libre tenencia y disposición de moneda extranjera."
+      ]
+    }
+  ]
+}

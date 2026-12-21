@@ -1,0 +1,59 @@
+{
+  "id": "art-28",
+  "label": "Artículo 28",
+  "heading": {
+    "text": "Sindicatos, negociación colectiva y huelga",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1993-12-31",
+      "norm": "original",
+      "text": [
+        "El Estado reconoce los derechos de sindicación, negociación colectiva y huelga. Cautela su ejercicio democrático:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-28-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "1. Garantiza la libertad sindical."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-28-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "2. Fomenta la negociación colectiva y promueve formas de solución pacífica de los conflictos laborales.",
+            "La convención colectiva tiene fuerza vinculante en el ámbito de lo concertado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-28-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "3. Regula el derecho de huelga para que se ejerza en armonía con el interés social. Señala sus excepciones y limitaciones."
+          ]
+        }
+      ]
+    }
+  ]
+}

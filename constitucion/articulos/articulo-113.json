@@ -1,0 +1,84 @@
+{
+  "id": "art-113",
+  "label": "Artículo 113",
+  "heading": {
+    "text": "Causas de vacancia presidencial",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1993-12-31",
+      "norm": "original",
+      "text": [
+        "La Presidencia de la República vaca por:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-113-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "1. Muerte del Presidente de la República."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-113-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "2. Su permanente incapacidad moral o física, declarada por el Congreso."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-113-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "3. Aceptación de su renuncia por el Congreso."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-113-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "4. Salir del territorio nacional sin permiso del Congreso o no regresar a él dentro del plazo fijado. Y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-113-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "5. Destitución, tras haber sido sancionado por alguna de las infracciones mencionadas en el artículo 117 de la Constitución."
+          ]
+        }
+      ]
+    }
+  ]
+}

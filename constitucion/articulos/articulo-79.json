@@ -1,0 +1,32 @@
+{
+  "id": "art-79",
+  "label": "Artículo 79",
+  "heading": {
+    "text": "Límites al Congreso en gasto y tributos",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1993-12-31",
+      "norm": "original",
+      "text": [
+        "Los representantes ante el Congreso no tienen iniciativa para crear ni aumentar gastos públicos, salvo en lo que se refiere a su presupuesto.",
+        "El Congreso no puede aprobar tributos con fines predeterminados, salvo por solicitud del Poder Ejecutivo.",
+        "En cualquier otro caso, las leyes de índole tributaria referidas a beneficios o exoneraciones requieren previo informe del Ministerio de Economía y Finanzas.",
+        "Sólo por ley expresa, aprobada por dos tercios de los congresistas, puede establecerse selectiva y temporalmente un tratamiento tributario especial para una determinada zona del país."
+      ]
+    },
+    {
+      "from": "2026-07-27",
+      "norm": "ley-31988",
+      "text": [
+        "Los representantes ante el Congreso no tienen iniciativa para crear ni aumentar gastos públicos, salvo en lo que se refiere a su presupuesto.",
+        "El Congreso no puede aprobar tributos con fines predeterminados, salvo por solicitud del Poder Ejecutivo.",
+        "En cualquier otro caso, las leyes de índole tributaria referidas a beneficios o exoneraciones requieren previo informe del Ministerio de Economía y Finanzas. Su aprobación requiere de la votación de más de la mitad del número legal de miembros de cada cámara.",
+        "Sólo por ley expresa, aprobada en cada cámara por los dos tercios del número legal de sus miembros, puede establecerse selectiva y temporalmente un tratamiento tributario especial para una determinada zona del país."
+      ],
+      "approx": true,
+      "note": "Los beneficios tributarios requieren más de la mitad del número legal de cada cámara; el tratamiento especial para una zona, dos tercios de cada una. La reforma entró en vigor a partir de las elecciones generales de 2026; la fecha exacta está por confirmar."
+    }
+  ]
+}

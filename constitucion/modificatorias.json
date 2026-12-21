@@ -5,6 +5,18 @@
     "title": "Constitución Política del Perú de 1993",
     "published": "1993-12-30"
   },
+  "ley-26470": {
+    "kind": "ley-reforma",
+    "label": "Ley 26470",
+    "title": "Precisa el amparo y el hábeas data",
+    "published": "1995-06-12"
+  },
+  "ley-26472": {
+    "kind": "ley-reforma",
+    "label": "Ley 26472",
+    "title": "Canon calculado sobre todos los ingresos por recursos naturales",
+    "published": "1995-06-13"
+  },
   "ley-26657": {
     "kind": "ley-interpretativa",
     "label": "Ley 26657",
@@ -17,6 +29,30 @@
     "title": "Elimina la reelección presidencial inmediata",
     "published": "2000-11-05"
   },
+  "ley-27375": {
+    "kind": "ley-interpretativa",
+    "label": "Ley 27375",
+    "title": "Interpreta el artículo 115 sobre el encargo de la Presidencia",
+    "published": "2000-12-05"
+  },
+  "ley-27680": {
+    "kind": "ley-reforma",
+    "label": "Ley 27680",
+    "title": "Nuevo capítulo sobre descentralización",
+    "published": "2002-03-07"
+  },
+  "ley-28389": {
+    "kind": "ley-reforma",
+    "label": "Ley 28389",
+    "title": "Reforma de pensiones y aplicación de las leyes en el tiempo",
+    "published": "2004-11-17"
+  },
+  "ley-28390": {
+    "kind": "ley-reforma",
+    "label": "Ley 28390",
+    "title": "Gobiernos regionales: tributos propios e iniciativa legislativa",
+    "published": "2004-11-17"
+  },
   "ley-28480": {
     "kind": "ley-reforma",
     "label": "Ley 28480",
@@ -26,7 +62,7 @@
   "ley-28484": {
     "kind": "ley-reforma",
     "label": "Ley 28484",
-    "title": "Unifica las superintendencias en el artículo 91",
+    "title": "Unifica las superintendencias de banca y de AFP, y las de tributos y aduanas",
     "published": "2005-04-05"
   },
   "ley-28607": {
@@ -35,11 +71,23 @@
     "title": "Renuncia previa para postular a cargos de elección",
     "published": "2005-10-04"
   },
+  "ley-29401": {
+    "kind": "ley-reforma",
+    "label": "Ley 29401",
+    "title": "Presupuesto y Cuenta General de la República",
+    "published": "2009-09-08"
+  },
   "ley-29402": {
     "kind": "ley-reforma",
     "label": "Ley 29402",
     "title": "Ciento treinta congresistas",
     "published": "2009-09-08"
+  },
+  "ley-30305": {
+    "kind": "ley-reforma",
+    "label": "Ley 30305",
+    "title": "Prohíbe la reelección inmediata de gobernadores y alcaldes",
+    "published": "2015-03-10"
   },
   "ley-30558": {
     "kind": "ley-reforma",
@@ -52,6 +100,24 @@
     "label": "Ley 30588",
     "title": "Derecho de acceso al agua",
     "published": "2017-06-22"
+  },
+  "ley-30650": {
+    "kind": "ley-reforma",
+    "label": "Ley 30650",
+    "title": "Imprescriptibilidad de los casos más graves de corrupción",
+    "published": "2017-08-20"
+  },
+  "ley-30651": {
+    "kind": "ley-reforma",
+    "label": "Ley 30651",
+    "title": "El Poder Judicial puede demandar la inconstitucionalidad",
+    "published": "2017-08-20"
+  },
+  "ley-30738": {
+    "kind": "ley-reforma",
+    "label": "Ley 30738",
+    "title": "Nacionalidad de los hijos de peruanos nacidos en el exterior",
+    "published": "2018-03-14"
   },
   "ley-30904": {
     "kind": "ley-reforma",
@@ -74,8 +140,14 @@
   "ley-31042": {
     "kind": "ley-reforma",
     "label": "Ley 31042",
-    "title": "Impide postular a condenados por delito doloso",
+    "title": "Impide postular y ocupar cargos de confianza a condenados por delito doloso",
     "published": "2020-09-15"
+  },
+  "ley-31097": {
+    "kind": "ley-reforma",
+    "label": "Ley 31097",
+    "title": "No menos del 6 % del PBI para la educación",
+    "published": "2020-12-29"
   },
   "ley-31118": {
     "kind": "ley-reforma",
@@ -83,11 +155,23 @@
     "title": "Elimina la inmunidad parlamentaria",
     "published": "2021-02-06"
   },
+  "ley-31122": {
+    "kind": "ley-reforma",
+    "label": "Ley 31122",
+    "title": "Doble empleo temporal del personal de salud en emergencias",
+    "published": "2021-02-10"
+  },
   "ley-31280": {
     "kind": "ley-reforma",
     "label": "Ley 31280",
     "title": "Reforma del artículo 112",
     "published": "2021-07-16"
+  },
+  "ley-31304": {
+    "kind": "ley-reforma",
+    "label": "Ley 31304",
+    "title": "Reforma sobre el patrimonio cultural",
+    "published": "2021-07-23"
   },
   "ley-31305": {
     "kind": "ley-reforma",
@@ -95,11 +179,23 @@
     "title": "Reforma del secreto bancario y la reserva tributaria",
     "published": "2021-07-23"
   },
+  "ley-31355": {
+    "kind": "ley-interpretativa",
+    "label": "Ley 31355",
+    "title": "Interpreta la cuestión de confianza (artículos 132 y 133)",
+    "published": "2021-10-21"
+  },
   "tc-00019-2021": {
     "kind": "sentencia-tc",
     "label": "STC 00019-2021-PI/TC",
     "title": "Declara inconstitucionales las Leyes 31280, 31304 y 31305",
     "published": "2021-11-26"
+  },
+  "ley-31414": {
+    "kind": "ley-reforma",
+    "label": "Ley 31414",
+    "title": "Propiedad estatal de los bienes culturales no descubiertos",
+    "published": "2022-02-12"
   },
   "ley-31507": {
     "kind": "ley-reforma",
@@ -110,7 +206,7 @@
   "ley-31878": {
     "kind": "ley-reforma",
     "label": "Ley 31878",
-    "title": "Tecnologías de la información y la comunicación",
+    "title": "Acceso a internet y tecnologías de la información",
     "published": "2023-09-23"
   },
   "ley-31988": {
@@ -119,10 +215,22 @@
     "title": "Restablece la bicameralidad en el Congreso",
     "published": "2024-03-20"
   },
+  "ley-32145": {
+    "kind": "ley-reforma",
+    "label": "Ley 32145",
+    "title": "Doble empleo público de los profesionales de la salud",
+    "published": "2024-10-29"
+  },
   "ley-32188": {
     "kind": "ley-reforma",
     "label": "Ley 32188",
     "title": "Persona con discapacidad",
+    "published": "2024-12-11"
+  },
+  "ley-32189": {
+    "kind": "ley-reforma",
+    "label": "Ley 32189",
+    "title": "Reconoce al pueblo afroperuano",
     "published": "2024-12-11"
   }
 }

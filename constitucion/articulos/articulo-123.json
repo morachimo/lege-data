@@ -1,0 +1,58 @@
+{
+  "id": "art-123",
+  "label": "Artículo 123",
+  "heading": {
+    "text": "Funciones del presidente del Consejo de Ministros",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1993-12-31",
+      "norm": "original",
+      "text": [
+        "Al Presidente del Consejo de Ministros, quien puede ser ministro sin cartera, le corresponde:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-123-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "1. Ser, después del Presidente de la República, el portavoz autorizado del gobierno."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-123-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "2. Coordinar las funciones de los demás ministros."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-123-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "3. Refrendar los decretos legislativos, los decretos de urgencia y los demás decretos y resoluciones que señalan la Constitución y la ley."
+          ]
+        }
+      ]
+    }
+  ]
+}

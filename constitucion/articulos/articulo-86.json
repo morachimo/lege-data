@@ -1,0 +1,28 @@
+{
+  "id": "art-86",
+  "label": "Artículo 86",
+  "heading": {
+    "text": "Directorio del Banco Central de Reserva",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1993-12-31",
+      "norm": "original",
+      "text": [
+        "El Banco es gobernado por un Directorio de siete miembros. El Poder Ejecutivo designa a cuatro, entre ellos al Presidente. El Congreso ratifica a éste y elige a los tres restantes, con la mayoría absoluta del número legal de sus miembros.",
+        "Todos los directores del Banco son nombrados por el período constitucional que corresponde al Presidente de la República. No representan a entidad ni interés particular algunos. El Congreso puede removerlos por falta grave. En caso de remoción, los nuevos directores completan el correspondiente período constitucional."
+      ]
+    },
+    {
+      "from": "2026-07-27",
+      "norm": "ley-31988",
+      "text": [
+        "El Banco Central de Reserva es gobernado por un Directorio de siete miembros. El Poder Ejecutivo designa a cuatro, entre ellos al presidente. El Senado ratifica a éste y elige a los tres restantes con la mayoría absoluta del número legal de sus miembros.",
+        "Todos los directores del Banco Central de Reserva son nombrados por el período constitucional que corresponde al presidente de la República. No representan a entidad ni interés particular algunos. El Senado puede removerlos por falta grave con igual votación. En caso de remoción, los nuevos directores completan el correspondiente período constitucional."
+      ],
+      "approx": true,
+      "note": "El Senado ratifica al presidente del Directorio, elige a tres directores y puede removerlos. La reforma entró en vigor a partir de las elecciones generales de 2026; la fecha exacta está por confirmar."
+    }
+  ]
+}

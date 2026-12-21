@@ -1,0 +1,29 @@
+{
+  "id": "art-130",
+  "label": "Artículo 130",
+  "heading": {
+    "text": "Presentación del gabinete y voto de confianza",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1993-12-31",
+      "norm": "original",
+      "text": [
+        "Dentro de los treinta días de haber asumido sus funciones, el Presidente del Consejo concurre al Congreso, en compañía de los demás ministros, para exponer y debatir la política general del gobierno y las principales medidas que requiere su gestión. Plantea al efecto cuestión de confianza.",
+        "Si el Congreso no está reunido, el Presidente de la República convoca a legislatura extraordinaria."
+      ]
+    },
+    {
+      "from": "2026-07-27",
+      "norm": "ley-31988",
+      "text": [
+        "Dentro de los treinta días de haber asumido sus funciones, el presidente del Consejo concurre a la Cámara de Diputados, en compañía de los demás ministros, para exponer y debatir la política general del gobierno y las principales medidas que requiere su gestión. Esta exposición no da lugar al planteamiento de cuestión de confianza.",
+        "Si la Cámara de Diputados no está reunida, el presidente de la República convoca a legislatura extraordinaria."
+      ],
+      "approx": true,
+      "note": "El nuevo gabinete ya no pide la confianza al presentarse. La reforma entró en vigor a partir de las elecciones generales de 2026; la fecha exacta está por confirmar.",
+      "heading": "Presentación del gabinete ante la Cámara de Diputados"
+    }
+  ]
+}

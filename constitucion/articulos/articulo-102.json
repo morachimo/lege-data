@@ -1,0 +1,232 @@
+{
+  "id": "art-102",
+  "label": "Artículo 102",
+  "heading": {
+    "text": "Atribuciones del Congreso",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1993-12-31",
+      "norm": "original",
+      "text": [
+        "Son atribuciones del Congreso:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-102-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "1. Dar leyes y resoluciones legislativas, así como interpretar, modificar o derogar las existentes."
+          ]
+        },
+        {
+          "from": "2026-07-27",
+          "norm": "ley-31988",
+          "text": [
+            "1. Dar leyes y resoluciones legislativas, así como interpretar, modificar o derogar las existentes, de acuerdo con el Reglamento del Congreso y el de cada cámara."
+          ],
+          "approx": true,
+          "note": "Las leyes se dan de acuerdo con el Reglamento del Congreso y el de cada cámara. La reforma entró en vigor a partir de las elecciones generales de 2026; la fecha exacta está por confirmar."
+        }
+      ]
+    },
+    {
+      "id": "art-102-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "2. Velar por el respeto de la Constitución y de las leyes, y disponer lo conveniente para hacer efectiva la responsabilidad de los infractores."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-102-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "3. Aprobar los tratados, de conformidad con la Constitución."
+          ]
+        },
+        {
+          "from": "2026-07-27",
+          "norm": "ley-31988",
+          "text": [
+            "3. Aprobar el Presupuesto y la Cuenta General de la República."
+          ],
+          "approx": true,
+          "status": "replaced",
+          "note": "La Ley 31988 renumeró los incisos: el antiguo inciso 4 pasó a ser el inciso 3. La aprobación de tratados pasa al Senado (artículo 102-A). La reforma entró en vigor a partir de las elecciones generales de 2026; la fecha exacta está por confirmar."
+        }
+      ]
+    },
+    {
+      "id": "art-102-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "4. Aprobar el Presupuesto y la Cuenta General."
+          ]
+        },
+        {
+          "from": "2026-07-27",
+          "norm": "ley-31988",
+          "text": [
+            "4. Autorizar empréstitos, conforme a la Constitución."
+          ],
+          "approx": true,
+          "status": "replaced",
+          "note": "La Ley 31988 renumeró los incisos: el antiguo inciso 5 pasó a ser el inciso 4. La reforma entró en vigor a partir de las elecciones generales de 2026; la fecha exacta está por confirmar."
+        }
+      ]
+    },
+    {
+      "id": "art-102-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "5. Autorizar empréstitos, conforme a la Constitución."
+          ]
+        },
+        {
+          "from": "2026-07-27",
+          "norm": "ley-31988",
+          "text": [
+            "5. Ejercer el derecho de amnistía."
+          ],
+          "approx": true,
+          "status": "replaced",
+          "note": "La Ley 31988 renumeró los incisos: el antiguo inciso 6 pasó a ser el inciso 5. La reforma entró en vigor a partir de las elecciones generales de 2026; la fecha exacta está por confirmar."
+        }
+      ]
+    },
+    {
+      "id": "art-102-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "6. Ejercer el derecho de amnistía."
+          ]
+        },
+        {
+          "from": "2026-07-27",
+          "norm": "ley-31988",
+          "text": [
+            "6. Aprobar las leyes de demarcación territorial que proponga el Poder Ejecutivo conforme al proceso legislativo ordinario."
+          ],
+          "approx": true,
+          "status": "replaced",
+          "note": "La Ley 31988 renumeró los incisos: el antiguo inciso 7 pasó a ser el inciso 6. La reforma entró en vigor a partir de las elecciones generales de 2026; la fecha exacta está por confirmar."
+        }
+      ]
+    },
+    {
+      "id": "art-102-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "7. Aprobar la demarcación territorial que proponga el Poder Ejecutivo."
+          ]
+        },
+        {
+          "from": "2026-07-27",
+          "norm": "ley-31988",
+          "text": [
+            "7. Aprobar o modificar su reglamento."
+          ],
+          "approx": true,
+          "status": "replaced",
+          "note": "Atribución nueva. La Ley 31988 renumeró los incisos: el antiguo inciso 7 pasó a ser el inciso 6. La reforma entró en vigor a partir de las elecciones generales de 2026; la fecha exacta está por confirmar."
+        }
+      ]
+    },
+    {
+      "id": "art-102-inc-8",
+      "label": "Inciso 8",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "8. Prestar consentimiento para el ingreso de tropas extranjeras en el territorio de la República, siempre que no afecte, en forma alguna, la soberanía nacional."
+          ]
+        },
+        {
+          "from": "2026-07-27",
+          "norm": "ley-31988",
+          "text": [
+            "8. Ejercer las demás atribuciones que le señala la Constitución y las que son propias de la función legislativa."
+          ],
+          "approx": true,
+          "status": "replaced",
+          "note": "La Ley 31988 renumeró los incisos: el antiguo inciso 10 pasó a ser el inciso 8. El ingreso de tropas extranjeras lo autoriza ahora el Senado (artículo 102-A). La reforma entró en vigor a partir de las elecciones generales de 2026; la fecha exacta está por confirmar."
+        }
+      ]
+    },
+    {
+      "id": "art-102-inc-9",
+      "label": "Inciso 9",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "9. Autorizar al Presidente de la República para salir del país."
+          ]
+        },
+        {
+          "from": "2026-07-27",
+          "norm": "ley-31988",
+          "text": [],
+          "approx": true,
+          "note": "La autorización para que el Presidente salga del país pasa al Senado (artículo 102-A). La reforma entró en vigor a partir de las elecciones generales de 2026; la fecha exacta está por confirmar."
+        }
+      ]
+    },
+    {
+      "id": "art-102-inc-10",
+      "label": "Inciso 10",
+      "versions": [
+        {
+          "from": "1993-12-31",
+          "norm": "original",
+          "text": [
+            "10. Ejercer las demás atribuciones que le señala la Constitución y las que son propias de la función legislativa."
+          ]
+        },
+        {
+          "from": "2026-07-27",
+          "norm": "ley-31988",
+          "text": [],
+          "approx": true,
+          "note": "La Ley 31988 renumeró los incisos: el antiguo inciso 10 pasó a ser el inciso 8. La reforma entró en vigor a partir de las elecciones generales de 2026; la fecha exacta está por confirmar."
+        }
+      ]
+    }
+  ]
+}

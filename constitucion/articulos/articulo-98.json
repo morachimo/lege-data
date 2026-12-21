@@ -1,0 +1,28 @@
+{
+  "id": "art-98",
+  "label": "Artículo 98",
+  "heading": {
+    "text": "Fuerza pública y recinto del Congreso",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1993-12-31",
+      "norm": "original",
+      "text": [
+        "El Presidente de la República está obligado a poner a disposición del Congreso los efectivos de las Fuerzas Armadas y de la Policía Nacional que demande el Presidente del Congreso.",
+        "Las Fuerzas Armadas y la Policía Nacional no pueden ingresar en el recinto del Congreso sino con autorización de su propio Presidente."
+      ]
+    },
+    {
+      "from": "2026-07-27",
+      "norm": "ley-31988",
+      "text": [
+        "El presidente de la República está obligado a poner a disposición del Congreso los efectivos de las Fuerzas Armadas y de la Policía Nacional que demande el presidente de cada cámara.",
+        "Las Fuerzas Armadas y la Policía Nacional no pueden ingresar a los recintos del Congreso sino con autorización de su propio presidente."
+      ],
+      "approx": true,
+      "note": "Adapta el texto a las dos cámaras. La reforma entró en vigor a partir de las elecciones generales de 2026; la fecha exacta está por confirmar."
+    }
+  ]
+}
