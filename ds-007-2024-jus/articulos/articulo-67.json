@@ -1,0 +1,42 @@
+{
+  "id": "art-67",
+  "label": "Artículo 67",
+  "heading": {
+    "text": "Sanciones administrativas",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-67-inc-1",
+      "label": "Párrafo 67.1",
+      "versions": [
+        {
+          "from": "2025-02-16",
+          "norm": "original",
+          "text": [
+            "67.1 De conformidad con el párrafo 35.2 del artículo 35 de la Ley, las personas jurídicas están sujetas a sanción de multa."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-67-inc-2",
+      "label": "Párrafo 67.2",
+      "versions": [
+        {
+          "from": "2025-02-16",
+          "norm": "original",
+          "text": [
+            "67.2 De acuerdo con la clasificación de la infracción, la autoridad competente aplica las siguientes multas, observando los criterios graduación previstos en la Ley N° 27444, Ley del Procedimiento Administrativo General:",
+            "67.2.1 Las infracciones leves se sancionan con multa hasta una (1) UIT.",
+            "67.2.2 Las infracciones graves se sancionan con multa no menor de una (1) UIT y hasta tres (3) UIT.",
+            "67.2.3 Las infracciones muy graves se sancionan con multa no menor de tres (3) UIT y hasta cinco (5) UIT."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

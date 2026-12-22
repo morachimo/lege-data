@@ -1,0 +1,41 @@
+{
+  "id": "art-3",
+  "label": "Artículo 3",
+  "heading": {
+    "text": "Principio de publicidad",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2002-08-04",
+      "norm": "original",
+      "text": [
+        "Todas las actividades y disposiciones de las entidades comprendidas en la presente Ley están sometidas al principio de publicidad.",
+        "Los funcionarios responsables de brindar la información correspondiente al área de su competencia deberán prever una adecuada infraestructura, así como la organización, sistematización y publicación de la información a la que se refiere esta Ley.",
+        "En consecuencia:",
+        "1. Toda información que posea el Estado se presume pública, salvo las excepciones expresamente previstas por el Artículo 15 de la presente Ley.",
+        "2. El Estado adopta medidas básicas que garanticen y promuevan la transparencia en la actuación de las entidades de la Administración Pública.",
+        "3. El Estado tiene la obligación de entregar la información que demanden las personas en aplicación del principio de publicidad.",
+        "La entidad pública designará al funcionario responsable de entregar la información solicitada."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2019-12-12",
+      "norm": "ds-021-2019-jus",
+      "text": [
+        "Todas las actividades y disposiciones de las entidades comprendidas en la presente Ley están sometidas al principio de publicidad.",
+        "Los funcionarios responsables de brindar la información correspondiente al área de su competencia deberán prever una adecuada infraestructura, así como la organización, sistematización y publicación de la información a la que se refiere esta Ley.",
+        "En consecuencia:",
+        "1. Toda información que posea el Estado se presume pública, salvo las excepciones expresamente previstas por el artículo 15 de la presente Ley.",
+        "2. El Estado adopta medidas básicas que garanticen y promuevan la transparencia en la actuación de las entidades de la Administración Pública.",
+        "3. El Estado tiene la obligación de entregar la información que demanden las personas en aplicación del principio de publicidad.",
+        "La entidad pública designará al funcionario responsable de entregar la información solicitada."
+      ],
+      "status": "renumbered",
+      "note": "El texto único ordenado de 2019 solo cambió mayúsculas, puntuación o erratas.",
+      "checked": "2026-12-22"
+    }
+  ]
+}

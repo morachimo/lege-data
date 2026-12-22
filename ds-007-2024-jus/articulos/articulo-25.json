@@ -1,0 +1,39 @@
+{
+  "id": "art-25",
+  "label": "Artículo 25",
+  "heading": {
+    "text": "Concepto de costos de reproducción",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-25-inc-1",
+      "label": "Párrafo 25.1",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "25.1 Los costos de reproducción son aquellos gastos directa y exclusivamente vinculados con la reproducción de la información solicitada. Se exigen cuando la forma o medio de entrega implica reproducir información en otro soporte."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-25-inc-2",
+      "label": "Párrafo 25.2",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "25.2 En ningún caso se puede incluir dentro de los costos de reproducción el pago por búsqueda en los archivos, remuneraciones e infraestructura que pueda implicar la entrega de información, ni cualquier otro concepto ajeno a la reproducción."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "art-61",
+  "label": "Artículo 61",
+  "heading": {
+    "text": "Sanciones a funcionarios/as y servidores/as",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-61-inc-1",
+      "label": "Párrafo 61.1",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "61.1 De acuerdo con la clasificación de la infracción, la autoridad competente aplica las siguientes sanciones, observando los criterios graduación de la sanción que resulten aplicables:",
+            "61.1.1 Las infracciones leves se sancionan con una amonestación escrita o una suspensión sin goce de haber entre diez (10) y treinta (30) días.",
+            "61.1.2 Las infracciones graves se sancionan con una suspensión sin goce de haber entre treinta y un (31) días hasta ciento veinte (120) días.",
+            "61.1.3 Las infracciones muy graves se sancionan con suspensión sin goce de haber entre ciento veintiún (121) días hasta ciento ochenta (180) días, o destitución o inhabilitación hasta por 2 años"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-61-inc-2",
+      "label": "Párrafo 61.2",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "61.2 En caso de reincidencia en la comisión de dos (02) infracciones leves, en un mismo año, la tercera infracción leve se sanciona como una infracción grave."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-61-inc-3",
+      "label": "Párrafo 61.3",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "61.3 En caso de reincidencia en la comisión de dos (02) infracciones graves, en un mismo año, la tercera infracción grave se sanciona como una infracción muy grave."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

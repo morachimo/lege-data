@@ -1,0 +1,53 @@
+{
+  "id": "art-53",
+  "label": "Artículo 53",
+  "heading": {
+    "text": "Obligación de reportar información para la elaboración y presentación del Informe anual",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-53-inc-1",
+      "label": "Párrafo 53.1",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "53.1 Para efectos de dar cumplimiento a lo dispuesto en el artículo 19 de la Ley, las entidades remiten a la Autoridad Nacional de Transparencia y Acceso a la Información Pública, según cronograma que esta última establezca, la información relativa a las solicitudes de acceso a la información gestionadas ante ellas."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-53-inc-2",
+      "label": "Párrafo 53.2",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "53.2 El incumplimiento de esta disposición por parte de las entidades acarrea la responsabilidad de su secretario/a general o quien haga sus veces."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-53-inc-3",
+      "label": "Párrafo 53.3",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "53.3 La Autoridad Nacional de Transparencia y Acceso a la Información Pública elabora y presenta el Informe anual al Congreso de la República hasta el último día hábil del mes de marzo de cada año siguiente."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

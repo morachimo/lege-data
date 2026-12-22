@@ -1,0 +1,31 @@
+{
+  "id": "art-28-ley-27806",
+  "label": "Artículo 28 (Ley 27806)",
+  "heading": {
+    "text": "Información Adicional al Marco Macroeconómico Multianual",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "numbers": {
+    "ds-043-2003-pcm": "31"
+  },
+  "versions": [
+    {
+      "from": "2002-08-04",
+      "norm": "original",
+      "text": [
+        "El Marco Macroeconómico Multianual deberá contener, además de lo dispuesto por el Artículo 10 de la Ley Nº 27245, Ley de Prudencia y Transparencia Fiscal, la siguiente información:",
+        "1. Un análisis sobre riesgos fiscales por variaciones sustanciales en los supuestos macroeconómicos, conteniendo una indicación sobre las medidas contingentes a adoptar ante éstas.",
+        "2. Una relación completa de las exoneraciones, subsidios y otros tipos de Gasto Tributario que el Sector Público mantenga, con un estimado del costo fiscal de cada uno de ellos, así como un estimado del costo total por región y por sector económico y social, según su naturaleza."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2015-01-01",
+      "norm": "ley-30099",
+      "text": [],
+      "note": "La Ley 30099, de responsabilidad y transparencia fiscal, derogó este artículo. El texto único ordenado de 2019 ya no lo recoge.",
+      "checked": "2026-12-22"
+    }
+  ]
+}

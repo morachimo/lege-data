@@ -1,0 +1,67 @@
+{
+  "id": "art-36",
+  "label": "Artículo 36",
+  "heading": {
+    "text": "Información contenida en correos electrónicos institucionales",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-36-inc-1",
+      "label": "Párrafo 36.1",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "36.1 La información contenida en las cuentas de correos electrónicos institucionales asignados a los/las funcionarios/as y servidores/as públicos es de acceso público, siempre que se trate de información institucional de naturaleza pública."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-36-inc-2",
+      "label": "Párrafo 36.2",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "36.2 El pedido de información debe ponerse en conocimiento de el/la funcionario/a o servidor/a público/a titular de la cuenta del correo electrónico institucional, quien debe proporcionar la información solicitada en su condición de funcionario/a poseedor/a."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-36-inc-3",
+      "label": "Párrafo 36.3",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "36.3 La Oficina de Tecnologías de la Información de la entidad o la que haga sus veces conserva la información de las cuentas de correos electrónicos institucionales asignadas a los/as funcionarios/as y servidores/as de su entidad siguiendo los lineamientos y directivas que para este efecto dicte la Secretaría de Gobierno y Transformación Digital de la Presidencia del Consejo de Ministros."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-36-inc-4",
+      "label": "Párrafo 36.4",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "36.4 No es de acceso público la información contenida en las cuentas de correos electrónicos institucionales que tengan carácter de secreta, reservada y confidencial, de acuerdo con lo previsto en los artículos 15, 15-A y 15-B de la Ley."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

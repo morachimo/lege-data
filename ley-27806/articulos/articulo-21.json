@@ -1,0 +1,33 @@
+{
+  "id": "art-21",
+  "label": "Artículo 21",
+  "heading": {
+    "text": "Conservación de la información",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "numbers": {
+    "ley-27806": "18"
+  },
+  "versions": [
+    {
+      "from": "2002-08-04",
+      "norm": "original",
+      "text": [
+        "En ningún caso la entidad de la Administración Pública podrá destruir la información que posea.",
+        "La entidad de la Administración Pública deberá remitir al Archivo Nacional la información que obre en su poder, en los plazos estipulados por la Ley de la materia.",
+        "El Archivo Nacional podrá destruir la información que no tenga utilidad pública, cuando haya transcurrido un plazo razonable durante el cual no se haya requerido dicha información y de acuerdo a la normatividad por la que se rige el Archivo Nacional."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2003-02-05",
+      "norm": "ley-27927",
+      "text": [
+        "Es responsabilidad del Estado crear y mantener registros públicos de manera profesional para que el derecho a la información pueda ejercerse a plenitud. En ningún caso la entidad de la Administración Pública podrá destruir la información que posea.",
+        "La entidad de la Administración Pública deberá remitir al Archivo Nacional la información que obre en su poder, en los plazos estipulados por la Ley de la materia. El Archivo Nacional podrá destruir la información que no tenga utilidad pública, cuando haya transcurrido un plazo razonable durante el cual no se haya requerido dicha información y de acuerdo a la normatividad por la que se rige el Archivo Nacional."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

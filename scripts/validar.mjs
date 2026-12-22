@@ -123,8 +123,9 @@ for (const work of works) {
     checkProvision(a, w);
     if (a.id !== `art-${num}`) fail(w, `el id debería ser "art-${num}"`);
     // un artículo que un texto único ordenado no recogió lleva el número de la norma original: 37-a-dl-654 es «Artículo 37-A (DL 654)»
-    const [, base, dl] = num.match(/^(.*?)(?:-dl-(\d+))?$/);
-    const label = `Artículo ${base.toUpperCase()}${dl ? ` (DL ${dl})` : ''}`;
+    // y 28-ley-27806 es «Artículo 28 (Ley 27806)»
+    const [, base, kind, norm] = num.match(/^(.*?)(?:-(dl|ley)-(\d+))?$/);
+    const label = `Artículo ${base.toUpperCase()}${norm ? ` (${kind === 'dl' ? 'DL' : 'Ley'} ${norm})` : ''}`;
     if (a.label !== label) fail(w, `el label debería ser "${label}"`);
     if (!listed.includes(num)) fail(w, 'no está listado en ningún capítulo de norma.json');
   }

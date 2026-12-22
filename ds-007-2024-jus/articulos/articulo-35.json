@@ -1,0 +1,39 @@
+{
+  "id": "art-35",
+  "label": "Artículo 35",
+  "heading": {
+    "text": "Admisión excepcional del recurso de apelación por omisión de su elevación por la entidad",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-35-inc-1",
+      "label": "Párrafo 35.1",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "35.1 Ante la falta de elevación del recurso de apelación descrito en el numeral 34.2 del artículo 34 del presente Reglamento, el/la solicitante puede comunicar al Tribunal de Transparencia y Acceso a la Información Pública la presentación de su recurso ante la entidad, adjuntando los documentos que acreditan dicha presentación."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-35-inc-2",
+      "label": "Párrafo 35.2",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "35.2 El Tribunal, en forma excepcional, y de corresponder, procederá a la admisión del recurso con la información alcanzada por el recurrente, sin perjuicio de la responsabilidad que acarrea la omisión de su elevación por el/la funcionario/a responsable de atender las solicitudes."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

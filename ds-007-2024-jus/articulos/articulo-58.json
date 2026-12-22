@@ -1,0 +1,133 @@
+{
+  "id": "art-58",
+  "label": "Artículo 58",
+  "heading": {
+    "text": "Infracciones muy graves",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2024-05-17",
+      "norm": "original",
+      "text": [
+        "Constituyen infracciones muy graves, las siguientes conductas:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-58-inc-1",
+      "label": "Párrafo 58.1",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "58.1 Sustraer, destruir, extraviar, alterar y/o mutilar, total o parcialmente, la información en poder del Estado o las solicitudes de acceso a la información pública."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-58-inc-2",
+      "label": "Párrafo 58.2",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "58.2 Emitir directivas, lineamientos y otras disposiciones de administración interna u órdenes que contravengan el régimen jurídico de la transparencia y el acceso a la información pública, incluyendo las emitidas por la Autoridad Nacional de Transparencia y Acceso a la Información Pública en el ejercicio de sus funciones; o, que tengan por efecto el incumplimiento de las obligaciones contenidas en dicho régimen."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-58-inc-3",
+      "label": "Párrafo 58.3",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "58.3 Impedir u obstaculizar a los/as funcionarios/as responsables en materia de transparencia y acceso a la información pública el cumplimiento de sus obligaciones en dichas materias."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-58-inc-4",
+      "label": "Párrafo 58.4",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "58.4 Sancionar, adoptar o promover la adopción de represalias de cualquier tipo contra los/as funcionarios/as responsables en materia de transparencia y acceso a la información pública, por cumplir con sus obligaciones."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-58-inc-5",
+      "label": "Párrafo 58.5",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "58.5 Incumplir con lo ordenado por el Tribunal de Transparencia y Acceso a la Información Pública en el ejercicio de sus funciones."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-58-inc-6",
+      "label": "Párrafo 58.6",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "58.6 Denegar solicitudes de acceso a la información sin expresar motivación, con motivación aparente o apartándose de los precedentes vinculantes, y doctrina jurisprudencial vinculante del Tribunal Constitucional; así como de los precedentes vinculantes del Tribunal de Transparencia y Acceso a la Información Pública y opiniones consultivas vinculantes de la Autoridad Nacional de Transparencia y Acceso a la Información Pública."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-58-inc-7",
+      "label": "Párrafo 58.7",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "58.7 No implementar o no mantener actualizado el registro de solicitudes de acceso a la información pública."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-58-inc-8",
+      "label": "Párrafo 58.8",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "58.8 No implementar o no mantener actualizado el registro de información secreta y reservada."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "art-48",
+  "label": "Artículo 48",
+  "heading": {
+    "text": "Competencia para regular sobre el Portal de Transparencia Estándar",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-48-inc-1",
+      "label": "Párrafo 48.1",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "48.1 La Autoridad Nacional de Transparencia y Acceso a la Información Pública es la encargada de supervisar el cumplimiento de la actualización del Portal de Transparencia Estándar, así como de emitir directivas y lineamientos que sean necesarios para el cumplimiento de las normas en el ámbito de su competencia."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-48-inc-2",
+      "label": "Párrafo 48.2",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "48.2 Toda modificación sobre la forma y contenido del Portal de Transparencia Estándar, debe ser consultada y/o coordinada con la Autoridad Nacional de Transparencia y Acceso a la Información Pública. La implementación del Portal de Transparencia Estándar se realiza de forma coordinada con la Secretaría de Gobierno y Transformación Digital de la Presidencia del Consejo de Ministros."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-48-inc-3",
+      "label": "Párrafo 48.3",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "48.3 Las entidades obligadas por la Ley, cuando corresponda, pueden adecuar el cumplimiento de la publicación de información en sus portales a su naturaleza, sus necesidades de información y la de los usuarios de sus servicios. A tales efectos pueden dictar la normativa interna complementaria para estos fines, en el marco de los lineamientos y/o directivas brindadas por la Autoridad Nacional de Transparencia y Acceso a la Información Pública, de las obligaciones de máxima transparencia y del incremento de los niveles de la misma."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

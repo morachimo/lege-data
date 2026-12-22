@@ -1,0 +1,49 @@
+{
+  "id": "art-60",
+  "label": "Artículo 60",
+  "heading": {
+    "text": "Infracciones leves",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2024-05-17",
+      "norm": "original",
+      "text": [
+        "Constituyen infracciones leves, las siguientes conductas:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-60-inc-1",
+      "label": "Párrafo 60.1",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "60.1 No encauzar las solicitudes de acceso a la información pública al que hacen referencia los incisos a) y b) del artículo 11 de la Ley."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-60-inc-2",
+      "label": "Párrafo 60.2",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "60.2 Omitir la comunicación del uso del plazo al que hace referencia el inciso g) del artículo 11 de la ley."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

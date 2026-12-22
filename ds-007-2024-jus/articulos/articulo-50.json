@@ -1,0 +1,39 @@
+{
+  "id": "art-50",
+  "label": "Artículo 50",
+  "heading": {
+    "text": "Digitalización de documentos e información",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-50-inc-1",
+      "label": "Párrafo 50.1",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "50.1 Los procedimientos para la digitalización de documentos e información se realiza obligatoriamente conforme la normativa, políticas y lineamientos en materia de gobierno y transformación digital."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-50-inc-2",
+      "label": "Párrafo 50.2",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "50.2 En el caso de la digitalización de los documentos de archivo se realiza obligatoriamente conforme a la normativa emanada por el Sistema Nacional de Archivos."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

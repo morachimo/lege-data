@@ -1,0 +1,40 @@
+{
+  "id": "art-23",
+  "label": "Artículo 23",
+  "heading": {
+    "text": "Objeto",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "numbers": {
+    "ley-27806": "20"
+  },
+  "versions": [
+    {
+      "from": "2002-08-04",
+      "norm": "original",
+      "text": [
+        "Este título tiene como objeto fundamental otorgar mayor transparencia al manejo de las Finanzas Públicas, a través de la creación de mecanismos para acceder a la información de carácter fiscal, a fin de que los ciudadanos puedan ejercer supervisión sobre las Finanzas Públicas y permitir una adecuada rendición de cuentas.",
+        "El presente título utiliza los términos que se señala a continuación:",
+        "a) Información de finanzas públicas: aquella información referida a materia presupuestaria, financiera y contable del Sector Público.",
+        "b) Gasto Tributario: se refiere a las exenciones de la base tributaria, deducciones autorizadas de la renta bruta, créditos fiscales deducidos de los impuestos por pagar, deducciones de las tasas impositivas e impuestos diferidos.",
+        "c) Gobierno General y Sector Público Consolidado: Se utilizarán las definiciones establecidas en la Ley Nº 27245, Ley de Prudencia y Transparencia Fiscal."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2019-12-12",
+      "norm": "ds-021-2019-jus",
+      "text": [
+        "Este título tiene como objeto fundamental otorgar mayor transparencia al manejo de las Finanzas Públicas, a través de la creación de mecanismos para acceder a la información de carácter fiscal, a fin de que los ciudadanos puedan ejercer supervisión sobre las Finanzas Públicas y permitir una adecuada rendición de cuentas.",
+        "El presente título utiliza los términos que se señala a continuación:",
+        "a) Información de finanzas públicas: aquella información referida a materia presupuestaria, financiera y contable del Sector Público.",
+        "b) Gasto Tributario: se refiere a las exenciones de la base tributaria, deducciones autorizadas de la renta bruta, créditos fiscales deducidos de los impuestos por pagar, deducciones de las tasas impositivas e impuestos diferidos.",
+        "c) Gobierno General y Sector Público Consolidado: Se utilizarán las definiciones establecidas en el Decreto Legislativo Nº 1276, Decreto Legislativo que aprueba el Marco de la Responsabilidad y Transparencia Fiscal del Sector Público No Financiero."
+      ],
+      "status": "renumbered",
+      "note": "El texto único ordenado de 2019 reemplazó la cita de la Ley 27245 por la del Decreto Legislativo 1276.",
+      "checked": "2026-12-22"
+    }
+  ]
+}

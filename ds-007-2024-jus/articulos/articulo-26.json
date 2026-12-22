@@ -1,0 +1,39 @@
+{
+  "id": "art-26",
+  "label": "Artículo 26",
+  "heading": {
+    "text": "Liquidación del costo de reproducción",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-26-inc-1",
+      "label": "Párrafo 26.1",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "26.1 La entidad notifica al/a la solicitante la liquidación del costo de reproducción que contiene la información requerida, como máximo, hasta el noveno día de recibida la solicitud."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-26-inc-2",
+      "label": "Párrafo 26.2",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "26.2 El/la solicitante debe cancelar dicho monto acercándose a la entidad o través de los mecanismos de pago a distancia o pagos digitales que cada entidad ponga a disposición de los/as solicitantes. El pago efectuado deberá ponerse en conocimiento de la entidad, a efectos que se efectúe la reproducción correspondiente y pueda entregar la información dentro del plazo establecido por la Ley."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

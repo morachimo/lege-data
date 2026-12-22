@@ -1,0 +1,28 @@
+{
+  "id": "art-9",
+  "label": "Artículo 9",
+  "heading": {
+    "text": "Personas jurídicas sujetas al régimen privado que prestan servicios públicos",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2002-08-04",
+      "norm": "original",
+      "text": [
+        "Las personas jurídicas sujetas al régimen privado descritas en el inciso 8 del Artículo I del Título Preliminar de la Ley Nº 27444 que gestionen servicios públicos o ejerzan funciones administrativas del sector público bajo cualquier modalidad, sólo están obligadas a facilitar la información referida a la prestación de los mismos a sus respectivos organismos supervisores, a efectos que éstos puedan cumplir con las obligaciones establecidas en esta Ley.",
+        "Cuando las personas jurídicas de que trata el párrafo anterior no estén en condiciones de satisfacer determinados requerimientos y solicitudes para el aprovechamiento, goce o instalación de dichos servicios, deben informar por escrito a los solicitantes que hicieron el requerimiento también por escrito, acerca de los fundamentos de política, técnicos o económicos, así como de las limitaciones existentes y sus causas. Además están obligadas a suministrar la información y ofrecer las explicaciones escritas necesarias a los usuarios que así lo requieran, en relación a la tarifa del servicio que les sea aplicada."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2003-02-05",
+      "norm": "ley-27927",
+      "text": [
+        "Las personas jurídicas sujetas al régimen privado descritas en el inciso 8) del Artículo I del Título Preliminar de la Ley Nº 27444 que gestionen servicios públicos o ejerzan funciones administrativas del sector público bajo cualquier modalidad están obligadas a informar sobre las características de los servicios públicos que presta, sus tarifas y sobre las funciones administrativas que ejerce."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "art-43",
+  "label": "Artículo 43",
+  "heading": {
+    "text": "Obligaciones mínimas de transparencia",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-43-inc-1",
+      "label": "Párrafo 43.1",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "43.1 De acuerdo con los artículos 1, 3 y el inciso 5 del artículo 5 de la Ley, la publicación de información que se encuentra expresamente prevista por la Ley, en el presente Reglamento y en otras normas que versen sobre la materia, constituyen obligaciones mínimas y meramente enunciativas."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-43-inc-2",
+      "label": "Párrafo 43.2",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "43.2 Las entidades pueden publicar en su Portal de Transparencia Estándar toda aquella información adicional que incremente los niveles de transparencia y resulte útil y oportuna para los ciudadanos, como manifestación de la transparencia proactiva."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-43-inc-3",
+      "label": "Párrafo 43.3",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "43.3 Cualquier evaluación que se haga del cumplimiento de las obligaciones de publicar información en los portales, toma en cuenta en su valoración, el incremento de los niveles de transparencia respecto de la obligación mínima establecida expresamente en las normas correspondientes."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

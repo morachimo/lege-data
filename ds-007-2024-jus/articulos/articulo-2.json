@@ -1,0 +1,197 @@
+{
+  "id": "art-2",
+  "label": "Artículo 2",
+  "heading": {
+    "text": "Obligaciones de el/la funcionario/a responsable de atender las solicitudes de acceso a la información",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2024-05-17",
+      "norm": "original",
+      "text": [
+        "Las obligaciones de el/la funcionario/a responsable de atender las solicitudes de acceso a la información, bajo responsabilidad, son las siguientes:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-2-inc-1",
+      "label": "Párrafo 2.1",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "2.1 Atender las solicitudes de acceso a la información dentro de los plazos establecidos por la Ley, para lo cual debe hacer seguimiento del cumplimiento de los plazos por parte de el/la responsable del área poseedora de la información; así como, los pedidos de acceso directo."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-2",
+      "label": "Párrafo 2.2",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "2.2 Requerir la información al área de la entidad que la haya creado u obtenido, o que la tenga en su posesión o control."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-3",
+      "label": "Párrafo 2.3",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "2.3 Comunicar el uso de la prórroga, cuando el/la responsable del área poseedora disponga que se haga uso de ella."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-4",
+      "label": "Párrafo 2.4",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "2.4 Elaborar la liquidación del costo de reproducción y comunicar al/a la solicitante su puesta a disposición."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-5",
+      "label": "Párrafo 2.5",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "2.5 Entregar la información al/a la solicitante, previa verificación de la cancelación del costo de reproducción."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-6",
+      "label": "Párrafo 2.6",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "2.6 En caso la solicitud de información deba ser rechazada por alguna de las razones previstas en la Ley, debe comunicar por escrito al/a la solicitante la respuesta denegatoria de el/la responsable del área poseedora, para lo cual debe revisar si esta se sustenta en lo dispuesto en el numeral 4.4 del presente Reglamento. Esta obligación también comprende revisar si la respuesta a la solicitud es completa."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-7",
+      "label": "Párrafo 2.7",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "2.7 Identificar los defectos u omisiones en los requisitos obligatorios de la solicitud, salvo cuando se trate de la expresión concreta y precisa del pedido de información; y requerir la subsanación. Si el defecto en la expresión concreta y precisa del pedido de información es evidente o dicho requisito se omite, debe requerir la subsanación."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-8",
+      "label": "Párrafo 2.8",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "2.8 Encauzar la solicitud a la entidad obligada o hacia aquella que la posea cuando la entidad no esté obligada a poseer la información solicitada, y comunicar dicho encauzamiento al/a la solicitante, de acuerdo con el artículo 20 del presente Reglamento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-9",
+      "label": "Párrafo 2.9",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "2.9 Comunicar a la Secretaría Técnica de Procedimientos Administrativos Disciplinarios u órgano que haga sus veces de la entidad que corresponda, las presuntas conductas infractoras de el/la responsable del área poseedora, que impidan la atención de las solicitudes de acceso a la información pública."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-10",
+      "label": "Párrafo 2.10",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "2.10 En caso se presenten los recursos de apelación ante la entidad que denegó el acceso a la información, sin ninguna calificación previa, debe elevarlos al Tribunal junto con el expediente administrativo generado en la atención de la solicitud de acceso a la información pública, dentro de los dos (2) días hábiles siguientes a la presentación, teniendo en consideración los artículos 130 y 135 de la Ley Nº 27444, Ley del Procedimiento Administrativo General."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-11",
+      "label": "Párrafo 2.11",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "2.11 Elevar al Tribunal los descargos formulados por el/la funcionario/a responsable del área poseedora de la información junto con el expediente administrativo generado en la atención de la solicitud de acceso a la información pública. El expediente se acompañará siempre que no se haya remitido con el recurso. En caso el recurso de apelación se refiere a sus funciones debe formular descargos sobre dicho extremo."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-12",
+      "label": "Párrafo 2.12",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "2.12 Implementar y/o actualizar un registro de solicitudes de acceso a la información pública, el cual debe contener, como mínimo, la siguiente información: el nombre de el/la solicitante, la información solicitada, las fechas de presentación y atención de la solicitud, el plazo en que se atendió la solicitud, indicación del uso o no de la prórroga, el tipo de respuesta que se brindó a la solicitud y, de ser el caso, las razones por las que se denegó la solicitud. Asimismo, en caso la respuesta se haya brindado fuera del plazo legal, las razones de este retardo. El registro debe contener un apartado en el que se puedan consignar las observaciones que los/las funcionarios/as responsables consideren relevantes para explicar el tratamiento otorgado a una solicitud de información. Las entidades pueden utilizar tecnologías digitales para implementar este registro. Entiéndase por tipo de respuesta que se brindó a la solicitud a aquella en la que el/la solicitante recibió alguna de las siguientes comunicaciones de la entidad pública:",
+            "2.12.1 Se entregó la información al/a la solicitante en el plazo legal o en la fecha de la prórroga.",
+            "2.12.2 Se entregó la información al/a la solicitante fuera del plazo legal o de la fecha de la prórroga.",
+            "2.12.3 Se denegó de manera expresa la información al/a la solicitante, por razones señaladas en la Ley. En este supuesto también comprende a las solicitudes encauzadas a otra entidad.",
+            "2.12.4 Se requirió al/a la solicitante que subsane el defecto u omisión de los requisitos obligatorios de la solicitud, y no lo subsanó.",
+            "2.12.5 Se puso a disposición de el/la solicitante la liquidación de los costos de reproducción, y no la canceló.",
+            "2.12.6 Se puso a disposición de el/la solicitante la información, y no la recogió.",
+            "2.12.7 La comunicación de el/la solicitante a la entidad pública informando su desistimiento a la solicitud formulada.",
+            "No comprende la respuesta posterior de la entidad pública brindada en cumplimiento de una orden del Tribunal de Transparencia y Acceso a la Información Pública, a partir de la resolución de un recurso de apelación; ni de una orden judicial, a partir de la sentencia emitida en un proceso de hábeas data."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "art-44",
+  "label": "Artículo 44",
+  "heading": {
+    "text": "Características de la información publicada en el Portal de Transparencia Estándar",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-44-inc-1",
+      "label": "Párrafo 44.1",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "44.1 Toda la información que se publica en el Portal de Transparencia Estándar debe observar las siguientes características:",
+            "44.1.1 Debe ser redactada y presentada teniendo en cuenta la necesidad de información de los/as usuarios/as de los servicios que brinda la entidad.",
+            "44.1.2 Debe ser publicada, cuando sea posible, en formato de datos abiertos reutilizables. En caso la información se presente en otros formatos, se priorizará aquellos que permitan realizar búsquedas en el contenido del documento.",
+            "44.1.3 Debe ser redactada en un lenguaje que utilice expresiones simples, claras y directas.",
+            "44.1.4 Debe privilegiar las estructuras gramaticales simples, frases cortas, sin afectar la calidad de la información, y hacer uso del lenguaje técnico sólo cuando sea estrictamente necesario.",
+            "44.1.5 Debe contener un glosario explicativo de la terminología técnica que utilice la entidad en el ámbito de sus funciones.",
+            "44.1.6 Debe ser cierta, completa y actualizada, bajo responsabilidad de el/la funcionario/a responsable del área poseedora y de el/la funcionario/a responsable de implementar y actualizar el Portal de Transparencia Estándar, de acuerdo al ámbito de sus competencias, y de el/la titular de la entidad, cuando corresponda."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-44-inc-2",
+      "label": "Párrafo 44.2",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "44.2 La información publicada en los Portales de Transparencia Estándar de las entidades de la Administración Pública a la que alude la Ley Nº 29091, Ley que modifica el párrafo 38.3 del Artículo 38 de la Ley Nº 27444, Ley del Procedimiento Administrativo General, y establece la publicación de diversos dispositivos legales en el Portal del Estado Peruano y en portales institucionales, y su reglamento tienen carácter y valor oficial."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

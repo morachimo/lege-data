@@ -1,0 +1,31 @@
+{
+  "id": "art-1",
+  "label": "Artículo 1",
+  "heading": {
+    "text": "Alcance de la Ley",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2002-08-04",
+      "norm": "original",
+      "text": [
+        "La presente Ley tiene por finalidad promover la transparencia de los actos del Estado y regular el derecho fundamental del acceso a la información consagrado en el numeral 5 del Artículo 2 de la Constitución Política del Perú.",
+        "El derecho de acceso a la información de los Congresistas de la República se rige conforme a lo dispuesto por la Constitución Política del Perú y el Reglamento del Congreso."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2019-12-12",
+      "norm": "ds-021-2019-jus",
+      "text": [
+        "La presente Ley tiene por finalidad promover la transparencia de los actos del Estado y regular el derecho fundamental del acceso a la información consagrado en el numeral 5 del artículo 2 de la Constitución Política del Perú.",
+        "El derecho de acceso a la información de los Congresistas de la República se rige conforme a lo dispuesto por la Constitución Política del Perú y el Reglamento del Congreso."
+      ],
+      "status": "renumbered",
+      "note": "El texto único ordenado de 2019 solo cambió mayúsculas, puntuación o erratas.",
+      "checked": "2026-12-22"
+    }
+  ]
+}

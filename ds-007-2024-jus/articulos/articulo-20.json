@@ -1,0 +1,95 @@
+{
+  "id": "art-20",
+  "label": "Artículo 20",
+  "heading": {
+    "text": "Encauzamiento externo de la solicitud",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-20-inc-1",
+      "label": "Párrafo 20.1",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "20.1 De conformidad con el segundo párrafo del inciso b) del artículo 11 de la Ley, la entidad que no sea competente encauza la solicitud hacia la entidad obligada o hacia la que posea la información en un plazo máximo de cuatro (4) días hábiles, contados a partir del día siguiente de la recepción de la solicitud, más el término de la distancia. El encauzamiento externo de la solicitud se acredita con el cargo de recepción y/o registro de ingreso."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-20-inc-2",
+      "label": "Párrafo 20.2",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "20.2 En el mismo plazo se pone en conocimiento el encauzamiento al/a la solicitante, lo cual puede ser por escrito o por cualquier otro medio, siempre que se deje constancia de dicho acto. En dicha comunicación debe consignarse los datos necesarios para el seguimiento de su solicitud ante la entidad respectiva."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-20-inc-3",
+      "label": "Párrafo 20.3",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "20.3 Los/as funcionarios/as y entidades utilizan canales digitales para el encauzamiento de las solicitudes, en aquellos ámbitos geográficos donde se tenga acceso a los medios tecnológicos necesarios."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-20-inc-4",
+      "label": "Párrafo 20.4",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "20.4 El plazo de atención de la solicitud se empieza a computar a partir del día hábil siguiente de la recepción de la solicitud por la entidad competente para su atención."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-20-inc-5",
+      "label": "Párrafo 20.5",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "20.5 Si la entidad no puede identificar la ubicación de la información o la entidad que la posee, o esta última, no está comprendida en el artículo 2 de la Ley, únicamente informa esta situación al/a la solicitante en el plazo señalado en el numeral 20.1 del presente Reglamento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-20-inc-6",
+      "label": "Párrafo 20.6",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "20.6 Si la entidad requerida advierte que el/la solicitante conoce cuál es la entidad competente para atender su solicitud, y, aun así, la presenta a otra entidad, esta última no está obligada a encauzarla, correspondiendo únicamente informar de esta situación al/a la solicitante en el plazo señalado en el numeral 20.1 del presente Reglamento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

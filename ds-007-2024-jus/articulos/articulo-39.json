@@ -1,0 +1,59 @@
+{
+  "id": "art-39",
+  "label": "Artículo 39",
+  "heading": {
+    "text": "Registro de información secreta y reservada",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-39-inc-1",
+      "label": "Párrafo 39.1",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "39.1 Aquellas entidades que produzcan o posean información de acceso restringido llevan un registro de la misma, el cual se divide en información secreta e información reservada."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-39-inc-2",
+      "label": "Párrafo 39.2",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "39.2 En el Registro debe consignarse los siguientes datos, de acuerdo con su clasificación:",
+            "39.2.1 El número de la resolución de clasificación, y la fecha de la resolución por la cual se otorga dicho carácter a la información.",
+            "39.2.2 El número de la resolución y la fecha de expedición cuando el/la titular del sector o pliego, según corresponda, designa un/a funcionario/a de la entidad para realizar la labor de clasificación de la información restringida.",
+            "39.2.3 El nombre o la denominación asignada, así como el código que se da a la información con el objeto de proteger su contenido, el mismo que debe estar consignado en el documento protegido, con el objeto del cotejo respectivo para el momento en que se produzca la correspondiente desclasificación.",
+            "39.2.4 La fecha y la resolución por la cual el/la titular del sector o pliego, según corresponda, prorroga el carácter secreto de la información, por considerar que su divulgación puede poner en riesgo la seguridad de las personas, la integridad territorial y/o la subsistencia del régimen democrático, cuando ello corresponda.",
+            "39.2.5 El número, tipo de documento y la fecha con que se fundamenta ante el Consejo de Ministros el mantenimiento del carácter restringido de la información, cuando ello corresponda.",
+            "39.2.6 La fecha y la resolución de desclasificación de la información de carácter secreto, en el caso que se desclasifique antes del vencimiento del plazo, y de carácter reservado, en el caso que desaparezca la causa que motivó su clasificación, cuando ello corresponda."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-39-inc-3",
+      "label": "Párrafo 39.3",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "39.3 El registro de información secreta y reservada tiene naturaleza pública. Las entidades deben disponer su publicación en el Portal de Transparencia Estándar."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

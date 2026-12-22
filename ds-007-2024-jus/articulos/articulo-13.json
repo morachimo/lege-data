@@ -1,0 +1,77 @@
+{
+  "id": "art-13",
+  "label": "Artículo 13",
+  "heading": {
+    "text": "Requisitos obligatorios de la solicitud",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2024-05-17",
+      "norm": "original",
+      "text": [
+        "Los requisitos obligatorios de la solicitud de acceso a la información pública son los siguientes:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-13-inc-1",
+      "label": "Párrafo 13.1",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "13.1 Nombres y apellidos completos, número del documento de identificación que corresponda y domicilio."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-13-inc-2",
+      "label": "Párrafo 13.2",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "13.2 Expresión concreta y precisa del pedido de información."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-13-inc-3",
+      "label": "Párrafo 13.3",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "13.3 La forma o modalidad en la que el/la solicitante prefiere que la entidad le entregue la información de conformidad con lo dispuesto en la Ley. Si el/la solicitante autoriza expresamente que las comunicaciones y notificaciones se realicen vía correo electrónico u otro medio de transmisión de datos a distancia, pero no especifica ninguna forma o modalidad de entrega de la información, se permite su entrega por dichos medios. En el resto de los casos donde no se indique la forma o modalidad de entrega, esta se realiza a través de las copias simples reguladas en el Decreto Supremo N° 164-2020-PCM, que aprueba el Procedimiento Administrativo Estandarizado de Acceso a la Información Pública creada u obtenida por la entidad, que se encuentre en su posesión o bajo su control."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-13-inc-4",
+      "label": "Párrafo 13.4",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "13.4 En caso la solicitud se presente en la unidad de recepción documentaria de la entidad, la solicitud debe contener, además, la firma de el/la solicitante o huella digital, de no saber firmar o estar impedido de hacerlo. Este requisito no es exigible cuando la solicitud se presenta por canales diferentes a la unidad de recepción documentaria."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "art-29",
+  "label": "Artículo 29",
+  "heading": {
+    "text": "Información que debe publicar el Consejo Superior de Contrataciones y Adquisiciones del Estado (CONSUCODE)",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "numbers": {
+    "ley-27806": "26"
+  },
+  "versions": [
+    {
+      "from": "2002-08-04",
+      "norm": "original",
+      "text": [
+        "El CONSUCODE publicará, trimestralmente, información de las adquisiciones y contrataciones realizadas por las Entidades de la Administración Pública, cuyo valor referencial haya sido igual o superior a cincuenta (50) Unidades Impositivas Tributarias. Para tal fin, la información deberá estar desagregada por Pliego, cuando sea aplicable, detallando: el número del proceso, el valor referencial, el proveedor o contratista, el monto del contrato, las valorizaciones aprobadas, de ser el caso, el plazo contractual, el plazo efectivo de ejecución, y el costo final."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2019-12-12",
+      "norm": "ds-021-2019-jus",
+      "text": [
+        "El OSCE publicará, trimestralmente, información de las adquisiciones y contrataciones realizadas por las Entidades de la Administración Pública, cuyo valor referencial haya sido igual o superior a cincuenta (50) Unidades Impositivas Tributarias. Para tal fin, la información deberá estar desagregada por Pliego, cuando sea aplicable, detallando: el número del proceso, el valor referencial, el proveedor o contratista, el monto del contrato, las valorizaciones aprobadas, de ser el caso, el plazo contractual, el plazo efectivo de ejecución, y el costo final."
+      ],
+      "status": "renumbered",
+      "heading": "Información que debe publicar el Organismo Supervisor de las Contrataciones del Estado (OSCE)",
+      "note": "El texto único ordenado de 2019 cambió CONSUCODE por OSCE, el nombre que tenía la entidad en 2019.",
+      "checked": "2026-12-22"
+    }
+  ]
+}
