@@ -1,0 +1,46 @@
+{
+  "id": "art-18",
+  "label": "Artículo 18",
+  "heading": {
+    "text": "Actos contra el principio de adecuación social",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2008-07-26",
+      "norm": "original",
+      "text": [
+        "Consisten en la difusión de publicidad que tenga por efecto:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-18-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "a) Inducir a los destinatarios del mensaje publicitario a cometer un acto ilegal o un acto de discriminación u ofensa por motivo de origen, raza, sexo, idioma, religión, opinión, condición económica o de cualquier otra índole;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-18-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "b) Promocionar servicios de contenido erótico a un público distinto al adulto. La difusión de este tipo de publicidad solamente está permitida en prensa escrita de circulación restringida para adultos y, en el caso de radio y/o televisión, dentro del horario de una (1:00) a cinco (5:00) horas."
+          ]
+        }
+      ]
+    }
+  ]
+}

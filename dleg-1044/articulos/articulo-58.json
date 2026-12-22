@@ -1,0 +1,66 @@
+{
+  "id": "art-58",
+  "label": "Artículo 58",
+  "heading": {
+    "text": "Indemnización por daños y perjuicios",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-58-inc-1",
+      "label": "Numeral 58.1",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "58.1.- Cualquier perjudicado por actos de competencia desleal declarados por la Comisión o, en su caso, por el Tribunal, podrá demandar ante el Poder Judicial la pretensión civil de indemnización por daños y perjuicios contra los responsables identificados por el INDECOPI."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-58-inc-2",
+      "label": "Numeral 58.2",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "58.2.- Quienes hayan sido denunciados temeraria o falsamente, con dolo o negligencia, también podrán ejercitar dicha acción."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-58-inc-3",
+      "label": "Numeral 58.3",
+      "versions": [
+        {
+          "from": "2015-09-24",
+          "norm": "dleg-1205",
+          "text": [
+            "58.3.- En el supuesto mencionado en el numeral 58.1 precedente, el INDECOPI, previo acuerdo de su Consejo Directivo, se encuentra legitimado para iniciar, en defensa de los intereses difusos y de los intereses colectivos de los consumidores, un proceso judicial por indemnización por daños y perjuicios derivados de las conductas prohibidas por la presente norma, conforme a lo establecido por el artículo 82 del Código Procesal Civil. En este supuesto, se aplicará, en lo que corresponda, lo establecido por los artículos 130 y 131 de la Ley Nº 29571, Código de Protección y Defensa del Consumidor."
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2020-05-12",
+          "norm": "dleg-1510",
+          "text": [
+            "58.3 En el supuesto mencionado en el numeral 58.1, la Comisión, previo informe favorable de la Secretaría Técnica, remite lo actuado en el procedimiento administrativo a la Gerencia Legal para que esta inicie, en defensa de los intereses difusos y de los intereses colectivos de los consumidores, un proceso judicial por indemnización por daños y perjuicios derivados de las conductas prohibidas por la presente norma, conforme a lo establecido por el artículo 82 del Código Procesal Civil, para lo cual verifica la existencia de los presupuestos procesales correspondientes. Sin perjuicio de ello, los plazos, reglas, condiciones o restricciones particulares necesarios para el ejercicio de esta acción, son aprobados mediante lineamientos de la Comisión, a propuesta de la Secretaría Técnica."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "ley-31112",
+      "text": "La Ley 31112 derogó el Decreto Legislativo 1510 y volvió a aprobar el numeral 58.3 con las mismas palabras. Rige desde el 14 de junio de 2021 y por eso no figura como una versión nueva."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "art-9",
+  "label": "Artículo 9",
+  "heading": {
+    "text": "Actos de confusión",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-9-inc-1",
+      "label": "Numeral 9.1",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "9.1.- Consisten en la realización de actos que tengan como efecto, real o potencial, inducir a error a otros agentes en el mercado respecto del origen empresarial de la actividad, el establecimiento, las prestaciones o los productos propios, de manera tal que se considere que estos poseen un origen empresarial distinto al que realmente les corresponde."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-9-inc-2",
+      "label": "Numeral 9.2",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "9.2.- Los actos de confusión pueden materializarse mediante la utilización indebida de bienes protegidos por las normas de propiedad intelectual."
+          ]
+        }
+      ]
+    }
+  ]
+}

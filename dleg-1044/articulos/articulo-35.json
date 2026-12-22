@@ -1,0 +1,27 @@
+{
+  "id": "art-35",
+  "label": "Artículo 35",
+  "heading": {
+    "text": "Período de prueba",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2008-07-26",
+      "norm": "original",
+      "text": [
+        "El período de prueba no será menor de treinta (30) días hábiles y no podrá exceder de cien días (100) hábiles contados a partir del vencimiento del plazo para la contestación. Los gastos de actuación de las pruebas son de cargo de las partes que las ofrecen y no tienen naturaleza tributaria."
+      ]
+    },
+    {
+      "from": "2018-09-06",
+      "norm": "dleg-1391",
+      "text": [
+        "El período de prueba no puede exceder de cien días (100) hábiles contados a partir del vencimiento del plazo para la contestación. Los gastos de actuación de las pruebas son de cargo de las partes que las ofrecen y no tienen naturaleza tributaria."
+      ],
+      "note": "Se aplica también a los procedimientos que ya estaban en trámite.",
+      "checked": "2026-12-22"
+    }
+  ]
+}
