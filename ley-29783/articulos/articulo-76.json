@@ -1,0 +1,27 @@
+{
+  "id": "art-76",
+  "label": "Artículo 76",
+  "heading": {
+    "text": "Adecuación del trabajador al puesto de trabajo",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-08-21",
+      "norm": "original",
+      "text": [
+        "Los trabajadores tienen derecho a ser transferidos en caso de accidente de trabajo o enfermedad ocupacional a otro puesto que implique menos riesgo para su seguridad y salud, sin menoscabo de sus derechos remunerativos y de categoría."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2014-07-12",
+      "norm": "ley-30222",
+      "text": [
+        "Los trabajadores tienen derecho a ser transferidos en caso de accidente de trabajo o enfermedad ocupacional a otro puesto que implique menos riesgo para su seguridad y salud, sin menoscabo de sus derechos remunerativos y de categoría; salvo en el caso de invalidez absoluta permanente."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "art-41",
+  "label": "Artículo 41",
+  "heading": {
+    "text": "Objeto de la supervisión",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-08-21",
+      "norm": "original",
+      "text": [
+        "La supervisión permite:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-41-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "a) Identificar las fallas o deficiencias en el Sistema de Gestión de la Seguridad y Salud en el Trabajo."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-41-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "b) Adoptar las medidas preventivas y correctivas necesarias para eliminar o controlar los peligros asociados al trabajo."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-41-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "c) Prever el intercambio de información sobre los resultados de la seguridad y salud en el trabajo."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-41-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "d) Aportar información para determinar si las medidas ordinarias de prevención y control de peligros y riesgos se aplican y demuestran ser eficaces."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-41-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "e) Servir de base para la adopción de decisiones que tengan por objeto mejorar la identificación de los peligros y el control de los riesgos, y el Sistema de Gestión de la Seguridad y Salud en el Trabajo."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

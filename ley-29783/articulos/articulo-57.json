@@ -1,0 +1,50 @@
+{
+  "id": "art-57",
+  "label": "Artículo 57",
+  "heading": {
+    "text": "Evaluación de riesgos",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-08-21",
+      "norm": "original",
+      "text": [
+        "El empleador actualiza la evaluación de riesgos una vez al año como mínimo o cuando cambien las condiciones de trabajo o se hayan producido daños a la salud y seguridad en el trabajo.",
+        "Si los resultados de la evaluación de riesgos lo hacen necesarios, se realizan:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-57-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "a) Controles periódicos de la salud de los trabajadores y de las condiciones de trabajo para detectar situaciones potencialmente peligrosas."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-57-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "b) Medidas de prevención, incluidas las relacionadas con los métodos de trabajo y de producción, que garanticen un mayor nivel de protección de la seguridad y salud de los trabajadores."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

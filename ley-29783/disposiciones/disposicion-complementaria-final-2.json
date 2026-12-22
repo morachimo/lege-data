@@ -1,0 +1,25 @@
+{
+  "id": "disposicion-complementaria-final-2",
+  "label": "Segunda disposición complementaria final",
+  "heading": {
+    "text": "Transferencia de la fiscalización minera al Ministerio de Trabajo",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "2011-08-21",
+      "norm": "original",
+      "text": [
+        "Transfiérense las competencias de fiscalización minera, establecidas en la Ley 28964, Ley que transfiere competencias de supervisión y fiscalización de las actividades mineras al Osinerg, al Ministerio de Trabajo y Promoción del Empleo."
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "notes": [
+    {
+      "kind": "interpretacion-autentica",
+      "norm": "ley-29901",
+      "text": "La Ley 29901 precisó que la transferencia al Ministerio de Trabajo se limita a la supervisión, fiscalización y sanción en materia de seguridad y salud en el trabajo en los subsectores minería, electricidad e hidrocarburos."
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "art-80",
+  "label": "Artículo 80",
+  "heading": {
+    "text": "Efectos de la información en la política nacional",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-08-21",
+      "norm": "original",
+      "text": [
+        "El Ministerio de Trabajo y Promoción del Empleo es el encargado de aplicar, examinar y evaluar periódicamente la política nacional en seguridad y salud en el trabajo en base a la información en materia de:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-80-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "a) Registro, notificación e investigación de los accidentes e incidentes de trabajo y enfermedades ocupacionales en coordinación con el Ministerio de Salud."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-80-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "b) Registro, notificación e investigación de los incidentes peligrosos."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-80-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "c) Recopilación, análisis y publicación de estadísticas sobre accidentes de trabajo, enfermedades ocupacionales e incidentes peligrosos."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

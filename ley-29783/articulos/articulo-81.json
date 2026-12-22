@@ -1,0 +1,91 @@
+{
+  "id": "art-81",
+  "label": "Artículo 81",
+  "heading": {
+    "text": "Efectividad de la información",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-08-21",
+      "norm": "original",
+      "text": [
+        "La información en materia de accidentes de trabajo, enfermedades profesionales e incidentes peligrosos debe permitir:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-81-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "a) Prevenir los accidentes y los daños a la salud originados por el desarrollo de la actividad laboral o con ocasión de esta."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-81-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "b) Reforzar las distintas actividades nacionales de recolección de datos e integrarlas dentro de un sistema coherente y fidedigno en materia de accidentes de trabajo, enfermedades ocupacionales e incidentes peligrosos."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-81-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "c) Establecer los principios generales y procedimientos uniformes para el registro y la notificación de accidentes de trabajo, las enfermedades ocupacionales e incidentes peligrosos en todas las ramas de la actividad económica."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-81-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "d) Facilitar la preparación de estadísticas anuales en materia de accidentes de trabajo, enfermedades ocupacionales e incidentes peligrosos."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-81-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "e) Facilitar análisis comparativos para fines preventivos promocionales."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

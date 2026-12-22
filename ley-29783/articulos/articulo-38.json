@@ -1,0 +1,63 @@
+{
+  "id": "art-38",
+  "label": "Artículo 38",
+  "heading": {
+    "text": "Planificación del Sistema de Gestión de la Seguridad y Salud en el Trabajo",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-08-21",
+      "norm": "original",
+      "text": [
+        "La planificación, desarrollo y aplicación del Sistema de Gestión de la Seguridad y Salud en el Trabajo permite a la empresa:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-38-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "a) Cumplir, como mínimo, las disposiciones de las leyes y reglamentos nacionales, los acuerdos convencionales y otras derivadas de la práctica preventiva."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-38-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "b) Mejorar el desempeño laboral en forma segura."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-38-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "c) Mantener los procesos productivos o de servicios de manera que sean seguros y saludables."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}
