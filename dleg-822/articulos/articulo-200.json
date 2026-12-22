@@ -1,0 +1,45 @@
+{
+  "id": "art-200",
+  "label": "Artículo 200",
+  "heading": {
+    "text": "Levantamiento de las medidas cautelares",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1996-05-24",
+      "norm": "original",
+      "text": [
+        "Las providencias cautelares indicadas en el artículo anterior, serán levantadas por la autoridad judicial, siempre y cuando:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-200-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "a. La persona contra quien se decretó la medida presta caución suficiente, a juicio del Juez, para garantizar las resultas del proceso; o,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-200-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "b. El solicitante de las medidas no acredita haber iniciado el procedimiento conducente a una decisión sobre el fondo del asunto, en un plazo de treinta días contados a partir de su práctica o ejecución."
+          ]
+        }
+      ]
+    }
+  ]
+}

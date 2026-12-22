@@ -1,0 +1,97 @@
+{
+  "id": "art-58",
+  "label": "Artículo 58",
+  "heading": {
+    "text": "Quiénes se presumen coautores de la obra audiovisual",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1996-05-24",
+      "norm": "original",
+      "text": [
+        "Salvo pacto en contrario, se presume coautores de la obra audiovisual:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-58-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "a. El director o realizador."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-58-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "b. El autor del argumento."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-58-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "c. El autor de la adaptación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-58-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "d. El autor del guión y diálogos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-58-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "e. El autor de la música especialmente compuesta para la obra."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-58-inc-f",
+      "label": "Literal f",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "f. El dibujante, en caso de diseños animados."
+          ]
+        }
+      ]
+    }
+  ]
+}

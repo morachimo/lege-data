@@ -1,0 +1,97 @@
+{
+  "id": "art-197",
+  "label": "Artículo 197",
+  "heading": {
+    "text": "Qué comprende el cese de la actividad ilícita",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1996-05-24",
+      "norm": "original",
+      "text": [
+        "El cese de la actividad ilícita podrá comprender:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-197-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "a. La suspensión inmediata de la actividad infractora."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-197-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "b. La prohibición al infractor de reanudarla."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-197-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "c. El retiro del comercio de los ejemplares ilícitos y su entrega al titular de los derechos vulnerados, en su caso, o su destrucción."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-197-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "d. La inutilización de los moldes, planchas, matrices, negativos y demás elementos destinados a la reproducción de ejemplares ilícitos y, en caso necesario, la destrucción de tales instrumentos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-197-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "e. La incautación de los aparatos utilizados en la comunicación pública no autorizada."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-197-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1996-05-24",
+        "norm": "original",
+        "text": [
+          "El Juez podrá ordenar igualmente la publicación de la sentencia, a costa del infractor, en uno o varios periódicos."
+        ]
+      }
+    ]
+  }
+}

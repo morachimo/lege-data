@@ -1,0 +1,64 @@
+{
+  "id": "art-211",
+  "label": "Artículo 211",
+  "heading": {
+    "text": "Requisitos para la notificación efectiva del retiro o inhabilitación de acceso a contenidos protegidos",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-211-inc-1",
+      "label": "Numeral 211.1",
+      "versions": [
+        {
+          "from": "2026-02-08",
+          "norm": "dleg-1724",
+          "text": [
+            "211.1. El titular de un derecho de autor o un derecho conexo o quien ostente la cesión o la licencia exclusiva de los respectivos derechos o la entidad de gestión colectiva que los represente, que advierta la infracción de sus derechos en un sistema o una red, puede solicitar, por escrito de manera física o electrónica, al proveedor de servicios en el entorno digital que opere o administre tal sistema o red, el retiro o inhabilitación del acceso al contenido presuntamente infractor. Asimismo, la Dirección de Derecho de Autor del Indecopi, en su calidad de autoridad nacional en materia de derecho de autor y derechos conexos, está facultada para realizar, de oficio, notificaciones efectivas para el retiro o inhabilitación del acceso a contenidos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-211-inc-2",
+      "label": "Numeral 211.2",
+      "versions": [
+        {
+          "from": "2026-02-08",
+          "norm": "dleg-1724",
+          "text": [
+            "211.2. Dicha solicitud debe cumplir con todos los siguientes requisitos:",
+            "a) La identificación (nombres y apellidos o denominación o razón social), domicilio, número telefónico y dirección de correo electrónico del titular de los derechos de autor y/o derechos conexos que se alegan infringidos y/o, de corresponder, de la parte recurrente.",
+            "b) Indicar que el solicitante es el titular del derecho alegado como infringido o, que está autorizado para actuar en nombre del titular, si es una sociedad de gestión colectiva, o si actúa a través de la Dirección de Derecho de Autor del Indecopi, en calidad de autoridad nacional en materia de derecho de autor y derechos conexos. De igual manera, en caso la solicitud sea presentada por el titular de un derecho de autor o un derecho conexo, quien ostente la cesión o la licencia exclusiva de los respectivos derechos o la entidad de gestión colectiva que los represente, debe acompañar evidencia que acredite de forma razonable la titularidad de los derechos de autor o derechos conexos que se alegan infringidos, cuando ésta exista.",
+            "c) La información razonablemente suficiente que permita al proveedor de servicios en el entorno digital identificar las obras y/o creaciones protegidas por el derecho de autor y/o derechos conexos que se alega han sido infringidas. Si dentro de una única solicitud se indican muchas obras y/o creaciones protegidas por el derecho de autor y/o derechos conexos, que se encuentran en, o vinculadas con, un único sitio en línea o un sistema o red controlado por o para un único proveedor de servicios en el entorno digital, puede ser puesta a disposición una lista representativa de dichas obras o creaciones contenidas o vinculadas a la página web en cuestión.",
+            "d) La información suficientemente razonable que permita al proveedor de servicios en el entorno digital identificar y localizar el material que reside en un sistema o red controlado u operado por éste o para éste, el cual es reclamado de estar infringiendo o de ser el objeto de la actividad infractora, y el cual debe ser removido o cuyo acceso deber ser inhabilitado, así como la URL correspondiente al supuesto contenido infractor.",
+            "e) Señalar que cree, de buena fe, que el uso alegado que se le está dando al material no cuenta con la autorización del titular del derecho de autor y/o derechos conexos, la persona o entidad autorizada para actuar en su nombre o, la legislación.",
+            "f) La solicitud debe estar firmada por el titular del derecho de autor o derechos conexos, o la persona o entidad autorizada para actuar en su nombre o la Dirección de Derecho de Autor del INDECOPI. Cuando la solicitud se presente de manera electrónica, esta debe contar igualmente con la firma electrónica correspondiente, para lo cual el solicitante puede usar cualquiera de las modalidades de firma previstas en la regulación vigente sobre la materia.",
+            "g) Señalar que la información contenida en la solicitud es precisa."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-211-inc-3",
+      "label": "Numeral 211.3",
+      "versions": [
+        {
+          "from": "2026-02-08",
+          "norm": "dleg-1724",
+          "text": [
+            "211.3. Toda información contenida en la solicitud tiene carácter de declaración jurada. En caso la solicitud de retiro o inhabilitación de contenido no cuente con la totalidad de los requisitos, el proveedor de servicios en el entorno digital no tiene la obligación de procesar tal solicitud."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "dleg-1724",
+      "text": "Los proveedores de internet tuvieron noventa días calendario, contados desde el día siguiente a la publicación, para adecuarse a este título."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "art-183",
+  "label": "Artículo 183",
+  "heading": {
+    "text": "Qué es una infracción",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1996-05-24",
+      "norm": "original",
+      "text": [
+        "Se considera infracción la vulneración de cualquiera de las disposiciones contenidas en la presente ley."
+      ]
+    },
+    {
+      "from": "2016-12-31",
+      "norm": "dleg-1309",
+      "text": [
+        "Se considera infracción la vulneración de cualquiera de las disposiciones contenidas en la presente ley.",
+        "La responsabilidad administrativa derivada de los actos de infracción a la legislación en materia de derecho de autor y derechos conexos es objetiva."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

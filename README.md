@@ -15,6 +15,7 @@ Este repositorio solo tiene datos. El sitio web se genera a partir de ellos en u
 | `ley-29733/` | Ley de Protección de Datos Personales (2011), con los mismos archivos. |
 | `ds-016-2024-jus/` | El reglamento vigente de esa ley. `correspondencias.json` dice de dónde viene cada artículo y qué cambió. |
 | `ds-003-2013-jus/` | El reglamento anterior, derogado desde el 30 de marzo de 2025. |
+| `dleg-822/` | Ley sobre el Derecho de Autor (Decreto Legislativo 822, de 1996): 228 artículos y sus disposiciones. |
 | `codigo-civil/` | Código Civil (Decreto Legislativo 295, de 1984): 2,149 artículos. |
 | `codigo-procesal-civil/` | Código Procesal Civil (Decreto Legislativo 768, texto único ordenado de 1993): 872 artículos y sus disposiciones. |
 | `codigo-penal/` | Código Penal (Decreto Legislativo 635, de 1991): 663 artículos y sus disposiciones. |

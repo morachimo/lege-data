@@ -1,0 +1,84 @@
+{
+  "id": "art-150",
+  "label": "Artículo 150",
+  "heading": {
+    "text": "Criterios para valorar la solicitud",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1996-05-24",
+      "norm": "original",
+      "text": [
+        "Para valorar la concurrencia de las condiciones establecidas en el artículo anterior, se tendrán particularmente en cuenta:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-150-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "a. El número de titulares que se hayan comprometido a confiar la administración de sus derechos a la entidad solicitante, en caso de ser autorizada."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-150-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "b. El volumen del repertorio que se aspira a administrar y la presencia efectiva del mismo en las actividades realizadas por los usuarios más significativos durante el último año."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-150-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "c. La cantidad e importancia de los usuarios potenciales."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-150-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "d. La idoneidad de los estatutos y de los medios humanos, técnicos, financieros y materiales que se cuentan para el cumplimiento de sus fines."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-150-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "e. La posible efectividad de la gestión en el extranjero del repertorio que se aspira administrar, mediante probables contratos de representación recíproca con sociedades de la misma naturaleza que funcionen en el exterior."
+          ]
+        }
+      ]
+    }
+  ]
+}

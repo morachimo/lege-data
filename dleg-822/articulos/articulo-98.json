@@ -1,0 +1,97 @@
+{
+  "id": "art-98",
+  "label": "Artículo 98",
+  "heading": {
+    "text": "Reglas que se aplican si el contrato no dice otra cosa",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1996-05-24",
+      "norm": "original",
+      "text": [
+        "A falta de disposición expresa en el contrato, se entenderá que:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-98-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "a. La obra ya ha sido publicada con anterioridad."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-98-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "b. Se cede al editor el derecho por una sola edición, la cual deberá estar a disposición del público en el plazo de seis meses, desde la entrega del ejemplar al editor en condiciones adecuadas para la reproducción de la obra."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-98-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "c. Se entenderá que la obra será publicada en el idioma en el que está expresada la obra entregada por el autor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-98-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "d. El número mínimo de ejemplares que conforman la primera edición, es de mil."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-98-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "e. El número de ejemplares reservados al autor, a la crítica, a la promoción y a la sustitución de ejemplares defectuosos, es del cinco por ciento (5%) de la edición, hasta un máximo de cien ejemplares, distribuido proporcionalmente para cada uno de esos fines."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-98-inc-f",
+      "label": "Literal f",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "f. El autor deberá entregar el ejemplar original de la obra al editor, en el plazo de noventa días a partir de la fecha del contrato."
+          ]
+        }
+      ]
+    }
+  ]
+}

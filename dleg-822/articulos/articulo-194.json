@@ -1,0 +1,27 @@
+{
+  "id": "art-194",
+  "label": "Artículo 194",
+  "heading": {
+    "text": "Cálculo de las remuneraciones devengadas",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1996-05-24",
+      "norm": "original",
+      "text": [
+        "El monto de las remuneraciones devengadas será establecido conforme al valor que hubiera percibido el titular del derecho o la sociedad que lo represente, de haber autorizado su explotación.",
+        "El pago de los derechos de dichas remuneraciones en ningún caso supondrá la adquisición del derecho de autor por parte del infractor. En consecuencia, el infractor no quedará eximido de la obligación de proceder a regularizar su situación legal, obteniendo la correspondiente autorización o licencia pertinente."
+      ]
+    },
+    {
+      "from": "2018-09-06",
+      "norm": "dleg-1391",
+      "text": [
+        "El monto de las remuneraciones devengadas se establece conforme al valor que hubiera percibido el titular del derecho o la sociedad que lo represente.",
+        "El pago de los derechos de dichas remuneraciones en ningún caso supondrá la adquisición del derecho de autor o derecho conexo correspondiente por parte del infractor. En consecuencia, el infractor no quedará eximido de la obligación de proceder a regularizar su situación legal, obteniendo la correspondiente autorización o licencia pertinente."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

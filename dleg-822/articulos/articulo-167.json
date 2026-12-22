@@ -1,0 +1,85 @@
+{
+  "id": "art-167",
+  "label": "Artículo 167",
+  "heading": {
+    "text": "Cuándo se cancela el permiso de funcionamiento",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1996-05-24",
+      "norm": "original",
+      "text": [
+        "La sanción de cancelación del permiso de funcionamiento a una sociedad de gestión colectiva, solamente procederá en los casos siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-167-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "a. Si se comprueba que la autorización para funcionar se obtuvo mediante falsificación o alteración de datos o documentos, o de cualquier otra manera en fraude a la ley."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-167-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "b. Si sobreviniera o se pusiera de manifiesto algún hecho grave que pudiera haber originado la denegación del permiso de funcionamiento."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-167-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "c. Si se demostrara la imposibilidad para la entidad de cumplir con su objeto social."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-167-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "d. Si se reincidiera en una falta grave que ya hubiera sido motivo de sanción, dentro de los tres años anteriores a la reincidencia."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-167-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1996-05-24",
+        "norm": "original",
+        "text": [
+          "En cualquiera de los supuestos anteriores, deberá mediar un previo apercibimiento de la Oficina de Derechos de Autor, que fijará un plazo no mayor de tres meses para la subsanación o corrección correspondiente.",
+          "La revocación surtirá sus efectos a los treinta días de su publicación en la separata de Normas Legales del Diario Oficial El Peruano."
+        ]
+      }
+    ]
+  }
+}

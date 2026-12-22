@@ -1,0 +1,57 @@
+{
+  "id": "art-214",
+  "label": "Artículo 214",
+  "heading": {
+    "text": "Infracciones administrativas y medidas judiciales por uso indebido del mecanismo de notificaciones y contra notificaciones efectivas",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-214-inc-1",
+      "label": "Numeral 214.1",
+      "versions": [
+        {
+          "from": "2026-02-08",
+          "norm": "dleg-1724",
+          "text": [
+            "214.1 Constituye infracción administrativa el uso intencional de información falsa o la actuación de mala fe en una notificación o contra notificación efectiva, por parte de cualquier persona natural o jurídica."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-214-inc-2",
+      "label": "Numeral 214.2",
+      "versions": [
+        {
+          "from": "2026-02-08",
+          "norm": "dleg-1724",
+          "text": [
+            "214.2. Sin perjuicio de lo señalado en el numeral anterior, cualquier persona natural o jurídica que, intencionalmente, proporcione información falsa o actúe de mala fe respecto de una notificación o contra notificación efectiva, debe indemnizar los daños ocasionados a cualquier parte interesada como resultado de las acciones que el proveedor de servicios en el entorno digital adopte fundamentándose en dicha información o actuación de mala fe."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-214-inc-3",
+      "label": "Numeral 214.3",
+      "versions": [
+        {
+          "from": "2026-02-08",
+          "norm": "dleg-1724",
+          "text": [
+            "214.3. En el caso de las notificaciones efectivas efectuadas por la autoridad administrativa competente existe responsabilidad funcional cuando se realicen en base a información falsa o usada de mala fe y hayan sido utilizadas de manera intencional."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "dleg-1724",
+      "text": "Los proveedores de internet tuvieron noventa días calendario, contados desde el día siguiente a la publicación, para adecuarse a este título."
+    }
+  ]
+}

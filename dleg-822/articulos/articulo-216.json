@@ -1,0 +1,25 @@
+{
+  "id": "art-216",
+  "label": "Artículo 216",
+  "heading": {
+    "text": "Eximente de responsabilidad de los proveedores de servicios en el entorno digital por actuaciones de buena fe",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-02-08",
+      "norm": "dleg-1724",
+      "text": [
+        "Si el proveedor de servicios en el entorno digital, actuando de buena fe, retira o inhabilita el acceso a determinado material o contenido sobre la base de una notificación efectiva de infracción reclamada, dicho proveedor de servicios queda exento de responsabilidad frente a cualquier reclamo derivado de dicha actuación, siempre que haya cumplido con el mecanismo establecido en el artículo 212."
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "dleg-1724",
+      "text": "Los proveedores de internet tuvieron noventa días calendario, contados desde el día siguiente a la publicación, para adecuarse a este título."
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "art-196-a",
+  "label": "Artículo 196-A",
+  "heading": {
+    "text": "Elusión de medidas tecnológicas efectivas",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2008-06-29",
+      "norm": "dleg-1076",
+      "text": [
+        "Con el fin de proporcionar protección legal adecuada y recursos legales efectivos contra la elusión de medidas tecnológicas efectivas que los autores, los artistas intérpretes o ejecutantes y productores de fonogramas utilizan en relación con el ejercicio de sus derechos y para restringir actos no autorizados con respecto a sus obras, interpretaciones o ejecuciones y fonogramas, las acciones señaladas en el artículo anterior podrán estar dirigidas contra:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-196-a-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2008-06-29",
+          "norm": "dleg-1076",
+          "text": [
+            "a. Quienes eludan sin autorización cualquier medida tecnológica efectiva que los autores, artistas intérpretes o ejecutantes y productores de fonogramas utilicen en relación con el ejercicio de sus derechos para controlar el acceso a una obra, interpretación o ejecución o fonograma protegido."
+          ]
+        },
+        {
+          "from": "2009-01-15",
+          "norm": "ley-29316",
+          "text": [
+            "a) Quienes eludan sin autorización cualquier medida tecnológica efectiva que controle el acceso a una obra, interpretación o ejecución o fonograma protegidos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-196-a-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2008-06-29",
+          "norm": "dleg-1076",
+          "text": [
+            "b. Quienes fabriquen, importen distribuyan, ofrezcan al público, proporcionen o de otra manera comercialicen dispositivos, productos o componentes, u ofrezcan al público o proporcionen servicios, siempre y cuando:",
+            "I. sean promocionados, publicitados o comercializados con el propósito de eludir una medida tecnológica efectiva; o,",
+            "II. tengan un limitado propósito o uso de importancia comercial diferente al de eludir una medida tecnológica efectiva; o,",
+            "III. sean diseñados, producidos o ejecutados principalmente con el fin de permitir o facilitar la elusión de cualquier medida tecnológica efectiva."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "ley-29316",
+      "text": "El artículo se incorporó en 2008 sin sumilla. Esta ley se la puso en 2009."
+    }
+  ]
+}

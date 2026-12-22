@@ -1,0 +1,26 @@
+{
+  "id": "disposicion-final-1",
+  "label": "Primera disposición final",
+  "heading": {
+    "text": "Informe técnico previo en los delitos",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1996-05-24",
+      "norm": "original",
+      "text": [
+        "En los delitos contra los derechos de autor y derechos conexos, previamente a que el Ministerio Público emita acusación u opinión, según sea el caso, la Oficina de Derechos de Autor del Indecopi deberá emitir un informe técnico dentro del término de cinco días."
+      ]
+    },
+    {
+      "from": "2018-09-06",
+      "norm": "dleg-1391",
+      "text": [
+        "En los delitos contra los derechos de autor y derechos conexos, previamente a que el Ministerio Público emita acusación u opinión, según sea el caso, la Oficina de Derechos de Autor del Indecopi, en caso lo solicite el Ministerio Público, emitirá un informe técnico dentro del término de cinco (5) días hábiles. Dicho informe técnico no tiene la calidad de documento pericial ni testimonial, no estando sujeto a ratificación por parte del funcionario emisor del informe."
+      ],
+      "heading": "Informe técnico a pedido de la fiscalía",
+      "checked": "2026-12-22"
+    }
+  ]
+}

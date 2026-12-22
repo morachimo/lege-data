@@ -1,0 +1,92 @@
+{
+  "id": "art-209",
+  "label": "Artículo 209",
+  "heading": {
+    "text": "Condiciones para eximir de responsabilidad a los proveedores de acceso a Internet",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-02-08",
+      "norm": "dleg-1724",
+      "text": [
+        "Los proveedores de acceso a Internet no son considerados como responsables de infracciones al derecho de autor y a los derechos conexos cuando estas se deriven de la utilización de sus servicios por parte de un usuario, si cumplen las siguientes condiciones:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-209-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-02-08",
+          "norm": "dleg-1724",
+          "text": [
+            "a) No modifiquen el contenido que se transmite, o del cual se realice el simple almacenamiento intermedio y temporal en el curso de ello, a través de sus servicios a sus destinatarios. No se considera como modificación del contenido las operaciones técnicas de caching y aquellas necesarias para facilitar su transmisión o enrutamiento a través de la red, como por ejemplo la división de paquetes de datos, compresión de datos y conversión de protocolos, entre otras operaciones estrictamente técnicas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-209-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-02-08",
+          "norm": "dleg-1724",
+          "text": [
+            "b) No inicien la cadena de transmisión del contenido."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-209-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-02-08",
+          "norm": "dleg-1724",
+          "text": [
+            "c) No seleccionen el contenido o sus destinatarios."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-209-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2026-02-08",
+          "norm": "dleg-1724",
+          "text": [
+            "d) Adapten y no interfieran, alteren o eludan, las medidas tecnológicas de protección (incluyendo cifrados o marcas de agua) y de gestión de derechos de obras y/o creaciones protegidas, siempre que las mismas se hayan desarrollado mediante un proceso abierto y voluntario y en consenso entre los titulares de derechos de autor y/o derechos conexos y proveedores de servicios, que estén disponibles en términos razonables y no discriminatorios, y que no impliquen costos sustanciales ni cargas significativas que afecten la operatividad o el rendimiento a los sistemas o redes de los proveedores de acceso a Internet."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-209-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2026-02-08",
+          "norm": "dleg-1724",
+          "text": [
+            "e) Adopten e implementen políticas que establezcan causales aprobadas por el organismo regulador competente, para la terminación de las suscripciones de los infractores reincidentes. Estas políticas y/o causales deben de indicarse expresamente en todo contrato que se suscriba entre los proveedores de acceso a Internet y sus usuarios. Un infractor es calificado como reincidente cuando el proveedor de acceso a Internet tenga conocimiento efectivo de la persistencia de actividades infractoras vinculadas a una misma suscripción."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "dleg-1724",
+      "text": "Los proveedores de internet tuvieron noventa días calendario, contados desde el día siguiente a la publicación, para adecuarse a este título."
+    }
+  ]
+}
