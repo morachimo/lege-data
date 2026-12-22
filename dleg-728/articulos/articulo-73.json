@@ -1,0 +1,27 @@
+{
+  "id": "art-73",
+  "label": "Artículo 73",
+  "heading": {
+    "text": "Presentación y registro de los contratos",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1997-03-28",
+      "norm": "original",
+      "text": [
+        "Una copia de los contratos será presentada a la Autoridad Administrativa de Trabajo dentro de los quince días naturales de su celebración, para efectos de su conocimiento y registro.",
+        "La Autoridad Administrativa de Trabajo puede ordenar la verificación posterior de la veracidad de los datos consignados en la copia a que se refiere el párrafo precedente, a efectos de lo dispuesto en el inciso d) del Artículo 77, sin perjuicio de la multa que se puede imponer al empleador por el incumplimiento incurrido."
+      ]
+    },
+    {
+      "from": "2016-11-11",
+      "norm": "dleg-1246",
+      "text": [
+        "La Autoridad Administrativa de Trabajo podrá ordenar la verificación de los requisitos formales a que se refiere el artículo precedente, a efectos de lo dispuesto en el inciso d) del Artículo 77, sin perjuicio de la multa que se puede imponer al empleador por el incumplimiento incurrido."
+      ],
+      "heading": "Verificación de los requisitos formales",
+      "note": "Desde este cambio ya no hay que presentar una copia de cada contrato a la Autoridad de Trabajo."
+    }
+  ]
+}

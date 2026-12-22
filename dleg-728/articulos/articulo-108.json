@@ -1,0 +1,58 @@
+{
+  "id": "art-108",
+  "label": "Artículo 108",
+  "heading": {
+    "text": "Quiénes pueden acogerse a la reconversión",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1997-03-28",
+      "norm": "original",
+      "text": [
+        "Se podrán acoger a los programas de reconversión productiva, las siguientes categorías laborales:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-108-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "a) Los trabajadores cesantes como consecuencia de los procesos de reestructuración industrial y reconversión tecnológica;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-108-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "b) Los trabajadores asalariados que laboran en actividades consideradas predominantemente de carácter informal; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-108-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "c) Los trabajadores independientes que desarrollen sus actividades predominantemente en el Sector Informal Urbano (SIU)."
+          ]
+        }
+      ]
+    }
+  ]
+}

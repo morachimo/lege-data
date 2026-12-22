@@ -1,0 +1,61 @@
+{
+  "id": "art-102",
+  "label": "Artículo 102",
+  "heading": {
+    "text": "Requisitos para la autorización",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1997-03-28",
+      "norm": "original",
+      "text": [
+        "Para efecto de la autorización contemplada en el artículo anterior, a las solicitudes se deben acompañar los siguientes requisitos:"
+      ]
+    },
+    {
+      "from": "2002-01-10",
+      "norm": "ley-27626",
+      "text": [],
+      "note": "La Ley 27626, de intermediación laboral, derogó todo el título de las empresas especiales."
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-102-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "a) Escritura Pública de constitución"
+          ]
+        },
+        {
+          "from": "2002-01-10",
+          "norm": "ley-27626",
+          "text": []
+        }
+      ]
+    },
+    {
+      "id": "art-102-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "b) Acreditar un capital social pagado igual o superior a cinco UIT vigente en el momento de la constitución."
+          ]
+        },
+        {
+          "from": "2002-01-10",
+          "norm": "ley-27626",
+          "text": []
+        }
+      ]
+    }
+  ]
+}

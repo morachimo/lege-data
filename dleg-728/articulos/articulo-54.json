@@ -1,0 +1,58 @@
+{
+  "id": "art-54",
+  "label": "Artículo 54",
+  "heading": {
+    "text": "Contratos de naturaleza temporal",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1997-03-28",
+      "norm": "original",
+      "text": [
+        "Son contratos de naturaleza temporal:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-54-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "a) El contrato por inicio o lanzamiento de una nueva actividad;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-54-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "b) El contrato por necesidades del mercado;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-54-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "c) El contrato por reconversión empresarial."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "art-35",
+  "label": "Artículo 35",
+  "heading": {
+    "text": "Opciones del trabajador hostilizado",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1997-03-28",
+      "norm": "original",
+      "text": [
+        "El trabajador que se considere hostilizado por cualquiera de las causales a que se refiere el Artículo 30 de la presente Ley, podrá optar excluyentemente por:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-35-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "a) Accionar para que cese la hostilidad. Si la demanda fuese declarada fundada se resolverá por el cese de la hostilidad, imponiéndose al empleador la multa que corresponda a la gravedad de la falta; o,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-35-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "b) La terminación del contrato de trabajo en cuyo caso demandará el pago de la indemnización a que se refiere el Artículo 38 de esta Ley, independientemente de la multa y de los beneficios sociales que puedan corresponderle."
+          ]
+        }
+      ]
+    }
+  ]
+}

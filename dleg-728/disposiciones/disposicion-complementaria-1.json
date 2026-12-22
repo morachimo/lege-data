@@ -1,0 +1,23 @@
+{
+  "id": "disposicion-complementaria-1",
+  "label": "Primera disposición complementaria, transitoria y derogatoria",
+  "heading": {
+    "text": "Prescripción de las acciones laborales",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1997-03-28",
+      "norm": "original",
+      "text": [
+        "Las acciones por derechos derivados de la relación laboral prescriben a los tres años desde que resulten exigibles."
+      ]
+    },
+    {
+      "from": "1998-12-24",
+      "norm": "ley-27022",
+      "text": [],
+      "note": "La Ley 27022 derogó esta disposición y fijó un plazo de dos años. Desde julio de 2000 rige la Ley 27321: las acciones derivadas de la relación laboral prescriben a los cuatro años, contados desde que termina el vínculo."
+    }
+  ]
+}

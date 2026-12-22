@@ -1,0 +1,71 @@
+{
+  "id": "art-1",
+  "label": "Artículo 1",
+  "heading": {
+    "text": "Objetivos de la ley",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1997-03-28",
+      "norm": "original",
+      "text": [
+        "Son objetivos de la presente Ley:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-1-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "a) Fomentar la capacitación y formación laboral de los trabajadores como un mecanismo de mejoramiento de sus ingresos y la productividad del trabajo;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "b) Propiciar la transferencia de las personas ocupadas en actividades urbanas y rurales de baja productividad e ingresos hacia otras actividades de mayor productividad;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "c) Garantizar los ingresos de los trabajadores, así como la protección contra el despido arbitrario respetando las normas constitucionales; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "d) Unificar las normas sobre contratación laboral y consolidar los beneficios sociales existentes."
+          ]
+        }
+      ]
+    }
+  ]
+}

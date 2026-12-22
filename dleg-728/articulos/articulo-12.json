@@ -1,0 +1,201 @@
+{
+  "id": "art-12",
+  "label": "Artículo 12",
+  "heading": {
+    "text": "Causas de suspensión",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1997-03-28",
+      "norm": "original",
+      "text": [
+        "Son causas de suspensión del contrato de trabajo:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-12-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "a) La invalidez temporal;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-12-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "b) La enfermedad y el accidente comprobados;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-12-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "c) La maternidad durante el descanso pre y postnatal;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-12-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "d) El descanso vacacional;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-12-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "e) La licencia para desempeñar cargo cívico y para cumplir con el Servicio Militar Obligatorio;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-12-inc-f",
+      "label": "Literal f",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "f) El permiso y la licencia para el desempeño de cargos sindicales;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-12-inc-g",
+      "label": "Literal g",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "g) La sanción disciplinaria;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-12-inc-h",
+      "label": "Literal h",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "h) El ejercicio del derecho de huelga;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-12-inc-i",
+      "label": "Literal i",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "i) La detención del trabajador, salvo el caso de condena privativa de la libertad;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-12-inc-j",
+      "label": "Literal j",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "j) La inhabilitación administrativa o judicial por período no superior a tres meses;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-12-inc-k",
+      "label": "Literal k",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "k) El permiso o licencia concedidos por el empleador;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-12-inc-l",
+      "label": "Literal l",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "l) El caso fortuito y la fuerza mayor;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-12-inc-ll",
+      "label": "Literal ll",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "ll) Otros establecidos por norma expresa."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-12-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1997-03-28",
+        "norm": "original",
+        "text": [
+          "La suspensión del contrato de trabajo se regula por las normas que corresponden a cada causa y por lo dispuesto en esta Ley."
+        ]
+      }
+    ]
+  }
+}

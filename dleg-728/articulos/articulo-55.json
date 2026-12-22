@@ -1,0 +1,58 @@
+{
+  "id": "art-55",
+  "label": "Artículo 55",
+  "heading": {
+    "text": "Contratos de naturaleza accidental",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1997-03-28",
+      "norm": "original",
+      "text": [
+        "Son contratos de naturaleza accidental:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-55-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "a) El contrato ocasional;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-55-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "b) El contrato de suplencia;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-55-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "c) El contrato de emergencia."
+          ]
+        }
+      ]
+    }
+  ]
+}

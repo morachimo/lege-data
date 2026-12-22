@@ -1,0 +1,23 @@
+{
+  "id": "art-105",
+  "label": "Artículo 105",
+  "heading": {
+    "text": "Contrato escrito con la empresa usuaria",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1997-03-28",
+      "norm": "original",
+      "text": [
+        "En forma previa al inicio de la prestación de servicios, la empresa de servicios deberá celebrar un contrato de servicios por escrito, con la empresa usuaria. En dicho contrato se describirá las labores a realizarse, duración, características y modalidad de las mismas, las que no deberán estar comprendidas dentro de las actividades principales de la empresa usuaria."
+      ]
+    },
+    {
+      "from": "2002-01-10",
+      "norm": "ley-27626",
+      "text": [],
+      "note": "La Ley 27626, de intermediación laboral, derogó todo el título de las empresas especiales."
+    }
+  ]
+}
