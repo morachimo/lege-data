@@ -171,7 +171,7 @@ Cuando, en el texto original, un artículo tiene incisos seguidos de un párrafo
 
 ### Capítulo XIV: disposiciones sustituidas
 
-La Ley 27680 (2002) reemplazó todo el Capítulo XIV (artículos 188 a 199) con un texto nuevo que reutiliza los números para otras materias. Cada artículo conserva una sola línea de tiempo: su primera versión es el texto de 1993 y la de 2002 lleva `"status": "replaced"`, su propia sumilla (`heading`) y una `note` que lo explica. Las reformas posteriores a 2002 siguen como versiones normales. El SPIJ solo muestra el capítulo reemplazado, así que los textos de 1993 se tomaron de otras ediciones (Universidad de Georgetown y Acnur) y su `note` avisa que falta cotejarlos con El Peruano.
+La Ley 27680 (2002) reemplazó todo el Capítulo XIV (artículos 188 a 199) con un texto nuevo que reutiliza los números para otras materias. Cada artículo conserva una sola línea de tiempo: su primera versión es el texto de 1993 y la de 2002 lleva `"status": "replaced"`, su propia sumilla (`heading`) y una `note` que lo explica. Las reformas posteriores a 2002 siguen como versiones normales. El SPIJ solo muestra el capítulo reemplazado, así que los textos de 1993 siguen la edición de El Peruano del 30 de diciembre de 1993, con la que se cotejaron palabra por palabra.
 
 Los incisos con sub-numerales (los numerales 1 a 5 dentro del inciso 5 del artículo 2) quedan como párrafos del inciso; solo los literales del inciso 24 son `parts` propias, porque cambian por separado.
 
