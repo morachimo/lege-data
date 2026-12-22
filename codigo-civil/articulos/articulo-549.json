@@ -1,0 +1,84 @@
+{
+  "id": "art-549",
+  "label": "Artículo 549",
+  "heading": {
+    "text": "Fin de la tutela",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "La tutela se acaba:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-549-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Por la muerte del menor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-549-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Por llegar el menor a los dieciocho años."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-549-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Por cesar la incapacidad del menor conforme al artículo 46."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-549-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "4.- Por cesar la incapacidad del padre o de la madre en el caso del artículo 580."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-549-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "5.- Por ingresar el menor bajo la patria potestad."
+          ]
+        }
+      ]
+    }
+  ]
+}

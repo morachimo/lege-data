@@ -1,0 +1,45 @@
+{
+  "id": "art-1680",
+  "label": "Artículo 1680",
+  "heading": {
+    "text": "Obligaciones adicionales al arrendador",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "También está obligado el arrendador:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-1680-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- A mantener al arrendatario en el uso del bien durante el plazo del contrato y a conservarlo en buen estado para el fin del arrendamiento."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1680-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- A realizar durante el arrendamiento todas las reparaciones necesarias, salvo pacto distinto."
+          ]
+        }
+      ]
+    }
+  ]
+}

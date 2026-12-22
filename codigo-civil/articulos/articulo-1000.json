@@ -1,0 +1,58 @@
+{
+  "id": "art-1000",
+  "label": "Artículo 1000",
+  "heading": {
+    "text": "Constitución del usufructo",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "El usufructo se puede constituir por:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-1000-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Ley cuando expresamente lo determina."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1000-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Contrato o acto jurídico unilateral."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1000-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Testamento."
+          ]
+        }
+      ]
+    }
+  ]
+}

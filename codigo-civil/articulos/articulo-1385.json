@@ -1,0 +1,58 @@
+{
+  "id": "art-1385",
+  "label": "Artículo 1385",
+  "heading": {
+    "text": "Caducidad de la oferta",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "La oferta caduca:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-1385-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Si se hizo sin conceder plazo determinado o determinable a una persona con la que el oferente está en comunicación inmediata y no fue seguidamente aceptada."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1385-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Si se hizo sin conceder plazo determinado o determinable a una persona con la que el oferente no está en comunicación inmediata y hubiese transcurrido el tiempo suficiente para llegar la respuesta a conocimiento del oferente, por el mismo medio de comunicación utilizado por éste."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1385-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Si antes de recibida la oferta o simultáneamente con ésta llega a conocimiento del destinatario la retractación del oferente."
+          ]
+        }
+      ]
+    }
+  ]
+}

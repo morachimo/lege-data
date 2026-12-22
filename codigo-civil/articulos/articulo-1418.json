@@ -1,0 +1,58 @@
+{
+  "id": "art-1418",
+  "label": "Artículo 1418",
+  "heading": {
+    "text": "Negativa injustificada de celebrar contrato definitivo",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "La injustificada negativa del obligado a celebrar el contrato definitivo otorga a la otra parte alternativamente el derecho a:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-1418-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Exigir judicialmente la celebración del contrato."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1418-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Solicitar se deje sin efecto el compromiso de contratar."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-1418-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1984-11-14",
+        "norm": "original",
+        "text": [
+          "En uno u otro caso hay lugar a la indemnización de daños y perjuicios."
+        ]
+      }
+    ]
+  }
+}

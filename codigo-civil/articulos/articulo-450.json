@@ -1,0 +1,58 @@
+{
+  "id": "art-450",
+  "label": "Artículo 450",
+  "heading": {
+    "text": "Acción de nulidad de actos celebrados por padres",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Pueden demandar la nulidad de los actos practicados con infracción de los artículos 447, 448 y 449:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-450-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- El hijo, dentro de los dos años siguientes a su mayoría."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-450-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Los herederos del hijo, dentro de los dos años siguientes a su muerte si ocurrió antes de llegar a la mayoridad."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-450-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- El representante legal del hijo, si durante la minoría cesa uno de los padres o los dos en la patria potestad. En este caso, el plazo comienza a contarse desde que se produce el cese."
+          ]
+        }
+      ]
+    }
+  ]
+}

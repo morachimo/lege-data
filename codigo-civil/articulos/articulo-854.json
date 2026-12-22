@@ -1,0 +1,45 @@
+{
+  "id": "art-854",
+  "label": "Artículo 854",
+  "heading": {
+    "text": "Titulares de la acción de partición",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Si no existe régimen de indivisión, la partición judicial de la herencia puede ser solicitada:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-854-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Por cualquier heredero."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-854-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Por cualquier acreedor de la sucesión o de cualquiera de los herederos."
+          ]
+        }
+      ]
+    }
+  ]
+}

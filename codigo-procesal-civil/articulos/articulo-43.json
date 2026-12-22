@@ -1,0 +1,28 @@
+{
+  "id": "art-43",
+  "label": "Artículo 43",
+  "heading": {
+    "text": "Competencia para dirimir los conflictos positivos",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "El conflicto de competencia entre Jueces Civiles del mismo Distrito Judicial, lo dirime la Sala Civil de la Corte Superior correspondiente.",
+        "En los demás casos, los dirime la Sala Civil de la Corte Suprema."
+      ]
+    },
+    {
+      "from": "2005-06-17",
+      "norm": "ley-28544",
+      "text": [
+        "Recibido el expediente, el Juez competente continuará el trámite del proceso volviendo a conceder el plazo para contestar la demanda."
+      ],
+      "status": "replaced",
+      "note": "La nueva redacción es distinta de principio a fin, por eso no se compara palabra por palabra con la anterior.",
+      "heading": "Continuación del proceso principal"
+    }
+  ]
+}

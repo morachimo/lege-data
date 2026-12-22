@@ -1,0 +1,97 @@
+{
+  "id": "art-307",
+  "label": "Artículo 307",
+  "heading": {
+    "text": "Causales de recusación",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Las partes pueden solicitar que el Juez se aparte del proceso cuando:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-307-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. Es amigo íntimo o enemigo manifiesto de cualquiera de las partes, demostrado por hechos inequívocos;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-307-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. El o su cónyuge o concubino o su pariente en la línea directa o en la línea colateral hasta el segundo grado, primero de afinidad o adoptado, tienen relaciones de crédito con alguna de las partes; salvo que se trate de persona de derecho o de servicio público;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-307-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "3. El o su cónyuge o concubino, son donatarios, empleadores o presuntos herederos de alguna de las partes;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-307-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "4. Haya intervenido en el proceso como apoderado, miembro del Ministerio Público, perito, testigo o defensor;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-307-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "5. Tiene interés directo o indirecto en el resultado del proceso; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-307-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "6. Exista proceso vigente entre él o su cónyuge o concubino con cualquiera de las partes, siempre que no sea promovido con posterioridad al inicio del proceso."
+          ]
+        }
+      ]
+    }
+  ]
+}

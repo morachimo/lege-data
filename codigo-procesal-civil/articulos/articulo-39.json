@@ -1,0 +1,28 @@
+{
+  "id": "art-39",
+  "label": "Artículo 39",
+  "heading": {
+    "text": "Trámite de la inhibitoria",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Interpuesta la inhibitoria, si el Juez se considera competente oficiará al Juez que conoce el proceso, solicitándole que se inhiba y le remita el expediente. Con el oficio, le envía copia certificada del escrito de inhibitoria, de sus anexos, de la resolución que expida y de cualquier otra actuación producida.",
+        "Adicionalmente al oficio, el Juez podrá dar aviso inmediato al otro Juez por facsímil oficial, telex u otro medio."
+      ]
+    },
+    {
+      "from": "2005-06-17",
+      "norm": "ley-28544",
+      "text": [
+        "Si recibido el oficio y sus anexos, el Juez de la demanda considera que es competente el Juez de la contienda, le remitirá el expediente para que conozca del proceso. Esta decisión es inimpugnable."
+      ],
+      "status": "replaced",
+      "note": "La nueva redacción es distinta de principio a fin, por eso no se compara palabra por palabra con la anterior.",
+      "heading": "Reconocimiento de incompetencia"
+    }
+  ]
+}

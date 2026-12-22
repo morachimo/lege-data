@@ -1,0 +1,71 @@
+{
+  "id": "art-1290",
+  "label": "Artículo 1290",
+  "heading": {
+    "text": "Prohibición de la compensación",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Se prohíbe la compensación:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-1290-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- En la restitución de bienes de los que el propietario haya sido despojado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1290-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- En la restitución de bienes depositados o entregados en comodato."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1290-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Del crédito inembargable."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1290-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "4.- Entre particulares y el Estado, salvo en los casos permitidos por la ley."
+          ]
+        }
+      ]
+    }
+  ]
+}

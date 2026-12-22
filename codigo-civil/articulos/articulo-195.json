@@ -1,0 +1,86 @@
+{
+  "id": "art-195",
+  "label": "Artículo 195",
+  "heading": {
+    "text": "Acción pauliana",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "El acreedor, aun cuando el crédito esté sujeto a condición o a plazo, puede pedir que se declaren ineficaces respecto de él los actos de disposición del patrimonio por los cuales el deudor origine perjuicio a su derecho, cuando concurran las condiciones siguientes:"
+      ]
+    },
+    {
+      "from": "1993-07-28",
+      "norm": "dleg-768",
+      "text": [
+        "El acreedor, aunque el crédito esté sujeto a condición o a plazo, puede pedir que se declaren ineficaces respecto de él los actos gratuitos del deudor por los que renuncie a derechos o con los que disminuya su patrimonio conocido y perjudiquen el cobro del crédito. Se presume la existencia de perjuicio cuando del acto del deudor resulta la imposibilidad de pagar íntegramente la prestación debida, o se dificulta la posibilidad de cobro.",
+        "Tratándose de acto a título oneroso deben concurrir, además, los siguientes requisitos:"
+      ],
+      "note": "Rige desde que entró en vigencia el Código Procesal Civil."
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-195-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1. Que el deudor tenga conocimiento del perjuicio que el acto origina a los derechos del acreedor o, tratándose de acto anterior al nacimiento del crédito, que el acto esté dolosamente preordenado a fin de perjudicar la satisfacción del futuro crédito."
+          ]
+        },
+        {
+          "from": "1993-07-28",
+          "norm": "dleg-768",
+          "text": [
+            "1.- Si el crédito es anterior al acto de disminución patrimonial, que el tercero haya tenido conocimiento del perjuicio a los derechos del acreedor o que, según las circunstancias, haya estado en razonable situación de conocer o de no ignorarlos y el perjuicio eventual de los mismos."
+          ],
+          "status": "replaced",
+          "note": "La nueva redacción trata otra materia o es distinta de principio a fin, por eso no se compara con la anterior. Rige desde que entró en vigencia el Código Procesal Civil."
+        }
+      ]
+    },
+    {
+      "id": "art-195-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2. Que, además, tratándose de actos a título oneroso, el tercero tenga conocimiento del perjuicio causado a los derechos del acreedor, y, en el caso del acto anterior al nacimiento del crédito, que haya conocido la preordenación dolosa."
+          ]
+        },
+        {
+          "from": "1993-07-28",
+          "norm": "dleg-768",
+          "text": [
+            "2.- Si el acto cuya ineficacia se solicita fuera anterior al surgimiento del crédito, que el deudor y el tercero lo hubiesen celebrado con el propósito de perjudicar la satisfacción del crédito del futuro acreedor. Se presume dicha intención en el deudor cuando ha dispuesto de bienes de cuya existencia había informado por escrito al futuro acreedor. Se presume la intención del tercero cuando conocía o estaba en aptitud de conocer el futuro crédito y que el deudor carece de otros bienes registrados."
+          ],
+          "status": "replaced",
+          "note": "La nueva redacción trata otra materia o es distinta de principio a fin, por eso no se compara con la anterior. Rige desde que entró en vigencia el Código Procesal Civil."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-195-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1993-07-28",
+        "norm": "dleg-768",
+        "text": [
+          "Incumbe al acreedor la prueba sobre la existencia del crédito y, en su caso, la concurrencia de los requisitos indicados en los incisos 1 y 2 de este artículo. Corresponde al deudor y al tercero la carga de la prueba sobre la inexistencia del perjuicio, o sobre la existencia de bienes libres suficientes para garantizar la satisfacción del crédito."
+        ],
+        "note": "Rige desde que entró en vigencia el Código Procesal Civil."
+      }
+    ]
+  }
+}

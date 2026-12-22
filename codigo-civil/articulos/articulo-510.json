@@ -1,0 +1,27 @@
+{
+  "id": "art-510",
+  "label": "Artículo 510",
+  "heading": {
+    "text": "Tutela Estatal",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Los expósitos están bajo la tutela del Estado o de los particulares que los amparen.",
+        "La tutela del Estado se ejerce por los superiores de los respectivos establecimientos."
+      ]
+    },
+    {
+      "from": "2018-02-11",
+      "norm": "dleg-1297",
+      "text": [
+        "La tutela de los niños y adolescentes en situación de desprotección familiar se regula por la ley de la materia."
+      ],
+      "status": "replaced",
+      "note": "La nueva redacción es distinta de principio a fin, por eso no se compara palabra por palabra con la anterior. El decreto entró en vigencia al día siguiente de publicarse su reglamento."
+    }
+  ]
+}

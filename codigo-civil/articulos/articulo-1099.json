@@ -1,0 +1,58 @@
+{
+  "id": "art-1099",
+  "label": "Artículo 1099",
+  "heading": {
+    "text": "Requisitos de validez de hipoteca",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Son requisitos para la validez de la hipoteca:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-1099-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Que afecte el bien el propietario o quien esté autorizado para ese efecto conforme a ley."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1099-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Que asegure el cumplimiento de una obligación determinada o determinable."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1099-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Que el gravamen sea de cantidad determinada o determinable y se inscriba en el registro de la propiedad inmueble."
+          ]
+        }
+      ]
+    }
+  ]
+}

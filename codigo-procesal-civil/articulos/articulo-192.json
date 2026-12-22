@@ -1,0 +1,84 @@
+{
+  "id": "art-192",
+  "label": "Artículo 192",
+  "heading": {
+    "text": "Medios probatorios típicos",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Son medios de prueba típicos:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-192-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. La declaración de parte;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-192-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. La declaración de testigos;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-192-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "3. Los documentos;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-192-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "4. La pericia; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-192-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "5. La inspección judicial."
+          ]
+        }
+      ]
+    }
+  ]
+}

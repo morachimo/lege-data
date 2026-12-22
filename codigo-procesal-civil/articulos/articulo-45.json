@@ -1,0 +1,25 @@
+{
+  "id": "art-45",
+  "label": "Artículo 45",
+  "heading": {
+    "text": "Costas y costos",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Si el conflicto se dirime en favor del Juez requiriente, las costas y costos debe pagarlas el demandante.",
+        "Si se dirime en favor del Juez requerido, las costas y costos son pagados por el demandado que promovió la inhibitoria."
+      ]
+    },
+    {
+      "from": "2005-06-17",
+      "norm": "ley-28544",
+      "text": [
+        "Si el incidente se resuelve a favor del Juez de la contienda, las costas y costos debe pagarlas el demandante. Si se dirime a favor del Juez de la demanda, serán pagadas por quien promovió la contienda."
+      ]
+    }
+  ]
+}

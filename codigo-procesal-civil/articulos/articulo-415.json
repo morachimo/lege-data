@@ -1,0 +1,28 @@
+{
+  "id": "art-415",
+  "label": "Artículo 415",
+  "heading": {
+    "text": "Acuerdo sobre costas y costos",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Las partes deben convenir sobre las costas y costos cuando el proceso concluye por transacción o conciliación, salvo los que no participaron del acuerdo, quienes se someten a las reglas generales."
+      ]
+    },
+    {
+      "from": "2015-02-10",
+      "norm": "ley-30293",
+      "text": [
+        "Las partes deben convenir sobre el reembolso de las costas y costos cuando el proceso concluye por transacción o conciliación. Dicho acuerdo no es oponible para quienes no participan del mismo, quienes se someten a las reglas generales.",
+        "De omitirse el acuerdo sobre el reembolso de las costas y costos, se entiende que cada parte asume las propias."
+      ],
+      "approx": true,
+      "note": "La ley entró en vigencia a los 30 días hábiles de su publicación.",
+      "heading": "Acuerdo sobre reembolso de las costas y costos en la transacción y conciliación"
+    }
+  ]
+}

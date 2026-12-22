@@ -1,0 +1,26 @@
+{
+  "id": "art-1423",
+  "label": "Artículo 1423",
+  "heading": {
+    "text": "Plazo del Contrato de Opción",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Toda opción está sujeta a un plazo máximo de seis meses y cualquier exceso se reduce a este límite."
+      ]
+    },
+    {
+      "from": "2001-02-08",
+      "norm": "ley-27420",
+      "text": [
+        "El plazo del contrato de opción debe ser determinado o determinable. Si no se estableciera el plazo, éste será de un año."
+      ],
+      "status": "replaced",
+      "note": "La nueva redacción es distinta de principio a fin, por eso no se compara palabra por palabra con la anterior."
+    }
+  ]
+}

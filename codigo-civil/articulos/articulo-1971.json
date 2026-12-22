@@ -1,0 +1,58 @@
+{
+  "id": "art-1971",
+  "label": "Artículo 1971",
+  "heading": {
+    "text": "Inexistencia de responsabilidad",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "No hay responsabilidad en los siguientes casos:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-1971-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- En el ejercicio regular de un derecho."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1971-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- En legítima defensa de la propia persona o de otra o en salvaguarda de un bien propio o ajeno."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1971-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- En la pérdida, destrucción o deterioro de un bien por causa de la remoción de un peligro inminente, producidos en estado de necesidad, que no exceda lo indispensable para conjurar el peligro y siempre que haya notoria diferencia entre el bien sacrificado y el bien salvado. La prueba de la pérdida, destrucción o deterioro del bien es de cargo del liberado del peligro."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "art-1708",
+  "label": "Artículo 1708",
+  "heading": {
+    "text": "Enajenación del bien arrendado",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "En caso de enajenación del bien arrendado se procederá del siguiente modo:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-1708-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Si el arrendamiento estuviese inscrito, el adquirente deberá respetar el contrato, quedando sustituido desde el momento de su adquisición en todos los derechos y obligaciones del arrendador."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1708-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Si el arrendamiento no ha sido inscrito, el adquirente puede darlo por concluido.",
+            "Excepcionalmente, el adquirente está obligado a respetar el arrendamiento, si asumió dicha obligación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1708-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Tratándose de bienes muebles, el adquirente no está obligado a respetar el contrato si recibió su posesión de buena fe."
+          ]
+        }
+      ]
+    }
+  ]
+}

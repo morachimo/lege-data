@@ -1,0 +1,94 @@
+{
+  "id": "art-374",
+  "label": "Artículo 374",
+  "heading": {
+    "text": "Medios probatorios en la apelación de sentencias",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Sólo en los procesos de conocimiento y abreviados las partes o terceros legitimados pueden ofrecer medios probatorios en el escrito de formulación de la apelación o en el de absolución de agravios, y únicamente en los siguientes casos:"
+      ]
+    },
+    {
+      "from": "2015-02-10",
+      "norm": "ley-30293",
+      "text": [
+        "Las partes o terceros legitimados pueden ofrecer medios probatorios en el escrito de formulación de la apelación o en el de absolución de agravios, únicamente en los siguientes casos:"
+      ],
+      "approx": true,
+      "note": "La ley entró en vigencia a los 30 días hábiles de su publicación."
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-374-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. Cuando los medios probatorios estén referidos a la ocurrencia de hechos relevantes para el derecho o interés discutido, pero acaecidos después de concluida la etapa de postulación del proceso; y,"
+          ]
+        },
+        {
+          "from": "2015-02-10",
+          "norm": "ley-30293",
+          "text": [
+            "1. Cuando los medios probatorios estén referidos a la ocurrencia de hechos relevantes para el derecho o interés discutido, pero acaecidos después de concluida la etapa de postulación del proceso; y"
+          ],
+          "approx": true,
+          "note": "La ley entró en vigencia a los 30 días hábiles de su publicación."
+        }
+      ]
+    },
+    {
+      "id": "art-374-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. Cuando se trate de documentos expedidos con fecha posterior al inicio del proceso, o que comprobadamente no se hayan podido conocer y obtener con anterioridad."
+          ]
+        },
+        {
+          "from": "2015-02-10",
+          "norm": "ley-30293",
+          "text": [
+            "2. Cuando se trate de documentos expedidos con fecha posterior al inicio del proceso o que comprobadamente no se hayan podido conocer y obtener con anterioridad."
+          ],
+          "approx": true,
+          "note": "La ley entró en vigencia a los 30 días hábiles de su publicación."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-374-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1993-07-28",
+        "norm": "original",
+        "text": [
+          "Es inimpugnable la resolución por la que el superior declara inadmisibles los medios probatorios ofrecidos. Si fueran admitidos, se fijará fecha para la audiencia respectiva, la que será dirigida por el Juez menos antiguo, si el superior es un órgano colegiado."
+        ]
+      },
+      {
+        "from": "2015-02-10",
+        "norm": "ley-30293",
+        "text": [
+          "Es inimpugnable la resolución por la que el superior declara inadmisibles los medios probatorios ofrecidos. Si fueran admitidos y los requiriese, se fijará fecha para la audiencia respectiva, la que será dirigida por el Juez menos antiguo, si el superior es un órgano colegiado."
+        ],
+        "approx": true,
+        "note": "La ley entró en vigencia a los 30 días hábiles de su publicación."
+      }
+    ]
+  }
+}

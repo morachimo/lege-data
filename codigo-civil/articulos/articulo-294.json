@@ -1,0 +1,58 @@
+{
+  "id": "art-294",
+  "label": "Artículo 294",
+  "heading": {
+    "text": "Representación unilateral de la sociedad conyugal",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Uno de los cónyuges asume la dirección y representación de la sociedad:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-294-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Si el otro está impedido por interdicción u otra causa."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-294-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Si se ignora el paradero del otro o éste se encuentra en lugar remoto."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-294-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Si el otro ha abandonado el hogar."
+          ]
+        }
+      ]
+    }
+  ]
+}

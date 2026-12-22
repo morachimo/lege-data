@@ -1,0 +1,58 @@
+{
+  "id": "art-772",
+  "label": "Artículo 772",
+  "heading": {
+    "text": "Caducidad del legado",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Caduca el legado:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-772-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Si el legatario muere antes que el testador."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-772-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Si el legatario se divorcia o se separa judicialmente del testador por su culpa."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-772-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Si el testador enajena el bien legado o éste perece sin culpa del heredero."
+          ]
+        }
+      ]
+    }
+  ]
+}

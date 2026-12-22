@@ -1,0 +1,24 @@
+{
+  "id": "art-234",
+  "label": "Artículo 234",
+  "heading": {
+    "text": "Clases de documentos",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Son documentos los escritos, públicos o privados, los impresos, fotocopias, planos, cuadros, dibujos, fotografías, radiografías, cintas cinematográficas y otras reproducciones de audio o video, la telemática en general y demás objetos que recojan, contengan o representen algún hecho, o una actividad humana o su resultado."
+      ]
+    },
+    {
+      "from": "1996-05-22",
+      "norm": "ley-26612",
+      "text": [
+        "Son documentos los escritos públicos o privados, los impresos, fotocopias, facsímil o fax, planos, cuadros, dibujos, fotografías, radiografías, cintas cinematográficas, microformas tanto en la modalidad de microfilm como en la modalidad de soportes informáticos, y otras reproducciones de audio o video, la telemática en general y demás objetos que recojan, contengan o representen algún hecho, o una actividad humana o su resultado."
+      ]
+    }
+  ]
+}

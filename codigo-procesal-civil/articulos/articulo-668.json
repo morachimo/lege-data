@@ -1,0 +1,58 @@
+{
+  "id": "art-668",
+  "label": "Artículo 668",
+  "heading": {
+    "text": "Responsabilidad en la intervención",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Son responsables civil y penalmente:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-668-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. El interventor recaudador por el dinero que recaude, asimilándose para estos efectos al depositario;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-668-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. El interventor informador por la veracidad de la información que ofrezca;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-668-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "3. El intervenido por su actitud de resistencia, obstrucción o violencia."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "art-59",
+  "label": "Artículo 59",
+  "heading": {
+    "text": "Fin de la declaración judicial de ausencia",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Cesan los efectos de la declaración judicial de ausencia por:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-59-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Regreso del ausente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-59-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Designación de apoderado con facultades suficientes, hecha por el ausente con posterioridad a la declaración."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-59-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Comprobación de la muerte del ausente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-59-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "4.- Declaración judicial de muerte presunta."
+          ]
+        }
+      ]
+    }
+  ]
+}

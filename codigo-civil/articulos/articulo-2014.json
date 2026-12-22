@@ -1,0 +1,37 @@
+{
+  "id": "art-2014",
+  "label": "Artículo 2014",
+  "heading": {
+    "text": "Principio de Buena Fe Registral",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "El tercero que de buena fe adquiere a título oneroso algún derecho de persona que en el registro aparece con facultades para otorgarlo, mantiene su adquisición una vez inscrito su derecho, aunque después se anule, rescinda o resuelva el del otorgante por virtud de causas que no consten en los registros públicos.",
+        "La buena fe del tercero se presume mientras no se pruebe que conocía la inexactitud del registro."
+      ]
+    },
+    {
+      "from": "2015-03-27",
+      "norm": "ley-30313",
+      "text": [
+        "El tercero que de buena fe adquiere a título oneroso algún derecho de persona que en el registro aparece con facultades para otorgarlo, mantiene su adquisición una vez inscrito su derecho, aunque después se anule, rescinda, cancele o resuelva el del otorgante por virtud de causas que no consten en los asientos registrales y los títulos archivados que lo sustentan.",
+        "La buena fe del tercero se presume mientras no se pruebe que conocía la inexactitud del registro."
+      ],
+      "heading": "Principio de buena fe pública registral"
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "El Tribunal Constitucional interpretó en 2021 cómo se aplica esta regla cuando el propietario original fue víctima de falsificación o suplantación y está en situación de especial vulnerabilidad (expediente 0018-2015-PI/TC)."
+    },
+    {
+      "kind": "nota",
+      "text": "Las inscripciones canceladas por suplantación o falsificación no perjudican al tercero que protege este artículo (artículo 5 de la Ley 30313)."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "art-725",
+  "label": "Artículo 725",
+  "heading": {
+    "text": "Formas",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "La ejecución forzada de los bienes afectados se realiza en las siguientes formas:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-725-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. Remate; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-725-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. Adjudicación."
+          ]
+        }
+      ]
+    }
+  ]
+}

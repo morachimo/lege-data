@@ -1,0 +1,86 @@
+{
+  "id": "art-466",
+  "label": "Artículo 466",
+  "heading": {
+    "text": "Causales de suspensión de patria potestad",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "La patria potestad se suspende:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-466-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1) Por la interdicción del padre o de la madre originada en causal de naturaleza civil."
+          ]
+        },
+        {
+          "from": "2018-09-05",
+          "norm": "dleg-1384",
+          "text": [
+            "1. Cuando el padre o la madre tenga capacidad de ejercicio restringida según el artículo 44 numeral 9."
+          ],
+          "status": "replaced",
+          "note": "La nueva redacción trata otra materia o es distinta de principio a fin, por eso no se compara con la anterior."
+        }
+      ]
+    },
+    {
+      "id": "art-466-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2) Por ausencia judicialmente declarada del padre o de la madre."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-466-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3) Cuando se compruebe que el padre o la madre se hallan impedidos de hecho para ejercerla."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-466-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "4) En el caso del artículo 340"
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "El Decreto Ley 26102 anunció en 1992 un cambio en este artículo, pero no publicó un texto nuevo."
+    }
+  ]
+}

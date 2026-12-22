@@ -1,0 +1,71 @@
+{
+  "id": "art-438",
+  "label": "Artículo 438",
+  "heading": {
+    "text": "Efectos del emplazamiento",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "El emplazamiento válido con la demanda produce los siguientes efectos:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-438-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. La competencia inicial no podrá ser modificada, aunque posteriormente varíen las circunstancias que la determinaron."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-438-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. El petitorio no podrá ser modificado fuera de los casos permitidos en este Código."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-438-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "3. No es jurídicamente posible iniciar otro proceso con el mismo petitorio."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-438-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "4. Interrumpe la prescripción extintiva."
+          ]
+        }
+      ]
+    }
+  ]
+}

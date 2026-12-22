@@ -1,0 +1,58 @@
+{
+  "id": "art-1997",
+  "label": "Artículo 1997",
+  "heading": {
+    "text": "Ineficacia de la interrupción",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Queda sin efecto la interrupción cuando:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-1997-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Se prueba que el deudor no fue citado con la demanda o no fue notificado con cualquiera de los otros actos a que se refiere el artículo 1996, inciso 3."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1997-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- El actor se desiste de la demanda o de los actos con los que ha notificado al deudor; o cuando el demandado se desiste de la reconvención o de la excepción con la que ha opuesto la compensación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1997-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- El proceso fenece por abandono."
+          ]
+        }
+      ]
+    }
+  ]
+}

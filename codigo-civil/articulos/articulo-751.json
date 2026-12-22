@@ -1,0 +1,26 @@
+{
+  "id": "art-751",
+  "label": "Artículo 751",
+  "heading": {
+    "text": "Acción del causante para justificar desheredación",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "El que deshereda puede promover juicio para justificar su decisión.",
+        "La sentencia que se pronuncie impide contradecir la desheredación."
+      ]
+    },
+    {
+      "from": "1993-07-28",
+      "norm": "dleg-768",
+      "text": [
+        "El que deshereda puede interponer demanda contra el desheredado para justificar su decisión. La demanda se tramita como proceso abreviado. La sentencia que se pronuncie impide contradecir la desheredación."
+      ],
+      "note": "Rige desde que entró en vigencia el Código Procesal Civil."
+    }
+  ]
+}

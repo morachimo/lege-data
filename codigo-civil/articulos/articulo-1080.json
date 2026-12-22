@@ -1,0 +1,23 @@
+{
+  "id": "art-1080",
+  "label": "Artículo 1080",
+  "heading": {
+    "text": "Devolución de prenda",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "El que guarda el bien prendado está obligado a devolverlo cuando se cumpla la obligación y queden satisfechos los gastos de conservación, bajo responsabilidad."
+      ]
+    },
+    {
+      "from": "2006-05-30",
+      "norm": "ley-28677",
+      "text": [],
+      "note": "La Ley 28677 derogó este artículo. La ley entró en vigencia a los 90 días de su publicación."
+    }
+  ]
+}

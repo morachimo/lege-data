@@ -1,0 +1,34 @@
+{
+  "id": "art-1236",
+  "label": "Artículo 1236",
+  "heading": {
+    "text": "Cálculo del valor del pago",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Cuando deba restituirse el valor de una prestación, aquél se calcula al que tenga al día del pago, salvo disposición legal diferente o pacto en contrario."
+      ]
+    },
+    {
+      "from": "1993-07-28",
+      "norm": "dleg-768",
+      "text": [
+        "Cuando por mandato de la ley o resolución judicial deba restituirse una prestación o determinar su valor, éste se calcula al que tenga el día del pago, salvo disposición legal diferente o pacto en contrario.",
+        "El Juez, incluso durante el proceso de ejecución, está facultado para actualizar la pretensión dineraria, aplicando los criterios a que se refiere el Artículo 1235 o cualquier otro índice de corrección que permita reajustar el monto de la obligación a valor constante. Para ello deberá tener en cuenta las circunstancias del caso concreto, en resolución debidamente motivada.",
+        "La actualización de valor es independiente de lo que se resuelva sobre intereses."
+      ],
+      "note": "Rige desde que entró en vigencia el Código Procesal Civil."
+    },
+    {
+      "from": "1996-04-25",
+      "norm": "ley-26598",
+      "text": [
+        "Cuando deba restituirse el valor de una prestación, aquel se calcula al que tenga al día del pago, salvo disposición legal diferente o pacto en contrario."
+      ]
+    }
+  ]
+}

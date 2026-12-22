@@ -1,0 +1,24 @@
+{
+  "id": "art-179",
+  "label": "Artículo 179",
+  "heading": {
+    "text": "Titular del Auxilio",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Se concederá Auxilio Judicial a quien para cubrir o garantizar los gastos del proceso, pongan en peligro o su subsistencia y la de quienes de él dependan."
+      ]
+    },
+    {
+      "from": "1997-07-28",
+      "norm": "ley-26846",
+      "text": [
+        "Se concederá auxilio judicial a las personas naturales que para cubrir o garantizar los gastos del proceso, pongan en peligro su subsistencia y la de quienes ellas dependan."
+      ]
+    }
+  ]
+}

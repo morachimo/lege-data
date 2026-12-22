@@ -1,0 +1,45 @@
+{
+  "id": "art-437",
+  "label": "Artículo 437",
+  "heading": {
+    "text": "Cargas del usufructo legal",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Las cargas del usufructo legal son:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-437-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Las obligaciones que pesan sobre todo usufructuario, excepto la de prestar garantía."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-437-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Los gastos de los hijos comprendidos en el artículo 472."
+          ]
+        }
+      ]
+    }
+  ]
+}

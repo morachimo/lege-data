@@ -1,0 +1,37 @@
+{
+  "id": "art-158",
+  "label": "Artículo 158",
+  "heading": {
+    "text": "Contenido y entrega de la cédula",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "La forma de la cédula se sujeta al formato que fija el Consejo Ejecutivo del Poder Judicial.",
+        "La cédula de notificación se escribirá en forma clara, sin emplear abreviaturas, y contendrá:",
+        "1. Nombre y apellido de la persona a notificar o designación que corresponda y su domicilio, con indicación del carácter de éste;",
+        "2. Proceso al que corresponda;",
+        "3. Juzgado y secretaría donde se tramita y número de expediente;",
+        "4. Transcripción de la resolución, con indicación del folio respectivo en el expediente y fecha y número del escrito a que corresponde, de ser el caso;",
+        "5. Fecha y firma del secretario; y",
+        "6. En caso de adjuntarse copias de escritos y documentos, la cédula deberá expresar la cantidad de hojas que se acompañan y sumaria mención de su identificación.",
+        "La cédula será entregada por el órgano de auxilio judicial o por el encargado de la oficina respectiva, según el caso, en el domicilio real o legal, o el procesal señalado en autos, de lo que se dejará constancia con el nombre, firma e identificación del receptor."
+      ]
+    },
+    {
+      "from": "2015-02-10",
+      "norm": "ley-30293",
+      "text": [
+        "La forma de la cédula se sujeta al formato que fija el Consejo Ejecutivo del Poder Judicial.",
+        "En los demás casos y considerando la progresiva aplicación de la notificación electrónica que determine en cada especialidad el Consejo Ejecutivo del Poder Judicial, la cédula se entrega únicamente en la casilla física correspondiente del abogado patrocinante en la oficina de casillas judiciales del distrito judicial o del colegio de abogados respectivo. Para este efecto, el abogado patrocinante, debe contar con la respectiva casilla.",
+        "Esta disposición no rige para los casos en los que no se requiera defensa cautiva o el litigante se apersone al proceso sin abogado."
+      ],
+      "approx": true,
+      "status": "replaced",
+      "note": "La nueva redacción es distinta de principio a fin, por eso no se compara palabra por palabra con la anterior. La ley entró en vigencia a los 30 días hábiles de su publicación."
+    }
+  ]
+}

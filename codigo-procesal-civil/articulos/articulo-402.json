@@ -1,0 +1,84 @@
+{
+  "id": "art-402",
+  "label": "Artículo 402",
+  "heading": {
+    "text": "Admisibilidad y procedencia",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Al escrito que contiene el recurso se acompaña, además del recibo que acredita el pago de la tasa correspondiente, copia simple con el sello y la firma del Abogado del recurrente en cada una, y bajo responsabilidad de su autenticidad, de los siguientes actuados:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-402-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. Escrito que motivó la resolución recurrida y, en su caso, los referentes a su tramitación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-402-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. Resolución recurrida."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-402-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "3. Escrito en que se recurre."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-402-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "4. Resolución denegatoria."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-402-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1993-07-28",
+        "norm": "original",
+        "text": [
+          "El escrito en que se interpone la queja debe contener los fundamentos para la concesión del recurso denegado. Asimismo, precisará las fechas en que se notificó la resolución recurrida, se interpuso el recurso y quedó notificada la denegatoria de éste."
+        ]
+      }
+    ]
+  }
+}

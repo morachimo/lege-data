@@ -1,0 +1,25 @@
+{
+  "id": "art-557",
+  "label": "Artículo 557",
+  "heading": {
+    "text": "Regulación supletoria",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "La audiencia única se regula supletoriamente por lo dispuesto en este Código para las audiencias conciliatoria y de prueba."
+      ]
+    },
+    {
+      "from": "2008-08-27",
+      "norm": "dleg-1070",
+      "text": [
+        "La audiencia única se regula supletoriamente por lo dispuesto en este Código para la audiencia de prueba."
+      ],
+      "note": "Rige desde esta fecha en Lima, Trujillo, Arequipa y el Cono Norte de Lima. En el resto del país entró en vigencia por etapas, según los calendarios que aprobó el Ministerio de Justicia hasta 2014."
+    }
+  ]
+}

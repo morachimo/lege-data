@@ -1,0 +1,67 @@
+{
+  "id": "art-2087",
+  "label": "Artículo 2087",
+  "heading": {
+    "text": "Adopción",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "La adopción se norma por las siguientes reglas:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-2087-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Para que la adopción sea posible se requiere que esté permitida por la ley del domicilio del adoptante y la del domicilio del adoptado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2087-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- A la ley del domicilio del adoptante corresponde regular:",
+            "a.- La capacidad para adoptar.",
+            "b.- La edad y estado civil del adoptante.",
+            "c.- El consentimiento eventual del cónyuge del adoptante.",
+            "d.- Las demás condiciones que debe llenar el adoptante para obtener la adopción."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2087-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- A la ley del domicilio del adoptado corresponde regular:",
+            "a.- La capacidad para ser adoptado.",
+            "b.- La edad y estado civil del adoptado.",
+            "c.- El consentimiento de los progenitores o de los representantes legales del menor.",
+            "d.- La eventual ruptura del parentesco del adoptado con la familia sanguínea.",
+            "e.- La autorización al menor para salir del país."
+          ]
+        }
+      ]
+    }
+  ]
+}

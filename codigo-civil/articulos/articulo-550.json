@@ -1,0 +1,84 @@
+{
+  "id": "art-550",
+  "label": "Artículo 550",
+  "heading": {
+    "text": "Causales de extinción del cargo del tutor",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "El cargo de tutor cesa:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-550-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Por muerte del tutor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-550-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Por la aceptación de su renuncia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-550-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Por la declaración de quiebra."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-550-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "4.- Por la no ratificación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-550-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "5.- Por su remoción."
+          ]
+        }
+      ]
+    }
+  ]
+}

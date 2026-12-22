@@ -1,0 +1,91 @@
+{
+  "id": "art-827",
+  "label": "Artículo 827",
+  "heading": {
+    "text": "Legitimidad activa",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "La solicitud será formulada por:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-827-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. El representante legal del incapaz y, a falta de aquél, por cualquiera de sus parientes hasta el cuarto grado de consanguinidad o segundo de afinidad, para la rectificación de la partida de nacimiento."
+          ]
+        },
+        {
+          "from": "2018-09-05",
+          "norm": "dleg-1384",
+          "text": [
+            "1. El representante legal o el apoyo de una persona contemplada en el artículo 43 o 44 del Código Civil y, a falta de aquél, por cualquiera de sus parientes hasta el cuarto grado de consanguinidad o segundo de afinidad, para la rectificación de la partida de nacimiento."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-827-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. La persona cuya partida de nacimiento se trata de rectificar, si es mayor de edad, y, si ha fallecido, por sus parientes hasta el cuarto grado de consanguinidad o segundo de afinidad."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-827-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "3. Cualquiera de los cónyuges o, por fallecimiento de éstos, por cualquiera de sus parientes hasta el cuarto grado de consanguinidad o segundo de afinidad, para la inscripción o rectificación de la partida de matrimonio."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-827-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "4. Cualquiera de los parientes hasta cuarto grado de consanguinidad o segundo de afinidad del fallecido, para la inscripción o rectificación de la partida de defunción."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-827-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "5. Por el Ministerio Público cuando el fallecido no tiene parientes. En este caso no se requiere de publicación, salvo que la actuación del Ministerio Público se origine a pedido de interesado."
+          ]
+        }
+      ]
+    }
+  ]
+}

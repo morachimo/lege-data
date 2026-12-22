@@ -1,0 +1,31 @@
+{
+  "id": "art-2035",
+  "label": "Artículo 2035",
+  "heading": {
+    "text": "Cancelación de inscripciones",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Las inscripciones se cancelan cuando lo ordene el juez o cuando la justificación de la cancelación resulte de los documentos que se presenten al solicitarla."
+      ]
+    },
+    {
+      "from": "1995-07-13",
+      "norm": "ley-26497",
+      "text": [],
+      "note": "La Ley 26497 derogó este artículo."
+    },
+    {
+      "from": "1996-04-19",
+      "norm": "ley-26589",
+      "text": [
+        "Las inscripciones se cancelan cuando lo ordene el Juez o cuando la justificación de la cancelación resulte de los documentos que se presenten al solicitarla."
+      ],
+      "note": "La Ley 26589 volvió a incorporar este artículo."
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "art-229",
+  "label": "Artículo 229",
+  "heading": {
+    "text": "Prohibiciones",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Se prohibe que declare como testigo:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-229-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. El absolutamente incapaz, salvo lo dispuesto en el Artículo 222;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-229-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. El que ha sido condenado por algún delito que a criterio del Juez afecte su idoneidad;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-229-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "3. El pariente dentro del cuarto grado de consaguinidad o tercero de afinidad, el cónyuge o concubino, salvo en asuntos de derecho de familia o que lo proponga la parte contraria;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-229-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "4. El que tenga interés, directo o indirecto, en el resultado del proceso; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-229-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "5. El Juez y el auxiliar de justicia, en el proceso que conocen."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "id": "art-2008",
+  "label": "Artículo 2008",
+  "heading": {
+    "text": "Clases de registros",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Los registros públicos de que trata este Libro son los siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-2008-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Registro de la propiedad inmueble."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2008-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Registro de personas jurídicas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2008-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Registro de mandatos y poderes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2008-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "4.- Registro personal."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2008-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "5.- Registro de testamentos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2008-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "6. Registro de declaratoria de herederos."
+          ]
+        },
+        {
+          "from": "1996-12-13",
+          "norm": "ley-26707",
+          "text": [
+            "6.- Registro de sucesiones intestadas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2008-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "7.- Registro de bienes muebles."
+          ]
+        }
+      ]
+    }
+  ]
+}

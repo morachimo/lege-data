@@ -1,0 +1,27 @@
+{
+  "id": "art-695",
+  "label": "Artículo 695",
+  "heading": {
+    "text": "Demanda ejecutiva",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "A la demanda se acompaña el título ejecutivo, además de los requisitos y anexos previstos en los Artículos 424 y 425, en lo que corresponda."
+      ]
+    },
+    {
+      "from": "2008-06-29",
+      "norm": "dleg-1069",
+      "text": [
+        "A la demanda con título ejecutivo para el cumplimiento de una obligación de dar suma de dinero se le dará el trámite previsto en las Disposiciones Generales."
+      ],
+      "status": "replaced",
+      "note": "La nueva redacción es distinta de principio a fin, por eso no se compara palabra por palabra con la anterior.",
+      "heading": "Ejecución de obligación de dar suma de dinero"
+    }
+  ]
+}

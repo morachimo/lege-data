@@ -1,0 +1,97 @@
+{
+  "id": "art-1021",
+  "label": "Artículo 1021",
+  "heading": {
+    "text": "Causales de extinción del usufructo",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "El usufructo se extingue por:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-1021-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Cumplimiento de los plazos máximos que prevé el artículo 1001 o del establecido en el acto constitutivo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1021-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Prescripción resultante del no uso del derecho durante cinco años."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1021-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Consolidación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1021-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "4.- Muerte o renuncia del usufructuario."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1021-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "5.- Destrucción o pérdida total del bien."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1021-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "6.- Abuso que el usufructuario haga de su derecho, enajenando o deteriorando los bienes o dejándolos perecer por falta de reparaciones ordinarias. En este caso el juez declara la extinción."
+          ]
+        }
+      ]
+    }
+  ]
+}

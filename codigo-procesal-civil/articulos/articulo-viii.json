@@ -1,0 +1,24 @@
+{
+  "id": "art-viii",
+  "label": "Artículo VIII",
+  "heading": {
+    "text": "Principio de Gratuidad en el acceso a la justicia",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "El acceso al servicio de justicia es gratuito, sin perjuicio del pago de costas, costos y multas en los casos que establece este Código."
+      ]
+    },
+    {
+      "from": "1997-07-28",
+      "norm": "ley-26846",
+      "text": [
+        "El acceso al servicio de justicia es gratuito, sin perjuicio del pago de costos, costas y multas establecida en este Código y disposiciones administrativas del Poder Judicial."
+      ]
+    }
+  ]
+}

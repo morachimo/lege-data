@@ -1,0 +1,60 @@
+{
+  "id": "art-53",
+  "label": "Artículo 53",
+  "heading": {
+    "text": "Facultades coercitivas del Juez",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "En atención al fin promovido y buscado en el Artículo 52, el Juez puede:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-53-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. Imponer multa compulsiva y progresiva destinada a que la parte o quien corresponda, cumpla sus mandatos con arreglo al contenido de su decisión.",
+            "La multa es establecida discrecionalmente por el Juez dentro de los límites que fija este Código, pudiendo reajustarla o dejarla sin efecto si considera que la desobediencia ha tenido o tiene justificación; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-53-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. Disponer la detención hasta por veinticuatro horas de quien resiste su mandato sin justificación, produciendo agravio a la parte o a la majestad del servicio de justicia."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-53-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1993-07-28",
+        "norm": "original",
+        "text": [
+          "En atención a la importancia y urgencia de su mandato, el Juez decidirá la aplicación sucesiva, individual o conjunta de las sanciones reguladas en este Artículo.",
+          "Las sanciones se aplicarán sin perjuicio del cumplimiento del mandato."
+        ]
+      }
+    ]
+  }
+}

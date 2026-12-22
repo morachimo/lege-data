@@ -1,0 +1,249 @@
+{
+  "id": "art-333",
+  "label": "Artículo 333",
+  "heading": {
+    "text": "Causales",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Son causas de separación de cuerpos:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-333-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1. El adulterio."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-333-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2. La sevicia."
+          ]
+        },
+        {
+          "from": "1993-07-28",
+          "norm": "dleg-768",
+          "text": [
+            "2. La violencia, física o psicológica, que el Juez apreciará según las circunstancias."
+          ],
+          "status": "replaced",
+          "note": "La nueva redacción trata otra materia o es distinta de principio a fin, por eso no se compara con la anterior. Rige desde que entró en vigencia el Código Procesal Civil."
+        },
+        {
+          "from": "2001-07-08",
+          "norm": "ley-27495",
+          "text": [
+            "2. La violencia física o psicológica, que el juez apreciará según las circunstancias."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-333-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3. El atentado contra la vida del cónyuge."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-333-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "4. La injuria grave."
+          ]
+        },
+        {
+          "from": "2001-07-08",
+          "norm": "ley-27495",
+          "text": [
+            "4. La injuria grave, que haga insoportable la vida en común."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-333-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "5. El abandono injustificado de la casa conyugal por más de dos años contínuos o cuando la duración sumada de los períodos de abandono exceda a este plazo."
+          ]
+        },
+        {
+          "from": "2001-07-08",
+          "norm": "ley-27495",
+          "text": [
+            "5. El abandono injustificado de la casa conyugal por más de dos años continuos o cuando la duración sumada de los períodos de abandono exceda a este plazo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-333-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "6. La conducta deshonrosa que haga insoportable la vida en común."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-333-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "7. El uso habitual e injustificado de drogas alucinógenas o de sustancias que puedan generar toxicomanía."
+          ]
+        },
+        {
+          "from": "2001-07-08",
+          "norm": "ley-27495",
+          "text": [
+            "7. El uso habitual e injustificado de drogas alucinógenas o de sustancias que puedan generar toxicomanía, salvo lo dispuesto en el Artículo 347."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-333-inc-8",
+      "label": "Inciso 8",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "8. La enfermedad venérea grave contraída después de la celebración del matrimonio."
+          ]
+        },
+        {
+          "from": "2001-07-08",
+          "norm": "ley-27495",
+          "text": [
+            "8. La enfermedad grave de transmisión sexual contraída después de la celebración del matrimonio."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-333-inc-9",
+      "label": "Inciso 9",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "9. La homosexualidad sobreviniente al matrimonio."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-333-inc-10",
+      "label": "Inciso 10",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "10. La condena por delito doloso a pena privativa de la libertad mayor de dos años, impuesta después de la celebración del matrimonio."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-333-inc-11",
+      "label": "Inciso 11",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "11. El mutuo disenso, después de transcurridos dos años de la celebración del matrimonio."
+          ]
+        },
+        {
+          "from": "1993-07-28",
+          "norm": "dleg-768",
+          "text": [
+            "11. Separación convencional, después de transcurridos dos años de la celebración del matrimonio"
+          ],
+          "note": "Rige desde que entró en vigencia el Código Procesal Civil."
+        },
+        {
+          "from": "2001-07-08",
+          "norm": "ley-27495",
+          "text": [
+            "11. La imposibilidad de hacer vida en común, debidamente probada en proceso judicial."
+          ],
+          "status": "replaced",
+          "note": "El contenido anterior de este inciso pasó al inciso 13."
+        }
+      ]
+    },
+    {
+      "id": "art-333-inc-12",
+      "label": "Inciso 12",
+      "versions": [
+        {
+          "from": "2001-07-08",
+          "norm": "ley-27495",
+          "text": [
+            "12. La separación de hecho de los cónyuges durante un período ininterrumpido de dos años. Dicho plazo será de cuatro años si los cónyuges tuviesen hijos menores de edad. En estos casos no será de aplicación lo dispuesto en el Artículo 335."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-333-inc-13",
+      "label": "Inciso 13",
+      "versions": [
+        {
+          "from": "2001-07-08",
+          "norm": "ley-27495",
+          "text": [
+            "13. La separación convencional, después de transcurridos dos años de la celebración del matrimonio."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "art-803",
+  "label": "Artículo 803",
+  "heading": {
+    "text": "Requisitos y anexos del ofrecimiento judicial",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Además de lo dispuesto en el Artículo 751, en lo que corresponda, el solicitante deberá precisar con el mayor detalle posible la naturaleza y cuantía de la obligación, anexando los medios probatorios que acrediten:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-803-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. Que la obligación le es exigible; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-803-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. Que en el pago que pretenda realizar concurren los requisitos establecidos en el Código Civil."
+          ]
+        }
+      ]
+    }
+  ]
+}

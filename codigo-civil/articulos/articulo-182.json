@@ -1,0 +1,29 @@
+{
+  "id": "art-182",
+  "label": "Artículo 182",
+  "heading": {
+    "text": "Plazo judicial para cumplimiento del acto jurídico",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Si el acto no señala plazo, pero de su naturaleza y circunstancias se dedujere que ha querido concederse al deudor, el juez fija su duración.",
+        "También fija el juez la duración del plazo cuya determinación haya quedado a voluntad del deudor o un tercero y éstos no lo señalaren.",
+        "El procedimiento es el de menor cuantía."
+      ]
+    },
+    {
+      "from": "1993-07-28",
+      "norm": "dleg-768",
+      "text": [
+        "Si el acto no señala plazo, pero de su naturaleza y circunstancias se dedujere que ha querido concederse al deudor, el juez fija su duración.",
+        "También fija el juez la duración del plazo cuya determinación haya quedado a voluntad del deudor o un tercero y éstos no lo señalaren.",
+        "La demanda se tramita como proceso sumarísimo."
+      ],
+      "note": "Rige desde que entró en vigencia el Código Procesal Civil."
+    }
+  ]
+}

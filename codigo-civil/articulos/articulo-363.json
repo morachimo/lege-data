@@ -1,0 +1,97 @@
+{
+  "id": "art-363",
+  "label": "Artículo 363",
+  "heading": {
+    "text": "Negación de la paternidad",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "El marido que no se crea padre del hijo de su mujer puede negarlo:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-363-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1. Cuando el hijo nace antes de cumplidos los ciento ochenta días siguientes al de la celebración del matrimonio."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-363-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2. Cuando sea manifiestamente imposible, dadas las circunstancias, que haya cohabitado con su mujer en los primeros ciento veintiún días de los trescientos anteriores al del nacimiento del hijo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-363-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3. Cuando está judicialmente separado durante el mismo período indicado en el inciso 2; salvo que hubiera cohabitado con su mujer en ese período."
+          ]
+        },
+        {
+          "from": "1999-01-07",
+          "norm": "ley-27048",
+          "text": [
+            "3. Cuando está judicialmente separado durante el mismo período indicado en el inciso 2); salvo que hubiera cohabitado con su mujer en ese período."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-363-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "4. Cuando adolezca de impotencia absoluta."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-363-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1999-01-07",
+          "norm": "ley-27048",
+          "text": [
+            "5. Cuando se demuestre a través de la prueba del ADN u otras pruebas de validez científica con igual o mayor grado de certeza que no existe vínculo parental. El Juez desestimará las presunciones de los incisos precedentes cuando se hubiera realizado una prueba genética u otra de validez científica con igual o mayor grado de certeza."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "En estos casos se admite la prueba de ADN u otra prueba científica con igual o mayor grado de certeza (Ley 27048)."
+    }
+  ]
+}

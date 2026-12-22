@@ -1,0 +1,80 @@
+{
+  "id": "art-221",
+  "label": "Artículo 221",
+  "heading": {
+    "text": "Causales de anulabilidad",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "El acto jurídico es anulable:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-221-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Por incapacidad relativa del agente."
+          ]
+        },
+        {
+          "from": "2018-09-05",
+          "norm": "dleg-1384",
+          "text": [
+            "1.- Por capacidad de ejercicio restringida de la persona contemplada en los numerales 1 al 8 del artículo 44."
+          ],
+          "status": "replaced",
+          "note": "La nueva redacción trata otra materia o es distinta de principio a fin, por eso no se compara con la anterior."
+        }
+      ]
+    },
+    {
+      "id": "art-221-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Por vicio resultante de error, dolo, violencia o intimidación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-221-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Por simulación, cuando el acto real que lo contiene perjudica el derecho de tercero."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-221-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "4.- Cuando la ley lo declara anulable."
+          ]
+        }
+      ]
+    }
+  ]
+}

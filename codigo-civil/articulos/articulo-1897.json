@@ -1,0 +1,71 @@
+{
+  "id": "art-1897",
+  "label": "Artículo 1897",
+  "heading": {
+    "text": "Acciones del fiador antes del pago",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "El fiador puede accionar contra el deudor, antes de haber pagado, para que éste lo releve o, en su defecto, preste garantía suficiente para asegurarle la satisfacción de sus eventuales derechos de subrogación en los casos siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-1897-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Cuando el deudor es citado judicialmente para el pago."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1897-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Cuando el deudor deviene insolvente o realiza actos tendientes a la disminución de su patrimonio."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1897-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Cuando el deudor se obligó a relevarlo de la fianza dentro de un plazo determinado y éste ha vencido."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1897-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "4.- Cuando la deuda se ha hecho exigible."
+          ]
+        }
+      ]
+    }
+  ]
+}

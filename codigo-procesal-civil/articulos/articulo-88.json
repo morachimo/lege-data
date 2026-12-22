@@ -1,0 +1,100 @@
+{
+  "id": "art-88",
+  "label": "Artículo 88",
+  "heading": {
+    "text": "Acumulación objetiva sucesiva",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Se presenta en los siguientes casos:"
+      ]
+    },
+    {
+      "from": "2015-02-10",
+      "norm": "ley-30293",
+      "text": [
+        "La acumulación objetiva sucesiva se presenta en los siguientes casos:"
+      ],
+      "approx": true,
+      "note": "La ley entró en vigencia a los 30 días hábiles de su publicación."
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-88-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. Cuando el demandante amplía su demanda agregando una o más pretensiones;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-88-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. Cuando el demandado reconviene; y"
+          ]
+        },
+        {
+          "from": "2015-02-10",
+          "norm": "ley-30293",
+          "text": [
+            "2. Cuando el demandado reconviene;"
+          ],
+          "approx": true,
+          "note": "La ley entró en vigencia a los 30 días hábiles de su publicación."
+        }
+      ]
+    },
+    {
+      "id": "art-88-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "3. Cuando de oficio o a petición de parte, se reúnen dos o más procesos en uno, a fin de que una sola sentencia evite pronunciamientos jurisdiccionales opuestos."
+          ]
+        },
+        {
+          "from": "2015-02-10",
+          "norm": "ley-30293",
+          "text": [
+            "3. Cuando de oficio o a petición de parte, se reúnen dos o más procesos en uno, a fin de que una sola sentencia evite pronunciamientos jurisdiccionales opuestos; y"
+          ],
+          "approx": true,
+          "note": "La ley entró en vigencia a los 30 días hábiles de su publicación."
+        }
+      ]
+    },
+    {
+      "id": "art-88-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2015-02-10",
+          "norm": "ley-30293",
+          "text": [
+            "4. Cuando el demandado formula el aseguramiento de la pretensión futura."
+          ],
+          "approx": true,
+          "note": "La ley entró en vigencia a los 30 días hábiles de su publicación."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "art-1705",
+  "label": "Artículo 1705",
+  "heading": {
+    "text": "Causales de conclusión extrajudicial",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Además concluye el arrendamiento, sin necesidad de declaración judicial, en los siguientes casos:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-1705-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Cuando el arrendador sea vencido en juicio sobre el derecho que tenía."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1705-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Si es preciso para la conservación del bien que el arrendatario lo devuelva con el fin de repararlo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1705-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Por la destrucción total o pérdida del bien arrendado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1705-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "4.- En caso de expropiación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1705-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "5.- Si dentro de los noventa días de la muerte del arrendatario, sus herederos que usan el bien, comunican al arrendador que no continuarán el contrato."
+          ]
+        }
+      ]
+    }
+  ]
+}

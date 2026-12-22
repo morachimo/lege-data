@@ -1,0 +1,114 @@
+{
+  "id": "art-451",
+  "label": "Artículo 451",
+  "heading": {
+    "text": "Efectos de las excepciones",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Una vez consentido o ejecutoriado el auto que declara fundada alguna de las excepciones enumeradas en el Artículo 446, el cuaderno de excepciones se agrega al principal y produce los efectos siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-451-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. Suspender el proceso hasta que el demandante incapaz comparezca, legalmente asistido o representado, dentro del plazo que fijará el auto resolutorio, si se trata de la excepción de incapacidad del demandante o de su representante."
+          ]
+        },
+        {
+          "from": "2018-09-05",
+          "norm": "dleg-1384",
+          "text": [
+            "1. Suspender el proceso hasta que el demandante comprendido en los supuestos de los artículos 43 y 44 del Código Civil comparezca, legalmente asistido o representado, dentro del plazo que fija el auto resolutorio, si se trata de la excepción falta de capacidad del demandante o de su representante."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-451-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. Suspender el proceso hasta que se subsane el defecto o la insuficiencia de representación del demandante dentro del plazo que fijará el auto resolutorio."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-451-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "3. Suspender el proceso hasta que el demandante subsane los defectos señalados en el auto resolutorio y dentro del plazo que este fije, si se trata de la excepción de oscuridad o ambigüedad en el modo de proponer la demanda."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-451-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "4. Suspender el proceso hasta que el demandante establezca la relación jurídica procesal entre las personas que el auto resolutorio ordene y dentro del plazo que éste fije, si se trata de la excepción de falta de legitimidad para obrar del demandado.",
+            "Vencido los plazos a los que se refieren los incisos anteriores sin que se cumpla con lo ordenado, se declarará la nulidad de lo actuado y la conclusión del proceso."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-451-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "5. Anular lo actuado y dar por concluido el proceso, si se trata de las excepciones de incompetencia, representación insuficiente del demandado, falta de agotamiento de la vía administrativa, falta de legitimidad para obrar del demandante, litispendencia, cosa juzgada, desistimiento de la pretension, conclusión del proceso por conciliación o transacción, caducidad, prescripción extintiva o convenio arbitral."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-451-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "2005-06-17",
+          "norm": "ley-28544",
+          "text": [
+            "6. Remitir los actuados al Juez que corresponda, si se trata de la excepción de competencia territorial relativa. El Juez competente continuará con el trámite del proceso en el estado en que éste se encuentre. Si lo considera pertinente, aun cuando la audiencia de prueba hubiera ocurrido, puede renovar la actuación de alguno o de todos los medios probatorios, atendiendo a lo dispuesto en el último párrafo del artículo 50."
+          ]
+        },
+        {
+          "from": "2015-02-10",
+          "norm": "ley-30293",
+          "text": [
+            "6. Remitir los actuados al Juez que corresponda, si se trata de la excepción de incompetencia. En el caso de la excepción de incompetencia territorial relativa, el Juez competente continúa con el trámite del proceso en el estado en que este se encuentre y si lo considera pertinente, aun cuando la audiencia de pruebas hubiera ocurrido, puede renovar la actuación de alguno o de todos los medios probatorios, atendiendo a lo dispuesto en el último párrafo del artículo 50. En los demás casos el Juez debe proceder a emplazar nuevamente con la demanda."
+          ],
+          "approx": true,
+          "note": "La ley entró en vigencia a los 30 días hábiles de su publicación."
+        }
+      ]
+    }
+  ]
+}

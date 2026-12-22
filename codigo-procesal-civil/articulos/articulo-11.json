@@ -1,0 +1,19 @@
+{
+  "id": "art-11",
+  "label": "Artículo 11",
+  "heading": {
+    "text": "Cálculo de la cuantía",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Para calcular la cuantía, se suma el valor del objeto principal de la pretensión, los frutos, intereses y gastos, daños y perjuicios, y otros conceptos devengados al tiempo de la interposición de la demanda, pero no los futuros.",
+        "Si una demanda comprende varias pretensiones, la cuantía se determina por la suma del valor de todas. Si se trata de pretensiones subordinadas o alternativas, sólo se atenderá a la de mayor valor.",
+        "Si son varios los demandados, la cuantía se determina por el valor total de lo demandado."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "art-874",
+  "label": "Artículo 874",
+  "heading": {
+    "text": "Pago de deuda alimentaria",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "La pensión alimenticia a que se refiere el artículo 728 es deuda hereditaria que grava en lo que fuere necesario la parte de libre disposición de la herencia en favor del alimentista y se pagará, según los casos:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-874-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Asumiendo uno de los herederos la obligación alimentaria por disposición del testador o por acuerdo entre ellos. Puede asegurarse su pago mediante hipoteca u otra garantía."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-874-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Calculando el monto de la pensión alimenticia durante el tiempo que falta para su extinción, y entregando al alimentista o a su representante legal, el capital representativo de la renta."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-874-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1984-11-14",
+        "norm": "original",
+        "text": [
+          "La elección de las indicadas alternativas corresponde a los herederos; si hubiere desacuerdo entre ellos, el juez decidirá su forma de pago."
+        ]
+      }
+    ]
+  }
+}

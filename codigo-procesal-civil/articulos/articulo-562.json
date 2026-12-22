@@ -1,0 +1,27 @@
+{
+  "id": "art-562",
+  "label": "Artículo 562",
+  "heading": {
+    "text": "Auxilio Judicial",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "El demandante goza de Auxilio Judicial a su solicitud, sin trámite alguno y sin prestar caución juratoria. La resolución que lo concede es inimpugnable. La que lo deniega es apelable con la calidad de diferida."
+      ]
+    },
+    {
+      "from": "1997-07-28",
+      "norm": "ley-26846",
+      "text": [
+        "El demandante se encuentra exonerado del pago de tasas judiciales, siempre que el monto de la pensión alimenticia demandada no exceda de veinte (20) Unidades de Referencia Procesal."
+      ],
+      "status": "replaced",
+      "note": "La nueva redacción es distinta de principio a fin, por eso no se compara palabra por palabra con la anterior.",
+      "heading": "Exoneración del pago de Tasas Judiciales"
+    }
+  ]
+}

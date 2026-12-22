@@ -1,0 +1,45 @@
+{
+  "id": "art-1668",
+  "label": "Artículo 1668",
+  "heading": {
+    "text": "Personas impedidas de arrendar",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "No puede tomar en arrendamiento:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-1668-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- El administrador, los bienes que administra."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1668-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Aquel que por ley está impedido."
+          ]
+        }
+      ]
+    }
+  ]
+}

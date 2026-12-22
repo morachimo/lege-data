@@ -1,0 +1,28 @@
+{
+  "id": "art-42",
+  "label": "Artículo 42",
+  "heading": {
+    "text": "Suspensión del proceso",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "El proceso se suspende durante la tramitación de la inhibitoria. Sin embargo, cualquiera de los dos Jueces pueden dictar medidas cautelares, si a su criterio la omisión pudiera provocar perjuicio irreparable para las partes o terceros.",
+        "Recibido el expediente por el Juez declarado competente, el proceso continuará su trámite volviendo a computarse los plazos para contestar la demanda, o para ejecutar los medios de defensa correspondientes, según la clase de proceso de que se trate."
+      ]
+    },
+    {
+      "from": "2005-06-17",
+      "norm": "ley-28544",
+      "text": [
+        "La medida cautelar otorgada por el Juez de la demanda, antes de recibir el oficio del Juez de la contienda, conserva su eficacia aunque se suspenda el proceso. Suspendido el proceso, no se otorgarán medidas cautelares."
+      ],
+      "status": "replaced",
+      "note": "La nueva redacción es distinta de principio a fin, por eso no se compara palabra por palabra con la anterior.",
+      "heading": "Conservación de la eficacia cautelar"
+    }
+  ]
+}

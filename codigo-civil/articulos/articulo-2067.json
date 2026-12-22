@@ -1,0 +1,59 @@
+{
+  "id": "art-2067",
+  "label": "Artículo 2067",
+  "heading": {
+    "text": "Competencia negativa del Tribunal Peruano",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "La competencia jurisdiccional de los tribunales peruanos para conocer de las acciones intentadas contra estados extranjeros o sus jefes, representantes diplomáticos, organismos internacionales y sus representantes, se regula por lo dispuesto en los Tratados Internacionales sobre la materia ratificados por el Perú.",
+        "Salvo lo dispuesto en este título, los tribunales peruanos carecen de competencia jurisdiccional para conocer:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-2067-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- De las acciones relativas a derechos reales sobre predios situados en el extranjero."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2067-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- De los asuntos que hubiesen sido sometidos por las partes a una jurisdicción extranjera, de conformidad con lo previsto en el artículo 2060."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2067-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- De las acciones relativas al estado y la capacidad de las personas naturales o a las relaciones familiares, si la causa no tiene ninguna vinculación efectiva con el territorio de la República."
+          ]
+        }
+      ]
+    }
+  ]
+}

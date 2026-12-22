@@ -1,0 +1,71 @@
+{
+  "id": "art-461",
+  "label": "Artículo 461",
+  "heading": {
+    "text": "Efecto de la declaración de rebeldía",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "La declaración de rebeldía causa presunción legal relativa sobre la verdad de los hechos expuestos en la demanda, salvo que:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-461-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. Habiendo varios emplazados, alguno contesta la demanda;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-461-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. La pretensión se sustente en un derecho indisponible;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-461-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "3. Requiriendo la ley que la pretensión demandada se pruebe con documento, éste no fue acompañado a la demanda; o"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-461-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "4. El Juez declare, en resolución motivada, que no le producen convicción."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "art-366",
+  "label": "Artículo 366",
+  "heading": {
+    "text": "Improcedencia de la acción contestatoria",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "El marido no puede contestar la paternidad del hijo que alumbró su mujer en los casos del artículo 363, incisos 1 y 3:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-366-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Si antes del matrimonio o de la reconciliación, respectivamente, ha tenido conocimiento del embarazo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-366-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Si ha admitido expresa o tácitamente que el hijo es suyo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-366-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Si el hijo ha muerto, a menos que subsista interés legítimo en esclarecer la relación paterno-filial."
+          ]
+        }
+      ]
+    }
+  ]
+}

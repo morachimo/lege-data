@@ -1,0 +1,45 @@
+{
+  "id": "art-506",
+  "label": "Artículo 506",
+  "heading": {
+    "text": "Tutor legítimo",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "A falta de tutor nombrado en testamento o por escritura pública, desempeñan el cargo los abuelos y demás ascendientes, prefiriéndose:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-506-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- El más próximo al más remoto."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-506-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- El más idóneo, en igualdad de grado. La preferencia la decide el juez oyendo al consejo de familia."
+          ]
+        }
+      ]
+    }
+  ]
+}

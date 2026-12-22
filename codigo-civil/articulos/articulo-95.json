@@ -1,0 +1,42 @@
+{
+  "id": "art-95",
+  "label": "Artículo 95",
+  "heading": {
+    "text": "Disolución por liquidación",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "La Asociación se disuelve por la declaración de quiebra.",
+        "En caso de suspensión de pagos, el consejo directivo debe solicitar la declaración de quiebra de la asociación, conforme a la ley de la materia y bajo responsabilidad ante los acreedores por los daños y perjuicios que resultaren por la omisión."
+      ]
+    },
+    {
+      "from": "1996-09-22",
+      "norm": "dleg-845",
+      "text": [
+        "La Asociación se disuelve por liquidación, según lo acordado por su respectiva Junta de Acreedores de conformidad con la ley de la materia.",
+        "En caso de pérdidas superiores a dos terceras partes del patrimonio, el Consejo Directivo debe solicitar la declaración de insolvencia de la asociación, conforme a la ley de la materia y bajo responsabilidad ante los acreedores por los daños y perjuicios que resultaren por la omisión."
+      ]
+    },
+    {
+      "from": "2002-10-07",
+      "norm": "ley-27809",
+      "text": [
+        "La Asociación se disuelve por liquidación, según lo acordado por su respectiva Junta de Acreedores de conformidad con la ley de la materia.",
+        "En caso de pérdidas acumuladas, deducidas las reservas superiores al tercio del capital social pagado, el Consejo Directivo debe solicitar el inicio del Procedimiento Concursal Ordinario de la asociación, conforme a la ley de la materia y bajo responsabilidad ante los acreedores por los daños y perjuicios que resultaren por la omisión."
+      ],
+      "note": "La ley entró en vigencia a los 60 días de su publicación."
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "ds-014-99-itinci",
+      "text": "El Decreto Supremo 014-99-ITINCI volvió a publicar este artículo sin cambiar su texto."
+    }
+  ]
+}

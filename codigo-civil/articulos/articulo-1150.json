@@ -1,0 +1,58 @@
+{
+  "id": "art-1150",
+  "label": "Artículo 1150",
+  "heading": {
+    "text": "Opciones del acreedor por inejecución de obligaciones",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "El incumplimiento de la obligación de hacer por culpa del deudor, faculta al acreedor a optar por cualquiera de las siguientes medidas:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-1150-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Exigir la ejecución forzada del hecho prometido, a no ser que sea necesario para ello emplear violencia contra la persona del deudor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1150-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Exigir que la prestación sea ejecutada por persona distinta al deudor y por cuenta de éste."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1150-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Dejar sin efecto la obligación."
+          ]
+        }
+      ]
+    }
+  ]
+}

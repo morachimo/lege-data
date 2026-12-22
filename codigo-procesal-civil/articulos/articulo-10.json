@@ -1,0 +1,45 @@
+{
+  "id": "art-10",
+  "label": "Artículo 10",
+  "heading": {
+    "text": "Competencia por cuantía",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "La competencia por razón de la cuantía se determina de acuerdo al valor económico del petitorio conforme a las siguientes reglas:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-10-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. De acuerdo a lo expresado en la demanda, sin admitir oposición al demandado, salvo disposición legal en contrario; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-10-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. Si de la demanda o sus anexos aparece que la cuantía es distinta a la indicada por el demandante, el Juez, de oficio, efectuará la corrección que corresponda y, de ser el caso, se inhibirá de su conocimiento y la remitirá al Juez competente."
+          ]
+        }
+      ]
+    }
+  ]
+}

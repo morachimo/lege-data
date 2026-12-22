@@ -1,0 +1,58 @@
+{
+  "id": "art-2025",
+  "label": "Artículo 2025",
+  "heading": {
+    "text": "Inscripciones en los libros de personas jurídicas",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "En los libros de asociaciones, de fundaciones y de comités se inscriben los datos exigidos en los artículos 82, 101 y 113. En el libro de sociedades civiles, la inscripción se efectúa con observancia de la ley de la materia. Se inscriben en ellos, además, lo siguiente:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-2025-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Las modificaciones de la escritura o del estatuto."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2025-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- El nombramiento, facultades y cesación de los administradores y representantes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2025-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- La disolución y liquidación."
+          ]
+        }
+      ]
+    }
+  ]
+}

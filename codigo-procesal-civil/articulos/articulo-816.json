@@ -1,0 +1,71 @@
+{
+  "id": "art-816",
+  "label": "Artículo 816",
+  "heading": {
+    "text": "Retiro de la consignación",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Salvo el caso de aceptación del ofrecimiento, para el retiro de la consignación se observan las siguientes reglas:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-816-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. La solicitud se formula por escrito, con firma legalizada por el Secretario de Juzgado, acompañándose copia simple del documento de identidad del solicitante, que se conservará en el expediente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-816-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. Recibida la solicitud, el Juez confiere traslado a la otra parte mediante notificación por cédula y, con contestación o sin ella, dentro de tercer día expide auto autorizando o denegando la solicitud."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-816-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "3. De acceder a la petición, dispone la entrega del bien consignado o, en su caso, del certificado de depósito que endosará en favor de la persona legitimada. En el expediente se conserva copia del certificado de depósito en cuyo reverso firmará el solicitante al momento de recibirlo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-816-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "4. La entidad o persona depositaria que haga la entrega de lo consignado, está en la obligación de verificar la identidad del solicitante y de exigir que firme recibo en el que conste su identificación y fecha de entrega."
+          ]
+        }
+      ]
+    }
+  ]
+}

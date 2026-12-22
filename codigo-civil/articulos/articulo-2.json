@@ -1,0 +1,26 @@
+{
+  "id": "art-2",
+  "label": "Artículo 2",
+  "heading": {
+    "text": "Reconocimiento del embarazo o parto",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "La mujer puede solicitar judicialmente el reconocimiento de su embarazo o del parto, con citación de las personas que tengan interés en el nacimiento."
+      ]
+    },
+    {
+      "from": "1993-07-28",
+      "norm": "dleg-768",
+      "text": [
+        "La mujer puede solicitar judicialmente el reconocimiento de su embarazo o del parto, con citación de las personas que tengan interés en el nacimiento.",
+        "La solicitud se tramita como prueba anticipada, con citación de las personas que por indicación de la solicitante o a criterio del Juez, puedan tener derechos que resulten afectados. El Juez puede ordenar de oficio la actuación de los medios probatorios que estime pertinentes. En este proceso no se admite oposición."
+      ],
+      "note": "Rige desde que entró en vigencia el Código Procesal Civil."
+    }
+  ]
+}

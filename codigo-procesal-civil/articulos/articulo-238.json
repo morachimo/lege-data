@@ -1,0 +1,45 @@
+{
+  "id": "art-238",
+  "label": "Artículo 238",
+  "heading": {
+    "text": "Principio de prueba escrita",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Cuando un escrito no produce en el Juez convicción por sí mismo, requiriendo ser complementado por otros medios probatorios, es un principio de prueba escrita, siempre que reúna los siguientes requisitos:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-238-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. Que el escrito emane de la persona a quien se opone, o a quien representa o haya representado; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-238-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. Que el hecho alegado sea verosímil."
+          ]
+        }
+      ]
+    }
+  ]
+}

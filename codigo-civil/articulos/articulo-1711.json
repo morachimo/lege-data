@@ -1,0 +1,59 @@
+{
+  "id": "art-1711",
+  "label": "Artículo 1711",
+  "heading": {
+    "text": "Autorización para desocupar bien arrendado",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Para desocupar el bien el arrendatario debe previamente recabar autorización escrita del arrendador o, en su defecto, de la autoridad respectiva.",
+        "Si el arrendatario desocupa el bien sin alguna de esas autorizaciones, será responsable:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-1711-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- De la renta y de los pagos por los servicios a su cargo que se devenguen después de la desocupación hasta que el arrendador tome posesión del bien."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1711-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- De los daños y perjuicios correspondientes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1711-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- De que un tercero se introduzca en él."
+          ]
+        }
+      ]
+    }
+  ]
+}

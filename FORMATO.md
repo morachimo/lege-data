@@ -1,6 +1,6 @@
 # Formato de los datos
 
-Cada ley vive en su propia carpeta, que se llama igual que su dirección en el sitio: `constitucion/`, `ley-29733/` (Ley de Protección de Datos Personales), `ds-016-2024-jus/` (su reglamento). Todas siguen el mismo formato. Este es el de la Constitución:
+Cada ley vive en su propia carpeta, que se llama igual que su dirección en el sitio: `constitucion/`, `ley-29733/` (Ley de Protección de Datos Personales), `ds-016-2024-jus/` (su reglamento), `codigo-civil/`, `codigo-procesal-civil/`. Todas siguen el mismo formato. Este es el de la Constitución:
 
 ```
 constitucion/
@@ -27,13 +27,13 @@ Las claves están en inglés porque las lee el código del sitio; los textos est
 | `title`, `subtitle` | «Constitución Política del Perú», «de 1993»; «Ley de Protección de Datos Personales», «Ley 29733» |
 | `published` | Fecha de publicación en El Peruano |
 | `inForce` | Fecha de entrada en vigencia del texto original. Si la ley entró en vigencia por partes, la primera de esas fechas. |
-| `structure` | Títulos (`kind: "titulo"`) con sus capítulos (`kind: "capitulo"`). Cada capítulo lista sus artículos en orden (`articles: ["1", "2"]`). Un título sin capítulos lista sus artículos directamente. Los grupos `kind: "disposiciones"` listan archivos de `disposiciones/` por su nombre; su `heading` es opcional (el preámbulo y la declaración no lo llevan). |
-
+| `structure` | Títulos (`kind: "titulo"`) con sus capítulos (`kind: "capitulo"`). Cada capítulo lista sus artículos en orden (`articles: ["1", "2"]`). Un título sin capítulos lista sus artículos directamente. Los grupos `kind: "disposiciones"` listan archivos de `disposiciones/` por su nombre; su `heading` es opcional (el preámbulo y la declaración no lo llevan). Los códigos tienen más niveles: `libro`, `seccion`, `titulo`, `capitulo` y `subcapitulo`, en ese orden, y cada uno puede faltar. |
+| `headingsNote` | Qué valor tienen las sumillas de la norma, si hace falta decirlo. Ver «Sumillas». |
 | `regulates` | Solo en un reglamento: la carpeta de la ley que desarrolla |
 | `replaces` | La carpeta de la norma que esta reemplazó por completo. Ver «Una norma que reemplaza a otra». |
 | `repealed` | Solo en una norma derogada: `from` (desde cuándo dejó de regir), `by` (la carpeta de la norma que la reemplazó) y `note` (en qué casos se sigue aplicando) |
 
-Los epígrafes de títulos y capítulos (`heading`) se copian tal como están en el texto oficial vigente. El Título Preliminar puede no llevarlo. Si una reforma cambió el epígrafe, `note` dice qué norma lo hizo y cómo decía antes.
+Los epígrafes de títulos y capítulos (`heading`) se copian tal como están en el texto oficial vigente. Si la fuente los trae en mayúsculas, se escriben en minúsculas y con tildes. El Título Preliminar y el Título Final pueden no llevarlo. Si una reforma cambió el epígrafe, `note` dice qué norma lo hizo y cómo decía antes.
 
 ## `modificatorias.json`
 
@@ -50,13 +50,13 @@ Una entrada por cada norma que cambia el texto, con una clave corta que usan los
 
 | Clave | Qué es |
 |---|---|
-| `kind` | `constitucion` o `ley` (el texto original), `ley-reforma`, `decreto-legislativo`, `decreto-supremo`, `sentencia-tc`, `ley-interpretativa` |
+| `kind` | `constitucion`, `codigo` o `ley` (el texto original), `ley-reforma`, `decreto-legislativo`, `decreto-ley`, `decreto-supremo`, `sentencia-tc`, `ley-interpretativa` |
 | `label` | Cómo se cita: «Ley 31988», «STC 00019-2021-PI/TC» |
 | `title` | Resumen propio de Lege, corto. No es el título oficial de la norma. |
 | `published` | Fecha de publicación en El Peruano |
 | `approx` | `true` si la fecha de publicación está pendiente de verificar |
 
-La clave se forma así: `ley-NNNNN`, `dleg-NNNN` (decreto legislativo), `ds-NNN-AAAA-sector` (decreto supremo), `tc-EEEEE-AAAA` (número de expediente y año), y `original` para el primer texto de la ley.
+La clave se forma así: `ley-NNNNN`, `dleg-NNNN` (decreto legislativo), `dl-NNNNN` (decreto ley), `ds-NNN-AAAA-sector` (decreto supremo), `tc-EEEEE-AAAA` (número de expediente y año), y `original` para el primer texto de la ley.
 
 ## Una norma que reemplaza a otra: `correspondencias.json`
 
@@ -110,6 +110,16 @@ Las correspondencias y sus notas son de Lege, no de la norma. El decreto que apr
 | `closing` | El párrafo que va después de los incisos, si lo hay («No pueden someterse a referéndum…» en el artículo 32). Tiene sus propias versiones. `id`: `art-N-cierre`; `label`: «Párrafo final». |
 | `notes` | Notas de Lege que no dependen de una versión (por ejemplo, una ley de interpretación auténtica). |
 
+### Códigos
+
+El Código Civil y el Código Procesal Civil se reformaron artículo por artículo durante décadas. Reglas que se agregan a las anteriores:
+
+- Los numerales de sus artículos se llaman «Inciso» y son `parts` cuando la lista existe en todas las versiones del artículo. Si alguna versión no tiene lista (el artículo se derogó, o pasó de texto corrido a lista), todas las versiones van completas en `versions`.
+- Los literales («a)», «b.») quedan como párrafos del inciso.
+- Si una ley cambió la numeración, cada inciso sigue a su número; `note` dice a cuál pasó su contenido.
+- El Código Procesal Civil parte del texto único ordenado de 1993, que rige desde el 28 de julio de 1993. Los cambios anteriores a esa fecha ya están en él. Los cambios que el propio Código hizo en el Código Civil llevan la norma `dleg-768`.
+- Cuando el SPIJ no muestra la redacción anterior (el subcapítulo de expropiación, el artículo 1069 del Código Civil), la historia empieza en la primera versión conocida y su `note` lo dice.
+
 ### Preámbulo, disposiciones y declaración
 
 Los textos que no son artículos van en `disposiciones/`, con las mismas claves que un artículo. El `id` es igual al nombre del archivo y a su página: `disposicion-final-1` está en `disposiciones/disposicion-final-1.json` y en `/constitucion/disposicion-final-1/`. El `label` es el nombre completo («Primera disposición final y transitoria») y el texto no repite el rótulo «Primera.-». El preámbulo no lleva sumilla.
@@ -129,6 +139,8 @@ Si una reforma convierte una lista en texto corrido (artículo 38 de la Ley 2973
 ### Sumillas
 
 El texto de la Constitución de 1993 no tiene sumillas: las que muestra el SPIJ son referenciales, puestas por el propio SPIJ. Por eso **las sumillas de la Constitución las escribe Lege**, con sus propias palabras, y no se copian las del SPIJ. Otras normas sí traen sumillas oficiales; en ese caso se copian tal como fueron promulgadas y solo cambian si una ley de reforma las cambia.
+
+Las sumillas del Código Civil y del Código Procesal Civil están en un punto intermedio: aparecen en las ediciones oficiales (la Ley 25362 lo autorizó), pero son referenciales. Se copian como oficiales (`official: true`) y `headingsNote`, en `norma.json`, lo explica al lector. Si el SPIJ solo muestra la sumilla en una versión posterior del artículo, se usa la misma para las anteriores.
 
 | Clave | Qué es |
 |---|---|

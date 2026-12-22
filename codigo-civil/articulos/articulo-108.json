@@ -1,0 +1,83 @@
+{
+  "id": "art-108",
+  "label": "Artículo 108",
+  "heading": {
+    "text": "Ampliación y modificación de los objetivos de la Fundación",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "El Consejo de Supervigilancia de Fundaciones puede, respetando en lo posible la voluntad del fundador y con audiencia de los administradores, solicitar a la Sala Civil de la Corte Superior respectiva:"
+      ]
+    },
+    {
+      "from": "1993-07-28",
+      "norm": "dleg-768",
+      "text": [
+        "El Consejo de Supervigilancia de Fundaciones, respetando en lo posible la voluntad del fundador, puede solicitar al Juez Civil:"
+      ],
+      "note": "Rige desde que entró en vigencia el Código Procesal Civil."
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-108-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1. La ampliación de los fines de la fundación a otros análogos, cuando el patrimonio resulta notoriamente excesivo para la finalidad instituida por el fundador."
+          ]
+        },
+        {
+          "from": "1993-07-28",
+          "norm": "dleg-768",
+          "text": [
+            "1.- La ampliación de los fines de la fundación a otros análogos, cuando el patrimonio resulta notoriamente excesivo para la finalidad instituída por el fundador."
+          ],
+          "note": "Rige desde que entró en vigencia el Código Procesal Civil."
+        }
+      ]
+    },
+    {
+      "id": "art-108-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2. La modificación del fin fundacional, cuando por el transcurso del tiempo haya perdido el interés social a que se refiere el artículo 99."
+          ]
+        },
+        {
+          "from": "1993-07-28",
+          "norm": "dleg-768",
+          "text": [
+            "2.- La modificación de los fines, cuando haya cesado el interés social a que se refiere el artículo 99."
+          ],
+          "note": "Rige desde que entró en vigencia el Código Procesal Civil."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-108-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1993-07-28",
+        "norm": "dleg-768",
+        "text": [
+          "La pretensión se tramita como proceso abreviado, con citación del Ministerio Público, considerando como emplazados a los administradores de la fundación."
+        ],
+        "note": "Rige desde que entró en vigencia el Código Procesal Civil."
+      }
+    ]
+  }
+}

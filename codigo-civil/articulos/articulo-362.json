@@ -1,0 +1,25 @@
+{
+  "id": "art-362",
+  "label": "Artículo 362",
+  "heading": {
+    "text": "Presunción de hijo matrimonial",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "El hijo se presume matrimonial aunque la madre declare que no es de su marido o sea condenada como adúltera."
+      ]
+    },
+    {
+      "from": "2018-08-25",
+      "norm": "dleg-1377",
+      "text": [
+        "El hijo o hija se presume matrimonial, salvo que la madre declare expresamente que no es del marido."
+      ],
+      "heading": "Presunción de filiación matrimonial"
+    }
+  ]
+}

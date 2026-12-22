@@ -1,0 +1,26 @@
+{
+  "id": "art-781",
+  "label": "Artículo 781",
+  "heading": {
+    "text": "Procedencia",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "En este proceso se tramita la adopción de personas mayores de edad.",
+        "Si el presunto adoptado es incapaz, se requiere la intervención de su representante. Si es este el adoptante, la solicitud se entenderá con el Ministerio Público."
+      ]
+    },
+    {
+      "from": "2018-09-05",
+      "norm": "dleg-1384",
+      "text": [
+        "En este proceso se tramita la adopción de personas mayores de edad.",
+        "Si el presunto adoptado es una persona contemplada en el artículo 44 del Código Civil, se requiere la intervención de su representante o su apoyo. Si es este el adoptante, la solicitud se entenderá con el Ministerio Público."
+      ]
+    }
+  ]
+}

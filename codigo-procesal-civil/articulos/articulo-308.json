@@ -1,0 +1,25 @@
+{
+  "id": "art-308",
+  "label": "Artículo 308",
+  "heading": {
+    "text": "Oportunidad de la recusación",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Sólo puede formularse recusación hasta cinco días antes de la audiencia donde se promueve la conciliación. Después de ella se admitirá únicamente por causal sobreviniente."
+      ]
+    },
+    {
+      "from": "2008-08-27",
+      "norm": "dleg-1070",
+      "text": [
+        "Sólo puede formularse recusación hasta antes del saneamiento procesal. Después de éste, se admitirá únicamente por causal sobreviniente."
+      ],
+      "note": "Rige desde esta fecha en Lima, Trujillo, Arequipa y el Cono Norte de Lima. En el resto del país entró en vigencia por etapas, según los calendarios que aprobó el Ministerio de Justicia hasta 2014."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "art-426",
+  "label": "Artículo 426",
+  "heading": {
+    "text": "Garantía para la administración legal",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Los padres no están obligados a dar garantía para asegurar la responsabilidad de su administración, salvo que el juez, a pedido del consejo de familia, resuelva que la constituyan, por requerirlo el interés del hijo. En este caso, la garantía debe asegurar:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-426-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- El importe de los bienes muebles."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-426-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Las rentas que durante un año rindieron los bienes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-426-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Las utilidades que durante un año pueda dejar cualquier empresa del menor."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-426-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1984-11-14",
+        "norm": "original",
+        "text": [
+          "Los incisos 2 y 3 sólo son de aplicación cuando los padres no tengan el usufructo de los bienes administrados."
+        ]
+      }
+    ]
+  }
+}

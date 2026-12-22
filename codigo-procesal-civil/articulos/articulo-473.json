@@ -1,0 +1,61 @@
+{
+  "id": "art-473",
+  "label": "Artículo 473",
+  "heading": {
+    "text": "Juzgamiento anticipado del proceso",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "El Juez comunicará a las partes su decisión de expedir sentencia sin admitir otro trámite cuando:"
+      ]
+    },
+    {
+      "from": "2008-08-27",
+      "norm": "dleg-1070",
+      "text": [
+        "El Juez comunicará a las partes su decisión de expedir sentencia sin admitir otro trámite que el informe oral:"
+      ],
+      "note": "Rige desde esta fecha en Lima, Trujillo, Arequipa y el Cono Norte de Lima. En el resto del país entró en vigencia por etapas, según los calendarios que aprobó el Ministerio de Justicia hasta 2014."
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-473-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. Luego de rechazada su fórmula conciliatoria, advierte que la cuestión debatida es sólo de derecho o, siendo también de hecho, no hay necesidad de actuar medio probatorio alguno en la audiencia respectiva; o,"
+          ]
+        },
+        {
+          "from": "2008-08-27",
+          "norm": "dleg-1070",
+          "text": [
+            "1. Cuando advierte que la cuestión debatida es sólo de derecho o, siendo también de hecho, no hay necesidad de actuar medio probatorio alguno en la audiencia respectiva; o,"
+          ],
+          "note": "Rige desde esta fecha en Lima, Trujillo, Arequipa y el Cono Norte de Lima. En el resto del país entró en vigencia por etapas, según los calendarios que aprobó el Ministerio de Justicia hasta 2014."
+        }
+      ]
+    },
+    {
+      "id": "art-473-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. Queda consentida o ejecutoriada la resolución que declara saneado el proceso, en los casos en que la declaración de rebeldía produce presunción legal relativa de verdad."
+          ]
+        }
+      ]
+    }
+  ]
+}

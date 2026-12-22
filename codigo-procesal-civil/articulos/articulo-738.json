@@ -1,0 +1,98 @@
+{
+  "id": "art-738",
+  "label": "Artículo 738",
+  "heading": {
+    "text": "Acta de remate",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Terminado el acto del remate, el Secretario de Juzgado o el martillero, según corresponda, extenderá acta del mismo, la que contendrá:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-738-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. Lugar, fecha y hora del acto;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-738-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. Nombre del ejecutante, del tercero legitimado y del ejecutado;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-738-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "3. Nombre del postor y las posturas efectuadas;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-738-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "4. Nombre del adjudicatario; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-738-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "5. La cantidad obtenida."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-738-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1993-07-28",
+        "norm": "original",
+        "text": [
+          "El acta será firmada por el Juez, o, en su caso, por el martillero, por el Secretario de Juzgado, por el adjudicatario y por las partes, si están presentes.",
+          "El acta de remate se agregará al expediente."
+        ]
+      }
+    ]
+  }
+}

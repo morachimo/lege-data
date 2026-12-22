@@ -1,0 +1,45 @@
+{
+  "id": "art-1964",
+  "label": "Artículo 1964",
+  "heading": {
+    "text": "Invalidez de la revocación",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "La revocación de que trata el artículo 1963 no tiene validez en los siguientes casos:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-1964-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Si no se ha hecho pública en la misma forma de la promesa o en forma equivalente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1964-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Si ya se hubiera verificado la situación prevista en la promesa o se hubiera ejecutado el acto contemplado en ella."
+          ]
+        }
+      ]
+    }
+  ]
+}

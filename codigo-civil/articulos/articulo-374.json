@@ -1,0 +1,71 @@
+{
+  "id": "art-374",
+  "label": "Artículo 374",
+  "heading": {
+    "text": "Transmisibilidad de la acción de filiación",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "La acción pasa a los herederos del hijo:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-374-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Si éste murió antes de cumplir veintitrés años sin haber interpuesto la demanda."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-374-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Si devino incapaz antes de cumplir dicha edad y murió en el mismo estado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-374-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Si el hijo dejó iniciado el juicio."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-374-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1984-11-14",
+        "norm": "original",
+        "text": [
+          "En el caso de los dos primeros incisos, los herederos tendrán dos años de plazo para interponer la acción."
+        ]
+      }
+    ]
+  }
+}

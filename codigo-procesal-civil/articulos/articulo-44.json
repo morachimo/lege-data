@@ -1,0 +1,27 @@
+{
+  "id": "art-44",
+  "label": "Artículo 44",
+  "heading": {
+    "text": "Inadmisibilidad",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Es inadmisible el conflicto de competencia positivo entre órganos jurisdiccionales de diferente nivel jerárquico. Será el órgano superior quien fije, en todo caso, su propia competencia, ya sea de oficio, a solicitud del inferior o a pedido de parte."
+      ]
+    },
+    {
+      "from": "2005-06-17",
+      "norm": "ley-28544",
+      "text": [
+        "A pedido de parte, y siempre que la competencia fuera decidida a favor del Juez de la contienda, éste deberá efectuar, como Juez de primer grado, un reexamen de los presupuestos de la medida cautelar preexistente. El pedido de reexamen es procedente cuando no se ha apelado la medida, o cuando la parte se ha desistido de dicho recurso."
+      ],
+      "status": "replaced",
+      "note": "La nueva redacción es distinta de principio a fin, por eso no se compara palabra por palabra con la anterior.",
+      "heading": "Convalidación de la medida cautelar"
+    }
+  ]
+}

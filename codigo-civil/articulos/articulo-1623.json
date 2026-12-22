@@ -1,0 +1,24 @@
+{
+  "id": "art-1623",
+  "label": "Artículo 1623",
+  "heading": {
+    "text": "Donación verbal de bienes muebles",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "La donación de bienes muebles puede hacerse verbalmente cuando su valor no exceda de treinta veces el sueldo mínimo vital mensual vigente en el momento y lugar en que se celebre el contrato."
+      ]
+    },
+    {
+      "from": "1993-05-23",
+      "norm": "ley-26189",
+      "text": [
+        "La donación de bienes muebles puede hacerse verbalmente, cuando su valor no exceda del 25% de la Unidad Impositiva Tributaria, vigente al momento en que se celebre el contrato."
+      ]
+    }
+  ]
+}

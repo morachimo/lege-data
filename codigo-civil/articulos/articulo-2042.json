@@ -1,0 +1,42 @@
+{
+  "id": "art-2042",
+  "label": "Artículo 2042",
+  "heading": {
+    "text": "Lugares de inscripción",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Las resoluciones a que se refiere el artículo 2041 se inscriben en el registro correspondiente al último domicilio del causante y, además, en el lugar de ubicación de los inmuebles, en su caso."
+      ]
+    },
+    {
+      "from": "1992-12-12",
+      "norm": "dl-25940",
+      "text": [
+        "Las resoluciones a que se refieren el artículo 2041 se inscriben el registro correspondiente del último domicilio del causante y, además, en el lugar de ubicación de los bienes muebles e inmuebles, en su caso."
+      ]
+    },
+    {
+      "from": "1993-07-28",
+      "norm": "dleg-768",
+      "text": [
+        "Las resoluciones a que se refiere el Artículo 2041 se inscriben en el registro correspondiente del último domicilio del causante y, además, en el lugar de ubicación de los bienes muebles e inmuebles, en su caso."
+      ],
+      "note": "Rige desde que entró en vigencia el Código Procesal Civil."
+    },
+    {
+      "from": "2024-11-13",
+      "norm": "dleg-1626",
+      "text": [
+        "Las inscripciones en el Registro de Sucesiones Intestadas se hacen en la oficina registral indicada por el interesado en la rogatoria del título."
+      ],
+      "status": "replaced",
+      "note": "La nueva redacción es distinta de principio a fin, por eso no se compara palabra por palabra con la anterior. El cambio entró en vigencia a los 90 días de su publicación.",
+      "heading": "Lugar de Inscripción"
+    }
+  ]
+}

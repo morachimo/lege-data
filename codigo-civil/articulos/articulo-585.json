@@ -1,0 +1,27 @@
+{
+  "id": "art-585",
+  "label": "Artículo 585",
+  "heading": {
+    "text": "Incapacidad por mala gestión",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Puede ser declarado incapaz por mala gestión el que por esta causa ha perdido más de la mitad de sus bienes, teniendo cónyuge o herederos forzosos.",
+        "Queda al prudente arbitrio del juez apreciar la mala gestión."
+      ]
+    },
+    {
+      "from": "2018-09-05",
+      "norm": "dleg-1384",
+      "text": [
+        "Puede ser restringida en su capacidad de ejercicio por mala gestión la persona que por esta causa ha perdido más de la mitad de sus bienes, teniendo cónyuge o herederos forzosos.",
+        "Queda al prudente arbitrio del juez apreciar la mala gestión."
+      ],
+      "heading": "Restricción de capacidad por mala gestión"
+    }
+  ]
+}

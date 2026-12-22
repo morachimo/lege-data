@@ -1,0 +1,27 @@
+{
+  "id": "art-45",
+  "label": "Artículo 45",
+  "heading": {
+    "text": "Representante legal de incapaces",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Los representantes legales de los incapaces ejercen los derechos civiles de éstos, según las normas referentes a la patria potestad, tutela y curatela."
+      ]
+    },
+    {
+      "from": "2018-09-05",
+      "norm": "dleg-1384",
+      "text": [
+        "Toda persona con discapacidad que requiera ajustes razonables o apoyo para el ejercicio de su capacidad jurídica puede solicitarlos o designarlos de acuerdo a su libre elección."
+      ],
+      "status": "replaced",
+      "note": "La nueva redacción es distinta de principio a fin, por eso no se compara palabra por palabra con la anterior.",
+      "heading": "Ajustes razonables y apoyo"
+    }
+  ]
+}

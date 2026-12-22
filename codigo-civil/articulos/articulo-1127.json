@@ -1,0 +1,45 @@
+{
+  "id": "art-1127",
+  "label": "Artículo 1127",
+  "heading": {
+    "text": "Ejercicio judicial y extrajudicial de la retención",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "El derecho de retención se ejercita:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-1127-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Extrajudicialmente, rehusando la entrega del bien hasta que se cumpla la obligación por la cual se invoca."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1127-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Judicialmente, como excepción que se opone a la acción destinada a conseguir la entrega del bien. El juez puede autorizar que se sustituya el derecho de retención por una garantía suficiente."
+          ]
+        }
+      ]
+    }
+  ]
+}

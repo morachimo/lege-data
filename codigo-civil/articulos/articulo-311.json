@@ -1,0 +1,58 @@
+{
+  "id": "art-311",
+  "label": "Artículo 311",
+  "heading": {
+    "text": "Reglas para calificación de los bienes",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Para la calificación de los bienes, rigen las reglas siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-311-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Todos los bienes se presumen sociales, salvo prueba en contrario."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-311-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Los bienes sustituídos o subrogados a otros se reputan de la misma condición de los que sustituyeron o subrogaron."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-311-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Si vendidos algunos bienes, cuyo precio no consta haberse invertido, se compran después otros equivalentes, se presume, mientras no se pruebe lo contrario, que la adquisición posterior es hecha con el producto de la enajenación anterior."
+          ]
+        }
+      ]
+    }
+  ]
+}

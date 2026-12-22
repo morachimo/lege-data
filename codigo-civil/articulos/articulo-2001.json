@@ -1,0 +1,91 @@
+{
+  "id": "art-2001",
+  "label": "Artículo 2001",
+  "heading": {
+    "text": "Plazos de prescripción",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Prescriben, salvo disposición diversa de la ley:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-2001-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- A los diez años, la acción personal, la acción real, la que nace de una ejecutoria y la de nulidad del acto jurídico."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2001-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- A los siete años, la acción de daños y perjuicios derivados para las partes de la violación de un acto simulado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2001-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- A los tres años, la acción para el pago de remuneraciones por servicios prestados como consecuencia de vínculo no laboral."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2001-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "4.- A los dos años, la acción de anulabilidad, la acción revocatoria, la que proviene de pensión alimenticia, la acción indemnizatoria por responsabilidad extracontractual y la que corresponda contra los representantes de incapaces derivadas del ejercicio del cargo."
+          ]
+        },
+        {
+          "from": "2014-04-07",
+          "norm": "ley-30179",
+          "text": [
+            "4.- A los dos años, la acción de anulabilidad, la acción revocatoria, la acción indemnizatoria por responsabilidad extracontractual y la que corresponda contra los representantes de incapaces derivadas del ejercicio del cargo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2001-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2014-04-07",
+          "norm": "ley-30179",
+          "text": [
+            "5.- A los quince años, la acción que proviene de pensión alimenticia."
+          ]
+        }
+      ]
+    }
+  ]
+}

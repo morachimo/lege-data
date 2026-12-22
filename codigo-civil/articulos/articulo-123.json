@@ -1,0 +1,17 @@
+{
+  "id": "art-123",
+  "label": "Artículo 123",
+  "heading": {
+    "text": "Aplicación supletoria de normas",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "El comité se rige, además, por los artículos 81 a 98, en cuanto le fueren aplicables."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "art-705",
+  "label": "Artículo 705",
+  "heading": {
+    "text": "Mandato Ejecutivo",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "El mandato ejecutivo contiene:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-705-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. La intimación al ejecutado para que entregue el bien dentro del plazo fijado por el Juez atendiendo a la naturaleza de la obligación, bajo apercibimiento de procederse a su entrega forzada; y"
+          ]
+        },
+        {
+          "from": "2008-06-29",
+          "norm": "dleg-1069",
+          "text": [
+            "1. La intimación al ejecutado para que entregue el bien dentro del plazo fijado por el Juez atendiendo a la naturaleza de la obligación, bajo apercibimiento de procederse a su entrega forzada; y en caso de no realizarse la entrega por destrucción, deterioro, sustracción u ocultamiento atribuible al obligado, se le requerirá para el pago de su valor, si así fue demandado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-705-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. La autorización para la intervención de la fuerza pública en caso de resistencia."
+          ]
+        }
+      ]
+    }
+  ]
+}

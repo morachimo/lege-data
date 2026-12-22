@@ -1,0 +1,175 @@
+{
+  "id": "art-321",
+  "label": "Artículo 321",
+  "heading": {
+    "text": "Bienes excluídos del menaje",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "El menaje ordinario del hogar no comprende:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-321-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Los vestidos y objetos de uso personal."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-321-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- El dinero."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-321-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Los títulos valores y otros documentos de carácter patrimonial."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-321-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "4.- Las joyas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-321-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "5.- Las medallas, condecoraciones, diplomas y otras distinciones."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-321-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "6.- Las armas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-321-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "7.- Los instrumentos de uso profesional u ocupacional."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-321-inc-8",
+      "label": "Inciso 8",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "8.- Las colecciones científicas o artísticas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-321-inc-9",
+      "label": "Inciso 9",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "9.- Los bienes culturales-históricos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-321-inc-10",
+      "label": "Inciso 10",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "10.- Los libros, archivos y sus contenedores."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-321-inc-11",
+      "label": "Inciso 11",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "11.- Los vehículos motorizados."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-321-inc-12",
+      "label": "Inciso 12",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "12.- En general, los objetos que no son de uso doméstico."
+          ]
+        }
+      ]
+    }
+  ]
+}

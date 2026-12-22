@@ -1,0 +1,72 @@
+{
+  "id": "art-1333",
+  "label": "Artículo 1333",
+  "heading": {
+    "text": "Constitución en mora",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Incurre en mora el obligado desde que el acreedor le exija, judicial o extrajudicialmente, el cumplimiento de su obligación.",
+        "No es necesaria la intimación para que la mora exista:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-1333-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Cuando la ley o el pacto lo declaren expresamente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1333-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Cuando de la naturaleza y circunstancias de la obligación resultare que la designación del tiempo en que había de entregarse el bien, o practicarse el servicio, hubiese sido motivo determinante para contraerla."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1333-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Cuando el deudor manifieste por escrito su negativa a cumplir la obligación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1333-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "4.- Cuando la intimación no fuese posible por causa imputable al deudor."
+          ]
+        }
+      ]
+    }
+  ]
+}

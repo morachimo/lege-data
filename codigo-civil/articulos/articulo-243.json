@@ -1,0 +1,109 @@
+{
+  "id": "art-243",
+  "label": "Artículo 243",
+  "heading": {
+    "text": "Prohibiciones especiales",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "No se permite el matrimonio:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-243-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1. Del tutor o del curador con el menor o el incapaz, durante el ejercicio del cargo, ni antes de que estén judicialmente aprobadas las cuentas de la administración, salvo que el padre o la madre de la persona sujeta a la tutela o curatela hubiese autorizado el matrimonio por testamento o escritura pública.",
+            "El tutor o el curador que infrinja la prohibición pierde la retribución a que tenga derecho, sin perjuicio de la responsabilidad derivada del desempeño del cargo."
+          ]
+        },
+        {
+          "from": "2018-09-05",
+          "norm": "dleg-1384",
+          "text": [
+            "1.- Del tutor o del curador con el menor o con la persona con capacidad de ejercicio restringida del artículo 44 numerales 4 al 7 durante el ejercicio del cargo, ni antes de que estén judicialmente aprobadas las cuentas de la administración, salvo que el padre o la madre de la persona sujeta a la tutela hubiese autorizado el matrimonio por testamento o escritura pública.",
+            "El tutor que infrinja la prohibición pierde la retribución a que tenga derecho, sin perjuicio de la responsabilidad derivada del desempeño del cargo."
+          ]
+        },
+        {
+          "from": "2023-11-26",
+          "norm": "ley-31945",
+          "text": [
+            "1. Del tutor o del curador con el menor de dieciocho años de edad o con la persona con capacidad de ejercicio restringida del artículo 44, numerales 4 al 7, durante el ejercicio del cargo, ni antes de que estén judicialmente aprobadas las cuentas de la administración."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-243-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2. Del viudo o de la viuda que no acredite haber hecho inventario judicial, con intervención del Ministerio Público, de los bienes que esté administrando pertenecientes a sus hijos o sin que preceda declaración jurada de que no tiene hijos bajo su patria potestad o de que éstos no tienen bienes.",
+            "La infracción de esta norma acarrea la pérdida del usufructo legal sobre los bienes de dichos hijos.",
+            "Esta disposición es aplicable al cónyuge cuyo matrimonio hubiese sido invalidado o disuelto por divorcio, así como al padre o a la madre que tenga hijos extramatrimoniales bajo su patria potestad."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-243-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3. De la viuda en tanto no trascurran por lo menos trescientos días de la muerte de su marido, salvo que diere a luz. Esta disposición es aplicable a la mujer divorciada o cuyo matrimonio hubiera sido invalidado."
+          ]
+        },
+        {
+          "from": "1999-05-24",
+          "norm": "ley-27118",
+          "text": [
+            "3. De la viuda, en tanto no transcurran por lo menos trescientos días de la muerte de su marido, salvo que diere a luz. Esta disposición es aplicable a la mujer divorciada o cuyo matrimonio hubiera sido invalidado."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-243-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1984-11-14",
+        "norm": "original",
+        "text": [
+          "La viuda que contravenga la prohibición contenida en este inciso pierde los bienes que hubiese recibido del marido a título gratuito.",
+          "El juez puede conceder dispensa del plazo de espera cuando, atendidas las circunstancias, sea imposible que la mujer se halle embarazada por obra del marido.",
+          "No rige la prohibición, para el caso del artículo 333, inciso 5.",
+          "Es de aplicación a los casos a que se refiere este inciso la presunción de paternidad respecto del nuevo marido."
+        ]
+      },
+      {
+        "from": "1999-05-24",
+        "norm": "ley-27118",
+        "text": [
+          "Se dispensa el plazo si la mujer acredita no hallarse embarazada, mediante certificado médico expedido por autoridad competente.",
+          "La viuda que contravenga la prohibición contenida en este inciso pierde los bienes que hubiera recibido de su marido a título gratuito.",
+          "No rige la prohibición para el caso del Artículo 333 inciso 5.",
+          "Es de aplicación a los casos a que se refiere este inciso la presunción de paternidad respecto del nuevo marido."
+        ]
+      }
+    ]
+  }
+}

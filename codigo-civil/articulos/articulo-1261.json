@@ -1,0 +1,58 @@
+{
+  "id": "art-1261",
+  "label": "Artículo 1261",
+  "heading": {
+    "text": "Subrogación convencional",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "La subrogación convencional tiene lugar:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-1261-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Cuando el acreedor recibe el pago de un tercero y lo sustituye en sus derechos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1261-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Cuando el tercero no interesado en la obligación paga con aprobación expresa o tácita del deudor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1261-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Cuando el deudor paga con una prestación que ha recibido en mutuo y subroga al mutuante en los derechos el acreedor, siempre que el contrato de mutuo se haya celebrado por documento de fecha cierta, haciendo constar tal propósito en dicho contrato y expresando su procedencia al tiempo de efectuar el pago."
+          ]
+        }
+      ]
+    }
+  ]
+}

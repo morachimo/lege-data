@@ -1,0 +1,25 @@
+{
+  "id": "art-448",
+  "label": "Artículo 448",
+  "heading": {
+    "text": "Medios probatorios de las excepciones",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Sólo se admitirán los medios probatorios que se ofrezcan en el escrito en que se proponen las excepciones o en el que se absuelven.",
+        "Para la excepción de convenio arbitral únicamente se admite como medio probatorio el documento que acredita su existencia."
+      ]
+    },
+    {
+      "from": "2007-06-30",
+      "norm": "ley-29057",
+      "text": [
+        "Sólo se admitirán los medios probatorios documentales que se ofrezcan en el escrito en que se proponen las excepciones o en que se absuelven."
+      ]
+    }
+  ]
+}

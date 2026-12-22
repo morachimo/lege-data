@@ -1,0 +1,97 @@
+{
+  "id": "art-831",
+  "label": "Artículo 831",
+  "heading": {
+    "text": "Admisibilidad",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Además de lo dispuesto en el Artículo 751, a la solicitud se acompañará:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-831-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. Copia certificada de la partida de defunción del causante o la declaración judicial de muerte presunta;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-831-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. Copia certificada de la partida de nacimiento del presunto heredero, o documento público que contenga el reconocimiento o la declaración judicial, si se trata de hijo extra-matrimonial;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-831-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "3. Relación de los bienes conocidos;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-831-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "4. Certificación registral de que no hay inscrito testamento en el lugar del último domicilio del causante y en donde tuvo bienes inscritos; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-831-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "5. Certificación registral de los mismos lugares citados en el inciso anterior de que no hay anotación de otro proceso de sucesión intestada."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-831-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2013-04-18",
+        "norm": "ley-30007",
+        "text": [
+          "De ser el caso, se acompaña a la solicitud la constancia de inscripción de la unión de hecho en el Registro Personal."
+        ]
+      }
+    ]
+  }
+}

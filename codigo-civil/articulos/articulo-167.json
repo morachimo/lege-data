@@ -1,0 +1,71 @@
+{
+  "id": "art-167",
+  "label": "Artículo 167",
+  "heading": {
+    "text": "Poder especial para actos de disposición",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Los representantes legales requieren autorización expresa para realizar los siguientes actos sobre los bienes del representado:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-167-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Disponer de ellos o gravarlos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-167-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Celebrar transacciones."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-167-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Celebrar compromiso arbitral."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-167-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "4.- Celebrar los demás actos para los que la ley o el acto jurídico exigen autorización especial."
+          ]
+        }
+      ]
+    }
+  ]
+}

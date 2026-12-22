@@ -1,0 +1,71 @@
+{
+  "id": "art-1890",
+  "label": "Artículo 1890",
+  "heading": {
+    "text": "Indemnización al fiador",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "La indemnización que debe serle pagada al fiador comprende:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-1890-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- El total de lo pagado por el fiador."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1890-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- El interés legal desde que hubiese hecho saber el pago al deudor, aunque no lo produjese para el acreedor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1890-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Los gastos ocasionados al fiador, después de poner éste en conocimiento del deudor que ha sido requerido para el pago."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1890-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "4.- Los daños y perjuicios, cuando procedan"
+          ]
+        }
+      ]
+    }
+  ]
+}

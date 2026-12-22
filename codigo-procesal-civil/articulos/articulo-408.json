@@ -1,0 +1,93 @@
+{
+  "id": "art-408",
+  "label": "Artículo 408",
+  "heading": {
+    "text": "Procedencia de la consulta",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "La consulta sólo procede contra las siguientes resoluciones de primera instancia que no son apeladas:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-408-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. La que declara la interdicción y el nombramiento de tutor o curador;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-408-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. La decisión final recaída en proceso donde la parte perdedora estuvo representada por un curador procesal;"
+          ]
+        },
+        {
+          "from": "2018-09-05",
+          "norm": "dleg-1384",
+          "text": [
+            "2.- La que declara la interdicción y el nombramiento de tutor, curador o designación de apoyo;"
+          ],
+          "status": "replaced",
+          "note": "La nueva redacción trata otra materia o es distinta de principio a fin, por eso no se compara con la anterior."
+        }
+      ]
+    },
+    {
+      "id": "art-408-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "3. Aquella en la que el Juez prefiere la norma constitucional a una legal ordinaria; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-408-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "4. Las demás que la ley señala."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-408-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1993-07-28",
+        "norm": "original",
+        "text": [
+          "También procede la consulta contra la resolución de segunda instancia no recurrida en casación en la que se prefiere la norma constitucional. En este caso es competente la Sala Constitucional y Social de la Corte Suprema."
+        ]
+      }
+    ]
+  }
+}

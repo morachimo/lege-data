@@ -1,0 +1,152 @@
+{
+  "id": "art-208",
+  "label": "Artículo 208",
+  "heading": {
+    "text": "Actuación de las pruebas",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "En el día y hora fijados, el Juez declarará iniciada la audiencia y dispondrá la actuación de las pruebas en el siguiente orden:"
+      ]
+    },
+    {
+      "from": "2007-06-30",
+      "norm": "ley-29057",
+      "text": [
+        "En el día y hora fijados, el Juez declarará iniciada la audiencia y dispondrá la actuación de las pruebas en el siguiente orden:"
+      ],
+      "heading": "Actuación de pruebas"
+    },
+    {
+      "from": "2015-02-10",
+      "norm": "ley-30293",
+      "text": [
+        "En el día y hora fijados, el Juez declara iniciada la audiencia y dispone la actuación de las pruebas en el siguiente orden:"
+      ],
+      "approx": true,
+      "note": "La ley entró en vigencia a los 30 días hábiles de su publicación."
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-208-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. Los peritos, quienes resumirán sus conclusiones y responderán a las observaciones hechas por las partes a sus informes escritos;"
+          ]
+        },
+        {
+          "from": "2015-02-10",
+          "norm": "ley-30293",
+          "text": [
+            "1. Los peritos, quienes resumen sus conclusiones y responden a las observaciones hechas por las partes a sus informes escritos;"
+          ],
+          "approx": true,
+          "note": "La ley entró en vigencia a los 30 días hábiles de su publicación."
+        }
+      ]
+    },
+    {
+      "id": "art-208-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. Los testigos con arreglo al pliego interrogatorio presentado, a quienes el Juez podrá hacerles las preguntas que estime convenientes y las que las partes formulen en vía de aclaración;"
+          ]
+        },
+        {
+          "from": "2007-06-30",
+          "norm": "ley-29057",
+          "text": [
+            "2. los testigos, con arreglo al pliego interrogatorio presentado, a quienes el Juez podrá hacerles las preguntas que estime convenientes y las que las partes formulen en vía de aclaración;"
+          ]
+        },
+        {
+          "from": "2015-02-10",
+          "norm": "ley-30293",
+          "text": [
+            "2. Los testigos con arreglo al interrogatorio que los abogados le realicen directamente, comenzando por el abogado de la parte que lo hubiera ofrecido. Luego de las preguntas de los abogados, el Juez podrá formular preguntas;"
+          ],
+          "approx": true,
+          "status": "replaced",
+          "note": "La nueva redacción trata otra materia o es distinta de principio a fin, por eso no se compara con la anterior. La ley entró en vigencia a los 30 días hábiles de su publicación."
+        }
+      ]
+    },
+    {
+      "id": "art-208-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "3. El reconocimiento y la exhibición de los documentos;"
+          ]
+        },
+        {
+          "from": "2007-06-30",
+          "norm": "ley-29057",
+          "text": [
+            "3. el reconocimiento y la exhibición de los documentos;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-208-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "4. La declaración de las partes, empezando por la del demandado."
+          ]
+        },
+        {
+          "from": "2007-06-30",
+          "norm": "ley-29057",
+          "text": [
+            "4. la declaración de las partes, empezando por la del demandado."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-208-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1993-07-28",
+        "norm": "original",
+        "text": [
+          "Si se hubiera ofrecido inspección judicial dentro de la competencia territorial del Juez, se realizará al inicio junto con la prueba pericial, pudiendo recibirse ésta y otros medios probatorios en el lugar de la inspección, si el Juez lo estima pertinente. Cuando las circunstancias lo justifiquen, el Juez, en decisión debidamente motivada e inimpugnable, ordenará la actuación de la inspección judicial en audiencia especial.",
+          "Cuando los mismos medios probatorios hayan sido ofrecidos por ambas partes, se actuarán primero los del demandante.",
+          "La actuación de cualquier medio probatorio ofrecido deberá ocurrir antes de la declaración de las partes."
+        ]
+      },
+      {
+        "from": "2007-06-30",
+        "norm": "ley-29057",
+        "text": [
+          "Si se hubiera ofrecido inspección judicial dentro de la competencia territorial del Juez, se realizará al inicio, junto con la prueba pericial, pudiendo recibirse esta y otros medios probatorios en el lugar de la inspección, si el Juez lo estima pertinente. Cuando las circunstancias lo justifiquen, el Juez, en decisión debidamente motivada e inimpugnable, ordenará la actuación de la inspección judicial en audiencia especial.",
+          "Cuando los mismos medios probatorios hayan sido ofrecidos por ambas partes, se actuarán primero los del demandante.",
+          "No obstante el orden antes indicado, si en la audiencia estuvieran presentes ambas partes y por cualquier causa no pudiera actuarse uno de los medios probatorios admitidos, el Juez podrá disponer la actuación de los medios disponibles. Sin embargo, la actuación de la declaración de las partes siempre será el último medio probatorio."
+        ]
+      }
+    ]
+  }
+}

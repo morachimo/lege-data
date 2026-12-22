@@ -1,0 +1,136 @@
+{
+  "id": "art-2019",
+  "label": "Artículo 2019",
+  "heading": {
+    "text": "Actos y derechos inscribibles",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Son inscribibles en el registro del departamento o provincia donde esté ubicado cada inmueble:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-2019-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Los actos y contratos que constituyen, declaren, trasmitan, extingan, modifiquen o limiten los derechos reales sobre inmuebles."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2019-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Los contratos de opción."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2019-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Los pactos de reserva de propiedad y de retroventa."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2019-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "4.- El cumplimiento total o parcial de las condiciones de las cuales dependan los efectos de los actos o contratos registrados."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2019-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "5.- Las restricciones en las facultades del titular del derecho inscrito."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2019-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "6.- Los contratos de arrendamiento."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2019-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "7.- Los embargos y demandas verosímilmente acreditados."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2019-inc-8",
+      "label": "Inciso 8",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "8.- Las sentencias u otras resoluciones que a criterio del juez se refieran a actos o contratos inscribibles."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2019-inc-9",
+      "label": "Inciso 9",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "9.- Las autorizaciones judiciales que permitan practicar actos inscribibles sobre inmuebles."
+          ]
+        }
+      ]
+    }
+  ]
+}

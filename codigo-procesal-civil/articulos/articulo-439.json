@@ -1,0 +1,58 @@
+{
+  "id": "art-439",
+  "label": "Artículo 439",
+  "heading": {
+    "text": "Ineficacia de la interrupción",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Queda sin efecto la interrupción de la prescripción cuando:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-439-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. El demandante se desiste del proceso;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-439-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. Se produce el abandono del proceso; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-439-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "3. La nulidad del proceso que se declare, incluye la notificación del admisorio de la demanda."
+          ]
+        }
+      ]
+    }
+  ]
+}

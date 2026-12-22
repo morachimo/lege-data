@@ -1,0 +1,17 @@
+{
+  "id": "art-x",
+  "label": "Artículo X",
+  "heading": {
+    "text": "Principio de Doble instancia",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "El proceso tiene dos instancias, salvo disposición legal distinta."
+      ]
+    }
+  ]
+}

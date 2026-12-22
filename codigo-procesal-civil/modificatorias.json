@@ -1,0 +1,512 @@
+{
+  "original": {
+    "kind": "codigo",
+    "label": "Texto original",
+    "title": "Texto único ordenado del Código Procesal Civil, de 1993",
+    "published": "1993-04-22"
+  },
+  "dl-25940": {
+    "kind": "decreto-ley",
+    "label": "Decreto Ley 25940",
+    "title": "Corrige el Código Procesal Civil antes de su entrada en vigencia",
+    "published": "1992-12-11"
+  },
+  "ley-26572": {
+    "kind": "ley-reforma",
+    "label": "Ley 26572",
+    "title": "Ley General de Arbitraje de 1996",
+    "published": "1996-01-05"
+  },
+  "ley-26599": {
+    "kind": "ley-reforma",
+    "label": "Ley 26599",
+    "title": "Bienes inembargables, entre ellos los del Estado",
+    "published": "1996-04-24"
+  },
+  "ley-26612": {
+    "kind": "ley-reforma",
+    "label": "Ley 26612",
+    "title": "Fax y microformas como documentos",
+    "published": "1996-05-21"
+  },
+  "ley-26634": {
+    "kind": "ley-reforma",
+    "label": "Ley 26634",
+    "title": "Plazo para resolver el impedimento de un juez",
+    "published": "1996-06-23"
+  },
+  "ley-26635": {
+    "kind": "ley-reforma",
+    "label": "Ley 26635",
+    "title": "Inasistencia de las partes a las audiencias",
+    "published": "1996-06-23"
+  },
+  "dleg-845": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 845",
+    "title": "Ley de Reestructuración Patrimonial",
+    "published": "1996-09-21"
+  },
+  "ley-26668": {
+    "kind": "ley-reforma",
+    "label": "Ley 26668",
+    "title": "Plazos en la sucesión intestada",
+    "published": "1996-10-03"
+  },
+  "dleg-861": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 861",
+    "title": "Ley del Mercado de Valores: representación de los patrimonios autónomos",
+    "published": "1996-10-22"
+  },
+  "ley-26691": {
+    "kind": "ley-reforma",
+    "label": "Ley 26691",
+    "title": "Abandono del proceso declarado de oficio",
+    "published": "1996-11-30"
+  },
+  "ley-26707": {
+    "kind": "ley-reforma",
+    "label": "Ley 26707",
+    "title": "Sucesión intestada ante notario y su registro",
+    "published": "1996-12-12"
+  },
+  "ley-26716": {
+    "kind": "ley-reforma",
+    "label": "Ley 26716",
+    "title": "Avisos de la sucesión intestada",
+    "published": "1996-12-27"
+  },
+  "tc-00006-1997": {
+    "kind": "sentencia-tc",
+    "label": "STC 006-97-AI/TC",
+    "title": "Declara inconstitucional que todos los bienes del Estado sean inembargables",
+    "published": "1997-03-07"
+  },
+  "ley-26784": {
+    "kind": "ley-reforma",
+    "label": "Ley 26784",
+    "title": "Publicación en la rectificación de partidas",
+    "published": "1997-05-11"
+  },
+  "ley-26791": {
+    "kind": "ley-reforma",
+    "label": "Ley 26791",
+    "title": "Tasación en la ejecución de garantías",
+    "published": "1997-05-17"
+  },
+  "ley-26807": {
+    "kind": "ley-reforma",
+    "label": "Ley 26807",
+    "title": "Traducción de documentos por peritos",
+    "published": "1997-06-14"
+  },
+  "ley-26808": {
+    "kind": "ley-reforma",
+    "label": "Ley 26808",
+    "title": "Qué resoluciones se notifican por cédula",
+    "published": "1997-06-15"
+  },
+  "ley-26810": {
+    "kind": "ley-reforma",
+    "label": "Ley 26810",
+    "title": "Plazo para demandar ante el silencio administrativo",
+    "published": "1997-06-18"
+  },
+  "ley-26827": {
+    "kind": "ley-reforma",
+    "label": "Ley 26827",
+    "title": "Restituye la regla sobre patrimonios autónomos",
+    "published": "1997-06-29"
+  },
+  "ley-26846": {
+    "kind": "ley-reforma",
+    "label": "Ley 26846",
+    "title": "Pago de tasas judiciales y auxilio judicial",
+    "published": "1997-07-27"
+  },
+  "ley-26871": {
+    "kind": "ley-reforma",
+    "label": "Ley 26871",
+    "title": "Copias simples para el cuaderno cautelar",
+    "published": "1997-11-12"
+  },
+  "ley-26872": {
+    "kind": "ley-reforma",
+    "label": "Ley 26872",
+    "title": "Ley de Conciliación: acta de conciliación como anexo de la demanda",
+    "published": "1997-11-13"
+  },
+  "ley-26925": {
+    "kind": "ley-reforma",
+    "label": "Ley 26925",
+    "title": "Secuestro de bienes informáticos",
+    "published": "1998-02-05"
+  },
+  "ley-27027": {
+    "kind": "ley-reforma",
+    "label": "Ley 27027",
+    "title": "Prueba anticipada y otros títulos ejecutivos",
+    "published": "1998-12-27"
+  },
+  "ley-27038": {
+    "kind": "ley-reforma",
+    "label": "Ley 27038",
+    "title": "Impugnación de resoluciones del Tribunal Fiscal",
+    "published": "1998-12-31"
+  },
+  "ley-27043": {
+    "kind": "ley-reforma",
+    "label": "Ley 27043",
+    "title": "Archivo de los expedientes judiciales",
+    "published": "1999-01-01"
+  },
+  "ley-27117": {
+    "kind": "ley-reforma",
+    "label": "Ley 27117",
+    "title": "Ley General de Expropiaciones",
+    "published": "1999-05-20"
+  },
+  "ley-27101": {
+    "kind": "ley-reforma",
+    "label": "Ley 27101",
+    "title": "Nulidad de cosa juzgada fraudulenta",
+    "published": "1999-06-05"
+  },
+  "ley-27146": {
+    "kind": "ley-reforma",
+    "label": "Ley 27146",
+    "title": "Fortalece la reestructuración patrimonial",
+    "published": "1999-06-24"
+  },
+  "ley-27155": {
+    "kind": "ley-reforma",
+    "label": "Ley 27155",
+    "title": "Competencia de los juzgados de familia",
+    "published": "1999-07-11"
+  },
+  "ley-27287": {
+    "kind": "ley-reforma",
+    "label": "Ley 27287",
+    "title": "Ley de Títulos Valores",
+    "published": "2000-06-19"
+  },
+  "ley-27352": {
+    "kind": "ley-reforma",
+    "label": "Ley 27352",
+    "title": "Plazo para impugnar actos administrativos",
+    "published": "2000-10-09"
+  },
+  "ley-27419": {
+    "kind": "ley-reforma",
+    "label": "Ley 27419",
+    "title": "Notificación judicial por correo electrónico",
+    "published": "2001-02-07"
+  },
+  "ley-27495": {
+    "kind": "ley-reforma",
+    "label": "Ley 27495",
+    "title": "Separación de hecho como causal de divorcio",
+    "published": "2001-07-07"
+  },
+  "ley-27524": {
+    "kind": "ley-reforma",
+    "label": "Ley 27524",
+    "title": "Contenido de las resoluciones y notificaciones judiciales",
+    "published": "2001-10-06"
+  },
+  "ley-27584": {
+    "kind": "ley-reforma",
+    "label": "Ley 27584",
+    "title": "Ley del proceso contencioso administrativo",
+    "published": "2001-12-07"
+  },
+  "ley-27663": {
+    "kind": "ley-reforma",
+    "label": "Ley 27663",
+    "title": "Notificación de la nulidad en la casación",
+    "published": "2002-02-08"
+  },
+  "ley-27703": {
+    "kind": "ley-reforma",
+    "label": "Ley 27703",
+    "title": "Admisión de los recursos y notificación en la casación",
+    "published": "2002-04-20"
+  },
+  "ley-27723": {
+    "kind": "ley-reforma",
+    "label": "Ley 27723",
+    "title": "Cambio de domicilio del deudor",
+    "published": "2002-05-14"
+  },
+  "ley-27740": {
+    "kind": "ley-reforma",
+    "label": "Ley 27740",
+    "title": "Remates sin postores y adjudicación en pago",
+    "published": "2002-05-29"
+  },
+  "ley-27752": {
+    "kind": "ley-reforma",
+    "label": "Ley 27752",
+    "title": "Quién puede demandar por intereses difusos",
+    "published": "2002-06-08"
+  },
+  "ley-27809": {
+    "kind": "ley-reforma",
+    "label": "Ley 27809",
+    "title": "Ley General del Sistema Concursal",
+    "published": "2002-08-08"
+  },
+  "ley-27961": {
+    "kind": "ley-reforma",
+    "label": "Ley 27961",
+    "title": "Plazo de caducidad en las expropiaciones",
+    "published": "2003-05-08"
+  },
+  "ley-28125": {
+    "kind": "ley-reforma",
+    "label": "Ley 28125",
+    "title": "Transacción extrajudicial como título ejecutivo",
+    "published": "2003-12-16"
+  },
+  "ley-28371": {
+    "kind": "ley-reforma",
+    "label": "Ley 28371",
+    "title": "Martilleros públicos en los remates judiciales",
+    "published": "2004-10-30"
+  },
+  "ley-28384": {
+    "kind": "ley-reforma",
+    "label": "Ley 28384",
+    "title": "Reduce a dos meses el plazo para pedir el divorcio",
+    "published": "2004-11-13"
+  },
+  "ley-28439": {
+    "kind": "ley-reforma",
+    "label": "Ley 28439",
+    "title": "Simplifica el proceso de alimentos",
+    "published": "2004-12-28"
+  },
+  "ley-28473": {
+    "kind": "ley-reforma",
+    "label": "Ley 28473",
+    "title": "Medidas cautelares: cinco años para las del código anterior",
+    "published": "2005-03-18"
+  },
+  "ley-28494": {
+    "kind": "ley-reforma",
+    "label": "Ley 28494",
+    "title": "Conciliación fiscal en asuntos de derecho de familia",
+    "published": "2005-04-14"
+  },
+  "ley-28524": {
+    "kind": "ley-reforma",
+    "label": "Ley 28524",
+    "title": "Causales de impedimento de los jueces",
+    "published": "2005-05-25"
+  },
+  "ley-28544": {
+    "kind": "ley-reforma",
+    "label": "Ley 28544",
+    "title": "Cómo se cuestiona la competencia del juez",
+    "published": "2005-06-16"
+  },
+  "ley-29057": {
+    "kind": "ley-reforma",
+    "label": "Ley 29057",
+    "title": "Actuación de pruebas, competencia y desalojo",
+    "published": "2007-06-29"
+  },
+  "ley-29227": {
+    "kind": "ley-reforma",
+    "label": "Ley 29227",
+    "title": "Separación y divorcio en municipalidades y notarías",
+    "published": "2008-05-16"
+  },
+  "dleg-1069": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1069",
+    "title": "Proceso único de ejecución",
+    "published": "2008-06-28"
+  },
+  "dleg-1070": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1070",
+    "title": "Conciliación fuera del juzgado: suprime la audiencia de conciliación",
+    "published": "2008-06-28"
+  },
+  "dleg-1071": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1071",
+    "title": "Ley de Arbitraje de 2008",
+    "published": "2008-06-28"
+  },
+  "ley-29279": {
+    "kind": "ley-reforma",
+    "label": "Ley 29279",
+    "title": "Alimentos: impedimento de salida del país y asignación anticipada",
+    "published": "2008-11-13"
+  },
+  "ley-29364": {
+    "kind": "ley-reforma",
+    "label": "Ley 29364",
+    "title": "Nueva regulación del recurso de casación",
+    "published": "2009-05-28"
+  },
+  "ley-29384": {
+    "kind": "ley-reforma",
+    "label": "Ley 29384",
+    "title": "Juez competente y contracautela en las medidas cautelares",
+    "published": "2009-06-28"
+  },
+  "ley-29486": {
+    "kind": "ley-reforma",
+    "label": "Ley 29486",
+    "title": "Reducir la pensión de alimentos exige estar al día en el pago",
+    "published": "2009-12-23"
+  },
+  "ley-29566": {
+    "kind": "ley-reforma",
+    "label": "Ley 29566",
+    "title": "Competencia en los desalojos y clima de inversión",
+    "published": "2010-07-28"
+  },
+  "ley-29803": {
+    "kind": "ley-reforma",
+    "label": "Ley 29803",
+    "title": "Asignación anticipada de alimentos para menores de edad",
+    "published": "2011-11-06"
+  },
+  "ley-29821": {
+    "kind": "ley-reforma",
+    "label": "Ley 29821",
+    "title": "Pretensiones que pueden acumularse en un proceso",
+    "published": "2011-12-28"
+  },
+  "ley-29824": {
+    "kind": "ley-reforma",
+    "label": "Ley 29824",
+    "title": "Ley de Justicia de Paz",
+    "published": "2012-01-03"
+  },
+  "ley-29834": {
+    "kind": "ley-reforma",
+    "label": "Ley 29834",
+    "title": "Apelación en procesos de menores de edad",
+    "published": "2012-02-02"
+  },
+  "ley-29887": {
+    "kind": "ley-reforma",
+    "label": "Ley 29887",
+    "title": "Corrige la cuantía de los desalojos",
+    "published": "2012-06-20"
+  },
+  "ley-30007": {
+    "kind": "ley-reforma",
+    "label": "Ley 30007",
+    "title": "Derechos sucesorios en la unión de hecho",
+    "published": "2013-04-17"
+  },
+  "ley-30025": {
+    "kind": "ley-reforma",
+    "label": "Ley 30025",
+    "title": "Expropiaciones para obras de infraestructura",
+    "published": "2013-05-22"
+  },
+  "ley-30161": {
+    "kind": "ley-reforma",
+    "label": "Ley 30161",
+    "title": "Amplía qué es un documento público",
+    "published": "2014-01-28"
+  },
+  "ley-30199": {
+    "kind": "ley-reforma",
+    "label": "Ley 30199",
+    "title": "Posesión provisoria en el interdicto de recobrar",
+    "published": "2014-05-18"
+  },
+  "ley-30201": {
+    "kind": "ley-reforma",
+    "label": "Ley 30201",
+    "title": "Registro de deudores judiciales morosos y desalojo por allanamiento",
+    "published": "2014-05-28"
+  },
+  "ley-30229": {
+    "kind": "ley-reforma",
+    "label": "Ley 30229",
+    "title": "Remates y notificaciones judiciales por medios electrónicos",
+    "published": "2014-07-12"
+  },
+  "ley-30293": {
+    "kind": "ley-reforma",
+    "label": "Ley 30293",
+    "title": "Reforma del proceso civil para hacerlo más rápido",
+    "published": "2014-12-28"
+  },
+  "dleg-1231": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1231",
+    "title": "Saldo deudor en la ejecución de garantías",
+    "published": "2015-09-26"
+  },
+  "ley-30628": {
+    "kind": "ley-reforma",
+    "label": "Ley 30628",
+    "title": "Filiación judicial sin firma de abogado",
+    "published": "2017-08-03"
+  },
+  "dleg-1384": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1384",
+    "title": "Capacidad jurídica de las personas con discapacidad",
+    "published": "2018-09-04"
+  },
+  "ley-31464": {
+    "kind": "ley-reforma",
+    "label": "Ley 31464",
+    "title": "Alimentos: procesos más rápidos y por medios virtuales",
+    "published": "2022-05-04"
+  },
+  "ley-31591": {
+    "kind": "ley-reforma",
+    "label": "Ley 31591",
+    "title": "Cambia las reglas de la apelación y la casación",
+    "published": "2022-10-26"
+  },
+  "ley-31960": {
+    "kind": "ley-reforma",
+    "label": "Ley 31960",
+    "title": "Omisión de pago de alimentos: el juez actúa de oficio",
+    "published": "2023-12-18"
+  },
+  "ley-31967": {
+    "kind": "ley-reforma",
+    "label": "Ley 31967",
+    "title": "Prescripción adquisitiva cuando hay más de veinte copropietarios",
+    "published": "2023-12-24"
+  },
+  "ley-32006": {
+    "kind": "ley-reforma",
+    "label": "Ley 32006",
+    "title": "Alimentos: carga de probar los ingresos",
+    "published": "2024-04-24"
+  },
+  "ley-32266": {
+    "kind": "ley-reforma",
+    "label": "Ley 32266",
+    "title": "Abuelos, tíos y hermanos mayores pueden pedir alimentos para el menor",
+    "published": "2025-03-22"
+  },
+  "ley-32297": {
+    "kind": "ley-reforma",
+    "label": "Ley 32297",
+    "title": "Remates electrónicos y martilleros públicos",
+    "published": "2025-04-11"
+  },
+  "ley-32377": {
+    "kind": "ley-reforma",
+    "label": "Ley 32377",
+    "title": "Sucesión intestada sin notificar al Ministerio Público",
+    "published": "2025-06-07"
+  }
+}

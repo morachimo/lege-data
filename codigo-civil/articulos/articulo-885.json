@@ -1,0 +1,188 @@
+{
+  "id": "art-885",
+  "label": "Artículo 885",
+  "heading": {
+    "text": "Bienes inmuebles",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Son inmuebles:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-885-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- El suelo, el subsuelo y el sobresuelo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-885-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- El mar, los lagos, los ríos, los manantiales, las corrientes de agua y las aguas vivas o estanciales."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-885-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Las minas, canteras y depósitos de hidrocarburos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-885-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "4.- Las naves y aeronaves."
+          ]
+        },
+        {
+          "from": "2006-05-30",
+          "norm": "ley-28677",
+          "text": [],
+          "note": "La Ley 28677 suprimió este inciso. La ley entró en vigencia a los 90 días de su publicación."
+        },
+        {
+          "from": "2025-03-03",
+          "norm": "dleg-1400",
+          "text": [
+            "4.- Las naves y embarcaciones"
+          ],
+          "note": "Se publicó en 2018, pero solo empezó a regir cuando se puso en marcha el sistema informativo de garantías mobiliarias."
+        }
+      ]
+    },
+    {
+      "id": "art-885-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "5.- Los diques y muelles."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-885-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "6.- Los pontones, plataformas y edificios flotantes."
+          ]
+        },
+        {
+          "from": "2006-05-30",
+          "norm": "ley-28677",
+          "text": [],
+          "note": "La Ley 28677 suprimió este inciso. La ley entró en vigencia a los 90 días de su publicación."
+        }
+      ]
+    },
+    {
+      "id": "art-885-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "7.- Las concesiones para explotar servicios públicos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-885-inc-8",
+      "label": "Inciso 8",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "8.- Las concesiones mineras obtenidas por particulares."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-885-inc-9",
+      "label": "Inciso 9",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "9.- Las estaciones y vías de ferrocarriles y el material rodante afectado al servicio"
+          ]
+        },
+        {
+          "from": "2006-05-30",
+          "norm": "ley-28677",
+          "text": [],
+          "note": "La Ley 28677 suprimió este inciso. La ley entró en vigencia a los 90 días de su publicación."
+        }
+      ]
+    },
+    {
+      "id": "art-885-inc-10",
+      "label": "Inciso 10",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "10.- Los derechos sobre inmuebles inscribibles en el registro."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-885-inc-11",
+      "label": "Inciso 11",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "11.- Los demás bienes a los que la ley les confiere tal calidad."
+          ]
+        }
+      ]
+    }
+  ]
+}

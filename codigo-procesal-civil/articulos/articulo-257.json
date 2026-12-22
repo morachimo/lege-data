@@ -1,0 +1,137 @@
+{
+  "id": "art-257",
+  "label": "Artículo 257",
+  "heading": {
+    "text": "Cotejo de documentos escritos",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Cuando se trate de documentos escritos, el cotejo de la firma o letra se efectúa con los siguientes documentos atribuidos al otorgante:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-257-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. Documentos de identidad;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-257-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. Escrituras públicas;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-257-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "3. Documentos privados reconocidos judicialmente;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-257-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "4. Actuaciones judiciales;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-257-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "5. Partidas de los Registros del Estado Civil;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-257-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "6. Testamentos protocolizados;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-257-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "7. Títulos valores no observados; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-257-inc-8",
+      "label": "Inciso 8",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "8. Otros documentos idóneos."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-257-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1993-07-28",
+        "norm": "original",
+        "text": [
+          "El cotejo se hará prefiriendo el documento en atención al orden antes indicado.",
+          "El Juez puede disponer además que, en su presencia, la persona a quien se atribuye un documento tachado escriba y firme lo que le dicte."
+        ]
+      }
+    ]
+  }
+}

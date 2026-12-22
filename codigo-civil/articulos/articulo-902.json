@@ -1,0 +1,45 @@
+{
+  "id": "art-902",
+  "label": "Artículo 902",
+  "heading": {
+    "text": "Sucedáneos de la tradición",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "La tradición también se considera realizada:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-902-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Cuando cambia el título posesorio de quien está poseyendo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-902-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Cuando se transfiere el bien que está en poder de un tercero. En este caso, la tradición produce efecto en cuanto al tercero sólo desde que es comunicada por escrito."
+          ]
+        }
+      ]
+    }
+  ]
+}

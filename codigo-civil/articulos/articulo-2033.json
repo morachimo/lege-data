@@ -1,0 +1,39 @@
+{
+  "id": "art-2033",
+  "label": "Artículo 2033",
+  "heading": {
+    "text": "Lugar de inscripción",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Las inscripciones se hacen en la oficina que corresponda al domicilio de la persona interesada y, además, en el lugar de ubicación de los inmuebles, si fuera el caso."
+      ]
+    },
+    {
+      "from": "1995-07-13",
+      "norm": "ley-26497",
+      "text": [],
+      "note": "La Ley 26497 derogó este artículo."
+    },
+    {
+      "from": "1996-04-19",
+      "norm": "ley-26589",
+      "text": [
+        "Las inscripciones se hacen en la oficina que corresponda al domicilio de la persona interesada y, además, en el lugar de ubicación de los inmuebles, si fuera el caso."
+      ],
+      "note": "La Ley 26589 volvió a incorporar este artículo."
+    },
+    {
+      "from": "2024-11-13",
+      "norm": "dleg-1626",
+      "text": [
+        "Las inscripciones en el Registro Personal se hacen en la oficina registral indicada por el interesado en la rogatoria del título."
+      ],
+      "note": "El cambio entró en vigencia a los 90 días de su publicación."
+    }
+  ]
+}

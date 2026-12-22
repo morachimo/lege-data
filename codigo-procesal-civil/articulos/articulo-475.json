@@ -1,0 +1,133 @@
+{
+  "id": "art-475",
+  "label": "Artículo 475",
+  "heading": {
+    "text": "Procedencia",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Se tramitan en proceso de conocimiento ante los Juzgados Civiles los asuntos contenciosos que:"
+      ]
+    },
+    {
+      "from": "2007-06-30",
+      "norm": "ley-29057",
+      "text": [
+        "Se tramitan en proceso de conocimiento, ante los Juzgados Civiles, los asuntos contenciosos que:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-475-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. No tengan una vía procedimental propia y, además, cuando por la naturaleza o complejidad de la pretensión, el Juez considere atendible su empleo;"
+          ]
+        },
+        {
+          "from": "1999-07-12",
+          "norm": "ley-27155",
+          "text": [
+            "1. No tengan una vía procedimental, no estén atribuidos por ley a otros órganos jurisdiccionales y, además, cuando por su naturaleza o complejidad de la pretensión el Juez considere atendible su empleo;"
+          ]
+        },
+        {
+          "from": "2007-06-30",
+          "norm": "ley-29057",
+          "text": [
+            "1. No tengan una vía procedimental, no estén atribuidos por ley a otros órganos jurisdiccionales y, además, cuando por su naturaleza o complejidad de la pretensión, el Juez considere atendible su tramitación;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-475-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. La estimación patrimonial del petitorio sea mayor de trescientas Unidades de Referencia Procesal;"
+          ]
+        },
+        {
+          "from": "2007-06-30",
+          "norm": "ley-29057",
+          "text": [
+            "2. la estimación patrimonial del petitorio sea mayor de mil Unidades de Referencia Procesal;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-475-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "3. Son inapreciables en dinero o hay duda sobre su monto, y siempre que el Juez considere atendible su empleo;"
+          ]
+        },
+        {
+          "from": "2007-06-30",
+          "norm": "ley-29057",
+          "text": [
+            "3. son inapreciables en dinero o hay duda sobre su monto, y siempre que el Juez considere atendible su procedencia;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-475-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "4. El demandante considere que la cuestión debatida sólo fuese de derecho; y,"
+          ]
+        },
+        {
+          "from": "2007-06-30",
+          "norm": "ley-29057",
+          "text": [
+            "4. el demandante considere que la cuestión debatida sólo fuese de derecho; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-475-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "5. La ley señale."
+          ]
+        },
+        {
+          "from": "2007-06-30",
+          "norm": "ley-29057",
+          "text": [
+            "5. los demás que la ley señale."
+          ]
+        }
+      ]
+    }
+  ]
+}

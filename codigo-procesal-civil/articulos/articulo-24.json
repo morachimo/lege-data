@@ -1,0 +1,117 @@
+{
+  "id": "art-24",
+  "label": "Artículo 24",
+  "heading": {
+    "text": "Competencia facultativa",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Además del Juez del domicilio del demandado, también es competente, a elección del demandante:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-24-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. El Juez del lugar en que se encuentre el bien o bienes tratándose de pretensiones sobre derechos reales. Igual regla rige en los procesos de retracto, título supletorio, prescripción adquisitiva y rectificación o delimitación de áreas o linderos, expropiación, desalojo e interdictos. Si la demanda versa sobre varios inmuebles situados en diversos lugares será competente el Juez de cualquiera de ellos;"
+          ]
+        },
+        {
+          "from": "2018-09-05",
+          "norm": "dleg-1384",
+          "text": [
+            "1. El Juez del lugar en que se encuentre el bien o bienes tratándose de pretensiones sobre derechos reales. Igual regla rige en los procesos de retracto, título supletorio, prescripción adquisitiva y rectificación o delimitación de áreas o linderos, expropiación, desalojo, curatela y designación de apoyos. Si la demanda versa sobre varios inmuebles situados en diversos lugares será competente el Juez de cualquiera de ellos;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-24-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. El Juez del último domicilio conyugal, tratándose de nulidad del matrimonio, régimen patrimonial del matrimonio, separación de cuerpos, divorcio y patria potestad;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-24-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "3. El Juez del domicilio del demandante en las pretensiones alimenticias;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-24-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "4. El Juez del lugar señalado para el cumplimiento de la obligación;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-24-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "5. El Juez del lugar en donde ocurrió el daño, tratándose de pretensiones indemnizatorias por responsabilidad extracontractual;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-24-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "6. El Juez del lugar en que se realizó o debió realizarse el hecho generador de la obligación, tratándose de prestaciones derivadas de la gestión de negocios, enriquecimiento indebido, promesa unilateral o pago indebido; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-24-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "7. El Juez del lugar donde se desempeña la administración de bienes comunes o ajenos al tiempo de interponerse las demandas de rendición, de aprobación o de desaprobación de cuentas o informes de gestión."
+          ]
+        }
+      ]
+    }
+  ]
+}

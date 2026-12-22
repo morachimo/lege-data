@@ -1,0 +1,24 @@
+{
+  "id": "art-1776",
+  "label": "Artículo 1776",
+  "heading": {
+    "text": "Obra por ajuste alzado",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "El obligado a hacer una obra por ajuste alzado tiene derecho a compensación por las variaciones convenidas por escrito con el comitente, siempre que signifiquen mayor trabajo o aumento en el costo de la obra."
+      ]
+    },
+    {
+      "from": "1990-12-25",
+      "norm": "ley-25291",
+      "text": [
+        "El obligado a hacer una obra por ajuste alzado tiene derecho a compensación por las variaciones convenidas por escrito con el comitente, siempre que signifiquen mayor trabajo o aumento en el costo de la obra. El comitente, a su vez, tiene derecho al ajuste compensatorio en caso de que dichas variaciones signifiquen menor trabajo o disminución en el costo de la obra."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "art-121",
+  "label": "Artículo 121",
+  "heading": {
+    "text": "Disolución y liquidación del Comité",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Cumplida la finalidad propuesta, o si ella no se ha podido alcanzar, el consejo directivo procede, con conocimiento del Ministerio Público, a la disolución del comité y a la rendición judicial de cuentas."
+      ]
+    },
+    {
+      "from": "1993-07-28",
+      "norm": "dleg-768",
+      "text": [
+        "Cumplida la finalidad propuesta, o si ella no se ha podido alcanzar, el consejo directivo procede a la disolución y liquidación del comité, presentando al Ministerio Público copia de los estados finales de cuentas."
+      ],
+      "note": "Rige desde que entró en vigencia el Código Procesal Civil."
+    }
+  ]
+}

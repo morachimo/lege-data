@@ -1,0 +1,58 @@
+{
+  "id": "art-314",
+  "label": "Artículo 314",
+  "heading": {
+    "text": "Rechazo liminar de la recusación",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "El pedido de recusación deberá rechazarse sin darle trámite en los siguientes casos:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-314-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. Si en el escrito de recusación no se especifica la causal invocada;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-314-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. Si la causal fuese manifiestamente improcedente; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-314-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "3. Si no se ofrecen los medios probatorios necesarios para acreditar la causal."
+          ]
+        }
+      ]
+    }
+  ]
+}

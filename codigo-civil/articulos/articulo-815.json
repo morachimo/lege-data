@@ -1,0 +1,146 @@
+{
+  "id": "art-815",
+  "label": "Artículo 815",
+  "heading": {
+    "text": "Casos de sucesión intestada",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "La herencia corresponde a los herederos legales en los casos siguientes, cuando:"
+      ]
+    },
+    {
+      "from": "1993-07-28",
+      "norm": "dleg-768",
+      "text": [
+        "La herencia corresponde a los herederos legales cuando:"
+      ],
+      "note": "Rige desde que entró en vigencia el Código Procesal Civil."
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-815-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1. El causante muere sin dejar testamento, o el que otorgó fue declarado nulo."
+          ]
+        },
+        {
+          "from": "1993-07-28",
+          "norm": "dleg-768",
+          "text": [
+            "1.- El causante muere sin dejar testamento; el que otorgó ha sido declarado nulo total o parcialmente; ha caducado por falta de comprobación judicial; o se declara inválida la desheredación."
+          ],
+          "note": "Rige desde que entró en vigencia el Código Procesal Civil."
+        }
+      ]
+    },
+    {
+      "id": "art-815-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2. El testamento no contiene institución de herederos, o se ha declarado la caducidad de la que contenía."
+          ]
+        },
+        {
+          "from": "1993-07-28",
+          "norm": "dleg-768",
+          "text": [
+            "2.- El testamento no contiene institución de heredero, o se ha declarado la caducidad o invalidez de la disposición que lo instituye."
+          ],
+          "note": "Rige desde que entró en vigencia el Código Procesal Civil."
+        }
+      ]
+    },
+    {
+      "id": "art-815-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3. El heredero forzoso muere antes que el testador, renuncia a la herencia o la pierde por indignidad o desheredación y no tiene descendientes."
+          ]
+        },
+        {
+          "from": "1993-07-28",
+          "norm": "dleg-768",
+          "text": [
+            "3.- El heredero forzoso muere antes que el testador, renuncia a la herencia o la pierde por indignidad o desheredación y no tiene descendientes."
+          ],
+          "note": "Rige desde que entró en vigencia el Código Procesal Civil."
+        }
+      ]
+    },
+    {
+      "id": "art-815-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "4. El heredero voluntario o el legatario muere antes que el testador; o por no haberse cumplido la condición puesta por éste; o por renuncia o por haberse declarado indignos a estos sucesores, sin designarse sustitutos."
+          ]
+        },
+        {
+          "from": "1993-07-28",
+          "norm": "dleg-768",
+          "text": [
+            "4.- El heredero voluntario o el legatario muere antes que el testador; o por no haberse cumplido la condición establecida por éste; o por renuncia, o por haberse declarado indignos a estos sucesores sin sustitutos designados."
+          ],
+          "note": "Rige desde que entró en vigencia el Código Procesal Civil."
+        }
+      ]
+    },
+    {
+      "id": "art-815-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "5. El testador que no tiene herederos forzosos o voluntarios instituidos en testamento, no ha dispuesto de todos sus bienes en legados, en cuyo caso la sucesión legal sólo funciona con respecto a los bienes de que no dispuso."
+          ]
+        },
+        {
+          "from": "1993-07-28",
+          "norm": "dleg-768",
+          "text": [
+            "5.- El testador que no tiene herederos forzosos o voluntarios instituidos en testamento, no ha dispuesto de todos sus bienes en legados, en cuyo caso la sucesión legal sólo funciona con respecto a los bienes de que no dispuso."
+          ],
+          "note": "Rige desde que entró en vigencia el Código Procesal Civil."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-815-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1993-07-28",
+        "norm": "dleg-768",
+        "text": [
+          "La declaración judicial de herederos por sucesión total o parcialmente intestada, no impide al preterido por la declaración haga valer los derechos que le confiere el Artículo 664."
+        ],
+        "note": "Rige desde que entró en vigencia el Código Procesal Civil."
+      }
+    ]
+  }
+}

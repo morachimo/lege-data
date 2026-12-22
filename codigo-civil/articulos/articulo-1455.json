@@ -1,0 +1,45 @@
+{
+  "id": "art-1455",
+  "label": "Artículo 1455",
+  "heading": {
+    "text": "Improcedencia de la acción por lesión",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "No procede la acción por lesión:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-1455-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- En la transacción."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1455-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- En las ventas hechas por remate público."
+          ]
+        }
+      ]
+    }
+  ]
+}

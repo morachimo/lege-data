@@ -1,0 +1,45 @@
+{
+  "id": "art-855",
+  "label": "Artículo 855",
+  "heading": {
+    "text": "Causales de partición judicial",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "La partición judicial es obligatoria en los siguientes casos:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-855-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Cuando hay heredero incapaz, a solicitud de su representante."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-855-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Cuando hay heredero declarado ausente, a solicitud de las personas a quienes se haya dado posesión temporal de sus bienes."
+          ]
+        }
+      ]
+    }
+  ]
+}

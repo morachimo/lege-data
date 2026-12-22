@@ -1,0 +1,25 @@
+{
+  "id": "art-34",
+  "label": "Artículo 34",
+  "heading": {
+    "text": "Domicilio especial",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Se puede designar domicilio especial para la ejecución de actos jurídicos. Esta designación sólo implica sometimiento a la jurisdicción correspondiente, salvo pacto distinto."
+      ]
+    },
+    {
+      "from": "1993-07-28",
+      "norm": "dleg-768",
+      "text": [
+        "Se puede designar domicilio especial para la ejecución de actos jurídicos. Esta designación sólo implica sometimiento a la competencia territorial correspondiente, salvo pacto distinto."
+      ],
+      "note": "Rige desde que entró en vigencia el Código Procesal Civil."
+    }
+  ]
+}

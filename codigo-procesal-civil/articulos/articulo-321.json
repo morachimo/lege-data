@@ -1,0 +1,136 @@
+{
+  "id": "art-321",
+  "label": "Artículo 321",
+  "heading": {
+    "text": "Conclusión del proceso sin declaración sobre el fondo",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Concluye el proceso sin declaración sobre el fondo cuando:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-321-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. Se sustrae la pretensión del ámbito jurisdiccional;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-321-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. Por disposición legal el conflicto de intereses deja de ser un caso justiciable;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-321-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "3. Se declara el abandono del proceso;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-321-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "4. Queda consentida la resolución que ampara alguna excepción o defensa previa sin que el demandante haya cumplido con sanear la relación procesal dentro del plazo concedido conforme al Artículo 451, en los casos que así corresponda;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-321-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "5. El Juez declara la caducidad del derecho;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-321-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "6. El demandante se desiste del proceso o de la pretensión;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-321-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "7. Sobreviene consolidación en los derechos de los litigantes; o,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-321-inc-8",
+      "label": "Inciso 8",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "8. En los demás casos previstos en las disposiciones legales."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-321-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1993-07-28",
+        "norm": "original",
+        "text": [
+          "Las costas y costos del proceso se fijan atendiendo a la institución acogida y a la parte que dió motivo a la declaración de conclusión."
+        ]
+      }
+    ]
+  }
+}

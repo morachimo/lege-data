@@ -1,0 +1,58 @@
+{
+  "id": "art-202",
+  "label": "Artículo 202",
+  "heading": {
+    "text": "Error esencial",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "El error es esencial:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-202-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Cuando recae sobre la propia esencia o una cualidad del objeto del acto que, de acuerdo con la apreciación general o en relación a las circunstancias, debe considerarse determinante de la voluntad."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-202-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Cuando recae sobre las cualidades personales de la otra parte, siempre que aquéllas hayan sido determinantes de la voluntad."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-202-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Cuando el error de derecho haya sido la razón única o determinante del acto."
+          ]
+        }
+      ]
+    }
+  ]
+}

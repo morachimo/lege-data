@@ -1,0 +1,26 @@
+{
+  "id": "art-1433",
+  "label": "Artículo 1433",
+  "heading": {
+    "text": "Incumplimiento por imposibilidad parcial",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Las reglas de los artículos 1431 y 1432 son aplicables cuando el incumplimiento de la prestación se hace parcialmente imposible, a menos que el acreedor manifieste al deudor su conformidad para el cumplimiento parcial, en cuyo caso debe efectuarse una reducción proporcional en la contraprestación debida.",
+        "El contacto se resuelve cuando no sea posible la reducción."
+      ]
+    },
+    {
+      "from": "1995-05-12",
+      "norm": "ley-26451",
+      "text": [
+        "Las reglas de los artículos 1431 y 1432 son aplicables cuando el cumplimiento de la prestación se hace parcialmente imposible, a menos que el acreedor manifieste al deudor su conformidad para el cumplimiento parcial, en cuyo caso debe efectuarse una reducción proporcional en la contraprestación debida.",
+        "El contrato se resuelve cuando no sea posible la reducción."
+      ]
+    }
+  ]
+}

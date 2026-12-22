@@ -1,0 +1,79 @@
+{
+  "id": "art-739",
+  "label": "Artículo 739",
+  "heading": {
+    "text": "Transferencia de inmueble y destino del dinero obtenido",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "En el remate de inmueble el Juez ordenará, antes de cerrar el acta, que el adjudicatario deposite el saldo del precio dentro de tercer día.",
+        "Depositado el precio, el Juez transfiere la propiedad del inmueble mediante auto que contendrá:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-739-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. La descripción del bien;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-739-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. La orden que deja sin efecto todo gravamen que pese sobre éste, salvo la medida cautelar de anotación de demanda;"
+          ]
+        },
+        {
+          "from": "2008-06-29",
+          "norm": "dleg-1069",
+          "text": [
+            "2. La orden que deja sin efecto todo gravamen que pese sobre éste, salvo la medida cautelar de anotación de demanda; se cancelará además las cargas o derechos de uso y/o disfrute, que se hayan inscrito con posterioridad al embargo o hipoteca materia de ejecución."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-739-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "3. La orden al ejecutado o administrador judicial para que entregue el inmueble al adjudicatario dentro de diez días, bajo apercibimiento de lanzamiento. Esta orden también es aplicable al tercero que fue notificado con el mandato ejecutivo o de ejecución; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-739-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "4. Que se expidan partes judiciales para su inscripción en el registro respectivo, los que contendrán la transcripción del acta de remate y del auto de adjudicación."
+          ]
+        }
+      ]
+    }
+  ]
+}

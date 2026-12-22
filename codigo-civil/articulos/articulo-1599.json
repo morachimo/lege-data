@@ -1,0 +1,116 @@
+{
+  "id": "art-1599",
+  "label": "Artículo 1599",
+  "heading": {
+    "text": "Titulares del derecho de retracto",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Tienen derecho de retracto:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-1599-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- El arrendatario, conforme a la ley de la materia."
+          ]
+        },
+        {
+          "from": "1991-11-14",
+          "norm": "dleg-757",
+          "text": [],
+          "note": "El Decreto Legislativo 757 suprimió este inciso."
+        }
+      ]
+    },
+    {
+      "id": "art-1599-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- El copropietario, en la venta a tercero de las porciones indivisas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1599-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- El litigante, en caso de venta por el contrario del bien que se esté discutiendo judicialmente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1599-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "4.- El propietario, en la venta del usufructo y a la inversa."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1599-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "5.- El propietario del suelo y el superficiario, en la venta de sus respectivos derechos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1599-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "6.- Los propietarios de predios urbanos divididos materialmente en partes, que no puedan ejercitar sus derechos de propietarios sin someter las demás partes del bien a servidumbres o a servicios que disminuyan su valor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1599-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "7.- El propietario de la tierra colindante, cuando se trate de la venta de una finca rústica cuya cabida no exceda de la unidad agrícola o ganadera mínima respectiva, o cuando aquélla y ésta reunidas no excedan de dicha unidad."
+          ]
+        }
+      ]
+    }
+  ]
+}

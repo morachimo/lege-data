@@ -1,0 +1,48 @@
+{
+  "id": "art-523",
+  "label": "Artículo 523",
+  "heading": {
+    "text": "Reconvención",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1999-05-21",
+      "norm": "ley-27117",
+      "text": [
+        "La reconvención queda sujeta a lo dispuesto en el Artículo 445 y sólo podrá sustentarse en:"
+      ],
+      "note": "La Ley 27117 reemplazó todo este subcapítulo en 1999. El SPIJ no muestra la redacción anterior."
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-523-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1999-05-21",
+          "norm": "ley-27117",
+          "text": [
+            "1. La pretensión de expropiación total del bien o complementaria con otros. Esta sólo puede sustentarse en el hecho que la parte o fracción del bien o los bienes no afectados por la expropiación se desvalorizan, o cuando resultan inútiles para los fines a que estaban destinados antes de la expropiación parcial o incompleta."
+          ],
+          "note": "La Ley 27117 reemplazó todo este subcapítulo en 1999. El SPIJ no muestra la redacción anterior."
+        }
+      ]
+    },
+    {
+      "id": "art-523-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1999-05-21",
+          "norm": "ley-27117",
+          "text": [
+            "2. La pretensión de expropiación del suelo, conjuntamente con el sobresuelo y subsuelo materia de expropiación, cuando la propiedad de dicho terreno no pueda ser usada o explotada, parcial o totalmente, o que su valor comercial decrezca considerablemente."
+          ],
+          "note": "La Ley 27117 reemplazó todo este subcapítulo en 1999. El SPIJ no muestra la redacción anterior."
+        }
+      ]
+    }
+  ]
+}

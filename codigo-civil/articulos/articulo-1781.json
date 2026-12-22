@@ -1,0 +1,28 @@
+{
+  "id": "art-1781",
+  "label": "Artículo 1781",
+  "heading": {
+    "text": "Obra por pieza o medida",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "El que se obliga a hacer una obra por pieza o medida, tiene derecho a la verificación por partes y, en tal caso, a que se le pague en proporción a la obra realizada.",
+        "El pago hace presumir la aceptación de la parte de la obra realizada.",
+        "No produce este efecto el desembolso de simples cantidades a cuenta."
+      ]
+    },
+    {
+      "from": "1990-12-25",
+      "norm": "ley-25291",
+      "text": [
+        "El que se obliga a hacer una obra por pieza o medida tiene derecho a la verificación por partes y, en tal caso, a que se le pague en proporción a la obra realizada.",
+        "El pago hace presumir la aceptación de la parte de la obra realizada.",
+        "No produce a este efecto el desembolso de simples cantidades a cuenta ni el pago de valorizaciones por avance de obra convenida."
+      ]
+    }
+  ]
+}
