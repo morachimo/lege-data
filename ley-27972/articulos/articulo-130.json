@@ -1,0 +1,43 @@
+{
+  "id": "art-130",
+  "label": "Artículo 130",
+  "heading": {
+    "text": "Período de alcaldes y regidores de centros poblados",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2003-05-28",
+      "norm": "original",
+      "text": [
+        "Los concejos municipales de los centros poblados están integrados por un alcalde y cinco regidores.",
+        "Los alcaldes y regidores de centros poblados son elegidos por un periodo de cuatro años, contados a partir de su creación."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2019-04-25",
+      "norm": "ley-30937",
+      "text": [
+        "El concejo municipal de centro poblado está integrado por un alcalde y cinco regidores. Son elegidos por un periodo de cuatro años.",
+        "El proceso electoral es de responsabilidad del alcalde provincial, en coordinación con el respectivo alcalde distrital y se regula conforme a ley en la materia.",
+        "El alcalde y los regidores de las municipalidades de centros poblados son proclamados por el alcalde provincial, conforme al resultado de las elecciones convocadas para tal fin."
+      ],
+      "heading": "Periodo de mandato, elección y proclamación",
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2020-11-29",
+      "norm": "ley-31079",
+      "text": [
+        "El concejo municipal de centro poblado está integrado por un alcalde y cinco regidores, la duración de su mandato es la misma que la de las autoridades municipales provinciales y distritales.",
+        "Las elecciones se realizan en la oportunidad y forma que define la ley de la materia.",
+        "Las autoridades de las municipalidades de centros poblados asumen sus funciones el 1 de enero siguiente a la fecha de elecciones.",
+        "En el caso de la creación de municipalidades de centros poblados, la ordenanza de creación designa a un concejo municipal transitorio, que ejerce funciones hasta la asunción de las autoridades elegidas.",
+        "El alcalde provincial es responsable de la ejecución del proceso electoral, en coordinación con cada alcalde distrital, de acuerdo con el cronograma y directivas de la Oficina Nacional de Procesos Electorales (ONPE) y a la supervisión y asesoramiento del Jurado Nacional de Elecciones (JNE) y el Registro Nacional de Identificación y Estado Civil (RENIEC)."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

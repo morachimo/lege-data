@@ -1,0 +1,32 @@
+{
+  "id": "art-29",
+  "label": "Artículo 29",
+  "heading": {
+    "text": "Procuradurías públicas municipales",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2003-05-28",
+      "norm": "original",
+      "text": [
+        "La representación y defensa de los intereses y derechos de las municipalidades en juicio, se ejercitan a través del órgano de defensa judicial conforme a ley, el cual está a cargo de procuradores públicos municipales y el personal de apoyo que requiera.",
+        "Los procuradores públicos municipales son funcionarios designados por el alcalde y dependen administrativamente de la municipalidad, y funcional y normativamente del Consejo de Defensa Judicial del Estado.",
+        "El concejo municipal, a propuesta del alcalde, aprueba el Reglamento de Organización, Funciones y Responsabilidades de la Procuraduría Pública Municipal.",
+        "Los procuradores públicos municipales de las municipalidades provinciales extienden sus funciones a las municipalidades distritales de su circunscripción que no cuenten con ellos, previo convenio sobre la materia."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2022-03-07",
+      "norm": "ley-31433",
+      "text": [
+        "La procuraduría pública municipal es el órgano especializado responsable de llevar a cabo la defensa jurídica de los intereses del Estado en el ámbito de la municipalidad correspondiente.",
+        "Las procuradurías públicas municipales son parte del Sistema Administrativo de Defensa Jurídica del Estado. Se encuentran vinculadas administrativa y funcionalmente a la Procuraduría General del Estado y se rigen por la normativa vigente en la materia.",
+        "Los procuradores públicos municipales remiten trimestralmente al Concejo Municipal un informe sobre el estado de los casos judiciales a su cargo y las acciones realizadas respecto de cada uno de ellos. Sus informes son públicos."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "id": "art-85",
+  "label": "Artículo 85",
+  "heading": {
+    "text": "Seguridad ciudadana",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2003-05-28",
+      "norm": "original",
+      "text": [
+        "Las municipalidades en seguridad ciudadana ejercen las siguientes funciones:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-85-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "1. Funciones específicas exclusivas de las municipalidades provinciales:"
+          ],
+          "checked": "2026-12-22"
+        }
+      ],
+      "parts": [
+        {
+          "id": "art-85-inc-1-1",
+          "label": "Numeral 1.1",
+          "versions": [
+            {
+              "from": "2003-05-28",
+              "norm": "original",
+              "text": [
+                "1.1. Establecer un sistema de seguridad ciudadana, con participación de la sociedad civil y de la Policía Nacional, y normar el establecimiento de los servicios de serenazgo, vigilancia ciudadana, rondas urbanas, campesinas o similares, de nivel distrital o del de centros poblados en la jurisdicción provincial, de acuerdo a ley."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-85-inc-1-2",
+          "label": "Numeral 1.2",
+          "versions": [
+            {
+              "from": "2003-05-28",
+              "norm": "original",
+              "text": [
+                "1.2. Ejercer la labor de coordinación para las tareas de defensa civil en la provincia, con sujeción a las normas establecidas en lo que respecta a los Comités de Defensa Civil Provinciales."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-85-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "2. Funciones específicas compartidas de las municipalidades provinciales:"
+          ],
+          "checked": "2026-12-22"
+        }
+      ],
+      "parts": [
+        {
+          "id": "art-85-inc-2-1",
+          "label": "Numeral 2.1",
+          "versions": [
+            {
+              "from": "2003-05-28",
+              "norm": "original",
+              "text": [
+                "2.1. Coordinar con las municipalidades distritales que la integran y con la Policía Nacional el servicio interdistrital de serenazgo y seguridad ciudadana."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-85-inc-2-2",
+          "label": "Numeral 2.2",
+          "versions": [
+            {
+              "from": "2003-05-28",
+              "norm": "original",
+              "text": [
+                "2.2. Promover acciones de apoyo a las compañías de bomberos, beneficencias, Cruz Roja y demás instituciones de servicio a la comunidad."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-85-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "3. Funciones específicas exclusivas de las municipalidades distritales:"
+          ],
+          "checked": "2026-12-22"
+        }
+      ],
+      "parts": [
+        {
+          "id": "art-85-inc-3-1",
+          "label": "Numeral 3.1",
+          "versions": [
+            {
+              "from": "2003-05-28",
+              "norm": "original",
+              "text": [
+                "3.1. Organizar un servicio de serenazgo o vigilancia municipal cuando lo crea conveniente, de acuerdo a las normas establecidas por la municipalidad provincial respectiva."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-85-inc-3-2",
+          "label": "Numeral 3.2",
+          "versions": [
+            {
+              "from": "2003-05-28",
+              "norm": "original",
+              "text": [
+                "3.2. Coordinar con el Comité de Defensa Civil del distrito las acciones necesarias para la atención de las poblaciones damnificadas por desastres naturales o de otra índole."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-85-inc-3-3",
+          "label": "Numeral 3.3",
+          "versions": [
+            {
+              "from": "2003-05-28",
+              "norm": "original",
+              "text": [
+                "3.3. Establecer el registro y control de las asociaciones de vecinos que recaudan cotizaciones o administran bienes vecinales, para garantizar el cumplimiento de sus fines."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

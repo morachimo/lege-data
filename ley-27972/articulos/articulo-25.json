@@ -1,0 +1,211 @@
+{
+  "id": "art-25",
+  "label": "Artículo 25",
+  "heading": {
+    "text": "Suspensión del cargo",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2003-05-28",
+      "norm": "original",
+      "text": [
+        "El ejercicio del cargo de alcalde o regidor se suspende por acuerdo de concejo en los siguientes casos:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-25-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "1. Por incapacidad física o mental temporal;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-25-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "2. Por licencia autorizada por el concejo municipal, por un período máximo de 30 (treinta) días naturales;"
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2007-01-25",
+          "norm": "ley-28961",
+          "text": [
+            "2. Por licencia autorizada por el concejo municipal, por un período máximo de treinta (30) días naturales;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-25-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "3. Por el tiempo que dure el mandato de detención;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-25-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "4. Por sanción impuesta por falta grave de acuerdo al reglamento interno del concejo municipal."
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2022-04-08",
+          "norm": "ley-31439",
+          "text": [
+            "4. Por sanción impuesta por falta grave de acuerdo con el reglamento interno del concejo municipal;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-25-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "2007-01-25",
+          "norm": "ley-28961",
+          "text": [
+            "5. Por sentencia judicial condenatoria emitida en segunda instancia por delito doloso con pena privativa de la libertad."
+          ],
+          "note": "La Ley 28961 dispuso aplicar sus cambios también a los procedimientos de suspensión que estaban en trámite.",
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2022-04-08",
+          "norm": "ley-31439",
+          "text": [
+            "5. Por sentencia judicial condenatoria emitida en segunda instancia pro delito doloso con pena privativa de la libertad;"
+          ],
+          "note": "«Pro delito doloso» está así en el texto de la Ley 31439.",
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-25-inc-6",
+      "label": "Numeral 6",
+      "versions": [
+        {
+          "from": "2022-04-08",
+          "norm": "ley-31439",
+          "text": [
+            "6. Por incumplir lo dispuesto en el artículo 39-A de la Ley 30364, Ley para prevenir, sancionar y erradicar la violencia contra las mujeres y los integrantes del grupo familiar, debido al ejercicio de la presidencia de la instancia provincial o distrital de concertación, respectivamente."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-25-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2003-05-28",
+        "norm": "original",
+        "text": [
+          "Acordada la suspensión se procederá de acuerdo a lo señalado en el artículo 24 de la presente ley, según corresponda, constituyendo el concejo municipal instancia única.",
+          "Concluido el mandato de detención a que se refiere el numeral 3, el alcalde o regidor reasume sus funciones en forma automática e inmediata, sin requerir pronunciamiento alguno del concejo municipal."
+        ],
+        "checked": "2026-12-22"
+      },
+      {
+        "from": "2007-01-25",
+        "norm": "ley-28961",
+        "text": [
+          "Con excepción de la causal establecida en el numeral 2, una vez acordada la suspensión, se procederá de acuerdo a lo señalado en el artículo 24 de la presente Ley, según corresponda.",
+          "Concluido el mandato de detención a que se refiere el numeral 3, el alcalde o regidor reasume sus funciones en forma automática e inmediata, sin requerir pronunciamiento alguno del concejo municipal. En el caso del numeral 5, la suspensión es declarada hasta que no haya recurso pendiente de resolver y el proceso se encuentre con sentencia consentida o ejecutoriada. En todo caso la suspensión no podrá exceder el plazo de la pena mínima prevista para el delito materia de sentencia. De ser absuelto en el proceso penal, el suspendido reasumirá el cargo, caso contrario, el concejo municipal declarará su vacancia.",
+          "Contra el acuerdo que aprueba o rechaza la suspensión procede recurso de reconsideración ante el mismo concejo municipal, dentro de los ocho (8) días hábiles posteriores a la notificación del acuerdo, no siendo exigible su presentación para la interposición del recurso a que se contrae el párrafo siguiente.",
+          "El recurso de apelación se interpone ante el concejo municipal dentro de los diez (10) días hábiles posteriores a la notificación del acuerdo de concejo que aprueba o rechaza la suspensión, o resuelve su reconsideración.",
+          "El concejo municipal lo elevará al Jurado Nacional de Elecciones en un plazo no mayor de cinco (5) días hábiles, bajo responsabilidad.",
+          "El Jurado Nacional de Elecciones resuelve en instancia definitiva y su fallo es inapelable e irrevisable.",
+          "En todos los casos el Jurado Nacional de Elecciones expide las credenciales a que haya lugar."
+        ],
+        "checked": "2026-12-22"
+      },
+      {
+        "from": "2013-07-01",
+        "norm": "ley-30055",
+        "text": [
+          "Con excepción de la causal establecida en el numeral 2, una vez acordada la suspensión, se procederá de acuerdo a lo señalado en el artículo 24 de la presente Ley, según corresponda.",
+          "Concluido el mandato de detención a que se refiere el numeral 3, el alcalde o regidor reasume sus funciones en forma automática e inmediata, sin requerir pronunciamiento alguno del concejo municipal. En el caso del numeral 5, la suspensión es declarada hasta que no haya recurso pendiente de resolver y el proceso se encuentre con sentencia consentida o ejecutoriada. En todo caso la suspensión no podrá exceder el plazo de la pena mínima prevista para el delito materia de sentencia. De ser absuelto en el proceso penal, el suspendido reasumirá el cargo, caso contrario, el concejo municipal declarará su vacancia.",
+          "Contra el acuerdo que aprueba o rechaza la suspensión procede recurso de reconsideración ante el mismo concejo municipal, dentro de los ocho (8) días hábiles posteriores a la notificación del acuerdo, no siendo exigible su presentación para la interposición del recurso a que se contrae el párrafo siguiente.",
+          "El recurso de apelación se interpone ante el concejo municipal dentro de los diez (10) días hábiles posteriores a la notificación del acuerdo de concejo que aprueba o rechaza la suspensión, o resuelve su reconsideración.",
+          "El concejo municipal lo elevará al Jurado Nacional de Elecciones en un plazo no mayor de cinco (5) días hábiles, bajo responsabilidad.",
+          "El Jurado Nacional de Elecciones resuelve en instancia definitiva y su fallo es inapelable e irrevisable.",
+          "En todos los casos el Jurado Nacional de Elecciones expide las credenciales a que haya lugar.",
+          "Se considera falta grave no instalar y convocar por lo menos una vez cada dos meses al comité de seguridad ciudadana, dispuesto en la Ley 27933; así como no cumplir con las funciones en materia de defensa civil contenidas en el artículo 11 de la Ley 29664, Ley que crea el Sistema Nacional de Gestión del Riesgo de Desastres."
+        ],
+        "checked": "2026-12-22"
+      },
+      {
+        "from": "2018-06-06",
+        "norm": "ley-30779",
+        "text": [
+          "Con excepción de la causal establecida en el numeral 2, una vez acordada la suspensión, se procederá de acuerdo a lo señalado en el artículo 24 de la presente Ley, según corresponda.",
+          "Concluido el mandato de detención a que se refiere el numeral 3, el alcalde o regidor reasume sus funciones en forma automática e inmediata, sin requerir pronunciamiento alguno del concejo municipal. En el caso del numeral 5, la suspensión es declarada hasta que no haya recurso pendiente de resolver y el proceso se encuentre con sentencia consentida o ejecutoriada. En todo caso la suspensión no podrá exceder el plazo de la pena mínima prevista para el delito materia de sentencia. De ser absuelto en el proceso penal, el suspendido reasumirá el cargo, caso contrario, el concejo municipal declarará su vacancia.",
+          "Contra el acuerdo que aprueba o rechaza la suspensión procede recurso de reconsideración ante el mismo concejo municipal, dentro de los ocho (8) días hábiles posteriores a la notificación del acuerdo, no siendo exigible su presentación para la interposición del recurso a que se contrae el párrafo siguiente.",
+          "El recurso de apelación se interpone ante el concejo municipal dentro de los diez (10) días hábiles posteriores a la notificación del acuerdo de concejo que aprueba o rechaza la suspensión, o resuelve su reconsideración.",
+          "El concejo municipal lo elevará al Jurado Nacional de Elecciones en un plazo no mayor de cinco (5) días hábiles, bajo responsabilidad.",
+          "El Jurado Nacional de Elecciones resuelve en instancia definitiva y su fallo es inapelable e irrevisable.",
+          "En todos los casos el Jurado Nacional de Elecciones expide las credenciales a que haya lugar.",
+          "El cargo de alcalde se suspende por no instalar ni convocar por lo menos una vez cada dos meses al comité de seguridad ciudadana, dispuesto en la Ley 27933, Ley del Sistema Nacional de Seguridad Ciudadana; así como por no cumplir con las funciones en materia de defensa civil a que se refiere la Ley 29664, Ley que crea el Sistema Nacional de Gestión del Riesgo de Desastres (SINAGERD)."
+        ],
+        "checked": "2026-12-22"
+      },
+      {
+        "from": "2022-04-08",
+        "norm": "ley-31439",
+        "text": [
+          "Con excepción de la causal establecida en el numeral 2, una vez acordada la suspensión, se procederá de acuerdo con lo señalado en el artículo 24 de la presente ley, según corresponda.",
+          "Concluido el mandato de detención a que se refiere el numeral 3, el alcalde o regidor reasume sus funciones en forma automática e inmediata, sin requerir pronunciamiento alguno del concejo municipal. En el caso del numeral 5, la suspensión es declarada hasta que no haya recurso pendiente de resolver y el proceso se encuentre con sentencia consentida o ejecutoriada. En todo caso la suspensión no podrá exceder el plazo de la pena mínima prevista para el delito materia de sentencia. De ser absuelto en el proceso penal, el suspendido reasumirá el cargo, caso contrario, el concejo municipal declarará su vacancia. En el caso del numeral 6, la suspensión se realiza hasta por el periodo máximo de treinta (30) días naturales.",
+          "Contra el acuerdo que aprueba o rechaza la suspensión procede recurso de reconsideración ante el mismo concejo municipal, dentro de los ocho (8) días hábiles posteriores a la notificación del acuerdo, no siendo exigible su presentación para la interposición del recurso a que se contrae el párrafo siguiente.",
+          "El recurso de apelación se interpone ante el concejo municipal dentro de los diez (10) días hábiles posteriores a la notificación del acuerdo de concejo que aprueba o rechaza la suspensión, o resuelve su reconsideración.",
+          "El concejo municipal lo elevará al Jurado Nacional de Elecciones en un plazo no mayor de cinco (5) días hábiles, bajo responsabilidad.",
+          "El Jurado Nacional de Elecciones resuelve en instancia definitiva y su fallo es inapelable e irrevisable.",
+          "En todos los casos el Jurado Nacional de Elecciones expide las credenciales a que haya lugar."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  },
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "ley-31439",
+      "text": "El texto que puso la Ley 31439 no repite el párrafo sobre el alcalde que no convoca el comité de seguridad ciudadana o no cumple sus funciones de defensa civil. Estaba en este artículo desde 2013, como falta grave, y desde 2018 era causal de suspensión."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "art-131",
+  "label": "Artículo 131",
+  "heading": {
+    "text": "Designación de autoridades",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2003-05-28",
+      "norm": "original",
+      "text": [
+        "El alcalde y los regidores de las municipalidades de centros poblados son proclamados por el alcalde provincial, ratificando el resultado de las elecciones convocadas para tal fin."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2019-04-25",
+      "norm": "ley-30937",
+      "text": [
+        "La municipalidad provincial o distrital, según corresponda, puede acordar la asignación de una dieta al alcalde de la municipalidad de centro poblado, cuyo monto es fijado teniendo como referencia la dieta que perciben los regidores."
+      ],
+      "heading": "Dieta",
+      "status": "replaced",
+      "note": "La Ley 30937 puso aquí las dietas. La proclamación de las autoridades pasó al artículo 130.",
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2020-11-29",
+      "norm": "ley-31079",
+      "text": [
+        "La municipalidad provincial o distrital, según corresponda, asigna una dieta mensual al alcalde de municipalidad de centro poblado ascendente a la fijada para los regidores distritales."
+      ],
+      "heading": "Dietas",
+      "checked": "2026-12-22"
+    }
+  ],
+  "notes": [
+    {
+      "kind": "interpretacion-autentica",
+      "norm": "ley-31970",
+      "text": "La Ley 31970 precisa que la dieta mensual del alcalde de centro poblado es igual al monto mensual de las dietas de los regidores distritales, según el acuerdo del concejo que corresponda."
+    }
+  ]
+}

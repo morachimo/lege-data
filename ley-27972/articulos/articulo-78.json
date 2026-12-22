@@ -1,0 +1,30 @@
+{
+  "id": "art-78",
+  "label": "Artículo 78",
+  "heading": {
+    "text": "Sujeción a las normas técnicas y clausura",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2003-05-28",
+      "norm": "original",
+      "text": [
+        "El ejercicio de las competencias y funciones específicas de las municipalidades se realiza de conformidad y con sujeción a las normas técnicas sobre la materia.",
+        "Las autoridades municipales otorgarán las licencias de construcción, bajo responsabilidad, ajustándose estrictamente a las normas sobre barreras arquitectónicas y de accesibilidad. Asimismo, pueden ordenar la clausura transitoria o definitiva de edificios, establecimientos o, servicios cuando su funcionamiento esté prohibido legalmente y constituya peligro, o cuando estén en contra de las normas reglamentarias o de seguridad de defensa civil, o produzcan olores, humos, ruidos u otros efectos perjudiciales para la salud o tranquilidad del vecindario."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2023-10-29",
+      "norm": "ley-31914",
+      "text": [
+        "El ejercicio de las competencias y funciones específicas de las municipalidades se realiza de conformidad y con sujeción a las normas técnicas sobre la materia.",
+        "Las autoridades municipales otorgan las licencias de construcción, bajo responsabilidad, ajustándose estrictamente a las normas sobre barreras arquitectónicas y de accesibilidad. Asimismo, pueden ordenar la clausura de establecimientos conforme a la presente ley, así como a las demás leyes de la materia que regulan la clausura de establecimientos."
+      ],
+      "note": "La Ley 31914 dispuso que los procedimientos de clausura en trámite se adecúen a sus cambios.",
+      "checked": "2026-12-22"
+    }
+  ]
+}

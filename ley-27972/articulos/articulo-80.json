@@ -1,0 +1,337 @@
+{
+  "id": "art-80",
+  "label": "Artículo 80",
+  "heading": {
+    "text": "Saneamiento, salubridad y salud",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2003-05-28",
+      "norm": "original",
+      "text": [
+        "Las municipalidades, en materia de saneamiento, salubridad y salud, ejercen las siguientes funciones:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-80-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "1. Funciones específicas exclusivas de las municipalidades provinciales:"
+          ],
+          "checked": "2026-12-22"
+        }
+      ],
+      "parts": [
+        {
+          "id": "art-80-inc-1-1",
+          "label": "Numeral 1.1",
+          "versions": [
+            {
+              "from": "2003-05-28",
+              "norm": "original",
+              "text": [
+                "1.1. Regular y controlar el proceso de disposición final de desechos sólidos, líquidos y vertimientos industriales en el ámbito provincial."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-80-inc-1-2",
+          "label": "Numeral 1.2",
+          "versions": [
+            {
+              "from": "2003-05-28",
+              "norm": "original",
+              "text": [
+                "1.2. Regular y controlar la emisión de humos, gases, ruidos y demás elementos contaminantes de la atmósfera y el ambiente."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-80-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "2. Funciones específicas compartidas de las municipalidades provinciales:"
+          ],
+          "checked": "2026-12-22"
+        }
+      ],
+      "parts": [
+        {
+          "id": "art-80-inc-2-1",
+          "label": "Numeral 2.1",
+          "versions": [
+            {
+              "from": "2003-05-28",
+              "norm": "original",
+              "text": [
+                "2.1. Administrar y reglamentar directamente o por concesión el servicio de agua potable, alcantarillado y desagüe, limpieza pública y tratamiento de residuos sólidos, cuando por economías de escala resulte eficiente centralizar provincialmente el servicio."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-80-inc-2-2",
+          "label": "Numeral 2.2",
+          "versions": [
+            {
+              "from": "2003-05-28",
+              "norm": "original",
+              "text": [
+                "2.2. Los procesos de concesión son ejecutados por las municipalidades provinciales del cercado y son coordinados con los órganos nacionales de promoción de la inversión, que ejercen labores de asesoramiento."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-80-inc-2-3",
+          "label": "Numeral 2.3",
+          "versions": [
+            {
+              "from": "2003-05-28",
+              "norm": "original",
+              "text": [
+                "2.3. Proveer los servicios de saneamiento rural cuando éstos no puedan ser atendidos por las municipalidades distritales o las de los centros poblados rurales, y coordinar con ellas para la realización de campañas de control de epidemias y sanidad animal."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-80-inc-2-4",
+          "label": "Numeral 2.4",
+          "versions": [
+            {
+              "from": "2003-05-28",
+              "norm": "original",
+              "text": [
+                "2.4. Difundir programas de saneamiento ambiental en coordinación con las municipalidades distritales y los organismos regionales y nacionales pertinentes."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-80-inc-2-5",
+          "label": "Numeral 2.5",
+          "versions": [
+            {
+              "from": "2003-05-28",
+              "norm": "original",
+              "text": [
+                "2.5. Gestionar la atención primaria de la salud, así como construir y equipar postas médicas, botiquines y puestos de salud en los centros poblados que los necesiten, en coordinación con las municipalidades distritales, centros poblados y los organismos regionales y nacionales pertinentes."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-80-inc-2-6",
+          "label": "Numeral 2.6",
+          "versions": [
+            {
+              "from": "2003-05-28",
+              "norm": "original",
+              "text": [
+                "2.6. Realizar campañas de medicina preventiva, primeros auxilios, educación sanitaria y profilaxis local."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-80-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "3. Funciones específicas exclusivas de las municipalidades distritales:"
+          ],
+          "checked": "2026-12-22"
+        }
+      ],
+      "parts": [
+        {
+          "id": "art-80-inc-3-1",
+          "label": "Numeral 3.1",
+          "versions": [
+            {
+              "from": "2003-05-28",
+              "norm": "original",
+              "text": [
+                "3.1. Proveer del servicio de limpieza pública determinando las áreas de acumulación de desechos, rellenos sanitarios y el aprovechamiento industrial de desperdicios."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-80-inc-3-2",
+          "label": "Numeral 3.2",
+          "versions": [
+            {
+              "from": "2003-05-28",
+              "norm": "original",
+              "text": [
+                "3.2. Regular y controlar el aseo, higiene y salubridad en los establecimientos comerciales, industriales, viviendas, escuelas, piscinas, playas y otros lugares públicos locales."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-80-inc-3-3",
+          "label": "Numeral 3.3",
+          "versions": [
+            {
+              "from": "2003-05-28",
+              "norm": "original",
+              "text": [
+                "3.3. Instalar y mantener servicios higiénicos y baños de uso público."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-80-inc-3-4",
+          "label": "Numeral 3.4",
+          "versions": [
+            {
+              "from": "2003-05-28",
+              "norm": "original",
+              "text": [
+                "3.4. Fiscalizar y realizar labores de control respecto de la emisión de humos, gases, ruidos y demás elementos contaminantes de la atmósfera y el ambiente."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-80-inc-3-5",
+          "label": "Numeral 3.5",
+          "versions": [
+            {
+              "from": "2003-05-28",
+              "norm": "original",
+              "text": [
+                "3.5. Expedir carnés de sanidad."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-80-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "4. Funciones específicas compartidas de las municipalidades distritales:"
+          ],
+          "checked": "2026-12-22"
+        }
+      ],
+      "parts": [
+        {
+          "id": "art-80-inc-4-1",
+          "label": "Numeral 4.1",
+          "versions": [
+            {
+              "from": "2003-05-28",
+              "norm": "original",
+              "text": [
+                "4.1 Administrar y reglamentar, directamente o por concesión el servicio de agua potable, alcantarillado y desagüe, limpieza pública y tratamiento de residuos sólidos, cuando esté en capacidad de hacerlo."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-80-inc-4-2",
+          "label": "Numeral 4.2",
+          "versions": [
+            {
+              "from": "2003-05-28",
+              "norm": "original",
+              "text": [
+                "4.2. Proveer los servicios de saneamiento rural y coordinar con las municipalidades de centros poblados para la realización de campañas de control de epidemias y control de sanidad animal."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-80-inc-4-3",
+          "label": "Numeral 4.3",
+          "versions": [
+            {
+              "from": "2003-05-28",
+              "norm": "original",
+              "text": [
+                "4.3. Difundir programas de saneamiento ambiental en coordinación con las municipalidades provinciales y los organismos regionales y nacionales pertinentes."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-80-inc-4-4",
+          "label": "Numeral 4.4",
+          "versions": [
+            {
+              "from": "2003-05-28",
+              "norm": "original",
+              "text": [
+                "4.4. Gestionar la atención primaria de salud, así como construir y equipar postas médicas, botiquines y puestos de salud en los centros poblados que los necesiten, en coordinación con las municipalidades provinciales, los centros poblados y los organismos regionales y nacionales pertinentes."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-80-inc-4-5",
+          "label": "Numeral 4.5",
+          "versions": [
+            {
+              "from": "2003-05-28",
+              "norm": "original",
+              "text": [
+                "4.5. Realizar campañas locales sobre medicina preventiva, primeros auxilios, educación sanitaria y profilaxis."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

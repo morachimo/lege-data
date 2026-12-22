@@ -1,0 +1,46 @@
+{
+  "id": "art-46",
+  "label": "Artículo 46",
+  "heading": {
+    "text": "Sanciones",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2003-05-28",
+      "norm": "original",
+      "text": [
+        "Las normas municipales son de carácter obligatorio y su incumplimiento acarrea las sanciones correspondientes, sin perjuicio de promover las acciones judiciales sobre las responsabilidades civiles y penales a que hubiere lugar.",
+        "Las ordenanzas determinan el régimen de sanciones administrativas por la infracción de sus disposiciones, estableciendo las escalas de multas en función de la gravedad de la falta, así como la imposición de sanciones no pecuniarias.",
+        "Las sanciones que aplique la autoridad municipal podrán ser las de multa, suspensión de autorizaciones o licencias, clausura, decomiso, retención de productos y mobiliario, retiro de elementos antirreglamentarios, paralización de obras, demolición, internamiento de vehículos, inmovilización de productos y otras.",
+        "A solicitud de la municipalidad respectiva o del ejecutor coactivo correspondiente, la Policía Nacional prestará su apoyo en el cumplimiento de las sanciones que se impongan, bajo responsabilidad."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2023-10-29",
+      "norm": "ley-31914",
+      "text": [
+        "Las normas municipales son de carácter obligatorio y su incumplimiento acarrea las sanciones correspondientes, sin perjuicio de promover las acciones judiciales sobre las responsabilidades civiles y penales a que hubiere lugar.",
+        "Las ordenanzas determinan el régimen de sanciones administrativas por la infracción de sus disposiciones, estableciendo las escalas de multas en función de la gravedad de la falta, así como la imposición de sanciones no pecuniarias.",
+        "Las sanciones que aplique la autoridad municipal podrán ser las de multa, revocación de autorizaciones o licencias, clausura, decomiso, retención de productos y mobiliario, retiro de elementos antirreglamentarios, paralización de obras, demolición, internamiento de vehículos, inmovilización de productos y otras.",
+        "A solicitud de la municipalidad respectiva o del ejecutor coactivo correspondiente, la Policía Nacional prestará su apoyo en el cumplimiento de las sanciones que se impongan, bajo responsabilidad."
+      ],
+      "note": "La Ley 31914 dispuso que los procedimientos de clausura en trámite se adecúen a sus cambios.",
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2024-05-26",
+      "norm": "ley-32035",
+      "text": [
+        "Las normas municipales son de carácter obligatorio y su incumplimiento acarrea las sanciones correspondientes, sin perjuicio de promover las acciones judiciales sobre las responsabilidades civiles y penales a que hubiere lugar.",
+        "Las ordenanzas determinan el régimen de sanciones administrativas por la infracción de sus disposiciones, estableciendo las escalas de multas en función de la gravedad de la falta, así como la imposición de sanciones no pecuniarias.",
+        "Las sanciones que aplique la autoridad municipal pueden ser las de multa, revocación de autorizaciones o licencias, clausura, decomiso, retención de productos y mobiliario, retiro de elementos antirreglamentarios, internamiento de vehículos, inmovilización de productos y otras.",
+        "A solicitud de la municipalidad respectiva o del ejecutor coactivo correspondiente, la Policía Nacional prestará su apoyo en el cumplimiento de las sanciones que se impongan, bajo responsabilidad."
+      ],
+      "note": "La Ley 32035 sacó de la lista de sanciones la paralización de obras y la demolición, que pasaron a ser medidas correctivas (artículo 52-A).",
+      "checked": "2026-12-22"
+    }
+  ]
+}

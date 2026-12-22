@@ -1,0 +1,20 @@
+{
+  "id": "art-x",
+  "label": "Artículo X",
+  "heading": {
+    "text": "Promoción del desarrollo integral",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2003-05-28",
+      "norm": "original",
+      "text": [
+        "Los gobiernos locales promueven el desarrollo integral, para viabilizar el crecimiento económico, la justicia social y la sostenibilidad ambiental.",
+        "La promoción del desarrollo local es permanente e integral. Las municipalidades provinciales y distritales promueven el desarrollo local, en coordinación y asociación con los niveles de gobierno regional y nacional, con el objeto de facilitar la competitividad local y propiciar las mejores condiciones de vida de su población."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

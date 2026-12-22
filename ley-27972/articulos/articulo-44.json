@@ -1,0 +1,100 @@
+{
+  "id": "art-44",
+  "label": "Artículo 44",
+  "heading": {
+    "text": "Publicidad de las normas municipales",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2003-05-28",
+      "norm": "original",
+      "text": [
+        "Las ordenanzas, los decretos de alcaldía y los acuerdos sobre remuneración del alcalde y dietas de los regidores deben ser publicados:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-44-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "1. En el Diario Oficial El Peruano en el caso de las municipalidades distritales y provinciales del departamento de Lima y la Provincia Constitucional del Callao."
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2018-05-24",
+          "norm": "ley-30773",
+          "text": [
+            "1. En el Diario Oficial El Peruano en el caso de todas las municipalidades de la provincia de Lima y de la Provincia Constitucional del Callao."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-44-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "2. En el diario encargado de las publicaciones judiciales de cada jurisdicción en el caso de las municipalidades distritales y provinciales de las ciudades que cuenten con tales publicaciones, o en otro medio que asegure de manera indubitable su publicidad."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-44-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "3. En los carteles municipales impresos fijados en lugares visibles y en locales municipales, de los que dará fe la autoridad judicial respectiva, en los demás casos."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-44-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "4. En los portales electrónicos, en los lugares en que existan."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-44-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2003-05-28",
+        "norm": "original",
+        "text": [
+          "Las normas municipales rigen a partir del día siguiente de su publicación, salvo que la propia norma postergue su vigencia.",
+          "No surten efecto las normas de gobierno municipal que no hayan cumplido con el requisito de la publicación o difusión."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

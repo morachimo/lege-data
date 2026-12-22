@@ -1,0 +1,25 @@
+{
+  "id": "disposicion-complementaria-23",
+  "label": "Vigésima tercera disposición complementaria",
+  "heading": {
+    "text": "Monto mínimo del FONCOMUN",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "2003-05-28",
+      "norm": "original",
+      "text": [
+        "Hasta la entrada en vigencia de la Ley de Descentralización Fiscal los recursos mensuales que perciben las municipalidades por concepto del Fondo de Compensación Municipal no podrán ser inferiores al monto equivalente a 8 UIT vigentes a la fecha de aprobación de la Ley Anual de Presupuesto."
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "ley-32387",
+      "text": "Esta regla era transitoria: regía hasta que entrara en vigor la Ley de Descentralización Fiscal. El mínimo actual está en el artículo 88 de la Ley de Tributación Municipal, donde la Ley 32387 lo fijó en 15 UIT."
+    }
+  ]
+}

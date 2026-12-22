@@ -1,0 +1,29 @@
+{
+  "id": "art-135",
+  "label": "Artículo 135",
+  "heading": {
+    "text": "Limitaciones",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2003-05-28",
+      "norm": "original",
+      "text": [
+        "No se pueden dictar ordenanzas de creación de municipalidades de centro poblado durante el último año del período de gestión municipal."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2019-04-25",
+      "norm": "ley-30937",
+      "text": [
+        "Las municipalidades de centros poblados están impedidas de contraer obligaciones financieras y de comprometer gasto corriente. Tampoco pueden ejecutar proyectos de inversión por gestión directa e indirecta, salvo aquellos casos establecidos por ley."
+      ],
+      "status": "replaced",
+      "note": "La Ley 30937 reemplazó la regla. La prohibición de crear municipalidades de centro poblado en el último año de gestión pasó al artículo 128.",
+      "checked": "2026-12-22"
+    }
+  ]
+}

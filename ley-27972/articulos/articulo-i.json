@@ -1,0 +1,20 @@
+{
+  "id": "art-i",
+  "label": "Artículo I",
+  "heading": {
+    "text": "Gobiernos locales",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2003-05-28",
+      "norm": "original",
+      "text": [
+        "Los gobiernos locales son entidades, básicas de la organización territorial del Estado y canales inmediatos de participación vecinal en los asuntos públicos, que institucionalizan y gestionan con autonomía los intereses propios de las correspondientes colectividades; siendo elementos esenciales del gobierno local, el territorio, la población y la organización.",
+        "Las municipalidades provinciales y distritales son los órganos de gobierno promotores del desarrollo local, con personería jurídica de derecho público y plena capacidad para el cumplimiento de sus fines."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

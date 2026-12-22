@@ -1,0 +1,26 @@
+{
+  "id": "art-3",
+  "label": "Artículo 3",
+  "heading": {
+    "text": "Jurisdicción y regímenes especiales",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2003-05-28",
+      "norm": "original",
+      "text": [
+        "Las municipalidades se clasifican, en función de su jurisdicción y régimen especial, en las siguientes:",
+        "En función de su jurisdicción:",
+        "1. La municipalidad provincial, sobre el territorio de la respectiva provincia y el distrito del cercado.",
+        "2. La municipalidad distrital, sobre el territorio del distrito.",
+        "3. La municipalidad de centro poblado, cuya jurisdicción la determina el respectivo concejo provincial, a propuesta del concejo distrital.",
+        "Están sujetas a régimen especial las siguientes:",
+        "1. Metropolitana de Lima, sujeta al régimen especial que se establece en la presente ley.",
+        "2. Fronterizas, las que funcionan en las capitales de provincia y distritos ubicados en zona de frontera."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}
