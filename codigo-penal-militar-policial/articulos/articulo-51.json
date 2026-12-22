@@ -1,0 +1,46 @@
+{
+  "id": "art-51",
+  "label": "Artículo 51",
+  "heading": {
+    "text": "Reparación civil",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2010-09-02",
+      "norm": "original",
+      "text": [
+        "La reparación civil se establece en la sentencia conjuntamente con la pena. Esta obligación comprende:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-51-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "1. La restitución del bien o, si no es posible, el pago de su valor; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-51-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "2. La indemnización por los daños y perjuicios."
+          ]
+        }
+      ]
+    }
+  ]
+}

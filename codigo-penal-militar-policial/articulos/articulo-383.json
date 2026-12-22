@@ -1,0 +1,101 @@
+{
+  "id": "art-383",
+  "label": "Artículo 383",
+  "heading": {
+    "text": "Auto de enjuiciamiento",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-01-01",
+      "norm": "original",
+      "text": [
+        "Resueltas las cuestiones planteadas, el juez dictará el auto de enjuiciamiento. Dicha resolución no es impugnable.",
+        "El auto de enjuiciamiento deberá indicar, bajo sanción de nulidad:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-383-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "a) El nombre de los imputados y de los agraviados, siempre que estos hayan podido ser identificados;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-383-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "b) El delito o delitos materia de la acusación fiscal con indicación del texto legal y, si se hubiere planteado, las tipificaciones alternativas o subsidiarias;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-383-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "c) Los medios de prueba admitida y, de ser el caso, el ámbito de las convenciones probatorias;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-383-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "d) La indicación de las partes constituidas en la causa; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-383-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "e) La orden de remisión de los actuados a la Sala o al Tribunal Superior Militar Policial encargado del juicio oral."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-383-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2011-01-01",
+        "norm": "original",
+        "text": [
+          "Cuando el acusado sufra una medida de coerción, el juez decidirá sobre la subsistencia de la medida o su sustitución.",
+          "El auto de enjuiciamiento se notificará al fiscal militar policial y a los demás sujetos procesales.",
+          "Dentro de cuarenta y ocho horas de la notificación, el juez militar policial de la investigación preparatoria hará llegar a la Sala o al Tribunal Superior Militar Policial que corresponda, dicha resolución y los actuados correspondientes, así como los documentos y objetos incautados, y se pondrá a su orden a los detenidos preventivamente."
+        ]
+      }
+    ]
+  }
+}

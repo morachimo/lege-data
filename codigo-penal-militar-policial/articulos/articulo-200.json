@@ -1,0 +1,20 @@
+{
+  "id": "art-200",
+  "label": "Artículo 200",
+  "heading": {
+    "text": "Identificación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-01-01",
+      "norm": "original",
+      "text": [
+        "Desde el primer acto en que intervenga el imputado, será identificado por sus datos personales y señas particulares.",
+        "Si se abstiene de proporcionar esos datos o lo hace falsamente, será identificado por medio de testigos o por otros medios útiles, aún contra su voluntad.",
+        "La duda sobre los datos obtenidos no alterará el curso del procedimiento y los errores sobre ellos, podrán ser corregidos en cualquier oportunidad."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "id": "art-417",
+  "label": "Artículo 417",
+  "heading": {
+    "text": "Reglas",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-01-01",
+      "norm": "original",
+      "text": [
+        "En estos procesos, se observarán las reglas siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-417-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1. Los imputados permanecerán detenidos;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-417-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2. La declaración de los imputados se recibirán sin intervalo alguno, en cuanto sea posible, aunque siempre separadamente;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-417-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "3. Las declaraciones de los testigos y los reconocimientos que éstos realicen para identificar a las personas detenidas se harán constar en acta, la que suscribirán estas y sucesivamente los testigos según vayan declarando autorizándolas, por último el juez, el fiscal y el secretario;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-417-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "4. Cuando concurran varios testigos presenciales, sólo se consignarán las declaraciones de los más importantes;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-417-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "5. El fiscal militar policial, si lo creyere necesario, podrá confrontar a los testigos entre sí o a algunos de estos con el imputado;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-417-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "6. Cuando no pueda obtenerse inmediatamente la hoja de servicios o la libreta de los imputados, se suplirán con declaraciones o informes de los Jefes inmediatos acerca de la conducta y los antecedentes de aquellos; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-417-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "7. En caso de lesiones no se esperará el resultado del examen médico para la continuación de la causa, siempre que no fuese de necesidad absoluta para la calificación del delito."
+          ]
+        }
+      ]
+    }
+  ]
+}

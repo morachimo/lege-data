@@ -1,0 +1,44 @@
+{
+  "id": "art-302",
+  "label": "Artículo 302",
+  "heading": {
+    "text": "Contenido del informe pericial oficial",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-302-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1. El informe de los peritos oficiales contendrá:",
+            "a) El nombre, apellido, domicilio y Documento Nacional de Identidad del perito, así como el número de su registro profesional en caso de colegiación obligatoria;",
+            "b) La descripción de la situación o estado de hechos, sea persona o cosa, materia del peritaje;",
+            "c) La exposición detallada de lo que se ha comprobado en relación al encargo;",
+            "d) La motivación o fundamentación del examen técnico;",
+            "e) La indicación de los criterios científicos o técnicos, médicos y reglas de los que se sirvieron para hacer el examen;",
+            "f) Las conclusiones; y,",
+            "g) La fecha, sello y firma."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-302-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2. El informe pericial no puede contener juicios respecto a la responsabilidad o no responsabilidad penal del imputado, en relación con el hecho delictuoso materia del proceso."
+          ]
+        }
+      ]
+    }
+  ]
+}

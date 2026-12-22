@@ -1,0 +1,18 @@
+{
+  "id": "art-201",
+  "label": "Artículo 201",
+  "heading": {
+    "text": "Domicilio",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-01-01",
+      "norm": "original",
+      "text": [
+        "En su primera intervención, el imputado deberá proporcionar su domicilio real y fijar el domicilio procesal."
+      ]
+    }
+  ]
+}

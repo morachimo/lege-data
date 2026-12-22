@@ -1,0 +1,60 @@
+{
+  "id": "art-322",
+  "label": "Artículo 322",
+  "heading": {
+    "text": "Requisitos",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-01-01",
+      "norm": "original",
+      "text": [
+        "Las medidas de coerción procederán cuando concurran las circunstancias siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-322-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1. Que existan elementos de convicción suficientes para sostener, razonablemente, que el imputado es autor o partícipe de un delito; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-322-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2. Cuando por la apreciación de las circunstancias del caso, exista presunción suficiente, de que aquel no se someterá al procedimiento u obstaculizará la investigación."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-322-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2011-01-01",
+        "norm": "original",
+        "text": [
+          "Al solicitarlas, el fiscal militar policial o el actor civil expondrán con claridad los motivos.",
+          "El juez apreciará la legalidad y razonabilidad del requerimiento y resolverá fundadamente."
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "art-76",
+  "label": "Artículo 76",
+  "heading": {
+    "text": "Responsabilidad de los jefes y otros superiores",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2010-09-02",
+      "norm": "original",
+      "text": [
+        "El jefe militar o policial será reprimido con la misma pena que le corresponda a aquellos que, encontrándose bajo su mando o autoridad y control efectivo, cometen un delito descrito en el presente Título, siempre que:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-76-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "a. Hubiere conocido que sus subordinados estaban cometiendo esos delitos o se proponían cometerlos; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-76-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "b. No hubiere adoptado todas las medidas necesarias y razonables a su alcance para prevenir o reprimir su comisión o para poner el delito en conocimiento de las autoridades competentes para su investigación y enjuiciamiento."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-76-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2010-09-02",
+        "norm": "original",
+        "text": [
+          "La pena será disminuida por debajo del mínimo previsto para el delito cometido en aquellos supuestos en que, por razón de las circunstancias del momento, aquel hubiere debido saberlo y no hubiere adoptado las medidas previstas en el literal b)."
+        ]
+      }
+    ]
+  }
+}

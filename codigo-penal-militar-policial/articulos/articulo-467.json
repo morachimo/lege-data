@@ -1,0 +1,176 @@
+{
+  "id": "art-467",
+  "label": "Artículo 467",
+  "heading": {
+    "text": "Enumeración",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-01-01",
+      "norm": "original",
+      "text": [
+        "Los internos tienen derecho a:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-467-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1. Ser llamado por su nombre;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-467-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2. Asistencia médica;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-467-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "3. Descanso diario que no debe ser inferior a ocho horas durante la noche;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-467-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "4. Acceso a información;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-467-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "5. Comunicación interna y externa de acuerdo con el reglamento de los centros de reclusión militar policial;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-467-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "6. Libertad de religión;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-467-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "7. Visita;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-467-inc-8",
+      "label": "Inciso 8",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "8. Visita íntima;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-467-inc-9",
+      "label": "Inciso 9",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "9. Desarrollar actividades laborales que no sean aflictivas o riesgosas;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-467-inc-10",
+      "label": "Inciso 10",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "10. Acceso a programas de educación y a desarrollar actividades deportivas y culturales; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-467-inc-11",
+      "label": "Inciso 11",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "11. Comunicar a su familia o su abogado dentro de las veinticuatro horas, su ingreso o traslado a un centro de reclusión militar policial"
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-467-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2011-01-01",
+        "norm": "original",
+        "text": [
+          "La enumeración de los derechos establecidos en el presente artículo, no excluye los demás que la Constitución, los instrumentos internacionales, y el ordenamiento jurídico nacional garantizan."
+        ]
+      }
+    ]
+  }
+}

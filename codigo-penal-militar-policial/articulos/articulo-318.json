@@ -1,0 +1,76 @@
+{
+  "id": "art-318",
+  "label": "Artículo 318",
+  "heading": {
+    "text": "Levantamiento de secreto bancario",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-318-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1. El juez de la investigación preparatoria, a solicitud del fiscal, podrá ordenar, reservadamente y sin trámite alguno, el levantamiento del secreto bancario, cuando sea necesario y pertinente para el esclarecimiento del caso investigado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-318-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2. Recibido el informe ordenado, el juez, previo pedido del fiscal, podrá proceder a la incautación del documento, títulos - valores, sumas depositadas y cualquier otro bien o al bloqueo e inmovilización de las cuentas, siempre que exista fundada razón para considerar que tiene relación con el hecho punible investigado y que resulte indispensable y pertinente para los fines del proceso."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-318-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "3. Dispuesta la incautación y transcurridos seis meses se procederá al remate, previa valorización pericial y la publicación de un aviso en el periódico oficial y a falta de este a través de carteles. El monto obtenido será depositado en el Banco de la Nación a la orden del Fuero Militar Policial."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-318-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "4. Si transcurrido un año de la fecha del remate ninguna persona acredita su derecho, el Fuero Militar Policial dispondrá de ese monto como recursos propios."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-318-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "5. Las empresas o entidades requeridas con la orden judicial deberán proporcionar inmediatamente la información correspondiente."
+          ]
+        }
+      ]
+    }
+  ]
+}

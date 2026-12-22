@@ -1,0 +1,50 @@
+{
+  "id": "art-168",
+  "label": "Artículo 168",
+  "heading": {
+    "text": "Oportunidad de los medios de defensa",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-168-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1. Las cuestiones previa y prejudicial y las excepciones se plantean una vez que el fiscal militar policial decide continuar con la investigación preparatoria y se resolverán antes de culminar la etapa intermedia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-168-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2. La cuestión previa y las excepciones también se pueden deducir durante la etapa intermedia, conforme a ley."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-168-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "3. Los medios de defensa referidos en este artículo, pueden ser declarados de oficio."
+          ]
+        }
+      ]
+    }
+  ]
+}

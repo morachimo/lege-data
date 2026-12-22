@@ -1,0 +1,72 @@
+{
+  "id": "art-2",
+  "label": "Artículo 2",
+  "heading": {
+    "text": "Extraterritorialidad",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2010-09-02",
+      "norm": "original",
+      "text": [
+        "Las normas de este Código se aplican al militar o al policía que comete delito de función en el extranjero, cuando:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-2-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "1. Los efectos se produzcan en lugares sometidos a la jurisdicción militar o policial, siempre que no hayan sido procesados en el exterior;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "2. El agente es funcionario militar o policial al servicio de la Nación;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "3. Se atenta contra la seguridad de la Nación; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "4. En cumplimiento de tratados o acuerdos internacionales."
+          ]
+        }
+      ]
+    }
+  ]
+}

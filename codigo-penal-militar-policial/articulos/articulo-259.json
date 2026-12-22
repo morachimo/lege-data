@@ -1,0 +1,74 @@
+{
+  "id": "art-259",
+  "label": "Artículo 259",
+  "heading": {
+    "text": "Regla general",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-01-01",
+      "norm": "original",
+      "text": [
+        "Las resoluciones y la convocatoria a los actos que requieran de la intervención de las partes o de terceros, los pedidos de cooperación o informes, serán comunicados de conformidad con las normas dictadas por el Tribunal Supremo Militar Policial.",
+        "Estas deberán asegurar que las comunicaciones se hagan a la brevedad, sin excesos formales y ajustados a los siguientes principios:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-259-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1. Que transmitan con claridad, precisión y en forma completa el contenido de la resolución o de la actividad requerida y las condiciones o plazos para su cumplimiento;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-259-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2. Que contengan los elementos necesarios para asegurar la defensa y el ejercicio de los derechos y facultades de las partes; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-259-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "3. Que adviertan suficientemente al imputado o al agraviado cuando el ejercicio de un derecho esté sujeto a un plazo o condición."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-259-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2011-01-01",
+        "norm": "original",
+        "text": [
+          "No obstante las reglas fijadas por el Tribunal Supremo Militar Policial, las partes podrán acordar expresamente en cada caso una modalidad de comunicación efectiva de acuerdo con las posibilidades técnicas a las que tengan acceso las partes y el juez, el Tribunal o la Sala.",
+          "Las decisiones que se adopten durante las audiencias se consideran notificadas en el mismo acto."
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "id": "art-43",
+  "label": "Artículo 43",
+  "heading": {
+    "text": "Causales de extinción de la acción penal",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2010-09-02",
+      "norm": "original",
+      "text": [
+        "La posibilidad de iniciar acción penal o de pronunciar condena se extingue:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-43-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "1.- Por muerte del imputado;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-43-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "2.- Por amnistía;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-43-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "3.- Por derecho de gracia;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-43-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "4.- Por prescripción; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-43-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "5.- Por cosa juzgada."
+          ]
+        }
+      ]
+    }
+  ]
+}

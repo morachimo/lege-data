@@ -1,0 +1,99 @@
+{
+  "id": "art-221",
+  "label": "Artículo 221",
+  "heading": {
+    "text": "Forma y contenido de la acción civil",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-01-01",
+      "norm": "original",
+      "text": [
+        "La acción civil será presentada por escrito, personalmente o por mandatario con poder especial y deberá expresar:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-221-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1. Datos de identidad, domicilio y firma del actor civil y, en su caso, también del mandatario;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-221-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2. Datos de identidad y el domicilio del imputado o, si se ignora, cualquier descripción que sirva para identificarlo;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-221-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "3. Una relación clara, precisa y detallada del hecho, con indicación del lugar y el momento en que se ejecutó, cuando ello fuera posible;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-221-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "4. Los motivos en que se funda la acción civil y el daño cuya reparación se pretende, precisándose el monto; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-221-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "5. Las pruebas que se ofrezcan, indicando en su caso los datos que permitan llevar adelante su actuación. Si se trata de testigos o peritos, además de los datos personales y el domicilio, se indicará los hechos sobre los que deberán ser examinados o requeridos."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-221-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2011-01-01",
+        "norm": "original",
+        "text": [
+          "La presentación deberá acompañarse con una copia del escrito para cada demandado.",
+          "Si se omitiere alguno de los requisitos establecidos en este artículo, deberá intimarse a quien efectuó la presentación para que en el plazo de tres días corrija el error u omisión, bajo apercibimiento de inadmisibilidad."
+        ]
+      }
+    ]
+  }
+}

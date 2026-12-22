@@ -1,0 +1,50 @@
+{
+  "id": "art-5",
+  "label": "Artículo 5",
+  "heading": {
+    "text": "Aplicación temporal de la ley",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-5-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "1. La ley penal aplicable es la vigente al momento de la comisión de la conducta punible."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-5-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "2. En caso de duda o de conflicto en el tiempo de leyes, se aplicará la norma penal que sea más favorable al reo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-5-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "3. Si durante la ejecución de la sanción entrare en vigor una ley más favorable al sentenciado, se reemplazará por la que proporcionalmente corresponda, conforme con la nueva ley y en atención a los criterios de determinación de la pena que se haya establecido en la sentencia. En ningún caso la proporcionalidad de las penas debe ser entendida en sentido aritmético, debiendo guardar siempre la proporcionalidad sistémica de las sanciones penales."
+          ]
+        }
+      ]
+    }
+  ]
+}

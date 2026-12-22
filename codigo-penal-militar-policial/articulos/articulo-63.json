@@ -1,0 +1,79 @@
+{
+  "id": "art-63",
+  "label": "Artículo 63",
+  "heading": {
+    "text": "Motín",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2010-09-02",
+      "norm": "original",
+      "text": [
+        "Comete delito de motín el militar o el policía, que en grupo:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-63-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "1. Se resiste o se niega a cumplir una orden del servicio."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-63-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "2. Exige la entrega de sueldos, raciones, bienes o recursos o efectúa cualquier reclamación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-63-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "3. Ocupa indebidamente una instalación, medio de transporte o lugar sujeto a autoridad militar o policial en detrimento de una orden superior o de la disciplina."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-63-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2010-09-02",
+        "norm": "original",
+        "text": [
+          "Será reprimido con pena privativa de libertad no menor de tres ni mayor de seis años, con la accesoria de inhabilitación."
+        ]
+      }
+    ]
+  },
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "tc-00022-2011",
+      "text": "El Tribunal Constitucional confirmó que este artículo es constitucional (expediente 00022-2011-PI/TC, publicado el 22 de agosto de 2015)."
+    }
+  ]
+}

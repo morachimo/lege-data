@@ -1,0 +1,50 @@
+{
+  "id": "art-166",
+  "label": "Artículo 166",
+  "heading": {
+    "text": "Cuestión prejudicial",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-166-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1. La cuestión prejudicial procede cuando sea necesario determinar, por un procedimiento en otra jurisdicción, la existencia de uno de los elementos constitutivos de la conducta punible."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-166-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2. Si se declara fundada, la investigación preparatoria se suspende hasta que en la otra vía recaiga resolución firme."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-166-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "3. En caso de que el proceso en otra jurisdicción no haya sido promovido por la persona legitimada para hacerlo, se le notificará y requerirá que lo haga en el plazo de quince días computados desde el momento en que haya quedado firme la resolución suspensiva. Si vencido dicho plazo no cumpliera con hacerlo, el procurador público del respectivo Instituto accionará para que el proceso en otra jurisdicción sea promovido por el fiscal provincial correspondiente, con citación de las partes interesadas."
+          ]
+        }
+      ]
+    }
+  ]
+}

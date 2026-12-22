@@ -1,0 +1,87 @@
+{
+  "id": "art-365",
+  "label": "Artículo 365",
+  "heading": {
+    "text": "Anticipo jurisdiccional de prueba",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-01-01",
+      "norm": "original",
+      "text": [
+        "Las partes podrán solicitar, fundadamente, el anticipo jurisdiccional de prueba en los siguientes casos:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-365-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1. Cuando se trate de un acto que por las circunstancias o por la naturaleza y características de la medida deba ser considerado como un acto definitivo e irreproducible;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-365-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2. Cuando se trate de una declaración que por un obstáculo difícil de superar sea probable que no podrá recibirse durante el juicio;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-365-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "3. Cuando por la complejidad del asunto exista la probabilidad de que el testigo olvide circunstancias esenciales sobre lo que conoce;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-365-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "4. Cuando el imputado esté prófugo, sea incapaz o exista impedimento y se tema que el transcurso del tiempo pueda dificultar la conservación de la prueba."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-365-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2011-01-01",
+        "norm": "original",
+        "text": [
+          "El juez militar policial de la investigación preparatoria admitirá o rechazará el pedido sin sustanciación. Si la admite, ordenará la realización, con citación de las partes.",
+          "Se podrá prescindir de la autorización judicial si existe acuerdo de las partes sobre la necesidad y modo de realización de la prueba. La aprobación del defensor es indispensable.",
+          "La diligencia será documentada en acta u otro medio idóneo y quedará bajo la custodia del fiscal, quien será responsable de su conservación inalterada."
+        ]
+      }
+    ]
+  }
+}

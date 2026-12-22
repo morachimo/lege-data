@@ -1,0 +1,59 @@
+{
+  "id": "art-115",
+  "label": "Artículo 115",
+  "heading": {
+    "text": "Insubordinación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2010-09-02",
+      "norm": "original",
+      "text": [
+        "El militar o el policía que se niegue a cumplir órdenes legítimas del servicio, emitidas por un superior con las formalidades legales, o impide que otro las cumpla o que el superior las imparta u obliga a éste a impartirlas, será reprimido con pena privativa de libertad no menor de seis meses ni mayor de cinco años."
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-115-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "1. Si el delito se comete frente al adversario o en enfrentamiento contra grupo hostil o conflicto armado internacional o empleando armas, la pena privativa de libertad será no menor de cinco ni mayor de doce años."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-115-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "2. Si el delito se comete frente a personal militar o policial o restringiendo la libertad de tránsito del superior, la pena privativa de libertad será no menor de dos ni mayor de ocho años."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-115-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "3. Si a consecuencia de la insubordinación fracasa la operación militar o policial, la pena privativa de libertad será no menor de tres años ni mayor de diez años."
+          ]
+        }
+      ]
+    }
+  ]
+}

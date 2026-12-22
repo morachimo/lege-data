@@ -1,0 +1,20 @@
+{
+  "id": "art-324",
+  "label": "Artículo 324",
+  "heading": {
+    "text": "Duración máxima",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-01-01",
+      "norm": "original",
+      "text": [
+        "Las medidas de coerción no privativas de libertad no podrán imponerse por un plazo superior a tres años.",
+        "Las medidas de coerción privativas de libertad no podrán durar más de dos años. Vencido este plazo, el imputado quedará automáticamente en libertad, sin perjuicio de la continuación del proceso, no pudiéndose imponer una nueva medida de coerción privativa de libertad.",
+        "Al momento de requerir la aplicación de una medida de coerción, el fiscal deberá indicar el plazo de duración que, fundadamente, estime necesario, según las circunstancias de cada caso."
+      ]
+    }
+  ]
+}

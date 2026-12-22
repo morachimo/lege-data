@@ -1,0 +1,72 @@
+{
+  "id": "art-110",
+  "label": "Artículo 110",
+  "heading": {
+    "text": "Cobardía",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2010-09-02",
+      "norm": "original",
+      "text": [
+        "El militar o el policía que, durante enfrentamiento contra grupo hostil o conflicto armado internacional o encontrándose en zonas o áreas donde se cumplan operaciones de combate:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-110-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "1. Se sustraiga o intente sustraerse por temor al cumplimiento del deber de enfrentar al adversario, será sancionado con pena privativa de libertad no menor de seis ni mayor de diez años."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-110-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "2. Provoque, por temor, el desbande de su personal o impida su reunión, cause alarma, confusión, desaliento o desorden, será sancionado con pena privativa de libertad no menor de ocho ni mayor de quince años."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-110-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "3. Huya o incite a la fuga o de cualquier otro modo eluda su responsabilidad, de manera que ponga en peligro las operaciones, será sancionado con pena privativa de libertad no menor de quince años."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-110-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2010-09-02",
+        "norm": "original",
+        "text": [
+          "Si las conductas previstas en los incisos anteriores se producen durante disturbios o tensiones internas, se impondrá pena privativa de libertad no menor de cuatro ni mayor de ocho años."
+        ]
+      }
+    ]
+  }
+}

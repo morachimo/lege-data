@@ -1,0 +1,52 @@
+{
+  "id": "art-291",
+  "label": "Artículo 291",
+  "heading": {
+    "text": "Abstención para rendir testimonio",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-291-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1. Podrán abstenerse de rendir testimonio, el cónyuge del imputado, los parientes dentro del cuarto grado de consanguinidad o segundo de afinidad y aquel que tuviera relación de convivencia con él. Se extiende esta facultad, en la misma medida, a los parientes por adopción, y respecto de los cónyuges o convivientes aun cuando haya cesado el vínculo conyugal o convivencial. Todos ellos serán advertidos, antes de la diligencia, del derecho que les asiste para rehusar a prestar testimonio en todo o en parte."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-291-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2. Deberán abstenerse de declarar, con las precisiones que se detallarán, quienes según la ley deban guardar secreto profesional o de Estado:",
+            "a) Los vinculados por el secreto profesional no podrán ser obligados a declarar sobre lo conocido por razón del ejercicio de su profesión, salvo los casos en los cuales tengan la obligación de relatarlo a la autoridad judicial. Entre ellos se encuentran los abogados, ministros de cultos religiosos, notarios, médicos y personal sanitario, periodistas u otros profesionales dispensados por ley expresa. Sin embargo, estas personas, con excepción de ministros de cultos religiosos, no podrán negar su testimonio cuando sean liberadas por el interesado del deber de guardar secreto.",
+            "b) Los funcionarios y servidores públicos si conocen de un secreto de Estado, esto es, de una información clasificada como secreta o reservada, tienen la obligación de comunicárselo a la autoridad que los cite. En estos casos se suspenderá la diligencia y se solicitará información al ministro del Sector a fin de que, en el plazo de quince días, precise si, en efecto, la información requerida se encuentra dentro de los alcances de las excepciones establecidas en el texto único ordenado de la ley de la materia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-291-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "3. Si la información requerida al testigo no se encuentra incursa en las excepciones previstas en la ley de la materia, se dispondrá la continuación de la declaración. Si la información ha sido clasificada como secreta o reservada, el Juez, de oficio o a solicitud de parte, en tanto considere imprescindible la información, requerirá de la información por escrito e inclusive podrá citar a declarar al o a los funcionarios públicos que corresponda, incluso al testigo inicialmente emplazado, para los esclarecimientos correspondientes."
+          ]
+        }
+      ]
+    }
+  ]
+}

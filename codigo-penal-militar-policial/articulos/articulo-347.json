@@ -1,0 +1,42 @@
+{
+  "id": "art-347",
+  "label": "Artículo 347",
+  "heading": {
+    "text": "Actuación jurisdiccional",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-347-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1. Corresponde al juez militar policial de la investigación preparatoria realizar, a requerimiento del fiscal militar policial o a solicitud de las demás partes, los actos procesales que expresamente autoriza este Código."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-347-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2. El juez militar policial de la investigación preparatoria está facultado, enunciativamente, para:",
+            "a) Autorizar la constitución de las partes;",
+            "b) Pronunciarse sobre las medidas limitativas de derechos que requieran orden judicial;",
+            "c) Ordenar los anticipos jurisdiccionales de prueba;",
+            "d) Resolver excepciones, cuestiones previas y prejudiciales; y",
+            "e) Controlar el cumplimiento del plazo de la investigación preparatoria, en las condiciones fijadas en ese Código."
+          ]
+        }
+      ]
+    }
+  ]
+}

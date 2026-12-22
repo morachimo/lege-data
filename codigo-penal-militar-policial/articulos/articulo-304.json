@@ -1,0 +1,50 @@
+{
+  "id": "art-304",
+  "label": "Artículo 304",
+  "heading": {
+    "text": "Reglas adicionales",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-304-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1. El informe pericial oficial será único. Si se trata de varios peritos oficiales y si discrepan, cada uno presentará su propio informe pericial. El plazo para la presentación del informe pericial será fijado por el fiscal o el juez, según el caso. Las observaciones al informe pericial oficial podrán presentarse en el plazo de cinco días, luego de la comunicación a las partes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-304-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2. Cuando exista un informe pericial de parte con conclusión discrepante, se pondrá en conocimiento del perito oficial, para que en el término de cinco días se pronuncie sobre su mérito."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-304-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "3. Cuando el informe pericial oficial resultare insuficiente, se podrá ordenar su ampliación por el mismo perito o nombrar otro perito para que emita uno nuevo."
+          ]
+        }
+      ]
+    }
+  ]
+}

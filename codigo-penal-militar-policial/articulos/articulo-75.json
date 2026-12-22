@@ -1,0 +1,59 @@
+{
+  "id": "art-75",
+  "label": "Artículo 75",
+  "heading": {
+    "text": "Personas protegidas por el Derecho Internacional Humanitario",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2010-09-02",
+      "norm": "original",
+      "text": [
+        "Son personas protegidas por el Derecho Internacional Humanitario:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-75-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "1. En un conflicto armado internacional, las personas protegidas por los Convenios de Ginebra I, II, III y IV, del 12 de agosto de 1949, el Protocolo Adicional I a los Convenios de Ginebra, del 8 de junio de 1977."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-75-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "2. En un conflicto armado no internacional, las personas que ameritan protección según el artículo 3, común a los Convenios de Ginebra de 1949 y, en su caso, el Protocolo adicional II a los Convenios de Ginebra, del 8 de junio de 1977."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-75-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "3. En conflictos armados internacionales y no internacionales, los miembros de las fuerzas armadas y las personas que participan directamente en las hostilidades y que han depuesto las armas o de cualquier otro modo se encuentran indefensas."
+          ]
+        }
+      ]
+    }
+  ]
+}

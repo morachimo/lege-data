@@ -1,0 +1,37 @@
+{
+  "id": "art-165",
+  "label": "Artículo 165",
+  "heading": {
+    "text": "Cuestión previa",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-165-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1. La cuestión previa procede cuando el fiscal militar policial decide continuar con la investigación preparatoria omitiendo un requisito de procedibilidad explícitamente previsto en la Ley. Si el órgano jurisdiccional la declara fundada, se anulará lo actuado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-165-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2. La investigación preparatoria podrá reiniciarse luego de que el requisito omitido sea cumplido."
+          ]
+        }
+      ]
+    }
+  ]
+}

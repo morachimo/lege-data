@@ -1,0 +1,72 @@
+{
+  "id": "art-507",
+  "label": "Artículo 507",
+  "heading": {
+    "text": "Sanciones por faltas leves",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-01-01",
+      "norm": "original",
+      "text": [
+        "En los casos de faltas leves, sólo podrán imponerse las sanciones siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-507-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "a) Amonestación escrita;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-507-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "b) Restricción de permisos de salida por plazo no mayor de sesenta (60) días;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-507-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "c) Prohibición de participar en actos recreativos por plazo de quince (15) días; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-507-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "d) Restricción de visita general o visita íntima por plazo de quince (15) días."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "art-360",
+  "label": "Artículo 360",
+  "heading": {
+    "text": "Apertura de la investigación preparatoria",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-01-01",
+      "norm": "original",
+      "text": [
+        "Cuando existan elementos suficientes, el fiscal militar policial dispondrá la apertura de la investigación preparatoria del juicio formando un expediente en el que hará constar los siguientes datos:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-360-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1.- Una sucinta enunciación de los hechos a investigar;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-360-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2.- La identificación del imputado;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-360-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "3.- La identificación del agraviado;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-360-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "4.- La calificación legal provisional; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-360-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "5.- El Fiscal Militar Policial a cargo de la investigación."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-360-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2011-01-01",
+        "norm": "original",
+        "text": [
+          "A partir de ese momento comenzará a correr el plazo de duración del proceso.",
+          "El fiscal, al comunicar al juez militar policial de la investigación preparatoria la apertura de la investigación, adjuntará copia de la disposición. El juez convocará a una audiencia oral y pública para comunicar al imputado sobre el inicio de la investigación, controlar la regularidad del proceso y asegurar la defensa del imputado.",
+          "Se ampliará el objeto de la investigación si se incorporan nuevos hechos o imputados. En estos casos no será necesaria una nueva audiencia."
+        ]
+      }
+    ]
+  }
+}

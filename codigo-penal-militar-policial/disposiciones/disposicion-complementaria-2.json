@@ -1,0 +1,19 @@
+{
+  "id": "disposicion-complementaria-2",
+  "label": "Segunda disposición complementaria",
+  "heading": {
+    "text": "Aplicación de normas a los procesos en curso",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2010-09-02",
+      "norm": "original",
+      "text": [
+        "Los procesos judiciales abiertos con anterioridad a la vigencia del presente Código, se tramitarán conforme a lo establecido en el Decreto Legislativo Nº 961.",
+        "En tanto no entren en vigencia las normas procesales contenidas en el Libro Tercero del presente Código, las denuncias presentadas o puestas en conocimiento ante la jurisdicción penal militar policial, serán tramitadas conforme a las disposiciones del Decreto Legislativo 961."
+      ]
+    }
+  ]
+}

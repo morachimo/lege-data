@@ -1,0 +1,39 @@
+{
+  "id": "art-1",
+  "label": "Artículo 1",
+  "heading": {
+    "text": "Principio de territorialidad",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-1-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "1. Las normas de este Código se aplican al militar o al policía que comete delito de función en acto de servicio o con ocasión de él dentro del territorio de la República, salvo las excepciones señaladas por el Derecho Internacional;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "2. También se aplican a los delitos de función cometidos en:",
+            "a. Las aeronaves y naves militares o policiales nacionales, dondequiera que se encuentren, o se hallen ocupados por orden legal de autoridad militar o policial o estén en servicio de las Fuerzas Armadas o la Policía Nacional, aunque fueran de propiedad privada; y,",
+            "b. Las aeronaves o naves civiles nacionales y civiles o militares extranjeras, cuando se encuentren en lugares sujetos a jurisdicción militar policial peruana."
+          ]
+        }
+      ]
+    }
+  ]
+}

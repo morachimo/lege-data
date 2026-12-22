@@ -1,0 +1,26 @@
+{
+  "id": "art-68",
+  "label": "Artículo 68",
+  "heading": {
+    "text": "Conspiración del personal militar policial",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2010-09-02",
+      "norm": "original",
+      "text": [
+        "El militar o el policía que tomare parte en una conspiración de dos o más personas para cometer delitos de rebelión, sedición o motín será reprimido con pena privativa de libertad no mayor de la mitad del máximo de la prevista para el delito que se trataba de perpetrar."
+      ]
+    },
+    {
+      "from": "2015-08-23",
+      "norm": "tc-00022-2011",
+      "text": [
+        "El militar o el policía que tomare parte en una conspiración de dos o más personas para cometer delitos de sedición o motín será reprimido con pena privativa de libertad no mayor de la mitad del máximo de la prevista para el delito que se trataba de perpetrar."
+      ],
+      "note": "El Tribunal Constitucional quitó la palabra «rebelión» y señaló que «sedición» solo protege bienes jurídicos estrictamente castrenses (expediente 00022-2011-PI/TC, publicado el 22 de agosto de 2015)."
+    }
+  ]
+}

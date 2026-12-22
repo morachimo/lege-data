@@ -1,0 +1,51 @@
+{
+  "id": "art-146",
+  "label": "Artículo 146",
+  "heading": {
+    "text": "Principio de presunción de inocencia",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-146-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1. Todo militar o policía imputado de la comisión de un hecho punible es considerado inocente, y debe ser tratado como tal, en tanto no se demuestre lo contrario y se haya declarado su responsabilidad mediante sentencia firme y debidamente motivada. Para estos efectos, se requiere de una suficiente actividad probatoria de cargo, obtenida y actuada con las debidas garantías procesales.",
+            "En caso de duda sobre la responsabilidad penal, debe resolverse a favor del imputado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-146-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2. Hasta antes de la sentencia firme, ningún funcionario o autoridad pública puede presentar a un militar o un policía como culpable o brindar información en tal sentido."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-146-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2011-01-01",
+        "norm": "original",
+        "text": [
+          "No obstante se podrá publicar los datos estrictamente indispensables cuando sea necesario para lograr su identificación y/o captura."
+        ]
+      }
+    ]
+  }
+}

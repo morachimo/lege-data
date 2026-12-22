@@ -1,0 +1,93 @@
+{
+  "id": "art-206",
+  "label": "Artículo 206",
+  "heading": {
+    "text": "Contumacia y ausencia",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-206-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1. El juez, a requerimiento del fiscal militar policial o de las demás partes, previa constatación, declarará contumaz al imputado cuando:",
+            "a) De lo actuado aparezca evidente que no obstante tener conocimiento de estar requerido, no se presenta voluntariamente a las actuaciones procesales;",
+            "b) Fugue del establecimiento o lugar en donde está detenido o preso;",
+            "c) No obedezca, pese a tener conocimiento de su emisión, una orden de detención o prisión; y",
+            "d) Se ausente, sin autorización del fiscal o del juez, del lugar de su residencia habitual o del designado para residir."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-206-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2. El juez, a requerimiento del fiscal militar policial o de las demás partes, previa constatación, declarará ausente al imputado cuando se ignora su paradero y no aparezca de autos evidencia que estuviera conociendo del proceso."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-206-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "3. El auto que declara la contumacia o la ausencia ordenará la conducción compulsiva del imputado y dispondrá se le nombre defensor de oficio o al propuesto por un familiar suyo. El abogado intervendrá en todas las diligencias y podrá hacer uso de todos los medios de defensa que la ley reconoce."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-206-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "4. La declaración de contumacia o de ausencia no suspende el proceso penal respecto del contumaz o ausente ni altera el curso del proceso respecto de los demás imputados."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-206-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "5. Si la declaración de ausencia o de contumacia se produce durante el juicio oral, el proceso debe archivarse provisionalmente respecto de aquel. En todo caso, el contumaz o ausente puede ser absuelto pero no condenado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-206-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "6. Con la presentación del contumaz o del ausente, y realizadas las diligencias que requieran de su intervención, cesa dicha condición, debiendo dejarse sin efecto el mandato de conducción compulsiva, así como todas las comunicaciones que se hubieran cursado con tal objeto. Este mandato no afecta la orden de detención o prisión preventiva a la que estuviera sujeto el procesado."
+          ]
+        }
+      ]
+    }
+  ]
+}

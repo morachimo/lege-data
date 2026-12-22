@@ -1,0 +1,72 @@
+{
+  "id": "art-263",
+  "label": "Artículo 263",
+  "heading": {
+    "text": "Nulidad absoluta",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-01-01",
+      "norm": "original",
+      "text": [
+        "No será necesaria la solicitud de nulidad de algún sujeto procesal y podrán ser declarados de oficio, los defectos concernientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-263-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "a) A la intervención, asistencia y representación del imputado o de la ausencia de su defensor en los casos en que es obligatoria su presencia;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-263-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "b) Al nombramiento, capacidad y constitución de Jueces, tribunales o salas;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-263-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "c) A la promoción de la acción penal, y a la participación de la Fiscalía Militar Policial en las actuaciones procesales que requieran su intervención obligatoria; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-263-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "d) A la inobservancia de los derechos y garantías previstos por la Constitución."
+          ]
+        }
+      ]
+    }
+  ]
+}

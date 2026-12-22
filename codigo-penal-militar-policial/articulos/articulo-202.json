@@ -1,0 +1,37 @@
+{
+  "id": "art-202",
+  "label": "Artículo 202",
+  "heading": {
+    "text": "Inimputabilidad del procesado",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-202-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1. Cuando exista fundada razón para considerar el estado de inimputabilidad del procesado al momento de los hechos, el juez militar policial de la investigación preparatoria o el tribunal o sala correspondiente, según el estado de la causa, dispondrá, de oficio o a pedido de parte, la práctica de un examen por un perito especializado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-202-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2. Recibido el informe pericial, previa audiencia, con intervención de las partes y del perito, si el juez considera que existen indicios suficientes para estimar acreditado el estado de inimputabilidad del procesado, dictará la resolución correspondiente instando la incoación del procedimiento de seguridad según lo dispuesto en este Código."
+          ]
+        }
+      ]
+    }
+  ]
+}

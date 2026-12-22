@@ -1,0 +1,85 @@
+{
+  "id": "art-393",
+  "label": "Artículo 393",
+  "heading": {
+    "text": "Excepciones a la oralidad",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-01-01",
+      "norm": "original",
+      "text": [
+        "Sólo podrán ser incorporados al juicio por su lectura:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-393-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1. Las pruebas recibidas conforme a las reglas del anticipo jurisdiccional de prueba, siempre que no sea posible la presencia de quien participó o presenció el acto;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-393-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2. Las declaraciones o dictámenes producidos por comisión o informe, cuando el acto se haya producido por escrito conforme a lo previsto por la ley y siempre que no sea posible la comparecencia del perito o del testigo;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-393-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "3. Las actas de registro, reconocimiento o inspección siempre que no sea posible la comparecencia de quienes intervinieron o presenciaron tales actos en el juicio; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-393-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "4. La prueba documental o de informes y las certificaciones."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-393-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2011-01-01",
+        "norm": "original",
+        "text": [
+          "Toda otra prueba que se pretenda introducir al juicio por su lectura no tendrá ningún valor, sin perjuicio de la presentación de documentos al testigo, perito o al imputado para facilitar su memoria o dar explicaciones sobre lo que allí consta, previa autorización de la Sala o Tribunal Superior Militar Policial. En todo caso se valorará las declaraciones vertidas en la audiencia."
+        ]
+      }
+    ]
+  }
+}

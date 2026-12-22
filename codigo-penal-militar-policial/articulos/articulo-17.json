@@ -1,0 +1,72 @@
+{
+  "id": "art-17",
+  "label": "Artículo 17",
+  "heading": {
+    "text": "Clases de penas",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2010-09-02",
+      "norm": "original",
+      "text": [
+        "Las únicas penas aplicables de conformidad con este Código son:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-17-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "1. De muerte, por traición a la patria en caso de conflicto armado internacional;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-17-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "2. Privativa de libertad;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-17-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "3. Limitativas de derechos; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-17-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "4. Multa."
+          ]
+        }
+      ]
+    }
+  ]
+}

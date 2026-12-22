@@ -1,0 +1,29 @@
+{
+  "id": "art-60",
+  "label": "Artículo 60",
+  "heading": {
+    "text": "Rebelión militar policial",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2010-09-02",
+      "norm": "original",
+      "text": [
+        "Comete delito de rebelión y será sancionado con pena privativa de libertad no menor de quince ni mayor de veinticinco años y con la accesoria de inhabilitación, el militar o el policía que se levante en armas y en grupo para:",
+        "1. Aislar una parte del territorio de la República,",
+        "2. Alterar o afectar el régimen constitucional,",
+        "3. Sustraer de la obediencia del orden constitucional a un grupo o parte de las Fuerzas Armadas o de la Policía Nacional;",
+        "4. Impedir la formación, funcionamiento o renovación de instituciones fundamentales del Estado.",
+        "Si realiza dichas conductas empleando las armas que la Nación le confió para su defensa, la pena privativa de libertad será no menor de veinte años."
+      ]
+    },
+    {
+      "from": "2015-08-23",
+      "norm": "tc-00022-2011",
+      "text": [],
+      "note": "El Tribunal Constitucional declaró inconstitucional este artículo porque, según el artículo 173 de la Constitución, la conducta que describe no es un delito de función (expediente 00022-2011-PI/TC, publicado el 22 de agosto de 2015)."
+    }
+  ]
+}

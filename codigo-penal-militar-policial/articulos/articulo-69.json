@@ -1,0 +1,53 @@
+{
+  "id": "art-69",
+  "label": "Artículo 69",
+  "heading": {
+    "text": "Disposiciones comunes sobre agravantes inherentes a militares y policías",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2010-09-02",
+      "norm": "original",
+      "text": [
+        "En los delitos de rebelión, sedición o motín se aumentará en tres años la pena privativa de libertad máxima prevista para el delito perpetrado, en los siguientes casos:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-69-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "1. Por ser cabecilla o líder o el más antiguo en grado del grupo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-69-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "2. Por cometerlo frente al adversario."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "tc-00022-2011",
+      "text": "El delito de rebelión militar policial (artículo 60) fue declarado inconstitucional en 2015. Este artículo todavía la nombra junto con la sedición y el motín."
+    }
+  ]
+}

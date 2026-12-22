@@ -1,0 +1,72 @@
+{
+  "id": "art-20",
+  "label": "Artículo 20",
+  "heading": {
+    "text": "Clases de penas limitativas de derechos",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2010-09-02",
+      "norm": "original",
+      "text": [
+        "Las penas limitativas de derechos son:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-20-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "1. Degradación;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-20-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "2. Expulsión de las Fuerzas Armadas o la Policía Nacional;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-20-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "3. Separación temporal o absoluta del servicio; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-20-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "4. Inhabilitación."
+          ]
+        }
+      ]
+    }
+  ]
+}

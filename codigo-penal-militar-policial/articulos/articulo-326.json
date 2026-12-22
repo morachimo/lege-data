@@ -1,0 +1,59 @@
+{
+  "id": "art-326",
+  "label": "Artículo 326",
+  "heading": {
+    "text": "Cesación de la prisión preventiva",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-01-01",
+      "norm": "original",
+      "text": [
+        "Se dispondrá el cese de la prisión preventiva en los casos siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-326-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1. Si su duración supera el mínimo de la pena prevista en abstracto para el delito que se atribuye al imputado;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-326-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2. Si su duración es equivalente al tiempo exigido para la concesión de la libertad condicional o libertad asistida a los condenados, y concurran los requisitos restantes; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-326-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "3. Si excede los plazos máximos establecidos por este Código."
+          ]
+        }
+      ]
+    }
+  ]
+}

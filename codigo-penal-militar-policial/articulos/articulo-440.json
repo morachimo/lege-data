@@ -1,0 +1,46 @@
+{
+  "id": "art-440",
+  "label": "Artículo 440",
+  "heading": {
+    "text": "Sobreseimiento",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-01-01",
+      "norm": "original",
+      "text": [
+        "El sobreseimiento podrá impugnarse por los motivos siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-440-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1. Cuando carezca de motivación suficiente, se fundamente en errónea valoración de la prueba u omita la consideración de pruebas esenciales; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-440-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2. Cuando se haya inobservado o aplicado erróneamente un precepto legal."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "art-487",
+  "label": "Artículo 487",
+  "heading": {
+    "text": "Beneficio de salida",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-01-01",
+      "norm": "original",
+      "text": [
+        "El interno podrá obtener el beneficio de salida del centro de reclusión militar policial hasta por setenta y dos horas para asistir a acontecimientos de extrema urgencia o necesidad, previa autorización del juez militar policial encargado de la ejecución de la pena, en los casos siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-487-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "a) Muerte o enfermedad grave debidamente comprobada del cónyuge o concubino, padres, hijos o hermanos del interno;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-487-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "b) Nacimiento de hijos del interno; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-487-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "c) Realizar gestiones personales, de carácter extraordinario y que demanden necesariamente la presencia del interno en el lugar de la gestión."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-487-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2011-01-01",
+        "norm": "original",
+        "text": [
+          "Excepcionalmente, y para casos impostergables, este beneficio podrá ser concedido por el jefe del centro de reclusión militar policial dando cuenta al juez que conoce del proceso y adoptando las medidas necesarias de custodia, bajo su responsabilidad."
+        ]
+      }
+    ]
+  }
+}

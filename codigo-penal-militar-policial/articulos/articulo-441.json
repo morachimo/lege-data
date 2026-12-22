@@ -1,0 +1,124 @@
+{
+  "id": "art-441",
+  "label": "Artículo 441",
+  "heading": {
+    "text": "Sentencia condenatoria",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-01-01",
+      "norm": "original",
+      "text": [
+        "La sentencia condenatoria podrá impugnarse por los motivos siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-441-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1. Cuando se alegue la inobservancia de un precepto o una garantía constitucional o legal;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-441-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2. Cuando se haya aplicado erróneamente la ley penal;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-441-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "3. Cuando carezca de motivación suficiente, o esta sea contradictoria, ilógica o arbitraria;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-441-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "4. Cuando se base en prueba ilegal o incorporada por lectura en los casos no autorizados por este Código;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-441-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "5. Cuando se haya omitido la valoración de prueba decisiva o se haya valorado prueba inexistente;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-441-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "6. Cuando no se haya observado las reglas relativas a la correlación entre la acusación y la sentencia;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-441-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "7. Cuando no se cumpla con los requisitos esenciales de la sentencia; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-441-inc-8",
+      "label": "Inciso 8",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "8. Cuando se dé alguno de los supuestos que autoricen la revisión de la sentencia."
+          ]
+        }
+      ]
+    }
+  ]
+}

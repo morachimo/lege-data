@@ -1,0 +1,63 @@
+{
+  "id": "art-237",
+  "label": "Artículo 237",
+  "heading": {
+    "text": "Idioma",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-237-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1. Las actuaciones procesales se realizan en castellano;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-237-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2. Cuando una persona no comprenda el idioma o no se exprese con facilidad, se le brindará la ayuda necesaria para que el acto pueda desarrollarse regularmente;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-237-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "3. Deberá proveerse traductor o intérprete, según corresponda, a las personas que ignoren el castellano, a quienes se les permite hacer uso de su propio idioma, así como a los sordomudos y a quienes tengan algún impedimento para darse a entender; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-237-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "4. Los documentos y las grabaciones en un idioma distinto del castellano deberán ser traducidos cuando sea necesario."
+          ]
+        }
+      ]
+    }
+  ]
+}

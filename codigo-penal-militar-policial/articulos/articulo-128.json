@@ -1,0 +1,46 @@
+{
+  "id": "art-128",
+  "label": "Artículo 128",
+  "heading": {
+    "text": "Comando negligente militar o policial",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2010-09-02",
+      "norm": "original",
+      "text": [
+        "Será sancionado con pena privativa de libertad no menor de dos ni mayor a ocho años, con la accesoria de inhabilitación, el militar o el policía que ejerciendo el comando de una unidad, dependencia, nave o aeronave por culpa:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-128-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "1.- Haga fracasar una operación militar o policial."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-128-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "2.- Pierda la plaza, fuerza, puesto, nave, aeronave o cualquier otra unidad militar o instalación policial, cuyo mando tuviese o cuya defensa se le hubiese confiado."
+          ]
+        }
+      ]
+    }
+  ]
+}

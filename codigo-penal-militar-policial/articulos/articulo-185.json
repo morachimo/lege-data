@@ -1,0 +1,50 @@
+{
+  "id": "art-185",
+  "label": "Artículo 185",
+  "heading": {
+    "text": "Contienda de competencia con el fuero común",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-185-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1. Cuando el juez militar policial toma conocimiento de que otro juez del fuero común también conoce del mismo caso sin que le corresponda, de oficio o a petición de parte y en el término de dos días, solicitará la remisión del proceso. Además de la copia de la resolución, adjuntará copia de las piezas procesales en que se apoye."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-185-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2. Si el juez requerido sostiene su competencia, formará el cuaderno respectivo y lo elevará, en el término de tres días, al Tribunal Supremo Militar Policial por intermedio del Tribunal Superior Militar Policial correspondiente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-185-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "3. El Tribunal Supremo Militar Policial, en el término de cinco días, remitirá el cuaderno respectivo a la Corte Suprema de la República, con el informe que estime pertinente, para la resolución definitiva."
+          ]
+        }
+      ]
+    }
+  ]
+}

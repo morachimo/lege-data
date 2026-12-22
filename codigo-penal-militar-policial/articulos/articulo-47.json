@@ -1,0 +1,46 @@
+{
+  "id": "art-47",
+  "label": "Artículo 47",
+  "heading": {
+    "text": "Prescripción en concurso",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2010-09-02",
+      "norm": "original",
+      "text": [
+        "Las acciones prescriben:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-47-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "1. En caso de concurso real de delitos, separadamente, en el plazo señalado para cada uno de los delitos; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-47-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "2. En el caso de concurso ideal de delitos, cuando haya transcurrido un plazo igual al máximo correspondiente al delito más grave."
+          ]
+        }
+      ]
+    }
+  ]
+}

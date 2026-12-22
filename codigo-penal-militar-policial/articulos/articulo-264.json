@@ -1,0 +1,63 @@
+{
+  "id": "art-264",
+  "label": "Artículo 264",
+  "heading": {
+    "text": "Nulidad relativa",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-264-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1. Excepto en los casos de defectos absolutos, el sujeto procesal afectado deberá instar la nulidad por el vicio, cuando lo conozca."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-264-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2. La solicitud de nulidad deberá describir el defecto y proponer la solución correspondiente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-264-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "3. La solicitud deberá ser interpuesta dentro del quinto día de conocido el defecto."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-264-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "4. La nulidad no podrá ser alegada por quien la haya ocasionado, haya concurrido a causarla o no tenga interés en el cumplimiento de la disposición vulnerada. Tampoco podrá ser alegada luego de la deliberación de la sentencia de primera instancia o, si se verifica en el juicio, luego de la deliberación de la sentencia de la siguiente instancia."
+          ]
+        }
+      ]
+    }
+  ]
+}

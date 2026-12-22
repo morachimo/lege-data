@@ -1,0 +1,50 @@
+{
+  "id": "art-14",
+  "label": "Artículo 14",
+  "heading": {
+    "text": "Partícipes",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-14-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "1. El militar o policía que dolosamente determine a otro a realizar la conducta punible será reprimido con la pena prevista para el autor; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-14-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "2. El militar o el policía que dolosamente preste auxilio con actos anteriores o simultáneos a la realización del hecho punible, sin los cuales no se hubiere perpetrado, será reprimido con la misma pena prevista para el autor."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-14-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2010-09-02",
+        "norm": "original",
+        "text": [
+          "A los que de cualquier otro modo, hubieran dolosamente prestado asistencia para la comisión del delito se les disminuirá prudencialmente la pena."
+        ]
+      }
+    ]
+  }
+}

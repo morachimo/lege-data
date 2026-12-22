@@ -1,0 +1,50 @@
+{
+  "id": "art-312",
+  "label": "Artículo 312",
+  "heading": {
+    "text": "Levantamiento de cadáver",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-312-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "1. Cuando se trate de una muerte sospechosa de haber sido causada por un hecho punible, se procederá al levantamiento del cadáver, de ser posible, con participación de personal policial especializado en criminalística, haciendo constar en acta."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-312-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "2. El levantamiento de cadáver lo realizará el fiscal militar policial, con la intervención, de ser posible, del médico legista y del personal policial especializado en criminalística. Por razones de índole geográfica, podrá prescindirse de la participación de personal policial especializado en criminalística. El fiscal militar policial según las circunstancias del caso, podrá delegar la realización de la diligencia en su adjunto, en la policía o en el juez de paz del lugar."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-312-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "3. La identificación, ya sea antes de la inhumación o después de la exhumación, tendrá lugar mediante la descripción externa, la documentación que porte el sujeto, la impresión papiloscópica o por cualquier otro medio."
+          ]
+        }
+      ]
+    }
+  ]
+}
