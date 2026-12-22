@@ -1,0 +1,44 @@
+{
+  "original": {
+    "kind": "ley",
+    "label": "Texto original",
+    "title": "Ley de Represión de la Competencia Desleal",
+    "published": "2008-06-26"
+  },
+  "ley-29571": {
+    "kind": "ley-reforma",
+    "label": "Ley 29571",
+    "title": "Código de Protección y Defensa del Consumidor",
+    "published": "2010-09-02"
+  },
+  "dleg-1205": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1205",
+    "title": "Cambios al régimen de libre competencia: compromiso de cese, clemencia e investigación",
+    "published": "2015-09-23"
+  },
+  "dleg-1391": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1391",
+    "title": "Simplificación de los procedimientos del Indecopi",
+    "published": "2018-09-05"
+  },
+  "dleg-1510": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1510",
+    "title": "Control previo de concentraciones empresariales",
+    "published": "2020-05-11"
+  },
+  "ley-31112": {
+    "kind": "ley-reforma",
+    "label": "Ley 31112",
+    "title": "Control previo de concentraciones empresariales",
+    "published": "2021-01-07"
+  },
+  "ley-32587": {
+    "kind": "ley-reforma",
+    "label": "Ley 32587",
+    "title": "Denuncias informativas por violación de normas",
+    "published": "2026-05-08"
+  }
+}

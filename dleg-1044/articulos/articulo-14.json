@@ -1,0 +1,67 @@
+{
+  "id": "art-14",
+  "label": "Artículo 14",
+  "heading": {
+    "text": "Actos de violación de normas",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-14-inc-1",
+      "label": "Numeral 14.1",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "14.1.- Consisten en la realización de actos que tengan como efecto, real o potencial, valerse en el mercado de una ventaja significativa derivada de la concurrencia en el mercado mediante la infracción de normas imperativas. A fin de determinar la existencia de una ventaja significativa se evaluará la mejor posición competitiva obtenida mediante la infracción de normas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-14-inc-2",
+      "label": "Numeral 14.2",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "14.2.- La infracción de normas imperativas quedará acreditada:",
+            "a) Cuando se pruebe la existencia de una decisión previa y firme de la autoridad competente en la materia que determine dicha infracción, siempre que en la vía contencioso administrativa no se encuentre pendiente la revisión de dicha decisión; o,",
+            "b) Cuando la persona concurrente obligada a contar con autorizaciones, contratos o títulos que se requieren obligatoriamente para desarrollar determinada actividad empresarial, no acredite documentalmente su tenencia. En caso sea necesario, la autoridad requerirá a la autoridad competente un informe con el fin de evaluar la existencia o no de la autorización correspondiente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-14-inc-3",
+      "label": "Numeral 14.3",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "14.3.- La actividad empresarial desarrollada por una entidad pública o empresa estatal con infracción al artículo 60 de la Constitución Política del Perú configura un acto de violación de normas que será determinado por las autoridades que aplican la presente Ley. En este caso, no se requerirá acreditar la adquisición de una ventaja significativa por quien desarrolle dicha actividad empresarial."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-14-inc-4",
+      "label": "Numeral 14.4",
+      "versions": [
+        {
+          "from": "2026-05-09",
+          "norm": "ley-32587",
+          "text": [
+            "14.4. Cualquier ciudadano puede presentar una denuncia informativa ante la Secretaría Técnica de la Comisión, para denunciar actos de violación de normas contemplados en el párrafo 14.3. Esta denuncia es atendida por la Secretaría Técnica de la Comisión en un plazo máximo de diez días hábiles. Asimismo, la referida secretaría tiene un plazo máximo de cuarenta días hábiles para iniciar el procedimiento de oficio o archivar la denuncia informativa, notificando la decisión debidamente motivada al administrado. Dichos actuados son publicados en el portal institucional del Instituto Nacional de Defensa de la Competencia y de la Protección de la Propiedad Intelectual (INDECOPI). La falta de medio probatorio suficiente que el INDECOPI puede adquirir por medio de requerimiento de información no es justificación suficiente para el archivo de la denuncia."
+          ],
+          "note": "Los procedimientos que ya estaban en trámite y sin decisión definitiva siguen con las reglas anteriores.",
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

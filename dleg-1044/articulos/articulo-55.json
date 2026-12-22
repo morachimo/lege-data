@@ -1,0 +1,44 @@
+{
+  "id": "art-55",
+  "label": "Artículo 55",
+  "heading": {
+    "text": "Medidas correctivas",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-55-inc-1",
+      "label": "Numeral 55.1",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "55.1.- Además de la sanción que se imponga por la realización de un acto de competencia desleal, la Comisión podrá dictar medidas correctivas conducentes a restablecer la leal competencia en el mercado, las mismas que, entre otras, podrán consistir en:",
+            "a) El cese del acto o la prohibición del mismo si todavía no se ha puesto en práctica;",
+            "b) La remoción de los efectos producidos por el acto, mediante la realización de actividades, inclusive bajo condiciones determinadas;",
+            "c) El comiso y/o la destrucción de los productos, etiquetas, envases, material infractor y demás elementos de falsa identificación;",
+            "d) El cierre temporal del establecimiento infractor;",
+            "e) La rectificación de las informaciones engañosas, incorrectas o falsas;",
+            "f) La adopción de las medidas necesarias para que las autoridades aduaneras impidan el ingreso al país de los productos materia de infracción, las que deberán ser coordinadas con las autoridades competentes, de acuerdo a la legislación vigente; o,",
+            "g) La publicación de la resolución condenatoria."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-55-inc-2",
+      "label": "Numeral 55.2",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "55.2.- El Tribunal tiene las mismas facultades atribuidas a la Comisión para el dictado de medidas correctivas."
+          ]
+        }
+      ]
+    }
+  ]
+}

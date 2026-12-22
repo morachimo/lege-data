@@ -1,0 +1,51 @@
+{
+  "id": "art-24",
+  "label": "Artículo 24",
+  "heading": {
+    "text": "Las autoridades",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-24-inc-1",
+      "label": "Numeral 24.1",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "24.1.- En primera instancia administrativa la autoridad es la Comisión, entendiendo por ésta a la Comisión de Fiscalización de la Competencia Desleal y a las Comisiones de las Oficinas Regionales del INDECOPI en las que se desconcentren las funciones de aquélla, según la competencia territorial que sea determinada.",
+            "Las Comisiones de las Oficinas Regionales serán competentes únicamente respecto de actos que se originen y tengan efectos, reales o potenciales, exclusivamente dentro de su respectiva circunscripción de competencia territorial."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-24-inc-2",
+      "label": "Numeral 24.2",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "24.2.- En segunda instancia administrativa la autoridad es el Tribunal, entendiendo por éste al Tribunal de Defensa de la Competencia y de la Protección de la Propiedad Intelectual del INDECOPI."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-24-inc-3",
+      "label": "Numeral 24.3",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "24.3.- Cualquier otra autoridad del Estado queda impedida de realizar supervisión o aplicar sanciones en materia publicitaria."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "art-19",
+  "label": "Artículo 19",
+  "heading": {
+    "text": "Ejercicio de la libertad de expresión empresarial y sus límites",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-19-inc-1",
+      "label": "Numeral 19.1",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "19.1.- El desarrollo de actividad publicitaria permite el ejercicio de la libertad de expresión en la actividad empresarial y es vehículo de la libre iniciativa privada que garantiza la Constitución Política del Perú."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-19-inc-2",
+      "label": "Numeral 19.2",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "19.2.- El ejercicio de la libertad de expresión empresarial no debe significar la realización de actos de competencia desleal que afecten o limiten el adecuado funcionamiento del proceso competitivo en una economía social de mercado, ni que afecten el derecho a la información sobre los bienes y servicios que corresponde a los consumidores, conforme a lo garantizado por la Constitución Política del Perú."
+          ]
+        }
+      ]
+    }
+  ]
+}

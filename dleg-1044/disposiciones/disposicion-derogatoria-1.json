@@ -1,0 +1,18 @@
+{
+  "id": "disposicion-derogatoria-1",
+  "label": "Primera disposición derogatoria",
+  "heading": {
+    "text": "Derogación genérica",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2008-07-26",
+      "norm": "original",
+      "text": [
+        "Esta Ley es de orden público y deroga todas las disposiciones legales o administrativas, de igual o inferior rango, que se le opongan o contradigan."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": "disposicion-derogatoria-2",
+  "label": "Segunda disposición derogatoria",
+  "heading": {
+    "text": "Derogación expresa",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2008-07-26",
+      "norm": "original",
+      "text": [
+        "Quedan derogadas expresamente a partir de la vigencia de la presente Ley, las siguientes normas:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "disposicion-derogatoria-2-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "a) El Decreto Ley Nº 26122 y sus normas modificatorias, complementarias y sustitutorias;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "disposicion-derogatoria-2-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "b) El Decreto Legislativo Nº 691 y sus normas modificatorias, complementarias y sustitutorias;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "disposicion-derogatoria-2-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "c) El Decreto Supremo Nº 039-2000-ITINCI en cuanto aprueba el texto único ordenado de los instrumentos normativos indicados en los literales a) y b) precedentes;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "disposicion-derogatoria-2-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "d) El Decreto Supremo Nº 20-94-ITINCI y sus normas modificatorias, complementarias y sustitutorias; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "disposicion-derogatoria-2-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "e) Los artículos 238, 239 y 240 del Código Penal."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "disposicion-derogatoria-2-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2008-07-26",
+        "norm": "original",
+        "text": [
+          "Toda referencia legal o administrativa a las materias reguladas por disposiciones contenidas en el Decreto Ley Nº 26122, el Decreto Legislativo Nº 691 y el Decreto Supremo Nº 20-94-ITINCI, así como de sus normas modificatorias, complementarias o sustitutorias se entienden efectuadas a la presente Ley en lo que sea aplicable, según corresponda."
+        ]
+      }
+    ]
+  }
+}

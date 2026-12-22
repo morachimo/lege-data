@@ -12,6 +12,7 @@ Este repositorio solo tiene datos. El sitio web se genera a partir de ellos en u
 | `constitucion/modificatorias.json` | Las normas que la han modificado (leyes de reforma, sentencias del Tribunal Constitucional, leyes interpretativas). |
 | `constitucion/articulos/` | Un archivo por artículo, con sus incisos y cada versión desde el texto original. |
 | `constitucion/disposiciones/` | El preámbulo, las disposiciones finales, transitorias y especiales, y la declaración. |
+| `dleg-1044/` | Ley de Represión de la Competencia Desleal (Decreto Legislativo 1044, de 2008): 59 artículos y sus disposiciones. |
 | `ley-29733/` | Ley de Protección de Datos Personales (2011), con los mismos archivos. |
 | `ds-016-2024-jus/` | El reglamento vigente de esa ley. `correspondencias.json` dice de dónde viene cada artículo y qué cambió. |
 | `ds-003-2013-jus/` | El reglamento anterior, derogado desde el 30 de marzo de 2025. |

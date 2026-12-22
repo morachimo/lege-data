@@ -1,0 +1,53 @@
+{
+  "id": "art-42",
+  "label": "Artículo 42",
+  "heading": {
+    "text": "El Informe Técnico",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-42-inc-1",
+      "label": "Numeral 42.1",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "42.1.- Una vez puesto en conocimiento de la Comisión lo actuado, ésta podrá solicitar a la Secretaría Técnica, en caso de considerarlo necesario, un Informe Técnico que en el plazo máximo de quince (15) días hábiles dictamine sobre lo siguiente:",
+            "a) Referencia sobre los hechos que considera probados;",
+            "b) Consideración sobre la existencia o no de la infracción administrativa imputada; y,",
+            "c) Propuesta de medidas correctivas que considere necesarias, de ser el caso."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-42-inc-2",
+      "label": "Numeral 42.2",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "42.2.- El Informe Técnico señalado en el numeral precedente será notificado a las partes del procedimiento, quienes contarán con un plazo de diez (10) días hábiles para formular alegatos a conocimiento de la Comisión."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-42-inc-3",
+      "label": "Numeral 42.3",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "42.3.- En caso de que la Secretaría Técnica no encuentre prueba de la existencia de un acto de competencia desleal, propondrá a la Comisión la declaración de no existencia de infracción administrativa."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "art-16",
+  "label": "Artículo 16",
+  "heading": {
+    "text": "Actos contra el principio de autenticidad",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-16-inc-1",
+      "label": "Numeral 16.1",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "16.1.- Consisten en la realización de actos que tengan como efecto, real o potencial, impedir que el destinatario de la publicidad la reconozca claramente como tal."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-16-inc-2",
+      "label": "Numeral 16.2",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "16.2.- Constituye una inobservancia a este principio difundir publicidad encubierta bajo la apariencia de noticias, opiniones periodísticas o material recreativo, sin advertir de manera clara su naturaleza publicitaria. Es decir, sin consignar expresa y destacadamente que se trata de un publirreportaje o un anuncio contratado."
+          ]
+        }
+      ]
+    }
+  ]
+}
