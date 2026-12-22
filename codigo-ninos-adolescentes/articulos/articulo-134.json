@@ -1,0 +1,72 @@
+{
+  "id": "art-134",
+  "label": "Artículo 134",
+  "heading": {
+    "text": "Salas de Familia",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2000-08-08",
+      "norm": "original",
+      "text": [
+        "Las Salas de Familia conocen:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-134-inc-a",
+      "label": "Inciso a",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "a) En grado de apelación, los procesos resueltos por los Juzgados de Familia;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-134-inc-b",
+      "label": "Inciso b",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "b) De las contiendas de competencia promovidas entre Juzgados de Familia del mismo distrito judicial y entre éstos y otros juzgados de distinta especialidad de su jurisdicción territorial;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-134-inc-c",
+      "label": "Inciso c",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "c) De las quejas de derecho por denegatoria del recurso de apelación; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-134-inc-d",
+      "label": "Inciso d",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "d) De los demás asuntos que señala la ley."
+          ]
+        }
+      ]
+    }
+  ]
+}

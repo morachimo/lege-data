@@ -1,0 +1,27 @@
+{
+  "id": "art-42",
+  "label": "Artículo 42",
+  "heading": {
+    "text": "Definición",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2000-08-08",
+      "norm": "original",
+      "text": [
+        "La Defensoría del Niño y del Adolescente es un servicio del Sistema de Atención Integral que funciona en los gobiernos locales, en las instituciones públicas y privadas y en organizaciones de la sociedad civil, cuya finalidad es promover y proteger los derechos que la legislación reconoce a los niños y adolescentes. Este servicio es de carácter gratuito."
+      ]
+    },
+    {
+      "from": "2018-08-25",
+      "norm": "dleg-1377",
+      "text": [
+        "La Defensoría de la Niña, Niño y Adolescente es un servicio gratuito y especializado que forma parte del Sistema Nacional de Atención Integral. Funciona en los gobiernos locales, en las instituciones públicas y privadas y en organizaciones de la sociedad civil, y su finalidad es contribuir al ejercicio de los derechos de niñas, niños y adolescentes para su protección integral, actuando conforme a los principios señalados en este Código y otras normas aplicables a su favor."
+      ],
+      "heading": "Defensoría de la Niña, Niño y Adolescente",
+      "checked": "2026-12-22"
+    }
+  ]
+}

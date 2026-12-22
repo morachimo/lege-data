@@ -1,0 +1,168 @@
+{
+  "id": "art-75",
+  "label": "Artículo 75",
+  "heading": {
+    "text": "Suspensión de la Patria Potestad",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2000-08-08",
+      "norm": "original",
+      "text": [
+        "La Patria Potestad se suspende en los siguientes casos:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-75-inc-a",
+      "label": "Inciso a",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "a) Por la interdicción del padre o de la madre originada en causas de naturaleza civil;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-75-inc-b",
+      "label": "Inciso b",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "b) Por ausencia judicialmente declarada del padre o de la madre;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-75-inc-c",
+      "label": "Inciso c",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "c) Por darles órdenes, consejos o ejemplos que los corrompan;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-75-inc-d",
+      "label": "Inciso d",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "d) Por permitirles la vagancia o dedicarlos a la mendicidad;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-75-inc-e",
+      "label": "Inciso e",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "e) Por maltratarlos física o mentalmente;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-75-inc-f",
+      "label": "Inciso f",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "f) Por negarse a prestarles alimentos;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-75-inc-g",
+      "label": "Inciso g",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "g) Por separación o divorcio de los padres, o por invalidez del matrimonio de conformidad con los Artículos 282 y 340 de Código Civil."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-75-inc-h",
+      "label": "Inciso h",
+      "versions": [
+        {
+          "from": "2008-01-26",
+          "norm": "ley-29194",
+          "text": [
+            "h) Por habérsele aperturado proceso penal al padre o la madre por delitos previstos en los artículos 173, 173-A, 176-A, 179, 181 y 181-A del Código Penal."
+          ]
+        },
+        {
+          "from": "2015-05-08",
+          "norm": "ley-30323",
+          "text": [
+            "h) Por haberse abierto proceso penal al padre o a la madre por delito en agravio de sus hijos o en perjuicio de los mismos o por cualquiera de los delitos previstos en los artículos 107, 108-B, 110, 125, 148-A, 153, 153-A, 170, 171, 172, 173, 173-A, 174, 175, 176, 176-A, 177, 179, 179-A, 180, 181, 181-A, 183-A y 183-B del Código Penal o, por cualquiera de los delitos establecidos en el Decreto Ley 25475, que establece la penalidad para los delitos de terrorismo y los procedimientos para la investigación, la instrucción y el juicio."
+          ]
+        },
+        {
+          "from": "2018-07-14",
+          "norm": "ley-30819",
+          "text": [
+            "h) Por haberse abierto proceso penal al padre o a la madre por delito en agravio de sus hijos, o en perjuicio de los mismos o por cualquiera de los delitos previstos en los artículos 107, 108-B, 110, 121-B, 122, 122-B, 125, 148-A, 153, 153-A, 170, 171, 172, 173, 173-A, 174, 175, 176, 176-A, 177, 179, 179-A, 180, 181, 181-A, 183-A y 183-B del Código Penal, o por cualquiera de los delitos establecidos en el Decreto Ley 25475, que establece la penalidad para los delitos de terrorismo y los procedimientos para la investigación, la instrucción y el juicio."
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2019-06-19",
+          "norm": "ley-30963",
+          "text": [
+            "h) Por haberse abierto proceso penal al padre o a la madre por delito en agravio de sus hijos, o en perjuicio de los mismos o por cualquiera de los delitos previstos en los artículos 107, 108-B, 110, 121-B, 122, 122-B, 125, 148-A, 153, 153-A, 153-B, 153-D, 153-E, 153-F, 153-G, 153-H, 153-I, 153-J, 170, 171, 172, 173, 174, 175, 176, 176-A, 177, 179, 179-A, 180, 181, 181-A, 182-A, 183, 183-A y 183-B del Código Penal, o por cualquiera de los delitos establecidos en el Decreto Ley 25475, que establece la penalidad para los delitos de terrorismo y los procedimientos para la investigación, la instrucción y el juicio."
+          ]
+        },
+        {
+          "from": "2022-12-04",
+          "norm": "tc-00005-2020",
+          "text": [
+            "h) Por haberse abierto proceso penal al padre o a la madre por delito en agravio de sus hijos, o en perjuicio de los mismos o por cualquiera de los delitos previstos en los artículos 107, 108-B, 110, 121-B, 122, 122-B, 125, 148-A, 153, 153-A, 153-B, 153-D, 153-E, 153-F, 153-G, 153-H, 153-I, 153-J, 170, 171, 172, 173, 174, 175, 176, 176-A, 177, 179, 179-A, 180, 181, 181-A, 182-A, 183, 183-A y 183-B del Código Penal."
+          ],
+          "note": "El Tribunal Constitucional declaró inconstitucional la parte sobre los delitos de terrorismo del Decreto Ley 25475: que se abra un proceso no basta para suspender la patria potestad."
+        }
+      ]
+    },
+    {
+      "id": "art-75-inc-i",
+      "label": "Inciso i",
+      "versions": [
+        {
+          "from": "2018-02-11",
+          "norm": "dleg-1297",
+          "text": [
+            "i) Por declaración de desprotección familiar provisional de un niño o adolescente."
+          ],
+          "note": "El decreto entró en vigencia al día siguiente de publicarse su reglamento."
+        }
+      ]
+    }
+  ]
+}

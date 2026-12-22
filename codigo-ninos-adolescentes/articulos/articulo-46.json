@@ -1,0 +1,29 @@
+{
+  "id": "art-46",
+  "label": "Artículo 46",
+  "heading": {
+    "text": "Organización e inscripción",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2000-08-08",
+      "norm": "original",
+      "text": [
+        "Las instituciones públicas y privadas de atención a los niños y adolescentes organizarán la Defensoría de acuerdo a los servicios que prestan y solicitarán su inscripción ante el PROMUDEH."
+      ]
+    },
+    {
+      "from": "2018-08-25",
+      "norm": "dleg-1377",
+      "text": [
+        "Las Defensorías de la Niña, Niño y Adolescente establecen los mecanismos de coordinación y cooperación a nivel local, con otras entidades, para el cumplimiento de su finalidad."
+      ],
+      "status": "replaced",
+      "note": "La regla anterior, sobre la inscripción de las defensorías, pasó al artículo 43.",
+      "heading": "Trabajo en redes locales",
+      "checked": "2026-12-22"
+    }
+  ]
+}

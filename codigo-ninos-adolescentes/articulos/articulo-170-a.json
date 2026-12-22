@@ -1,0 +1,119 @@
+{
+  "id": "art-170-a",
+  "label": "Artículo 170-A",
+  "heading": {
+    "text": "Audiencia única",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2022-05-05",
+      "norm": "ley-31464",
+      "text": [
+        "En los procesos de alimentos, la audiencia única se rige por las siguientes reglas:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-170-a-inc-a",
+      "label": "Inciso a",
+      "versions": [
+        {
+          "from": "2022-05-05",
+          "norm": "ley-31464",
+          "text": [
+            "a) El Juez puede realizar la audiencia única de manera presencial o virtual, privilegiando en todos los casos la vigencia de los principios de oralidad, concentración, celeridad y economía procesal."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-170-a-inc-b",
+      "label": "Inciso b",
+      "versions": [
+        {
+          "from": "2022-05-05",
+          "norm": "ley-31464",
+          "text": [
+            "b) El Juez declara la inadmisibilidad de la contestación de la demanda cuando no se cumpla con los requisitos solicitados en el auto admisorio. Puede disponer que el demandado subsane las omisiones advertidas en un plazo que no exceda la fecha de realización de la audiencia única y en caso de no hacerlo, declara su rebeldía y prosigue con el proceso."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-170-a-inc-c",
+      "label": "Inciso c",
+      "versions": [
+        {
+          "from": "2022-05-05",
+          "norm": "ley-31464",
+          "text": [
+            "c) Sin perjuicio del previo traslado a la parte procesal contraria, en caso de duda respecto a la producción, admisión, conducencia o eficacia de los medios de prueba, rige el principio favor probationem."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-170-a-inc-d",
+      "label": "Inciso d",
+      "versions": [
+        {
+          "from": "2022-05-05",
+          "norm": "ley-31464",
+          "text": [
+            "d) Si la parte demandada no concurre a la audiencia única, pese a haber sido debidamente notificada, el Juez emite sentencia en el mismo acto atendiendo la prueba actuada."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-170-a-inc-e",
+      "label": "Inciso e",
+      "versions": [
+        {
+          "from": "2022-05-05",
+          "norm": "ley-31464",
+          "text": [
+            "e) Si ninguna de las partes concurre a la audiencia única y existen los medios probatorios suficientes para resolver, el Juez emite sentencia en aplicación del principio del interés superior del niño."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-170-a-inc-f",
+      "label": "Inciso f",
+      "versions": [
+        {
+          "from": "2022-05-05",
+          "norm": "ley-31464",
+          "text": [
+            "f) El Juez puede reprogramar la audiencia por única vez en caso de no contar con los medios probatorios, en un plazo que no exceda diez (10) días."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-170-a-inc-g",
+      "label": "Inciso g",
+      "versions": [
+        {
+          "from": "2022-05-05",
+          "norm": "ley-31464",
+          "text": [
+            "g) El Juez flexibiliza los principios de congruencia y preclusión respetando el derecho al debido proceso."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

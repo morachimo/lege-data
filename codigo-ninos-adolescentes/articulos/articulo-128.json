@@ -1,0 +1,89 @@
+{
+  "id": "art-128",
+  "label": "Artículo 128",
+  "heading": {
+    "text": "Excepciones",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2000-08-08",
+      "norm": "original",
+      "text": [
+        "En vía de excepción, podrán iniciar acción judicial de adopción ante el Juez especializado, inclusive sin que medie declaración de estado de abandono del niño o del adolescente, los peticionarios siguientes:"
+      ]
+    },
+    {
+      "from": "2018-02-11",
+      "norm": "dleg-1297",
+      "text": [
+        "En vía de excepción, podrán iniciar acción judicial de adopción ante el juzgado especializado, los peticionarios siguientes:"
+      ],
+      "note": "El decreto entró en vigencia al día siguiente de publicarse su reglamento."
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-128-inc-a",
+      "label": "Inciso a",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "a) El que posea vínculo matrimonial con el padre o madre del niño o el adolescente por adoptar. En este caso el niño o adolescente mantienen los vínculos de filiación con el padre o madre biológicos;"
+          ]
+        },
+        {
+          "from": "2018-02-11",
+          "norm": "dleg-1297",
+          "text": [
+            "a) El que posea vínculo matrimonial con el padre o madre del niño o el adolescente por adoptar. En este caso el niño o adolescente mantienen los vínculos de filiación con el padre o madre biológicos; y,"
+          ],
+          "note": "El decreto entró en vigencia al día siguiente de publicarse su reglamento."
+        }
+      ]
+    },
+    {
+      "id": "art-128-inc-b",
+      "label": "Inciso b",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "b) El que posea vínculo de parentesco hasta el cuarto grado de consanguinidad o segundo de afinidad con el niño o adolescente pasible de adopción; y"
+          ]
+        },
+        {
+          "from": "2018-02-11",
+          "norm": "dleg-1297",
+          "text": [
+            "b) El que posea vínculo de parentesco hasta el cuarto grado de consanguinidad o segundo de afinidad con el niño o adolescente pasible de adopción."
+          ],
+          "note": "El decreto entró en vigencia al día siguiente de publicarse su reglamento."
+        }
+      ]
+    },
+    {
+      "id": "art-128-inc-c",
+      "label": "Inciso c",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "c) El que ha prohijado o convivido con el niño o el adolescente por adoptar, durante un período no menor de dos años."
+          ]
+        },
+        {
+          "from": "2018-02-11",
+          "norm": "dleg-1297",
+          "text": [],
+          "note": "El decreto entró en vigencia al día siguiente de publicarse su reglamento."
+        }
+      ]
+    }
+  ]
+}

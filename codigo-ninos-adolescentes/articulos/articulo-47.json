@@ -1,0 +1,28 @@
+{
+  "id": "art-47",
+  "label": "Artículo 47",
+  "heading": {
+    "text": "Régimen laboral",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2000-08-08",
+      "norm": "original",
+      "text": [
+        "La organización y funcionamiento de la Defensoría, así como el régimen laboral de los defensores, estarán sujetos a lo dispuesto por el sector público o privado que rija en la institución en que preste el servicio."
+      ]
+    },
+    {
+      "from": "2018-08-25",
+      "norm": "dleg-1377",
+      "text": [
+        "El gobierno regional articula y promueve acciones con el gobierno local para el fortalecimiento de las DEMUNA, conforme al marco normativo del servicio."
+      ],
+      "status": "replaced",
+      "heading": "Rol del gobierno regional",
+      "checked": "2026-12-22"
+    }
+  ]
+}

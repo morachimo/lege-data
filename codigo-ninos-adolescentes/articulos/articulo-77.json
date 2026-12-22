@@ -1,0 +1,135 @@
+{
+  "id": "art-77",
+  "label": "Artículo 77",
+  "heading": {
+    "text": "Extinción o pérdida de la Patria Potestad",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2000-08-08",
+      "norm": "original",
+      "text": [
+        "La Patria Potestad se extingue o pierde:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-77-inc-a",
+      "label": "Inciso a",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "a) Por muerte de los padres o del hijo;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-77-inc-b",
+      "label": "Inciso b",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "b) Porque el adolescente adquiere la mayoría de edad;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-77-inc-c",
+      "label": "Inciso c",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "c) Por declaración judicial de abandono;"
+          ]
+        },
+        {
+          "from": "2018-02-11",
+          "norm": "dleg-1297",
+          "text": [
+            "c) Por declaración judicial de desprotección familiar;"
+          ],
+          "note": "El decreto entró en vigencia al día siguiente de publicarse su reglamento."
+        }
+      ]
+    },
+    {
+      "id": "art-77-inc-d",
+      "label": "Inciso d",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "d) Por haber sido condenado por delito doloso cometido en agravio de sus hijos o en perjuicio de los mismos;"
+          ]
+        },
+        {
+          "from": "2015-05-08",
+          "norm": "ley-30323",
+          "text": [
+            "d) Por haber sido condenado por delito doloso cometido en agravio de sus hijos o en perjuicio de los mismos o por la comisión de cualquiera de los delitos previstos en los artículos 107, 108-B, 110, 125, 148-A, 153, 153-A, 170, 171, 172, 173, 173-A, 174, 175, 176, 176-A, 177, 179, 179-A, 180, 181, 181-A, 183-A y 183-B del Código Penal o, por cualquiera de los delitos establecidos en el Decreto Ley 25475, que establece la penalidad para los delitos de terrorismo y los procedimientos para la investigación, la instrucción y el juicio;"
+          ]
+        },
+        {
+          "from": "2018-07-14",
+          "norm": "ley-30819",
+          "text": [
+            "d) Por haber sido condenado por delito doloso cometido en agravio de sus hijos o en perjuicio de los mismos o por la comisión de cualquiera de los delitos previstos en los artículos 107, 108-B, 110, 121-B, 122, 122-B, 125, 148-A, 153, 153-A, 170, 171, 172, 173, 173-A, 174, 175, 176, 176-A, 177, 179, 179-A, 180, 181, 181-A, 183-A y 183-B del Código Penal, o por cualquiera de los delitos establecidos en el Decreto Ley 25475, que establece la penalidad para los delitos de terrorismo y los procedimientos para la investigación, la instrucción y el juicio."
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2019-06-19",
+          "norm": "ley-30963",
+          "text": [
+            "d) Por haber sido condenado por delito doloso cometido en agravio de sus hijos o en perjuicio de los mismos o por la comisión de cualquiera de los delitos previstos en los artículos 107, 108-B, 110, 121-B, 122, 122-B, 125, 148-A, 153, 153-A, 153-B, 153-D, 153-E, 153-F, 153-G, 153-H, 153-I, 153-J, 170, 171, 172, 173, 174, 175, 176, 176-A, 177, 179, 179-A, 180, 181, 181-A, 182-A, 183, 183-A y 183-B del Código Penal, o por cualquiera de los delitos establecidos en el Decreto Ley 25475, que establece la penalidad para los delitos de terrorismo y los procedimientos para la investigación, la instrucción y el juicio."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-77-inc-e",
+      "label": "Inciso e",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "e) Por reincidir en las causales señaladas en los incisos c), d), e) y f) del artículo precedente; y,"
+          ]
+        },
+        {
+          "from": "2001-06-07",
+          "norm": "ley-27473",
+          "text": [
+            "e) Por reincidir en las causales señaladas en los incisos c), d), e) y f) del Artículo 75; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-77-inc-f",
+      "label": "Inciso f",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "f) Por cesar la incapacidad de hijo, conforme al Artículo 46 del Código Civil."
+          ]
+        }
+      ]
+    }
+  ]
+}

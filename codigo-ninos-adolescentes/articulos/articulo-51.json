@@ -1,0 +1,86 @@
+{
+  "id": "art-51",
+  "label": "Artículo 51",
+  "heading": {
+    "text": "Edades requeridas para trabajar en determinadas actividades",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2000-08-08",
+      "norm": "original",
+      "text": [
+        "Las edades requeridas para autorizar el trabajo de los adolescentes son las siguientes:"
+      ]
+    },
+    {
+      "from": "2001-12-06",
+      "norm": "ley-27571",
+      "text": [
+        "Las edades mínimas requeridas para autorizar el trabajo de los adolescentes son las siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-51-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "1. Para el caso del trabajo por cuenta ajena o que se preste en relación de dependencia:",
+            "a) Quince años para labores agrícolas no industriales;",
+            "b) Dieciséis años para labores industriales, comerciales o mineras;",
+            "c) Diecisiete años para labores de pesca industrial."
+          ]
+        },
+        {
+          "from": "2001-12-06",
+          "norm": "ley-27571",
+          "text": [
+            "1. Para el caso del trabajo por cuenta ajena o que se preste en relación de dependencia:",
+            "a) Quince años para labores agrícolas no industriales;",
+            "b) Dieciséis años para labores industriales, comerciales o mineras; y,",
+            "c) Diecisiete años para labores de pesca industrial."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-51-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "2. Para el caso de las demás modalidades de trabajo, doce años."
+          ]
+        },
+        {
+          "from": "2001-12-06",
+          "norm": "ley-27571",
+          "text": [
+            "2. Para el caso de las demás modalidades de trabajo la edad mínima es de catorce años. Por excepción se concederá autorización a partir de los doce años, siempre que las labores a realizar no perjudiquen su salud o desarrollo, ni interfieran o limiten su asistencia a los centros educativos y permitan su participación en programas de orientación o formación profesional."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-51-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2000-08-08",
+        "norm": "original",
+        "text": [
+          "Se presume que los adolescentes están autorizados por sus padres o responsables para trabajar cuando habiten con ellos, salvo manifestación expresa en contrario de los mismos."
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "art-1",
+  "label": "Artículo 1",
+  "heading": {
+    "text": "A la vida e integridad",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2000-08-08",
+      "norm": "original",
+      "text": [
+        "El niño y el adolescente tienen derecho a la vida desde el momento de la concepción.",
+        "El presente Código garantiza la vida del concebido, protegiéndolo de experimentos o manipulaciones genéticas contrarias a su integridad y a su desarrollo físico o mental."
+      ]
+    }
+  ]
+}

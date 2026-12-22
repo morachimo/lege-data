@@ -1,0 +1,137 @@
+{
+  "id": "art-53",
+  "label": "Artículo 53",
+  "heading": {
+    "text": "Registro y datos que se deben consignar",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2000-08-08",
+      "norm": "original",
+      "text": [
+        "Las instituciones responsables de autorizar el trabajo de los adolescentes llevarán un registro especial en el que se hará constar lo siguiente:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-53-inc-a",
+      "label": "Inciso a",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "a) Nombre completo del adolescente;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-53-inc-b",
+      "label": "Inciso b",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "b) Nombre de sus padres, tutores o responsables;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-53-inc-c",
+      "label": "Inciso c",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "c) Fecha de nacimiento;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-53-inc-d",
+      "label": "Inciso d",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "d) Dirección y lugar de residencia;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-53-inc-e",
+      "label": "Inciso e",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "e) Labor que desempeña;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-53-inc-f",
+      "label": "Inciso f",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "f) Remuneración;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-53-inc-g",
+      "label": "Inciso g",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "g) Horario de trabajo;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-53-inc-h",
+      "label": "Inciso h",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "h) Escuela a la que asiste y horario de estudios; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-53-inc-i",
+      "label": "Inciso i",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "i) Número de certificado médico."
+          ]
+        }
+      ]
+    }
+  ]
+}

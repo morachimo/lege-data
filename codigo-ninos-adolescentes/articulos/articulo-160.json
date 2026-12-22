@@ -1,0 +1,98 @@
+{
+  "id": "art-160",
+  "label": "Artículo 160",
+  "heading": {
+    "text": "Procesos",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2000-08-08",
+      "norm": "original",
+      "text": [
+        "Corresponde al Juez especializado el conocimiento de los procesos siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-160-inc-a",
+      "label": "Inciso a",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "a) Suspensión, pérdida o restitución de la Patria Potestad;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-160-inc-b",
+      "label": "Inciso b",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "b) Tenencia;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-160-inc-c",
+      "label": "Inciso c",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "c) Régimen de Visitas;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-160-inc-d",
+      "label": "Inciso d",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "d) Adopción;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-160-inc-e",
+      "label": "Inciso e",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "e) Alimentos; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-160-inc-f",
+      "label": "Inciso f",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "f) Protección de los intereses difusos e individuales que atañen al niño y al adolescente."
+          ]
+        }
+      ]
+    }
+  ]
+}

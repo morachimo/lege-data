@@ -1,0 +1,85 @@
+{
+  "id": "art-159",
+  "label": "Artículo 159",
+  "heading": {
+    "text": "Definición",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2000-08-08",
+      "norm": "original",
+      "text": [
+        "En un registro especial a cargo de la Corte Superior se registrarán, con carácter confidencial, las medidas socio-educativas que sean impuestas por el Juez al adolescente infractor. Se anotarán en dicho registro:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-159-inc-a",
+      "label": "Inciso a",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "a) El nombre del adolescente infractor, de sus padres o responsables;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-159-inc-b",
+      "label": "Inciso b",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "b) El nombre del agraviado;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-159-inc-c",
+      "label": "Inciso c",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "c) El acto de infracción y la fecha de su comisión;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-159-inc-d",
+      "label": "Inciso d",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "d) Las medidas socio-educativas impuestas con indicación de la fecha; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-159-inc-e",
+      "label": "Inciso e",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "e) La denominación del Juzgado, Secretario y número del expediente."
+          ]
+        }
+      ]
+    }
+  ]
+}

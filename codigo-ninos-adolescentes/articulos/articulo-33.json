@@ -1,0 +1,85 @@
+{
+  "id": "art-33",
+  "label": "Artículo 33",
+  "heading": {
+    "text": "Desarrollo de programas",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2000-08-08",
+      "norm": "original",
+      "text": [
+        "La política de atención al niño y al adolescente estará orientada a desarrollar:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-33-inc-a",
+      "label": "Inciso a",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "a) Programas de prevención que garanticen condiciones de vida adecuadas;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-33-inc-b",
+      "label": "Inciso b",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "b) Programas de promoción que motiven su participación y la de su familia y que permitan desarrollar sus potencialidades;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-33-inc-c",
+      "label": "Inciso c",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "c) Programas de protección que aseguren la atención oportuna cuando enfrentan situaciones de riesgo;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-33-inc-d",
+      "label": "Inciso d",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "d) Programas de asistencia para atender sus necesidades cuando se encuentren en circunstancias especialmente difíciles;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-33-inc-e",
+      "label": "Inciso e",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "e) Programas de rehabilitación que permitan su recuperación física y mental y que ofrezcan atención especializada."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "art-200",
+  "label": "Artículo 200",
+  "heading": {
+    "text": "Detención",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2000-08-08",
+      "norm": "original",
+      "text": [
+        "El adolescente sólo podrá ser detenido por mandato judicial o aprehendido en flagrante infracción, en cuyo caso será conducido a una sección especial de la Policía Nacional. Todas las diligencias se realizarán con intervención del Fiscal y de su defensor."
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "El Decreto Legislativo 1348 derogó este artículo, pero se sigue aplicando hasta que el Código de Responsabilidad Penal de Adolescentes llegue a cada distrito judicial, entre junio de 2027 y agosto de 2032."
+    }
+  ]
+}
