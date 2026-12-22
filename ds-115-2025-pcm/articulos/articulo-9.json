@@ -1,0 +1,133 @@
+{
+  "id": "art-9",
+  "label": "Artículo 9",
+  "heading": {
+    "text": "Actores para la gobernanza en el desarrollo, implementación y uso de la IA",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-01-22",
+      "norm": "original",
+      "text": [
+        "Los actores para la gobernanza en el desarrollo, implementación y uso de la IA, son los siguientes:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-9-inc-1",
+      "label": "Párrafo 9.1",
+      "versions": [
+        {
+          "from": "2026-01-22",
+          "norm": "original",
+          "text": [
+            "9.1 La PCM, a través de la SGTD, en su calidad de ente rector del SNTD."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-9-inc-2",
+      "label": "Párrafo 9.2",
+      "versions": [
+        {
+          "from": "2026-01-22",
+          "norm": "original",
+          "text": [
+            "9.2 El Comité de Alto Nivel por un Perú digital, innovador y competitivo, de acuerdo con lo establecido en el Decreto de Urgencia N° 006-2020, el cual sirve como un mecanismo de articulación multisectorial entre el sector público, organizaciones del sector privado, sociedad civil, academia y la ciudadanía, para fomentar que los sistemas basados en IA se desarrollen de manera segura, ética, sostenible, transparente, replicable, responsable e inclusiva en beneficio de la sociedad."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-9-inc-3",
+      "label": "Párrafo 9.3",
+      "versions": [
+        {
+          "from": "2026-01-22",
+          "norm": "original",
+          "text": [
+            "9.3 Los Comités de Gobierno y Transformación Digital (CGTD) de las entidades de la Administración Pública son responsables de liderar, dirigir, evaluar y supervisar los proyectos de sistemas basados en IA estratégicos para la entidad, siguiendo lo dispuesto en el presente Reglamento y las normas vigentes en materia de gobierno y transformación digital, y otras complementarias que emita la SGTD de la PCM."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-9-inc-4",
+      "label": "Párrafo 9.4",
+      "versions": [
+        {
+          "from": "2026-01-22",
+          "norm": "original",
+          "text": [
+            "9.4 El Oficial de Seguridad y Confianza Digital, encargado de promover la seguridad y confiabilidad de los sistemas basados en IA, concerta y brinda soporte en la gestión de riesgos en el desarrollo, implementación y uso de los sistemas basados en IA."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-9-inc-5",
+      "label": "Párrafo 9.5",
+      "versions": [
+        {
+          "from": "2026-01-22",
+          "norm": "original",
+          "text": [
+            "9.5 El Oficial de Gobierno de Datos, quien promueve la calidad y el intercambio de los datos a fin de evitar sesgos y asegurar la precisión y representatividad de los datos utilizados en el entrenamiento, validación y uso de los sistemas basados en IA."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-9-inc-6",
+      "label": "Párrafo 9.6",
+      "versions": [
+        {
+          "from": "2026-01-22",
+          "norm": "original",
+          "text": [
+            "9.6 El Oficial de Datos Personales, quien actúa para asegurar que, en el desarrollo, implementación y uso de la IA, se realice un tratamiento adecuado de datos personales."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-9-inc-7",
+      "label": "Párrafo 9.7",
+      "versions": [
+        {
+          "from": "2026-01-22",
+          "norm": "original",
+          "text": [
+            "9.7 Las organizaciones del sector privado, la sociedad civil, la academia u otros actores relevantes para una sociedad digital, participan activamente mediante sesiones públicas, mesas de trabajo, comisiones, comités y en general, mediante colegiados, u otros mecanismos de articulación físicos y/o digitales que establezcan las entidades de la Administración Pública, en el marco de sus competencias, para impulsar el desarrollo, implementación y uso de sistemas basados en IA, que garanticen el respeto de los derechos humanos, en favor del desarrollo económico y social del país."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-9-inc-8",
+      "label": "Párrafo 9.8",
+      "versions": [
+        {
+          "from": "2026-01-22",
+          "norm": "original",
+          "text": [
+            "9.8 Las organizaciones del sector privado, toman como referencia los roles establecidos en el presente artículo, a fin de determinar las responsabilidades que permitan un desarrollo, implementación y uso de sistemas basados en IA de manera segura, ética, sostenible, transparente, replicable, responsable e inclusiva."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

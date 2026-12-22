@@ -1,0 +1,149 @@
+{
+  "id": "ds-115-2025-pcm",
+  "title": "Reglamento de la Ley que promueve el uso de la inteligencia artificial en favor del desarrollo económico y social del país",
+  "subtitle": "Decreto Supremo 115-2025-PCM",
+  "published": "2025-09-09",
+  "inForce": "2025-09-10",
+  "checked": "2026-12-22",
+  "regulates": "ley-31814",
+  "about": "El artículo 25 y los capítulos I y II del Título VI se aplican por etapas: de uno a tres años para las entidades públicas y de uno a cuatro para el sector privado, contados desde el 10 de setiembre de 2025. Para los gobiernos locales de tipo D a G es facultativo. Los plazos están en la Primera disposición complementaria final.",
+  "structure": [
+    {
+      "id": "titulo-1",
+      "kind": "titulo",
+      "label": "Título I",
+      "heading": "Disposiciones generales",
+      "articles": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ]
+    },
+    {
+      "id": "titulo-2",
+      "kind": "titulo",
+      "label": "Título II",
+      "heading": "Gobernanza para el desarrollo y uso de IA",
+      "articles": [
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ]
+    },
+    {
+      "id": "titulo-3",
+      "kind": "titulo",
+      "label": "Título III",
+      "heading": "Formación de capacidades y desarrollo innovador",
+      "articles": [
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
+    },
+    {
+      "id": "titulo-4",
+      "kind": "titulo",
+      "label": "Título IV",
+      "heading": "Financiamiento, incentivos y medidas proactivas",
+      "articles": [
+        "17",
+        "18",
+        "19",
+        "20",
+        "21"
+      ]
+    },
+    {
+      "id": "titulo-5",
+      "kind": "titulo",
+      "label": "Título V",
+      "heading": "Riesgos, transparencia y privacidad",
+      "children": [
+        {
+          "id": "titulo-5-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Clasificación y gestión de riesgos",
+          "articles": [
+            "22",
+            "23",
+            "24"
+          ]
+        },
+        {
+          "id": "titulo-5-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Medidas para garantizar la transparencia y la privacidad",
+          "articles": [
+            "25",
+            "26",
+            "27"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-6",
+      "kind": "titulo",
+      "label": "Título VI",
+      "heading": "Obligaciones específicas y supervisión para el desarrollo, implementación y uso de inteligencia artificial",
+      "children": [
+        {
+          "id": "titulo-6-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Obligaciones de las entidades de la Administración Pública",
+          "articles": [
+            "28",
+            "29",
+            "30"
+          ]
+        },
+        {
+          "id": "titulo-6-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Obligaciones y buenas prácticas de las organizaciones del sector privado",
+          "articles": [
+            "31",
+            "32",
+            "33"
+          ]
+        },
+        {
+          "id": "titulo-6-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "Supervisión y monitoreo",
+          "articles": [
+            "34",
+            "35",
+            "36"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "disposiciones-complementarias-finales",
+      "kind": "disposiciones",
+      "heading": "Disposiciones complementarias finales",
+      "disposiciones": [
+        "disposicion-complementaria-final-1",
+        "disposicion-complementaria-final-2",
+        "disposicion-complementaria-final-3",
+        "disposicion-complementaria-final-4",
+        "disposicion-complementaria-final-5",
+        "disposicion-complementaria-final-6"
+      ]
+    }
+  ]
+}

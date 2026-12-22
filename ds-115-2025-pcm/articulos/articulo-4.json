@@ -1,0 +1,21 @@
+{
+  "id": "art-4",
+  "label": "Artículo 4",
+  "heading": {
+    "text": "Excepciones al ámbito de aplicación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-01-22",
+      "norm": "original",
+      "text": [
+        "Las disposiciones del presente Reglamento no son aplicables en los siguientes supuestos:",
+        "a) El uso de sistemas basado en Inteligencia Artificial para fines personales.",
+        "b) El uso de sistemas basado en Inteligencia Artificial para la defensa y seguridad nacional, siempre que cumplan con los siguientes principios: centrado en la protección de derechos fundamentales, no discriminación, seguridad, proporcionalidad y fiabilidad, supervisión y rendición de cuentas, establecidos en el artículo 7 del presente Reglamento."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}
