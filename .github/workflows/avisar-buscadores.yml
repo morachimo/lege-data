@@ -1,5 +1,6 @@
-# Cada día avisa a Bing y a otros buscadores (IndexNow) qué páginas de Lege cambiaron el día anterior.
-# A mano, con "todas", avisa de todas las páginas: solo hace falta la primera vez.
+# Cada día avisa a Bing y a otros buscadores (IndexNow) qué páginas de Lege cambiaron desde el último aviso.
+# Si GitHub se salta un día o el aviso falla, el siguiente recupera lo pendiente.
+# A mano, con "todas", avisa de todas las páginas: solo hace falta si cambian todas a la vez.
 name: Avisar a los buscadores
 on:
   schedule:
@@ -12,6 +13,7 @@ on:
         default: false
 permissions:
   contents: read
+  actions: read
 jobs:
   avisar:
     runs-on: ubuntu-latest
@@ -20,4 +22,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+      - name: Buscar el último aviso enviado
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: echo "DESDE=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/avisar-buscadores.yml/runs?status=success&per_page=1" --jq '.workflow_runs[0].created_at // "" | .[:10]')" >> "$GITHUB_ENV"
       - run: node scripts/indexnow.mjs ${{ inputs.todas && 'todas' || '' }}
