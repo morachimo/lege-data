@@ -34,4 +34,4 @@ El formato está descrito en [FORMATO.md](FORMATO.md). Todavía puede cambiar mi
 
 ## Licencia
 
-[CC0 1.0](LICENSE): puedes copiar, modificar y reutilizar estos datos para cualquier fin, sin pedir permiso ni citar la fuente. Los textos oficiales de las normas no están protegidos por derecho de autor en el Perú ([Decreto Legislativo 822, art. 9]([url](https://lege.pe/dleg-822/articulo-9/#art-9-inc-b))).
+[CC0 1.0](LICENSE): puedes copiar, modificar y reutilizar estos datos para cualquier fin, sin pedir permiso ni citar la fuente. Los textos oficiales de las normas no están protegidos por derecho de autor en el Perú [Decreto Legislativo 822, art. 9](https://lege.pe/dleg-822/articulo-9/#art-9-inc-b).
