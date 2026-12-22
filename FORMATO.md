@@ -27,6 +27,7 @@ Las claves están en inglés porque las lee el código del sitio; los textos est
 | `title`, `subtitle` | «Constitución Política del Perú», «de 1993»; «Ley de Protección de Datos Personales», «Ley 29733» |
 | `published` | Fecha de publicación en El Peruano |
 | `inForce` | Fecha de entrada en vigencia del texto original. Si la ley entró en vigencia por partes, la primera de esas fechas. |
+| `checked` | Último día en que se comparó el texto completo con la fuente: el SPIJ, o El Peruano donde el SPIJ todavía no muestra un cambio. El sitio la muestra como «Última revisión de Lege». Actualízala solo cuando se revise la norma entera. |
 | `structure` | Títulos (`kind: "titulo"`) con sus capítulos (`kind: "capitulo"`). Cada capítulo lista sus artículos en orden (`articles: ["1", "2"]`). Un título sin capítulos lista sus artículos directamente. Los grupos `kind: "disposiciones"` listan archivos de `disposiciones/` por su nombre; su `heading` es opcional (el preámbulo y la declaración no lo llevan). Los códigos tienen más niveles: `libro`, `seccion`, `titulo`, `capitulo` y `subcapitulo`, en ese orden, y cada uno puede faltar. |
 | `headingsNote` | Qué valor tienen las sumillas de la norma, si hace falta decirlo. Ver «Sumillas». |
 | `regulates` | Solo en un reglamento: la carpeta de la ley que desarrolla |
