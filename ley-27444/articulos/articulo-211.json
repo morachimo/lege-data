@@ -1,0 +1,29 @@
+{
+  "id": "art-211",
+  "label": "Artículo 211",
+  "heading": {
+    "text": "Requisitos del recurso",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2001-10-11",
+      "norm": "original",
+      "text": [
+        "El escrito del recurso deberá señalar el acto del que se recurre y cumplirá los demás requisitos previstos en el Artículo 113 de la presente Ley. Debe ser autorizado por letrado."
+      ]
+    },
+    {
+      "from": "2016-12-22",
+      "norm": "dleg-1272",
+      "text": [
+        "El escrito del recurso deberá señalar el acto del que se recurre y cumplirá los demás requisitos previstos en el artículo 113 de la presente Ley."
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "221"
+  }
+}

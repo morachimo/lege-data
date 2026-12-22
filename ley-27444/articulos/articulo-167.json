@@ -1,0 +1,40 @@
+{
+  "id": "art-167",
+  "label": "Artículo 167",
+  "heading": {
+    "text": "Solicitud de documentos a otras autoridades",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-167-inc-1",
+      "label": "Numeral 167.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "167.1 La autoridad administrativa a la que corresponde la tramitación del asunto recabará de las autoridades directamente competentes los documentos preexistentes o antecedentes que estime conveniente para la resolución del asunto, sin suspender la tramitación del expediente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-167-inc-2",
+      "label": "Numeral 167.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "167.2 Cuando la solicitud sea formulada por el administrado al instructor, deberá indicar la entidad donde obre la documentación y, si fuera de un expediente administrativo obrante en otra entidad, deberá acreditar indubitablemente su existencia."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "178"
+  }
+}

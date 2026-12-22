@@ -1,0 +1,40 @@
+{
+  "id": "art-243",
+  "label": "Artículo 243",
+  "heading": {
+    "text": "Autonomía de responsabilidades",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-243-inc-1",
+      "label": "Numeral 243.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "243.1 Las consecuencias civiles, administrativas o penales de la responsabilidad de las autoridades son independientes y se exigen de acuerdo a lo previsto en su respectiva legislación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-243-inc-2",
+      "label": "Numeral 243.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "243.2 Los procedimientos para la exigencia de la responsabilidad penal o civil no afectan la potestad de las entidades para instruir y decidir sobre la responsabilidad administrativa, salvo disposición judicial expresa en contrario."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "264"
+  }
+}

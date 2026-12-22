@@ -1,0 +1,43 @@
+{
+  "id": "art-236-a",
+  "label": "Artículo 236-A",
+  "heading": {
+    "text": "Atenuantes de Responsabilidad por Infracciones",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2008-06-25",
+      "norm": "dleg-1029",
+      "text": [
+        "Constituyen condiciones atenuantes de la responsabilidad por la comisión de la infracción administrativa, las siguientes:",
+        "1.- La subsanación voluntaria por parte del posible sancionado del acto u omisión imputado como constitutivo de infracción administrativa, con anterioridad a la notificación de la imputación de cargos a que se refiere el inciso 3) del artículo 235.",
+        "2.- Error inducido por la administración por un acto o disposición administrativa, confusa o ilegal."
+      ]
+    },
+    {
+      "from": "2016-12-22",
+      "norm": "dleg-1272",
+      "text": [
+        "1.- Constituyen condiciones eximentes de la responsabilidad por infracciones las siguientes:",
+        "a) El caso fortuito o la fuerza mayor debidamente comprobada.",
+        "b) Obrar en cumplimiento de un deber legal o el ejercicio legítimo del derecho de defensa.",
+        "c) La incapacidad mental debidamente comprobada por la autoridad competente, siempre que esta afecte la aptitud para entender la infracción.",
+        "d) La orden obligatoria de autoridad competente, expedida en ejercicio de sus funciones.",
+        "e) El error inducido por la Administración o por disposición administrativa confusa o ilegal.",
+        "f) La subsanación voluntaria por parte del posible sancionado del acto u omisión imputado como constitutivo de infracción administrativa, con anterioridad a la notificación de la imputación de cargos a que se refiere el inciso 3) del artículo 235.",
+        "2.- Constituyen condiciones atenuantes de la responsabilidad por infracciones las siguientes:",
+        "a) Si iniciado un procedimiento administrativo sancionador el infractor reconoce su responsabilidad de forma expresa y por escrito.",
+        "En los casos en que la sanción aplicable sea una multa esta se reduce hasta un monto no menor de la mitad de su importe.",
+        "b) Otros que se establezcan por norma especial."
+      ],
+      "note": "El artículo separó las eximentes de las atenuantes. La subsanación voluntaria y el error inducido por la administración, que eran atenuantes, pasaron a ser eximentes (literales f y e del numeral 1).",
+      "heading": "Eximentes y atenuantes de responsabilidad por infracciones",
+      "checked": "2026-12-22"
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "257"
+  }
+}

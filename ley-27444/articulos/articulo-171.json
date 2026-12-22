@@ -1,0 +1,40 @@
+{
+  "id": "art-171",
+  "label": "Artículo 171",
+  "heading": {
+    "text": "Presunción de la calidad de los informes",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-171-inc-1",
+      "label": "Numeral 171.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "171.1 Los informes administrativos pueden ser obligatorios o facultativos y vinculantes o no vinculantes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-171-inc-2",
+      "label": "Numeral 171.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "171.2 Los dictámenes e informes se presumirán facultativos y no vinculantes, con las excepciones de ley."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "182"
+  }
+}

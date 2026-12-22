@@ -1,0 +1,75 @@
+{
+  "id": "art-117",
+  "label": "Artículo 117",
+  "heading": {
+    "text": "Recepción documental",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-117-inc-1",
+      "label": "Numeral 117.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "117.1 Cada entidad tiene su unidad general de recepción documental, trámite documentado o mesa de partes, salvo cuando la entidad brinde servicios en varios inmuebles ubicados en zonas distintas, en cuyo caso corresponde abrir en cada local registros auxiliares al principal, al cual reportan todo registro que realicen."
+          ]
+        },
+        {
+          "from": "2022-05-05",
+          "norm": "ley-31465",
+          "text": [
+            "117.1 Cada entidad tiene su unidad general de recepción documental, trámite documentado o mesa de partes, salvo cuando la entidad brinde servicios en varios inmuebles ubicados en zonas distintas, en cuyo caso corresponde abrir en cada local registros auxiliares al principal, al cual reportan todo registro que realicen.",
+            "Asimismo, cada entidad cuenta con una mesa de partes digital, conforme a los alcances establecidos en la Ley 31170, cuyo horario de atención es de veinticuatro (24) horas, los siete (7) días de la semana."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-117-inc-2",
+      "label": "Numeral 117.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "117.2 Tales unidades están a cargo de llevar un registro del ingreso de los escritos que sean presentados y la salida de aquellos documentos emitidos por la entidad dirigidos a otros órganos o administrados. Para el efecto, expiden el cargo, practican los asientos respectivos respetando su orden de ingreso o salida, indicando su número de ingreso, naturaleza, fecha, remitente y destinatario. Concluido el registro, los escritos o resoluciones deben ser cursados el mismo día a sus destinatarios."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-117-inc-3",
+      "label": "Numeral 117.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "117.3 Dichas unidades tenderán a administrar su información en soporte informático, cautelando su integración a un sistema único de trámite documentado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-117-inc-4",
+      "label": "Numeral 117.4",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "117.4 También a través de dichas unidades los administrados realizan todas las gestiones pertinentes a sus procedimientos y obtienen la información que requieran con dicha finalidad."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "128"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "art-116",
+  "label": "Artículo 116",
+  "heading": {
+    "text": "Acumulación de solicitudes",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-116-inc-1",
+      "label": "Numeral 116.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "116.1 En caso de ser varios los administrados interesados en obtener un mismo acto administrativo sin intereses incompatibles, pueden comparecer conjuntamente por medio de un solo escrito, conformando un único expediente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-116-inc-2",
+      "label": "Numeral 116.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "116.2 Pueden acumularse en un solo escrito más de una petición siempre que se trate de asuntos conexos que permitan tramitarse y resolverse conjuntamente, pero no planteamientos subsidiarios o alternativos."
+          ]
+        },
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "116.2 Pueden acumularse en un solo escrito más de una petición siempre que se trate de asuntos conexos que permitan tramitarse y resolverse conjuntamente, pero no planteamientos subsidiarios o alternativos, salvo lo establecido en el numeral 206.4 del Artículo 206 de la presente Ley."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-116-inc-3",
+      "label": "Numeral 116.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "116.3 Si a criterio de la autoridad administrativa no existiera conexión o existiera incompatibilidad entre las peticiones planteadas en un escrito, se les emplazará para que presente peticiones por separado, bajo apercibimiento de proceder de oficio a sustanciarlas individualmente si fueren separables, o en su defecto disponer el abandono del procedimiento."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "127"
+  }
+}

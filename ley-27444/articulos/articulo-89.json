@@ -1,0 +1,40 @@
+{
+  "id": "art-89",
+  "label": "Artículo 89",
+  "heading": {
+    "text": "Promoción de la abstención",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-89-inc-1",
+      "label": "Numeral 89.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "89.1 La autoridad que se encuentre en alguna de las circunstancias señaladas en el artículo anterior, dentro de los dos (2) días hábiles siguientes a aquel en que comenzó a conocer el asunto, o en que conoció la causal sobreviniente, plantea su abstención en escrito razonado, y remite lo actuado al superior jerárquico inmediato, al presidente del órgano colegiado o al pleno, según el caso, para que sin más trámite, se pronuncie sobre la abstención dentro del tercer día."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-89-inc-2",
+      "label": "Numeral 89.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "89.2 Cuando la autoridad no se abstuviera a pesar de existir alguna de las causales expresadas, el administrado puede hacer conocer dicha situación al titular de la entidad, o al pleno, si fuere órgano colegiado, en cualquier momento."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "100"
+  }
+}

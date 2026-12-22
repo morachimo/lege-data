@@ -1,0 +1,91 @@
+{
+  "id": "art-32",
+  "label": "Artículo 32",
+  "heading": {
+    "text": "Fiscalización posterior",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-32-inc-1",
+      "label": "Numeral 32.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "32.1 Por la fiscalización posterior, la entidad ante la que es realizado un procedimiento de aprobación automática o evaluación previa, queda obligada a verificar de oficio mediante el sistema del muestreo, la autenticidad de las declaraciones, de los documentos, de las informaciones y de las traducciones proporcionadas por el administrado."
+          ]
+        },
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "32.1 Por la fiscalización posterior, la entidad ante la que es realizado un procedimiento de aprobación automática, evaluación previa o haya recibido la documentación a que se refiere el artículo 41; queda obligada a verificar de oficio mediante el sistema del muestreo, la autenticidad de las declaraciones, de los documentos, de las informaciones y de las traducciones proporcionadas por el administrado."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-32-inc-2",
+      "label": "Numeral 32.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "32.2 La fiscalización comprende no menos del diez por ciento de todos los expedientes sujetos a la modalidad de aprobación automática, con un máximo de 50 expedientes por semestre, pudiendo incrementarse teniendo en cuenta el impacto que en el interés general, en la economía, en la seguridad o en la salud ciudadana pueda conllevar la ocurrencia de fraude o falsedad en la información, documentación o declaración presentadas. Dicha fiscalización deberá efectuarse semestralmente de acuerdo a los lineamientos que para tal efecto dictará la Presidencia del Consejo de Ministros."
+          ]
+        },
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "32.2 Tratándose de los procedimientos de aprobación automática y en los de evaluación previa en los que ha operado el silencio administrativo positivo, la fiscalización comprende no menos del diez por ciento (10%) de todos los expedientes, con un máximo de ciento cincuenta (150) expedientes por semestre. Esta cantidad puede incrementarse teniendo en cuenta el impacto que en el interés general, en la economía, en la seguridad o en la salud ciudadana pueda conllevar la ocurrencia de fraude o falsedad en la información, documentación o declaración presentadas. Dicha fiscalización debe efectuarse semestralmente de acuerdo a los lineamientos que para tal efecto dicta la Presidencia del Consejo de Ministros."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-32-inc-3",
+      "label": "Numeral 32.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "32.3 En caso de comprobar fraude o falsedad en la declaración, información o en la documentación presentada por el administrado, la entidad considerará no satisfecha la exigencia respectiva para todos sus efectos, procediendo a comunicar el hecho a la autoridad jerárquicamente superior, si lo hubiere, para que se declare la nulidad del acto administrativo sustentado en dicha declaración, información o documento; imponga a quien haya empleado esa declaración, información o documento una multa en favor de la entidad entre dos y cinco Unidades Impositivas Tributarias vigentes a la fecha de pago; y, además, si la conducta se adecua a los supuestos previstos en el Título XIX Delitos contra la Fe Pública del Código Penal, ésta deberá ser comunicada al Ministerio Público para que interponga la acción penal correspondiente."
+          ]
+        },
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "32.3 En caso de comprobar fraude o falsedad en la declaración, información o en la documentación presentada por el administrado, la entidad considerará no satisfecha la exigencia respectiva para todos sus efectos, procediendo a declarar la nulidad del acto administrativo sustentado en dicha declaración, información o documento; e imponer a quien haya empleado esa declaración, información o documento una multa en favor de la entidad de entre cinco (5) y diez (10) Unidades Impositivas Tributarias vigentes a la fecha de pago; y, además, si la conducta se adecua a los supuestos previstos en el Título XIX Delitos contra la Fe Pública del Código Penal, ésta deberá ser comunicada al Ministerio Público para que interponga la acción penal correspondiente."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-32-inc-4",
+      "label": "Numeral 32.4",
+      "versions": [
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "32.4 Como resultado de la fiscalización posterior, la relación de administrados que hubieren presentado declaraciones, información o documentos falsos o fraudulentos al amparo de procedimientos de aprobación automática y de evaluación previa, es publicada trimestralmente por la Central de Riesgo Administrativo, a cargo de la Presidencia del Consejo de Ministros, consignando el Documento Nacional de Identidad o el Registro Único de Contribuyente y la dependencia ante la cual presentaron dicha información. Las entidades deben elaborar y remitir la indicada relación a la Central de Riesgo Administrativo, siguiendo los lineamientos vigentes sobre la materia. Las entidades están obligadas a incluir de manera automática en sus acciones de fiscalización posterior todos los procedimientos iniciados por los administrados incluidos en la relación de Central de Riesgo Administrativo."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "34"
+  }
+}

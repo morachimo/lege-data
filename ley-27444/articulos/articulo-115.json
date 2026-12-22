@@ -1,0 +1,61 @@
+{
+  "id": "art-115",
+  "label": "Artículo 115",
+  "heading": {
+    "text": "Representación del administrado",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-115-inc-1",
+      "label": "Numeral 115.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "115.1 Para la tramitación ordinaria de los procedimientos, es requerido poder general formalizado mediante simple designación de persona cierta en el escrito, o acreditando una carta poder con firma del administrado."
+          ]
+        },
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "115.1 Para la tramitación de los procedimientos, es suficiente carta poder simple con firma del administrado, salvo que leyes especiales requieran una formalidad adicional."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-115-inc-2",
+      "label": "Numeral 115.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "115.2 Para el desistimiento de la pretensión o del procedimiento, acogerse a las formas de terminación convencional del procedimiento o, para el cobro de dinero, es requerido poder especial indicando expresamente el o los actos para los cuales fue conferido. El poder especial es formalizado a elección del administrado, mediante documento privado con firmas legalizadas ante notario o funcionario público autorizado para el efecto, así como mediante declaración en comparecencia personal del administrado y representante ante la autoridad."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-115-inc-3",
+      "label": "Numeral 115.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "115.3 El empleo de la representación no impide la intervención del propio administrado cuando lo considere pertinente, ni el cumplimiento por éste de las obligaciones que exijan su comparecencia personal según las normas de la presente Ley."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "126"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "art-42",
+  "label": "Artículo 42",
+  "heading": {
+    "text": "Presunción de veracidad",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-42-inc-1",
+      "label": "Numeral 42.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "42.1 Todas las declaraciones juradas, los documentos sucedáneos presentados y la información incluida en los escritos y formularios que presenten los administrados para la realización de procedimientos administrativos, se presumen verificados por quien hace uso de ellos, así como de contenido veraz para fines administrativos, salvo prueba en contrario."
+          ]
+        },
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "42.1 Todas las declaraciones juradas, los documentos sucedáneos presentados y la información incluida en los escritos y formularios que presenten los administrados para la realización de procedimientos administrativos, se presumen verificados por quien hace uso de ellos, respecto a su propia situación, así como de contenido veraz para fines administrativos, salvo prueba en contrario. En caso de documentos emitidos por autoridades gubernamentales o por terceros, el administrado puede acreditar su debida diligencia en realizar previamente a su presentación las verificaciones correspondientes y razonables."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-42-inc-2",
+      "label": "Numeral 42.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "42.2 En caso de las traducciones de parte, así como los informes o constancias profesionales o técnicas presentadas como sucedáneos de documentación oficial, dicha responsabilidad alcanza solidariamente a quien los presenta y a los que los hayan expedido."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "51"
+  }
+}

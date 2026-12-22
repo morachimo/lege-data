@@ -1,0 +1,53 @@
+{
+  "id": "art-169",
+  "label": "Artículo 169",
+  "heading": {
+    "text": "Solicitud de pruebas a los administrados",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-169-inc-1",
+      "label": "Numeral 169.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "169.1 La autoridad puede exigir a los administrados la comunicación de informaciones, la presentación de documentos o bienes, el sometimiento a inspecciones de sus bienes, así como su colaboración para la práctica de otros medios de prueba. Para el efecto se cursa el requerimiento mencionando la fecha, plazo, forma y condiciones para su cumplimiento."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-169-inc-2",
+      "label": "Numeral 169.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "169.2 Será legítimo el rechazo a la exigencia prevista en el párrafo anterior, cuando la sujeción implique: la violación al secreto profesional, una revelación prohibida por la ley, suponga directamente la revelación de hechos perseguibles practicados por el administrado, o afecte los derechos constitucionales. En ningún caso esta excepción ampara el falseamiento de los hechos o de la realidad."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-169-inc-3",
+      "label": "Numeral 169.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "169.3 El acogimiento a esta excepción será libremente apreciada por la autoridad conforme a las circunstancias del caso, sin que ello dispense al órgano administrativo de la búsqueda de los hechos ni de dictar la correspondiente resolución."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "180"
+  }
+}

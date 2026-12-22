@@ -1,0 +1,108 @@
+{
+  "id": "art-194",
+  "label": "Artículo 194",
+  "heading": {
+    "text": "Ejecución forzosa",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2001-10-11",
+      "norm": "original",
+      "text": [
+        "Para proceder a la ejecución forzosa de actos administrativos a través de sus propios órganos competentes, o de la Policía Nacional del Perú, la autoridad cumple las siguientes exigencias:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-194-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "1. Que se trate de una obligación de dar, hacer o no hacer, establecida a favor de la entidad."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-194-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "2. Que la prestación sea determinada por escrito de modo claro e íntegro."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-194-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "3. Que tal obligación derive del ejercicio de una atribución de imperio de la entidad o provenga de una relación de derecho público sostenida con la entidad."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-194-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "4. Que se haya requerido al administrado el cumplimiento espontáneo de la prestación, bajo apercibimiento de iniciar el medio coercitivo específicamente aplicable."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-194-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "5. Que no se trate de acto administrativo que la Constitución o la ley exijan la intervención del Poder Judicial para su ejecución."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-194-inc-6",
+      "label": "Numeral 6",
+      "versions": [
+        {
+          "from": "2008-06-25",
+          "norm": "dleg-1029",
+          "text": [
+            "6. En el caso de procedimientos trilaterales, las resoluciones finales que ordenen medidas correctivas constituyen títulos de ejecución conforme a lo dispuesto en el artículo 713 inciso 4) del Código Procesal Civil, modificado por la Ley Nº 28494, una vez que el acto quede firme o se haya agotado la vía administrativa.",
+            "En caso de resoluciones finales que ordenen medidas correctivas, la legitimidad para obrar en los procesos civiles de ejecución corresponde a las partes involucradas."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "205"
+  },
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "El artículo 713 del Código Procesal Civil, que menciona el numeral 6, está derogado desde el 29 de junio de 2008 (Decreto Legislativo 1069)."
+    }
+  ]
+}

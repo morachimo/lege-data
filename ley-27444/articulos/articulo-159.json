@@ -1,0 +1,40 @@
+{
+  "id": "art-159",
+  "label": "Artículo 159",
+  "heading": {
+    "text": "Actos de instrucción",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-159-inc-1",
+      "label": "Numeral 159.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "159.1 Los actos de instrucción necesarios para la determinación, conocimiento y comprobación de los datos en virtud de los cuales deba pronunciarse la resolución, serán realizados de oficio por la autoridad a cuyo cargo se tramita el procedimiento de evaluación previa, sin perjuicio del derecho de los administrados a proponer actuaciones probatorias."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-159-inc-2",
+      "label": "Numeral 159.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "159.2 Queda prohibido realizar como actos de instrucción la solicitud rutinaria de informes previos, requerimientos de visaciones o cualquier otro acto que no aporte valor objetivo a lo actuado en el caso concreto, según su naturaleza."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "170"
+  }
+}

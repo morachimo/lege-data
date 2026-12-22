@@ -1,0 +1,109 @@
+{
+  "id": "art-138",
+  "label": "Artículo 138",
+  "heading": {
+    "text": "Régimen de las horas hábiles",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2001-10-11",
+      "norm": "original",
+      "text": [
+        "El horario de atención de las entidades para la realización de cualquier actuación se rige por las siguientes reglas:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-138-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "1. Son horas hábiles las correspondientes al horario fijado para el funcionamiento de la entidad, sin que en ningún caso la atención a los usuarios pueda ser inferior a ocho horas diarias consecutivas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-138-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "2. El horario de atención diario es establecido por cada entidad cumpliendo un período no coincidente con la jornada laboral ordinaria, para favorecer el cumplimiento de las obligaciones y actuaciones de la ciudadanía. Para el efecto, distribuye su personal en turnos, cumpliendo jornadas no mayores de ocho horas diarias."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-138-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "3. El horario de atención es continuado para brindar sus servicios a todos los asuntos de su competencia, sin fraccionarlo para atender algunos en determinados días u horas, ni afectar su desarrollo por razones personales."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-138-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "4. El horario de atención concluye con la prestación del servicio a la última persona compareciente dentro del horario hábil."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-138-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "5. Los actos de naturaleza continua iniciados en hora hábil son concluidos sin afectar su validez después del horario de atención, salvo que el administrado consienta en diferirlos."
+          ]
+        },
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "5. Los actos de naturaleza continua iniciados en hora hábil son concluidos sin afectar su validez después del horario de atención, salvo que el administrado consienta en diferirlos. Dicho consentimiento debe constar de forma indubitable."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-138-inc-6",
+      "label": "Numeral 6",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "6. En cada servicio rige la hora seguida por la entidad; en caso de duda o a falta de aquella, debe verificarse en el acto, si fuere posible, la hora oficial, que prevalecerá."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "149"
+  }
+}

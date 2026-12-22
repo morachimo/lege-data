@@ -1,0 +1,79 @@
+{
+  "id": "art-227",
+  "label": "Artículo 227",
+  "heading": {
+    "text": "Impugnación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-227-inc-1",
+      "label": "Numeral 227.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "227.1 Contra la resolución final recaída en un procedimiento trilateral expedida por una autoridad u órgano sometido a subordinación jerárquica, sólo procede la interposición del recurso de apelación. De no existir superior jerárquico, sólo cabe plantear recurso de reconsideración."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-227-inc-2",
+      "label": "Numeral 227.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "227.2 La apelación deberá ser interpuesta ante el órgano que dictó la resolución apelada dentro de los quince (15) días de producida la notificación respectiva. El expediente respectivo deberá elevarse al superior jerárquico en un plazo máximo de dos (2) días contados desde la fecha de la concesión del recurso respectivo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-227-inc-3",
+      "label": "Numeral 227.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "227.3 Dentro de los quince (15) días de recibido el expediente por el superior jerárquico se correrá traslado a la otra parte y se le concederá plazo de quince (15) días para la absolución de la apelación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-227-inc-4",
+      "label": "Numeral 227.4",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "227.4 Con la absolución de la otra parte o vencido el plazo a que se refiere el artículo precedente, la autoridad que conoce de la apelación podrá señalar día y hora para la vista de la causa que no podrá realizarse en un plazo mayor de diez (10) días contados desde la fecha en que se notifique la absolución de la apelación a quien la interponga."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-227-inc-5",
+      "label": "Numeral 227.5",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "227.5 La administración deberá emitir resolución dentro de los treinta (30) días siguientes a la fecha de realización de la audiencia."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "237"
+  }
+}

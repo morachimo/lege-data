@@ -1,0 +1,53 @@
+{
+  "id": "art-109",
+  "label": "Artículo 109",
+  "heading": {
+    "text": "Facultad de contradicción administrativa",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-109-inc-1",
+      "label": "Numeral 109.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "109.1 Frente a un acto que supone que viola, afecta, desconoce o lesiona un derecho o un interés legítimo, procede su contradicción en la vía administrativa en la forma prevista en esta Ley, para que sea revocado, modificado, anulado o sean suspendidos sus efectos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-109-inc-2",
+      "label": "Numeral 109.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "109.2 Para que el interés pueda justificar la titularidad del administrado, debe ser legítimo, personal, actual y probado. El interés puede ser material o moral."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-109-inc-3",
+      "label": "Numeral 109.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "109.3 La recepción o atención de una contradicción no puede ser condicionada al previo cumplimiento del acto respectivo."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "120"
+  }
+}

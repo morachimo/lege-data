@@ -1,0 +1,48 @@
+{
+  "id": "art-114",
+  "label": "Artículo 114",
+  "heading": {
+    "text": "Copias de escritos",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-114-inc-1",
+      "label": "Numeral 114.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "114.1 El escrito es presentado en papel simple acompañado de una copia conforme y legible, salvo que fuere necesario un número mayor para notificar a terceros. La copia es devuelta al administrado con la firma de la autoridad y el sello de recepción que indique fecha, hora y lugar de presentación."
+          ]
+        },
+        {
+          "from": "2022-05-05",
+          "norm": "ley-31465",
+          "text": [
+            "114.1 Cuando el escrito sea presentado de forma física, se hace en papel simple acompañado de una copia conforme y legible, salvo que fuere necesario un número mayor para notificar a terceros. La copia es devuelta al administrado con la firma de la autoridad y el sello de recepción que indique fecha, hora y lugar de presentación."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-114-inc-2",
+      "label": "Numeral 114.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "114.2 El cargo así expedido tiene el mismo valor legal que el original."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "125"
+  }
+}

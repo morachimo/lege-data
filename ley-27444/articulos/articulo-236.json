@@ -1,0 +1,151 @@
+{
+  "id": "art-236",
+  "label": "Artículo 236",
+  "heading": {
+    "text": "Medidas de carácter provisional",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-236-inc-1",
+      "label": "Numeral 236.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "236.1 La autoridad que instruye el procedimiento podrá disponer la adopción de medidas de carácter provisional que aseguren la eficacia de la resolución final que pudiera recaer, con sujeción a lo previsto por el Artículo 146 de esta Ley."
+          ]
+        },
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "236.1 La autoridad que tramita el procedimiento puede disponer, en cualquier momento, la adopción de medidas de carácter provisional que aseguren la eficacia de la resolución final que pudiera recaer, con sujeción a lo previsto por el artículo 146."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-236-inc-2",
+      "label": "Numeral 236.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "236.2 Las medidas que se adopten deberán ajustarse a la intensidad, proporcionalidad y necesidades de los objetivos que se pretende garantizar en cada supuesto concreto."
+          ]
+        },
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "236.2 Las medidas que se adopten deberán ajustarse a la intensidad, proporcionalidad y necesidad de los objetivos que se pretende garantizar en cada supuesto concreto."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-236-inc-3",
+      "label": "Numeral 236.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "236.3 El cumplimiento o ejecución de las medidas de carácter provisional que en su caso se adopten, se compensarán, en cuanto sea posible, con la sanción impuesta."
+          ]
+        },
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "236.3 No se puede dictar medidas de carácter provisional que puedan causar perjuicio de difícil o imposible reparación a los interesados o que impliquen violación de sus derechos."
+          ],
+          "status": "replaced",
+          "note": "El contenido anterior de este numeral pasó al numeral 236.7.",
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-236-inc-4",
+      "label": "Numeral 236.4",
+      "versions": [
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "236.4 Las medidas de carácter provisional no pueden extenderse más allá de lo que resulte indispensable para cumplir los objetivos cautelares concurrentes en el caso concreto."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-236-inc-5",
+      "label": "Numeral 236.5",
+      "versions": [
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "236.5 Durante la tramitación, la autoridad competente que hubiese ordenado las medidas de carácter provisional las revoca, de oficio o a instancia de parte, cuando compruebe que ya no son indispensables para cumplir los objetivos cautelares concurrentes en el caso concreto."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-236-inc-6",
+      "label": "Numeral 236.6",
+      "versions": [
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "236.6 Cuando la autoridad constate, de oficio o a instancia de parte, que se ha producido un cambio de la situación que tuvo en cuenta al tomar la decisión provisional, esta debe ser cambiada, modificando las medidas provisionales acordadas o sustituyéndolas por otras, según requiera la nueva medida."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-236-inc-7",
+      "label": "Numeral 236.7",
+      "versions": [
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "236.7 El cumplimiento o ejecución de las medidas de carácter provisional que en su caso se adopten, se compensan, en cuanto sea posible, con la sanción impuesta."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-236-inc-8",
+      "label": "Numeral 236.8",
+      "versions": [
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "236.8 Las medidas de carácter provisional se extinguen por las siguientes causas:",
+            "1. Por la resolución que pone fin al procedimiento en que se hubiesen ordenado. La autoridad competente para resolver el recurso administrativo de que se trate puede, motivadamente, mantener las medidas acordadas o adoptar otras hasta que dicte el acto de resolución del recurso.",
+            "2. Por la caducidad del procedimiento sancionador."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "256"
+  }
+}

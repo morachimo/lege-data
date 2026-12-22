@@ -1,0 +1,53 @@
+{
+  "id": "art-221",
+  "label": "Artículo 221",
+  "heading": {
+    "text": "Inicio del procedimiento",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-221-inc-1",
+      "label": "Numeral 221.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "221.1 El procedimiento trilateral se inicia mediante la presentación de una reclamación o de oficio."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-221-inc-2",
+      "label": "Numeral 221.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "221.2 Durante el desarrollo del procedimiento trilateral la administración debe favorecer y facilitar la solución conciliada de la controversia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-221-inc-3",
+      "label": "Numeral 221.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "221.3 Una vez admitida a trámite la reclamación se pondrá en conocimiento del reclamado a fin de que éste presente su descargo."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "231"
+  }
+}

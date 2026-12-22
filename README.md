@@ -20,6 +20,7 @@ Este repositorio solo tiene datos. El sitio web se genera a partir de ellos en u
 | `codigo-penal/` | Código Penal (Decreto Legislativo 635, de 1991): 663 artículos y sus disposiciones. |
 | `codigo-procesal-penal/` | Código Procesal Penal (Decreto Legislativo 957, de 2004): 600 artículos y sus disposiciones. |
 | `codigo-procesal-constitucional/` | Nuevo Código Procesal Constitucional (Ley 31307, de 2021): 134 artículos y sus disposiciones. |
+| `ley-27444/` | Ley del Procedimiento Administrativo General (2001): 275 artículos y sus disposiciones, con los números del texto único ordenado de 2026. |
 
 El formato está descrito en [FORMATO.md](FORMATO.md). Todavía puede cambiar mientras se termina el piloto.
 

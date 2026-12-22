@@ -1,0 +1,53 @@
+{
+  "id": "art-222",
+  "label": "Artículo 222",
+  "heading": {
+    "text": "Contenido de la reclamación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-222-inc-1",
+      "label": "Numeral 222.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "222.1 La reclamación deberá contener los requisitos de los escritos previstos en el Artículo 113 de la presente Ley, así como el nombre y la dirección de cada reclamado, los motivos de la reclamación y la petición de sanciones u otro tipo de acción afirmativa."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-222-inc-2",
+      "label": "Numeral 222.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "222.2 La reclamación deberá ofrecer las pruebas y acompañará como anexos las pruebas de las que disponga."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-222-inc-3",
+      "label": "Numeral 222.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "222.3 La autoridad podrá solicitar aclaración de la reclamación de admitirla, cuando existan dudas en la exposición de los hechos o fundamentos de derecho respectivos."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "232"
+  }
+}

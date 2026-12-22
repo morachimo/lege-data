@@ -1,0 +1,40 @@
+{
+  "id": "art-205",
+  "label": "Artículo 205",
+  "heading": {
+    "text": "Indemnización por revocación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-205-inc-1",
+      "label": "Numeral 205.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "205.1 Cuando la revocación origine perjuicio económico al administrado, la resolución que la decida deberá contemplar lo conveniente para efectuar la indemnización correspondiente en sede administrativa."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-205-inc-2",
+      "label": "Numeral 205.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "205.2 Los actos incursos en causal para su revocación o nulidad de oficio, pero cuyos efectos hayan caducado o agotado, serán materia de indemnización en sede judicial, dispuesta cuando quede firme administrativamente su revocación o anulación."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "216"
+  }
+}

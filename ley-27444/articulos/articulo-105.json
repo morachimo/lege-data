@@ -1,0 +1,67 @@
+{
+  "id": "art-105",
+  "label": "Artículo 105",
+  "heading": {
+    "text": "Derecho a formular denuncias",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-105-inc-1",
+      "label": "Numeral 105.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "105.1 Todo administrado está facultado para comunicar a la autoridad competente aquellos hechos que conociera contrarios al ordenamiento, sin necesidad de sustentar la afectación inmediata de algún derecho o interés legítimo, ni que por esta actuación sea considerado sujeto del procedimiento."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-105-inc-2",
+      "label": "Numeral 105.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "105.2 La comunicación debe exponer claramente la relación de los hechos, las circunstancias de tiempo, lugar y modo que permitan su constatación, la indicación de sus presuntos autores, partícipes y damnificados, el aporte de la evidencia o su descripción para que la administración proceda a su ubicación, así como cualquier otro elemento que permita su comprobación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-105-inc-3",
+      "label": "Numeral 105.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "105.3 Su presentación obliga a practicar las diligencias preliminares necesarias y, una vez comprobada su verosimilitud, a iniciar de oficio la respectiva fiscalización. El rechazo de una denuncia debe ser motivado y comunicado al denunciante, si estuviese individualizado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-105-inc-4",
+      "label": "Numeral 105.4",
+      "versions": [
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "105.4 La entidad receptora de la denuncia puede otorgar medidas de protección al denunciante, garantizando su seguridad y evitando se le afecte de algún modo."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "116"
+  }
+}

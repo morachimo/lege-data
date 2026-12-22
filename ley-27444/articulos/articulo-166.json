@@ -1,0 +1,88 @@
+{
+  "id": "art-166",
+  "label": "Artículo 166",
+  "heading": {
+    "text": "Medios de prueba",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2001-10-11",
+      "norm": "original",
+      "text": [
+        "Los hechos invocados o que fueren conducentes para decidir un procedimiento podrán ser objeto de todos los medios de prueba necesarios, salvo aquellos prohibidos por disposición expresa. En particular, en el procedimiento administrativo procede:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-166-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "1. Recabar antecedentes y documentos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-166-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "2. Solicitar informes y dictámenes de cualquier tipo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-166-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "3. Conceder audiencia a los administrados, interrogar testigos y peritos, o recabar de los mismos declaraciones por escrito."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-166-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "4. Consultar documentos y actas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-166-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "5. Practicar inspecciones oculares."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "177"
+  }
+}

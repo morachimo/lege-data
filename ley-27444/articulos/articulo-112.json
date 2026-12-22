@@ -1,0 +1,53 @@
+{
+  "id": "art-112",
+  "label": "Artículo 112",
+  "heading": {
+    "text": "Facultad de formular peticiones de gracia",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-112-inc-1",
+      "label": "Numeral 112.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "112.1 Por la facultad de formular peticiones de gracia, el administrado puede solicitar al titular de la entidad competente la emisión de un acto sujeto a su discrecionalidad o a su libre apreciación, o prestación de un servicio cuando no cuenta con otro título legal específico que permita exigirlo como una petición en interés particular."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-112-inc-2",
+      "label": "Numeral 112.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "112.2 Frente a esta petición, la autoridad comunica al administrado la calidad graciable de lo solicitado y es atendido directamente mediante la prestación efectiva de lo pedido, salvo disposición expresa de la ley que prevea una decisión formal para su aceptación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-112-inc-3",
+      "label": "Numeral 112.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "112.3 Este derecho se agota con su ejercicio en la vía administrativa, sin perjuicio del ejercicio de otros derechos reconocidos por la Constitución."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "123"
+  }
+}

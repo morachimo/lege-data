@@ -1,0 +1,42 @@
+{
+  "id": "art-39-a",
+  "label": "Artículo 39-A",
+  "heading": {
+    "text": "Acceso a información para consulta por parte de las entidades",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-39-a-inc-1",
+      "label": "Numeral 39-A.1",
+      "versions": [
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "39-A.1 Todas las entidades tienen la obligación de permitir a otras, gratuitamente, el acceso a sus bases de datos y registros para consultar sobre información requerida para el cumplimiento de requisitos de procedimientos administrativos o servicios prestados en exclusividad."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-39-a-inc-2",
+      "label": "Numeral 39-A.2",
+      "versions": [
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "39-A.2 En estos casos, la entidad únicamente solicita al administrado la presentación de una declaración jurada en el cual manifieste que cumple con el requisito previsto en el procedimiento administrativo o servicio prestado en exclusividad."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "46"
+  }
+}

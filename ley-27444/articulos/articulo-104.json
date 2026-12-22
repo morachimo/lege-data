@@ -1,0 +1,53 @@
+{
+  "id": "art-104",
+  "label": "Artículo 104",
+  "heading": {
+    "text": "Inicio de oficio",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-104-inc-1",
+      "label": "Numeral 104.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "104.1 Para el inicio de oficio de un procedimiento debe existir disposición de autoridad superior que la fundamente en ese sentido, una motivación basada en el cumplimiento de un deber legal o el mérito de una denuncia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-104-inc-2",
+      "label": "Numeral 104.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "104.2 El inicio de oficio del procedimiento es notificado a los administrados determinados cuyos intereses o derechos protegidos puedan ser afectados por los actos a ejecutar, salvo en caso de fiscalización posterior a solicitudes o a su documentación, acogidos a la presunción de veracidad. La notificación incluye la información sobre la naturaleza, alcance y de ser previsible, el plazo estimado de su duración, así como de sus derechos y obligaciones en el curso de tal actuación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-104-inc-3",
+      "label": "Numeral 104.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "104.3 La notificación es realizada inmediatamente luego de emitida la decisión, salvo que la normativa autorice que sea diferida por su naturaleza confidencial basada en el interés público."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "115"
+  }
+}

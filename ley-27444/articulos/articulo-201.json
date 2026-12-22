@@ -1,0 +1,40 @@
+{
+  "id": "art-201",
+  "label": "Artículo 201",
+  "heading": {
+    "text": "Rectificación de errores",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-201-inc-1",
+      "label": "Numeral 201.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "201.1 Los errores material o aritmético en los actos administrativos pueden ser rectificados con efecto retroactivo, en cualquier momento, de oficio o a instancia de los administrados, siempre que no se altere lo sustancial de su contenido ni el sentido de la decisión."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-201-inc-2",
+      "label": "Numeral 201.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "201.2 La rectificación adopta las formas y modalidades de comunicación o publicación que corresponda para el acto original."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "212"
+  }
+}

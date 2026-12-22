@@ -1,0 +1,75 @@
+{
+  "id": "art-127",
+  "label": "Artículo 127",
+  "heading": {
+    "text": "Régimen de fedatarios",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2001-10-11",
+      "norm": "original",
+      "text": [
+        "Cuando se establezcan requisitos de autenticación de documentos el administrado podrá acudir al régimen de fedatarios que se describe a continuación:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-127-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "1. Cada entidad designa fedatarios institucionales adscritos a sus unidades de recepción documental, en número proporcional a sus necesidades de atención, quienes, sin exclusión de sus labores ordinarias, brindan gratuitamente sus servicios a los administrados."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-127-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "2. El fedatario tiene como labor personalísima, comprobar y autenticar, previo cotejo entre el original que exhibe el administrado y la copia presentada, la fidelidad del contenido de esta última para su empleo en los procedimientos de la entidad, cuando en la actuación administrativa sea exigida la agregación de los documentos o el administrado desee agregados como prueba. También pueden, a pedido de los administrados, certificar firmas previa verificación de la identidad del suscriptor, para las actuaciones administrativas concretas en que sea necesario."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-127-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "3. En caso de complejidad derivada del cúmulo o de la naturaleza de los documentos a autenticar, la oficina de trámite documentario consulta al administrado la posibilidad de retener los originales, para lo cual se expedirá una constancia de retención de los documentos al administrado, por el término máximo de dos días hábiles, para certificar las correspondientes reproducciones. Cumplido éste, devuelve al administrado los originales mencionados."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-127-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "4. La entidad puede requerir en cualquier estado del procedimiento la exhibición del original presentado para la autenticación por el fedatario."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "138"
+  }
+}

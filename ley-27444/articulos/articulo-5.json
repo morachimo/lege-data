@@ -1,0 +1,71 @@
+{
+  "id": "art-5",
+  "label": "Artículo 5",
+  "heading": {
+    "text": "Objeto o contenido del acto administrativo",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-5-inc-1",
+      "label": "Numeral 5.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "5.1 El objeto o contenido del acto administrativo es aquello que decide, declara o certifica la autoridad."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-5-inc-2",
+      "label": "Numeral 5.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "5.2 En ningún caso será admisible un objeto o contenido prohibido por el orden normativo, ni incompatible con la situación de hecho prevista en las normas; ni impreciso, obscuro o imposible de realizar."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-5-inc-3",
+      "label": "Numeral 5.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "5.3 No podrá contravenir en el caso concreto disposiciones constitucionales, legales, mandatos judiciales firmes; ni podrá infringir normas administrativas de carácter general provenientes de autoridad de igual, inferior o superior jerarquía, e incluso de la misma autoridad que dicte el acto."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-5-inc-4",
+      "label": "Numeral 5.4",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "5.4 El contenido debe comprender todas las cuestiones de hecho y derecho planteadas por los administrados, pudiendo involucrar otras no propuestas por éstos que hayan sido apreciadas de oficio, siempre que otorgue posibilidad de exponer su posición al administrado y, en su caso, aporten las pruebas a su favor."
+          ]
+        },
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "5.4 El contenido debe comprender todas las cuestiones de hecho y derecho planteadas por los administrados, pudiendo involucrar otras no propuestas por estos que hayan sido apreciadas de oficio, siempre que la autoridad administrativa les otorgue un plazo no menor a cinco (5) días para que expongan su posición y, en su caso, aporten las pruebas que consideren pertinentes."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

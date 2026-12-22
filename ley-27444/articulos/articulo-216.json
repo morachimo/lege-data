@@ -1,0 +1,91 @@
+{
+  "id": "art-216",
+  "label": "Artículo 216",
+  "heading": {
+    "text": "Suspensión de la ejecución",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-216-inc-1",
+      "label": "Numeral 216.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "216.1 La interposición de cualquier recurso, excepto los casos en que una norma legal establezca lo contrario, no suspenderá la ejecución del acto impugnado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-216-inc-2",
+      "label": "Numeral 216.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "216.2 No obstante lo dispuesto en el numeral anterior, la autoridad a quien competa resolver el recurso podrá suspender de oficio o a petición de parte la ejecución del acto recurrido cuando concurra alguna de las siguientes circunstancias:",
+            "a) Que la ejecución pudiera causar perjuicios de imposible o difícil reparación.",
+            "b) Que se aprecie objetivamente la existencia de un vicio de nulidad trascendente."
+          ]
+        },
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "216.2 No obstante lo dispuesto en el numeral anterior, la autoridad a quien competa resolver el recurso suspende de oficio o a petición de parte la ejecución del acto recurrido cuando concurra alguna de las siguientes circunstancias:",
+            "a) Que la ejecución pudiera causar perjuicios de imposible o difícil reparación.",
+            "b) Que se aprecie objetivamente la existencia de un vicio de nulidad trascendente."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-216-inc-3",
+      "label": "Numeral 216.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "216.3 La decisión de la suspensión se adoptará previa ponderación suficientemente razonada entre el perjuicio que causaría al interés público o a terceros la suspensión y el perjuicio que causa al recurrente la eficacia inmediata del acto recurrido."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-216-inc-4",
+      "label": "Numeral 216.4",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "216.4 Al disponerse la suspensión podrán adoptarse las medidas que sean necesarias para asegurar la protección del interés público o los derechos de terceros y la eficacia de la resolución impugnada."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-216-inc-5",
+      "label": "Numeral 216.5",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "216.5 La suspensión se mantendrá durante el trámite del recurso administrativo o el correspondiente proceso contencioso-administrativo, salvo que la autoridad administrativa o judicial disponga lo contrario si se modifican las condiciones bajo las cuales se decidió."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "226"
+  }
+}

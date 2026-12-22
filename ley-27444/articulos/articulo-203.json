@@ -1,0 +1,88 @@
+{
+  "id": "art-203",
+  "label": "Artículo 203",
+  "heading": {
+    "text": "Revocación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-203-inc-1",
+      "label": "Numeral 203.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "203.1 Los actos administrativos declarativos o constitutivos de derechos o intereses legítimos no pueden ser revocados, modificados o sustituidos de oficio por razones de oportunidad, mérito o conveniencia."
+          ]
+        },
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "203.1 Cabe la revocación de actos administrativos, con efectos a futuro, en cualquiera de los siguientes casos:",
+            "203.1.1 Cuando la facultad revocatoria haya sido expresamente establecida por una norma con rango legal y siempre que se cumplan los requisitos previstos en dicha norma.",
+            "203.1.2 Cuando sobrevenga la desaparición de las condiciones exigidas legalmente para la emisión del acto administrativo cuya permanencia sea indispensable para la existencia de la relación jurídica creada.",
+            "203.1.3 Cuando apreciando elementos de juicio sobrevinientes se favorezca legalmente a los destinatarios del acto y siempre que no se genere perjuicios a terceros.",
+            "203.1.4 Cuando se trate de un acto contrario al ordenamiento jurídico que cause agravio o perjudique la situación jurídica del administrado, siempre que no lesione derechos de terceros ni afecte el interés público.",
+            "La revocación prevista en este numeral solo puede ser declarada por la más alta autoridad de la entidad competente, previa oportunidad a los posibles afectados otorgándole un plazo no menor de cinco (5) días para presentar sus alegatos y evidencias en su favor."
+          ],
+          "status": "replaced",
+          "note": "El contenido anterior de este numeral pasó al numeral 203.2.",
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-203-inc-2",
+      "label": "Numeral 203.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "203.2 Excepcionalmente, cabe la revocación de actos administrativos, con efectos a futuro, en cualquiera de los siguientes casos:",
+            "203.2.1 Cuando la facultad revocatoria haya sido expresamente establecida por una norma con rango legal y siempre que se cumplan los requisitos previstos en dicha norma.",
+            "203.2.2 Cuando sobrevenga la desaparición de las condiciones exigidas legalmente para la emisión del acto administrativo cuya permanencia sea indispensable para la existencia de la relación jurídica creada.",
+            "203.2.3 Cuando apreciando elementos de juicio sobrevinientes se favorezca legalmente a los destinatarios del acto y siempre que no se genere perjuicios a terceros."
+          ]
+        },
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "203.2 Los actos administrativos declarativos o constitutivos de derechos o intereses legítimos no pueden ser revocados, modificados o sustituidos de oficio por razones de oportunidad, mérito o conveniencia."
+          ],
+          "status": "replaced",
+          "note": "El contenido anterior de este numeral pasó al numeral 203.1.",
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-203-inc-3",
+      "label": "Numeral 203.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "203.3 La revocación prevista en este numeral sólo podrá ser declarada por la más alta autoridad de la entidad competente, previa oportunidad a los posibles afectados para presentar sus alegatos y evidencia en su favor."
+          ]
+        },
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [],
+          "note": "El artículo quedó con dos numerales. La regla sobre qué autoridad puede revocar está ahora al final del numeral 203.1.",
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "214"
+  }
+}

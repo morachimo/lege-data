@@ -1,0 +1,40 @@
+{
+  "id": "art-61",
+  "label": "Artículo 61",
+  "heading": {
+    "text": "Fuente de competencia administrativa",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-61-inc-1",
+      "label": "Numeral 61.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "61.1 La competencia de las entidades tiene su fuente en la Constitución y en la ley, y es reglamentada por las normas administrativas que de aquéllas se derivan."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-61-inc-2",
+      "label": "Numeral 61.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "61.2 Toda entidad es competente para realizar las tareas materiales internas necesarias para el eficiente cumplimiento de su misión y objetivos, así como para la distribución de las atribuciones que se encuentren comprendidas dentro de su competencia."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "72"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "art-218",
+  "label": "Artículo 218",
+  "heading": {
+    "text": "Agotamiento de la vía administrativa",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-218-inc-1",
+      "label": "Numeral 218.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "218.1 Los actos administrativos que agotan la vía administrativa podrán ser impugnados ante el Poder Judicial mediante el proceso contencioso-administrativo a que se refiere el Artículo 148 de la Constitución Política del Estado."
+          ]
+        },
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "218.1 Los actos administrativos que agotan la vía administrativa podrán ser impugnados ante el Poder Judicial mediante el proceso contencioso-administrativo a que se refiere el artículo 148 de la Constitución Política del Estado."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-218-inc-2",
+      "label": "Numeral 218.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "218.2 Son actos que agotan la vía administrativa:",
+            "a) El acto respecto del cual no proceda legalmente impugnación ante una autoridad u órgano jerárquicamente superior en la vía administrativa o cuando se produzca silencio administrativo negativo, salvo que el interesado opte por interponer recurso de reconsideración, en cuyo caso la resolución que se expida o el silencio administrativo producido con motivo de dicho recurso impugnativo agota la vía administrativa; o",
+            "b) El acto expedido o el silencio administrativo producido con motivo de la interposición de un recurso de apelación en aquellos casos en que se impugne el acto de una autoridad u órgano sometido a subordinación jerárquica; o",
+            "c) El acto expedido o el silencio administrativo producido con motivo de la interposición de un recurso de revisión, únicamente en los casos a que se refiere el Artículo 210 de la presente Ley; o",
+            "d) El acto que declara de oficio la nulidad o revoca otros actos administrativos en los casos a que se refieren los Artículos 202 y 203 de esta Ley; o",
+            "e) Los actos administrativos de los Tribunales o Consejos Administrativos regidos por leyes especiales."
+          ]
+        },
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "218.2 Son actos que agotan la vía administrativa:",
+            "a) El acto respecto del cual no proceda legalmente impugnación ante una autoridad u órgano jerárquicamente superior en la vía administrativa o cuando se produzca silencio administrativo negativo, salvo que el interesado opte por interponer recurso de reconsideración, en cuyo caso la resolución que se expida o el silencio administrativo producido con motivo de dicho recurso impugnativo agota la vía administrativa; o",
+            "b) El acto expedido o el silencio administrativo producido con motivo de la interposición de un recurso de apelación en aquellos casos en que se impugne el acto de una autoridad u órgano sometido a subordinación jerárquica; o",
+            "c) El acto expedido o el silencio administrativo producido con motivo de la interposición de un recurso de revisión, únicamente en los casos a que se refiere el Artículo 207; o",
+            "d) El acto que declara de oficio la nulidad o revoca otros actos administrativos en los casos a que se refieren los artículos 202 y 203 de esta Ley; o",
+            "e) Los actos administrativos de los Tribunales o Consejos Administrativos regidos por leyes especiales."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "228"
+  }
+}

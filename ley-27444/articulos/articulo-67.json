@@ -1,0 +1,89 @@
+{
+  "id": "art-67",
+  "label": "Artículo 67",
+  "heading": {
+    "text": "Delegación de competencia",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-67-inc-1",
+      "label": "Numeral 67.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "67.1 Las entidades pueden delegar el ejercicio de competencia conferida a sus órganos en otras entidades cuando existan circunstancias de índole técnica, económica, social o territorial que lo hagan conveniente."
+          ]
+        },
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "67.1 Las entidades pueden delegar el ejercicio de competencia conferida a sus órganos en otras entidades cuando existan circunstancias de índole técnica, económica, social o territorial que lo hagan conveniente. Procede también la delegación de competencia de un órgano a otro al interior de una misma entidad."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-67-inc-2",
+      "label": "Numeral 67.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "67.2 Son indelegables las atribuciones esenciales del órgano que justifican su existencia, las atribuciones para emitir normas generales, para resolver recursos administrativos en los órganos que hayan dictado los actos objeto de recurso, y las atribuciones a su vez recibidas en delegación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-67-inc-3",
+      "label": "Numeral 67.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "67.3 Mientras dure la delegación, no podrá el delegante ejercer la competencia que hubiese delegado, salvo los supuestos en que la ley permite la avocación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-67-inc-4",
+      "label": "Numeral 67.4",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "67.4 Los actos administrativos emitidos por delegación indican expresamente esta circunstancia y son considerados emitidos por la entidad delegante."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-67-inc-5",
+      "label": "Numeral 67.5",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "67.5 La delegación se extingue:",
+            "a) Por revocación o avocación.",
+            "b) Por el cumplimiento del plazo o la condición previstos en el acto de delegación."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "78"
+  }
+}

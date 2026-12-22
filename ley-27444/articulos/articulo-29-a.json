@@ -1,0 +1,70 @@
+{
+  "id": "art-29-a",
+  "label": "Artículo 29-A",
+  "heading": {
+    "text": "Procedimiento Administrativo Electrónico",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-29-a-inc-1",
+      "label": "Numeral 29-A.1",
+      "versions": [
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "29-A.1 Sin perjuicio del uso de medios físicos tradicionales, el procedimiento administrativo podrá realizarse total o parcialmente a través de tecnologías y medios electrónicos, debiendo constar en un expediente, escrito electrónico, que contenga los documentos presentados por los administrados, por terceros y por otras entidades, así como aquellos documentos remitidos al administrado."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-29-a-inc-2",
+      "label": "Numeral 29-A.2",
+      "versions": [
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "29-A.2 El procedimiento administrativo electrónico deberá respetar todos los principios, derechos y garantías del debido procedimiento previstos en la presente Ley, sin que se afecte el derecho de defensa ni la igualdad de las partes, debiendo prever las medidas pertinentes cuando el administrado no tenga acceso a medios electrónicos."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-29-a-inc-3",
+      "label": "Numeral 29-A.3",
+      "versions": [
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "29-A.3 Los actos administrativos realizados a través del medio electrónico, poseen la misma validez y eficacia jurídica que los actos realizados por medios físicos tradicionales. Las firmas digitales y documentos generados y procesados a través de tecnologías y medios electrónicos, siguiendo los procedimientos definidos por la autoridad administrativa, tendrán la misma validez legal que los documentos manuscritos."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-29-a-inc-4",
+      "label": "Numeral 29-A.4",
+      "versions": [
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "29-A.4 Mediante Decreto Supremo, refrendado por la Presidencia del Consejo de Ministros, se aprueban lineamientos para establecer las condiciones y uso de las tecnologías y medios electrónicos en los procedimientos administrativos, junto a sus requisitos."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "30"
+  }
+}

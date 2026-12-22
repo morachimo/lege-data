@@ -1,0 +1,72 @@
+{
+  "id": "art-229",
+  "label": "Artículo 229",
+  "heading": {
+    "text": "Ámbito de aplicación de este capítulo",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-229-inc-1",
+      "label": "Numeral 229.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "229.1 Las disposiciones del presente Capítulo disciplinan la facultad que se atribuye a cualquiera de las entidades para establecer infracciones administrativas y las consecuentes sanciones a los administrados."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-229-inc-2",
+      "label": "Numeral 229.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "229.2 En las entidades cuya potestad sancionadora está regulada por leyes especiales, este Capítulo se aplicará con carácter supletorio. La potestad sancionadora disciplinaria sobre el personal de las entidades se rige por la normativa sobre la materia."
+          ]
+        },
+        {
+          "from": "2008-06-25",
+          "norm": "dleg-1029",
+          "text": [
+            "229.2 Las disposiciones contenidas en el presente Capítulo se aplican con carácter supletorio a los procedimientos establecidos en leyes especiales, las que deberán observar necesariamente los principios de la potestad sancionadora administrativa a que se refiere el articulo 230, así como la estructura y garantías previstas para el procedimiento administrativo sancionador.",
+            "Los procedimientos especiales no podrán imponer condiciones menos favorables a los administrados, que las previstas en este Capítulo."
+          ],
+          "status": "replaced",
+          "note": "La regla sobre la potestad disciplinaria del personal pasó al numeral 229.3."
+        },
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "229.2 Las disposiciones contenidas en el presente Capítulo se aplican con carácter supletorio a todos los procedimientos establecidos en leyes especiales, incluyendo los tributarios, los que deben observar necesariamente los principios de la potestad sancionadora administrativa a que se refiere el artículo 230, así como la estructura y garantías previstas para el procedimiento administrativo sancionador.",
+            "Los procedimientos especiales no pueden imponer condiciones menos favorables a los administrados, que las previstas en este Capítulo."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-229-inc-3",
+      "label": "Numeral 229.3",
+      "versions": [
+        {
+          "from": "2008-06-25",
+          "norm": "dleg-1029",
+          "text": [
+            "229.3 La potestad sancionadora disciplinaria sobre el personal de las entidades se rige por la normativa sobre la materia."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "247"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "id": "art-235",
+  "label": "Artículo 235",
+  "heading": {
+    "text": "Procedimiento sancionador",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2001-10-11",
+      "norm": "original",
+      "text": [
+        "Las entidades en el ejercicio de su potestad sancionadora se ceñirán a las siguientes disposiciones:"
+      ]
+    },
+    {
+      "from": "2016-12-22",
+      "norm": "dleg-1272",
+      "text": [
+        "Las entidades en el ejercicio de su potestad sancionadora se ciñen a las siguientes disposiciones:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-235-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "1. El procedimiento sancionador se inicia siempre de oficio, bien por propia iniciativa o como consecuencia de orden superior, petición motivada de otros órganos o entidades o por denuncia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-235-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "2. Con anterioridad a la iniciación formal del procedimiento se podrán realizar actuaciones previas de investigación, averiguación e inspección con el objeto de determinar con carácter preliminar si concurren circunstancias que justifiquen su iniciación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-235-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "3. Decidida la iniciación del procedimiento sancionador, la autoridad instructora del procedimiento formula la respectiva notificación de cargo al posible sancionado, la que debe contener los datos a que se refiere el numeral 3 del artículo precedente para que presente sus descargos por escrito en un plazo que no podrá ser inferior a cinco días hábiles contados a partir de la fecha de notificación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-235-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "4. Vencido dicho plazo y con el respectivo descargo o sin él, la autoridad que instruye el procedimiento realizará de oficio todas las actuaciones necesarias para el examen de los hechos, recabando los datos e informaciones que sean relevantes para determinar, en su caso, la existencia de responsabilidad susceptible de sanción."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-235-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "5. Concluida, de ser el caso, la recolección de pruebas, la autoridad instructora del procedimiento resuelve la imposición de una sanción o la no existencia de infracción. En caso de que la estructura del procedimiento contemple la existencia diferenciada de órganos de instrucción y órganos de resolución concluida la recolección de pruebas, la autoridad instructora formulará propuesta de resolución en la que se determinará, de manera motivada, las conductas que se consideren probadas constitutivas de infracción, la norma que prevé la imposición de sanción para dicha conducta y la sanción que se propone que se imponga; o bien se propondrá la declaración de no existencia de infracción. Recibida la propuesta de resolución, el órgano competente para decidir la aplicación de la sanción podrá disponer la realización de actuaciones complementarias, siempre que sean indispensables para resolver el procedimiento."
+          ]
+        },
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "5. Concluida, de ser el caso, la recolección de pruebas, la autoridad instructora del procedimiento concluye determinando la existencia de una infracción y, por ende, la imposición de una sanción; o la no existencia de infracción. La autoridad instructora formula un informe final de instrucción en el que se determina, de manera motivada, las conductas que se consideren probadas constitutivas de infracción, la norma que prevé la imposición de sanción; y, la sanción propuesta o la declaración de no existencia de infracción, según corresponda.",
+            "Recibido el informe final, el órgano competente para decidir la aplicación de la sanción puede disponer la realización de actuaciones complementarias, siempre que las considere indispensables para resolver el procedimiento. El informe final de instrucción debe ser notificado al administrado para que formule sus descargos en un plazo no menor de cinco (5) días hábiles."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-235-inc-6",
+      "label": "Numeral 6",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "6. La resolución que aplique la sanción o la decisión de archivar el procedimiento será notificada tanto al administrado como al órgano u entidad que formuló la solicitud o a quién denunció la infracción, de ser el caso."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "255"
+  }
+}

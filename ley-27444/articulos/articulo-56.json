@@ -1,0 +1,75 @@
+{
+  "id": "art-56",
+  "label": "Artículo 56",
+  "heading": {
+    "text": "Deberes generales de los administrados en el procedimiento",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2001-10-11",
+      "norm": "original",
+      "text": [
+        "Los administrados respecto del procedimiento administrativo, así como quienes participen en él, tienen los siguientes deberes generales:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-56-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "1. Abstenerse de formular pretensiones o articulaciones ilegales, de declarar hechos contrarios a la verdad o no confirmados como si fueran fehacientes, de solicitar actuaciones meramente dilatorias, o de cualquier otro modo afectar el principio de conducta procedimental"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-56-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "2. Prestar su colaboración para el pertinente esclarecimiento de los hechos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-56-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "3. Proporcionar a la autoridad cualquier información dirigida a identificar a otros administrados no comparecientes con interés legítimo en el procedimiento."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-56-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "4. Comprobar previamente a su presentación ante la entidad, la autenticidad de la documentación sucedánea y de cualquier otra información que se ampare en la presunción de veracidad."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "67"
+  }
+}

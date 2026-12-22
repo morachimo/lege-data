@@ -1,0 +1,43 @@
+{
+  "id": "art-24",
+  "label": "Artículo 24",
+  "heading": {
+    "text": "Plazo y contenido para efectuar la notificación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-24-inc-1",
+      "label": "Numeral 24.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "24.1 Toda notificación deberá practicarse a más tardar dentro del plazo de cinco (5) días, a partir de la expedición del acto que se notifique, y deberá contener:",
+            "24.1.1 El texto íntegro del acto administrativo, incluyendo su motivación.",
+            "24.1.2 La identificación del procedimiento dentro del cual haya sido dictado.",
+            "24.1.3 La autoridad e institución de la cual procede el acto y su dirección.",
+            "24.1.4 La fecha de vigencia del acto notificado, y con la mención de si agotare la vía administrativa.",
+            "24.1.5 Cuando se trate de una publicación dirigida a terceros, se agregará además cualquier otra información que pueda ser importante para proteger sus intereses y derechos.",
+            "24.1.6 La expresión de los recursos que proceden, el órgano ante el cual deben presentarse los recurso y el plazo para interponerlos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-24-inc-2",
+      "label": "Numeral 24.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "24.2 Si en base a información errónea, contenida en la notificación, el administrado practica algún acto procedimental que sea rechazado por la entidad, el tiempo transcurrido no será tomado en cuenta para determinar el vencimiento de los plazos que correspondan."
+          ]
+        }
+      ]
+    }
+  ]
+}

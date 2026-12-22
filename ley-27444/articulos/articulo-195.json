@@ -1,0 +1,40 @@
+{
+  "id": "art-195",
+  "label": "Artículo 195",
+  "heading": {
+    "text": "Notificación de acto de inicio de ejecución",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-195-inc-1",
+      "label": "Numeral 195.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "195.1 La decisión que autorice la ejecución administrativa será notificada a su destinatario antes de iniciarse la misma."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-195-inc-2",
+      "label": "Numeral 195.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "195.2 La autoridad puede notificar el inicio de la ejecución sucesivamente a la notificación del acto ejecutado, siempre que se facilite al administrado cumplir espontáneamente la prestación a su cargo."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "206"
+  }
+}

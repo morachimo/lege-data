@@ -1,0 +1,56 @@
+{
+  "id": "art-29-b",
+  "label": "Artículo 29-B",
+  "heading": {
+    "text": "Expediente Electrónico",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-29-b-inc-1",
+      "label": "Numeral 29-B.1",
+      "versions": [
+        {
+          "from": "2018-09-17",
+          "norm": "dleg-1452",
+          "text": [
+            "29-B.1 El expediente electrónico está constituido por el conjunto de documentos electrónicos generados a partir de la iniciación del procedimiento administrativo o servicio prestado en exclusividad en una determinada entidad de la Administración Pública."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-29-b-inc-2",
+      "label": "Numeral 29-B.2",
+      "versions": [
+        {
+          "from": "2018-09-17",
+          "norm": "dleg-1452",
+          "text": [
+            "29-B.2 El expediente electrónico debe tener un número de identificación único e inalterable que permita su identificación unívoca dentro de la entidad que lo origine. Dicho número permite, a su vez, su identificación para efectos de un intercambio de información entre entidades o por partes interesadas, así como para la obtención de copias del mismo en caso corresponda."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-29-b-inc-3",
+      "label": "Numeral 29-B.3",
+      "versions": [
+        {
+          "from": "2018-09-17",
+          "norm": "dleg-1452",
+          "text": [
+            "29-B.3 Cada documento electrónico incorporado en el expediente electrónico debe ser numerado correlativamente, de modo que se origine un índice digital el cual es firmado electrónicamente conforme a ley por el personal responsable de la entidad de la Administración Pública a fin de garantizar la integridad y su recuperación siempre que sea preciso."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "31"
+  }
+}

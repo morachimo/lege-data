@@ -1,0 +1,80 @@
+{
+  "id": "art-228-e",
+  "label": "Artículo 228-E",
+  "heading": {
+    "text": "Deberes de los administrados fiscalizados",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2016-12-22",
+      "norm": "dleg-1272",
+      "text": [
+        "Son deberes de los administrados fiscalizados:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-228-e-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "1. Realizar o brindar todas las facilidades para ejecutar las facultades listadas en el artículo 228-B."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-228-e-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "2. Permitir el acceso de los funcionarios, servidores y terceros fiscalizadores, a sus dependencias, instalaciones, bienes y/o equipos, de administración directa o no, sin perjuicio de su derecho fundamental a la inviolabilidad del domicilio cuando corresponda."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-228-e-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "3. Suscribir el acta de fiscalización."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-228-e-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "4. Las demás que establezcan las leyes especiales."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "243"
+  }
+}

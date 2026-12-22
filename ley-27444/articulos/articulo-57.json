@@ -1,0 +1,40 @@
+{
+  "id": "art-57",
+  "label": "Artículo 57",
+  "heading": {
+    "text": "Suministro de información a las entidades",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-57-inc-1",
+      "label": "Numeral 57.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "57.1 Los administrados están facultados para proporcionar a las entidades la información y documentos vinculados a sus peticiones o reclamos que estimen necesarios para obtener el pronunciamiento."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-57-inc-2",
+      "label": "Numeral 57.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "57.2 En los procedimientos investigatorios, los administrados están obligados a facilitar la información y documentos que conocieron y fueren razonablemente adecuados a los objetivos de la actuación para alcanzar la verdad material, conforme a lo dispuesto en el capítulo sobre la instrucción."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "68"
+  }
+}

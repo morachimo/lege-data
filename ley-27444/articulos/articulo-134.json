@@ -1,0 +1,53 @@
+{
+  "id": "art-134",
+  "label": "Artículo 134",
+  "heading": {
+    "text": "Transcurso del plazo",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-134-inc-1",
+      "label": "Numeral 134.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "134.1 Cuando el plazo es señalado por días, se entenderá por hábiles consecutivos, excluyendo del cómputo aquellos no laborables del servicio, y los feriados no laborables de orden nacional o regional."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-134-inc-2",
+      "label": "Numeral 134.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "134.2 Cuando el último día del plazo o la fecha determinada es inhábil o por cualquier otra circunstancia la atención al público ese día no funcione durante el horario normal, son entendidos prorrogados al primer día hábil siguiente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-134-inc-3",
+      "label": "Numeral 134.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "134.3 Cuando el plazo es fijado en meses o años, es contado de fecha a fecha, concluyendo el día igual al del mes o año que inició, completando el número de meses o años fijados para el lapso. Si en el mes de vencimiento no hubiere día igual a aquel en que comenzó el cómputo, es entendido que el plazo expira el primer día hábil del siguiente mes calendario."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "145"
+  }
+}

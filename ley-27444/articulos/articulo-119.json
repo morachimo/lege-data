@@ -1,0 +1,88 @@
+{
+  "id": "art-119",
+  "label": "Artículo 119",
+  "heading": {
+    "text": "Reglas generales para la recepción documental",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2001-10-11",
+      "norm": "original",
+      "text": [
+        "Los escritos que los administrados dirigen a las entidades pueden ser presentados de modo personal o a través de terceros, ante las unidades de recepción de:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-119-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "1. Los órganos administrativos a los cuales van dirigidos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-119-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "2. Los órganos desconcentrados de la entidad."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-119-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "3. Las autoridades políticas del Ministerio del Interior en la circunscripción correspondiente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-119-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "4. En las oficinas de correo, en la manera expresamente prevista en esta Ley."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-119-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "5. En las representaciones diplomáticas u oficinas consulares en el extranjero, tratándose de administrados residentes en el exterior, quienes derivan los escritos a la entidad competente, con indicación de la fecha de su presentación."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "130"
+  }
+}

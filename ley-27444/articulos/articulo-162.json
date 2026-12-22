@@ -1,0 +1,40 @@
+{
+  "id": "art-162",
+  "label": "Artículo 162",
+  "heading": {
+    "text": "Carga de la prueba",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-162-inc-1",
+      "label": "Numeral 162.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "162.1 La carga de la prueba se rige por el principio de impulso de oficio establecido en la presente Ley."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-162-inc-2",
+      "label": "Numeral 162.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "162.2 Corresponde a los administrados aportar pruebas mediante la presentación de documentos e informes, proponer pericias, testimonios, inspecciones y demás diligencias permitidas, o aducir alegaciones."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "173"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "art-90",
+  "label": "Artículo 90",
+  "heading": {
+    "text": "Disposición superior de abstención",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-90-inc-1",
+      "label": "Numeral 90.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "90.1 El superior jerárquico inmediato ordena, de oficio, o a pedido de los administrados, la abstención del agente incurso en alguna de las causales a que se refiere el Artículo 89 de la presente Ley."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-90-inc-2",
+      "label": "Numeral 90.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "90.2 En este mismo acto designa a quien continuará conociendo del asunto, preferentemente entre autoridades de igual jerarquía, y le remitirá el expediente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-90-inc-3",
+      "label": "Numeral 90.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "90.3 Cuando no hubiere otra autoridad pública apta para conocer del asunto, el superior optará por habilitar a una autoridad ad hoc, o disponer que el incurso en causal de abstención tramite y resuelva el asunto, bajo su directa supervisión."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "101"
+  }
+}

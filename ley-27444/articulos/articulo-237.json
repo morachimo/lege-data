@@ -1,0 +1,53 @@
+{
+  "id": "art-237",
+  "label": "Artículo 237",
+  "heading": {
+    "text": "Resolución",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-237-inc-1",
+      "label": "Numeral 237.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "237.1 En la resolución que ponga fin al procedimiento no se podrán aceptar hechos distintos de los determinados en el curso del procedimiento, con independencia de su diferente valoración jurídica."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-237-inc-2",
+      "label": "Numeral 237.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "237.2 La resolución será ejecutiva cuando ponga fin a la vía administrativa. La administración podrá adoptar las medidas cautelares precisas para garantizar su eficacia, en tanto no sea ejecutiva."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-237-inc-3",
+      "label": "Numeral 237.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "237.3 Cuando el infractor sancionado recurra o impugne la resolución adoptada, la resolución de los recursos que interponga no podrá determinar la imposición de sanciones más graves para el sancionado."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "258"
+  }
+}

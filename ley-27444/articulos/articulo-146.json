@@ -1,0 +1,66 @@
+{
+  "id": "art-146",
+  "label": "Artículo 146",
+  "heading": {
+    "text": "Medidas cautelares",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-146-inc-1",
+      "label": "Numeral 146.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "146.1 Iniciado el procedimiento, la autoridad competente mediante decisión motivada y con elementos de juicio suficientes puede adoptar, provisoriamente bajo su responsabilidad, las medidas cautelares establecidas en esta Ley u otras disposiciones jurídicas aplicables, mediante decisión fundamentada, si hubiera posibilidad de que sin su adopción se arriesga la eficacia de la resolución a emitir."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-146-inc-2",
+      "label": "Numeral 146.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "146.2 Las medidas cautelares podrán ser modificadas o levantadas durante el curso del procedimiento, de oficio o a instancia de parte, en virtud de circunstancias sobrevenidas o que no pudieron ser consideradas en el momento de su adopción."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-146-inc-3",
+      "label": "Numeral 146.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "146.3 Las medidas caducan de pleno derecho cuando se emite la resolución que pone fin al procedimiento, cuando haya transcurrido el plazo fijado para su ejecución, o para la emisión de la resolución que pone fin al procedimiento."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-146-inc-4",
+      "label": "Numeral 146.4",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "146.4 No se podrán dictar medidas que puedan causar perjuicio de imposible reparación a los administrados."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "157"
+  }
+}

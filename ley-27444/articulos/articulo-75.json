@@ -1,0 +1,162 @@
+{
+  "id": "art-75",
+  "label": "Artículo 75",
+  "heading": {
+    "text": "Deberes de las autoridades en los procedimientos",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2001-10-11",
+      "norm": "original",
+      "text": [
+        "Son deberes de las autoridades respecto del procedimiento administrativo y de sus partícipes, los siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-75-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "1. Actuar dentro del ámbito de su competencia y conforme a los fines para los que les fueron conferidas sus atribuciones."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-75-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "2. Desempeñar sus funciones siguiendo los principios del procedimiento administrativo previstos en el Título Preliminar de esta Ley."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-75-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "3. Encausar de oficio el procedimiento, cuando advierta cualquier error u omisión de los administrados, sin perjuicio de la actuación que les corresponda a ellos."
+          ]
+        },
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "3. Encauzar de oficio el procedimiento, cuando advierta cualquier error u omisión de los administrados, sin perjuicio de la actuación que les corresponda a ellos."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-75-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "4. Abstenerse de exigir a los administrados el cumplimiento de requisitos, la realización de trámites, el suministro de información o la realización de pagos, no previstos legalmente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-75-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "5. Realizar las actuaciones a su cargo en tiempo hábil, para facilitar a los administrados el ejercicio oportuno de los actos procedimentales de su cargo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-75-inc-6",
+      "label": "Numeral 6",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "6. Resolver explícitamente todas las solicitudes presentadas, salvo en aquellos procedimientos de aprobación automática."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-75-inc-7",
+      "label": "Numeral 7",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "7. Velar por la eficacia de las actuaciones procedimentales, procurando la simplificación en sus trámites, sin más formalidades que las esenciales para garantizar el respeto a los derechos de los administrados o para propiciar certeza en las actuaciones."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-75-inc-8",
+      "label": "Numeral 8",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "8. Interpretar las normas administrativas de forma que mejor atienda el fin público al cual se dirigen, preservando razonablemente los derechos de los administrados."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-75-inc-9",
+      "label": "Numeral 9",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "9. Los demás previstos en la presente Ley o derivados del deber de proteger, conservar y brindar asistencia a los derechos de los administrados, con la finalidad de preservar su eficacia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-75-inc-10",
+      "label": "Numeral 10",
+      "versions": [
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "10. Habilitar espacios idóneos para la consulta de expedientes y documentos, así como para la atención cómoda y ordenada del público, sin perjuicio del uso de medios con aplicación de tecnología de la información u otros similares."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "86"
+  }
+}

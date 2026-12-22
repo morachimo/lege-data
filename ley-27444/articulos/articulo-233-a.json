@@ -1,0 +1,69 @@
+{
+  "id": "art-233-a",
+  "label": "Artículo 233-A",
+  "heading": {
+    "text": "Prescripción de la exigibilidad de las multas impuestas",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-233-a-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "1. La facultad de la autoridad para exigir por la vía de ejecución forzosa el pago de las multas impuestas por la comisión de una infracción administrativa prescribe en el plazo que establezcan las leyes especiales. En caso de no estar determinado, la prescripción se produce al término de dos (2) años computados a partir de la fecha en que se produzca cualquiera de las siguientes circunstancias:",
+            "a) Que el acto administrativo mediante el cual se impuso la multa, o aquel que puso fin a la vía administrativa, quedó firme.",
+            "b) Que el proceso contencioso administrativo destinado a la impugnación del acto mediante el cual se impuso la multa haya concluido con carácter de cosa juzgada en forma desfavorable para el administrado."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-233-a-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "2. El cómputo del plazo de prescripción, solo se suspende con la iniciación del procedimiento de ejecución forzosa, conforme a los mecanismos contemplados en el artículo 196, según corresponda. Dicho cómputo debe reanudarse inmediatamente en caso que se configure alguno de los supuestos de suspensión del procedimiento de ejecución forzosa que contemple el ordenamiento vigente y/o se produzca cualquier causal que determine la paralización del procedimiento por más de veinticinco (25) días hábiles."
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2018-09-17",
+          "norm": "dleg-1452",
+          "text": [
+            "2. El cómputo del plazo de prescripción se suspende en los siguientes supuestos:",
+            "a) Con la iniciación del procedimiento de ejecución forzosa, conforme a los mecanismos contemplados en el artículo 196, según corresponda. Dicho cómputo debe reanudarse inmediatamente en caso que se configure alguno de los supuestos de suspensión del procedimiento de ejecución forzosa que contemple el ordenamiento vigente y/o se produzca cualquier causal que determine la paralización del procedimiento por más de veinticinco (25) días hábiles.",
+            "b) Con la presentación de la demanda de revisión judicial del procedimiento de ejecución forzosa o cualquier otra disposición judicial que suspenda la ejecución forzosa, conforme al ordenamiento vigente. La suspensión del cómputo opera hasta la notificación de la resolución que declara concluido el proceso con calidad de cosa juzgada en forma desfavorable al administrado."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-233-a-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "3. Los administrados pueden deducir la prescripción como parte de la aplicación de los mecanismos de defensa previstos dentro del procedimiento de ejecución forzosa. La autoridad competente debe resolverla sin más trámite que la constatación de los plazos, pudiendo en los casos de estimarla fundada, disponer el inicio de las acciones de responsabilidad para dilucidar las causales de la inacción administrativa, solo cuando se advierta se hayan producido situaciones de negligencia",
+            "En caso que la prescripción sea deducida en sede administrativa, el plazo máximo para resolver sobre la solicitud de suspensión de la ejecución forzosa por prescripción es de ocho (8) días hábiles contados a partir de la presentación de dicha solicitud por el administrado. Vencido dicho plazo sin que exista pronunciamiento expreso, se entiende concedida la solicitud, por aplicación del silencio administrativo positivo."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "253"
+  }
+}

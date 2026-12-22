@@ -1,0 +1,53 @@
+{
+  "id": "art-106",
+  "label": "Artículo 106",
+  "heading": {
+    "text": "Derecho de petición administrativa",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-106-inc-1",
+      "label": "Numeral 106.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "106.1 Cualquier administrado, individual o colectivamente, puede promover por escrito el inicio de un procedimiento administrativo ante todas y cualesquiera de las entidades, ejerciendo el derecho de petición reconocido en el Artículo 2 inciso 20) de la Constitución Política del Estado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-106-inc-2",
+      "label": "Numeral 106.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "106.2 El derecho de petición administrativa comprende las facultades de presentar solicitudes en interés particular del administrado, de realizar solicitudes en interés general de la colectividad, de contradecir actos administrativos, las facultades de pedir informaciones, de formular consultas y de presentar solicitudes de gracia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-106-inc-3",
+      "label": "Numeral 106.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "106.3 Este derecho implica la obligación de dar al interesado una respuesta por escrito dentro del plazo legal."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "117"
+  }
+}

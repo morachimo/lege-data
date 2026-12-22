@@ -1,0 +1,63 @@
+{
+  "id": "art-4",
+  "label": "Artículo 4",
+  "heading": {
+    "text": "Forma de los actos administrativos",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-4-inc-1",
+      "label": "Numeral 4.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "4.1 Los actos administrativos deberán expresarse por escrito, salvo que por la naturaleza y circunstancias del caso, el ordenamiento jurídico haya previsto otra forma, siempre que permita tener constancia de su existencia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-4-inc-2",
+      "label": "Numeral 4.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "4.2 El acto escrito indica la fecha y lugar en que es emitido, denominación del órgano del cual emana, nombre y firma de la autoridad interviniente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-4-inc-3",
+      "label": "Numeral 4.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "4.3 Cuando el acto administrativo es producido por medio de sistemas automatizados, debe garantizarse al administrado conocer el nombre y cargo de la autoridad que lo expide."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-4-inc-4",
+      "label": "Numeral 4.4",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "4.4 Cuando deban emitirse varios actos administrativos de la misma naturaleza, podrá ser empleada firma mecánica o integrarse en un solo documento bajo una misma motivación, siempre que se individualice a los administrados sobre los que recae los efectos del acto. Para todos los efectos subsiguientes, los actos administrativos serán considerados como actos diferentes."
+          ]
+        }
+      ]
+    }
+  ]
+}

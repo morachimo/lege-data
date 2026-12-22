@@ -1,0 +1,40 @@
+{
+  "id": "art-101",
+  "label": "Artículo 101",
+  "heading": {
+    "text": "Obligatoriedad del voto",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-101-inc-1",
+      "label": "Numeral 101.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "101.1 Salvo disposición legal en contrario, los integrantes de órganos colegiados asistentes a la sesión y no impedidos legalmente de intervenir, deben afirmar su posición sobre la propuesta en debate, estando prohibido inhibirse de votar."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-101-inc-2",
+      "label": "Numeral 101.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "101.2 Cuando la abstención de voto sea facultada por ley, tal posición deberá ser fundamentada por escrito."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "112"
+  }
+}

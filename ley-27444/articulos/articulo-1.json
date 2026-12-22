@@ -1,0 +1,39 @@
+{
+  "id": "art-1",
+  "label": "Artículo 1",
+  "heading": {
+    "text": "Concepto de acto administrativo",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-1-inc-1",
+      "label": "Numeral 1.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "1.1 Son actos administrativos, las declaraciones de las entidades que, en el marco de normas de derecho público, están destinadas a producir efectos jurídicos sobre los intereses, obligaciones o derechos de los administrados dentro de una situación concreta."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1-inc-2",
+      "label": "Numeral 1.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "1.2 No son actos administrativos:",
+            "1.2.1 Los actos de administración interna de las entidades destinados a organizar o hacer funcionar sus propias actividades o servicios. Estos actos son regulados por cada entidad, con sujeción a las disposiciones del Título Preliminar de esta Ley, y de aquellas normas que expresamente así lo establezcan.",
+            "1.2.2 Los comportamientos y actividades materiales de las entidades."
+          ]
+        }
+      ]
+    }
+  ]
+}

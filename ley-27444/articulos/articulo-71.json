@@ -1,0 +1,66 @@
+{
+  "id": "art-71",
+  "label": "Artículo 71",
+  "heading": {
+    "text": "Encargo de gestión",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-71-inc-1",
+      "label": "Numeral 71.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "71.1 La realización de actividades con carácter material, técnico o de servicios de competencia de un órgano puede ser encargada a otros órganos o entidades por razones de eficacia, o cuando la encargada posea los medios idóneos para su desempeño por sí misma."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-71-inc-2",
+      "label": "Numeral 71.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "71.2 El encargo es formalizado mediante convenio, donde conste la expresa mención de la actividad o actividades a las que afecten el plazo de vigencia, la naturaleza y su alcance."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-71-inc-3",
+      "label": "Numeral 71.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "71.3 El órgano encargante permanece con la titularidad de la competencia y con la responsabilidad por ella, debiendo supervisar la actividad."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-71-inc-4",
+      "label": "Numeral 71.4",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "71.4 Mediante norma con rango de ley, puede facultarse a las entidades a realizar encargos de gestión a personas jurídicas no estatales, cuando razones de índole técnico y presupuestado lo haga aconsejable bajo los mismos términos previstos en este artículo, dicho encargo deberá realizarse con sujeción al Derecho Administrativo."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "82"
+  }
+}
