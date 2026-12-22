@@ -1,0 +1,33 @@
+{
+  "id": "art-80",
+  "label": "Artículo 80",
+  "heading": {
+    "text": "Facultad de suspender la emisión de resoluciones y órdenes de pago",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1996-04-22",
+      "norm": "original",
+      "text": [
+        "La Administración Tributaria tiene la facultad de suspender la emisión de Resoluciones de Determinación de la obligación tributaria, Ordenes de Pago y Resoluciones de Multa, cuyo monto no exceda del porcentaje de la Unidad Impositiva Tributaria (UIT) que para tal efecto debe fijar la Administración Tributaria; así como de acumular en un solo documento de cobranza las deudas tributarias insolutas, hasta por un (1) año."
+      ]
+    },
+    {
+      "from": "2004-02-06",
+      "norm": "dleg-953",
+      "text": [
+        "La Administración Tributaria tiene la facultad de suspender la emisión de la Resolución u Orden de Pago, cuyo monto no exceda del porcentaje de la UIT que para tal efecto debe fijar la Administración Tributaria; y, acumular en un solo documento de cobranza las deudas tributarias incluyendo costas y gastos, sin perjuicio de declarar la deuda de recuperación onerosa al amparo del inciso b) del Artículo 27."
+      ],
+      "heading": "Facultad de acumular y suspender la emisión de resoluciones y órdenes de pago"
+    },
+    {
+      "from": "2014-11-17",
+      "norm": "ley-30264",
+      "text": [
+        "La Administración Tributaria tiene la facultad de suspender la emisión de la resolución u orden de pago, cuyo monto no exceda el porcentaje de la UIT que para tal efecto debe fijar la administración tributaria; y, acumular en un solo documento de cobranza las deudas tributarias, incluyendo, excepto en el caso de la SUNAT, las costas y gastos, sin perjuicio de declarar la deuda como de recuperación onerosa, al amparo del inciso b) del Artículo 27."
+      ]
+    }
+  ]
+}

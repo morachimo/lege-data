@@ -1,0 +1,38 @@
+{
+  "id": "norma-viii",
+  "label": "Norma VIII",
+  "heading": {
+    "text": "Interpretación de normas tributarias",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1996-04-22",
+      "norm": "original",
+      "text": [
+        "Al aplicar las normas tributarias podrá usarse todos los métodos de interpretación admitidos en Derecho.",
+        "Para determinar la verdadera naturaleza del hecho imponible, la Superintendencia Nacional de Administración Tributaria - SUNAT atenderá a los actos, situaciones y relaciones económicas que efectivamente realicen, persigan o establezcan los deudores tributarios. Cuando éstos sometan esos actos, situaciones o relaciones a formas o estructuras jurídicas que no sean manifiestamente las que el derecho privado ofrezca o autorice para configurar adecuadamente la cabal intención económica y efectiva de los deudores tributarios, se prescindirá, en la consideración del hecho imponible real, de las formas o estructuras jurídicas adoptadas, y se considerará la situación económica real.",
+        "En vía de interpretación no podrá crearse tributos, establecerse sanciones, concederse exoneraciones, ni extenderse las disposiciones tributarias a personas o supuestos distintos de los señalados en la ley."
+      ]
+    },
+    {
+      "from": "1996-09-23",
+      "norm": "ley-26663",
+      "text": [
+        "Al aplicar las normas tributarias podrá usarse todos los métodos de interpretación admitidos por el Derecho.",
+        "Para determinar la verdadera naturaleza del hecho imponible, la Superintendencia Nacional de Administración Tributaria - SUNAT- tomará en cuenta los actos, situaciones y relaciones económicas que efectivamente realicen, persigan o establezcan los deudores tributarios.",
+        "En vía de interpretación no podrá crearse tributos, establecerse sanciones, concederse exoneraciones, ni extenderse las disposiciones tributarias a personas o supuestos distintos de los señalados en la ley."
+      ]
+    },
+    {
+      "from": "2012-07-19",
+      "norm": "dleg-1121",
+      "text": [
+        "Al aplicar las normas tributarias podrá usarse todos los métodos de interpretación admitidos por el Derecho.",
+        "En vía de interpretación no podrá crearse tributos, establecerse sanciones, concederse exoneraciones, ni extenderse las disposiciones tributarias a personas o supuestos distintos de los señalados en la ley. Lo dispuesto en la Norma XVI no afecta lo señalado en el presente párrafo."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

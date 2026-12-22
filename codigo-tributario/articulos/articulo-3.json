@@ -1,0 +1,62 @@
+{
+  "id": "art-3",
+  "label": "Artículo 3",
+  "heading": {
+    "text": "Exigibilidad de la obligación tributaria",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1996-04-22",
+      "norm": "original",
+      "text": [
+        "La obligación tributaria es exigible:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-3-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "1. Cuando deba ser determinada por el deudor tributario, desde el día siguiente al vencimiento del plazo fijado por Ley o reglamento y, a falta de este plazo, a partir del décimo sexto día del mes siguiente al nacimiento de la obligación.",
+            "Tratándose de tributos administrados por la Superintendencia Nacional de Administración Tributaria - SUNAT, desde el día siguiente al vencimiento del plazo fijado en el Artículo 29 de este Código."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "1. Cuando deba ser determinada por el deudor tributario, desde el día siguiente al vencimiento del plazo fijado por Ley o reglamento y, a falta de este plazo, a partir del décimo sexto día del mes siguiente al nacimiento de la obligación.",
+            "Tratándose de tributos administrados por la SUNAT, desde el día siguiente al vencimiento del plazo fijado en el Artículo 29 de este Código o en la oportunidad prevista en las normas especiales en el supuesto contemplado en el inciso e) de dicho artículo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "2. Cuando deba ser determinada por la Administración Tributaria, desde el día siguiente al vencimiento del plazo para el pago que figure en la resolución que contenga la determinación de la deuda tributaria. A falta de este plazo, a partir del décimo sexto día siguiente al de su notificación."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "2. Cuando deba ser determinada por la Administración Tributaria, desde el día siguiente al vencimiento del plazo para el pago que figure en la resolución que contenga la determinación de la deuda tributaria. A falta de este plazo, a partir del décimo sexto día siguiente al de su notificación."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "art-48",
+  "label": "Artículo 48",
+  "heading": {
+    "text": "Momento en que se puede oponer la prescripción",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1996-04-22",
+      "norm": "original",
+      "text": [
+        "La prescripción puede oponerse en cualquier estado del procedimiento administrativo o judicial."
+      ]
+    },
+    {
+      "from": "2022-03-04",
+      "norm": "dleg-1528",
+      "text": [
+        "La prescripción puede oponerse en cualquier estado del procedimiento administrativo o proceso judicial. Si se solicita que se declare la prescripción en un procedimiento no contencioso, no puede oponerse esta en un procedimiento contencioso tributario en forma paralela, y viceversa.",
+        "En el caso que se encuentre en trámite un procedimiento en el que se haya invocado la prescripción y se inicie uno nuevo respecto del mismo tributo y/o infracción y período, se declarará la improcedencia del segundo procedimiento."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,419 @@
+{
+  "id": "art-85",
+  "label": "Artículo 85",
+  "heading": {
+    "text": "Reserva tributaria",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1996-04-22",
+      "norm": "original",
+      "text": [
+        "Tendrá carácter de información reservada, y únicamente podrá ser utilizada por la Administración Tributaria, para sus fines propios, la cuantía y la fuente de las rentas, los gastos, la base imponible o, cualesquiera otros datos relativos a ellos, cuando estén contenidos en las declaraciones e informaciones que obtenga por cualquier medio de los contribuyentes, responsables o terceros.",
+        "Los órganos de la Administración Tributaria podrán intercambiar, entre sí, la información reservada que requieran para el cumplimiento de sus fines propios, previa solicitud del jefe del órgano solicitante, y bajo su responsabilidad.",
+        "Están exceptuados de la reserva tributaria:"
+      ]
+    },
+    {
+      "from": "2004-02-06",
+      "norm": "dleg-953",
+      "text": [
+        "Tendrá carácter de información reservada, y únicamente podrá ser utilizada por la Administración Tributaria, para sus fines propios, la cuantía y la fuente de las rentas, los gastos, la base imponible o, cualesquiera otros datos relativos a ellos, cuando estén contenidos en las declaraciones e informaciones que obtenga por cualquier medio de los contribuyentes, responsables o terceros, así como la tramitación de las denuncias a que se refiere el Artículo 192.",
+        "Constituyen excepciones a la reserva tributaria:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-85-inc-a",
+      "label": "Inciso a",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "a) Las exhibiciones de documentos y declaraciones que ordene el Poder Judicial en los procedimientos sobre tributos, alimentos, disolución de la sociedad conyugal o en los procesos penales; el Fiscal de la Nación en los casos de presunción de delito; y la Comisión de Fiscalización o de las Comisiones Investigadoras del Congreso, con acuerdo de la comisión respectiva, con arreglo a ley y siempre que se refieran al caso investigado."
+          ]
+        },
+        {
+          "from": "1999-01-01",
+          "norm": "ley-27038",
+          "text": [
+            "a) Las exhibiciones de documentos y declaraciones que ordene el Poder Judicial en los procedimientos sobre tributos, alimentos, disolución de la sociedad conyugal o en los procesos penales; el Fiscal de la Nación en los casos de presunción de delito; y la Comisión de Fiscalización o de las Comisiones Investigadoras del Congreso, con acuerdo de la comisión respectiva, con arreglo a ley y siempre que se refieran al caso investigado."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "a) Las solicitudes de información, exhibiciones de documentos y declaraciones tributarias que ordene el Poder Judicial, el Fiscal de la Nación en los casos de presunción de delito, o las Comisiones investigadoras del Congreso, con acuerdo de la comisión respectiva y siempre que se refiera al caso investigado.",
+            "Se tendrá por cumplida la exhibición si la Administración Tributaria remite copias completas de los documentos ordenados debidamente autenticadas por Fedatario."
+          ]
+        },
+        {
+          "from": "2007-04-01",
+          "norm": "dleg-981",
+          "text": [
+            "a) Las solicitudes de información, exhibiciones de documentos y declaraciones tributarias que ordene el Poder Judicial, el Fiscal de la Nación en los casos de presunción de delito, o las Comisiones investigadoras del Congreso, con acuerdo de la comisión respectiva y siempre que se refiera al caso investigado.",
+            "Se tendrá por cumplida la exhibición si la Administración Tributaria remite copias completas de los documentos ordenados debidamente autenticadas por Fedatario."
+          ]
+        },
+        {
+          "from": "2016-12-11",
+          "norm": "dleg-1263",
+          "text": [
+            "a) Las solicitudes de información, exhibiciones de documentos y declaraciones tributarias que ordene el Poder Judicial, el Fiscal de la Nación en los casos de presunción de delito, o las Comisiones investigadoras del Congreso, con acuerdo de la comisión respectiva y siempre que se refiera al caso investigado.",
+            "Se tendrá por cumplida la exhibición si la Administración Tributaria remite copias completas de los documentos ordenados debidamente autenticadas por Fedatario."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-85-inc-b",
+      "label": "Inciso b",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "b) Los expedientes de procedimientos tributarios respecto de los cuales hubiera recaído resolución que ha quedado consentida, cuando sea autorizado por la Administración Tributaria."
+          ]
+        },
+        {
+          "from": "1999-01-01",
+          "norm": "ley-27038",
+          "text": [
+            "b) Los expedientes de procedimientos tributarios respecto de los cuales hubiera recaído resolución que ha quedado consentida, cuando sea autorizado por la Administración Tributaria."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "b) Los expedientes de procedimientos tributarios respecto de los cuales hubiera recaído resolución que ha quedado consentida, siempre que sea con fines de investigación o estudio académico y sea autorizado por la Administración Tributaria"
+          ]
+        },
+        {
+          "from": "2007-04-01",
+          "norm": "dleg-981",
+          "text": [
+            "b) Los expedientes de procedimientos tributarios respecto de los cuales hubiera recaído resolución que ha quedado consentida, siempre que sea con fines de investigación o estudio académico y sea autorizado por la Administración Tributaria"
+          ]
+        },
+        {
+          "from": "2016-12-11",
+          "norm": "dleg-1263",
+          "text": [
+            "b) Los expedientes de procedimientos tributarios respecto de los cuales hubiera recaído resolución que ha quedado consentida, siempre que sea con fines de investigación o estudio académico y sea autorizado por la Administración Tributaria"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-85-inc-c",
+      "label": "Inciso c",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "c) La publicación que realice la Administración Tributaria de los datos estadísticos, siempre que por su carácter global no permita la individualización de declaraciones, informaciones, cuentas o personas."
+          ]
+        },
+        {
+          "from": "1999-01-01",
+          "norm": "ley-27038",
+          "text": [
+            "c) La publicación que realice la Administración Tributaria de los datos estadísticos, siempre que por su carácter global no permita la individualización de declaraciones, informaciones, cuentas o personas."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "c) La publicación que realice la Administración Tributaria de los datos estadísticos, siempre que por su carácter global no permita la individualización de declaraciones, informaciones, cuentas o personas."
+          ]
+        },
+        {
+          "from": "2007-04-01",
+          "norm": "dleg-981",
+          "text": [
+            "c) La publicación que realice la Administración Tributaria de los datos estadísticos, siempre que por su carácter global no permita la individualización de declaraciones, informaciones, cuentas o personas."
+          ]
+        },
+        {
+          "from": "2016-12-11",
+          "norm": "dleg-1263",
+          "text": [
+            "c) La publicación que realice la Administración Tributaria de los datos estadísticos, siempre que por su carácter global no permita la individualización de declaraciones, informaciones, cuentas o personas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-85-inc-d",
+      "label": "Inciso d",
+      "versions": [
+        {
+          "from": "1999-01-01",
+          "norm": "ley-27038",
+          "text": [
+            "d) Las publicaciones sobre operaciones de Comercio Exterior, que realice la Superintendencia Nacional de Aduanas - ADUANAS, en lo referido a la información consignada en la Declaración Única de Importación (DUI). Por Decreto Supremo se regulará los alcances de este inciso."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "d) La información de los terceros independientes utilizados como comparables por la Administración Tributaria en actos administrativos que sean el resultado de la aplicación de las normas de precios de transferencia.",
+            "Esta información solamente podrá ser revelada en el supuesto previsto en el numeral 18 del Artículo 62 y ante las autoridades administrativas y el Poder Judicial, cuando los actos de la Administración Tributaria sean objeto de impugnación."
+          ],
+          "status": "replaced"
+        },
+        {
+          "from": "2007-04-01",
+          "norm": "dleg-981",
+          "text": [
+            "d) La información de los terceros independientes utilizados como comparables por la Administración Tributaria en actos administrativos que sean el resultado de la aplicación de las normas de precios de transferencia.",
+            "Esta información solamente podrá ser revelada en el supuesto previsto en el numeral 18 del Artículo 62 y ante las autoridades administrativas y el Poder Judicial, cuando los actos de la Administración Tributaria sean objeto de impugnación."
+          ]
+        },
+        {
+          "from": "2016-12-11",
+          "norm": "dleg-1263",
+          "text": [
+            "d) La información de los terceros independientes utilizados como comparables por la Administración Tributaria en actos administrativos que sean el resultado de la aplicación de las normas de precios de transferencia.",
+            "Esta información solamente podrá ser revelada en el supuesto previsto en el numeral 18 del Artículo 62 y ante las autoridades administrativas y el Poder Judicial, cuando los actos de la Administración Tributaria sean objeto de impugnación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-85-inc-e",
+      "label": "Inciso e",
+      "versions": [
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "e) Las publicaciones sobre Comercio Exterior que efectúe la SUNAT, respecto a la información contenida en las declaraciones referidas a los regímenes y operaciones aduaneras consignadas en los formularios correspondientes aprobados por dicha entidad y en los documentos anexos a tales declaraciones. Por decreto supremo se regulará los alcances de este inciso y se precisará la información susceptible de ser publicada."
+          ]
+        },
+        {
+          "from": "2007-04-01",
+          "norm": "dleg-981",
+          "text": [
+            "e) Las publicaciones sobre Comercio Exterior que efectúe la SUNAT, respecto a la información contenida en las declaraciones referidas a los regímenes y operaciones aduaneras consignadas en los formularios correspondientes aprobados por dicha entidad y en los documentos anexos a tales declaraciones. Por decreto supremo se regulará los alcances de este inciso y se precisará la información susceptible de ser publicada."
+          ]
+        },
+        {
+          "from": "2016-12-11",
+          "norm": "dleg-1263",
+          "text": [
+            "e) Las publicaciones sobre Comercio Exterior que efectúe la SUNAT, respecto a la información contenida en las declaraciones referidas a los regímenes y operaciones aduaneras consignadas en los formularios correspondientes aprobados por dicha entidad y en los documentos anexos a tales declaraciones. Por decreto supremo se regulará los alcances de este inciso y se precisará la información susceptible de ser publicada."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-85-inc-f",
+      "label": "Inciso f",
+      "versions": [
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "f) La información que solicite el Gobierno Central respecto de sus propias acreencias, pendientes o canceladas, por tributos cuya recaudación se encuentre a cargo de la SUNAT, siempre que su necesidad se justifique por norma con rango de Ley o por Decreto Supremo.",
+            "Se encuentra comprendida en el presente inciso entre otras:",
+            "1. La información que sobre las referidas acreencias requiera el Gobierno Central, con la finalidad de distribuir el canon correspondiente.",
+            "Dicha información será entregada al Ministerio de Economía y Finanzas, en representación del Gobierno Central, previa autorización del Superintendente Nacional de Administración Tributaria.",
+            "2. La información requerida por las dependencias competentes del Gobierno Central para la defensa de los intereses del Estado Peruano en procesos judiciales o arbitrales en los cuales este último sea parte. La solicitud de información será presentada por el titular de la dependencia competente del Gobierno Central a través del Ministerio de Economía y Finanzas para la expedición del Decreto Supremo habilitante. Asimismo la entrega de dicha información se realizará a través del referido Ministerio."
+          ]
+        },
+        {
+          "from": "2007-04-01",
+          "norm": "dleg-981",
+          "text": [
+            "f) La información que solicite el Gobierno Central respecto de sus propias acreencias, pendientes o canceladas, por tributos cuya recaudación se encuentre a cargo de la SUNAT, siempre que su necesidad se justifique por norma con rango de Ley o por Decreto Supremo.",
+            "Se encuentra comprendida en el presente inciso entre otras:",
+            "1. La información que sobre las referidas acreencias requiera el Gobierno Central, con la finalidad de distribuir el canon correspondiente.",
+            "Dicha información será entregada al Ministerio de Economía y Finanzas, en representación del Gobierno Central, previa autorización del Superintendente Nacional de Administración Tributaria.",
+            "2. La información requerida por las dependencias competentes del Gobierno Central para la defensa de los intereses del Estado Peruano en procesos judiciales o arbitrales en los cuales este último sea parte. La solicitud de información será presentada por el titular de la dependencia competente del Gobierno Central a través del Ministerio de Economía y Finanzas para la expedición del Decreto Supremo habilitante. Asimismo la entrega de dicha información se realizará a través del referido Ministerio."
+          ]
+        },
+        {
+          "from": "2016-12-11",
+          "norm": "dleg-1263",
+          "text": [
+            "f) La información que solicite el Gobierno Central respecto de sus propias acreencias, pendientes o canceladas, por tributos cuya recaudación se encuentre a cargo de la SUNAT, siempre que su necesidad se justifique por norma con rango de Ley o por Decreto Supremo.",
+            "Se encuentra comprendida en el presente inciso entre otras:",
+            "1. La información que sobre las referidas acreencias requiera el Gobierno Central, con la finalidad de distribuir el canon correspondiente.",
+            "Dicha información será entregada al Ministerio de Economía y Finanzas, en representación del Gobierno Central, previa autorización del Superintendente Nacional de Administración Tributaria.",
+            "2. La información requerida por las dependencias competentes del Gobierno Central para la defensa de los intereses del Estado Peruano en procesos judiciales o arbitrales en los cuales este último sea parte. La solicitud de información será presentada por el titular de la dependencia competente del Gobierno Central a través del Ministerio de Economía y Finanzas para la expedición del Decreto Supremo habilitante. Asimismo la entrega de dicha información se realizará a través del referido Ministerio."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-85-inc-g",
+      "label": "Inciso g",
+      "versions": [
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "g) La información reservada que intercambien los órganos de la Administración Tributaria, y que requieran para el cumplimiento de sus fines propios, previa solicitud del jefe del órgano solicitante y bajo su responsabilidad."
+          ]
+        },
+        {
+          "from": "2007-04-01",
+          "norm": "dleg-981",
+          "text": [
+            "g) La información reservada que intercambien los órganos de la Administración Tributaria, y que requieran para el cumplimiento de sus fines propios, previa solicitud del jefe del órgano solicitante y bajo su responsabilidad."
+          ]
+        },
+        {
+          "from": "2016-12-11",
+          "norm": "dleg-1263",
+          "text": [
+            "g) La información reservada que intercambien los órganos de la Administración Tributaria, y que requieran para el cumplimiento de sus fines propios, previa solicitud del jefe del órgano solicitante y bajo su responsabilidad."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-85-inc-h",
+      "label": "Inciso h",
+      "versions": [
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "h) La información reservada que se intercambie con las Administraciones Tributarias de otros países en cumplimiento de lo acordado en convenios internacionales."
+          ]
+        },
+        {
+          "from": "2007-04-01",
+          "norm": "dleg-981",
+          "text": [
+            "h) La información reservada que se intercambie con las Administraciones Tributarias de otros países en cumplimiento de lo acordado en convenios internacionales."
+          ]
+        },
+        {
+          "from": "2016-12-11",
+          "norm": "dleg-1263",
+          "text": [
+            "h) La información reservada que se intercambie con las Administraciones Tributarias de otros países en cumplimiento de lo acordado en convenios internacionales."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-85-inc-i",
+      "label": "Inciso i",
+      "versions": [
+        {
+          "from": "2007-04-01",
+          "norm": "dleg-981",
+          "text": [
+            "i) La información que requiera el Ministerio de Economía y Finanzas, para evaluar, diseñar, implementar, dirigir y controlar los asuntos relativos a la política tributaria y arancelaria. En ningún caso la información requerida permitirá la identificación de los contribuyentes."
+          ]
+        },
+        {
+          "from": "2016-12-11",
+          "norm": "dleg-1263",
+          "text": [
+            "i) La información que requiera el Ministerio de Economía y Finanzas, para evaluar, diseñar, implementar, dirigir y controlar los asuntos relativos a la política tributaria y arancelaria. En ningún caso la información requerida permitirá la identificación de los contribuyentes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-85-inc-j",
+      "label": "Inciso j",
+      "versions": [
+        {
+          "from": "2016-12-11",
+          "norm": "dleg-1263",
+          "text": [
+            "j) La información que requieran las entidades públicas a cargo del otorgamiento de prestaciones asistenciales, económicas o previsionales, cuando dicho otorgamiento se encuentre supeditado al cumplimiento de la declaración y/o pago de tributos cuya administración ha sido encargada a la Superintendencia Nacional de Aduanas y de Administración Tributaria. En estos casos la solicitud de información será presentada por el titular de la entidad y bajo su responsabilidad."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-85-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1996-04-22",
+        "norm": "original",
+        "text": [
+          "Adicionalmente, a juicio del jefe del órgano administrador de tributos, la Administración Tributaria, mediante Resolución de Superintendencia o norma de rango similar, podrá incluir dentro de la reserva tributaria determinados datos que el contribuyente proporcione a la Administración Tributaria a efecto que se le otorgue el Registro Unico de Contribuyentes (RUC), y en general, cualquier otra información que obtenga de los contribuyentes, responsables o terceros. En virtud a dicha facultad no podrá incluirse dentro de la reserva tributaria:",
+          "1. La publicación que realice la Administración Tributaria de los contribuyentes y/o responsables, sus representantes legales, así como los tributos determinados por los citados contribuyentes y/o responsables, los montos pagados, las deudas tributarias materia de fraccionamiento y/o aplazamiento, y su deuda exigible, entendiéndose por esta última, aquélla a la que se refiere el Artículo 115. La publicación podrá incluir el nombre comercial del contribuyente y/o responsable, si lo tuviera.",
+          "2. La publicación de los datos estadísticos que realice la Administración Tributaria, siempre que por su carácter general no permitan la individualización de declaraciones, informaciones, cuentas o personas.",
+          "3. La información que solicite el Gobierno Central respecto de sus propias acreencias, pendientes o canceladas, por tributos cuya recaudación se encuentre a cargo de la Superintendencia Nacional de Administración Tributaria - SUNAT o la Superintendencia Nacional de Administración de Aduanas - ADUANAS, siempre que su necesidad se justifique por norma con rango de Ley o por Decreto Supremo.",
+          "Se encuentra comprendida en el presente numeral, la información que sobre las referidas acreencias requiera el Gobierno Central, con la finalidad de distribuir el canon minero.",
+          "Dicha información será entregada al Ministerio de Economía y Finanzas, en representación del Gobierno Central, previa autorización del Superintendente del órgano de la Administración Tributaria correspondiente.",
+          "La Administración Tributaria no se encuentra obligada a proporcionar a los contribuyentes, responsables o terceros la información que pueda ser materia de publicación al amparo de los numerales 1 y 2 del presente artículo.",
+          "La obligación de mantener la reserva tributaria se extiende a quienes accedan a la información calificada como reservada en virtud a lo establecido en el presente artículo, inclusive a las entidades del sistema bancario y financiero que celebren convenios con la Administración Tributaria de acuerdo al Artículo 55, quienes no podrán utilizarla para sus fines propios.",
+          "No incurren en responsabilidad los funcionarios y empleados de la Administración Tributaria que divulguen información no reservada en virtud a lo establecido en el presente artículo, ni aquéllos que se abstengan de proporcionar información por estar comprendida en la reserva tributaria."
+        ]
+      },
+      {
+        "from": "1999-01-01",
+        "norm": "ley-27038",
+        "text": [
+          "Adicionalmente, a juicio del jefe del órgano administrador de tributos, la Administración Tributaria, mediante Resolución de Superintendencia o norma de rango similar, podrá incluir dentro de la reserva tributaria determinados datos que el contribuyente proporcione a la Administración Tributaria a efecto que se le otorgue el Registro Unico de Contribuyentes (RUC), y en general, cualquier otra información que obtenga de los contribuyentes, responsables o terceros. En virtud a dicha facultad no podrá incluirse dentro de la reserva tributaria:",
+          "1. La publicación que realice la Administración Tributaria de los contribuyentes y/o responsables, sus representantes legales, así como los tributos determinados por los citados contribuyentes y/o responsables, los montos pagados, las deudas tributarias materia de fraccionamiento y/o aplazamiento, y su deuda exigible, entendiéndose por esta última, aquélla a la que se refiere el Artículo 115. La publicación podrá incluir el nombre comercial del contribuyente y/o responsable, si lo tuviera.",
+          "2. La publicación de los datos estadísticos que realice la Administración Tributaria, siempre que por su carácter general no permitan la individualización de declaraciones, informaciones, cuentas o personas.",
+          "3. La información que solicite el Gobierno Central respecto de sus propias acreencias, pendientes o canceladas, por tributos cuya recaudación se encuentre a cargo de la Superintendencia Nacional de Administración Tributaria - SUNAT o la Superintendencia Nacional de Administración de Aduanas - ADUANAS, siempre que su necesidad se justifique por norma con rango de Ley o por Decreto Supremo.",
+          "Se encuentra comprendida en el presente numeral, la información que sobre las referidas acreencias requiera el Gobierno Central, con la finalidad de distribuir el canon minero.",
+          "Dicha información será entregada al Ministerio de Economía y Finanzas, en representación del Gobierno Central, previa autorización del Superintendente del órgano de la Administración Tributaria correspondiente.",
+          "La Administración Tributaria no se encuentra obligada a proporcionar a los contribuyentes, responsables o terceros la información que pueda ser materia de publicación al amparo de los numerales 1 y 2 del presente artículo.",
+          "La obligación de mantener la reserva tributaria se extiende a quienes accedan a la información calificada como reservada en virtud a lo establecido en el presente artículo, inclusive a las entidades del sistema bancario y financiero que celebren convenios con la Administración Tributaria de acuerdo al Artículo 55, quienes no podrán utilizarla para sus fines propios.",
+          "No incurren en responsabilidad los funcionarios y empleados de la Administración Tributaria que divulguen información no reservada en virtud a lo establecido en el presente artículo, ni aquéllos que se abstengan de proporcionar información por estar comprendida en la reserva tributaria."
+        ]
+      },
+      {
+        "from": "2004-02-06",
+        "norm": "dleg-953",
+        "text": [
+          "La obligación de mantener la reserva tributaria se extiende a quienes accedan a la información calificada como reservada en virtud a lo establecido en el presente artículo, inclusive a las entidades del sistema bancario y financiero que celebren convenios con la Administración Tributaria de acuerdo al Artículo 55, quienes no podrán utilizarla para sus fines propios.",
+          "Adicionalmente, a juicio del jefe del órgano administrador de tributos, la Administración Tributaria, mediante Resolución de Superintendencia o norma de rango similar, podrá incluir dentro de la reserva tributaria determinados datos que el sujeto obligado a inscribirse en el Registro Único de Contribuyentes (RUC) proporcione a la Administración Tributaria a efecto que se le otorgue dicho número, y en general, cualquier otra información que obtenga de dicho sujeto o de terceros. En virtud a dicha facultad no podrá incluirse dentro de la reserva tributaria:",
+          "1. La publicación que realice la Administración Tributaria de los contribuyentes y/o responsables, sus representantes legales, así como los tributos determinados por los citados contribuyentes y/o responsables, los montos pagados, las deudas tributarias materia de fraccionamiento y/o aplazamiento, y su deuda exigible, entendiéndose por esta última, aquélla a la que se refiere el Artículo 115. La publicación podrá incluir el nombre comercial del contribuyente y/o responsable, si lo tuviera.",
+          "2. La publicación de los datos estadísticos que realice la Administración Tributaria tanto en lo referido a tributos internos como a operaciones de comercio exterior, siempre que por su carácter general no permitan la individualización de declaraciones, informaciones, cuentas o personas.",
+          "Sin embargo, la Administración Tributaria no se encuentra obligada a proporcionar a los contribuyentes, responsables o terceros la información que pueda ser materia de publicación al amparo de los numerales 1 y 2 del presente artículo.",
+          "No incurren en responsabilidad los funcionarios y empleados de la Administración Tributaria que divulguen información no reservada en virtud a lo establecido en el presente artículo, ni aquéllos que se abstengan de proporcionar información por estar comprendida en la reserva tributaria."
+        ]
+      },
+      {
+        "from": "2007-04-01",
+        "norm": "dleg-981",
+        "text": [
+          "La obligación de mantener la reserva tributaria se extiende a quienes accedan a la información calificada como reservada en virtud a lo establecido en el presente artículo, inclusive a las entidades del sistema bancario y financiero que celebren convenios con la Administración Tributaria de acuerdo al Artículo 55, quienes no podrán utilizarla para sus fines propios.",
+          "Adicionalmente, a juicio del jefe del órgano administrador de tributos, la Administración Tributaria, mediante Resolución de Superintendencia o norma de rango similar, podrá incluir dentro de la reserva tributaria determinados datos que el sujeto obligado a inscribirse en el Registro Único de Contribuyentes (RUC) proporcione a la Administración Tributaria a efecto que se le otorgue dicho número, y en general, cualquier otra información que obtenga de dicho sujeto o de terceros. En virtud a dicha facultad no podrá incluirse dentro de la reserva tributaria:",
+          "1. La publicación que realice la Administración Tributaria de los contribuyentes y/o responsables, sus representantes legales, así como los tributos determinados por los citados contribuyentes y/o responsables, los montos pagados, las deudas tributarias materia de fraccionamiento y/o aplazamiento, y su deuda exigible, entendiéndose por esta última, aquélla a la que se refiere el Artículo 115. La publicación podrá incluir el nombre comercial del contribuyente y/o responsable, si lo tuviera.",
+          "2. La publicación de los datos estadísticos que realice la Administración Tributaria tanto en lo referido a tributos internos como a operaciones de comercio exterior, siempre que por su carácter general no permitan la individualización de declaraciones, informaciones, cuentas o personas.",
+          "Sin embargo, la Administración Tributaria no se encuentra obligada a proporcionar a los contribuyentes, responsables o terceros la información que pueda ser materia de publicación al amparo de los numerales 1 y 2 del presente artículo.",
+          "No incurren en responsabilidad los funcionarios y empleados de la Administración Tributaria que divulguen información no reservada en virtud a lo establecido en el presente artículo, ni aquéllos que se abstengan de proporcionar información por estar comprendida en la reserva tributaria."
+        ]
+      },
+      {
+        "from": "2016-12-11",
+        "norm": "dleg-1263",
+        "text": [
+          "La obligación de mantener la reserva tributaria se extiende a quienes accedan a la información calificada como reservada en virtud a lo establecido en el presente artículo, inclusive a las entidades del sistema bancario y financiero que celebren convenios con la Administración Tributaria de acuerdo al Artículo 55, quienes no podrán utilizarla para sus fines propios.",
+          "Adicionalmente, a juicio del jefe del órgano administrador de tributos, la Administración Tributaria, mediante Resolución de Superintendencia o norma de rango similar, podrá incluir dentro de la reserva tributaria determinados datos que el sujeto obligado a inscribirse en el Registro Único de Contribuyentes (RUC) proporcione a la Administración Tributaria a efecto que se le otorgue dicho número, y en general, cualquier otra información que obtenga de dicho sujeto o de terceros. En virtud a dicha facultad no podrá incluirse dentro de la reserva tributaria:",
+          "1. La publicación que realice la Administración Tributaria de los contribuyentes y/o responsables, sus representantes legales, así como los tributos determinados por los citados contribuyentes y/o responsables, los montos pagados, las deudas tributarias materia de fraccionamiento y/o aplazamiento, y su deuda exigible, entendiéndose por esta última, aquélla a la que se refiere el Artículo 115. La publicación podrá incluir el nombre comercial del contribuyente y/o responsable, si lo tuviera.",
+          "2. La publicación de los datos estadísticos que realice la Administración Tributaria tanto en lo referido a tributos internos como a operaciones de comercio exterior, siempre que por su carácter general no permitan la individualización de declaraciones, informaciones, cuentas o personas.",
+          "Sin embargo, la Administración Tributaria no se encuentra obligada a proporcionar a los contribuyentes, responsables o terceros la información que pueda ser materia de publicación al amparo de los numerales 1 y 2 del presente artículo.",
+          "No incurren en responsabilidad los funcionarios y empleados de la Administración Tributaria que divulguen información no reservada en virtud a lo establecido en el presente artículo, ni aquéllos que se abstengan de proporcionar información por estar comprendida en la reserva tributaria."
+        ]
+      }
+    ]
+  }
+}

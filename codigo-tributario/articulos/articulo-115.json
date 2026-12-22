@@ -1,0 +1,316 @@
+{
+  "id": "art-115",
+  "label": "Artículo 115",
+  "heading": {
+    "text": "Deuda exigible en cobranza coactiva",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1996-04-22",
+      "norm": "original",
+      "text": [
+        "La deuda exigible dará lugar a las acciones de coerción para su cobranza. A este fin se considera deuda exigible:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-115-inc-a",
+      "label": "Inciso a",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "a) La establecida mediante Resolución de Determinación o de Multa emitidas por la Administración y no reclamadas en el plazo de ley."
+          ]
+        },
+        {
+          "from": "1999-01-01",
+          "norm": "ley-27038",
+          "text": [
+            "a) La establecida mediante Resolución de Determinación o de Multa notificadas por la Administración y no reclamadas en el plazo de ley."
+          ]
+        },
+        {
+          "from": "2000-08-01",
+          "norm": "ley-27335",
+          "text": [
+            "a) La establecida mediante Resolución de Determinación o de Multa notificadas por la Administración y no reclamadas en el plazo de ley."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "a) La establecida mediante Resolución de Determinación o de Multa notificadas por la Administración y no reclamadas en el plazo de ley."
+          ]
+        },
+        {
+          "from": "2006-12-25",
+          "norm": "dleg-969",
+          "text": [
+            "a) La establecida mediante Resolución de Determinación o de Multa o la contenida en la Resolución de pérdida del fraccionamiento notificadas por la Administración y no reclamadas en el plazo de ley. En el supuesto de la resolución de pérdida de fraccionamiento se mantendrá la condición de deuda exigible si efectuándose la reclamación dentro del plazo, no se continúa con el pago de las cuotas de fraccionamiento."
+          ]
+        },
+        {
+          "from": "2014-11-17",
+          "norm": "ley-30264",
+          "text": [
+            "a) La establecida mediante Resolución de Determinación o de Multa o la contenida en la Resolución de pérdida del fraccionamiento notificadas por la Administración y no reclamadas en el plazo de ley. En el supuesto de la resolución de pérdida de fraccionamiento se mantendrá la condición de deuda exigible si efectuándose la reclamación dentro del plazo, no se continúa con el pago de las cuotas de fraccionamiento."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-115-inc-b",
+      "label": "Inciso b",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "b) La establecida por resolución no apelada en el plazo de ley, o por Resolución del Tribunal Fiscal."
+          ]
+        },
+        {
+          "from": "1999-01-01",
+          "norm": "ley-27038",
+          "text": [
+            "b) La establecida por Resolución no apelada en el plazo de ley, o por Resolución del Tribunal Fiscal."
+          ]
+        },
+        {
+          "from": "2000-08-01",
+          "norm": "ley-27335",
+          "text": [
+            "b) La establecida por Resolución no apelada en el plazo de ley, o por Resolución del Tribunal Fiscal."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "b) La establecida por Resolución no apelada en el plazo de ley, o por Resolución del Tribunal Fiscal."
+          ]
+        },
+        {
+          "from": "2006-12-25",
+          "norm": "dleg-969",
+          "text": [
+            "b) La establecida mediante Resolución de Determinación o de Multa reclamadas fuera del plazo establecido para la interposición del recurso, siempre que no se cumpla con presentar la Carta Fianza respectiva conforme con lo dispuesto en el Artículo 137."
+          ],
+          "status": "replaced"
+        },
+        {
+          "from": "2014-11-17",
+          "norm": "ley-30264",
+          "text": [
+            "b) La establecida mediante Resolución de Determinación o de Multa reclamadas fuera del plazo establecido para la interposición del recurso, siempre que no se cumpla con presentar la Carta Fianza respectiva conforme con lo dispuesto en el Artículo 137."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-115-inc-c",
+      "label": "Inciso c",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "c) La constituida por las cuotas de amortización de la deuda materia de aplazamiento o fraccionamiento pendientes de pago, cuando se incumplen las condiciones bajo las cuales se otorgó ese beneficio."
+          ]
+        },
+        {
+          "from": "1999-01-01",
+          "norm": "ley-27038",
+          "text": [
+            "c) La constituida por la amortización e intereses de la deuda materia de aplazamiento o fraccionamiento pendientes de pago, cuando se incumplen las condiciones bajo las cuales se otorgó ese beneficio."
+          ]
+        },
+        {
+          "from": "2000-08-01",
+          "norm": "ley-27335",
+          "text": [
+            "c) La constituida por la amortización e intereses de la deuda materia de aplazamiento o fraccionamiento pendientes de pago, cuando se incumplen las condiciones bajo las cuales se otorgó ese beneficio."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "c) La constituida por la amortización e intereses de la deuda materia de aplazamiento o fraccionamiento pendientes de pago, cuando se incumplen las condiciones bajo las cuales se otorgó ese beneficio."
+          ]
+        },
+        {
+          "from": "2006-12-25",
+          "norm": "dleg-969",
+          "text": [
+            "c) La establecida por Resolución no apelada en el plazo de ley, o apelada fuera del plazo legal, siempre que no se cumpla con presentar la Carta Fianza respectiva conforme con lo dispuesto en el Artículo 146, o la establecida por Resolución del Tribunal Fiscal."
+          ],
+          "status": "replaced"
+        },
+        {
+          "from": "2014-11-17",
+          "norm": "ley-30264",
+          "text": [
+            "c) La establecida por Resolución no apelada en el plazo de ley, o apelada fuera del plazo legal, siempre que no se cumpla con presentar la Carta Fianza respectiva conforme con lo dispuesto en el Artículo 146, o la establecida por Resolución del Tribunal Fiscal."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-115-inc-d",
+      "label": "Inciso d",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "d) La que conste en una Orden de Pago emitida conforme a ley."
+          ]
+        },
+        {
+          "from": "1999-01-01",
+          "norm": "ley-27038",
+          "text": [
+            "d) La que conste en Orden de Pago notificada conforme a ley."
+          ]
+        },
+        {
+          "from": "2000-08-01",
+          "norm": "ley-27335",
+          "text": [
+            "d) La que conste en Orden de Pago notificada conforme a ley."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "d) La que conste en Orden de Pago notificada conforme a ley."
+          ]
+        },
+        {
+          "from": "2006-12-25",
+          "norm": "dleg-969",
+          "text": [
+            "d) La que conste en Orden de Pago notificada conforme a ley."
+          ]
+        },
+        {
+          "from": "2014-11-17",
+          "norm": "ley-30264",
+          "text": [
+            "d) La que conste en Orden de Pago notificada conforme a ley."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-115-inc-e",
+      "label": "Inciso e",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "e) Las costas y los gastos en que la Administración hubiere incurrido en el procedimiento de cobranza coactiva."
+          ]
+        },
+        {
+          "from": "1999-01-01",
+          "norm": "ley-27038",
+          "text": [
+            "e) Las costas y los gastos en que la Administración hubiera incurrido en el procedimiento de cobranza coactiva."
+          ]
+        },
+        {
+          "from": "2000-08-01",
+          "norm": "ley-27335",
+          "text": [
+            "e) Las costas y los gastos en que la Administración hubiera incurrido, tanto en el procedimiento de cobranza coactiva, como en la aplicación de sanciones no pecuniarias de conformidad con las normas vigentes."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "e) Las costas y los gastos en que la Administración hubiera incurrido en el Procedimiento de Cobranza Coactiva y en la aplicación de sanciones no pecuniarias de conformidad con las normas vigentes."
+          ]
+        },
+        {
+          "from": "2006-12-25",
+          "norm": "dleg-969",
+          "text": [
+            "e) Las costas y los gastos en que la Administración hubiera incurrido en el Procedimiento de Cobranza Coactiva, y en la aplicación de sanciones no pecuniarias de conformidad con las normas vigentes."
+          ]
+        },
+        {
+          "from": "2014-11-17",
+          "norm": "ley-30264",
+          "text": [
+            "e) Las costas y los gastos en que la Administración hubiera incurrido en el Procedimiento de Cobranza Coactiva, y en la aplicación de sanciones no pecuniarias de conformidad con las normas vigentes."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-115-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1996-04-22",
+        "norm": "original",
+        "text": [
+          "Las costas se liquidarán ciñéndose al Arancel de Costas del Procedimiento de Cobranza Coactiva que elaborará la Administración, bajo responsabilidad que el ejecutado pueda exigir el reintegro de cualquier exceso.",
+          "Los gastos deberán estar debidamente sustentados mediante la documentación correspondiente."
+        ]
+      },
+      {
+        "from": "1999-01-01",
+        "norm": "ley-27038",
+        "text": [
+          "El monto de las costas a ser cobradas será el establecido en el Arancel de Costas del Procedimiento de Cobranza Coactiva que laborará la Administración, bajo responsabilidad que el ejecutado pueda exigir el reintegro de cualquier exceso.",
+          "Los gastos deberán estar debidamente sustentados mediante la documentación correspondiente."
+        ]
+      },
+      {
+        "from": "2000-08-01",
+        "norm": "ley-27335",
+        "text": [
+          "Para el cobro de las costas se requiere que éstas se encuentren fijadas en el Arancel de Costas del Procedimiento de Cobranza Coactiva que se apruebe mediante resolución de la Administración Tributaria; mientras que para el cobro de los gastos se requiere que éstos se encuentren sustentados con la documentación correspondiente. Cualquier pago indebido o en exceso de ambos conceptos será devuelto por la Administración Tributaria."
+        ]
+      },
+      {
+        "from": "2004-02-06",
+        "norm": "dleg-953",
+        "text": [
+          "También es deuda exigible coactivamente, los gastos incurridos en las medidas cautelares previas trabadas al amparo de lo dispuesto en los Artículos 56 al 58 siempre que se hubiera iniciado el Procedimiento de Cobranza Coactiva conforme a lo dispuesto en el primer párrafo del Artículo 117, respecto de la deuda tributaria comprendida en las mencionadas medidas.",
+          "Para el cobro de las costas se requiere que éstas se encuentren fijadas en el Arancel de Costas del Procedimiento de Cobranza Coactiva que se apruebe mediante resolución de la Administración Tributaria; mientras que para el cobro de los gastos se requiere que éstos se encuentren sustentados con la documentación correspondiente. Cualquier pago indebido o en exceso de ambos conceptos será devuelto por la Administración Tributaria."
+        ]
+      },
+      {
+        "from": "2006-12-25",
+        "norm": "dleg-969",
+        "text": [
+          "También es deuda exigible coactivamente, los gastos incurridos en las medidas cautelares previas trabadas al amparo de lo dispuesto en los Artículos 56 al 58 siempre que se hubiera iniciado el Procedimiento de Cobranza Coactiva conforme con lo dispuesto en el primer párrafo del Artículo 117, respecto de la deuda tributaria comprendida en las mencionadas medidas.",
+          "Para el cobro de las costas se requiere que éstas se encuentren fijadas en el Arancel de Costas del Procedimiento de Cobranza Coactiva que se apruebe mediante resolución de la Administración Tributaria; mientras que para el cobro de los gastos se requiere que éstos se encuentren sustentados con la documentación correspondiente. Cualquier pago indebido o en exceso de ambos conceptos será devuelto por la Administración Tributaria."
+        ]
+      },
+      {
+        "from": "2014-11-17",
+        "norm": "ley-30264",
+        "text": [
+          "También es deuda exigible coactivamente, los gastos incurridos en las medidas cautelares previas trabadas al amparo de lo dispuesto en los Artículos 56 al 58 siempre que se hubiera iniciado el Procedimiento de Cobranza Coactiva conforme con lo dispuesto en el primer párrafo del Artículo 117, respecto de la deuda tributaria comprendida en las mencionadas medidas.",
+          "Para el cobro de las costas se requiere que éstas se encuentren fijadas en el arancel de costas del procedimiento de cobranza coactiva que apruebe la administración tributaria; mientras que para el cobro de los gastos se requiere que éstos se encuentren sustentados con la documentación correspondiente. Cualquier pago indebido o en exceso de ambos conceptos será devuelto por la Administración Tributaria.",
+          "La SUNAT no cobrará costas ni los gastos en que incurra en el procedimiento de cobranza coactiva, en la adopción de medidas cautelares previas a dicho procedimiento o en la aplicación de las sanciones no pecuniarias a que se refieren los Artículos 182 y 184."
+        ]
+      }
+    ]
+  }
+}

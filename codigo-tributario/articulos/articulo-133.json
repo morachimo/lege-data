@@ -1,0 +1,126 @@
+{
+  "id": "art-133",
+  "label": "Artículo 133",
+  "heading": {
+    "text": "Órganos competentes",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1996-04-22",
+      "norm": "original",
+      "text": [
+        "Conocerán de la reclamación en primera instancia:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-133-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "1. La Superintendencia Nacional de Administración Tributaria - SUNAT, respecto a los tributos que administre."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "1. La SUNAT respecto a los tributos que administre."
+          ]
+        },
+        {
+          "from": "2017-01-01",
+          "norm": "dleg-1315",
+          "text": [
+            "1. La SUNAT respecto a los tributos que administre y a las Resoluciones de Multa que se apliquen por el incumplimiento de las obligaciones relacionadas con la asistencia administrativa mutua en materia tributaria."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-133-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "2. La Superintendencia Nacional de Aduanas - ADUANAS, respecto a los tributos que administre."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "2. Los Gobiernos Locales."
+          ],
+          "status": "replaced"
+        },
+        {
+          "from": "2017-01-01",
+          "norm": "dleg-1315",
+          "text": [
+            "2. Los Gobiernos Locales."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-133-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "3. Los Gobiernos Locales."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "3. Otros que la ley señale."
+          ]
+        },
+        {
+          "from": "2017-01-01",
+          "norm": "dleg-1315",
+          "text": [
+            "3. Otros que la ley señale."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-133-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "4. Otros que la ley señale."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [],
+          "note": "El Decreto Legislativo 953 eliminó este numeral."
+        },
+        {
+          "from": "2017-01-01",
+          "norm": "dleg-1315",
+          "text": []
+        }
+      ]
+    }
+  ]
+}

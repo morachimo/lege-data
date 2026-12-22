@@ -1,0 +1,344 @@
+{
+  "id": "art-65",
+  "label": "Artículo 65",
+  "heading": {
+    "text": "Presunciones",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1996-04-22",
+      "norm": "original",
+      "text": [
+        "La Administración Tributaria podrá practicar la determinación en base, entre otras, a las siguientes presunciones:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-65-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "1. Presunción de ventas o ingresos por omisiones en el registro de ventas o ingresos."
+          ]
+        },
+        {
+          "from": "2004-01-01",
+          "norm": "dleg-941",
+          "text": [
+            "1. Presunción de ventas o ingresos por omisiones en el registro de ventas o libro de ingresos, o en su defecto, en las declaraciones juradas, cuando no se presente y/o no se exhiba dicho registro y/o libro."
+          ]
+        },
+        {
+          "from": "2007-04-01",
+          "norm": "dleg-981",
+          "text": [
+            "1. Presunción de ventas o ingresos por omisiones en el registro de ventas o libro de ingresos, o en su defecto, en las declaraciones juradas, cuando no se presente y/o no se exhiba dicho registro y/o libro."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-65-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "2. Presunción de ventas o ingresos por omisiones en el registro de compras."
+          ]
+        },
+        {
+          "from": "2004-01-01",
+          "norm": "dleg-941",
+          "text": [
+            "2. Presunción de ventas o ingresos por omisiones en el registro de compras, o en su defecto, en las declaraciones juradas, cuando no se presente y/o no se exhiba dicho registro."
+          ]
+        },
+        {
+          "from": "2007-04-01",
+          "norm": "dleg-981",
+          "text": [
+            "2. Presunción de ventas o ingresos por omisiones en el registro de compras, o en su defecto, en las declaraciones juradas, cuando no se presente y/o no se exhiba dicho registro."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-65-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "3. Presunción de ingresos omitidos por ventas, servicios u operaciones gravadas, por diferencia entre los montos registrados o declarados por el contribuyente y los estimados por la Administración Tributaria por control directo."
+          ]
+        },
+        {
+          "from": "2004-01-01",
+          "norm": "dleg-941",
+          "text": [
+            "3. Presunción de ingresos omitidos por ventas, servicios u operaciones gravadas, por diferencia entre los montos registrados o declarados por el contribuyente y los estimados por la Administración Tributaria por control directo."
+          ]
+        },
+        {
+          "from": "2007-04-01",
+          "norm": "dleg-981",
+          "text": [
+            "3. Presunción de ingresos omitidos por ventas, servicios u operaciones gravadas, por diferencia entre los montos registrados o declarados por el contribuyente y los estimados por la Administración Tributaria por control directo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-65-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "4. Presunción de ventas o compras omitidas por diferencia entre los bienes registrados y los inventarios."
+          ]
+        },
+        {
+          "from": "2004-01-01",
+          "norm": "dleg-941",
+          "text": [
+            "4. Presunción de ventas o compras omitidas por diferencia entre los bienes registrados y los inventarios."
+          ]
+        },
+        {
+          "from": "2007-04-01",
+          "norm": "dleg-981",
+          "text": [
+            "4. Presunción de ventas o compras omitidas por diferencia entre los bienes registrados y los inventarios."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-65-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "5. Presunción de ingresos gravados omitidos por patrimonio no declarado."
+          ]
+        },
+        {
+          "from": "2004-01-01",
+          "norm": "dleg-941",
+          "text": [
+            "5. Presunción de ventas o ingresos omitidos por patrimonio no declarado o no registrado."
+          ]
+        },
+        {
+          "from": "2007-04-01",
+          "norm": "dleg-981",
+          "text": [
+            "5. Presunción de ventas o ingresos omitidos por patrimonio no declarado o no registrado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-65-inc-6",
+      "label": "Numeral 6",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "6. Presunción de ingresos omitidos por diferencias en cuentas bancarias."
+          ]
+        },
+        {
+          "from": "2004-01-01",
+          "norm": "dleg-941",
+          "text": [
+            "6. Presunción de ventas o ingresos omitidos por diferencias en cuentas abiertas en Empresas del Sistema Financiero."
+          ]
+        },
+        {
+          "from": "2007-04-01",
+          "norm": "dleg-981",
+          "text": [
+            "6. Presunción de ventas o ingresos omitidos por diferencias en cuentas abiertas en Empresas del Sistema Financiero."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-65-inc-7",
+      "label": "Numeral 7",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "7. Presunción de ingresos omitidos cuando no exista relación entre los insumos utilizados, producción obtenida, inventarios y ventas."
+          ]
+        },
+        {
+          "from": "2004-01-01",
+          "norm": "dleg-941",
+          "text": [
+            "7. Presunción de ventas o ingresos omitidos cuando no exista relación entre los insumos utilizados, producción obtenida, inventarios, ventas y prestaciones de servicios."
+          ]
+        },
+        {
+          "from": "2007-04-01",
+          "norm": "dleg-981",
+          "text": [
+            "7. Presunción de ventas o ingresos omitidos cuando no exista relación entre los insumos utilizados, producción obtenida, inventarios, ventas y prestaciones de servicios."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-65-inc-8",
+      "label": "Numeral 8",
+      "versions": [
+        {
+          "from": "2004-01-01",
+          "norm": "dleg-941",
+          "text": [
+            "8. Presunción de ventas o ingresos en caso de omisos."
+          ]
+        },
+        {
+          "from": "2007-04-01",
+          "norm": "dleg-981",
+          "text": [
+            "8. Presunción de ventas o ingresos en caso de omisos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-65-inc-9",
+      "label": "Numeral 9",
+      "versions": [
+        {
+          "from": "2004-01-01",
+          "norm": "dleg-941",
+          "text": [
+            "9. Presunción de ventas o ingresos omitidos por la existencia de saldos negativos en el flujo de ingresos y egresos de efectivo y/o cuentas bancarias."
+          ]
+        },
+        {
+          "from": "2007-04-01",
+          "norm": "dleg-981",
+          "text": [
+            "9. Presunción de ventas o ingresos omitidos por la existencia de saldos negativos en el flujo de ingresos y egresos de efectivo y/o cuentas bancarias."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-65-inc-10",
+      "label": "Numeral 10",
+      "versions": [
+        {
+          "from": "2004-01-01",
+          "norm": "dleg-941",
+          "text": [
+            "10. Presunción de Renta Neta y/o ventas omitidas mediante la aplicación de coeficientes económicos tributarios."
+          ]
+        },
+        {
+          "from": "2007-04-01",
+          "norm": "dleg-981",
+          "text": [
+            "10. Presunción de Renta Neta y/o ventas omitidas mediante la aplicación de coeficientes económicos tributarios."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-65-inc-11",
+      "label": "Numeral 11",
+      "versions": [
+        {
+          "from": "2004-01-01",
+          "norm": "dleg-941",
+          "text": [
+            "11. Otras previstas por leyes especiales."
+          ]
+        },
+        {
+          "from": "2007-04-01",
+          "norm": "dleg-981",
+          "text": [
+            "11. Presunción de ingresos omitidos y/o operaciones gravadas omitidas en la explotación de juegos de máquinas tragamonedas."
+          ],
+          "status": "replaced"
+        }
+      ]
+    },
+    {
+      "id": "art-65-inc-12",
+      "label": "Numeral 12",
+      "versions": [
+        {
+          "from": "2007-04-01",
+          "norm": "dleg-981",
+          "text": [
+            "12. Presunción de remuneraciones por omisión de declarar y/o registrar a uno o más trabajadores."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-65-inc-13",
+      "label": "Numeral 13",
+      "versions": [
+        {
+          "from": "2007-04-01",
+          "norm": "dleg-981",
+          "text": [
+            "13. Otras previstas por leyes especiales."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-65-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1996-04-22",
+        "norm": "original",
+        "text": [
+          "La aplicación de las presunciones será considerada para efecto de los tributos que constituyen el Sistema Tributario Nacional y será susceptible de la aplicación de las multas establecidas en la Tabla de Infracciones Tributarias y Sanciones.",
+          "La omisión de ingresos o ventas determinada de acuerdo a las presunciones para efecto del Impuesto General a las Ventas e Impuesto Selectivo al Consumo, no dará derecho a cómputo de crédito fiscal alguno."
+        ]
+      },
+      {
+        "from": "2004-01-01",
+        "norm": "dleg-941",
+        "text": [
+          "La aplicación de las presunciones será considerada para efecto de los tributos que constituyen el Sistema Tributario Nacional y será susceptible de la aplicación de las multas establecidas en la Tabla de Infracciones Tributarias y Sanciones."
+        ]
+      },
+      {
+        "from": "2007-04-01",
+        "norm": "dleg-981",
+        "text": [
+          "La aplicación de las presunciones será considerada para efecto de los tributos que constituyen el Sistema Tributario Nacional y será susceptible de la aplicación de las multas establecidas en la Tabla de Infracciones Tributarias y Sanciones."
+        ]
+      }
+    ]
+  }
+}

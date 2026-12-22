@@ -22,6 +22,7 @@ Este repositorio solo tiene datos. El sitio web se genera a partir de ellos en u
 | `codigo-procesal-constitucional/` | Nuevo Código Procesal Constitucional (Ley 31307, de 2021): 134 artículos y sus disposiciones. |
 | `codigo-ninos-adolescentes/` | Código de los Niños y Adolescentes (Ley 27337, de 2000): 281 artículos y sus disposiciones. |
 | `ley-27444/` | Ley del Procedimiento Administrativo General (2001): 275 artículos y sus disposiciones, con los números del texto único ordenado de 2026. |
+| `codigo-tributario/` | Código Tributario (Decreto Legislativo 816, de 1996; texto único ordenado de 2013): 219 artículos, las 16 normas de su título preliminar y sus disposiciones finales y transitorias. |
 
 El formato está descrito en [FORMATO.md](FORMATO.md). Todavía puede cambiar mientras se termina el piloto.
 

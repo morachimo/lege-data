@@ -1,0 +1,35 @@
+{
+  "id": "art-135",
+  "label": "Artículo 135",
+  "heading": {
+    "text": "Actos reclamables",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1996-04-22",
+      "norm": "original",
+      "text": [
+        "Puede ser objeto de reclamación la Resolución de Determinación, la Orden de Pago y la Resolución de Multa.",
+        "También son reclamables la Resolución Ficta sobre recursos no contenciosos y los actos que tengan relación directa con la determinación de la deuda tributaria."
+      ]
+    },
+    {
+      "from": "1999-01-01",
+      "norm": "ley-27038",
+      "text": [
+        "Puede ser objeto de reclamación la Resolución de Determinación, la Orden de Pago y la Resolución de Multa.",
+        "También son reclamables la resolución ficta sobre recursos no contenciosos, las resoluciones que establezcan sanciones de comiso de bienes, internamiento temporal de vehículos y cierre temporal de establecimiento u oficina de profesionales independientes, así como las resoluciones que sustituyan a esta última y al comiso, y los actos que tengan relación directa con la determinación de la deuda tributaria."
+      ]
+    },
+    {
+      "from": "2004-02-06",
+      "norm": "dleg-953",
+      "text": [
+        "Puede ser objeto de reclamación la Resolución de Determinación, la Orden de Pago y la Resolución de Multa.",
+        "También son reclamables la resolución ficta sobre recursos no contenciosos y las resoluciones que establezcan sanciones de comiso de bienes, internamiento temporal de vehículos y cierre temporal de establecimiento u oficina de profesionales independientes, así como las resoluciones que las sustituyan y los actos que tengan relación directa con la determinación de la deuda Tributaria. Asimismo, serán reclamables, las resoluciones que resuelvan las solicitudes de devolución y aquéllas que determinan la pérdida del fraccionamiento de carácter general o particular."
+      ]
+    }
+  ]
+}

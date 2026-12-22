@@ -1,0 +1,60 @@
+{
+  "id": "norma-xii",
+  "label": "Norma XII",
+  "heading": {
+    "text": "Cómputo de plazos",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1996-04-22",
+      "norm": "original",
+      "text": [
+        "Para efecto de los plazos establecidos en las normas tributarias deberá considerarse lo siguiente:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "norma-xii-inc-a",
+      "label": "Inciso a",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "a) Los expresados en meses o años se cumplen en el mes del vencimiento y en el día de éste correspondiente al día de inicio del plazo. Si en el mes de vencimiento falta tal día, el plazo se cumple el último día de dicho mes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "norma-xii-inc-b",
+      "label": "Inciso b",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "b) Los plazos expresados en días se entenderán referidos a días hábiles."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "norma-xii-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1996-04-22",
+        "norm": "original",
+        "text": [
+          "En todos los casos, los términos o plazos que vencieran en día inhábil para la Administración, se entenderán prorrogados hasta el primer día hábil siguiente.",
+          "En aquellos casos en que el día de vencimiento sea medio día laborable se considerará inhábil."
+        ]
+      }
+    ]
+  }
+}

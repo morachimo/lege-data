@@ -1,0 +1,26 @@
+{
+  "id": "art-90",
+  "label": "Artículo 90",
+  "heading": {
+    "text": "Cumplimiento de obligaciones formales de las entidades que carecen de personería jurídica",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1996-04-22",
+      "norm": "original",
+      "text": [
+        "En el caso de entidades que carezcan de personería jurídica, las obligaciones formales se cumplirán por quién administre los bienes o en su defecto, por cualquiera de los integrantes de la entidad, sean personas naturales o jurídicas."
+      ]
+    },
+    {
+      "from": "1999-01-01",
+      "norm": "ley-27038",
+      "text": [
+        "En el caso de las entidades que carezcan de personería jurídica, las obligaciones tributarias se cumplirán por quien administre los bienes o en su defecto, por cualquiera de los integrantes de la entidad, sean personas naturales o jurídicas."
+      ],
+      "heading": "Cumplimiento de obligaciones tributarias de las entidades que carecen de personería jurídica"
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "id": "art-29",
+  "label": "Artículo 29",
+  "heading": {
+    "text": "Lugar, forma y plazo de pago",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1996-04-22",
+      "norm": "original",
+      "text": [
+        "El pago se efectuará en la forma que señala la ley, o en su defecto, el reglamento, y a falta de éstos, la Resolución de la Administración Tributaria.",
+        "Mediante Resolución de Superintendencia o norma de rango similar se podrá autorizar al deudor tributario para que realice el pago mediante débito en cuenta corriente o de ahorros, previo cumplimiento de las condiciones que señale la Administración Tributaria.",
+        "El lugar de pago será aquél que señale la Administración Tributaria mediante Resolución de Superintendencia o norma de rango similar.",
+        "Al lugar de pago fijado por la Superintendencia Nacional de Administración Tributaria - SUNAT para los deudores tributarios notificados como Principales Contribuyentes no le será oponible el domicilio fiscal. En este caso, el lugar de pago debe encontrarse dentro del ámbito territorial de competencia de la oficina fiscal correspondiente.",
+        "Tratándose de tributos que administra la Superintendencia Nacional de Administración Tributaria - SUNAT, el pago se realizará dentro de los siguientes plazos:"
+      ]
+    },
+    {
+      "from": "1999-01-01",
+      "norm": "ley-27038",
+      "text": [
+        "El pago se efectuará en la forma que señala la Ley, o en su defecto, el Reglamento, y a falta de éstos, la Resolución de la Administración Tributaria.",
+        "La Administración Tributaria, a solicitud del deudor tributario podrá autorizar, entre otros mecanismos, el pago mediante débito en cuenta corriente o de ahorros, siempre que se hubiera realizado la acreditación en las cuentas que ésta establezca previo cumplimiento de las condiciones que señale mediante Resolución de Superintendencia o norma de rango similar. Adicionalmente, podrá establecer para determinados deudores la obligación de realizar el pago utilizando dichos mecanismos en las condiciones que señale para ello.",
+        "El lugar de pago será aquel que señale la Administración Tributaria mediante Resolución de Superintendencia o norma de rango similar.",
+        "Al lugar de pago fijado por la Superintendencia Nacional de Administración Tributaria - SUNAT, para los deudores tributarios notificados como Principales Contribuyentes no le será oponible el domicilio fiscal. En este caso, el lugar de pago debe encontrarse dentro del ámbito territorial de competencia de la oficina fiscal correspondiente.",
+        "Tratándose de tributos que administra la SUNAT o cuya recaudación estuviera a su cargo, el pago se realizará dentro de los siguientes plazos:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-29-inc-a",
+      "label": "Inciso a",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "a) Los tributos de liquidación anual que se devenguen al término del año gravable se pagarán dentro de los tres (3) primeros meses del año siguiente."
+          ]
+        },
+        {
+          "from": "1999-01-01",
+          "norm": "ley-27038",
+          "text": [
+            "a) Los tributos de liquidación anual que se devenguen al término del año gravable se pagarán dentro de los tres (3) primeros meses del año siguiente."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "a) Los tributos de determinación anual que se devenguen al término del año gravable se pagarán dentro de los tres (3) primeros meses del año siguiente."
+          ]
+        },
+        {
+          "from": "2017-03-01",
+          "norm": "ley-30524",
+          "text": [
+            "a) Los tributos de determinación anual que se devenguen al término del año gravable se pagarán dentro de los tres (3) primeros meses del año siguiente."
+          ],
+          "note": "Este cambio esperó al reglamento de la ley, publicado en febrero de 2017.",
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-29-inc-b",
+      "label": "Inciso b",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "b) Los tributos de liquidación mensual, los anticipos y los pagos a cuenta mensuales se pagarán dentro de los doce (12) primeros días hábiles del mes siguiente",
+            "En los casos en que se hubiera designado agentes de retención o percepción para el pago de los referidos tributos, anticipos y pagos a cuenta se regirá por lo dispuesto en el inciso d) del presente artículo."
+          ]
+        },
+        {
+          "from": "1999-01-01",
+          "norm": "ley-27038",
+          "text": [
+            "b) Los tributos de liquidación mensual, los anticipos y los pagos a cuenta mensuales se pagarán dentro de los doce (12) primeros días hábiles del mes siguiente. En los casos en que se hubiera designado agentes de retención o percepción para el pago de los referidos tributos, anticipos y pagos a cuenta se regirá por lo dispuesto en el inciso d) del presente artículo."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "b) Los tributos de determinación mensual, los anticipos y los pagos a cuenta mensuales se pagarán dentro de los doce (12) primeros días hábiles del mes siguiente."
+          ]
+        },
+        {
+          "from": "2017-03-01",
+          "norm": "ley-30524",
+          "text": [
+            "b) Los tributos de determinación mensual, los anticipos y los pagos a cuenta mensuales se pagarán dentro de los doce (12) primeros días hábiles del mes siguiente, salvo las excepciones establecidas por ley."
+          ],
+          "note": "Este cambio esperó al reglamento de la ley, publicado en febrero de 2017.",
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-29-inc-c",
+      "label": "Inciso c",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "c) Los tributos que incidan en hechos imponibles de realización inmediata se pagarán dentro de los doce (12) primeros días hábiles del mes siguiente al del nacimiento de la obligación tributaria."
+          ]
+        },
+        {
+          "from": "1999-01-01",
+          "norm": "ley-27038",
+          "text": [
+            "c) Los tributos que incidan en hechos imponibles de realización inmediata se pagarán dentro de los doce (12) primeros días hábiles del mes siguiente al del nacimiento de la obligación tributaria."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "c) Los tributos que incidan en hechos imponibles de realización inmediata se pagarán dentro de los doce (12) primeros días hábiles del mes siguiente al del nacimiento de la obligación tributaria."
+          ]
+        },
+        {
+          "from": "2017-03-01",
+          "norm": "ley-30524",
+          "text": [
+            "c) Los tributos que incidan en hechos imponibles de realización inmediata se pagarán dentro de los doce (12) primeros días hábiles del mes siguiente al del nacimiento de la obligación tributaria."
+          ],
+          "note": "Este cambio esperó al reglamento de la ley, publicado en febrero de 2017.",
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-29-inc-d",
+      "label": "Inciso d",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "d) Los tributos, los anticipos, los pagos a cuenta, las retenciones y las percepciones no contemplados en los incisos anteriores se pagarán conforme lo establezcan las disposiciones pertinentes."
+          ]
+        },
+        {
+          "from": "1999-01-01",
+          "norm": "ley-27038",
+          "text": [
+            "d) Los tributos, los anticipos y los pagos a cuenta, las retenciones y las percepciones no contemplados en los incisos anteriores se pagarán conforme lo establezcan las disposiciones pertinentes."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "d) Los tributos, los anticipos y los pagos a cuenta no contemplados en los incisos anteriores, las retenciones y las percepciones se pagarán conforme lo establezcan las disposiciones pertinentes."
+          ]
+        },
+        {
+          "from": "2017-03-01",
+          "norm": "ley-30524",
+          "text": [
+            "d) Los tributos, los anticipos y los pagos a cuenta no contemplados en los incisos anteriores, las retenciones y las percepciones se pagarán conforme lo establezcan las disposiciones pertinentes."
+          ],
+          "note": "Este cambio esperó al reglamento de la ley, publicado en febrero de 2017.",
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-29-inc-e",
+      "label": "Inciso e",
+      "versions": [
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "e) Los tributos que graven la importación, se pagarán de acuerdo a las normas especiales."
+          ]
+        },
+        {
+          "from": "2017-03-01",
+          "norm": "ley-30524",
+          "text": [
+            "e) Los tributos que graven la importación, se pagarán de acuerdo a las normas especiales."
+          ],
+          "note": "Este cambio esperó al reglamento de la ley, publicado en febrero de 2017.",
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-29-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1996-04-22",
+        "norm": "original",
+        "text": [
+          "La Superintendencia Nacional de Administración Tributaria - SUNAT podrá establecer cronogramas de pagos para que éstos se realicen dentro de los tres (3) días hábiles anteriores o tres (3) días hábiles posteriores al día de vencimiento del plazo señalado para el pago. Asimismo, podrá establecerse cronogramas de pagos para las retenciones y percepciones a que se refieren los incisos b) y d) del presente artículo.",
+          "El plazo para el pago de la deuda tributaria podrá ser prorrogado, con carácter general, por la Administración Tributaria."
+        ]
+      },
+      {
+        "from": "1999-01-01",
+        "norm": "ley-27038",
+        "text": [
+          "La SUNAT podrá establecer cronogramas de pagos para que éstos se realicen dentro de los cinco (5) días hábiles anteriores o cinco (5) días hábiles posteriores al día de vencimiento del plazo señalado para el pago. Asimismo, se podrá establecer cronogramas de pagos para las retenciones y percepciones a que se refieren los incisos b) y d) del presente artículo.",
+          "El plazo para el pago de la deuda tributaria podrá ser prorrogado, con carácter general, por la Administración Tributaria."
+        ]
+      },
+      {
+        "from": "2004-02-06",
+        "norm": "dleg-953",
+        "text": [
+          "La SUNAT podrá establecer cronogramas de pagos para que éstos se realicen dentro de los seis (6) días hábiles anteriores o seis (6) días hábiles posteriores al día de vencimiento del plazo señalado para el pago. Asimismo, se podrá establecer cronogramas de pagos para las retenciones y percepciones a que se refiere el inciso d) del presente artículo.",
+          "El plazo para el pago de la deuda tributaria podrá ser prorrogado, con carácter general, por la Administración Tributaria."
+        ]
+      },
+      {
+        "from": "2017-03-01",
+        "norm": "ley-30524",
+        "text": [
+          "La SUNAT podrá establecer cronogramas de pagos para que éstos se realicen dentro de los seis (6) días hábiles anteriores o seis (6) días hábiles posteriores al día de vencimiento del plazo señalado para el pago. Asimismo, se podrá establecer cronogramas de pagos para las retenciones y percepciones a que se refiere el inciso d) del presente artículo.",
+          "El plazo para el pago de la deuda tributaria podrá ser prorrogado, con carácter general, por la Administración Tributaria."
+        ],
+        "note": "Este cambio esperó al reglamento de la ley, publicado en febrero de 2017.",
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "art-102",
+  "label": "Artículo 102",
+  "heading": {
+    "text": "Jerarquía de las normas",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1996-04-22",
+      "norm": "original",
+      "text": [
+        "Al resolver el Tribunal Fiscal deberá aplicar la norma de mayor jerarquía."
+      ]
+    },
+    {
+      "from": "1999-01-01",
+      "norm": "ley-27038",
+      "text": [
+        "Al resolver el Tribunal Fiscal deberá aplicar la norma de mayor jerarquía. En dicho caso, la resolución deberá ser emitida con carácter de jurisprudencia de observancia obligatoria, de acuerdo a lo establecido en el Artículo 154."
+      ]
+    }
+  ]
+}

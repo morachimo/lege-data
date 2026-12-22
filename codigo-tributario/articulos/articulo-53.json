@@ -1,0 +1,120 @@
+{
+  "id": "art-53",
+  "label": "Artículo 53",
+  "heading": {
+    "text": "Órganos resolutores",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1996-04-22",
+      "norm": "original",
+      "text": [
+        "Son órganos de resolución en materia tributaria:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-53-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "1. El Tribunal Fiscal."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "1. El Tribunal Fiscal."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-53-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "2. La Superintendencia Nacional de Administración Tributaria - SUNAT y la Superintendencia Nacional de Aduanas - ADUANAS."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "2. La Superintendencia Nacional de Administración Tributaria - SUNAT."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-53-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "3. Los Gobiernos Locales."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "3. Los Gobiernos Locales."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-53-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "4. El Instituto Peruano de Seguridad Social y la Oficina de Normalización Previsional."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "4. Otros que la ley señale."
+          ],
+          "status": "replaced"
+        }
+      ]
+    },
+    {
+      "id": "art-53-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "5. Otros que la ley señale."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [],
+          "note": "El Decreto Legislativo 953 eliminó este numeral."
+        }
+      ]
+    }
+  ]
+}

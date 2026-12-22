@@ -1,0 +1,32 @@
+{
+  "id": "art-50",
+  "label": "Artículo 50",
+  "heading": {
+    "text": "Competencia de la SUNAT",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1996-04-22",
+      "norm": "original",
+      "text": [
+        "La Superintendencia Nacional de Administración Tributaria - SUNAT es competente para la administración de tributos internos."
+      ]
+    },
+    {
+      "from": "2004-02-06",
+      "norm": "dleg-953",
+      "text": [
+        "La SUNAT es competente para la administración de tributos internos y de los derechos arancelarios."
+      ]
+    },
+    {
+      "from": "2017-01-01",
+      "norm": "dleg-1315",
+      "text": [
+        "La SUNAT es competente para la administración de tributos internos y de los derechos arancelarios, así como para la realización de las actuaciones y procedimientos que corresponda llevar a cabo a efecto de prestar y solicitar la asistencia administrativa mutua en materia tributaria."
+      ]
+    }
+  ]
+}

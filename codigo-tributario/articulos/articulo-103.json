@@ -1,0 +1,32 @@
+{
+  "id": "art-103",
+  "label": "Artículo 103",
+  "heading": {
+    "text": "Actos de la Administración Tributaria",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1996-04-22",
+      "norm": "original",
+      "text": [
+        "Los actos de la Administración Tributaria serán motivados y constarán en los respectivos instrumentos o documentos. La notificación de los mismos se considera válida cuando se realice en el domicilio fiscal del deudor tributario, mientras éste no haya comunicado el cambio de domicilio."
+      ]
+    },
+    {
+      "from": "1999-01-01",
+      "norm": "ley-27038",
+      "text": [
+        "Los actos de la Administración Tributaria serán motivados y constarán en los respectivos instrumentos o documentos. La notificación de los mismos se considera válida cuando se realice en el domicilio fiscal del deudor tributario, mientras éste no haya comunicado el cambio de domicilio, salvo lo dispuesto en el Artículo 104."
+      ]
+    },
+    {
+      "from": "2004-02-06",
+      "norm": "dleg-953",
+      "text": [
+        "Los actos de la Administración Tributaria serán motivados y constarán en los respectivos instrumentos o documentos."
+      ]
+    }
+  ]
+}
