@@ -1,0 +1,49 @@
+{
+  "id": "art-84",
+  "label": "Artículo 84",
+  "heading": {
+    "text": "Competencia",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2021-07-24",
+      "norm": "original",
+      "text": [
+        "La demanda de acción popular es de competencia exclusiva del Poder Judicial. Son competentes:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-84-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "1) La Sala Constitucional de la Corte Superior del Distrito Judicial al que pertenece el órgano emisor, cuando la norma objeto de la acción popular es de carácter regional o local; y si no existiese, la sala a cargo de los procesos civiles."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-84-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "2) En los demás casos, la Sala Constitucional de la Corte Superior de Lima; y si no existiese, la sala a cargo de los procesos civiles."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

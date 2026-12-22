@@ -1,0 +1,19 @@
+{
+  "id": "art-4",
+  "label": "Artículo 4",
+  "heading": {
+    "text": "Defensa pública",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2021-07-24",
+      "norm": "original",
+      "text": [
+        "En los procesos de habeas corpus, amparo, habeas data y de cumplimiento, el demandante que no cuenta con los recursos económicos suficientes o se encuentra en estado de vulnerabilidad, puede recurrir a la defensa pública, y, si la hubiere, a la especializada en defensa constitucional y derecho procesal constitucional."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

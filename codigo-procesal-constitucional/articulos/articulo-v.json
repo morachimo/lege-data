@@ -1,0 +1,92 @@
+{
+  "id": "art-v",
+  "label": "Artículo V",
+  "heading": {
+    "text": "Amicus curiae",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2021-07-24",
+      "norm": "original",
+      "text": [
+        "El juez, la sala o el Tribunal Constitucional, si lo consideran conveniente, podrán invitar a personas naturales o jurídicas en calidad de amicus curiae, para que expresen por escrito u oralmente su opinión jurídica sobre una materia compleja. También puede invitarse al amicus curiae para que ilustre al juzgador sobre conocimientos no jurídicos, técnicos o especializados de relevancia necesaria para resolver la causa.",
+        "Son requisitos que debe cumplir la participación del amicus curiae:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-v-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "1. No es parte ni tiene interés en el proceso."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-v-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "2. Tiene reconocida competencia e idoneidad sobre la materia que se le consulta."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-v-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "3. Su opinión no es vinculante."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-v-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "4. Su admisión al proceso le corresponde al órgano jurisdiccional."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-v-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2021-07-24",
+        "norm": "original",
+        "text": [
+          "El amicus curiae carece de competencia para presentar recursos o interponer medios impugnatorios."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

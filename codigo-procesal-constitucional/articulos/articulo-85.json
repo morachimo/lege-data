@@ -1,0 +1,119 @@
+{
+  "id": "art-85",
+  "label": "Artículo 85",
+  "heading": {
+    "text": "Demanda",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2021-07-24",
+      "norm": "original",
+      "text": [
+        "La demanda escrita contendrá cuando menos los siguientes datos y anexos:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-85-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "1) La designación de la sala ante quien se interpone."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-85-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "2) El nombre, identidad y domicilio del demandante."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-85-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "3) La denominación precisa y el domicilio del órgano emisor de la norma objeto del proceso."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-85-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "4) El petitorio, que comprende la indicación de la norma o normas constitucionales y/o legales que se suponen vulneradas por la que es objeto del proceso."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-85-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "5) Copia simple de la norma objeto del proceso precisándose el día, el mes y el año de su publicación."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-85-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "6) Los fundamentos en que se sustenta la pretensión."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-85-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "7) La firma del demandante, o de su representante o de su apoderado, y la del abogado."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

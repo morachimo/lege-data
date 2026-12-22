@@ -1,0 +1,25 @@
+{
+  "id": "art-29",
+  "label": "Artículo 29",
+  "heading": {
+    "text": "Competencia",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2021-07-24",
+      "norm": "original",
+      "text": [
+        "La demanda de habeas corpus se interpone ante el juez constitucional donde se produjo la amenaza o afectación del derecho o donde se encuentre físicamente el agraviado si se trata de procesos de detenciones arbitrarias o de desapariciones forzadas."
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "El Tribunal Constitucional interpretó que el Poder Judicial puede habilitar provisionalmente a juzgados ordinarios para ver estos procesos, si la carga supera la capacidad de los juzgados constitucionales (expediente 00030-2021-PI/TC, publicado el 11 de marzo de 2023)."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "art-57",
+  "label": "Artículo 57",
+  "heading": {
+    "text": "Requisitos especiales de la demanda de habeas data",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2021-07-24",
+      "norm": "original",
+      "text": [
+        "Además de los requisitos establecidos en el artículo 2, la demanda de habeas data contiene:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-57-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "1. El nombre y domicilio del archivo, registro o banco de datos y, en su caso, el nombre del responsable o usuario. En caso de los archivos, registros o bancos públicos, se procurará establecer el organismo estatal del cual dependen."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-57-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "2. Las razones por las cuales se entiende que en el archivo, registro o banco de datos individualizado obra información referida al agraviado; los motivos por los cuales considera que la información que le atañe resulta discriminatoria, falsa, inexacta o violatoria de la intimidad personal o familiar."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

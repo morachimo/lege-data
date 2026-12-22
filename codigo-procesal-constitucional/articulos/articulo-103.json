@@ -1,0 +1,63 @@
+{
+  "id": "art-103",
+  "label": "Artículo 103",
+  "heading": {
+    "text": "Improcedencia liminar de la demanda",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2021-07-24",
+      "norm": "original",
+      "text": [
+        "El Tribunal declarará improcedente la demanda con el voto conforme de cuatro magistrados cuando concurre alguno de los siguientes supuestos:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-103-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "1) Cuando el Tribunal hubiere desestimado una demanda de inconstitucionalidad sustancialmente igual en cuanto al fondo; o"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-103-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "2) Cuando el Tribunal carezca de competencia para conocer la norma impugnada."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-103-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2021-07-24",
+        "norm": "original",
+        "text": [
+          "En estos casos, el Tribunal en resolución debidamente motivada e inimpugnable declara la improcedencia de la demanda."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

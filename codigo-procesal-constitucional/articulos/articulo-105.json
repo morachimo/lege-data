@@ -1,0 +1,91 @@
+{
+  "id": "art-105",
+  "label": "Artículo 105",
+  "heading": {
+    "text": "Tramitación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2021-07-24",
+      "norm": "original",
+      "text": [
+        "El auto admisorio concede a la parte demandada el plazo de treinta días útiles para contestar la demanda. El Tribunal emplaza con la demanda:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-105-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "1) Al Congreso o a la Comisión Permanente, en caso de que el Congreso no se encuentre en funciones, si se trata de leyes y Reglamento del Congreso."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-105-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "2) Al Poder Ejecutivo, si la norma impugnada es un decreto legislativo o decreto de urgencia."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-105-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "3) Al Congreso, o a la Comisión Permanente y al Poder Ejecutivo, si se trata de tratados internacionales."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-105-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "4) A los órganos correspondientes si la norma impugnada es de carácter regional o municipal."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-105-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2021-07-24",
+        "norm": "original",
+        "text": [
+          "Con su contestación, o vencido el plazo sin que ella ocurra, el Tribunal tendrá por contestada la demanda o declarará la rebeldía del emplazado, respectivamente. En la misma resolución el Tribunal señala fecha para la vista de la causa dentro de los diez días útiles siguientes. Las partes pueden solicitar que sus abogados informen oralmente."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

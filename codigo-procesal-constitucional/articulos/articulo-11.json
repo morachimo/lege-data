@@ -1,0 +1,20 @@
+{
+  "id": "art-11",
+  "label": "Artículo 11",
+  "heading": {
+    "text": "Notificaciones",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2021-07-24",
+      "norm": "original",
+      "text": [
+        "Todas las resoluciones se notifican a la casilla electrónica. Si por alguna circunstancia razonable, al demandante no le es posible fijar la casilla electrónica, podrá optar por otros medios telemáticos o si prefiere se le notificará a su dirección domiciliaria.",
+        "El plazo se inicia a partir de los dos días posteriores a la notificación en la casilla electrónica o medio telemático por el que se optó; o desde el día siguiente de su notificación en la dirección domiciliaria."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

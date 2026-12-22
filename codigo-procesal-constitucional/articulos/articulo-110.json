@@ -1,0 +1,30 @@
+{
+  "id": "art-110",
+  "label": "Artículo 110",
+  "heading": {
+    "text": "Medida cautelar",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2021-07-24",
+      "norm": "original",
+      "text": [
+        "El demandante puede solicitar al Tribunal la suspensión de la disposición, resolución o acto objeto de conflicto. Cuando se promueva un conflicto constitucional con motivo de una disposición, resolución o acto cuya impugnación estuviese pendiente ante cualquier juez o tribunal, este podrá suspender el procedimiento hasta la resolución del Tribunal Constitucional.",
+        "La aprobación de la medida cautelar requiere el voto de cinco (5) votos conformes."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2024-11-06",
+      "norm": "ley-32153",
+      "text": [
+        "El demandante puede solicitar al Tribunal la suspensión de la disposición, resolución o acto objeto de conflicto, en todo o en parte. El Tribunal concede la medida cautelar, que debe estar fundamentada en la verosimilitud de la afectación competencial invocada, en el peligro de la demora, en la adecuación de la pretensión y en el principio de reversibilidad. Cuando se promueva un conflicto constitucional con motivo de una disposición, resolución o acto cuya impugnación estuviese pendiente ante cualquier juez o tribunal, este podrá suspender el procedimiento hasta la resolución del Tribunal Constitucional.",
+        "La aprobación de la medida cautelar requiere el voto de cuatro votos conformes. En caso de empate, el presidente del Tribunal Constitucional tiene voto decisorio."
+      ],
+      "note": "Los procesos iniciados antes del 6 de noviembre de 2024 siguen con las reglas anteriores, salvo los que ya estaban en trámite ante el Tribunal Constitucional.",
+      "checked": "2026-12-22"
+    }
+  ]
+}
