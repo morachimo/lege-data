@@ -1,0 +1,77 @@
+{
+  "id": "art-132",
+  "label": "Artículo 132",
+  "heading": {
+    "text": "Derechos patrimoniales de los artistas",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1996-05-24",
+      "norm": "original",
+      "text": [
+        "Los artistas intérpretes o ejecutantes, o sus derechohabientes, tienen el derecho exclusivo de realizar, autorizar o prohibir:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-132-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "a. La comunicación al público en cualquier forma de sus representaciones o ejecuciones."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-132-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "b. La fijación y reproducción de sus representaciones o ejecuciones, por cualquier medio o procedimiento."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-132-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "c. La reproducción de una fijación autorizada, cuando se realice para fines distintos de los que fueron objeto de la autorización."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-132-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1996-05-24",
+        "norm": "original",
+        "text": [
+          "No obstante lo dispuesto en este artículo, los intérpretes o ejecutantes no podrán oponerse a la comunicación pública de sus actuaciones, cuando aquella se efectúe a partir de una fijación realizada con su previo consentimiento y publicada con fines comerciales."
+        ]
+      }
+    ]
+  },
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "El Indecopi opinó en 2022 que la Ley 28131, Ley del Artista Intérprete y Ejecutante, de 2003, habría modificado tácitamente este artículo. El texto no ha cambiado, pero conviene leerlo junto con esa ley."
+    }
+  ]
+}

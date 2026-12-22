@@ -1,0 +1,58 @@
+{
+  "id": "art-196-c",
+  "label": "Artículo 196-C",
+  "heading": {
+    "text": "Alteración de la información sobre gestión de derechos",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "2008-06-29",
+      "norm": "dleg-1076",
+      "text": [
+        "Las acciones señaladas en el artículo 196 podrán dirigirse contra cualquier persona que sin autorización y teniendo motivos razonables para saber, que podría inducir, permitir, facilitar o encubrir una infracción de cualquier derecho de autor o derecho conexo,"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-196-c-inc-i",
+      "label": "Numeral I",
+      "versions": [
+        {
+          "from": "2008-06-29",
+          "norm": "dleg-1076",
+          "text": [
+            "I. a sabiendas suprima o altere cualquier información sobre la gestión de derechos;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-196-c-inc-ii",
+      "label": "Numeral II",
+      "versions": [
+        {
+          "from": "2008-06-29",
+          "norm": "dleg-1076",
+          "text": [
+            "II. distribuya o importe para su distribución información sobre gestión de derechos sabiendo que esa información sobre gestión de derechos ha sido suprimida o alterada sin autorización; o,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-196-c-inc-iii",
+      "label": "Numeral III",
+      "versions": [
+        {
+          "from": "2008-06-29",
+          "norm": "dleg-1076",
+          "text": [
+            "III. distribuya, importe para su distribución, transmita, comunique o ponga a disposición del público copias de las obras, interpretaciones o ejecuciones o fonogramas, sabiendo que la información sobre gestión de derechos ha sido suprimida o alterada sin autorización."
+          ]
+        }
+      ]
+    }
+  ]
+}

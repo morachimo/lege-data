@@ -1,0 +1,71 @@
+{
+  "id": "art-140",
+  "label": "Artículo 140",
+  "heading": {
+    "text": "Derechos de los organismos de radiodifusión",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1996-05-24",
+      "norm": "original",
+      "text": [
+        "Los organismos de radiodifusión tienen el derecho exclusivo de realizar, autorizar o prohibir:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-140-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "a. La retransmisión de sus emisiones por cualquier medio o procedimiento, conocido o por conocerse."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-140-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "b. La grabación en cualquier soporte, sonoro o audiovisual, de sus emisiones, incluso la de alguna imagen aislada difundida en la emisión o transmisión."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-140-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "c. La reproducción de sus emisiones."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-140-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1996-05-24",
+        "norm": "original",
+        "text": [
+          "Asimismo, los organismos de radiodifusión tendrán derecho a obtener una remuneración equitativa por la comunicación pública de sus emisiones o transmisiones de radiodifusión, cuando se efectúe en lugares a los que el público acceda mediante el pago de un derecho de admisión o entrada."
+        ]
+      }
+    ]
+  }
+}

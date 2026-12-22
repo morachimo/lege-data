@@ -1,0 +1,83 @@
+{
+  "id": "art-215",
+  "label": "Artículo 215",
+  "heading": {
+    "text": "Entrega de información sobre presuntos infractores",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-215-inc-1",
+      "label": "Numeral 215.1",
+      "versions": [
+        {
+          "from": "2026-02-08",
+          "norm": "dleg-1724",
+          "text": [
+            "215.1. Los titulares de derecho de autor y/o derechos conexos, sus representantes o las entidades de gestión colectiva que efectivamente presentaron una solicitud de retiro o inhabilitación de acceso a contenidos conforme al artículo 211, deben solicitar, junto con la interposición o inicio de una acción administrativa o judicial derivada de la infracción de dichos derechos, que la autoridad competente requiera al proveedor de servicios en el entorno digital la entrega de la información del nombre y domicilio del presunto infractor en su posesión, a fin de poder notificar válidamente a dicha parte el inicio del procedimiento o proceso a que haya lugar."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-215-inc-2",
+      "label": "Numeral 215.2",
+      "versions": [
+        {
+          "from": "2026-02-08",
+          "norm": "dleg-1724",
+          "text": [
+            "215.2. Los datos de contacto establecidos en el literal c) del numeral 210.2 del artículo 210 sirven como medio de notificación válido para las comunicaciones de las autoridades administrativas y judiciales."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-215-inc-3",
+      "label": "Numeral 215.3",
+      "versions": [
+        {
+          "from": "2026-02-08",
+          "norm": "dleg-1724",
+          "text": [
+            "215.3. El proveedor de servicios en el entorno digital debe notificar al presunto usuario infractor sobre el requerimiento efectuado por la autoridad competente, salvo que la misma disponga lo contrario."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-215-inc-4",
+      "label": "Numeral 215.4",
+      "versions": [
+        {
+          "from": "2026-02-08",
+          "norm": "dleg-1724",
+          "text": [
+            "215.4. La información que brinde el proveedor de servicios en el entorno digital es aquella que conste en sus registros técnicos y/o comerciales y debe comprender la información señalada por el presunto usuario infractor a través de la contra notificación efectiva, cuando esta se haya realizado. El proveedor no está obligado a generar información nueva ni a realizar investigaciones adicionales fuera de sus registros ordinarios de operación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-215-inc-5",
+      "label": "Numeral 215.5",
+      "versions": [
+        {
+          "from": "2026-02-08",
+          "norm": "dleg-1724",
+          "text": [
+            "215.5. En caso la solicitud haya sido realizada por la Dirección de Derecho de Autor del Indecopi, esta puede proceder, de oficio, con el requerimiento previsto en el numeral 215.1."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "dleg-1724",
+      "text": "Los proveedores de internet tuvieron noventa días calendario, contados desde el día siguiente a la publicación, para adecuarse a este título."
+    }
+  ]
+}

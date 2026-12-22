@@ -1,0 +1,58 @@
+{
+  "id": "art-179",
+  "label": "Artículo 179",
+  "heading": {
+    "text": "Qué debe probar quien pide la medida",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1996-05-24",
+      "norm": "original",
+      "text": [
+        "Cualquier solicitante de una medida preventiva o cautelar, debe cumplir con presentar ante la autoridad administrativa, las pruebas a las que razonablemente tenga acceso y que la autoridad considere suficientes para determinar que:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-179-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "a. El solicitante es el titular del derecho o tiene legitimación para actuar."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-179-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "b. El derecho del solicitante está siendo infringido, o que dicha infracción es inminente; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-179-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "c. Cualquier demora en la expedición de esas medidas podría causar un daño irreparable al titular del derecho, o si existe un riesgo comprobable de que se destruyan las pruebas."
+          ]
+        }
+      ]
+    }
+  ]
+}

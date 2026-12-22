@@ -1,0 +1,58 @@
+{
+  "id": "art-74",
+  "label": "Artículo 74",
+  "heading": {
+    "text": "Copia de resguardo y copia indispensable para el uso",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1996-05-24",
+      "norm": "original",
+      "text": [
+        "El usuario lícito de un programa de ordenador podrá realizar una copia o una adaptación de dicho programa, siempre y cuando:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-74-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "a. Sea indispensable para la utilización del programa; o,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-74-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "b. Sea destinada exclusivamente como copia de resguardo para sustituir la copia legítimamente adquirida, cuando ésta no pueda utilizarse por daño o pérdida."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-74-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1996-05-24",
+        "norm": "original",
+        "text": [
+          "La reproducción de un programa de ordenador, inclusive para uso personal, exigirá la autorización del titular de los derechos, con la excepción de la copia de seguridad."
+        ]
+      }
+    ]
+  }
+}

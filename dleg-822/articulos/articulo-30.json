@@ -1,0 +1,33 @@
+{
+  "id": "art-30",
+  "label": "Artículo 30",
+  "heading": {
+    "text": "Alcance de los derechos patrimoniales",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1996-05-24",
+      "norm": "original",
+      "text": [
+        "El autor goza del derecho exclusivo de explotar su obra bajo cualquier forma o procedimiento, y de obtener por ello beneficios, salvo en los casos de excepción legal expresa."
+      ]
+    },
+    {
+      "from": "2009-01-15",
+      "norm": "ley-29316",
+      "text": [
+        "El autor goza del derecho exclusivo de explotar su obra bajo cualquier forma o procedimiento, y de obtener por ello beneficios, salvo en los casos de excepción legal expresa.",
+        "El ejercicio de los derechos morales, según lo establecido en la presente norma, no interfiere con la libre transferencia de los derechos patrimoniales."
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "ley-29316",
+      "text": "Esta ley le puso sumilla al artículo. El texto de 1996 no tenía."
+    }
+  ]
+}

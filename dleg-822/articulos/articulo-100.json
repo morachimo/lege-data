@@ -1,0 +1,71 @@
+{
+  "id": "art-100",
+  "label": "Artículo 100",
+  "heading": {
+    "text": "Obligaciones del autor",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1996-05-24",
+      "norm": "original",
+      "text": [
+        "Son obligaciones del autor:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-100-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "a. Responsabilizarse por la autoría y originalidad de la obra frente al editor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-100-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "b. Garantizar al editor el ejercicio pacífico y, en su caso, exclusivo del derecho objeto del contrato."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-100-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "c. Entregar al editor en debida forma y en el plazo convenido, el original de la obra objeto de la edición."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-100-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "d. Corregir las pruebas de la tirada, salvo pacto en contrario."
+          ]
+        }
+      ]
+    }
+  ]
+}

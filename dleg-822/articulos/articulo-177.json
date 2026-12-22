@@ -1,0 +1,71 @@
+{
+  "id": "art-177",
+  "label": "Artículo 177",
+  "heading": {
+    "text": "Lista de medidas preventivas o cautelares",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1996-05-24",
+      "norm": "original",
+      "text": [
+        "Las medidas preventivas o cautelares serán, entre otras:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-177-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "a. La suspensión o cese inmediato de la actividad ilícita."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-177-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "b. La incautación o comiso y retiro de los canales comerciales de los ejemplares producidos o utilizados y del material o equipos empleados para la actividad infractora."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-177-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "c. La realización de inspección, incautación o comiso sin aviso previo."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-177-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1996-05-24",
+        "norm": "original",
+        "text": [
+          "La medida cautelar de incautación o comiso, sólo podrá solicitarse dentro de un procedimiento administrativo de denuncia, sin perjuicio de las acciones de oficio."
+        ]
+      }
+    ]
+  }
+}

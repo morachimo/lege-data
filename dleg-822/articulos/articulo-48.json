@@ -1,0 +1,58 @@
+{
+  "id": "art-48",
+  "label": "Artículo 48",
+  "heading": {
+    "text": "Copia para uso personal y sus límites",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1996-05-24",
+      "norm": "original",
+      "text": [
+        "Es lícita la copia, para uso exclusivamente personal de obras, interpretaciones o producciones publicadas en grabaciones sonoras o audiovisuales. Sin embargo, las reproducciones permitidas en este artículo no se extienden:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-48-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "a. A la de una obra de arquitectura en forma de edificio o de cualquier otra construcción."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-48-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "b. A la reproducción integral de un libro, de una obra musical en forma gráfica, o del original o de una copia de una obra plástica, hecha y firmada por el autor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-48-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "c. A una base o compilación de datos."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "art-45",
+  "label": "Artículo 45",
+  "heading": {
+    "text": "Uso informativo de artículos, noticias y discursos",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1996-05-24",
+      "norm": "original",
+      "text": [
+        "Es lícita también, sin autorización, siempre que se indique el nombre del autor y la fuente, y que la reproducción o divulgación no haya sido objeto de reserva expresa:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-45-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "a. La difusión, con ocasión de las informaciones relativas a acontecimientos de actualidad por medios sonoros o audiovisuales, de imágenes o sonidos de las obras vistas u oídas en el curso de tales acontecimientos, en la medida justificada por el fin de la información."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-45-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "b. La difusión por la prensa o la transmisión por cualquier medio, a título de información de actualidad, de los discursos, disertaciones, alocuciones, sermones y otras obras de carácter similar pronunciadas en público, y los discursos pronunciados durante actuaciones judiciales, en la medida en que lo justifiquen los fines de información que se persiguen, y sin perjuicio del derecho que conservan los autores de las obras difundidas para publicarlas individualmente o en forma de colección."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-45-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "c. La emisión por radiodifusión o la transmisión por cable o cualquier otro medio, conocido o por conocerse, de la imagen de una obra arquitectónica, plástica, de fotografía o de arte aplicado, que se encuentren situadas permanentemente en un lugar abierto al público."
+          ]
+        }
+      ]
+    }
+  ]
+}

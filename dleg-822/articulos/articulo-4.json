@@ -1,0 +1,73 @@
+{
+  "id": "art-4",
+  "label": "Artículo 4",
+  "heading": {
+    "text": "Independencia del derecho de autor",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1996-05-24",
+      "norm": "original",
+      "text": [
+        "El derecho de autor es independiente y compatible con:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-4-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "a. Los derechos de propiedad industrial que puedan existir sobre la obra."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-4-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "b. Los derechos conexos y otros derechos intelectuales reconocidos en la presente ley."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-4-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1996-05-24",
+        "norm": "original",
+        "text": [
+          "En caso de conflicto se estará siempre a lo que más favorezca al autor."
+        ]
+      },
+      {
+        "from": "2009-01-15",
+        "norm": "ley-29316",
+        "text": [
+          "Respecto al literal a), en caso de conflicto, se estará siempre a lo que más favorezca al autor."
+        ]
+      }
+    ]
+  },
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "ley-29316",
+      "text": "Esta ley le puso sumilla al artículo. El texto de 1996 no tenía."
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "art-76",
+  "label": "Artículo 76",
+  "heading": {
+    "text": "Reproducción del código para lograr la interoperabilidad",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1996-05-24",
+      "norm": "original",
+      "text": [
+        "No se requiere la autorización del autor para la reproducción del código de un programa y la traducción de su forma, cuando sean indispensables para obtener la interoperabilidad de un programa creado de forma independiente con otros programas, siempre que se cumplan los requisitos siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-76-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "a. Que tales actos sean realizados por el licenciatario legítimo o por cualquier otra persona facultada para utilizar una copia del programa o, en su nombre, por parte de una persona debidamente autorizada por el titular."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-76-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "b. Que, la información indispensable para conseguir la interoperabilidad no haya sido puesta previamente, o después de una solicitud razonable al titular de manera fácil y rápida tomando en cuenta todas las circunstancias, a disposición de las personas referidas en el numeral primero; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-76-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "c. Que dichos actos se limiten estrictamente a aquellas partes del programa original que resulten imprescindibles para conseguir la interoperabilidad."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-76-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1996-05-24",
+        "norm": "original",
+        "text": [
+          "En ningún caso, la información que se obtenga en virtud de lo dispuesto en este artículo, podrá utilizarse para fines distintos de los mencionados en el mismo, ni para el desarrollo, producción o comercialización de un programa sustancialmente similar en su expresión o para cualquier otro acto que infrinja los derechos del autor. Dicha información tampoco podrá comunicarse a terceros, salvo cuando sea imprescindible a efectos de interoperabilidad del programa creado de forma independiente.",
+          "Lo dispuesto en este artículo no se interpretará de manera que su aplicación permita perjudicar injustificadamente los legítimos intereses del autor del programa o aquélla sea contraria a su explotación normal."
+        ]
+      }
+    ]
+  }
+}
