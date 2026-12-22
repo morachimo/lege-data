@@ -1,0 +1,125 @@
+{
+  "id": "art-100",
+  "label": "Artículo 100",
+  "heading": {
+    "text": "Certificados y otras formas de representación de las acciones",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1998-01-01",
+      "norm": "original",
+      "text": [
+        "Las acciones emitidas, cualquiera que sea su clase, se representan por certificados, por anotaciones en cuenta o en cualquier otra forma que permita la ley.",
+        "Los certificados de acciones, ya sean provisionales o definitivos, deben contener, cuando menos, la siguiente información:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-100-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "1. La denominación de la sociedad, su domicilio, duración, la fecha de la escritura pública de constitución, el notario ante el cual se otorgó y los datos de inscripción de la sociedad en el Registro;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-100-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "2. El monto del capital y el valor nominal de cada acción;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-100-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "3. Las acciones que representa el certificado, la clase a la que pertenece y los derechos y obligaciones inherentes a la acción;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-100-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "4. El monto desembolsado o la indicación de estar totalmente pagada;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-100-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "5. Los gravámenes o cargas que se puedan haber establecido sobre la acción;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-100-inc-6",
+      "label": "Numeral 6",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "6. Cualquier limitación a su trasmisibilidad; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-100-inc-7",
+      "label": "Numeral 7",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "7. La fecha de emisión y número de certificado."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-100-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1998-01-01",
+        "norm": "original",
+        "text": [
+          "El certificado es firmado por dos directores, salvo que el estatuto disponga otra cosa."
+        ]
+      }
+    ]
+  }
+}

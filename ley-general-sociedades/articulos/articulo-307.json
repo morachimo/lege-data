@@ -1,0 +1,59 @@
+{
+  "id": "art-307",
+  "label": "Artículo 307",
+  "heading": {
+    "text": "Garantías de la emisión",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1998-01-01",
+      "norm": "original",
+      "text": [
+        "Las garantías específicas pueden ser:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-307-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "1. Derechos reales de garantía; o"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-307-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "2. Fianza solidaria emitida por entidades del sistema financiero nacional, compañías de seguros nacionales o extranjeras, o bancos extranjeros."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-307-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1998-01-01",
+        "norm": "original",
+        "text": [
+          "Independientemente de las garantías mencionadas, los obligacionistas pueden hacer efectivos sus créditos sobre los demás bienes y derechos de la sociedad emisora o del patrimonio de los socios, si la forma societaria lo permite."
+        ]
+      }
+    ]
+  }
+}

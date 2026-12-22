@@ -1,0 +1,72 @@
+{
+  "id": "art-202",
+  "label": "Artículo 202",
+  "heading": {
+    "text": "Modalidades",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1998-01-01",
+      "norm": "original",
+      "text": [
+        "El aumento de capital puede originarse en:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-202-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "1. Nuevos aportes;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-202-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "2. La capitalización de créditos contra la sociedad, incluyendo la conversión de obligaciones en acciones;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-202-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "3. La capitalización de utilidades, reservas, beneficios, primas de capital, excedentes de revaluación; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-202-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "4. Los demás casos previstos en la ley."
+          ]
+        }
+      ]
+    }
+  ]
+}

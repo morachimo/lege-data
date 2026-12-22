@@ -1,0 +1,85 @@
+{
+  "id": "art-326",
+  "label": "Artículo 326",
+  "heading": {
+    "text": "Pretensiones individuales",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1998-01-01",
+      "norm": "original",
+      "text": [
+        "Los obligacionistas pueden ejercitar individualmente las pretensiones que les correspondan:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-326-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "1. Para pedir la nulidad de la emisión o de los acuerdos de la asamblea, cuando una u otra se hubiesen realizado contraviniendo normas imperativas de la ley;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-326-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "2. Para exigir de la sociedad emisora, mediante el proceso de ejecución, el pago de intereses, obligaciones, amortizaciones o reembolsos vencidos;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-326-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "3. Para exigir del Representante de los Obligacionistas que practique los actos conservatorios de los derechos correspondientes a los obligacionistas o que haga efectivos esos derechos; o,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-326-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "4. Para exigir, en su caso, la responsabilidad en que incurra el Representante de los Obligacionistas."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-326-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1998-01-01",
+        "norm": "original",
+        "text": [
+          "Las pretensiones individuales de los obligacionistas, sustentadas en los incisos 1, 2 y 3 de este artículo, no proceden cuando sobre el mismo objeto se encuentre en curso una acción del Representante de los Obligacionistas o cuando sean incompatibles con algún acuerdo debidamente aprobado por la asamblea de obligacionistas."
+        ]
+      }
+    ]
+  }
+}

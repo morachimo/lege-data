@@ -1,0 +1,85 @@
+{
+  "id": "art-392",
+  "label": "Artículo 392",
+  "heading": {
+    "text": "Otras formas de reorganización",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1998-01-01",
+      "norm": "original",
+      "text": [
+        "Son también formas de reorganización societaria:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-392-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "1. Las escisiones múltiples, en las que intervienen dos o más sociedades escindidas;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-392-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "2. Las escisiones múltiples combinadas en las cuales los bloques patrimoniales de las distintas sociedades escindidas son recibidos, en forma combinada, por diferentes sociedades, beneficiarias y por las propias escindidas;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-392-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "3. Las escisiones combinadas con fusiones, entre las mismas sociedades participantes;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-392-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "4. Las escisiones y fusiones combinadas entre múltiples sociedades; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-392-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "5. Cualquier otra operación en que se combinen transformaciones, fusiones o escisiones."
+          ]
+        }
+      ]
+    }
+  ]
+}

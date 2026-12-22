@@ -1,0 +1,73 @@
+{
+  "id": "art-281",
+  "label": "Artículo 281",
+  "heading": {
+    "text": "Sociedad en comandita simple",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1998-01-01",
+      "norm": "original",
+      "text": [
+        "A la sociedad en comandita simple se aplican las disposiciones relativas a la sociedad colectiva, siempre que sean compatibles con lo indicado en la presente Sección.",
+        "Esta forma societaria debe observar, particularmente, las siguientes reglas:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-281-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "1. El pacto social debe señalar el monto del capital y la forma en que se encuentra dividido. Las participaciones en el capital no pueden estar representadas por acciones ni por cualquier otro título negociable;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-281-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "2. Los aportes de los socios comanditarios sólo pueden consistir en bienes en especie o en dinero;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-281-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "3. Salvo pacto en contrario, los socios comanditarios no participan en la administración; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-281-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "4. Para la cesión de la participación del socio colectivo se requiere acuerdo unánime de los socios colectivos y mayoría absoluta de los comanditarios computada por capitales. Para la del comanditario es necesario el acuerdo de la mayoría absoluta computada por persona de los socios colectivos y de la mayoría absoluta de los comanditarios computada por capitales."
+          ]
+        }
+      ]
+    }
+  ]
+}

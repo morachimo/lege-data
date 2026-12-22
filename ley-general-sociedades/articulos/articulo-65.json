@@ -1,0 +1,85 @@
+{
+  "id": "art-65",
+  "label": "Artículo 65",
+  "heading": {
+    "text": "Competencia de la asamblea de suscriptores",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1998-01-01",
+      "norm": "original",
+      "text": [
+        "La asamblea delibera y decide sobre los siguientes asuntos:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-65-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "1. Los actos y gastos realizados por los fundadores;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-65-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "2. El valor asignado en el programa a las aportaciones no dinerarias, si las hubiere;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-65-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "3. La designación de los integrantes del directorio de la sociedad y del gerente; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-65-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "4. La designación de la persona o las personas que deben otorgar la escritura pública que contiene el pacto social y el estatuto de la sociedad."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-65-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1998-01-01",
+        "norm": "original",
+        "text": [
+          "La asamblea podrá además deliberar y decidir sobre cualquiera otra materia, teniendo en cuenta lo dispuesto en este artículo y en los artículos anteriores."
+        ]
+      }
+    ]
+  }
+}

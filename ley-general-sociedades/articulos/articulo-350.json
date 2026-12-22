@@ -1,0 +1,72 @@
+{
+  "id": "art-350",
+  "label": "Artículo 350",
+  "heading": {
+    "text": "Requisitos de la convocatoria",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1998-01-01",
+      "norm": "original",
+      "text": [
+        "Desde la publicación del aviso de convocatoria, cada sociedad participante debe poner a disposición de sus socios, accionistas, obligacionistas y demás titulares de derechos de crédito o títulos especiales, en su domicilio social los siguientes documentos:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-350-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "1. El proyecto de fusión;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-350-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "2. Estados financieros auditados del último ejercicio de las sociedades participantes. Aquellas que se hubiesen constituido en el mismo ejercicio en que se acuerda la fusión presentan un balance auditado cerrado al último día del mes previo al de la aprobación del proyecto de fusión;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-350-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "3. El proyecto del pacto social y estatuto de la sociedad incorporante o de las modificaciones a los de la sociedad absorbente; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-350-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "4. La relación de los principales accionistas, directores y administradores de las sociedades participantes."
+          ]
+        }
+      ]
+    }
+  ]
+}

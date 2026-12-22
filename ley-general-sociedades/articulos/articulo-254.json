@@ -1,0 +1,80 @@
+{
+  "id": "art-254",
+  "label": "Artículo 254",
+  "heading": {
+    "text": "Estipulaciones no válidas",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1998-01-01",
+      "norm": "original",
+      "text": [
+        "No son válidas las estipulaciones del pacto social o del estatuto de la sociedad anónima abierta que contengan:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-254-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "1. Limitaciones a la libre transmisibilidad de las acciones;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-254-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "2. Cualquier forma de restricción a la negociación de las acciones; o"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-254-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "3. Un derecho de preferencia a los accionistas o a la sociedad para adquirir acciones en caso de transferencia de éstas."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-254-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1998-01-01",
+        "norm": "original",
+        "text": [
+          "La sociedad anónima abierta no reconoce los pactos de los accionistas que contengan las limitaciones, restricciones o preferencias antes referidas aun cuando se notifiquen e inscriban en la sociedad."
+        ]
+      },
+      {
+        "from": "2000-07-11",
+        "norm": "ley-27303",
+        "text": [
+          "La sociedad anónima abierta no reconoce los pactos de los accionistas que contengan las limitaciones, restricciones o preferencias antes referidas, aun cuando se notifiquen e inscriban en la sociedad.",
+          "Lo previsto en este artículo no es de aplicación a las clases de acciones no inscritas de conformidad con lo previsto en el Artículo 252."
+        ]
+      }
+    ]
+  }
+}

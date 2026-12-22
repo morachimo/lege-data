@@ -1,0 +1,85 @@
+{
+  "id": "art-230",
+  "label": "Artículo 230",
+  "heading": {
+    "text": "Dividendos",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1998-01-01",
+      "norm": "original",
+      "text": [
+        "Para la distribución de dividendos se observarán las reglas siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-230-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "1. Sólo pueden ser pagados dividendos en razón de utilidades obtenidas o de reservas de libre disposición y siempre que el patrimonio neto no sea inferior al capital pagado;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-230-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "2. Todas las acciones de la sociedad, aun cuando no se encuentren totalmente pagadas, tienen el mismo derecho al dividendo, independientemente de la oportunidad en que hayan sido emitidas o pagadas, salvo disposición contraria del estatuto o acuerdo de la junta general;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-230-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "3. Es válida la distribución de dividendos a cuenta, salvo para aquellas sociedades para las que existe prohibición legal expresa;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-230-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "4. Si la junta general acuerda un dividendo a cuenta sin contar con la opinión favorable del directorio, la responsabilidad solidaria por el pago recae exclusivamente sobre los accionistas que votaron a favor del acuerdo; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-230-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "5. Es válida la delegación en el directorio de la facultad de acordar el reparto de dividendos a cuenta."
+          ]
+        }
+      ]
+    }
+  ]
+}

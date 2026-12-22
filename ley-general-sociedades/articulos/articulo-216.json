@@ -1,0 +1,86 @@
+{
+  "id": "art-216",
+  "label": "Artículo 216",
+  "heading": {
+    "text": "Modalidades",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1998-01-01",
+      "norm": "original",
+      "text": [
+        "La reducción del capital determina la amortización de acciones emitidas o la disminución del valor nominal de ellas.",
+        "Se realiza mediante:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-216-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "1. La entrega a sus titulares del valor nominal amortizado;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-216-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "2. La entrega a sus titulares del importe correspondiente a su participación en el patrimonio neto de la sociedad;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-216-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "3. La condonación de dividendos pasivos;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-216-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "4. El reestablecimiento del equilibrio entre el capital social y el patrimonio neto disminuidos por consecuencia de pérdidas; u,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-216-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "5. Otros medios específicamente establecidos al acordar la reducción del capital."
+          ]
+        }
+      ]
+    }
+  ]
+}

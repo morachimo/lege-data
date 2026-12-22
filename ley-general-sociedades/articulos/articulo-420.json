@@ -1,0 +1,87 @@
+{
+  "id": "art-420",
+  "label": "Artículo 420",
+  "heading": {
+    "text": "Distribución del haber social",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1998-01-01",
+      "norm": "original",
+      "text": [
+        "Aprobados los documentos referidos en el artículo anterior, se procede a la distribución entre los socios del haber social remanente.",
+        "La distribución del haber social se practica con arreglo a las normas establecidas por la ley, el estatuto, el pacto social y los convenios entre accionistas inscritos ante la sociedad. En defecto de éstas, la distribución se realiza en proporción a la participación de cada socio en el capital social.",
+        "En todo caso, se deben observar las normas siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-420-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "1. Los liquidadores no pueden distribuir entre los socios el haber social sin que se hayan satisfecho las obligaciones con los acreedores o consignado el importe de sus créditos;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-420-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "2. Si todas las acciones o participaciones sociales no se hubiesen integrado al capital social en la misma proporción, se paga en primer término y en orden descendente a los socios que hubiesen desembolsado mayor cantidad, hasta por el exceso sobre la aportación del que hubiese pagado menos; el saldo se distribuye entre los socios en proporción a su participación en el capital social;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-420-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "3. Si los dividendos pasivos se hubiesen integrado al capital social durante el ejercicio en curso, el haber social se repartirá primero y en orden descendente entre los socios cuyos dividendos pasivos se hubiesen pagado antes;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-420-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "4. Las cuotas no reclamadas deben ser consignadas en una empresa bancaria o financiera del sistema financiero nacional; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-420-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "5. Bajo responsabilidad solidaria de los liquidadores, puede realizarse adelantos a cuenta del haber social a los socios."
+          ]
+        }
+      ]
+    }
+  ]
+}
