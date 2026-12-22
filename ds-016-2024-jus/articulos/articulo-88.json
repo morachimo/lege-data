@@ -1,0 +1,53 @@
+{
+  "id": "art-88",
+  "label": "Artículo 88",
+  "heading": {
+    "text": "Procedimiento de tutela directa",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-88-inc-1",
+      "label": "Párrafo 88.1",
+      "versions": [
+        {
+          "from": "2025-03-30",
+          "norm": "original",
+          "text": [
+            "88.1 El ejercicio de los derechos regulados por la Ley y el presente Reglamento se inicia con la solicitud que el titular de los datos personales debe dirigir directamente al titular del banco de datos personales o responsable del tratamiento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-88-inc-2",
+      "label": "Párrafo 88.2",
+      "versions": [
+        {
+          "from": "2025-03-30",
+          "norm": "original",
+          "text": [
+            "88.2 El titular del banco de datos personales o responsable del tratamiento debe dar respuesta, en los plazos previstos en el presente Reglamento, expresando lo correspondiente a cada uno de los extremos de la solicitud. Transcurrido el plazo sin haber recibido la respuesta el solicitante puede considerar denegada su solicitud."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-88-inc-3",
+      "label": "Párrafo 88.3",
+      "versions": [
+        {
+          "from": "2025-03-30",
+          "norm": "original",
+          "text": [
+            "88.3 La denegatoria o la respuesta insatisfactoria habilitan al solicitante a iniciar el procedimiento administrativo ante la Dirección de Protección de Datos Personales."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

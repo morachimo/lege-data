@@ -1,0 +1,53 @@
+{
+  "id": "art-28",
+  "label": "Artículo 28",
+  "heading": {
+    "text": "Tratamiento de los datos por medios tecnológicos tercerizados",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-28-inc-1",
+      "label": "Párrafo 28.1",
+      "versions": [
+        {
+          "from": "2025-03-30",
+          "norm": "original",
+          "text": [
+            "28.1 El tratamiento de datos personales por medios tecnológicos tercerizados, entre los que se encuentran servicios, aplicaciones, infraestructura, entre otros, está referido a aquellos en los que el procesamiento es automático, sin intervención humana."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-28-inc-2",
+      "label": "Párrafo 28.2",
+      "versions": [
+        {
+          "from": "2025-03-30",
+          "norm": "original",
+          "text": [
+            "28.2 Para los casos en los que en el tratamiento exista intervención humana se aplican los artículos 32 y 33 del presente Reglamento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-28-inc-3",
+      "label": "Párrafo 28.3",
+      "versions": [
+        {
+          "from": "2025-03-30",
+          "norm": "original",
+          "text": [
+            "28.3 El tratamiento de datos personales por medios tecnológicos tercerizados, sea completo o parcial, puede ser contratado por el responsable del tratamiento de datos personales siempre y cuando para la ejecución de aquel se garantice el cumplimiento de lo establecido en la Ley y el presente Reglamento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

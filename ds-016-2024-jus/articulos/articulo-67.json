@@ -1,0 +1,67 @@
+{
+  "id": "art-67",
+  "label": "Artículo 67",
+  "heading": {
+    "text": "Facilidades para el ejercicio del derecho",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-67-inc-1",
+      "label": "Párrafo 67.1",
+      "versions": [
+        {
+          "from": "2025-03-30",
+          "norm": "original",
+          "text": [
+            "67.1 El titular del banco de datos personales o responsable del tratamiento o encargado de tratamiento cuando corresponda, está obligado a establecer un procedimiento sencillo para el ejercicio de los derechos. Independientemente de los medios o mecanismos que la Ley y el presente Reglamento establezcan para el ejercicio de los derechos del titular de datos personales, el titular del banco de datos personales o el responsable del tratamiento o encargado de tratamiento puede ofrecer mecanismos que faciliten el ejercicio de tales derechos en beneficio del titular de datos personales."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-67-inc-2",
+      "label": "Párrafo 67.2",
+      "versions": [
+        {
+          "from": "2025-03-30",
+          "norm": "original",
+          "text": [
+            "67.2 Para efectos de la contraprestación que debe abonar el titular de datos personales para el ejercicio de sus derechos ante la administración pública se aplica lo dispuesto en el primer párrafo del artículo 26 de la Ley."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-67-inc-3",
+      "label": "Párrafo 67.3",
+      "versions": [
+        {
+          "from": "2025-03-30",
+          "norm": "original",
+          "text": [
+            "67.3 El ejercicio por el titular de datos personales de sus derechos ante los bancos de datos personales de administración privada es de carácter gratuito, salvo lo establecido en normas especiales de la materia. En ningún caso el ejercicio de estos derechos implica ingreso adicional para el titular del banco de datos personales o responsable del tratamiento o encargado de tratamiento ante el cual se ejercen."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-67-inc-4",
+      "label": "Párrafo 67.4",
+      "versions": [
+        {
+          "from": "2025-03-30",
+          "norm": "original",
+          "text": [
+            "67.4 No se puede establecer como medios para el ejercicio de los derechos ninguno que implique el cobro de una tarifa adicional al solicitante o cualquier otro medio que suponga un costo excesivo en el caso de bancos de datos personales de entidades públicas."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

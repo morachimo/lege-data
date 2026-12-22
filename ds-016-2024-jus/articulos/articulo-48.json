@@ -1,0 +1,42 @@
+{
+  "id": "art-48",
+  "label": "Artículo 48",
+  "heading": {
+    "text": "Conservación, respaldo y recuperación de los datos personales",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-48-inc-1",
+      "label": "Párrafo 48.1",
+      "versions": [
+        {
+          "from": "2025-03-30",
+          "norm": "original",
+          "text": [
+            "48.1 En los ambientes en los que se procese, almacene o transmita la información se debe diseñar e implementar como mínimo los siguientes controles de seguridad:",
+            "1. Controles para mantener las áreas seguras.",
+            "2. Controles para mantener los equipos seguros dentro y fuera de las instalaciones.",
+            "3. Controles para garantizar la generación de copias de respaldo seguras y continuas y verificación de integridad de las mismas."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-48-inc-2",
+      "label": "Párrafo 48.2",
+      "versions": [
+        {
+          "from": "2025-03-30",
+          "norm": "original",
+          "text": [
+            "48.2 El responsable del tratamiento de datos personales puede tomar como referencia las recomendaciones indicadas en la “NTP-ISO/IEC 27001:2022 Tecnología de la información. Técnicas de Seguridad. Sistemas de Seguridad de la información. Requisitos” en la edición que se encuentre vigente."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

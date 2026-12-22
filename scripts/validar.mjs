@@ -18,7 +18,7 @@ for (const work of works) {
   const modif = load(join(dir, 'modificatorias.json'));
   if (!norma || !modif) continue;
 
-  const NORM_KINDS = ['constitucion', 'ley', 'ley-reforma', 'decreto-legislativo', 'sentencia-tc', 'ley-interpretativa'];
+  const NORM_KINDS = ['constitucion', 'ley', 'ley-reforma', 'decreto-legislativo', 'decreto-supremo', 'sentencia-tc', 'ley-interpretativa'];
   for (const [k, n] of Object.entries(modif)) {
     const w = `${work}/modificatorias.json ${k}`;
     only(n, ['kind', 'label', 'title', 'published', 'approx'], w);
@@ -27,10 +27,14 @@ for (const work of works) {
     if (!isDate(n.published)) fail(w, `published "${n.published}" no es una fecha AAAA-MM-DD`);
   }
 
+  // reglamentos: qué ley desarrollan, y qué norma los reemplazó o a cuál reemplazan
+  for (const [k, d] of [['regulates', norma.regulates], ['replaces', norma.replaces], ['repealed.by', norma.repealed?.by]]) if (d && !works.includes(d)) fail(`${work}/norma.json`, `${k}: no existe la carpeta "${d}"`);
+  if (norma.repealed && (!isDate(norma.repealed.from) || !norma.repealed.by)) fail(`${work}/norma.json`, 'repealed necesita from (una fecha) y by');
+
   const listed = [], listedDisp = [];
   const walk = (nodes, w) => (nodes || []).forEach(n => {
     if (!['titulo', 'capitulo', 'disposiciones'].includes(n.kind)) fail(w, `${n.id}: kind "${n.kind}" no es válido`);
-    if (!n.id || (n.kind !== 'disposiciones' && (!n.label || !n.heading))) fail(w, `${n.id || '?'}: faltan id, label o heading`);
+    if (!n.id || (n.kind !== 'disposiciones' && (!n.label || (!n.heading && n.id !== 'titulo-preliminar')))) fail(w, `${n.id || '?'}: faltan id, label o heading`);
     only(n, ['id', 'kind', 'label', 'heading', 'note', 'articles', 'disposiciones', 'children'], `${w} ${n.id}`);
     (n.disposiciones || []).forEach(d => listedDisp.push(d));
     (n.articles || []).forEach(a => listed.push(String(a)));
@@ -118,6 +122,35 @@ for (const work of works) {
   }
   listedDisp.filter(n => !foundDisp.includes(n)).forEach(n => fail(`${work}/norma.json`, `lista ${n}, pero falta disposiciones/${n}.json`));
   if (listedDisp.length !== new Set(listedDisp).size) fail(`${work}/norma.json`, 'hay disposiciones repetidas');
+
+  // correspondencias.json: qué artículo de la norma reemplazada estaba antes en el lugar de cada artículo
+  if (norma.replaces) {
+    const w = `${work}/correspondencias.json`, corr = load(join(dir, 'correspondencias.json'));
+    if (corr) {
+      const ids = base => {
+        const all = new Set(), top = new Set(), add = p => { all.add(p.id); (p.parts || []).forEach(add); };
+        for (const sub of ['articulos', 'disposiciones']) for (const f of existsSync(join(base, sub)) ? readdirSync(join(base, sub)).filter(f => f.endsWith('.json')) : []) {
+          const a = load(join(base, sub, f));
+          if (a) { top.add(a.id); add(a); }
+        }
+        return { all, top };
+      };
+      const now = ids(dir), old = ids(join(root, norma.replaces)), used = new Set();
+      only(corr, ['norm', 'provisions', 'dropped'], w);
+      if (corr.norm !== norma.replaces) fail(w, `norm debería ser "${norma.replaces}"`);
+      for (const [id, c] of Object.entries(corr.provisions)) {
+        only(c, ['change', 'from', 'note'], `${w} ${id}`);
+        if (!now.top.has(id)) fail(w, `"${id}" no existe en ${work}`);
+        if (!['nuevo', 'cambia', 'redaccion'].includes(c.change)) fail(w, `${id}: change "${c.change}" no es válido`);
+        if ((c.change === 'nuevo') === !!c.from?.length) fail(w, `${id}: from va en todos los artículos, menos en los nuevos`);
+        if (!c.note) fail(w, `${id}: falta note`);
+        for (const o of c.from || []) { if (!old.all.has(o)) fail(w, `${id}: "${o}" no existe en ${norma.replaces}`); used.add(o.replace(/-inc-.*$/, '')); }
+      }
+      for (const id of now.top) if (!corr.provisions[id]) fail(w, `falta "${id}"`);
+      for (const id of Object.keys(corr.dropped)) if (!old.top.has(id) || used.has(id)) fail(w, `dropped: "${id}" no existe en ${norma.replaces} o sí tiene correspondencia`);
+      for (const id of old.top) if (!used.has(id) && !corr.dropped[id]) fail(w, `"${id}" de ${norma.replaces} no aparece ni en from ni en dropped`);
+    }
+  }
   console.log(`${work}: ${found.length} artículos, ${foundDisp.length} disposiciones y otros textos, ${Object.keys(modif).length} entradas en modificatorias.json`);
 }
 

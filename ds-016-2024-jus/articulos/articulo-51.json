@@ -1,0 +1,39 @@
+{
+  "id": "art-51",
+  "label": "Artículo 51",
+  "heading": {
+    "text": "Controles para garantizar la generación de copias de respaldo seguras y continúas y verificación de integridad de las mismas",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-51-inc-1",
+      "label": "Párrafo 51.1",
+      "versions": [
+        {
+          "from": "2025-03-30",
+          "norm": "original",
+          "text": [
+            "51.1 Las copias de respaldo se realizan con una frecuencia semanal como mínimo, salvo que en dicho período no se hubiera producido ninguna actualización de los datos personales. Dicho procedimiento debe contar con las medidas de seguridad para su almacenamiento, transferencia y destrucción si fuese el caso."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-51-inc-2",
+      "label": "Párrafo 51.2",
+      "versions": [
+        {
+          "from": "2025-03-30",
+          "norm": "original",
+          "text": [
+            "51.2 Se debe verificar la integridad de los datos almacenados en las copias respaldo, incluyendo, de ser el caso, la recuperación completa ante una interrupción o daño que garantice el retorno al estado en el que se encontraba al momento en que se produjo la interrupción o daño."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

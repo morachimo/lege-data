@@ -1,0 +1,19 @@
+{
+  "id": "art-45",
+  "label": "Artículo 45",
+  "heading": {
+    "text": "Traslado de documentación no automatizada",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2013-05-08",
+      "norm": "original",
+      "text": [
+        "Siempre que se proceda al traslado físico de la documentación contenida en un banco de datos, deberán adoptarse medidas dirigidas a impedir el acceso o manipulación de la información objeto de traslado."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

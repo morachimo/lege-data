@@ -1,0 +1,117 @@
+{
+  "id": "art-76",
+  "label": "Artículo 76",
+  "heading": {
+    "text": "Portabilidad de datos personales",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-76-inc-1",
+      "label": "Párrafo 76.1",
+      "versions": [
+        {
+          "from": "2025-09-30",
+          "norm": "original",
+          "text": [
+            "76.1 Como manifestación del derecho de acceso, el titular del dato puede solicitar los datos personales sobre sí mismo, que haya facilitado a un responsable o titular de banco de datos, en un formato estructurado, de uso común y lectura mecánica, y a transmitirlos a otro responsable o titular de banco de datos personales cuando:",
+            "1. El tratamiento esté basado en el consentimiento o en una relación contractual en la que el titular del dato es parte; o,",
+            "2. El tratamiento se ejerza mediante medios automatizados."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-76-inc-2",
+      "label": "Párrafo 76.2",
+      "versions": [
+        {
+          "from": "2025-09-30",
+          "norm": "original",
+          "text": [
+            "76.2 Al ejercer la portabilidad, el titular del dato tiene derecho a que sus datos se transmitan directamente de un responsable o titular del banco de datos a otro cuando sea técnicamente posible lo que no incluye su ejercicio imponga una carga financiera excesiva, técnica excesiva o irrazonable al responsable o encargado del tratamiento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-76-inc-3",
+      "label": "Párrafo 76.3",
+      "versions": [
+        {
+          "from": "2025-09-30",
+          "norm": "original",
+          "text": [
+            "76.3 El titular del banco de datos personales o responsable del tratamiento que considere que no cuenta con la posibilidad técnica precitada debe poder acreditar tal situación ante un eventual requerimiento de la Autoridad Nacional de Protección de Datos Personales en el marco de un procedimiento trilateral de tutela, cuando así corresponda."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-76-inc-4",
+      "label": "Párrafo 76.4",
+      "versions": [
+        {
+          "from": "2025-09-30",
+          "norm": "original",
+          "text": [
+            "76.4 Los datos derivados, inferidos o construidos a partir de datos personales pueden ser objeto de portabilidad siempre que el titular del banco de datos personales o el responsable del tratamiento así lo determinen. Se considera dato derivado, inferido o construido aquel dato que ha sido sometido, por lo menos, a un proceso de personalización, categorización o elaboración de perfiles."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-76-inc-5",
+      "label": "Párrafo 76.5",
+      "versions": [
+        {
+          "from": "2025-09-30",
+          "norm": "original",
+          "text": [
+            "76.5 La portabilidad que este artículo reconoce no afecta negativamente a los derechos de terceros."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-76-inc-6",
+      "label": "Párrafo 76.6",
+      "versions": [
+        {
+          "from": "2025-09-30",
+          "norm": "original",
+          "text": [
+            "76.6 La portabilidad no se aplica al tratamiento necesario para el cumplimiento de las competencias o funciones conferidas a las entidades públicas."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-76-inc-7",
+      "label": "Párrafo 76.7",
+      "versions": [
+        {
+          "from": "2025-09-30",
+          "norm": "original",
+          "text": [
+            "76.7 La Autoridad Nacional de Protección de Datos Personales emite las disposiciones complementarias necesarias para la correcta aplicación de la portabilidad de datos personales."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Rige desde el 30 de setiembre de 2025, seis meses después que el resto del reglamento."
+    }
+  ]
+}

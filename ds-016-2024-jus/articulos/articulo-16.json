@@ -1,0 +1,19 @@
+{
+  "id": "art-16",
+  "label": "Artículo 16",
+  "heading": {
+    "text": "Receptor de los datos personales",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2025-03-30",
+      "norm": "original",
+      "text": [
+        "El receptor de los datos personales debe realizar el tratamiento de los datos personales cumpliendo con lo que el emisor informó al titular de los datos personales y respetando el contenido del consentimiento otorgado por el titular de datos personales. Para finalidades adicionales, debe recabar el consentimiento cuando así corresponda."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

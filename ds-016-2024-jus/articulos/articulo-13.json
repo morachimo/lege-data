@@ -1,0 +1,39 @@
+{
+  "id": "art-13",
+  "label": "Artículo 13",
+  "heading": {
+    "text": "Condiciones para la transferencia de datos personales",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-13-inc-1",
+      "label": "Párrafo 13.1",
+      "versions": [
+        {
+          "from": "2025-03-30",
+          "norm": "original",
+          "text": [
+            "13.1 Toda transferencia de datos personales requiere el consentimiento de su titular, salvo las excepciones previstas en el artículo 14 de la Ley. Dicha transferencia debe limitarse a la finalidad que la justifique."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-13-inc-2",
+      "label": "Párrafo 13.2",
+      "versions": [
+        {
+          "from": "2025-03-30",
+          "norm": "original",
+          "text": [
+            "13.2 En todos los casos, la transferencia de datos personales debe ser informada al titular de los datos personales, conforme lo establece en el artículo 18 de la Ley."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

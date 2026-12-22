@@ -1,0 +1,39 @@
+{
+  "id": "art-79",
+  "label": "Artículo 79",
+  "heading": {
+    "text": "Actualización",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-79-inc-1",
+      "label": "Párrafo 79.1",
+      "versions": [
+        {
+          "from": "2025-03-30",
+          "norm": "original",
+          "text": [
+            "79.1 Es derecho del titular de datos personales, en vía de rectificación, actualizar aquellos datos que han sido modificados a la fecha del ejercicio del derecho."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-79-inc-2",
+      "label": "Párrafo 79.2",
+      "versions": [
+        {
+          "from": "2025-03-30",
+          "norm": "original",
+          "text": [
+            "79.2 La solicitud de actualización debe señalar los datos personales a que se refiere, así como la modificación que haya de realizarse en ellos, acompañando la documentación que sustente la procedencia de la actualización solicitada."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

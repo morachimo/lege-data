@@ -1,0 +1,39 @@
+{
+  "id": "art-71",
+  "label": "Artículo 71",
+  "heading": {
+    "text": "Ampliación de los plazos",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-71-inc-1",
+      "label": "Párrafo 71.1",
+      "versions": [
+        {
+          "from": "2025-03-30",
+          "norm": "original",
+          "text": [
+            "71.1 Salvo el plazo establecido para el ejercicio del derecho de información, los plazos que correspondan para la respuesta o la atención de los demás derechos, pueden ser ampliados una sola vez, y por un plazo igual, como máximo, siempre y cuando las circunstancias lo justifiquen."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-71-inc-2",
+      "label": "Párrafo 71.2",
+      "versions": [
+        {
+          "from": "2025-03-30",
+          "norm": "original",
+          "text": [
+            "71.2 La justificación de la ampliación del plazo debe comunicarse al titular del dato personal dentro del plazo que se pretenda ampliar."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "art-ii",
+  "label": "Artículo II",
+  "heading": {
+    "text": "Finalidad",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2025-03-30",
+      "norm": "original",
+      "text": [
+        "El presente Reglamento tiene por finalidad garantizar una adecuada tutela del derecho fundamental a la protección de datos personales establecido en el numeral 6 del artículo 2 de la Constitución Política del Perú y la Ley N.º 29733, Ley de Protección de Datos Personales, frente a los riesgos que pueden generar el uso de las nuevas tecnologías digitales."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

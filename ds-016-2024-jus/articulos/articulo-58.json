@@ -1,0 +1,63 @@
+{
+  "id": "art-58",
+  "label": "Artículo 58",
+  "heading": {
+    "text": "Determinación de fecha cierta de documentos",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2025-03-30",
+      "norm": "original",
+      "text": [
+        "La fecha cierta de los documentos presentados por los administrados como medios probatorios debe ser determinada conforme a la valoración probatoria realizada por el órgano competente, para la cual se considera los siguientes criterios alternativos:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-58-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2025-03-30",
+          "norm": "original",
+          "text": [
+            "1. Que el documento haya sido presentado ante funcionario o notario público; o,"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-58-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2025-03-30",
+          "norm": "original",
+          "text": [
+            "2. Que el documento se haya difundido a través de un medio público de fecha determinada o determinable; o,"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-58-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "2025-03-30",
+          "norm": "original",
+          "text": [
+            "3. Que existan otros medios técnicos idóneos que generen convicción sobre ello."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

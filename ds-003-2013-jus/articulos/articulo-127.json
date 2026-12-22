@@ -1,0 +1,19 @@
+{
+  "id": "art-127",
+  "label": "Artículo 127",
+  "heading": {
+    "text": "Mora en el pago de las multas",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2013-05-08",
+      "norm": "original",
+      "text": [
+        "El administrado que no realiza el pago oportuno de las multas incurre en mora automática, en consecuencia el monto de las multas impagas devengará interés moratorio que se aplicará diariamente desde el día siguiente de la fecha del vencimiento del plazo de cancelación de la multa hasta la fecha de pago inclusive, multiplicando el monto de la multa impaga por la Tasa de Interés Moratoria (TIM) diaria vigente. La Tasa de Interés Moratoria (TIM) diaria vigente resulta de dividir la Tasa de Interés Moratoria (TIM) vigente entre treinta (30)."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

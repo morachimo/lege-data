@@ -1,0 +1,52 @@
+{
+  "id": "art-4",
+  "label": "Artículo 4",
+  "heading": {
+    "text": "Excepciones al ámbito de aplicación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2013-05-08",
+      "norm": "original",
+      "text": [
+        "Las disposiciones de este reglamento no serán de aplicación a:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-4-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2013-05-08",
+          "norm": "original",
+          "text": [
+            "1. El tratamiento de datos personales realizado por personas naturales para fines exclusivamente domésticos, personales o relacionados con su vida privada o familiar."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-4-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2013-05-08",
+          "norm": "original",
+          "text": [
+            "2. Los contenidos o destinados a ser contenidos en bancos de datos personales de la administración pública, solo en tanto su tratamiento resulte necesario para el estricto cumplimiento de competencias asignadas por ley a las respectivas entidades públicas siempre que tengan por objeto:",
+            "2.1 La defensa nacional.",
+            "2.2 La seguridad pública y,",
+            "2.3 El desarrollo de actividades en materia penal para la investigación y represión del delito."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

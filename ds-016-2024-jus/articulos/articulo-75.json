@@ -1,0 +1,44 @@
+{
+  "id": "art-75",
+  "label": "Artículo 75",
+  "heading": {
+    "text": "Derecho de acceso",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-75-inc-1",
+      "label": "Párrafo 75.1",
+      "versions": [
+        {
+          "from": "2025-03-30",
+          "norm": "original",
+          "text": [
+            "75.1 El titular de datos personales tiene derecho a que se le comunique de forma clara, expresa e indubitablemente con lenguaje sencillo lo siguiente:",
+            "1. Sus datos personales objeto de tratamiento;",
+            "2. La forma en que sus datos personales fueron recopilados;",
+            "3. Las razones que motivaron la recopilación de los datos personales;",
+            "4. La indicación de a solicitud de quién se realizó la recopilación; y,",
+            "5. Las transferencias realizadas o que se prevén hacer con los datos personales."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-75-inc-2",
+      "label": "Párrafo 75.2",
+      "versions": [
+        {
+          "from": "2025-03-30",
+          "norm": "original",
+          "text": [
+            "75.2 Al amparo del derecho de acceso no se puede obtener información o documentación que, aunque corresponda al titular del dato personal, no se encuentre estrictamente comprendida dentro de los supuestos previstos en el párrafo 75.1."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

@@ -13,6 +13,8 @@ Este repositorio solo tiene datos. El sitio web se genera a partir de ellos en u
 | `constitucion/articulos/` | Un archivo por artículo, con sus incisos y cada versión desde el texto original. |
 | `constitucion/disposiciones/` | El preámbulo, las disposiciones finales, transitorias y especiales, y la declaración. |
 | `ley-29733/` | Ley de Protección de Datos Personales (2011), con los mismos archivos. |
+| `ds-016-2024-jus/` | El reglamento vigente de esa ley. `correspondencias.json` dice de dónde viene cada artículo y qué cambió. |
+| `ds-003-2013-jus/` | El reglamento anterior, derogado desde el 30 de marzo de 2025. |
 
 El formato está descrito en [FORMATO.md](FORMATO.md). Todavía puede cambiar mientras se termina el piloto.
 

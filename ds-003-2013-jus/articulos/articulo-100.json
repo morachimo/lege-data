@@ -1,0 +1,19 @@
+{
+  "id": "art-100",
+  "label": "Artículo 100",
+  "heading": {
+    "text": "Reconducción del procedimiento",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2013-05-08",
+      "norm": "original",
+      "text": [
+        "En caso que, de la denuncia presentada pueda percibirse que no se dirige a los objetivos de un procedimiento de fiscalización, sino a los de la tutela de derechos, se derivará al procedimiento correspondiente."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}
