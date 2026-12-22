@@ -1,0 +1,72 @@
+{
+  "id": "art-156-a",
+  "label": "Artículo 156-A",
+  "heading": {
+    "text": "Concurrencia de medidas socioeducativas",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2024-09-29",
+      "norm": "dleg-1673",
+      "text": [
+        "Durante la ejecución de medidas socioeducativas, se atenderán los siguientes supuestos de concurrencia:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-156-a-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2024-09-29",
+          "norm": "dleg-1673",
+          "text": [
+            "1. En caso que concurra una medida privativa de libertad con una medida no privativa de libertad, el juez que impuso la internación resuelve la ejecución simultánea, sucesiva o la absorción de la segunda en la primera, previo informe del equipo técnico interdisciplinario."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-156-a-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2024-09-29",
+          "norm": "dleg-1673",
+          "text": [
+            "2. En caso que concurran dos medidas no privativas de libertad, el juez que impuso la primera sentencia resuelve la ejecución simultánea, sucesiva o la absorción de la medida de menor en la de mayor intensidad, previo informe del equipo técnico interdisciplinario."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-156-a-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "2024-09-29",
+          "norm": "dleg-1673",
+          "text": [
+            "3. En caso que concurran dos medidas privativas de libertad, el juez que impuso la primera internación resuelve sobre la absorción de la medida de menor en la de mayor duración, previo informe del equipo técnico interdisciplinario."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-156-a-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "2024-09-29",
+          "norm": "dleg-1673",
+          "text": [
+            "4. En caso que concurra una medida no privativa de libertad con una medida de internación, el juez que impuso la internación resuelve sobre la absorción de la primera en la segunda, previo informe del equipo técnico interdisciplinario."
+          ]
+        }
+      ]
+    }
+  ]
+}

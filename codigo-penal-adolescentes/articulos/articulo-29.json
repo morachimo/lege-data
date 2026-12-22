@@ -1,0 +1,43 @@
+{
+  "id": "art-29",
+  "label": "Artículo 29",
+  "heading": {
+    "text": "Acción civil",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-29-inc-1",
+      "label": "Numeral 29.1",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "29.1 El ejercicio de la acción civil derivada del hecho infractor corresponde al perjudicado por la infracción, debiendo constituirse como actor civil para ello durante el desarrollo de la investigación preparatoria. En caso no se realice dicha constitución en actor civil, el Ministerio Público interviene."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-29-inc-2",
+      "label": "Numeral 29.2",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "29.2 Su ámbito comprende las acciones establecidas en el artículo 93 del Código Penal e incluye, para garantizar la restitución del bien, siempre que sea posible, la declaración de nulidad de los actos jurídicos que correspondan, con citación de los afectados."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Se aplicará cuando el código llegue a cada distrito judicial, entre junio de 2027 y agosto de 2032; hasta entonces rige el Código de los Niños y Adolescentes."
+    }
+  ]
+}

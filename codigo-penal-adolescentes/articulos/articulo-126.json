@@ -1,0 +1,112 @@
+{
+  "id": "art-126",
+  "label": "Artículo 126",
+  "heading": {
+    "text": "Determinación de la medida socioeducativa",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2018-03-25",
+      "norm": "original",
+      "text": [
+        "Cuando el adolescente se acoge a este proceso, se le aplica una medida socioeducativa de acuerdo a las siguientes reglas:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-126-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "1. Si a la infracción le correspondiera alguna medida socioeducativa no privativa de libertad, se le imponen medidas accesorias establecidas en el artículo 157 por un plazo no menor de seis (06) meses. La supervisión del cumplimiento de dichas medidas corresponde al Servicio de Orientación al Adolescente o al que haga sus veces."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-126-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "2. Si a la infracción le correspondiera la medida de internación conforme al artículo 163.2, se aplica la medida conforme al plazo de duración dispuesto en el artículo 163.3."
+          ]
+        },
+        {
+          "from": "2025-05-11",
+          "norm": "ley-32330",
+          "text": [
+            "2. Si a la infracción le correspondiera la medida de internación conforme al párrafo 163.2, se aplica la medida conforme al plazo de duración dispuesto en el párrafo 163.4."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-126-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "3. Si a la infracción le correspondiera una internación conforme al artículo 163.3, se aplica la medida conforme al plazo de duración dispuesto en el artículo 163.5."
+          ]
+        },
+        {
+          "from": "2025-05-11",
+          "norm": "ley-32330",
+          "text": [
+            "3. Si a la infracción le correspondiera una internación conforme al artículo 163.4, se aplica la medida conforme al plazo de duración dispuesta en el mismo articulado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-126-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "4. Si a la infracción le correspondiera una internación conforme al artículo 163.4, se aplica la medida conforme al plazo de duración dispuesto en el artículo 163.2, si el adolescente tiene entre dieciséis (16) y menos de dieciocho (18) años de edad o conforme al plazo de duración dispuesto en el artículo 163.3, si el adolescente tiene entre catorce (14) y menos de dieciséis (16) años de edad."
+          ]
+        },
+        {
+          "from": "2025-05-11",
+          "norm": "ley-32330",
+          "text": [
+            "4. Si a la infracción le correspondiera una internación conforme al artículo 163.4, se aplica la medida conforme al plazo de duración dispuesto en el artículo 163.2, si el adolescente tiene entre catorce (14) y menos de dieciséis (16) años"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-126-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "5. Si a la infracción le correspondiera una internación conforme al artículo 163.5, se aplica una medida socioeducativa no privativa de libertad, por un plazo no menor de doce (12) meses."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Se aplicará cuando el código llegue a cada distrito judicial, entre junio de 2027 y agosto de 2032; hasta entonces rige el Código de los Niños y Adolescentes."
+    }
+  ]
+}

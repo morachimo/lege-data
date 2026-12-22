@@ -1,0 +1,82 @@
+{
+  "id": "art-34",
+  "label": "Artículo 34",
+  "heading": {
+    "text": "Disposiciones generales",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-34-inc-1",
+      "label": "Numeral 34.1",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "34.1 Los derechos fundamentales del adolescente reconocidos por la Constitución Política del Perú y los Tratados relativos a Derechos Humanos ratificados por el Perú, sólo deben ser restringidos, en el marco del proceso de responsabilidad penal, si el Código lo permite y con las garantías previstas en el presente Código."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-34-inc-2",
+      "label": "Numeral 34.2",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "34.2 Las medidas restrictivas de libertad personal tienen carácter excepcional, como último recurso y por el menor tiempo posible. La restricción de un derecho fundamental requiere expresa autorización legal, y se impone con respeto al principio de proporcionalidad y siempre que existan suficientes elementos de convicción."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-34-inc-3",
+      "label": "Numeral 34.3",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "34.3 Siempre que el peligro de fuga o entorpecimiento de la investigación pueda ser evitado razonablemente por la aflicción de una medida menos gravosa para el adolescente que la solicitada por el Fiscal, el Juez debe imponer alguna otra de las previstas en el presente Código, previo informe multidisciplinario."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-34-inc-4",
+      "label": "Numeral 34.4",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "34.4 En la elección de una medida de coerción procesal, debe tenerse en cuenta la edad del adolescente, sus capacidades y circunstancias personales, así como el interés superior del adolescente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-34-inc-5",
+      "label": "Numeral 34.5",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "34.5 Previo a la imposición de cualquier medida de coerción procesal, debe haberse recibido la declaración del adolescente o contar con constancia de que se hubiere negado a rendirla, o en su defecto, constancia de que se le notificó debidamente para recibir su declaración y no concurrió oportunamente a hacerlo."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Se aplicará cuando el código llegue a cada distrito judicial, entre junio de 2027 y agosto de 2032; hasta entonces rige el Código de los Niños y Adolescentes."
+    }
+  ]
+}

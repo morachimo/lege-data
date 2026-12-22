@@ -1,0 +1,24 @@
+{
+  "id": "art-3",
+  "label": "Artículo 3",
+  "heading": {
+    "text": "Aplicación por excepción",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2018-03-25",
+      "norm": "original",
+      "text": [
+        "Quedan comprendidos en el proceso de responsabilidad penal del adolescente, aquellos que hubieran cometido la infracción de acuerdo a lo previsto en el artículo anterior, pero adquieran la mayoría de edad durante el desarrollo del proceso judicial, así como a quienes únicamente se les pudiera haber iniciado proceso judicial luego de haber cumplido la mayoría de edad."
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Se aplicará cuando el código llegue a cada distrito judicial, entre junio de 2027 y agosto de 2032; hasta entonces rige el Código de los Niños y Adolescentes."
+    }
+  ]
+}

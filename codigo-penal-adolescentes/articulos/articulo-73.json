@@ -1,0 +1,52 @@
+{
+  "id": "art-73",
+  "label": "Artículo 73",
+  "heading": {
+    "text": "Acción penal contra el adolescente",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2018-03-25",
+      "norm": "original",
+      "text": [
+        "La acción penal contra el adolescente es pública, debiendo tenerse en cuenta las siguientes consideraciones para su ejercicio:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-73-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "1. En las infracciones de persecución pública, corresponde al Fiscal. La ejerce de oficio, a instancia del agraviado por la infracción o por cualquier persona, natural o jurídica, mediante acción popular."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-73-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "2. En las infracciones de persecución privada, corresponde ejercerla al ofendido ante el órgano jurisdiccional competente, para ello se requiere de la presentación de una querella."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Se aplicará cuando el código llegue a cada distrito judicial, entre junio de 2027 y agosto de 2032; hasta entonces rige el Código de los Niños y Adolescentes."
+    }
+  ]
+}

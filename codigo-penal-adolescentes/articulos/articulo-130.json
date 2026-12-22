@@ -1,0 +1,52 @@
+{
+  "id": "art-130",
+  "label": "Artículo 130",
+  "heading": {
+    "text": "Supuestos de Aplicación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2018-03-25",
+      "norm": "original",
+      "text": [
+        "La remisión se aplica cuando se cumpla alguno de los siguientes presupuestos:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-130-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "1. Cuando el hecho atribuido se trate de una infracción a la ley penal que amerite una medida socioeducativa no privativa de libertad; o"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-130-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "2. Cuando el adolescente haya sido afectado gravemente, física o psicológicamente, con el hecho que se le atribuye."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Se aplicará cuando el código llegue a cada distrito judicial, entre junio de 2027 y agosto de 2032; hasta entonces rige el Código de los Niños y Adolescentes."
+    }
+  ]
+}

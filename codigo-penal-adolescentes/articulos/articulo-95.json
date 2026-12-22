@@ -1,0 +1,82 @@
+{
+  "id": "art-95",
+  "label": "Artículo 95",
+  "heading": {
+    "text": "Pronunciamiento del Juez de la Investigación Preparatoria",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-95-inc-1",
+      "label": "Numeral 95.1",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "95.1 El Juez se pronuncia en el plazo de cinco (05) días, si considera fundado el requerimiento fiscal, dictará auto de sobreseimiento. Si no lo considera procedente, expide un auto elevando las actuaciones al Fiscal Superior para que ratifique o rectifique la solicitud del Fiscal Provincial. La resolución judicial debe expresar las razones en que funda su desacuerdo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-95-inc-2",
+      "label": "Numeral 95.2",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "95.2 El Fiscal Superior se pronuncia en el plazo de cinco (05) días. Con su decisión culmina el trámite."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-95-inc-3",
+      "label": "Numeral 95.3",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "95.3 Si el Fiscal Superior ratifica el requerimiento de sobreseimiento, el Juez de la Investigación Preparatoria inmediatamente y sin trámite alguno dicta auto de sobreseimiento."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-95-inc-4",
+      "label": "Numeral 95.4",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "95.4 Si el Fiscal Superior no está de acuerdo con el requerimiento del Fiscal Provincial, ordena a otro Fiscal que formule acusación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-95-inc-5",
+      "label": "Numeral 95.5",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "95.5 El Juez de la Investigación Preparatoria, en el supuesto del numeral 2 del artículo anterior, si lo considera admisible y fundado dispone la realización de una Investigación Suplementaria indicando el plazo y las diligencias que el Fiscal debe realizar. Cumplido el trámite, no procede oposición ni la concesión de un nuevo plazo de investigación."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Se aplicará cuando el código llegue a cada distrito judicial, entre junio de 2027 y agosto de 2032; hasta entonces rige el Código de los Niños y Adolescentes."
+    }
+  ]
+}

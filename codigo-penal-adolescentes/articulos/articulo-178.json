@@ -1,0 +1,85 @@
+{
+  "id": "art-178",
+  "label": "Artículo 178",
+  "heading": {
+    "text": "Datos del adolescente",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2018-03-25",
+      "norm": "original",
+      "text": [
+        "El adolescente que ingrese al Centro Juvenil para cumplir su internación, debe contar con una ficha de ingreso en la cual se consigna:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-178-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "a. Su identidad, como la de sus padres y/o tutores o responsables."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-178-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "b. Las causas de la internación y autoridad que lo hubiera ordenado y que sea responsable."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-178-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "c. La fecha y hora de la admisión de ingreso."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-178-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "d. El inventario de pertenencias personales del adolescente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-178-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "e. Heridas o lesiones visibles y alegaciones sobre maltrato previo. En su caso se debe formular la correspondiente denuncia ante la autoridad competente."
+          ]
+        }
+      ]
+    }
+  ]
+}

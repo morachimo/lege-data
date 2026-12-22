@@ -1,0 +1,50 @@
+{
+  "id": "art-163-a",
+  "label": "Artículo 163-A",
+  "heading": {
+    "text": "Atenuación de la medida socioeducativa de internación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-163-a-inc-1",
+      "label": "Numeral 163-A.1",
+      "versions": [
+        {
+          "from": "2026-12-16",
+          "norm": "dleg-1756",
+          "text": [
+            "163-A.1 Cuando el adolescente sea integrante de una organización criminal, actúe por encargo de ella o se encuentre vinculado a la misma, de conformidad con la Ley Nº 30077 y con lo dispuesto en el artículo 317 del Código Penal, el juez, previo informe del Equipo Técnico Interdisciplinario del Centro Juvenil de Diagnóstico y Rehabilitación conforme a sus competencias, puede determinar la duración de la medida socioeducativa de internación de acuerdo con el marco previsto en el párrafo 163.2 del artículo 163."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-163-a-inc-2",
+      "label": "Numeral 163-A.2",
+      "versions": [
+        {
+          "from": "2026-12-16",
+          "norm": "dleg-1756",
+          "text": [
+            "163-A.2 Cuando el adolescente sea integrante de una banda criminal, actúe por encargo de ella o se encuentre vinculado a la misma, de conformidad con lo dispuesto en el artículo 317-B del Código Penal, el juez, previo informe del Equipo Técnico Interdisciplinario del Centro Juvenil de Diagnóstico y Rehabilitación conforme a sus competencias, puede determinar la duración de la medida socioeducativa de internación de acuerdo con el marco previsto en el párrafo 163.5 del artículo 163."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-163-a-inc-3",
+      "label": "Numeral 163-A.3",
+      "versions": [
+        {
+          "from": "2026-12-16",
+          "norm": "dleg-1756",
+          "text": [
+            "163-A.3 En ambos casos para la aplicación de la medida de atenuación debe acreditarse, mediante resolución debidamente motivada, que la comisión de la infracción estuvo condicionada por circunstancias de aprovechamiento de una situación de especial vulnerabilidad; dependencia económica o material; o mecanismos de control o de represalias que limitaran significativamente su posibilidad de negarse a participar o de apartarse de la actividad criminal."
+          ]
+        }
+      ]
+    }
+  ]
+}

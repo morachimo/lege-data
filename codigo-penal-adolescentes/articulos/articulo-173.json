@@ -1,0 +1,39 @@
+{
+  "id": "art-173",
+  "label": "Artículo 173",
+  "heading": {
+    "text": "Incentivo de formación educativa o profesional durante la internación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-173-inc-1",
+      "label": "Numeral 173.1",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "173.1 Consiste en la reducción de la medida de internación, en tanto el adolescente apruebe satisfactoriamente, total o parcialmente sus estudios primarios, secundarios, universitarios o de post grado, así como otras carreras de formación profesional oficio u equivalentes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-173-inc-2",
+      "label": "Numeral 173.2",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "173.2 El cómputo establecido en el numeral anterior se efectúa según las siguientes pautas:",
+            "1. Un (01) mes por cada año lectivo, primario o secundario.",
+            "2. Un (01) mes por cada ciclo o año lectivo de formación profesional, estudios universitarios o de post grado"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "art-180",
+  "label": "Artículo 180",
+  "heading": {
+    "text": "Preparación para egreso",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2018-03-25",
+      "norm": "original",
+      "text": [
+        "180.1 Cuando el adolescente este próximo a egresar del Centro Juvenil o terminar su vínculo con el Servicio de Orientación del adolescente debe brindársele una preparación para su estadía en el medio libre, con asistencia del personal a cargo de su atención.",
+        "180.2 La preparación debe incluir el derivar a la familia a programas de contención para lograr el acompañamiento familiar."
+      ]
+    },
+    {
+      "from": "2026-12-16",
+      "norm": "dleg-1756",
+      "text": [
+        "180.1 Cuando el adolescente se encuentre próximo a egresar del Centro Juvenil de Diagnóstico y Rehabilitación o del Servicio de Orientación al Adolescente, el Equipo Técnico Interdisciplinario encargado del tratamiento realiza la preparación para el egreso, la misma que debe contemplarse dentro del plan de tratamiento individual.",
+        "180.2 Durante esta etapa, el Equipo Técnico Interdisciplinario encargado del seguimiento identifica las redes de apoyo familiares, sociales y comunitarias, así como las instituciones receptoras del lugar donde reside el adolescente, que puedan contribuir a su proceso de reinserción social.",
+        "180.3 La preparación para el egreso comprende acciones orientadas al fortalecimiento del proyecto de vida del adolescente y a la identificación anticipada de sus necesidades de atención para el egreso."
+      ],
+      "heading": "Preparación para el egreso"
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "dleg-1756",
+      "text": "Las reglas sobre el egreso rigen en todo el país desde el 16 de diciembre de 2026, por la novena disposición complementaria final del Decreto Legislativo 1756. Hasta entonces, este título dependía del calendario por distritos."
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "art-157",
+  "label": "Artículo 157",
+  "heading": {
+    "text": "Medidas accesorias",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-157-inc-1",
+      "label": "Numeral 157.1",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "157.1 Las medidas accesorias pueden aplicarse de manera simultánea a una medida socioeducativa no privativa de libertad. Su control e incumplimiento se rigen por lo dispuesto en los artículos 152, 153 y 154."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-157-inc-2",
+      "label": "Numeral 157.2",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "157.2 Las medidas accesorias que puede dictar el Juez son las siguientes:",
+            "1. Fijar un lugar de residencia determinado o cambiar de lugar de residencia al actual;",
+            "2. No frecuentar a determinadas personas;",
+            "3. No frecuentar bares, discotecas o determinados centros de diversión, espectáculos u otros lugares señalados por el Juez;",
+            "4. No ausentarse del lugar de residencia sin autorización judicial previa;",
+            "5. Matricularse en una institución educativa (pública o privada) o en otra cuyo objeto sea la generación de un oficio o profesión;",
+            "6. Desempeñar una actividad laboral o formativa laboral; siempre que sea posible su ejecución y se adecúe a la legislación sobre la materia;",
+            "7. No consumir o ingerir bebidas alcohólicas o drogas;",
+            "8. Internar al adolescente en un centro de salud, público o privado, para un tratamiento desadictivo;",
+            "9. Participar en programas educativos o de orientación; y, otras que el Juez considere adecuada y fundamente en la sentencia condenatoria."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-157-inc-3",
+      "label": "Numeral 157.3",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "157.3 El Juez debe precisar las medidas accesorias aplicables al caso concreto. Su duración es la misma que la medida socioeducativa aplicada."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-157-inc-4",
+      "label": "Numeral 157.4",
+      "versions": [
+        {
+          "from": "2024-09-29",
+          "norm": "dleg-1673",
+          "text": [
+            "157.4 El juez de oficio, a pedido de parte o del fiscal puede incorporar al adolescente a un programa de Justicia Terapéutica con Enfoque Restaurativo cuando se advierta de los informes de los Equipos Técnicos Interdisciplinarios que son consumidores de sustancias psicoactivas, siempre que cuenten con medidas socioeducativas no privativas de libertad, con acuerdo reparatorio o terminación anticipada, con el objetivo de implementar mejoras en la intervención de los adolescentes a través de intervenciones psicológicas y desadictivas que buscan su rehabilitación y reintegración a la sociedad."
+          ]
+        }
+      ]
+    }
+  ]
+}

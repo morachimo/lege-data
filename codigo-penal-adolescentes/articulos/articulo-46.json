@@ -1,0 +1,43 @@
+{
+  "id": "art-46",
+  "label": "Artículo 46",
+  "heading": {
+    "text": "Plazo de la detención",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-46-inc-1",
+      "label": "Numeral 46.1",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "46.1 La detención policial de oficio o la detención preliminar, no puede exceder de las veinticuatro horas, a cuyo término el Fiscal decide si ordena la libertad del adolescente, aplica la remisión o comunica al Juez de la Investigación Preparatoria la continuación de las investigaciones y solicita la internación preventiva o una medida alternativa."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-46-inc-2",
+      "label": "Numeral 46.2",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "46.2 Se excluyen del numeral anterior las detenciones con motivo de terrorismo, tráfico ilícito de drogas y espionaje, que no pueden exceder de siete días, a cuyo término el Fiscal decide si ordena la libertad del adolescente, aplica la remisión o comunica al Juez de la Investigación Preparatoria la continuación de las investigaciones y solicita la internación preventiva o una medida alternativa."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Se aplicará cuando el código llegue a cada distrito judicial, entre junio de 2027 y agosto de 2032; hasta entonces rige el Código de los Niños y Adolescentes."
+    }
+  ]
+}

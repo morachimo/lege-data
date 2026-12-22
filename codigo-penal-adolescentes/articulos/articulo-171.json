@@ -1,0 +1,37 @@
+{
+  "id": "art-171",
+  "label": "Artículo 171",
+  "heading": {
+    "text": "Colaboración de entidades públicas o privadas para la ejecución",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-171-inc-1",
+      "label": "Numeral 171.1",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "171.1 El Juez, el Centro Juvenil, el Servicio de Orientación al Adolescente o el que haga sus veces, pueden solicitar la colaboración de instituciones públicas o privadas en la consecución de los fines de la ejecución de las medidas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-171-inc-2",
+      "label": "Numeral 171.2",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "171.2 Las instituciones públicas están obligadas a prestar la colaboración que sea requerida, bajo responsabilidad."
+          ]
+        }
+      ]
+    }
+  ]
+}

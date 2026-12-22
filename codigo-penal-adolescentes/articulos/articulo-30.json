@@ -1,0 +1,65 @@
+{
+  "id": "art-30",
+  "label": "Artículo 30",
+  "heading": {
+    "text": "Equipos técnicos interdisciplinarios",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2018-03-25",
+      "norm": "original",
+      "text": [
+        "El proceso de responsabilidad penal del adolescente cuenta con cuerpos técnicos auxiliares especializados en adolescentes, a fin de brindar un enfoque interdisciplinario que permita asistir y orientar profesional y exclusivamente tanto a los jueces como a los fiscales y defensores, debiendo estar integrado por médicos, psicólogos, educadores y trabajadores sociales. Durante el proceso, intervienen los siguientes equipos:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-30-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "a. El Equipo Técnico Interdisciplinario del Ministerio Público."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-30-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "b. El Equipo Técnico Interdisciplinario del Poder Judicial, que asiste a los Jueces competentes en materia de Responsabilidad penal de Adolescentes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-30-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "c. El Equipo Técnico Interdisciplinario del Centro Juvenil."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Se aplicará cuando el código llegue a cada distrito judicial, entre junio de 2027 y agosto de 2032; hasta entonces rige el Código de los Niños y Adolescentes."
+    }
+  ]
+}

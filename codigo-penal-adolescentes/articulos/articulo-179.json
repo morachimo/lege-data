@@ -1,0 +1,43 @@
+{
+  "id": "art-179",
+  "label": "Artículo 179",
+  "heading": {
+    "text": "Especial atención",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-179-inc-1",
+      "label": "Numeral 179.1",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "179.1 Sin que constituya forma alguna de discriminación o aislamiento, debe disponerse una ubicación y atención especial para los siguientes adolescentes:",
+            "1. A los más jóvenes;",
+            "2. A las adolescentes embarazadas y madres con niños pequeños;",
+            "3. A los toxicómanos y alcohólicos;",
+            "4. A los que tuvieran graves problemas de salud física o mental;",
+            "5. A los que hubieran padecido de abusos físicos, psíquicos o sexuales;",
+            "6. A los que pertenecieran a una población vulnerable o a un pueblo indígena."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-179-inc-2",
+      "label": "Numeral 179.2",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "179.2 El Centro Juvenil debe habilitar ambientes especiales para el albergue y atención de los hijos de las adolescentes."
+          ]
+        }
+      ]
+    }
+  ]
+}

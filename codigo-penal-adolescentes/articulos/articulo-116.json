@@ -1,0 +1,63 @@
+{
+  "id": "art-116",
+  "label": "Artículo 116",
+  "heading": {
+    "text": "Determinación de responsabilidad del adolescente",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-116-inc-1",
+      "label": "Numeral 116.1",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "116.1 Concluido el debate, el Juez dicta resolución en forma inmediata, caso contrario, en el plazo de cuarenta y ocho (48) horas, con base en los hechos probados, la existencia del hecho o su atipicidad, la autoría o la participación del adolescente, la existencia o inexistencia de causales que eximan su responsabilidad. En cuyo caso corresponde respectivamente su absolución o la determinación de la responsabilidad del adolescente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-116-inc-2",
+      "label": "Numeral 116.2",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "116.2 En caso declararse la absolución, se dictará la sentencia respectiva."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-116-inc-3",
+      "label": "Numeral 116.3",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "116.3 En caso de declararse la responsabilidad del adolescente, se convocará a una audiencia en las siguientes veinticuatro (24) horas para debatir y determinar la medida socioeducativa a aplicarse, así como la reparación civil."
+          ]
+        },
+        {
+          "from": "2024-09-29",
+          "norm": "dleg-1673",
+          "text": [
+            "116.3 En caso de declararse la responsabilidad del adolescente, se convoca a una audiencia en un plazo no mayor de hasta tres (03) días hábiles para debatir y determinar la medida socioeducativa a aplicarse, así como la reparación civil."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Se aplicará cuando el código llegue a cada distrito judicial, entre junio de 2027 y agosto de 2032; hasta entonces rige el Código de los Niños y Adolescentes."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "art-39",
+  "label": "Artículo 39",
+  "heading": {
+    "text": "Detención Policial",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-39-inc-1",
+      "label": "Numeral 39.1",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "39.1 La Policía detiene, sin mandato judicial, al adolescente que sorprenda en una infracción flagrante, conforme lo establece la Constitución Política del Perú y el artículo 259 del Código Procesal Penal u otra norma que la sustituya."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-39-inc-2",
+      "label": "Numeral 39.2",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "39.2 Si se trata de una falta o delito sancionado con una pena no mayor de dos años de privación de libertad en el Código Penal o una ley penal especial, luego de los interrogatorios de identificación y demás actos de investigación urgentes, el adolescente debe ser puesto en libertad y/o ser entregado a sus padres, tutores, o adultos responsables."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Se aplicará cuando el código llegue a cada distrito judicial, entre junio de 2027 y agosto de 2032; hasta entonces rige el Código de los Niños y Adolescentes."
+    }
+  ]
+}

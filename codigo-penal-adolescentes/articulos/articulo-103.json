@@ -1,0 +1,89 @@
+{
+  "id": "art-103",
+  "label": "Artículo 103",
+  "heading": {
+    "text": "Auto de citación a juicio",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-103-inc-1",
+      "label": "Numeral 103.1",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "103.1 Recibidas las actuaciones por el Juzgado Penal competente, éste dicta el auto de citación a juicio con indicación de la sede del juzgamiento y de la fecha de la realización del juicio oral. La fecha es la más próxima posible, con un intervalo no menor de diez (10) días."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-103-inc-2",
+      "label": "Numeral 103.2",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "103.2 El Juez ordena el emplazamiento de todos los que deben concurrir al juicio. En la resolución se identifica a quien se tendrá como defensor del adolescente y se dispone todo lo necesario para el inicio regular del juicio."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-103-inc-3",
+      "label": "Numeral 103.3",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "103.3 Cuando se estime que la audiencia se prolongará en sesiones consecutivas, los testigos y peritos pueden ser citados directamente para la sesión que les corresponda intervenir."
+          ]
+        },
+        {
+          "from": "2024-09-29",
+          "norm": "dleg-1673",
+          "text": [
+            "103.3 Cuando se estime que la audiencia se prolongará en sesiones consecutivas, los testigos, peritos y el Equipo Técnico Interdisciplinario del Poder Judicial pueden ser citados directamente para la sesión que les corresponda intervenir."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-103-inc-4",
+      "label": "Numeral 103.4",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "103.4 El emplazamiento al adolescente se hace bajo apercibimiento de declararlo reo contumaz en caso de inconcurrencia injustificada."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-103-inc-5",
+      "label": "Numeral 103.5",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "103.5 Es obligación del Fiscal y de los demás sujetos procesales coadyuvar en la localización y comparecencia de los testigos o peritos que hayan propuesto."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Se aplicará cuando el código llegue a cada distrito judicial, entre junio de 2027 y agosto de 2032; hasta entonces rige el Código de los Niños y Adolescentes."
+    }
+  ]
+}

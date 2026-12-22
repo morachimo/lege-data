@@ -1,0 +1,66 @@
+{
+  "id": "art-181-a",
+  "label": "Artículo 181-A",
+  "heading": {
+    "text": "Programa de Asistencia Posterior al Egreso",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-181-a-inc-1",
+      "label": "Numeral 181-A.1",
+      "versions": [
+        {
+          "from": "2026-12-16",
+          "norm": "dleg-1756",
+          "text": [
+            "181-A.1 El Programa Nacional de Centros Juveniles implementa el Programa de Asistencia Posterior al Egreso, destinado a articular las acciones de seguimiento y acompañamiento previstas en el artículo 181 con los servicios públicos y comunitarios necesarios para la reinserción educativa, laboral, familiar y social del egresado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-181-a-inc-2",
+      "label": "Numeral 181-A.2",
+      "versions": [
+        {
+          "from": "2026-12-16",
+          "norm": "dleg-1756",
+          "text": [
+            "181-A.2 El Programa de Asistencia Posterior al Egreso comprende, según las necesidades identificadas en el plan de asistencia y seguimiento posterior al egreso, las siguientes acciones:",
+            "1. Orientación y articulación para la continuidad o reincorporación educativa y el acceso a formación técnica o profesional.",
+            "2. Orientación laboral, capacitación para el trabajo, certificación de competencias laborales y articulación con oportunidades de empleo o emprendimiento.",
+            "3. Orientación y acompañamiento para el fortalecimiento de los vínculos familiares y comunitarios, en articulación con los diversos sectores y con los servicios especializados de contención, orientación parental y prevención de la violencia intrafamiliar, cuando corresponda, resulte compatible con el interés superior del adolescente y favorezca su proceso de reinserción social.",
+            "4. Orientación y derivación para el acceso a servicios de salud, atención psicológica, documentación y asistencia social, según las necesidades del egresado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-181-a-inc-3",
+      "label": "Numeral 181-A.3",
+      "versions": [
+        {
+          "from": "2026-12-16",
+          "norm": "dleg-1756",
+          "text": [
+            "181-A.3 El Equipo Técnico Interdisciplinario encargado del seguimiento establece mecanismos de coordinación, derivación y seguimiento de las acciones de atención posterior al egreso, así como criterios para evaluar su implementación y resultados, respetando la privacidad y los derechos del egresado."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "dleg-1756",
+      "text": "Las reglas sobre el egreso rigen en todo el país desde el 16 de diciembre de 2026, por la novena disposición complementaria final del Decreto Legislativo 1756. Hasta entonces, este título dependía del calendario por distritos."
+    },
+    {
+      "kind": "nota",
+      "norm": "dleg-1756",
+      "text": "Mientras se implementa el programa, la asistencia se brinda con los servicios que ya existen (segunda disposición complementaria transitoria del Decreto Legislativo 1756)."
+    }
+  ]
+}

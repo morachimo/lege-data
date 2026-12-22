@@ -1,0 +1,50 @@
+{
+  "id": "art-161",
+  "label": "Artículo 161",
+  "heading": {
+    "text": "Libertad restringida",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-161-inc-1",
+      "label": "Numeral 161.1",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "161.1 La libertad restringida es una medida socioeducativa en medio libre, que consiste en la asistencia y participación diaria y obligatoria del adolescente a programas de intervención diferenciados, sin discriminación de género, de enfoque formativo - educativo, que orientan y controlan sus actividades, cuya duración es no menor de seis (06) meses ni mayor de un (01) año."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-161-inc-2",
+      "label": "Numeral 161.2",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "161.2 La libertad restringida se ejecuta en los Servicios de Orientación al Adolescente o en instituciones públicas o privadas con fines asistenciales o sociales."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-161-inc-3",
+      "label": "Numeral 161.3",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "161.3 Las instituciones públicas o privadas a la que se hace referencia en el párrafo anterior, a través de la institución a cargo de los Centros Juveniles, informan sobre la evaluación, seguimiento y resultados de los programas de intervención diferenciados cada tres (03) meses al Juez y el Fiscal."
+          ]
+        }
+      ]
+    }
+  ]
+}
