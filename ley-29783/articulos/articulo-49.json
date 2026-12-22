@@ -1,0 +1,145 @@
+{
+  "id": "art-49",
+  "label": "Artículo 49",
+  "heading": {
+    "text": "Obligaciones del empleador",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-08-21",
+      "norm": "original",
+      "text": [
+        "El empleador, entre otras, tiene las siguientes obligaciones:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-49-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "a) Garantizar la seguridad y la salud de los trabajadores en el desempeño de todos los aspectos relacionados con su labor, en el centro de trabajo o con ocasión del mismo."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-49-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "b) Desarrollar acciones permanentes con el fin de perfeccionar los niveles de protección existentes."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-49-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "c) Identificar las modificaciones que puedan darse en las condiciones de trabajo y disponer lo necesario para la adopción de medidas de prevención de los riesgos laborales."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-49-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "d) Practicar exámenes médicos antes, durante y al término de la relación laboral a los trabajadores, acordes con los riesgos a los que están expuestos en sus labores, a cargo del empleador."
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2014-07-12",
+          "norm": "ley-30222",
+          "text": [
+            "d) Practicar exámenes médicos cada dos años, de manera obligatoria, a cargo del empleador. Los exámenes médicos de salida son facultativos, y podrán realizarse a solicitud del empleador o trabajador. En cualquiera de los casos, los costos de los exámenes médicos los asume el empleador. En el caso de los trabajadores que realizan actividades de alto riesgo, el empleador se encuentra obligado a realizar los exámenes médicos antes, durante y al término de la relación laboral. El reglamento desarrollará, a través de las entidades competentes, los instrumentos que fueran necesarios para acotar el costo de los exámenes médicos."
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2021-06-26",
+          "norm": "ley-31246",
+          "text": [
+            "d) Practicar exámenes médicos cada dos años, de manera obligatoria, a cargo del empleador. Los exámenes médicos de salida son facultativos y podrán realizarse a solicitud del empleador o trabajador. En cualquiera de los casos, los costos de los exámenes médicos los asume el empleador. En el caso de los trabajadores que realizan actividades de alto riesgo, el empleador se encuentra obligado a realizar los exámenes médicos antes, durante y al término de la relación laboral. El reglamento desarrollará, a través de las entidades competentes, los instrumentos que fueran necesarios para acotar el costo de los exámenes médicos.",
+            "En el caso de declaración de emergencia sanitaria, el empleador ejerce la vigilancia epidemiológica e inteligencia sanitaria respecto de sus trabajadores con el objetivo de controlar la propagación de las enfermedades transmisibles, realizando las pruebas de tamizaje necesarias al personal a su cargo, las mismas que deben estar debidamente acreditadas por la Autoridad Nacional de Salud, sin que ello genere un costo o retención salarial de ningún tipo al personal a su cargo."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-49-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "e) Garantizar que las elecciones de los representantes de los trabajadores se realicen a través de las organizaciones sindicales; y en su defecto, a través de elecciones democráticas de los trabajadores."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-49-inc-f",
+      "label": "Literal f",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "f) Garantizar el real y efectivo trabajo del comité paritario de seguridad y salud en el trabajo, asignando los recursos necesarios."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-49-inc-g",
+      "label": "Literal g",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "g) Garantizar, oportuna y apropiadamente, capacitación y entrenamiento en seguridad y salud en el centro y puesto de trabajo o función específica, tal como se señala a continuación:",
+            "1. Al momento de la contratación, cualquiera sea la modalidad o duración.",
+            "2. Durante el desempeño de la labor.",
+            "3. Cuando se produzcan cambios en la función o puesto de trabajo o en la tecnología."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Mientras duró la emergencia sanitaria por la COVID-19, el Decreto Legislativo 1499, de 2020, suspendió los exámenes médicos periódicos y prorrogó su vigencia. En las actividades de alto riesgo, los exámenes preocupacionales solo se exigían a quien no tuviera uno del último año."
+    }
+  ]
+}

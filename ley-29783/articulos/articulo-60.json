@@ -1,0 +1,28 @@
+{
+  "id": "art-60",
+  "label": "Artículo 60",
+  "heading": {
+    "text": "Equipos para la protección",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-08-21",
+      "norm": "original",
+      "text": [
+        "El empleador proporciona a sus trabajadores equipos de protección personal adecuados, según el tipo de trabajo y riesgos específicos presentes en el desempeño de sus funciones, cuando no se puedan eliminar en su origen los riesgos laborales o sus efectos perjudiciales para la salud este verifica el uso efectivo de los mismos."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2021-06-26",
+      "norm": "ley-31246",
+      "text": [
+        "El empleador proporciona a sus trabajadores equipos de protección personal adecuados, según el tipo de trabajo y riesgos específicos presentes en el desempeño de sus funciones, cuando no se puedan eliminar en su origen los riesgos laborales o sus efectos perjudiciales para la salud este verifica el uso efectivo de los mismos.",
+        "Los equipos de protección personal proporcionados a los trabajadores deben cumplir con las normas técnicas peruanas; su costo es asumido en su totalidad por el empleador, sin que ello genere un costo o retención salarial de ningún tipo al personal a su cargo, con el objetivo de garantizar los medios y condiciones que protejan la vida, la salud y el bienestar de los trabajadores de los sectores público y privado, indistintamente de su régimen laboral, o si al momento de prestar servicios no se encontraban en su centro laboral, o vienen desarrollando sus labores de forma remota."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

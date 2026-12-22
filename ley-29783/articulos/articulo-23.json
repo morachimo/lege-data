@@ -1,0 +1,91 @@
+{
+  "id": "art-23",
+  "label": "Artículo 23",
+  "heading": {
+    "text": "Principios de la Política del Sistema de Gestión de la Seguridad y Salud en el Trabajo",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-08-21",
+      "norm": "original",
+      "text": [
+        "La Política del Sistema de Gestión de la Seguridad y Salud en el Trabajo incluye, como mínimo, los siguientes principios y objetivos fundamentales respecto de los cuales la organización expresa su compromiso:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-23-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "a) La protección de la seguridad y salud de todos los miembros de la organización mediante la prevención de las lesiones, dolencias, enfermedades e incidentes relacionados con el trabajo."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-23-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "b) El cumplimiento de los requisitos legales pertinentes en materia de seguridad y salud en el trabajo, de los programas voluntarios, de la negociación colectiva en seguridad y salud en el trabajo, y de otras prescripciones que suscriba la organización."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-23-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "c) La garantía de que los trabajadores y sus representantes son consultados y participan activamente en todos los elementos del Sistema de Gestión de la Seguridad y Salud en el Trabajo."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-23-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "d) La mejora continua del desempeño del Sistema de Gestión de la Seguridad y Salud en el Trabajo."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-23-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "e) El Sistema de Gestión de la Seguridad y Salud en el Trabajo es compatible con los otros sistemas de gestión de la organización, o debe estar integrado en los mismos."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

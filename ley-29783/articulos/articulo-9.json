@@ -1,0 +1,49 @@
+{
+  "id": "art-9",
+  "label": "Artículo 9",
+  "heading": {
+    "text": "Instancias del Sistema Nacional de Seguridad y Salud en el Trabajo",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-08-21",
+      "norm": "original",
+      "text": [
+        "El Sistema Nacional de Seguridad y Salud en el Trabajo está conformado por las siguientes instancias:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-9-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "a) El Consejo Nacional de Seguridad y Salud en el Trabajo."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-9-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "b) Los consejos regionales de seguridad y salud en el trabajo."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "art-71",
+  "label": "Artículo 71",
+  "heading": {
+    "text": "Información a los trabajadores",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-08-21",
+      "norm": "original",
+      "text": [
+        "El empleador informa a los trabajadores:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-71-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "a) A título grupal, de las razones para los exámenes de salud ocupacional e investigaciones en relación con los riesgos para la seguridad y salud en los puestos de trabajo."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-71-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "b) A título personal, sobre los resultados de los informes médicos previos a la asignación de un puesto de trabajo y los relativos a la evaluación de su salud. Los resultados de los exámenes médicos, al ser confidenciales, no pueden ser utilizados para ejercer discriminación alguna contra los trabajadores en ninguna circunstancia o momento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-71-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2011-08-21",
+        "norm": "original",
+        "text": [
+          "El incumplimiento del deber de confidencialidad por parte de los empleadores es pasible de acciones administrativas y judiciales a que dé lugar."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

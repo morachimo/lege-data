@@ -1,0 +1,105 @@
+{
+  "id": "art-69",
+  "label": "Artículo 69",
+  "heading": {
+    "text": "Prevención de riesgos en su origen",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-08-21",
+      "norm": "original",
+      "text": [
+        "Los empleadores que diseñen, fabriquen, importen, suministren o cedan máquinas, equipos, sustancias, productos o útiles de trabajo disponen lo necesario para que:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-69-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "a) Las máquinas, equipos, sustancias, productos o útiles de trabajo no constituyan una fuente de peligro ni pongan en riesgo la seguridad o salud de los trabajadores."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-69-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "b) Se proporcione información y capacitación sobre la instalación adecuada, utilización y mantenimiento preventivo de las maquinarias y equipos."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-69-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "c) Se proporcione información y capacitación para el uso apropiado de los materiales peligrosos a fin de prevenir los peligros inherentes a los mismos y monitorear los riesgos."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-69-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "d) Las instrucciones, manuales, avisos de peligro u otras medidas de precaución colocadas en los equipos y maquinarias, así como cualquier otra información vinculada a sus productos, estén o sean traducidos al idioma castellano y estén redactados en un lenguaje sencillo y preciso con la finalidad que permitan reducir los riesgos laborales."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-69-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "e) Las informaciones relativas a las máquinas, equipos, productos, sustancias o útiles de trabajo sean facilitadas a los trabajadores en términos que resulten comprensibles para los mismos."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-69-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2011-08-21",
+        "norm": "original",
+        "text": [
+          "El empleador adopta disposiciones para que se cumplan dichos requisitos antes de que los trabajadores utilicen las maquinarias, equipos, sustancias, productos o útiles de trabajo."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

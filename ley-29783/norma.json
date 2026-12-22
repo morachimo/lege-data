@@ -1,0 +1,324 @@
+{
+  "id": "ley-29783",
+  "title": "Ley de Seguridad y Salud en el Trabajo",
+  "subtitle": "Ley 29783",
+  "published": "2011-08-20",
+  "inForce": "2011-08-21",
+  "checked": "2026-12-22",
+  "structure": [
+    {
+      "id": "titulo-preliminar",
+      "kind": "titulo",
+      "label": "Título Preliminar",
+      "heading": "Principios",
+      "articles": [
+        "i",
+        "ii",
+        "iii",
+        "iv",
+        "v",
+        "vi",
+        "vii",
+        "viii",
+        "ix"
+      ]
+    },
+    {
+      "id": "titulo-1",
+      "kind": "titulo",
+      "label": "Título I",
+      "heading": "Disposiciones generales",
+      "articles": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "id": "titulo-2",
+      "kind": "titulo",
+      "label": "Título II",
+      "heading": "Política Nacional de Seguridad y Salud en el Trabajo",
+      "articles": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ]
+    },
+    {
+      "id": "titulo-3",
+      "kind": "titulo",
+      "label": "Título III",
+      "heading": "Sistema Nacional de Seguridad y Salud en el Trabajo",
+      "articles": [
+        "8",
+        "9"
+      ],
+      "children": [
+        {
+          "id": "titulo-3-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Consejo Nacional de Seguridad y Salud en el Trabajo",
+          "articles": [
+            "10",
+            "11",
+            "12"
+          ]
+        },
+        {
+          "id": "titulo-3-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Consejos Regionales de Seguridad y Salud en el Trabajo",
+          "articles": [
+            "13",
+            "14",
+            "15",
+            "16"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-4",
+      "kind": "titulo",
+      "label": "Título IV",
+      "heading": "Sistema de Gestión de la Seguridad y Salud en el Trabajo",
+      "children": [
+        {
+          "id": "titulo-4-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Principios",
+          "articles": [
+            "17",
+            "18",
+            "19",
+            "20",
+            "21"
+          ]
+        },
+        {
+          "id": "titulo-4-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Política del Sistema de Gestión de la Seguridad y Salud en el Trabajo",
+          "articles": [
+            "22",
+            "23",
+            "24",
+            "25"
+          ]
+        },
+        {
+          "id": "titulo-4-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "Organización del Sistema de Gestión de la Seguridad y Salud en el Trabajo",
+          "articles": [
+            "26",
+            "27",
+            "28",
+            "29",
+            "30",
+            "31",
+            "32",
+            "33",
+            "34",
+            "35",
+            "36"
+          ]
+        },
+        {
+          "id": "titulo-4-cap-4",
+          "kind": "capitulo",
+          "label": "Capítulo IV",
+          "heading": "Planificación y aplicación del Sistema de Gestión de la Seguridad y Salud en el Trabajo",
+          "articles": [
+            "37",
+            "38",
+            "39"
+          ]
+        },
+        {
+          "id": "titulo-4-cap-5",
+          "kind": "capitulo",
+          "label": "Capítulo V",
+          "heading": "Evaluación del Sistema de Gestión de la Seguridad y Salud en el Trabajo",
+          "articles": [
+            "40",
+            "41",
+            "42",
+            "43",
+            "44"
+          ]
+        },
+        {
+          "id": "titulo-4-cap-6",
+          "kind": "capitulo",
+          "label": "Capítulo VI",
+          "heading": "Acción para la mejora continua",
+          "articles": [
+            "45",
+            "46",
+            "47"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-5",
+      "kind": "titulo",
+      "label": "Título V",
+      "heading": "Derechos y obligaciones",
+      "children": [
+        {
+          "id": "titulo-5-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Derechos y obligaciones de los empleadores",
+          "articles": [
+            "48",
+            "49",
+            "50",
+            "51",
+            "52",
+            "53",
+            "54",
+            "55",
+            "56",
+            "57",
+            "58",
+            "59",
+            "60",
+            "61",
+            "62",
+            "63",
+            "64",
+            "65",
+            "66",
+            "67",
+            "68",
+            "69",
+            "70",
+            "71"
+          ]
+        },
+        {
+          "id": "titulo-5-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Derechos y obligaciones de los trabajadores",
+          "articles": [
+            "72",
+            "73",
+            "74",
+            "75",
+            "76",
+            "77",
+            "78",
+            "79"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-6",
+      "kind": "titulo",
+      "label": "Título VI",
+      "heading": "Información de accidentes de trabajo y enfermedades ocupacionales",
+      "children": [
+        {
+          "id": "titulo-6-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Políticas en el plano nacional",
+          "articles": [
+            "80",
+            "81"
+          ]
+        },
+        {
+          "id": "titulo-6-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Políticas en el plano de las empresas y centros médicos asistenciales",
+          "articles": [
+            "82",
+            "83",
+            "84",
+            "85",
+            "86",
+            "87",
+            "88",
+            "89"
+          ]
+        },
+        {
+          "id": "titulo-6-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "Recopilación y publicación de estadísticas",
+          "articles": [
+            "90",
+            "91"
+          ]
+        },
+        {
+          "id": "titulo-6-cap-4",
+          "kind": "capitulo",
+          "label": "Capítulo IV",
+          "heading": "Investigación de accidentes de trabajo, enfermedades ocupacionales e incidentes peligrosos",
+          "articles": [
+            "92",
+            "93",
+            "94"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-7",
+      "kind": "titulo",
+      "label": "Título VII",
+      "heading": "Inspección de trabajo en seguridad y salud en el trabajo",
+      "articles": [
+        "95",
+        "96",
+        "97",
+        "98",
+        "99",
+        "100",
+        "101",
+        "102",
+        "103"
+      ]
+    },
+    {
+      "id": "disposiciones-complementarias-finales",
+      "kind": "disposiciones",
+      "heading": "Disposiciones complementarias finales",
+      "disposiciones": [
+        "disposicion-complementaria-final-1",
+        "disposicion-complementaria-final-2",
+        "disposicion-complementaria-final-3"
+      ]
+    },
+    {
+      "id": "disposiciones-complementarias-modificatorias",
+      "kind": "disposiciones",
+      "heading": "Disposiciones complementarias modificatorias",
+      "disposiciones": [
+        "disposicion-complementaria-modificatoria-1",
+        "disposicion-complementaria-modificatoria-2",
+        "disposicion-complementaria-modificatoria-3",
+        "disposicion-complementaria-modificatoria-4",
+        "disposicion-complementaria-modificatoria-5",
+        "disposicion-complementaria-modificatoria-6",
+        "disposicion-complementaria-modificatoria-7"
+      ]
+    }
+  ]
+}

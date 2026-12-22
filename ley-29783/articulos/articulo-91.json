@@ -1,0 +1,77 @@
+{
+  "id": "art-91",
+  "label": "Artículo 91",
+  "heading": {
+    "text": "Información contenida en las estadísticas",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-08-21",
+      "norm": "original",
+      "text": [
+        "Las estadísticas en materia de accidentes de trabajo, enfermedades ocupacionales e incidentes peligrosos facilitan información sobre:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-91-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "a) La naturaleza de las fuentes empleadas: declaraciones directas con los empleadores o por distintos organismos tales como las instituciones aseguradoras o las inspecciones de trabajo."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-91-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "b) El alcance de las estadísticas: categorías, ocupaciones, sexo y edad de los trabajadores, ramas de la actividad económica y tamaño de las empresas."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-91-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "c) Las definiciones utilizadas."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-91-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "d) Los métodos utilizados para registrar y notificar los accidentes de trabajo, enfermedades ocupacionales e incidentes."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

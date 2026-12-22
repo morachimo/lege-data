@@ -1,0 +1,77 @@
+{
+  "id": "art-82",
+  "label": "Artículo 82",
+  "heading": {
+    "text": "Deber de información ante el sector trabajo",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-08-21",
+      "norm": "original",
+      "text": [
+        "Todo empleador informa al Ministerio de Trabajo y Promoción del Empleo lo siguiente:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-82-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "a) Todo accidente de trabajo mortal."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-82-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "b) Los incidentes peligrosos que pongan en riesgo la salud y la integridad física de los trabajadores o a la población."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-82-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "c) Cualquier otro tipo de situación que altere o ponga en riesgo la vida, integridad física y psicológica del trabajador suscitado en el ámbito laboral."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-82-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2011-08-21",
+        "norm": "original",
+        "text": [
+          "Asimismo, los centros médicos asistenciales que atiendan al trabajador por primera vez sobre accidentes de trabajo y enfermedades profesionales registradas o las que se ajusten a la definición legal de estas están obligados a informar al Ministerio de Trabajo y Promoción del Empleo."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

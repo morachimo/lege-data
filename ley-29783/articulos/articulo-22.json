@@ -1,0 +1,77 @@
+{
+  "id": "art-22",
+  "label": "Artículo 22",
+  "heading": {
+    "text": "Política del Sistema de Gestión de la Seguridad y Salud en el Trabajo",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-08-21",
+      "norm": "original",
+      "text": [
+        "El empleador, en consulta con los trabajadores y sus representantes, expone por escrito la política en materia de seguridad y salud en el trabajo, que debe:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-22-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "a) Ser específica para la organización y apropiada a su tamaño y a la naturaleza de sus actividades."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-22-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "b) Ser concisa, estar redactada con claridad, estar fechada y hacerse efectiva mediante la firma o endoso del empleador o del representante de mayor rango con responsabilidad en la organización."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-22-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "c) Ser difundida y fácilmente accesible a todas las personas en el lugar de trabajo."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-22-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "d) Ser actualizada periódicamente y ponerse a disposición de las partes interesadas externas, según corresponda."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

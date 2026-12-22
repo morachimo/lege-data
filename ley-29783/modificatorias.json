@@ -1,0 +1,26 @@
+{
+  "original": {
+    "kind": "ley",
+    "label": "Texto original",
+    "title": "Ley de Seguridad y Salud en el Trabajo de 2011",
+    "published": "2011-08-20"
+  },
+  "ley-29901": {
+    "kind": "ley-interpretativa",
+    "label": "Ley 29901",
+    "title": "Precisa la transferencia de la fiscalización minera",
+    "published": "2012-07-12"
+  },
+  "ley-30222": {
+    "kind": "ley-reforma",
+    "label": "Ley 30222",
+    "title": "Registros, exámenes médicos, representantes y delito penal",
+    "published": "2014-07-11"
+  },
+  "ley-31246": {
+    "kind": "ley-reforma",
+    "label": "Ley 31246",
+    "title": "Equipos de protección y pruebas en emergencia sanitaria",
+    "published": "2021-06-25"
+  }
+}

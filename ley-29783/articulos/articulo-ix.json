@@ -1,0 +1,49 @@
+{
+  "id": "art-ix",
+  "label": "Artículo IX",
+  "heading": {
+    "text": "Principio de protección",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-08-21",
+      "norm": "original",
+      "text": [
+        "Los trabajadores tienen derecho a que el Estado y los empleadores aseguren condiciones de trabajo dignas que les garanticen un estado de vida saludable, física, mental y socialmente, en forma continua. Dichas condiciones deben propender a:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-ix-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "a) Que el trabajo se desarrolle en un ambiente seguro y saludable."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-ix-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "b) Que las condiciones de trabajo sean compatibles con el bienestar y la dignidad de los trabajadores y ofrezcan posibilidades reales para el logro de los objetivos personales de los trabajadores."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "art-50",
+  "label": "Artículo 50",
+  "heading": {
+    "text": "Medidas de prevención facultadas al empleador",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-08-21",
+      "norm": "original",
+      "text": [
+        "El empleador aplica las siguientes medidas de prevención de los riesgos laborales:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-50-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "a) Gestionar los riesgos, sin excepción, eliminándolos en su origen y aplicando sistemas de control a aquellos que no se puedan eliminar."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-50-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "b) El diseño de los puestos de trabajo, ambientes de trabajo, la selección de equipos y métodos de trabajo, la atenuación del trabajo monótono y repetitivo, todos estos deben estar orientados a garantizar la salud y seguridad del trabajador."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-50-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "c) Eliminar las situaciones y agentes peligrosos en el centro de trabajo o con ocasión del mismo y, si no fuera posible, sustituirlas por otras que entrañen menor peligro."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-50-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "d) Integrar los planes y programas de prevención de riesgos laborales a los nuevos conocimientos de las ciencias, tecnologías, medio ambiente, organización del trabajo y evaluación de desempeño en base a condiciones de trabajo."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-50-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "e) Mantener políticas de protección colectiva e individual."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-50-inc-f",
+      "label": "Literal f",
+      "versions": [
+        {
+          "from": "2011-08-21",
+          "norm": "original",
+          "text": [
+            "f) Capacitar y entrenar anticipada y debidamente a los trabajadores."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}
