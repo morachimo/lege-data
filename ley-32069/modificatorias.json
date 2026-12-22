@@ -1,0 +1,38 @@
+{
+  "original": {
+    "kind": "ley",
+    "label": "Texto original",
+    "title": "Ley General de Contrataciones Públicas de 2024",
+    "published": "2024-06-24"
+  },
+  "ley-32103": {
+    "kind": "ley-reforma",
+    "label": "Ley 32103",
+    "title": "Deroga la regla sobre el fideicomiso como forma de pago",
+    "published": "2024-07-26"
+  },
+  "ley-32187": {
+    "kind": "ley-reforma",
+    "label": "Ley 32187",
+    "title": "Pladicop, garantía de apelación, autoridades instructoras y vigencia",
+    "published": "2024-12-11"
+  },
+  "ley-32515": {
+    "kind": "ley-reforma",
+    "label": "Ley 32515",
+    "title": "Amplía la exclusión del Servicio Exterior y excluye los encargos al personal y la caja chica",
+    "published": "2025-12-04"
+  },
+  "dleg-1715": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1715",
+    "title": "Medidas cautelares y obras de infraestructura hidráulica",
+    "published": "2026-02-04"
+  },
+  "ley-32732": {
+    "kind": "ley-reforma",
+    "label": "Ley 32732",
+    "title": "Prevalencia de la ley en los procedimientos sancionadores",
+    "published": "2026-07-19"
+  }
+}

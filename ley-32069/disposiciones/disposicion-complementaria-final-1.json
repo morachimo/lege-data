@@ -1,0 +1,46 @@
+{
+  "id": "disposicion-complementaria-final-1",
+  "label": "Primera disposición complementaria final",
+  "heading": {
+    "text": "Prevalencia de las normas de contratación pública",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "disposicion-complementaria-final-1-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "1. La presente ley prevalece sobre las normas del procedimiento administrativo general, de derecho público y sobre aquellas de derecho privado que sean aplicables, salvo en el caso de los procedimientos administrativos sancionadores a cargo del Tribunal de Contrataciones Públicas, y de los procedimientos administrativos sancionadores a cargo del OECE respecto de las infracciones de instituciones arbitrales y centros de administración de juntas de prevención y resolución de disputas; así como en el caso de los contratos estandarizados que se regulan conforme a sus cláusulas. Son de aplicación supletoria a los regímenes especiales de contratación siempre que no resulten incompatibles con tales normas especiales, sin perjuicio de la aplicación de los principios de la presente ley."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "disposicion-complementaria-final-1-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "2. La conciliación y el arbitraje, en materia de contratación pública, se regulan especialmente por lo establecido en la presente ley y su reglamento, y se sujetan supletoriamente a lo dispuesto en las leyes de la materia."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "ley-32732",
+      "text": "Todavía no rige un cambio que hizo la Ley 32732 en el numeral 1: la prevalencia de esta ley abarcará también los procedimientos sancionadores del Tribunal de Contrataciones Públicas. Se aplicará desde el día siguiente a la publicación del decreto supremo que adecúe el Reglamento de la ley; mientras tanto rige el texto que se muestra aquí. Los procedimientos que entonces estén en trámite seguirán con las reglas bajo las que empezaron."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "disposicion-complementaria-final-2",
+  "label": "Segunda disposición complementaria final",
+  "heading": {
+    "text": "Pertinencia de las exigencias a las entidades contratantes",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "disposicion-complementaria-final-2-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "1. El reglamento puede establecer determinadas condiciones especiales para los contratos menores y los catálogos electrónicos de acuerdo marco, teniendo en cuenta los principios de la presente ley, siempre que tales contrataciones se encuentren por debajo de los umbrales establecidos en los acuerdos comerciales u otros compromisos internacionales de los que el Perú es parte, que incluyan disposiciones en materia de contratación pública."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "disposicion-complementaria-final-2-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "2. Perú Compras establece condiciones especiales en los catálogos electrónicos para fomentar la participación de las micro y pequeñas empresas."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

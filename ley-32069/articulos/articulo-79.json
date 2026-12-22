@@ -1,0 +1,97 @@
+{
+  "id": "art-79",
+  "label": "Artículo 79",
+  "heading": {
+    "text": "Competencia de la junta de prevención y resolución de disputas",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-79-inc-1",
+      "label": "Numeral 79.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "79.1. La junta de prevención y resolución de disputas promueve que las partes logren prevenir o resolver eficientemente las controversias surgidas en contratos de suministro y de obras de acuerdo con lo establecido en el reglamento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-79-inc-2",
+      "label": "Numeral 79.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "79.2. La junta de prevención y resolución de disputas tiene competencia para las siguientes acciones:"
+          ],
+          "checked": "2026-12-22"
+        }
+      ],
+      "parts": [
+        {
+          "id": "art-79-inc-2-a",
+          "label": "Literal a",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "a) Absolver consultas planteadas por las partes respecto de algún aspecto contractual o técnico."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-79-inc-2-b",
+          "label": "Literal b",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "b) Resolver controversias técnicas y contractuales."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-79-inc-2-c",
+          "label": "Literal c",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "c) Otras establecidas en el reglamento."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-79-inc-3",
+      "label": "Numeral 79.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "79.3. La junta de prevención y resolución de disputas resuelve controversias a través de decisiones. No puede conocer controversias relativas a la validez, nulidad, o eficacia del contrato. Sus decisiones son obligatorias y son de inmediato cumplimiento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

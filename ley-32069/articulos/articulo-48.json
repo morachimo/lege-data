@@ -1,0 +1,39 @@
+{
+  "id": "art-48",
+  "label": "Artículo 48",
+  "heading": {
+    "text": "Cuantía de la contratación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-48-inc-1",
+      "label": "Numeral 48.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "48.1. Las entidades contratantes establecen la cuantía de la contratación conforme a la PMBSO y lo dispuesto en el reglamento, a fin de gestionar la asignación de los recursos presupuestales necesarios."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-48-inc-2",
+      "label": "Numeral 48.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "48.2. El reglamento establece en qué casos el presupuesto estimado de la contratación se considera punto de referencia para las ofertas."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

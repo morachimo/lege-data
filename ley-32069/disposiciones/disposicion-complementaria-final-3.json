@@ -1,0 +1,19 @@
+{
+  "id": "disposicion-complementaria-final-3",
+  "label": "Tercera disposición complementaria final",
+  "heading": {
+    "text": "Modernización del proceso de pago",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2025-04-22",
+      "norm": "original",
+      "text": [
+        "El Ministerio de Economía y Finanzas implementa de forma progresiva el pago a través de medios electrónicos y la transparencia de su procedimiento, mediante el uso de aplicativos de seguimiento virtual para los proveedores."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

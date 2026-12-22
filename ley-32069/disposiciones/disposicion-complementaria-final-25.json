@@ -1,0 +1,39 @@
+{
+  "id": "disposicion-complementaria-final-25",
+  "label": "Vigésima quinta disposición complementaria final",
+  "heading": {
+    "text": "Información de los beneficiarios finales de proveedores del Estado",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "disposicion-complementaria-final-25-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "1. El OECE integra en el RNP la información de los beneficiarios finales de los proveedores inscritos en éste, para lo cual la Superintendencia Nacional de Aduanas y de Administración Tributaria - SUNAT, mediante mecanismos de interoperabilidad, le remite la información obtenida en el marco de lo establecido en el Decreto Legislativo 1372, Decreto Legislativo que regula la obligación de las personas jurídicas y/o entes jurídicos de informar la identificación de los beneficiarios finales."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "disposicion-complementaria-final-25-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "2. El Ministerio de Economía y Finanzas emite la normativa complementaria para la implementación de lo señalado en el numeral anterior."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

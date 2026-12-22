@@ -1,0 +1,39 @@
+{
+  "id": "art-8",
+  "label": "Artículo 8",
+  "heading": {
+    "text": "Sujeción a acuerdos comerciales",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-8-inc-1",
+      "label": "Numeral 8.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "8.1. Los procesos de contratación deben cumplir con las disposiciones establecidas en los acuerdos comerciales u otros compromisos internacionales vigentes en los que el Perú es parte."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-8-inc-2",
+      "label": "Numeral 8.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "8.2. En las contrataciones que se encuentren bajo el ámbito de los acuerdos comerciales u otros compromisos internacionales, que impliquen la aplicación de los principios de trato nacional y no discriminación, las entidades contratantes conceden incondicionalmente a los bienes y servicios de la otra parte y a los proveedores de la otra parte un trato similar o no menos favorable que el otorgado por la normativa peruana a los bienes y servicios nacionales y a los proveedores nacionales, de conformidad con las reglas, requisitos y procedimientos establecidos en la presente ley, su reglamento y en la normativa de la materia."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

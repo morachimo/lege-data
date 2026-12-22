@@ -1,0 +1,39 @@
+{
+  "id": "art-56",
+  "label": "Artículo 56",
+  "heading": {
+    "text": "Declaratoria de desierto",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-56-inc-1",
+      "label": "Numeral 56.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "56.1. Los procedimientos de selección quedan desiertos cuando no se valide ninguna oferta. La declaración de desierto, en la comparación de precios y la subasta inversa electrónica, se rige por lo señalado en el reglamento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-56-inc-2",
+      "label": "Numeral 56.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "56.2. El reglamento establece el procedimiento de selección por utilizar luego de una declaratoria de desierto."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

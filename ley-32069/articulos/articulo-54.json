@@ -1,0 +1,83 @@
+{
+  "id": "art-54",
+  "label": "Artículo 54",
+  "heading": {
+    "text": "Contrataciones sujetas a procedimientos de selección competitivo",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-54-inc-1",
+      "label": "Numeral 54.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "54.1. Son procedimientos de selección competitivos:"
+          ],
+          "checked": "2026-12-22"
+        }
+      ],
+      "parts": [
+        {
+          "id": "art-54-inc-1-a",
+          "label": "Literal a",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "a) La licitación pública para la contratación de bienes y obras."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-54-inc-1-b",
+          "label": "Literal b",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "b) El concurso público para la contratación de servicios."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-54-inc-2",
+      "label": "Numeral 54.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "54.2. Las modalidades abreviadas de los referidos procedimientos de selección competitivos, así como las modalidades diferenciadas, como son la subasta inversa electrónica, la comparación de precios y los procedimientos de selección de compra pública de innovación, entre otros, son establecidas en el reglamento. Asimismo, se establecen en el reglamento las reglas que se adapten específicamente a los objetos contractuales, teniendo en cuenta las condiciones de mercado, la envergadura, la complejidad y la especialización de dichos objetos, entre otros, así como las reglas diferenciadas para la licitación pública de bienes y para la licitación pública de obras."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-54-inc-3",
+      "label": "Numeral 54.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "54.3. Las entidades contratantes realizan procedimientos de selección competitivos, salvo las excepciones establecidas en la presente ley. Cualquiera sea el procedimiento de selección aplicable, este contempla condiciones necesarias para que la adjudicación se realice en favor de la oferta más conveniente para la entidad contratante conforme al principio de valor por dinero."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

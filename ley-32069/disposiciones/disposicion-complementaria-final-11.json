@@ -1,0 +1,39 @@
+{
+  "id": "disposicion-complementaria-final-11",
+  "label": "Undécima disposición complementaria final",
+  "heading": {
+    "text": "Contrataciones para el mantenimiento vial",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "disposicion-complementaria-final-11-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "1. El reglamento de la presente ley establece los procedimientos de selección para la contratación de la gestión y conservación por niveles de servicio para el mantenimiento vial regulado en el Reglamento Nacional de Gestión de Infraestructura Vial."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "disposicion-complementaria-final-11-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "2. Las entidades contratantes pueden utilizar contratos estandarizados de ingeniería y construcción de uso internacional en este tipo de servicios, conforme a las disposiciones que se establezcan en el reglamento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "art-47",
+  "label": "Artículo 47",
+  "heading": {
+    "text": "Interacción con el mercado",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-47-inc-1",
+      "label": "Numeral 47.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "47.1. A través de la interacción con el mercado, las entidades contratantes determinan la existencia de oferta y competencia, perfeccionan su requerimiento, estiman el presupuesto requerido para la contratación y el mecanismo de contratación estratégica o procedimiento de selección más idóneo para proveerse de bienes, servicios u obras."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-47-inc-2",
+      "label": "Numeral 47.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "47.2. El reglamento establece los mecanismos y criterios de la interacción con el mercado."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "art-35",
+  "label": "Artículo 35",
+  "heading": {
+    "text": "Compra por encargo",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-35-inc-1",
+      "label": "Numeral 35.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "35.1. Una entidad contratante puede encargar a otra entidad u organismo internacional la realización de las fases de actuaciones preparatorias o selección, a través de un convenio. El reglamento establece las condiciones y los procedimientos para la compra por encargo."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-35-inc-2",
+      "label": "Numeral 35.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "35.2. El procedimiento de selección que realice el organismo internacional debe ser acorde con los principios que rigen la contratación pública y con los acuerdos comerciales o compromisos internacionales que incluyen disposiciones sobre contratación pública suscritos por el Perú."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-35-inc-3",
+      "label": "Numeral 35.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "35.3. El convenio de encargo debe incluir cláusulas que establezcan la obligación, de la entidad u organismo internacional encargado, de remitir a la entidad encargante la documentación referida a su ejecución. La entidad encargante brinda atención a los requerimientos de acceso a dicha información que los órganos que conforman el Sistema Nacional de Control estimen necesarios."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

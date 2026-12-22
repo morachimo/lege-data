@@ -1,0 +1,69 @@
+{
+  "id": "art-33",
+  "label": "Artículo 33",
+  "heading": {
+    "text": "Acreditación de impedimentos a través de declaración jurada",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-33-inc-1",
+      "label": "Numeral 33.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "33.1. Previamente a la contratación, los siguientes impedimentos se acreditan con la presentación de la declaración jurada de no encontrarse impedido para contratar con el Estado, según lo dispuesto en el párrafo 30.1 del artículo 30:"
+          ],
+          "checked": "2026-12-22"
+        }
+      ],
+      "parts": [
+        {
+          "id": "art-33-inc-1-a",
+          "label": "Literal a",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "a) Respecto de personas jurídicas o por representación: tipos 3.A, 3.B, 3.E, 3.F y 3.G."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-33-inc-1-b",
+          "label": "Literal b",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "b) Derivados de sanciones administrativas, civiles y penales o por inclusión en otros registros: los señalados en el tipo 4.B."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-33-inc-2",
+      "label": "Numeral 33.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "33.2. En el supuesto de excepción referido a los impedimentos en razón del parentesco establecido en el numeral 2 del párrafo 30.1 del artículo 30, la entidad contratante remite al órgano de control institucional la declaración jurada presentada por el proveedor, en la que se haga constar la condición de desafectación que habilite su participación en el proceso de contratación."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

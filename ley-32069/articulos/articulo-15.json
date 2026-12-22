@@ -1,0 +1,63 @@
+{
+  "id": "art-15",
+  "label": "Artículo 15",
+  "heading": {
+    "text": "Recursos del OECE",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2025-04-22",
+      "norm": "original",
+      "text": [
+        "Los recursos del OECE son los siguientes:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-15-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "a) Aquellos asignados por la Ley Anual de Presupuesto del Sector Público."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-15-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "b) Los provenientes de la cooperación técnica nacional o internacional, las donaciones, transferencias y otros que se efectúen a su favor de acuerdo con la normativa sobre las materias."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-15-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "c) Los demás que le asigne la normativa."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

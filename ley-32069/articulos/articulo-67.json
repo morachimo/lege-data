@@ -1,0 +1,131 @@
+{
+  "id": "art-67",
+  "label": "Artículo 67",
+  "heading": {
+    "text": "Pagos",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-67-inc-1",
+      "label": "Numeral 67.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "67.1. Las entidades contratantes realizan el pago al contratista de forma oportuna luego de haberse verificado la correcta ejecución de las prestaciones y de haberse cumplido los procedimientos establecidos en el reglamento y los contratos. Se pueden contemplar pagos a cuenta."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-67-inc-2",
+      "label": "Numeral 67.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "67.2. Excepcionalmente, el pago puede realizarse íntegra o parcialmente al inicio del contrato cuando este sea condición de mercado para la ejecución de las obligaciones a cargo del proveedor para la entrega de bienes o la prestación de los servicios, conforme a las disposiciones que establece el reglamento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-67-inc-3",
+      "label": "Numeral 67.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "67.3. El pago se realiza en un plazo máximo de diez días hábiles luego de otorgada la conformidad por parte del área usuaria y es prorrogable, previa justificación de la demora, por cinco días hábiles. En el caso de valorización de obra, el reglamento establece el plazo."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-67-inc-4",
+      "label": "Numeral 67.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "67.4. Constituyen faltas graves de la autoridad de gestión administrativa, o el que haga sus veces, el incumplimiento, negación o demora, de manera injustificada, del pago al contratista que cuente con la conformidad del área usuaria. Se considera falta muy grave que el contratista acreedor inicie acciones legales en contra de la entidad por la infracción."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-67-inc-5",
+      "label": "Numeral 67.5",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "67.5. En caso de retraso en el pago por parte de la entidad contratante, salvo caso fortuito o de fuerza mayor, dicha entidad reconoce al contratista los intereses legales correspondientes, debiendo repetir contra los responsables de la demora injustificada. Igual derecho corresponde a la entidad contratante en caso sea la acreedora."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-67-inc-6",
+      "label": "Numeral 67.6",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "67.6. El pago puede realizarse bajo la modalidad de pago por consumo. Los criterios para su uso son establecidos en el reglamento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-67-inc-7",
+      "label": "Numeral 67.7",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "67.7. Las micro y pequeñas empresas tienen la facultad de emitir facturas negociables por plazos diferidos no mayores de ciento ochenta días al contratar con el Estado. Las entidades contratantes tienen la obligación de reconocer al legítimo tenedor de dichas facturas. La reglamentación del uso de esta modalidad de pago se da a través de su régimen especial y bajo responsabilidad de los titulares que corresponda."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-67-inc-8",
+      "label": "Numeral 67.8",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "67.8. El reglamento establece las condiciones para la utilización del fideicomiso como forma de pago."
+          ],
+          "checked": "2026-12-22",
+          "note": "Este texto no llegó a regir: la Ley 32103 lo derogó antes de que la ley entrara en vigencia."
+        },
+        {
+          "from": "2025-04-22",
+          "norm": "ley-32103",
+          "text": [],
+          "note": "La Ley 32103 lo derogó desde el 27 de julio de 2024, antes de que la ley entrara en vigencia.",
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

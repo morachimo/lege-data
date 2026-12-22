@@ -1,0 +1,97 @@
+{
+  "id": "art-32",
+  "label": "Artículo 32",
+  "heading": {
+    "text": "Verificación de impedimentos para contratar",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-32-inc-1",
+      "label": "Numeral 32.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "32.1. La dependencia encargada de las contrataciones de la entidad contratante revisa la FUP a fin de verificar que los participantes, postores, contratistas y subcontratistas no se encuentren impedidos para contratar con el Estado, en la etapa que corresponda."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-32-inc-2",
+      "label": "Numeral 32.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "32.2. La autoridad de gestión administrativa de cada entidad contratante es responsable de adoptar los mecanismos necesarios para que la dependencia encargada de las contrataciones revise la existencia de impedimentos señalados en el párrafo 30.1 del artículo 30, conforme lo dispuesto en los artículos 31 y 33 y el presente artículo."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-32-inc-3",
+      "label": "Numeral 32.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "32.3. Las inconsistencias en la información contenida en la FUP, respecto al párrafo 31.2 del artículo 31, son de responsabilidad del OECE."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-32-inc-4",
+      "label": "Numeral 32.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "32.4. La dependencia encargada de las contrataciones de la entidad contratante, bajo responsabilidad, verifica de forma previa a la contratación, la existencia de los siguientes impedimentos previstos en el párrafo 30.1 del artículo 30:"
+          ],
+          "checked": "2026-12-22"
+        }
+      ],
+      "parts": [
+        {
+          "id": "art-32-inc-4-a",
+          "label": "Literal a",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "a) De carácter personal: tipos 1.F y 1.G."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-32-inc-4-b",
+          "label": "Literal b",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "b) Por parentesco: tipos 2.D y 2.E."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

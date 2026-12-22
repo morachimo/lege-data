@@ -1,0 +1,39 @@
+{
+  "id": "art-37",
+  "label": "Artículo 37",
+  "heading": {
+    "text": "Compra corporativa",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-37-inc-1",
+      "label": "Numeral 37.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "37.1. Dos o más entidades contratantes pueden consolidar la contratación de bienes y servicios para satisfacer sus necesidades comunes, a fin de alcanzar condiciones más ventajosas en el mercado nacional o internacional, conforme a las disposiciones desarrolladas en el reglamento de la ley."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-37-inc-2",
+      "label": "Numeral 37.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "37.2. Las compras corporativas pueden ser facultativas u obligatorias; en este último caso, se encuentran a cargo de Perú Compras."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

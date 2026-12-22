@@ -1,0 +1,53 @@
+{
+  "id": "art-52",
+  "label": "Artículo 52",
+  "heading": {
+    "text": "Evaluadores",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-52-inc-1",
+      "label": "Numeral 52.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "52.1. Los procedimientos de selección competitivos están a cargo de evaluadores, los cuales pueden ser compradores públicos de la dependencia encargada de las contrataciones, comités o jurados, conforme a los requisitos, condiciones y excepciones establecidas en el reglamento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-52-inc-2",
+      "label": "Numeral 52.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "52.2. Los comités o jurados cuentan en su conformación con expertos en el objeto de la contratación, de acuerdo con lo dispuesto en el reglamento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-52-inc-3",
+      "label": "Numeral 52.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "52.3. Los comités o jurados adoptan las decisiones necesarias para el desarrollo del procedimiento de selección, sin alterar, cambiar o modificar la información del expediente de contratación, salvo los factores de evaluación y las excepciones establecidos en el reglamento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

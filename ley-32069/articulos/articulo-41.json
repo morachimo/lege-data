@@ -1,0 +1,136 @@
+{
+  "id": "art-41",
+  "label": "Artículo 41",
+  "heading": {
+    "text": "Plataforma Digital para las Contrataciones Públicas (Pladicop)",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-41-inc-1",
+      "label": "Numeral 41.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "41.1. Pertenece a los sistemas de información del Ministerio de Economía y Finanzas, e integra a toda plataforma que salvaguarde el acceso y disponibilidad de la información sobre contrataciones dentro del ámbito de la presente ley, regímenes especiales y contratos menores. El OECE define en el ámbito operativo las características específicas de esta integración, mediante los instrumentos técnicos correspondientes."
+          ],
+          "checked": "2026-12-22",
+          "note": "Este texto no llegó a regir: la Ley 32187 lo cambió antes de que la ley entrara en vigencia."
+        },
+        {
+          "from": "2025-04-22",
+          "norm": "ley-32187",
+          "text": [
+            "41.1 Es el conjunto de herramientas digitales que permiten la gestión e integración de la información sobre contrataciones dentro del ámbito del SNA."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-41-inc-2",
+      "label": "Numeral 41.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "41.2. La Pladicop es un sistema a través del cual se gestionan las transacciones electrónicas, el intercambio de información y la difusión y transparencia de las contrataciones públicas. Las entidades contratantes registran de forma obligatoria la información correspondiente a todas las fases de los procesos de contratación en esta plataforma digital."
+          ],
+          "checked": "2026-12-22",
+          "note": "Este texto no llegó a regir: la Ley 32187 lo cambió antes de que la ley entrara en vigencia."
+        },
+        {
+          "from": "2025-04-22",
+          "norm": "ley-32187",
+          "text": [
+            "41.2 A través de las herramientas digitales que conforman la Pladicop se gestionan las transacciones electrónicas, el intercambio de información, y la difusión y transparencia de las contrataciones públicas. Las entidades contratantes están obligadas a registrar la información requerida sobre el proceso de contratación."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-41-inc-3",
+      "label": "Numeral 41.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "41.3. La Pladicop contiene información histórica de los proveedores de acuerdo a la determinación del OECE."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-41-inc-4",
+      "label": "Numeral 41.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "41.4. Las actuaciones y actos realizados en la plataforma digital tienen la misma validez y eficacia que las actuaciones y actos realizados por medios manuales, más aún los sustituyen para todos los efectos legales. Dichos actos se entienden notificados el mismo día de su publicación en la citada plataforma digital."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-41-inc-5",
+      "label": "Numeral 41.5",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "41.5. El OECE desarrolla y administra la Pladicop, en el marco de los principios y lineamientos del Sistema Nacional de Abastecimiento. Asimismo, es responsable de la mejora continua de la referida plataforma digital, así como de los mecanismos que garanticen su seguridad, interoperabilidad e integración. Con ese fin, gestiona periódicamente una auditoría especializada en ciberseguridad, bajo estándares internacionales."
+          ],
+          "checked": "2026-12-22",
+          "note": "Este texto no llegó a regir: la Ley 32187 lo cambió antes de que la ley entrara en vigencia."
+        },
+        {
+          "from": "2025-04-22",
+          "norm": "ley-32187",
+          "text": [
+            "41.5. Periódicamente, las entidades a cargo de las herramientas digitales que integran la Pladicop gestionan auditorías especializadas en ciberseguridad, bajo estándares internacionales."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-41-inc-6",
+      "label": "Numeral 41.6",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "41.6. El OECE emplea la información de la Pladicop para gestionar el conocimiento en materia de compras públicas, a través del acceso a información procesada a fin de colaborar en la adopción de decisiones de los actores de la contratación pública, así como en la mejora del rendimiento en la gestión de las contrataciones públicas."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-41-inc-7",
+      "label": "Numeral 41.7",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "41.7. La información procesada de la Pladicop debe ser de fácil acceso para la ciudadanía en general y representar el conocimiento compartido, a fin de facilitar la ejecución de las contrataciones públicas e impulsar la innovación."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

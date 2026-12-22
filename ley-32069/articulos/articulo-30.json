@@ -1,0 +1,40 @@
+{
+  "id": "art-30",
+  "label": "Artículo 30",
+  "heading": {
+    "text": "Impedimentos para contratar",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-30-inc-1",
+      "label": "Numeral 30.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "30.1. Con independencia del régimen legal de contratación aplicable, los impedimentos para ser participante, postor, contratista o subcontratista con la entidad contratante son los siguientes:",
+            "Enlace Web: Impedimentos para contratar (PDF)."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-30-inc-2",
+      "label": "Numeral 30.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "30.2. El reglamento desarrolla los supuestos de inaplicación temporal del impedimento si, como consecuencia de este, se genera riesgo de desabastecimiento en la prestación de servicios."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

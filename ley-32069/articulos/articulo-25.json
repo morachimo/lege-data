@@ -1,0 +1,139 @@
+{
+  "id": "art-25",
+  "label": "Artículo 25",
+  "heading": {
+    "text": "Entidades contratantes",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-25-inc-1",
+      "label": "Numeral 25.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "25.1. En el ámbito de las entidades contratantes, se encuentran los siguientes actores involucrados directamente en el proceso de contratación pública:"
+          ],
+          "checked": "2026-12-22"
+        }
+      ],
+      "parts": [
+        {
+          "id": "art-25-inc-1-a",
+          "label": "Literal a",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "a) Titular de la entidad: máxima autoridad ejecutiva al interior de la entidad contratante conforme a sus normas de creación y organización. En el caso de las entidades contratantes señaladas en los literales k) y l) del párrafo 3.2 del artículo 3 de la presente ley, es aquel que ejerce la máxima autoridad al interior de estas."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-25-inc-1-b",
+          "label": "Literal b",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "b) Autoridad de la gestión administrativa: es la más alta autoridad de la gestión administrativa de cada entidad contratante. Es responsable de la aprobación, autorización y supervisión de los procesos de contratación de bienes, servicios y obras, con excepción de aquellas reservadas al titular de la entidad. En el caso de los ministerios, es la secretaría general; en los gobiernos regionales, la gerencia general regional; en los gobiernos locales, la gerencia municipal; en los organismos públicos y en las empresas del Estado, la gerencia general; en los programas y proyectos, el director ejecutivo; y, en las demás entidades contratantes, quien ejerce la máxima autoridad administrativa. En el caso de los órganos desconcentrados y aquellas organizaciones a las que se hace referencia en los literales k) y l) del párrafo 3.2 del artículo 3 de la presente ley, es el titular de la entidad."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-25-inc-1-c",
+          "label": "Literal c",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "c) Área usuaria: es la unidad de organización cuyas necesidades pretenden ser atendidas con una determinada contratación de bienes, servicios y obras, programadas en el Cuadro Multianual de Necesidades para el cumplimiento de sus metas y objetivos estratégicos y operativos. Es responsable de la adecuada formulación de sus requerimientos en coordinación con la dependencia encargada de las contrataciones, así como de la verificación de las obligaciones del contrato, su cumplimiento y de la emisión de la conformidad respectiva."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-25-inc-1-d",
+          "label": "Literal d",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "d) Área técnica estratégica: es la unidad de organización a la que, dadas sus funciones, especialidad o conocimiento técnico, se le encarga el rol del área usuaria para que esta formule los requerimientos de otra u otras unidades de organización, en coordinación con la dependencia encargada de las contrataciones, así como la verificación de las obligaciones del contrato, su cumplimiento y de la emisión de la conformidad respectiva."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-25-inc-1-e",
+          "label": "Literal e",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "e) Dependencia encargada de las contrataciones: es la unidad de organización responsable de proveer y atender los requerimientos de bienes, servicios y obras, incluida la preparación de la estrategia de contratación, conducción y realización de los procesos de contratación, desde que se presenta el requerimiento hasta su culminación. Puede asumir el rol de área técnica estratégica en los casos que lo ameriten, dadas sus funciones, especialidad o conocimiento técnico."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-25-inc-1-f",
+          "label": "Literal f",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "f) Compradores públicos: son los funcionarios y servidores de la dependencia encargada de las contrataciones. Estos son responsables de realizar las actividades relativas a la gestión de las contrataciones de la entidad contratante, las cuales incluyen la organización, elaboración de la documentación y conducción del proceso de contratación, así como el seguimiento de la ejecución del contrato y su conclusión."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-25-inc-2",
+      "label": "Numeral 25.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "25.2. El titular de la entidad y la autoridad de la gestión administrativa de la entidad contratante pueden delegar, mediante resolución, las facultades que la presente ley les otorga, salvo las excepciones previstas en el reglamento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-25-inc-3",
+      "label": "Numeral 25.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "25.3. En el reglamento se establecen los casos en los que se conforman comités o jurados en el marco de los procedimientos de selección, así como las funciones a su cargo."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "art-44",
+  "label": "Artículo 44",
+  "heading": {
+    "text": "Acuerdos mediante mecanismos diferenciados de adquisición (MDA)",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-44-inc-1",
+      "label": "Numeral 44.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "44.1. Las entidades contratantes determinadas por el ente rector del Sistema Nacional de Salud, Seguro Social de Salud (ESSALUD) y sanidades de la Policía Nacional del Perú y Fuerzas Armadas, así como el Instituto Nacional de Enfermedades Neoplásicas (INEN) de conformidad con el artículo 5 de la Ley 31336 Ley Nacional del Cáncer, mediante resolución ministerial, pueden celebrar acuerdos a través de mecanismos diferenciados de adquisición (MDA) de tipo financiero, de riesgo compartido o híbridos, con el objeto de contratar tecnologías sanitarias para el diagnóstico y tratamiento de enfermedades raras o huérfanas, enfermedades oncológicas y de enfermedades de alto costo, así como tecnologías sanitarias innovadoras."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-44-inc-2",
+      "label": "Numeral 44.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "44.2. El reglamento establece los tipos, las definiciones, los criterios y las condiciones para el uso de los referidos acuerdos, así como los procedimientos de selección específicos para su contratación."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

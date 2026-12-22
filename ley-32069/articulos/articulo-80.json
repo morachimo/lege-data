@@ -1,0 +1,53 @@
+{
+  "id": "art-80",
+  "label": "Artículo 80",
+  "heading": {
+    "text": "Procedimiento ante la junta de prevención y resolución de disputas",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-80-inc-1",
+      "label": "Numeral 80.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "80.1. Las partes tienen un plazo de caducidad de veinte días hábiles para someter sus controversias a decisión de la junta de prevención y resolución de disputas, desde la fecha en que cualquiera de las partes comunica a la otra su desacuerdo con la materia."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-80-inc-2",
+      "label": "Numeral 80.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "80.2. Si ninguna de las partes comunica por escrito a la otra y a la junta de prevención y resolución de disputas su desacuerdo total o parcial con la decisión en un plazo de veinte días hábiles computados desde el día de notificación o si habiendo comunicado tal desacuerdo, no se inicia el respectivo arbitraje dentro de los plazos de caducidad regulados en el artículo 84 de la presente ley, la decisión de la junta de prevención y resolución de disputas adquiere mérito ejecutivo."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-80-inc-3",
+      "label": "Numeral 80.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "80.3. El procedimiento ante la junta de prevención y resolución de disputas es un presupuesto de arbitrabilidad en aquellos contratos en los que se haya contemplado la inclusión de una cláusula de sometimiento a esta junta."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

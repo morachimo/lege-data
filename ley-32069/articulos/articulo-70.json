@@ -1,0 +1,187 @@
+{
+  "id": "art-70",
+  "label": "Artículo 70",
+  "heading": {
+    "text": "Nulidad de actos procedimentales",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-70-inc-1",
+      "label": "Numeral 70.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "70.1. Procede la nulidad de los actos expedidos dentro del procedimiento de selección en los siguientes supuestos:"
+          ],
+          "checked": "2026-12-22"
+        }
+      ],
+      "parts": [
+        {
+          "id": "art-70-inc-1-a",
+          "label": "Literal a",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "a) Cuando hayan sido dictados por órgano incompetente."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-70-inc-1-b",
+          "label": "Literal b",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "b) Cuando contravengan las normas legales."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-70-inc-1-c",
+          "label": "Literal c",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "c) Cuando contengan un imposible jurídico."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-70-inc-1-d",
+          "label": "Literal d",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "d) Cuando prescindan de las normas esenciales del procedimiento."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-70-inc-1-e",
+          "label": "Literal e",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "e) Cuando prescindan de la forma prescrita por la normativa aplicable, solo cuando esta sea insubsanable."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-70-inc-2",
+      "label": "Numeral 70.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "70.2. La nulidad puede ser declarada por:"
+          ],
+          "checked": "2026-12-22"
+        }
+      ],
+      "parts": [
+        {
+          "id": "art-70-inc-2-a",
+          "label": "Literal a",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "a) El Tribunal de Contrataciones Públicas, solo en los casos que conozca por interposición de recurso de apelación, debiendo expresar en la resolución que expida, la etapa a la que se retrotrae el procedimiento de selección o el procedimiento para implementar o extender la vigencia de los catálogos electrónicos de acuerdos marco."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-70-inc-2-b",
+          "label": "Literal b",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "b) La autoridad de la gestión administrativa, de oficio, hasta el otorgamiento de la buena pro, sin perjuicio que pueda ser declarada en la resolución recaída sobre el recurso de apelación.",
+                "Luego del otorgamiento de la buena pro, la autoridad de la gestión administrativa solo puede declarar la nulidad del procedimiento de selección de configurarse alguno de los siguientes supuestos:",
+                "1. Por haber advertido un vicio trascendente y que la entidad contratante que considere puede afectar la finalidad de la contratación.",
+                "2. Por encontrarse el adjudicatario impedido de contratar.",
+                "De advertirse otros vicios, la autoridad de la gestión administrativa puede autorizar la suscripción del contrato, previos informes técnicos y legales favorables que sustenten tal necesidad sobre la base de un análisis costo-beneficio orientado al cumplimiento de la finalidad pública del contrato y de los principios que rigen esta ley, sin perjuicio de realizar la denuncia al Tribunal para el inicio del procedimiento sancionador, de corresponder. Esta facultad es indelegable."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-70-inc-2-c",
+          "label": "Literal c",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "c) El jefe de Perú Compras, en los procedimientos de implementación o extensión de la vigencia de los catálogos electrónicos de acuerdos marco."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-70-inc-3",
+      "label": "Numeral 70.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "70.3. El instrumento que dispone la declaración de nulidad determina, en caso corresponda, el inicio del deslinde de responsabilidades."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-70-inc-4",
+      "label": "Numeral 70.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "70.4. Cuando la nulidad sea solicitada por alguno de los participantes o postores, bajo cualquier mecanismo distinto al recurso de apelación, esta se tramita conforme a lo establecido en el artículo 73 de la presente ley."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

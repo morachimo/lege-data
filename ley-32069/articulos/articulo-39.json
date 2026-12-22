@@ -1,0 +1,39 @@
+{
+  "id": "art-39",
+  "label": "Artículo 39",
+  "heading": {
+    "text": "Acuerdos marco",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-39-inc-1",
+      "label": "Numeral 39.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "39.1. Mediante acuerdos marco, las entidades contratantes realizan por etapas el proceso de contratación, habiendo determinado en un primer momento los proveedores o condiciones que van a formar parte del acuerdo marco y, en otro, la adjudicación del contrato, entre otros aspectos."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-39-inc-2",
+      "label": "Numeral 39.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "39.2. El reglamento establece las condiciones, requisitos y excepciones del acuerdo marco."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

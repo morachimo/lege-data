@@ -1,0 +1,113 @@
+{
+  "id": "art-50",
+  "label": "Artículo 50",
+  "heading": {
+    "text": "Supuestos de fraccionamiento",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-50-inc-1",
+      "label": "Numeral 50.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "50.1. Se encuentra prohibido fraccionar la contratación de bienes, servicios u obras, ya sea mediante la realización de dos o más procedimientos de selección o dando lugar a contratos menores, con los fines siguientes:"
+          ],
+          "checked": "2026-12-22"
+        }
+      ],
+      "parts": [
+        {
+          "id": "art-50-inc-1-a",
+          "label": "Literal a",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "a) Evitar el empleo del procedimiento de selección que corresponda según la necesidad anual."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-50-inc-1-b",
+          "label": "Literal b",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "b) Evadir la aplicación de la presente ley y su reglamento o el cumplimiento de los acuerdos comerciales o compromisos internacionales que incluyan disposiciones sobre contratación pública."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-50-inc-2",
+      "label": "Numeral 50.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "50.2. No constituye fraccionamiento:"
+          ],
+          "checked": "2026-12-22"
+        }
+      ],
+      "parts": [
+        {
+          "id": "art-50-inc-2-a",
+          "label": "Literal a",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "a) La contratación de bienes o servicios idénticos a los contratados anteriormente durante el mismo ejercicio fiscal, en caso de que la contratación completa no se haya podido realizar en su oportunidad debido a que se carece de los recursos disponibles suficientes para realizar dicha contratación completa o haya surgido una necesidad imprevisible adicional a la programada, de acuerdo a los criterios señalados en el reglamento."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-50-inc-2-b",
+          "label": "Literal b",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "b) La contratación se efectúa a través de los catálogos electrónicos de acuerdo marco, conforme a las disposiciones señaladas en el reglamento."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-50-inc-2-c",
+          "label": "Literal c",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "c) Otros supuestos debidamente justificados que determine el reglamento."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

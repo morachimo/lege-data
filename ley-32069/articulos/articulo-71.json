@@ -1,0 +1,139 @@
+{
+  "id": "art-71",
+  "label": "Artículo 71",
+  "heading": {
+    "text": "Nulidad del contrato",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-71-inc-1",
+      "label": "Numeral 71.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "71.1. Después de perfeccionados los contratos, la autoridad de la gestión administrativa de la entidad contratante puede declarar su nulidad en los siguientes casos:"
+          ],
+          "checked": "2026-12-22"
+        }
+      ],
+      "parts": [
+        {
+          "id": "art-71-inc-1-a",
+          "label": "Literal a",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "a) Por haberse suscrito con un proveedor impedido para contratar con el Estado."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-71-inc-1-b",
+          "label": "Literal b",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "b) Cuando se verifique que, durante el procedimiento de selección, se haya presentado documentación falsa, adulterada o con información inexacta que haya sustentado la adjudicación de la buena pro en el procedimiento de selección, previo descargo del contratista."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-71-inc-1-c",
+          "label": "Literal c",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "c) Cuando se haya suscrito, a pesar de encontrarse en trámite un recurso de apelación."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-71-inc-1-d",
+          "label": "Literal d",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "d) Cuando se haya suscrito prescindiendo del procedimiento de selección competitivo respectivo o no se haya cumplido con las condiciones establecidas para utilizar un procedimiento de selección no competitivo o cuando, pese a que correspondía aplicar los procesos de contratación previstos en la presente ley, se simuló la aplicación de alguno de los supuestos excluidos a los que se hace referencia en el artículo 7 de la presente ley."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-71-inc-1-e",
+          "label": "Literal e",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "e) Cuando por sentencia consentida o ejecutoriada, se evidencie que durante el procedimiento de selección o para el perfeccionamiento del contrato, sus accionistas, socios o empresas vinculadas, o cualquiera de sus respectivos directores, funcionarios, empleados, asesores, representantes legales o apoderados, haya pagado, recibido, ofrecido, intentado pagar o recibir u ofrecer en el futuro algún pago, beneficio indebido, dádiva o comisión. Esta nulidad se declara sin perjuicio de la responsabilidad administrativa, civil y penal a que hubiere lugar."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-71-inc-2",
+      "label": "Numeral 71.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "71.2. El instrumento que dispone la declaración de nulidad del contrato determina, en caso corresponda, el inicio del deslinde de responsabilidades."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-71-inc-3",
+      "label": "Numeral 71.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "71.3. Aun cuando se verifique la configuración de un vicio de nulidad del contrato, la autoridad de la gestión administrativa puede autorizar la continuación de su ejecución, previos informes técnicos y legales favorables que sustenten tal necesidad basada en un análisis costo-beneficio orientado al cumplimiento de la finalidad pública del contrato y de los principios que rigen esta ley, sin perjuicio del deslinde de responsabilidades que corresponda. Esta facultad es indelegable."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-71-inc-4",
+      "label": "Numeral 71.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "71.4. Cuando corresponda al tribunal arbitral evaluar la nulidad del contrato, se consideran, en primer lugar, las causales previstas en la presente ley y en su reglamento, y; luego, las causales de nulidad aplicables reconocidas en el derecho nacional."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

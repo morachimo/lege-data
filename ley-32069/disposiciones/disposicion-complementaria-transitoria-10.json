@@ -1,0 +1,39 @@
+{
+  "id": "disposicion-complementaria-transitoria-10",
+  "label": "Décima disposición complementaria transitoria",
+  "heading": {
+    "text": "Incorporación de las instituciones arbitrales y centros de administración de juntas de prevención y resolución de disputas al registro",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "disposicion-complementaria-transitoria-10-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "1. El proceso de incorporación de las instituciones arbitrales y centros de administración de juntas de prevención y resolución de disputas es conducido por el OECE de acuerdo con los lineamientos que para este fin emita."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "disposicion-complementaria-transitoria-10-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "2. El proceso es progresivo hasta el 31 de diciembre del 2025. Desde el 1 de enero de 2026 las entidades contratantes designan a los árbitros o adjudicadores de las nóminas que las instituciones arbitrales y centros de administración de juntas de prevención y resolución de disputas tengan a disposición."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "art-28",
+  "label": "Artículo 28",
+  "heading": {
+    "text": "Supervisión en el proceso de contratación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-28-inc-1",
+      "label": "Numeral 28.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "28.1. La autoridad de la gestión administrativa es responsable de implementar mecanismos y establecer disposiciones para supervisar que el proceso de contratación en todas sus fases, así como la actuación de aquellos que intervienen en este, responda al cumplimiento de los fines públicos establecidos para la contratación. Esta labor incluye la implementación de las medidas correctivas o preventivas recomendadas por el OECE."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-28-inc-2",
+      "label": "Numeral 28.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "28.2. Las actividades de supervisión que realice este organismo especializado no eximen a la autoridad de la gestión administrativa del cumplimiento de sus obligaciones."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

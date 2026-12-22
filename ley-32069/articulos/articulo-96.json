@@ -1,0 +1,39 @@
+{
+  "id": "art-96",
+  "label": "Artículo 96",
+  "heading": {
+    "text": "Amonestación escrita",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-96-inc-1",
+      "label": "Numeral 96.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "96.1. La sanción de amonestación se aplica por la comisión de las infracciones señaladas en los literales a), b), c) y d) del párrafo 94.2 del artículo 94 de la presente ley, siempre que se trate de la primera infracción cometida."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-96-inc-2",
+      "label": "Numeral 96.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "96.2. La sanción se materializa mediante comunicación escrita, la que quedará incorporada en la información obrante en el Registro de Instituciones Arbitrales y Centros de Administración de Juntas de Prevención y Resolución de Disputas que administra el OECE, correspondiente a la institución sancionada."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}
