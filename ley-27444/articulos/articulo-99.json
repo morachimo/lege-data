@@ -1,0 +1,53 @@
+{
+  "id": "art-99",
+  "label": "Artículo 99",
+  "heading": {
+    "text": "Quórum para sesiones",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-99-inc-1",
+      "label": "Numeral 99.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "99.1 El quórum para la instalación y sesión válida del órgano colegiado es la mayoría absoluta de sus componentes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-99-inc-2",
+      "label": "Numeral 99.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "99.2 Si no existiera quórum para la primera sesión, el órgano se constituye en segunda convocatoria el día siguiente de la señalada para la primera, con un quórum de la tercera parte del número legal de sus miembros, y en todo caso, en número no inferior a tres."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-99-inc-3",
+      "label": "Numeral 99.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "99.3 Instalada una sesión, puede ser suspendida sólo por fuerza mayor, con cargo a continuarla en la fecha y lugar que se indique al momento de suspenderla. De no ser posible indicarlo en la misma sesión, la Presidencia convoca la fecha de reinicio notificando a todos los miembros con antelación prudencial."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "110"
+  }
+}

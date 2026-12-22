@@ -1,0 +1,40 @@
+{
+  "id": "art-78",
+  "label": "Artículo 78",
+  "heading": {
+    "text": "Ejecución de la colaboración entre autoridades",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-78-inc-1",
+      "label": "Numeral 78.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "78.1 La procedencia de la colaboración solicitada es regulada conforme a las normas propias de la autoridad solicitante, pero su cumplimiento es regido por las normas propias de la autoridad solicitada."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-78-inc-2",
+      "label": "Numeral 78.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "78.2 La autoridad solicitante de la colaboración responde exclusivamente por la legalidad de lo solicitado y por el empleo de sus resultados. La autoridad solicitada responde de la ejecución de la colaboración efectuada."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "89"
+  }
+}

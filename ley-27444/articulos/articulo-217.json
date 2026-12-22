@@ -1,0 +1,40 @@
+{
+  "id": "art-217",
+  "label": "Artículo 217",
+  "heading": {
+    "text": "Resolución",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-217-inc-1",
+      "label": "Numeral 217.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "217.1 La resolución del recurso estimará en todo o en parte o desestimará las pretensiones formuladas en el mismo o declarará su inadmisión."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-217-inc-2",
+      "label": "Numeral 217.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "217.2 Constatada la existencia de una causal de nulidad, la autoridad, además de la declaración de nulidad, resolverá sobre el fondo del asunto, de contarse con los elementos suficientes para ello. Cuando no sea posible pronunciarse sobre el fondo del asunto, se dispondrá la reposición del procedimiento al momento en que el vicio se produjo."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "227"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "art-152",
+  "label": "Artículo 152",
+  "heading": {
+    "text": "Presentación externa de expedientes",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-152-inc-1",
+      "label": "Numeral 152.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "152.1 Los expedientes son compaginados siguiendo el orden regular de los documentos que lo integran, formando cuerpos correlativos que no excedan de doscientos folios, salvo cuando tal límite obligara a dividir escritos o documentos que constituyan un solo texto, en cuyo caso se mantendrá su unidad."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-152-inc-2",
+      "label": "Numeral 152.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "152.2 Todas las actuaciones deben foliarse, manteniéndose así durante su tramitación. Los expedientes que se incorporan a otros no continúan su foliatura, dejándose constancia de su agregación y su cantidad de fojas."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "163"
+  }
+}

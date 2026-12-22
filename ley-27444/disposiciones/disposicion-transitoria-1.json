@@ -1,0 +1,50 @@
+{
+  "id": "disposicion-transitoria-1",
+  "label": "Primera disposición transitoria",
+  "heading": {
+    "text": "Regulación transitoria",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "disposicion-transitoria-1-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "1. Los procedimientos administrativos iniciados antes de la entrada en vigor de la presente Ley, se regirán por la normativa anterior hasta su conclusión."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "disposicion-transitoria-1-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "2. No obstante, son aplicables a los procedimientos en trámite, las disposiciones de la presente Ley que reconozcan derechos o facultades a los administrados frente a la administración, así como su Título Preliminar."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "disposicion-transitoria-1-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "3. Los procedimientos especiales iniciados durante el plazo de adecuación contemplado en la tercera disposición transitoria se regirán por lo dispuesto en la normativa anterior que les sea de aplicación, hasta la aprobación de la modificación correspondiente, en cuyo caso los procedimientos iniciados con posterioridad a su entrada en vigor, se regulan por la citada normativa de adecuación."
+          ]
+        }
+      ]
+    }
+  ]
+}

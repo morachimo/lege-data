@@ -1,0 +1,81 @@
+{
+  "id": "art-207",
+  "label": "Artículo 207",
+  "heading": {
+    "text": "Recursos administrativos",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-207-inc-1",
+      "label": "Numeral 207.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "207.1 Los recursos administrativos son:",
+            "a) Recurso de reconsideración",
+            "b) Recurso de apelación",
+            "c) Recurso de revisión"
+          ]
+        },
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "207.1 Los recursos administrativos son:",
+            "a) Recurso de reconsideración",
+            "b) Recurso de apelación",
+            "Solo en caso que por ley o decreto legislativo se establezca expresamente, cabe la interposición del recurso administrativo de revisión."
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2022-11-06",
+          "norm": "ley-31603",
+          "text": [
+            "207.1 Los recursos administrativos son:",
+            "a) Recurso de reconsideración",
+            "b) Recurso de apelación",
+            "Solo en caso de que por ley o decreto legislativo se establezca expresamente, cabe la interposición del recurso administrativo de revisión."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-207-inc-2",
+      "label": "Numeral 207.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "207.2 El término para la interposición de los recursos es de quince (15) días perentorios, y deberán resolverse en el plazo de treinta (30) días."
+          ]
+        },
+        {
+          "from": "2022-11-06",
+          "norm": "ley-31603",
+          "text": [
+            "207.2 El término para la interposición de los recursos es de quince (15) días perentorios, y deberán resolverse en el plazo de treinta (30) días, con excepción del recurso de reconsideración que se resuelve en el plazo de quince (15) días."
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2024-08-31",
+          "norm": "dleg-1633",
+          "text": [
+            "207.2 El término para la interposición de los recursos es de quince (15) días perentorios, y deben resolverse en el plazo de treinta (30) días, con excepción del recurso de reconsideración que se resuelve en el plazo de quince (15) días. Excepcionalmente, en los procedimientos administrativos de instancia única de competencia de los consejos directivos de los organismos reguladores, el recurso de reconsideración se resuelve en el plazo de treinta (30) días."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "218"
+  }
+}

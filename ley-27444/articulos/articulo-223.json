@@ -1,0 +1,66 @@
+{
+  "id": "art-223",
+  "label": "Artículo 223",
+  "heading": {
+    "text": "Contestación de la reclamación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-223-inc-1",
+      "label": "Numeral 223.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "223.1 El reclamado deberá presentar la contestación de la reclamación dentro de los quince (15) días posteriores a la notificación de ésta; vencido este plazo, la Administración declarará en rebeldía al reclamado que no la hubiera presentado. La contestación deberá contener los requisitos de los escritos previstos en el Artículo 113 de la presente Ley, así como la absolución de todos los asuntos controvertidos de hecho y de derecho, Las alegaciones y los hechos relevantes de la reclamación, salvo que hayan sido específicamente negadas en la contestación, se tendrán por aceptadas o merituadas como ciertas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-223-inc-2",
+      "label": "Numeral 223.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "223.2 Las cuestiones se proponen conjunta y únicamente al contestar la reclamación o la réplica y son resueltas con la resolución final."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-223-inc-3",
+      "label": "Numeral 223.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "223.3 En el caso de que el reclamado no cumpla con presentar la contestación dentro del plazo establecido, la administración podrá permitir, si lo considera apropiado y razonable, la entrega de la contestación luego del vencimiento del plazo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-223-inc-4",
+      "label": "Numeral 223.4",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "223.4 Adicionalmente a la contestación, el reclamado podrá presentar una réplica alegando violaciones a la legislación respectiva, dentro de la competencia del organismo correspondiente de la entidad. La presentación de réplicas y respuestas a aquellas réplicas se rige por las reglas para la presentación y contestación de reclamaciones, excluyendo lo referente a los derechos administrativos de trámite."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "233"
+  }
+}

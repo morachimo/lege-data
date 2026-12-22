@@ -1,0 +1,155 @@
+{
+  "id": "art-i",
+  "label": "Artículo I",
+  "heading": {
+    "text": "Ámbito de aplicación de la ley",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2001-10-11",
+      "norm": "original",
+      "text": [
+        "La presente Ley será de aplicación para todas las entidades de la Administración Pública.",
+        "Para los fines de la presente Ley, se entenderá por “entidad” o “entidades” de la Administración Pública:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-i-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "1. El Poder Ejecutivo, incluyendo Ministerios y Organismos Públicos Descentralizados;"
+          ]
+        },
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "1. El Poder Ejecutivo, incluyendo Ministerios y Organismos Públicos;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-i-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "2. El Poder Legislativo;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-i-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "3. El Poder Judicial;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-i-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "4. Los Gobiernos Regionales;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-i-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "5. Los Gobiernos Locales;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-i-inc-6",
+      "label": "Numeral 6",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "6. Los Organismos a los que la Constitución Política del Perú y las leyes confieren autonomía."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-i-inc-7",
+      "label": "Numeral 7",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "7. Las demás entidades y organismos, proyectos y programas del Estado, cuyas actividades se realizan en virtud de potestades administrativas y, por tanto se consideran sujetas a las normas comunes de derecho público, salvo mandato expreso de ley que las refiera a otro régimen; y"
+          ]
+        },
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "7. Las demás entidades, organismos, proyectos especiales, y programas estatales, cuyas actividades se realizan en virtud de potestades administrativas y, por tanto se consideran sujetas a las normas comunes de derecho público, salvo mandato expreso de ley que las refiera a otro régimen; y,"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-i-inc-8",
+      "label": "Numeral 8",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "8. Las personas jurídicas bajo el régimen privado que prestan servicios públicos o ejercen función administrativa, en virtud de concesión, delegación o autorización del Estado, conforme a la normativa de la materia."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-i-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2016-12-22",
+        "norm": "dleg-1272",
+        "text": [
+          "Los procedimientos que tramitan las personas jurídicas mencionadas en el párrafo anterior se rigen por lo dispuesto en la presente Ley, en lo que fuera aplicable de acuerdo a su naturaleza privada."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

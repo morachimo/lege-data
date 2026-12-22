@@ -1,0 +1,61 @@
+{
+  "id": "art-193",
+  "label": "Artículo 193",
+  "heading": {
+    "text": "Pérdida de ejecutoriedad del acto administrativo",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-193-inc-1",
+      "label": "Numeral 193.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "193.1 Salvo norma expresa en contrario, los actos administrativos pierden efectividad y ejecutoriedad en los siguientes casos:",
+            "193.1.1 Por suspensión provisional conforme a ley.",
+            "193.1.2 Cuando transcurridos cinco años de adquirido firmeza, la administración no ha iniciado los actos que le competen para ejecutarlos.",
+            "193.1.3 Cuando se cumpla la condición resolutiva a que estaban sujetos de acuerdo a ley."
+          ]
+        },
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "193.1 Salvo norma expresa en contrario, los actos administrativos pierden efectividad y ejecutoriedad en los siguientes casos:",
+            "193.1.1 Por suspensión provisional conforme a ley.",
+            "193.1.2 Cuando transcurridos dos (2) años de adquirida firmeza, la administración no ha iniciado los actos que le competen para ejecutarlos.",
+            "193.1.3 Cuando se cumpla la condición resolutiva a que estaban sujetos de acuerdo a ley."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-193-inc-2",
+      "label": "Numeral 193.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "193.2 Cuando el administrado oponga al inicio de la ejecución del acto administrativo la pérdida de su ejecutoriedad, la cuestión es resuelta de modo irrecurrible en sede administrativa por la autoridad inmediata superior, de existir, previo informe legal sobre la materia."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "204"
+  },
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "dleg-1272",
+      "text": "Para los actos que ya tenían más de dos años de firmeza el 22 de diciembre de 2016, el plazo del numeral 193.1.2 fue de seis meses desde esa fecha (cuarta disposición complementaria transitoria)."
+    }
+  ]
+}

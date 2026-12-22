@@ -1,0 +1,66 @@
+{
+  "id": "art-120",
+  "label": "Artículo 120",
+  "heading": {
+    "text": "Presentación mediante correo certificado",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-120-inc-1",
+      "label": "Numeral 120.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "120.1 Los administrados pueden remitir sus escritos, con recaudos completos, mediante correo certificado con acuse de recibo a la entidad competente, la que consigna en su registro el número del certificado y la fecha de recepción."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-120-inc-2",
+      "label": "Numeral 120.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "120.2 El administrado exhibe al momento de su despacho el escrito en sobre abierto y cautela que el agente postal imprima su sello fechador tanto en su escrito como en el sobre."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-120-inc-3",
+      "label": "Numeral 120.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "120.3 En caso de duda, debe estarse a la fecha del sello estampado en el escrito, y, en su defecto, a la fecha de recepción por la entidad."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-120-inc-4",
+      "label": "Numeral 120.4",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "120.4 Esta modalidad no cabe para la presentación de recursos administrativos ni en procedimientos trilaterales."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "131"
+  }
+}

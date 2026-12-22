@@ -1,0 +1,66 @@
+{
+  "id": "art-140",
+  "label": "Artículo 140",
+  "heading": {
+    "text": "Efectos del vencimiento del plazo",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-140-inc-1",
+      "label": "Numeral 140.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "140.1 El plazo vence el último momento del día hábil fijado, o anticipadamente, si antes de esa fecha son cumplidas las actuaciones para las que fuera establecido."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-140-inc-2",
+      "label": "Numeral 140.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "140.2 Al vencimiento de un plazo improrrogable para realizar una actuación o ejercer una facultad procesal, previo apercibimiento, la entidad declara decaído el derecho al correspondiente acto, notificando la decisión."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-140-inc-3",
+      "label": "Numeral 140.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "140.3 El vencimiento del plazo para cumplir un acto a cargo de la Administración, no exime de sus obligaciones establecidas atendiendo al orden público. La actuación administrativa fuera de término no queda afecta de nulidad, salvo que la ley expresamente así lo disponga por la naturaleza perentoria del plazo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-140-inc-4",
+      "label": "Numeral 140.4",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "140.4 La preclusión por el vencimiento de plazos administrativos opera en procedimientos trilaterales, concurrenciales, y en aquellos que por existir dos o más administrados con intereses divergentes, deba asegurárselas tratamiento paritario."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "151"
+  }
+}

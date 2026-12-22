@@ -1,0 +1,40 @@
+{
+  "id": "art-108",
+  "label": "Artículo 108",
+  "heading": {
+    "text": "Solicitud en interés general de la colectividad",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-108-inc-1",
+      "label": "Numeral 108.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "108.1 Las personas naturales o jurídicas pueden presentar petición o contradecir actos ante la autoridad administrativa competente, aduciendo el interés difuso de la sociedad."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-108-inc-2",
+      "label": "Numeral 108.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "108.2 Comprende esta facultad la posibilidad de comunicar y obtener respuesta sobre la existencia de problemas, trabas u obstáculos normativos o provenientes de prácticas administrativas que afecten el acceso a las entidades, la relación con administrados o el cumplimiento de los principios procedimentales, así como a presentar alguna sugerencia o iniciativa dirigida a mejorar la calidad de los servicios, incrementar el rendimiento o cualquier otra medida que suponga un mejor nivel de satisfacción de la sociedad respecto a los servicios públicos."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "119"
+  }
+}

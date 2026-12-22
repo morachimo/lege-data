@@ -1,0 +1,35 @@
+{
+  "id": "art-156",
+  "label": "Artículo 156",
+  "heading": {
+    "text": "Elaboración de actas",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2001-10-11",
+      "norm": "original",
+      "text": [
+        "Las declaraciones de los administrados, testigos, peritos y las inspecciones serán documentadas en un acta, cuya elaboración seguirá las siguientes reglas:",
+        "1. El acta indica el lugar, fecha, nombres de los partícipes, objeto de la actuación y otras circunstancias relevantes, debiendo ser formulada, leída y firmada inmediatamente después de la actuación, por los declarantes, la autoridad administrativa y por los partícipes que quisieran hacer constar su manifestación.",
+        "2. Cuando las declaraciones o actuaciones fueren grabadas, por consenso entre la autoridad y los administrados, el acta puede ser concluida dentro del quinto día del acto, o de ser el caso, antes de la decisión final."
+      ]
+    },
+    {
+      "from": "2016-12-22",
+      "norm": "dleg-1272",
+      "text": [
+        "156.1 Las declaraciones de los administrados, testigos y peritos son documentadas en un acta, cuya elaboración sigue las siguientes reglas:",
+        "1. El acta indica el lugar, fecha, nombres de los partícipes, objeto de la actuación y otras circunstancias relevantes, debiendo ser formulada, leída y firmada inmediatamente después de la actuación, por los declarantes, la autoridad administrativa y por los partícipes que quisieran hacer constar su manifestación.",
+        "2. Cuando las declaraciones o actuaciones fueren grabadas, por consenso entre la autoridad y los administrados, el acta puede ser concluida dentro del quinto día del acto, o de ser el caso, antes de la decisión final.",
+        "3. Los administrados pueden dejar constancia en el acta de las observaciones que estimen necesarias sobre lo acontecido durante la diligencia correspondiente.",
+        "156.2 En los procedimientos administrativos de fiscalización y supervisión, los administrados, además, pueden ofrecer pruebas respecto de los hechos documentados en el acta."
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "167"
+  }
+}

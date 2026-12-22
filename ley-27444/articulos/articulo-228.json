@@ -1,0 +1,89 @@
+{
+  "id": "art-228",
+  "label": "Artículo 228",
+  "heading": {
+    "text": "Conciliación o transacción extrajudicial",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-228-inc-1",
+      "label": "Numeral 228.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "228.1 En los casos en los que la Ley lo permita y antes de que se notifique la resolución final, la autoridad podrá aprobar acuerdos, pactos, convenios o contratos de los administrados que importen una transacción extrajudicial o conciliación, con el alcance, requisitos, efectos y régimen jurídico específico que en cada caso prevea la disposición que lo regule, pudiendo tales actos poner fin al procedimiento administrativo y dejar sin efecto las resoluciones que se hubieren dictado en el procedimiento. El acuerdo podrá ser recogido en una resolución administrativa."
+          ]
+        },
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "228.1 En los casos en los que la Ley lo permita y antes de que se notifique la resolución final, la autoridad podrá aprobar acuerdos, pactos, convenios o contratos con los administrados que importen una transacción extrajudicial o conciliación, con el alcance, requisitos, efectos y régimen jurídico específico que en cada caso prevea la disposición que lo regule, pudiendo tales actos poner fin al procedimiento administrativo y dejar sin efecto las resoluciones que se hubieren dictado en el procedimiento. El acuerdo podrá ser recogido en una resolución administrativa."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-228-inc-2",
+      "label": "Numeral 228.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "228.2 Los citados instrumentos deberán constar por escrito y establecer como contenido mínimo la identificación de las partes intervinientes y el plazo de vigencia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-228-inc-3",
+      "label": "Numeral 228.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "228.3 Al aprobar los acuerdos a que se refiere el numeral 228.1, la autoridad podrá continuar el procedimiento de oficio si del análisis de los hechos considera que podría estarse afectando intereses de terceros o la acción suscitada por la iniciación del procedimiento entrañase interés general."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-228-inc-4",
+      "label": "Numeral 228.4",
+      "versions": [
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "228.4 Procede el desistimiento conforme a lo regulado en los artículos 189 y 190."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "versions": [
+    {
+      "from": "2001-10-11",
+      "norm": "original",
+      "text": []
+    },
+    {
+      "from": "2016-12-22",
+      "norm": "dleg-1272",
+      "text": [],
+      "heading": "Conciliación, transacción extrajudicial y desistimiento",
+      "checked": "2026-12-22"
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "238"
+  }
+}

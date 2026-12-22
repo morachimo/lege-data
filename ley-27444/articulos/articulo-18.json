@@ -1,0 +1,52 @@
+{
+  "id": "art-18",
+  "label": "Artículo 18",
+  "heading": {
+    "text": "Obligación de notificar",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-18-inc-1",
+      "label": "Numeral 18.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "18.1 La notificación del acto será practicada de oficio y su debido diligenciamiento será competencia de la entidad que lo dictó."
+          ]
+        },
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "18.1 La notificación del acto es practicada de oficio y su debido diligenciamiento es competencia de la entidad que lo dictó. La notificación debe realizarse en día y hora hábil, salvo regulación especial diferente o naturaleza continuada de la actividad."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-18-inc-2",
+      "label": "Numeral 18.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "18.2 La notificación personal podrá ser efectuada a través de la propia entidad, por servicios de mensajería especialmente contratados para el efecto y en caso de zonas alejadas, podrá disponerse se practique por intermedio de los Prefectos, Subprefectos y subalternos."
+          ]
+        },
+        {
+          "from": "2008-06-25",
+          "norm": "dleg-1029",
+          "text": [
+            "18.2 La notificación personal podrá ser efectuada a través de la propia entidad, por servicios de mensajería especialmente contratados para el efecto y en caso de zonas alejadas, podrá disponerse se practique por intermedio de las autoridades políticas del ámbito local del administrado"
+          ]
+        }
+      ]
+    }
+  ]
+}

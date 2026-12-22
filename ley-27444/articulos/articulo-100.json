@@ -1,0 +1,53 @@
+{
+  "id": "art-100",
+  "label": "Artículo 100",
+  "heading": {
+    "text": "Quórum para votaciones",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-100-inc-1",
+      "label": "Numeral 100.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "100.1 Los acuerdos son adoptados por los votos de la mayoría de asistentes al tiempo de la votación en la sesión respectiva, salvo que la ley expresamente establezca una regla distinta; correspondiendo a la Presidencia voto dirimente en caso de empate."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-100-inc-2",
+      "label": "Numeral 100.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "100.2 Los miembros del órgano colegiado que expresen votación distinta a la mayoría deben hacer constar en acta su posición y los motivos que la justifiquen. El Secretario hará constar este voto en el acta junto con la decisión adoptada."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-100-inc-3",
+      "label": "Numeral 100.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "100.3 En caso de órganos colegiados consultivos o informantes, al acuerdo mayoritario se acompaña el voto singular que hubiere."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "111"
+  }
+}

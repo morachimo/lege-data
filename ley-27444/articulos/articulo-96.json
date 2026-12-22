@@ -1,0 +1,53 @@
+{
+  "id": "art-96",
+  "label": "Artículo 96",
+  "heading": {
+    "text": "Autoridades de los órganos colegiados",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-96-inc-1",
+      "label": "Numeral 96.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "96.1 Cada órgano colegiado de las entidades es representado por un Presidente, a cargo de asegurar la regularidad de las deliberaciones y ejecutar sus acuerdos, y cuenta con un Secretario, a cargo de preparar la agenda, llevar, actualizar y conservar las actas de las sesiones, comunicar los acuerdos, otorgar copias y demás actos propios de la naturaleza del cargo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-96-inc-2",
+      "label": "Numeral 96.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "96.2 A falta de nominación expresa en la forma prescrita por el ordenamiento, los cargos indicados son elegidos por el propio órgano colegiado entre sus integrantes, por mayoría absoluta de votos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-96-inc-3",
+      "label": "Numeral 96.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "96.3 En caso de ausencia justificada, pueden ser sustituidos con carácter provisional por los suplentes o, en su defecto, por quien el colegiado elija entre sus miembros."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "107"
+  }
+}

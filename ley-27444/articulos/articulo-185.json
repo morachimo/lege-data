@@ -1,0 +1,53 @@
+{
+  "id": "art-185",
+  "label": "Artículo 185",
+  "heading": {
+    "text": "Período de información pública",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-185-inc-1",
+      "label": "Numeral 185.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "185.1 Cuando sea materia de decisión de la autoridad, cualquier aspecto de interés general distinto a los previstos en el artículo anterior donde se aprecie objetivamente que la participación de terceros no determinados pueda coadyuvar a la comprobación de cualquier estado, información o de alguna exigencia legal no evidenciada en el expediente por la autoridad, el instructor abre un período no menor de tres ni mayor de cinco días hábiles para recibir -por los medios más amplios posibles- sus manifestaciones sobre el asunto, antes de resolver el procedimiento."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-185-inc-2",
+      "label": "Numeral 185.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "185.2 El período de información pública corresponde ser convocado particularmente antes de aprobar normas administrativas que afecten derechos e intereses ciudadanos, o para resolver acerca del otorgamiento de licencias o autorizaciones para ejercer actividades de interés general, y para designar funcionarios en cargos principales de las entidades, o incluso tratándose de cualquier cargo cuando se exija como condición expresa poseer conducta intachable o cualquier circunstancia análoga."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-185-inc-3",
+      "label": "Numeral 185.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "185.3 La convocatoria, desarrollo y consecuencias del período de información pública se sigue en lo no previsto en este Capítulo, en lo aplicable, por las normas de audiencia pública."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "196"
+  }
+}

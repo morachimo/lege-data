@@ -1,0 +1,57 @@
+{
+  "id": "art-196",
+  "label": "Artículo 196",
+  "heading": {
+    "text": "Medios de ejecución forzosa",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-196-inc-1",
+      "label": "Numeral 196.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "196.1 La ejecución forzosa por la entidad se efectuará respetando siempre el principio de razonabilidad, por los siguientes medios:",
+            "a) Ejecución coactiva",
+            "b) Ejecución subsidiaria",
+            "c) Multa coercitiva",
+            "d) Compulsión sobre las personas"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-196-inc-2",
+      "label": "Numeral 196.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "196.2 Si fueran varios los medios de ejecución aplicables, se elegirá el menos restrictivo de la libertad individual."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-196-inc-3",
+      "label": "Numeral 196.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "196.3 Si fuese necesario ingresar al domicilio o a la propiedad del afectado, deberá seguirse lo previsto por el inciso 9) del Artículo 20 de la Constitución Política del Perú."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "207"
+  }
+}

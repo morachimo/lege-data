@@ -1,0 +1,67 @@
+{
+  "id": "art-136",
+  "label": "Artículo 136",
+  "heading": {
+    "text": "Plazos improrrogables",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-136-inc-1",
+      "label": "Numeral 136.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "136.1 Los plazos fijados por norma expresa son improrrogables, salvo disposición habilitante en contrario."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-136-inc-2",
+      "label": "Numeral 136.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "136.2 La autoridad competente puede otorgar prórroga a los plazos establecidos para la actuación de pruebas o para la emisión de informes o dictámenes, cuando así lo soliciten antes de su vencimiento los administrados o los funcionarios, respectivamente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-136-inc-3",
+      "label": "Numeral 136.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "136.3 La prórroga es concedida por única vez mediante decisión expresa, siempre que el plazo no haya sido perjudicado por causa imputable a quien la solicita y siempre que aquella no afecte derechos de terceros."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-136-inc-4",
+      "label": "Numeral 136.4",
+      "versions": [
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "136.4 Tratándose de procedimientos iniciados a pedido de parte con aplicación del silencio administrativo positivo, en caso el administrado deba realizar una gestión de trámite a su cargo necesaria para adoptar una decisión de fondo, puede solicitar la suspensión del cómputo del plazo del procedimiento hasta por un plazo de treinta (30) días hábiles."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "147"
+  }
+}

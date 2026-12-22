@@ -1,0 +1,115 @@
+{
+  "id": "art-188",
+  "label": "Artículo 188",
+  "heading": {
+    "text": "Efectos del silencio administrativo",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-188-inc-1",
+      "label": "Numeral 188.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "188.1 Los procedimientos administrativos sujetos a silencio administrativo positivo quedarán automáticamente aprobados en los términos en que fueron solicitados si transcurrido el plazo establecido o máximo, la entidad no hubiera comunicado al administrado el pronunciamiento."
+          ]
+        },
+        {
+          "from": "2008-06-25",
+          "norm": "dleg-1029",
+          "text": [
+            "188.1. Los procedimientos administrativos sujetos a silencio administrativo positivo quedarán automáticamente aprobados en los términos en que fueron solicitados si transcurrido el plazo establecido o máximo, al que se adicionará el plazo máximo señalado en el numeral 24.1 del artículo 24 de la presente Ley, la entidad no hubiere notificado el pronunciamiento respectivo. La declaración jurada a la que se refiere el artículo 3 de la Ley del Silencio Administrativo, Ley Nº 29060 no resulta necesaria para ejercer el derecho resultante del silencio administrativo positivo ante la misma entidad."
+          ]
+        },
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "188.1. Los procedimientos administrativos sujetos a silencio administrativo positivo quedarán automáticamente aprobados en los términos en que fueron solicitados si transcurrido el plazo establecido o máximo, al que se adicionará el plazo máximo señalado en el numeral 24.1 del artículo 24 de la presente Ley, la entidad no hubiere notificado el pronunciamiento respectivo. La declaración jurada a la que se refiere el artículo 33-B no resulta necesaria para ejercer el derecho resultante del silencio administrativo positivo ante la misma entidad."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-188-inc-2",
+      "label": "Numeral 188.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "188.2 El silencio administrativo tiene para todos los efectos el carácter de resolución que pone fin al procedimiento, sin perjuicio de la potestad de nulidad de oficio prevista en el artículo 202 de la presente Ley."
+          ]
+        },
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "188.2 El silencio positivo tiene para todos los efectos el carácter de resolución que pone fin al procedimiento, sin perjuicio de la potestad de nulidad de oficio prevista en el artículo 202 de la presente Ley."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-188-inc-3",
+      "label": "Numeral 188.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "188.3 El silencio administrativo negativo tiene por efecto habilitar al administrado la interposición de los recursos administrativos y acciones judiciales pertinentes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-188-inc-4",
+      "label": "Numeral 188.4",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "188.4 Aun cuando opere el silencio administrativo negativo, la administración mantiene la obligación de resolver, bajo responsabilidad, hasta que se le notifique que el asunto ha sido sometido a conocimiento de una autoridad jurisdiccional o el administrado haya hecho uso de los recursos administrativos respectivos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-188-inc-5",
+      "label": "Numeral 188.5",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "188.5 El silencio administrativo negativo no inicia el cómputo de plazos ni términos para su impugnación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-188-inc-6",
+      "label": "Numeral 188.6",
+      "versions": [
+        {
+          "from": "2008-06-25",
+          "norm": "dleg-1029",
+          "text": [
+            "188.6. En los procedimientos sancionadores, los recursos administrativos destinados a impugnar la imposición de una sanción estarán sujetos al silencio administrativo negativo. Cuando el administrado haya optado por la aplicación del silencio administrativo negativo, será de aplicación el silencio administrativo positivo en las siguientes instancias resolutivas."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "199"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "art-12",
+  "label": "Artículo 12",
+  "heading": {
+    "text": "Efectos de la declaración de nulidad",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-12-inc-1",
+      "label": "Numeral 12.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "12.1 La declaración de nulidad tendrá efecto declarativo y retroactivo a la fecha del acto, salvo derechos adquiridos de buena fe por terceros, en cuyo caso operará a futuro."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-12-inc-2",
+      "label": "Numeral 12.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "12.2 Respecto del acto declarado nulo, los administrados no están obligados a su cumplimiento y los servidores públicos deberán oponerse a la ejecución del acto, fundando y motivando su negativa."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-12-inc-3",
+      "label": "Numeral 12.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "12.3 En caso de que el acto viciado se hubiera consumado, o bien sea imposible retrotraer sus efectos, sólo dará lugar a la responsabilidad de quien dictó el acto y en su caso, a la indemnización para el afectado."
+          ]
+        }
+      ]
+    }
+  ]
+}

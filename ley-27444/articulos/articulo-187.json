@@ -1,0 +1,40 @@
+{
+  "id": "art-187",
+  "label": "Artículo 187",
+  "heading": {
+    "text": "Contenido de la resolución",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-187-inc-1",
+      "label": "Numeral 187.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "187.1 La resolución que pone fin al procedimiento cumplirá los requisitos del acto administrativo señalados en el Capítulo Primero del Título Primero de la presente Ley."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-187-inc-2",
+      "label": "Numeral 187.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "187.2 En los procedimientos iniciados a petición del interesado, la resolución será congruente con las peticiones formuladas por éste, sin que en ningún caso pueda agravar su situación inicial y sin perjuicio de la potestad de la administración de iniciar de oficio un nuevo procedimiento, si procede."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "198"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "art-176",
+  "label": "Artículo 176",
+  "heading": {
+    "text": "Peritaje",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-176-inc-1",
+      "label": "Numeral 176.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "176.1 Los administrados pueden proponer la designación de peritos a su costa, debiendo en el mismo momento indicar los aspectos técnicos sobre los que éstos deben pronunciarse."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-176-inc-2",
+      "label": "Numeral 176.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "176.2 La administración se abstendrá de contratar peritos por su parte, debiendo solicitar informes técnicos de cualquier tipo a su personal o a las entidades técnicas aptas para dicho fin, preferentemente entre las facultades de las universidades públicas."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "187"
+  }
+}

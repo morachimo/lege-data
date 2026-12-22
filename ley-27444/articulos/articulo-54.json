@@ -1,0 +1,40 @@
+{
+  "id": "art-54",
+  "label": "Artículo 54",
+  "heading": {
+    "text": "Libertad de actuación procesal",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-54-inc-1",
+      "label": "Numeral 54.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "54.1 El administrado está facultado, en sus relaciones con las entidades, para realizar toda actuación que no le sea expresamente prohibida por algún dispositivo jurídico."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-54-inc-2",
+      "label": "Numeral 54.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "54.2 Para los efectos del numeral anterior, se entiende prohibido todo aquello que impida o perturbe los derechos de otros administrados, o el cumplimiento de sus deberes respecto al procedimiento administrativo."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "65"
+  }
+}

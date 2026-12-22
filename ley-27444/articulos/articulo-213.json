@@ -1,0 +1,21 @@
+{
+  "id": "art-213",
+  "label": "Artículo 213",
+  "heading": {
+    "text": "Error en la calificación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2001-10-11",
+      "norm": "original",
+      "text": [
+        "El error en la calificación del recurso por parte del recurrente no será obstáculo para su tramitación siempre que del escrito se deduzca su verdadero carácter."
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "223"
+  }
+}

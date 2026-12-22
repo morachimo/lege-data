@@ -1,0 +1,53 @@
+{
+  "id": "art-73",
+  "label": "Artículo 73",
+  "heading": {
+    "text": "Suplencia",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-73-inc-1",
+      "label": "Numeral 73.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "73.1 El desempeño de los cargos de los titulares de los órganos administrativos puede ser suplido temporalmente en caso de vacancia o ausencia justificada, por quien designe la autoridad competente para efectuar el nombramiento de aquéllos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-73-inc-2",
+      "label": "Numeral 73.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "73.2 El suplente sustituye al titular para todo efecto legal, ejerciendo las funciones del órgano con la plenitud de los poderes y deberes que las mismas contienen."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-73-inc-3",
+      "label": "Numeral 73.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "73.3 Si no es designado titular o suplente, el cargo es asumido transitoriamente por quien le sigue en jerarquía en dicha unidad; y ante la existencia de más de uno con igual nivel, por quien desempeñe el cargo con mayor vinculación a la gestión del área que suple; y, de persistir la equivalencia, el de mayor antigüedad; en todos los casos con carácter de interino."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "84"
+  }
+}

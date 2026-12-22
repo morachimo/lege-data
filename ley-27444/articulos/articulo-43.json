@@ -1,0 +1,53 @@
+{
+  "id": "art-43",
+  "label": "Artículo 43",
+  "heading": {
+    "text": "Valor de documentos públicos y privados",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-43-inc-1",
+      "label": "Numeral 43.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "43.1 Son considerados documentos públicos aquellos emitidos válidamente por los órganos de las entidades."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-43-inc-2",
+      "label": "Numeral 43.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "43.2 La copia de cualquier documento público goza de la misma validez y eficacia que éstos, siempre que exista constancia de que es auténtico."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-43-inc-3",
+      "label": "Numeral 43.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "43.3 La copia del documento privado cuya autenticidad ha sido certificada por el fedatario, tiene validez y eficacia plena, exclusivamente en el ámbito de actividad de la entidad que la autentica."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "52"
+  }
+}

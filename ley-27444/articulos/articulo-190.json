@@ -1,0 +1,40 @@
+{
+  "id": "art-190",
+  "label": "Artículo 190",
+  "heading": {
+    "text": "Desistimiento de actos y recursos administrativos",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-190-inc-1",
+      "label": "Numeral 190.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "190.1 El desistimiento de algún acto realizado en el procedimiento puede realizarse antes de que haya producido efectos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-190-inc-2",
+      "label": "Numeral 190.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "190.2 Puede desistirse de un recurso administrativo antes de que se notifique la resolución final en la instancia, determinando que la resolución impugnada quede firme, salvo que otros administrados se hayan adherido al recurso, en cuyo caso sólo tendrá efecto para quien lo formuló."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "201"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "art-33-a",
+  "label": "Artículo 33-A",
+  "heading": {
+    "text": "Aprobación de petición mediante el silencio positivo",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-33-a-inc-1",
+      "label": "Numeral 33-A.1",
+      "versions": [
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "33-A.1 En los procedimientos administrativos sujetos a silencio positivo, la petición del administrado se considera aprobada si, vencido el plazo establecido o máximo para pronunciarse, la entidad no hubiera notificado el pronunciamiento correspondiente, no siendo necesario expedirse pronunciamiento o documento alguno para que el administrado pueda hacer efectivo su derecho, bajo responsabilidad del funcionario o servidor público que lo requiera."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-33-a-inc-2",
+      "label": "Numeral 33-A.2",
+      "versions": [
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "33-A.2 Lo dispuesto en el presente artículo no enerva la obligación de la entidad de realizar la fiscalización posterior de los documentos, declaraciones e información presentados por el administrado, conforme a lo dispuesto en el Artículo 32."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "36"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "art-98",
+  "label": "Artículo 98",
+  "heading": {
+    "text": "Régimen de las sesiones",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-98-inc-1",
+      "label": "Numeral 98.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "98.1 Todo colegiado se reúne ordinariamente con la frecuencia y en el día que indique su ordenamiento; y, a falta de ambos, cuando él lo acuerde."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-98-inc-2",
+      "label": "Numeral 98.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "98.2 La convocatoria de los órganos colegiados corresponde al Presidente y debe ser notificada conjuntamente con la agenda del orden del día con una antelación prudencial, salvo las sesiones de urgencia o periódicas en fecha fija, en que podrá obviarse la convocatoria."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-98-inc-3",
+      "label": "Numeral 98.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "98.3 No obstante, queda válidamente constituido sin cumplir los requisitos de convocatoria u orden del día, cuando se reúnan todos sus miembros y acuerden por unanimidad iniciar la sesión."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-98-inc-4",
+      "label": "Numeral 98.4",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "98.4 Iniciada la sesión, no puede ser objeto de acuerdo ningún asunto fuera del orden del día, salvo que estén presentes todos los integrantes del órgano colegiado y aprueben mediante su voto unánime la inclusión, en razón a la urgencia de adoptar acuerdo sobre ello."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "109"
+  }
+}

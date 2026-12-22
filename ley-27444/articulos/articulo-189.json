@@ -1,0 +1,113 @@
+{
+  "id": "art-189",
+  "label": "Artículo 189",
+  "heading": {
+    "text": "Desistimiento del procedimiento o de la pretensión",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-189-inc-1",
+      "label": "Numeral 189.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "189.1 El desistimiento del procedimiento importará la culminación del mismo, pero no impedirá que posteriormente vuelva a plantearse igual pretensión en otro procedimiento."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-189-inc-2",
+      "label": "Numeral 189.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "189.2 El desistimiento de la pretensión impedirá promover otro procedimiento por el mismo objeto y causa."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-189-inc-3",
+      "label": "Numeral 189.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "189.3 El desistimiento sólo afectará a quienes lo hubieren formulado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-189-inc-4",
+      "label": "Numeral 189.4",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "189.4 El desistimiento podrá hacerse por cualquier medio que permita su constancia y señalando su contenido y alcance. Debe señalarse expresamente si se trata de un desistimiento de la pretensión o del procedimiento. Si no se precisa, se considera que se trata de un desistimiento del procedimiento."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-189-inc-5",
+      "label": "Numeral 189.5",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "189.5 El desistimiento se podrá realizar en cualquier momento antes de que se notifique la resolución final en la instancia."
+          ]
+        },
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "189.5 El desistimiento se puede realizar en cualquier momento antes de que se notifique la resolución final que agote la vía administrativa."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-189-inc-6",
+      "label": "Numeral 189.6",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "189.6 La autoridad aceptará de plano el desistimiento y declarará concluido el procedimiento, salvo que, habiéndose apersonado en el mismo terceros interesados, instasen éstos su continuación en el plazo de diez días desde que fueron notificados del desistimiento."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-189-inc-7",
+      "label": "Numeral 189.7",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "189.7 La autoridad podrá continuar de oficio el procedimiento si del análisis de los hechos considera que podría estarse afectando intereses de terceros o la acción suscitada por la iniciación del procedimiento extrañase interés general. En ese caso, la autoridad podrá limitar los efectos del desistimiento al interesado y continuará el procedimiento."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "200"
+  }
+}

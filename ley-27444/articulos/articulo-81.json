@@ -1,0 +1,40 @@
+{
+  "id": "art-81",
+  "label": "Artículo 81",
+  "heading": {
+    "text": "Conflictos de competencia",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-81-inc-1",
+      "label": "Numeral 81.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "81.1 La incompetencia puede ser declarada de oficio, una vez apreciada conforme al artículo anterior o a instancia de los administrados, por el órgano que conoce del asunto o por el superior jerárquico."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-81-inc-2",
+      "label": "Numeral 81.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "81.2 En ningún caso, los niveles inferiores pueden sostener competencia con un superior debiéndole, en todo caso, exponer las razones para su discrepancia."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "92"
+  }
+}

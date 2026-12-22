@@ -1,0 +1,63 @@
+{
+  "id": "art-28",
+  "label": "Artículo 28",
+  "heading": {
+    "text": "Comunicaciones al interior de la administración",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-28-inc-1",
+      "label": "Numeral 28.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "28.1 Las comunicaciones entre los órganos administrativos al interior de una entidad serán efectuadas directamente, evitando la intervención de otros órganos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-28-inc-2",
+      "label": "Numeral 28.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "28.2 Las comunicaciones de resoluciones a otras autoridades nacionales o el requerimiento para el cumplimiento de diligencias en el procedimiento serán cursadas siempre directamente bajo el régimen de la notificación sin actuaciones de mero traslado en razón de jerarquías internas ni transcripción por órganos intermedios."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-28-inc-3",
+      "label": "Numeral 28.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "28.3 Cuando alguna otra autoridad u órgano administrativo interno deba tener conocimiento de la comunicación se le enviará copia informativa."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-28-inc-4",
+      "label": "Numeral 28.4",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "28.4 La constancia documental de la transmisión a distancia por medios electrónicos entre entidades y autoridades, constituye de por sí documentación auténtica y dará plena fe a todos sus efectos dentro del expediente para ambas partes, en cuanto a la existencia del original transmitido y su recepción."
+          ]
+        }
+      ]
+    }
+  ]
+}

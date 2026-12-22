@@ -1,0 +1,88 @@
+{
+  "id": "art-97",
+  "label": "Artículo 97",
+  "heading": {
+    "text": "Atribuciones de los miembros",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2001-10-11",
+      "norm": "original",
+      "text": [
+        "Corresponde a los miembros de los órganos colegiados:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-97-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "1. Recibir con la antelación prudencial, la convocatoria a las sesiones, con la agenda conteniendo el orden del día y la información suficiente sobre cada tema, de manera que puedan conocer las cuestiones que deban ser debatidas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-97-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "2. Participar en los debates de las sesiones."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-97-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "3. Ejercer su derecho al voto y formular cuando lo considere necesario su voto singular, así como expresar los motivos que lo justifiquen. La fundamentación de un voto singular puede ser realizada en el mismo momento o entregarse por escrito hasta el día siguiente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-97-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "4. Formular peticiones de cualquier clase, en particular para incluir temas en la agenda, y formular preguntas durante los debates."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-97-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "5. Recibir y obtener copia de cualquier documento o acta de las sesiones del órgano colegiado."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "108"
+  }
+}

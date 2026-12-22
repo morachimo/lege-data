@@ -1,0 +1,53 @@
+{
+  "id": "art-163",
+  "label": "Artículo 163",
+  "heading": {
+    "text": "Actuación probatoria",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-163-inc-1",
+      "label": "Numeral 163.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "163.1 Cuando la administración no tenga por ciertos los hechos alegados por los administrados o la naturaleza del procedimiento lo exija, la entidad dispone la actuación de prueba, siguiendo el criterio de concentración procesal, fijando un período que para el efecto no será menor de tres días ni mayor de quince, contados a partir de su planteamiento. Sólo podrá rechazar motivadamente los medios de prueba propuestos por el administrado, cuando no guarden relación con el fondo del asunto, sean improcedentes o innecesarios."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-163-inc-2",
+      "label": "Numeral 163.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "163.2 La autoridad administrativa notifica a los administrados, con anticipación no menor de tres días, la actuación de prueba, indicando el lugar, fecha y hora."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-163-inc-3",
+      "label": "Numeral 163.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "163.3 Las pruebas sobrevinientes pueden presentarse siempre que no se haya emitido resolución definitiva."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "174"
+  }
+}

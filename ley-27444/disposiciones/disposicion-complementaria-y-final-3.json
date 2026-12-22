@@ -1,0 +1,25 @@
+{
+  "id": "disposicion-complementaria-y-final-3",
+  "label": "Tercera disposición complementaria y final",
+  "heading": {
+    "text": "Integración de procedimientos especiales",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2001-10-11",
+      "norm": "original",
+      "text": [
+        "La presente Ley es supletoria a las leyes, reglamentos y otras normas de procedimiento existentes en cuanto no la contradigan o se opongan, en cuyo caso prevalecen las disposiciones especiales."
+      ]
+    },
+    {
+      "from": "2018-09-17",
+      "norm": "dleg-1452",
+      "text": [],
+      "note": "El Decreto Legislativo 1452 derogó esta disposición.",
+      "checked": "2026-12-22"
+    }
+  ]
+}

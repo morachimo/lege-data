@@ -1,0 +1,49 @@
+{
+  "id": "art-50",
+  "label": "Artículo 50",
+  "heading": {
+    "text": "Sujetos del procedimiento",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2001-10-11",
+      "norm": "original",
+      "text": [
+        "Para los efectos del cumplimiento de las disposiciones del Derecho Administrativo, se entiende por sujetos del procedimiento a:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-50-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "1. Administrados: la persona natural o jurídica que, cualquiera sea su calificación o situación procedimental, participa en el procedimiento administrativo. Cuando una entidad interviene en un procedimiento como administrado, se somete a las normas que lo disciplinan en igualdad de facultades y deberes que los demás administrados"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-50-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "2. Autoridad administrativa: el agente de las entidades que bajo cualquier régimen jurídico, y ejerciendo potestades públicas conducen el inicio, la instrucción, la sustanciación, la resolución, la ejecución, o que de otro modo participan en la gestión de los procedimientos administrativos."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "61"
+  }
+}

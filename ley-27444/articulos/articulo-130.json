@@ -1,0 +1,47 @@
+{
+  "id": "art-130",
+  "label": "Artículo 130",
+  "heading": {
+    "text": "Presentación de escritos ante organismos incompetentes",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-130-inc-1",
+      "label": "Numeral 130.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "130.1 Cuando sea ingresada una solicitud que se estima competencia de otra entidad, la receptora debe remitirla a aquella que considere competente, comunicando dicha decisión al administrado."
+          ]
+        },
+        {
+          "from": "2008-06-25",
+          "norm": "dleg-1029",
+          "text": [
+            "130.1 Cuando sea ingresada una solicitud que se estima competencia de otra entidad, la entidad receptora debe remitirla, en el término de la distancia, a aquélla que considere competente, comunicando dicha decisión al administrado. En este caso, el cómputo del plazo para resolver se iniciará en la fecha que la entidad competente recibe la solicitud."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-130-inc-2",
+      "label": "Numeral 130.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "130.2 Si la entidad aprecia su incompetencia pero no reúne certeza acerca de la entidad competente, notificará dicha situación al administrado para que adopte la decisión más conveniente a su derecho."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "141"
+  }
+}

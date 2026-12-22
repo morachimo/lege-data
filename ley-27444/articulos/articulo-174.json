@@ -1,0 +1,53 @@
+{
+  "id": "art-174",
+  "label": "Artículo 174",
+  "heading": {
+    "text": "Omisión de informe",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-174-inc-1",
+      "label": "Numeral 174.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "174.1 De no recibirse el informe en el término señalado, la autoridad podrá alternativamente, según las circunstancias del caso y relación administrativa con el informante: prescindir del informe o citar al informante para que en fecha única y en una sesión, a la cual puede asistir el administrado, presente su parecer verbalmente, de la cual se elaborará acta que se adjuntará al expediente, sin perjuicio de la responsabilidad en que incurra el funcionario culpable de la demora."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-174-inc-2",
+      "label": "Numeral 174.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "174.2 La Ley puede establecer expresamente en procedimientos iniciados por los administrados que de no recibirse informes vinculantes en el plazo legal, se entienda que no existe objeción técnica o legal al planteamiento sometido a su parecer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-174-inc-3",
+      "label": "Numeral 174.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "174.3 El informe presentado extemporáneamente puede ser considerado en la correspondiente resolución."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "185"
+  }
+}

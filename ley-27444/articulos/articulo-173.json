@@ -1,0 +1,40 @@
+{
+  "id": "art-173",
+  "label": "Artículo 173",
+  "heading": {
+    "text": "Presentación de informes",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-173-inc-1",
+      "label": "Numeral 173.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "173.1 Toda autoridad, cuando formule informes o proyectos de resoluciones fundamenta su opinión en forma sucinta y establece conclusiones expresas y claras sobre todas las cuestiones planteadas en la solicitud, y recomienda concretamente los cursos de acción a seguir, cuando éstos correspondan, suscribiéndolos con su firma habitual, consignando su nombre, apellido y cargo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-173-inc-2",
+      "label": "Numeral 173.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "173.2 El informe o dictamen no incorpora a su texto el extracto de las actuaciones anteriores ni reitera datos que obren en expediente, pero referirá por su folio todo antecedente que permita ilustrar para su mejor resolución."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "184"
+  }
+}

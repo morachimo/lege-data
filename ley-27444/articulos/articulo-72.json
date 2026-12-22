@@ -1,0 +1,53 @@
+{
+  "id": "art-72",
+  "label": "Artículo 72",
+  "heading": {
+    "text": "Delegación de firma",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-72-inc-1",
+      "label": "Numeral 72.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "72.1 Los titulares de los órganos administrativos pueden delegar mediante comunicación escrita la firma de actos y decisiones de su competencia en sus inmediatos subalternos, o a los titulares de los órganos o unidades administrativas que de ellos dependan, salvo en caso de resoluciones de procedimientos sancionadores, o aquellas que agoten la vía administrativa."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-72-inc-2",
+      "label": "Numeral 72.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "72.2 En caso de delegación de firma, el delegante es el único responsable y el delegado se limita a firmar lo resuelto por aquél."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-72-inc-3",
+      "label": "Numeral 72.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "72.3 El delegado suscribe los actos con la anotación “por”, seguido del nombre y cargo del delegante."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "83"
+  }
+}

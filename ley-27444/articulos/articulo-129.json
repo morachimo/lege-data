@@ -1,0 +1,53 @@
+{
+  "id": "art-129",
+  "label": "Artículo 129",
+  "heading": {
+    "text": "Ratificación de firma y del contenido de escrito",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-129-inc-1",
+      "label": "Numeral 129.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "129.1 En caso de duda sobre la autenticidad de la firma del administrado o falta de claridad sobre los extremos de su petición, como primera actuación, la autoridad puede notificarlo para que dentro de un plazo prudencial ratifique la firma o aclare el contenido del escrito, sin perjuicio de la continuación del procedimiento."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-129-inc-2",
+      "label": "Numeral 129.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "129.2 La ratificación puede hacerla el administrado por escrito o apersonándose a la entidad, en cuyo caso se levantará el acta respectiva, que es agregada al expediente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-129-inc-3",
+      "label": "Numeral 129.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "129.3 Procede la mejora de la solicitud por parte del administrado, en los casos a que se refiere este artículo."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "140"
+  }
+}

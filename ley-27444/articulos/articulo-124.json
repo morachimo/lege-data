@@ -1,0 +1,40 @@
+{
+  "id": "art-124",
+  "label": "Artículo 124",
+  "heading": {
+    "text": "Obligaciones de unidades de recepción",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-124-inc-1",
+      "label": "Numeral 124.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "124.1 Las unidades de recepción documental orientan al administrado en la presentación de sus solicitudes y formularios, quedando obligadas a recibirlos y darles ingreso para iniciar o impulsar los procedimientos, sin que en ningún caso pueda calificar, negar o diferir su admisión."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-124-inc-2",
+      "label": "Numeral 124.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "124.2 Quien recibe las solicitudes o formularios debe anotar bajo su firma en el propio escrito, la hora, fecha y lugar en que lo recibe, el número de fojas que contenga, la mención de los documentos acompañados y de la copia presentada. Como constancia de recepción, es entregada la copia presentada diligenciada con las anotaciones respectivas y registrada, sin perjuicio de otras modalidades adicionales, que por razón del trámite sea conveniente extender."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "135"
+  }
+}

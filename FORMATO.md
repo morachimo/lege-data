@@ -1,6 +1,6 @@
 # Formato de los datos
 
-Cada ley vive en su propia carpeta, que se llama igual que su dirección en el sitio: `constitucion/`, `ley-29733/` (Ley de Protección de Datos Personales), `ds-016-2024-jus/` (su reglamento), `codigo-civil/`, `codigo-procesal-civil/`, `codigo-procesal-constitucional/`. Todas siguen el mismo formato. Este es el de la Constitución:
+Cada ley vive en su propia carpeta, que se llama igual que su dirección en el sitio: `constitucion/`, `ley-29733/` (Ley de Protección de Datos Personales), `ds-016-2024-jus/` (su reglamento), `codigo-civil/`, `codigo-procesal-civil/`, `codigo-procesal-constitucional/`, `ley-27444/` (Ley del Procedimiento Administrativo General). Todas siguen el mismo formato. Este es el de la Constitución:
 
 ```
 constitucion/
@@ -30,6 +30,8 @@ Las claves están en inglés porque las lee el código del sitio; los textos est
 | `checked` | Último día en que se comparó el texto completo con la fuente: el SPIJ, o El Peruano donde el SPIJ todavía no muestra un cambio. El sitio la muestra como «Última revisión de Lege». Actualízala solo cuando se revise la norma entera. |
 | `structure` | Títulos (`kind: "titulo"`) con sus capítulos (`kind: "capitulo"`). Cada capítulo lista sus artículos en orden (`articles: ["1", "2"]`). Un título sin capítulos lista sus artículos directamente. Los grupos `kind: "disposiciones"` listan archivos de `disposiciones/` por su nombre; su `heading` es opcional (el preámbulo y la declaración no lo llevan). Los códigos tienen más niveles: `libro`, `seccion`, `titulo`, `capitulo` y `subcapitulo`, en ese orden, y cada uno puede faltar. |
 | `headingsNote` | Qué valor tienen las sumillas de la norma, si hace falta decirlo. Ver «Sumillas». |
+| `about` | Una nota corta para el lector sobre el texto que está leyendo, si hace falta. En la Ley 27444, con qué texto único ordenado coincide. |
+| `numbering` | Otras numeraciones que tuvieron los mismos artículos: una clave por cada texto único ordenado que los renumeró, con `label` («TUO de 2019») y `title` (qué norma lo aprobó y hasta cuándo rigió). Los números van en `numbers`, en cada artículo. |
 | `regulates` | Solo en un reglamento: la carpeta de la ley que desarrolla |
 | `replaces` | La carpeta de la norma que esta reemplazó por completo. Ver «Una norma que reemplaza a otra». |
 | `repealed` | Solo en una norma derogada: `from` (desde cuándo dejó de regir), `by` (la carpeta de la norma que la reemplazó) y `note` (en qué casos se sigue aplicando) |
@@ -106,7 +108,8 @@ Las correspondencias y sus notas son de Lege, no de la norma. El decreto que apr
 | `id` | `art-N` (`art-2`, `art-7-a`). Es la base de los `id` de sus incisos. El archivo se llama igual: `articulo-7-a.json`, y su página `/constitucion/articulo-7-a/`. |
 | `label` | «Artículo 90» |
 | `heading` | La sumilla. Ver abajo. |
-| `versions` | Todas las versiones del texto del artículo, de la más antigua a la vigente. En un artículo con incisos, es el texto que va antes de ellos («Toda persona tiene derecho:»). Si el artículo empieza directamente con sus numerales (artículo 13 de la Ley 29733), no lleva `versions`. |
+| `numbers` | El número que el artículo tuvo en otro texto oficial, si es distinto: `{ "ds-004-2019-jus": "248" }`. La clave está en `numbering`, en `norma.json`. |
+| `versions` | Todas las versiones del texto del artículo, de la más antigua a la vigente. En un artículo con incisos, es el texto que va antes de ellos («Toda persona tiene derecho:»). Si el artículo empieza directamente con sus numerales (artículo 13 de la Ley 29733), no lleva `versions`; solo si una reforma cambió su sumilla las lleva, todas con `"text": []`, y cada una después de la primera con su `heading` (artículo 160 de la Ley 27444). |
 | `parts` | Los incisos, cada uno con sus propias versiones. Un inciso puede tener a su vez `parts` (los literales del inciso 24 del artículo 2). |
 | `closing` | El párrafo que va después de los incisos, si lo hay («No pueden someterse a referéndum…» en el artículo 32). Tiene sus propias versiones. `id`: `art-N-cierre`; `label`: «Párrafo final». |
 | `notes` | Notas de Lege que no dependen de una versión (por ejemplo, una ley de interpretación auténtica). |
@@ -122,6 +125,16 @@ El Código Civil y el Código Procesal Civil se reformaron artículo por artícu
 - Cuando el SPIJ no muestra la redacción anterior (el subcapítulo de expropiación, el artículo 1069 del Código Civil), la historia empieza en la primera versión conocida y su `note` lo dice.
 
 El Nuevo Código Procesal Constitucional sigue las dos primeras reglas, pero sus sumillas sí son parte de la ley: el Congreso las aprobó con el texto.
+
+### Ley 27444 y sus textos únicos ordenados
+
+Un texto único ordenado (TUO) no cambia la ley: reúne en un solo texto lo que dicen la ley y sus reformas. La carpeta `ley-27444/` cuenta la historia de cada artículo desde la ley de 2001.
+
+- Los artículos llevan el número de la ley, que es también el del TUO de 2026 (Decreto Supremo 006-2026-JUS). El TUO de 2019 (Decreto Supremo 004-2019-JUS) los había renumerado; ese número va en `numbers`.
+- El texto es el de la ley y sus reformas. Si el TUO corrigió una remisión («artículo 112» por «artículo 123»), una nota lo dice.
+- Los párrafos numerados («20.1») y las listas («5.») se llaman «Numeral». Lo que va debajo de un numeral («20.1.1», los literales y los párrafos sin número) queda como párrafos del mismo numeral. Los principios del artículo IV tienen un nivel más (`art-iv-inc-1-4`, «Numeral 1.4»).
+- Si el párrafo inicial de un artículo aparece o desaparece con una reforma (artículo 236-A), todas las versiones van completas en `versions`.
+- Los artículos 33 y 34 estuvieron derogados entre 2008 y 2016, mientras rigió la Ley del Silencio Administrativo: su historia tiene una versión vacía en el medio.
 
 ### Preámbulo, disposiciones y declaración
 

@@ -1,0 +1,75 @@
+{
+  "id": "art-157",
+  "label": "Artículo 157",
+  "heading": {
+    "text": "Medidas de seguridad documental",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2001-10-11",
+      "norm": "original",
+      "text": [
+        "Las entidades aplicarán las siguientes medidas de seguridad documental:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-157-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "1. Establecer un sistema único de identificación de todos los escritos y documentos ingresados a ella, que comprenda la numeración progresiva y la fecha, así como guardará una numeración invariable para cada expediente, que será conservada a través de todas las actuaciones sucesivas, cualquiera fueran los órganos o autoridades del organismo que interviene."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-157-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "2. Guardar las constancias de notificación, publicación o entrega de información sobre los actos, acuse de recibo y todos los documentos necesarios para acreditar la realización de las diligencias, con la certificación del instructor sobre su debido cumplimiento."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-157-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "3. En la carátula debe consignarse el órgano y el nombre de la autoridad, con la responsabilidad encargada del trámite y la fecha del término final para la atención del expediente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-157-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "4. En ningún caso se hará un doble o falso expediente."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "168"
+  }
+}

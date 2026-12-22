@@ -1,0 +1,37 @@
+{
+  "id": "art-2",
+  "label": "Artículo 2",
+  "heading": {
+    "text": "Modalidades del acto administrativo",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-2-inc-1",
+      "label": "Numeral 2.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "2.1 Cuando una ley lo autorice, la autoridad, mediante decisión expresa, puede someter el acto administrativo a condición, término o modo, siempre que dichos elementos incorporables al acto, sean compatibles con el ordenamiento legal, o cuando se trate de asegurar con ellos el cumplimiento del fin público que persigue el acto."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-2",
+      "label": "Numeral 2.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "2.2 Una modalidad accesoria no puede ser aplicada contra el fin perseguido por el acto administrativo."
+          ]
+        }
+      ]
+    }
+  ]
+}

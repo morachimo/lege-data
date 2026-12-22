@@ -1,0 +1,40 @@
+{
+  "id": "art-150",
+  "label": "Artículo 150",
+  "heading": {
+    "text": "Regla de expediente único",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-150-inc-1",
+      "label": "Numeral 150.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "150.1 Sólo puede organizarse un expediente para la solución de un mismo caso, para mantener reunidas todas las actuaciones para resolver."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-150-inc-2",
+      "label": "Numeral 150.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "150.2 Cuando se trate de solicitud referida a una sola pretensión, se tramitará un único expediente e intervendrá y resolverá una autoridad, que recabará de los órganos o demás autoridades los informes, autorizaciones y acuerdos que sean necesarios, sin prejuicio del derecho de los administrados a instar por sí mismos los trámites pertinentes y a aportar los documentos pertinentes."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "161"
+  }
+}

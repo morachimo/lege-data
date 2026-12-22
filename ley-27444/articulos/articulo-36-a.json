@@ -1,0 +1,140 @@
+{
+  "id": "art-36-a",
+  "label": "Artículo 36-A",
+  "heading": {
+    "text": "Procedimientos Administrativos estandarizados obligatorios",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-36-a-inc-1",
+      "label": "Numeral 36-A.1",
+      "versions": [
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "36-A.1 Mediante decreto supremo refrendado por la Presidencia del Consejo de Ministros se aprueban procedimientos administrativos estandarizados de obligatoria aplicación por las entidades competentes para tramitarlos, las que no están facultadas para modificarlos o alterarlos. Las entidades están obligadas a incorporar dichos procedimientos estandarizados en su respectivo Texto Único de Procedimientos Administrativos sin necesidad de aprobación por parte de otra entidad. Las entidades solo podrán determinar: la unidad de trámite documentario o la que haga sus veces para dar inicio al procedimiento administrativo, la autoridad competente para resolver el procedimiento administrativo y la unidad orgánica a la que pertenece, y la autoridad competente que resuelve los recursos administrativos."
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2018-09-17",
+          "norm": "dleg-1452",
+          "text": [
+            "36-A.1 Mediante decreto supremo refrendado por la Presidencia del Consejo de Ministros se aprueban procedimientos administrativos y servicios prestados en exclusividad estandarizados de obligatoria aplicación por las entidades competentes para tramitarlos, las que no están facultadas para modificarlos o alterarlos. Las entidades están obligadas a incorporar dichos procedimientos y servicios estandarizados en su respectivo Texto Único de Procedimientos Administrativos sin necesidad de aprobación por parte de otra entidad. Las entidades solo podrán determinar: la unidad de trámite documentario o la que haga sus veces para dar inicio al procedimiento administrativo o servicio prestado en exclusividad, la autoridad competente para resolver el procedimiento administrativo y la unidad orgánica a la que pertenece, y la autoridad competente que resuelve los recursos administrativos, en lo que resulte pertinente."
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2023-05-27",
+          "norm": "dleg-1561",
+          "text": [
+            "36-A.1 La estandarización constituye el proceso promovido y desarrollado por la Presidencia del Consejo de Ministros, en coordinación con la entidad que cuenta con rectoría en la materia. Permite generar condiciones uniformes para la tramitación de un mismo procedimiento administrativo o servicio prestado en exclusividad en distintas entidades públicas a cargo de su atención, con la finalidad de que esas entidades no incurran en prácticas diferenciadas y/o exigencias innecesarias durante su prestación."
+          ],
+          "status": "replaced",
+          "note": "El contenido anterior de este numeral pasó al numeral 36-A.5.",
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-36-a-inc-2",
+      "label": "Numeral 36-A.2",
+      "versions": [
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "36-A.2 La no actualización por las entidades de sus respectivos Texto Único de Procedimiento Administrativo dentro de los cinco (5) días hábiles posteriores a la entrada en vigencia de los procedimientos administrativos estandarizados por la Presidencia del Consejo de Ministros, tiene como consecuencia la aplicación del artículo 49."
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2023-05-27",
+          "norm": "dleg-1561",
+          "text": [
+            "36-A.2 Mediante decreto supremo refrendado por el Presidente del Consejo de Ministros, a propuesta de la entidad competente o de la Presidencia del Consejo de Ministros, se aprueban procedimientos administrativos y servicios prestados en exclusividad estandarizados de obligatoria aplicación por las entidades competentes para tramitarlos, las que no están facultadas para modificarlos o alterarlos. De aprobarse una norma que establezca medidas de simplificación o eliminación de los procedimientos administrativos o servicios prestados en exclusividad, corresponde a la Secretaría de Gestión Pública efectuar las modificaciones en el Sistema Único de Trámites, de oficio o a solicitud de la entidad competente en la materia."
+          ],
+          "status": "replaced",
+          "note": "El contenido anterior de este numeral pasó al numeral 36-A.6.",
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-36-a-inc-3",
+      "label": "Numeral 36-A.3",
+      "versions": [
+        {
+          "from": "2023-05-27",
+          "norm": "dleg-1561",
+          "text": [
+            "36-A.3 Las entidades del Poder Ejecutivo que hayan emitido y/o emitan disposiciones normativas que contienen procedimientos administrativos y servicios prestados en exclusividad a cargo de los gobiernos regionales y gobiernos locales, se encuentran obligadas a desarrollar en coordinación con la Presidencia del Consejo de Ministros la estandarización."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-36-a-inc-4",
+      "label": "Numeral 36-A.4",
+      "versions": [
+        {
+          "from": "2023-05-27",
+          "norm": "dleg-1561",
+          "text": [
+            "36-A.4 Las entidades están obligadas a incorporar dichos procedimientos y servicios estandarizados en su respectivo Texto Único de Procedimientos Administrativos sin necesidad de aprobación por parte de otra entidad."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-36-a-inc-5",
+      "label": "Numeral 36-A.5",
+      "versions": [
+        {
+          "from": "2023-05-27",
+          "norm": "dleg-1561",
+          "text": [
+            "36-A.5 Las entidades solo podrán determinar: la unidad de trámite documentario o la que haga sus veces para dar inicio al procedimiento administrativo o servicio prestado en exclusividad, la autoridad competente para resolver el procedimiento administrativo y la unidad orgánica a la que pertenece, y la autoridad competente que resuelve los recursos administrativos, en lo que resulte pertinente."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-36-a-inc-6",
+      "label": "Numeral 36-A.6",
+      "versions": [
+        {
+          "from": "2023-05-27",
+          "norm": "dleg-1561",
+          "text": [
+            "36-A.6 La no actualización por las entidades de sus respectivos Textos Únicos de Procedimientos Administrativos dentro de los cinco (5) días hábiles posteriores a la entrada en vigencia de la norma que aprueba los procedimientos administrativos y servicios prestados en exclusividad estandarizados por la Presidencia del Consejo de Ministros, tiene como consecuencia la aplicación del artículo 49. La norma que aprueba los procedimientos administrativos y servicios prestados en exclusividad estandarizados, puede disponer un plazo mayor para la actualización de los Textos Únicos de Procedimientos Administrativos, en aquellos casos en que la estandarización comprenda un número significativo de procedimientos administrativos y servicios prestados en exclusividad, que para su adecuada implementación requiera efectuar adecuaciones en la gestión interna de las entidades obligadas."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "versions": [
+    {
+      "from": "2001-10-11",
+      "norm": "original",
+      "text": []
+    },
+    {
+      "from": "2023-05-27",
+      "norm": "dleg-1561",
+      "text": [],
+      "heading": "Procedimientos Administrativos y Servicios prestados en exclusividad estandarizados obligatorios",
+      "checked": "2026-12-22"
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "41"
+  }
+}

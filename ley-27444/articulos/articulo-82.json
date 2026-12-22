@@ -1,0 +1,40 @@
+{
+  "id": "art-82",
+  "label": "Artículo 82",
+  "heading": {
+    "text": "Declinación de competencia",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-82-inc-1",
+      "label": "Numeral 82.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "82.1 El órgano administrativo que se estime incompetente para la tramitación o resolución de un asunto remite directamente las actuaciones al órgano que considere competente, con conocimiento del administrado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-82-inc-2",
+      "label": "Numeral 82.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "82.2 El órgano que declina su competencia, a solicitud de parte y hasta antes que otro asuma, puede adoptar las medidas cautelares necesarias para evitar daños graves o irreparables a la entidad o a los administrados, comunicándolo al órgano competente."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "93"
+  }
+}

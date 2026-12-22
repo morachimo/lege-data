@@ -1,0 +1,66 @@
+{
+  "id": "art-184",
+  "label": "Artículo 184",
+  "heading": {
+    "text": "Desarrollo y efectos de la audiencia pública",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-184-inc-1",
+      "label": "Numeral 184.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "184.1 La comparecencia a la audiencia no otorga, por sí misma, la condición de participante en el procedimiento."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-184-inc-2",
+      "label": "Numeral 184.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "184.2 La no asistencia a la audiencia no impide a los legitimados en el procedimiento como interesados, a presentar alegatos, o recursos contra la resolución."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-184-inc-3",
+      "label": "Numeral 184.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "184.3 Las informaciones y opiniones manifestadas durante la audiencia pública, son registradas sin generar debate, y poseen carácter consultivo y no vinculante para la entidad."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-184-inc-4",
+      "label": "Numeral 184.4",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "184.4 La autoridad instructora debe explicitar, en los fundamentos de su decisión, de qué manera ha tomado en cuenta las opiniones de la ciudadanía y, en su caso, las razones para su desestimación."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "195"
+  }
+}

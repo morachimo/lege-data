@@ -1,0 +1,75 @@
+{
+  "id": "art-132",
+  "label": "Artículo 132",
+  "heading": {
+    "text": "Plazos máximos para realizar actos procedimentales",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2001-10-11",
+      "norm": "original",
+      "text": [
+        "A falta de plazo establecido por ley expresa, las actuaciones deben producirse dentro de los siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-132-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "1. Para recepción y derivación de un escrito a la unidad competente: dentro del mismo día de su presentación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-132-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "2. Para actos de mero trámite y decidir peticiones de ese carácter: en tres días."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-132-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "3. Para emisión de dictámenes, peritajes, informes y similares: dentro de siete días después de solicitados; pudiendo ser prorrogado a tres días más si la diligencia requiere el traslado fuera de su sede o la asistencia de terceros."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-132-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "4. Para actos de cargo del administrado requeridos por la autoridad, como entrega de información, respuesta a las cuestiones sobre las cuales deban pronunciarse: dentro de los diez días de solicitados."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "143"
+  }
+}

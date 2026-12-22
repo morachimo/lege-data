@@ -1,0 +1,108 @@
+{
+  "id": "art-228-d",
+  "label": "Artículo 228-D",
+  "heading": {
+    "text": "Derechos de los administrados fiscalizados",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2016-12-22",
+      "norm": "dleg-1272",
+      "text": [
+        "Son derechos de los administrados fiscalizados:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-228-d-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "1. Ser informados del objeto y del sustento legal de la acción de supervisión y, de ser previsible, del plazo estimado de su duración, así como de sus derechos y obligaciones en el curso de tal actuación."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-228-d-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "2. Requerir las credenciales y el documento nacional de identidad de los funcionarios, servidores o terceros a cargo de la fiscalización."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-228-d-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "3. Poder realizar grabaciones en audio o video de las diligencias en las que participen."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-228-d-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "4. Se incluyan sus observaciones en las actas correspondientes."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-228-d-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "5. Presentar documentos, pruebas o argumentos adicionales con posterioridad a la recepción del acta de fiscalización."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-228-d-inc-6",
+      "label": "Numeral 6",
+      "versions": [
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "6. Llevar asesoría profesional a las diligencias si el administrado lo considera."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "242"
+  }
+}
