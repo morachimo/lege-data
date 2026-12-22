@@ -1,0 +1,105 @@
+{
+  "id": "art-77",
+  "label": "Artículo 77",
+  "heading": {
+    "text": "Actos y documentos inscribibles en el Registro",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2013-05-08",
+      "norm": "original",
+      "text": [
+        "Serán objeto de inscripción en el Registro Nacional de Protección de Datos Personales con arreglo a lo dispuesto en la Ley y en este título:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-77-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2013-05-08",
+          "norm": "original",
+          "text": [
+            "1. Los bancos de datos personales de la administración pública, con las excepciones previstas en la Ley y el presente reglamento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-77-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2013-05-08",
+          "norm": "original",
+          "text": [
+            "2. Los bancos de datos personales de administración privada, con la excepción prevista en el numeral 1) del artículo 3 de la Ley."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-77-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "2013-05-08",
+          "norm": "original",
+          "text": [
+            "3. Los códigos de conducta a que se refiere el artículo 31 de la Ley."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-77-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "2013-05-08",
+          "norm": "original",
+          "text": [
+            "4. Las sanciones, medidas cautelares o correctivas impuestas por la Dirección General de Protección de Datos Personales conforme a la Ley y el presente reglamento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-77-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "2013-05-08",
+          "norm": "original",
+          "text": [
+            "5. Las comunicaciones referidas al flujo transfronterizo de datos personales."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-77-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2013-05-08",
+        "norm": "original",
+        "text": [
+          "Cualquier persona puede consultar la información a que se refiere el artículo 34 de la Ley y cualquier otra contenida en el Registro."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "art-14",
+  "label": "Artículo 14",
+  "heading": {
+    "text": "Consentimiento y datos sensibles",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2013-05-08",
+      "norm": "original",
+      "text": [
+        "Tratándose de datos sensibles, el consentimiento debe ser otorgado por escrito, a través de su firma manuscrita, firma digital o cualquier otro mecanismo de autenticación que garantice la voluntad inequívoca del titular."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

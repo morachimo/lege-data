@@ -1,0 +1,105 @@
+{
+  "id": "art-64",
+  "label": "Artículo 64",
+  "heading": {
+    "text": "Requisitos de la solicitud",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2025-03-30",
+      "norm": "original",
+      "text": [
+        "El ejercicio de los derechos se lleva a cabo mediante solicitud dirigida al titular del banco de datos personales o responsable del tratamiento o ante el encargado de tratamiento, si como consecuencia del encargo se establece en el contrato o relación jurídica que los vincule a la obligación de atender las solicitudes o se considere un responsable de tratamiento por administrar la base de datos personales, la misma que debe contener:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-64-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2025-03-30",
+          "norm": "original",
+          "text": [
+            "1. Nombres y apellidos del titular del derecho y acreditación de los mismos, y en su caso de su representante conforme al artículo precedente."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-64-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2025-03-30",
+          "norm": "original",
+          "text": [
+            "2. Petición concreta que da lugar a la solicitud."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-64-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "2025-03-30",
+          "norm": "original",
+          "text": [
+            "3. Domicilio, o dirección que puede ser electrónica, a efectos de las notificaciones que correspondan."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-64-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "2025-03-30",
+          "norm": "original",
+          "text": [
+            "4. Fecha y firma del solicitante."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-64-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "2025-03-30",
+          "norm": "original",
+          "text": [
+            "5. Documentos que sustenten la petición, de ser el caso."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-64-inc-6",
+      "label": "Numeral 6",
+      "versions": [
+        {
+          "from": "2025-03-30",
+          "norm": "original",
+          "text": [
+            "6. Pago de la contraprestación, tratándose de entidades públicas siempre que lo tengan previsto en sus procedimientos de fecha anterior a la vigencia del presente Reglamento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

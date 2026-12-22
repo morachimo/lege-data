@@ -1,0 +1,19 @@
+{
+  "id": "art-101",
+  "label": "Artículo 101",
+  "heading": {
+    "text": "Fe pública",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2013-05-08",
+      "norm": "original",
+      "text": [
+        "En el ejercicio de las funciones de fiscalización, el personal de la Dirección de Supervisión y Control estará dotado de fe pública para constatar la veracidad de los hechos en relación con los trámites a su cargo."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "art-8",
+  "label": "Artículo 8",
+  "heading": {
+    "text": "Consentimiento y datos sensibles",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2025-03-30",
+      "norm": "original",
+      "text": [
+        "Tratándose de datos sensibles, además del cumplimiento de los requisitos para el consentimiento válido, este debe ser otorgado por escrito, a través de su firma manuscrita, digital, electrónica o cualquier otra modalidad que garantice la voluntad del titular de los datos personales."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

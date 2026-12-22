@@ -1,0 +1,92 @@
+{
+  "id": "art-91",
+  "label": "Artículo 91",
+  "heading": {
+    "text": "Inicio del procedimiento",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2013-05-08",
+      "norm": "original",
+      "text": [
+        "El procedimiento para la inscripción en el Registro Nacional de Protección de Datos Personales de los códigos de conducta se iniciará siempre a solicitud de la entidad, órgano o asociación promotora del código de conducta.",
+        "La solicitud, además de reunir los requisitos legalmente establecidos, cumplirá los siguientes requisitos adicionales:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-91-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2013-05-08",
+          "norm": "original",
+          "text": [
+            "1. Acreditación de la representación con que cuente la persona que presente la solicitud."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-91-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2013-05-08",
+          "norm": "original",
+          "text": [
+            "2. Contenido del acuerdo, convenio o decisión por la que se aprueba en el ámbito correspondiente el contenido del código de conducta presentado."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-91-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "2013-05-08",
+          "norm": "original",
+          "text": [
+            "3. En caso de que el código de conducta proceda de un acuerdo sectorial o una decisión de empresa, se adjuntará la certificación referida a la adopción del acuerdo y legitimación del órgano que lo adoptó y copia de los estatutos de la asociación, organización sectorial o entidad en cuyo marco haya sido aprobado el código."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-91-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "2013-05-08",
+          "norm": "original",
+          "text": [
+            "4. En caso de códigos de conducta presentados por asociaciones u organizaciones de carácter sectorial, se adjuntará documentación relativa a su representatividad en el sector."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-91-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "2013-05-08",
+          "norm": "original",
+          "text": [
+            "5. En caso de códigos de conducta basados en decisiones de empresa, se adjuntará descripción de los tratamientos a los que se refiere."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

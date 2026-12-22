@@ -1,0 +1,39 @@
+{
+  "id": "art-27",
+  "label": "Artículo 27",
+  "heading": {
+    "text": "Tratamiento de datos personales en el sector comunicaciones y telecomunicaciones",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-27-inc-1",
+      "label": "Párrafo 27.1",
+      "versions": [
+        {
+          "from": "2025-03-30",
+          "norm": "original",
+          "text": [
+            "27.1 Los operadores de los servicios de comunicaciones o telecomunicaciones tienen la responsabilidad de velar por la confidencialidad, disponibilidad, uso adecuado e integridad de los datos personales que obtengan de sus abonados y usuarios, en el curso de sus operaciones comerciales."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-27-inc-2",
+      "label": "Párrafo 27.2",
+      "versions": [
+        {
+          "from": "2025-03-30",
+          "norm": "original",
+          "text": [
+            "27.2 Los operadores de los servicios de comunicaciones o telecomunicaciones no pueden realizar un tratamiento de los citados datos personales para finalidades distintas a las autorizadas por su titular, salvo orden judicial o mandato legal expreso."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

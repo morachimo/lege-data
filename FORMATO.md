@@ -1,6 +1,6 @@
 # Formato de los datos
 
-Cada ley vive en su propia carpeta, que se llama igual que su dirección en el sitio: `constitucion/`, `ley-29733/` (Ley de Protección de Datos Personales). Todas siguen el mismo formato. Este es el de la Constitución:
+Cada ley vive en su propia carpeta, que se llama igual que su dirección en el sitio: `constitucion/`, `ley-29733/` (Ley de Protección de Datos Personales), `ds-016-2024-jus/` (su reglamento). Todas siguen el mismo formato. Este es el de la Constitución:
 
 ```
 constitucion/
@@ -29,7 +29,11 @@ Las claves están en inglés porque las lee el código del sitio; los textos est
 | `inForce` | Fecha de entrada en vigencia del texto original. Si la ley entró en vigencia por partes, la primera de esas fechas. |
 | `structure` | Títulos (`kind: "titulo"`) con sus capítulos (`kind: "capitulo"`). Cada capítulo lista sus artículos en orden (`articles: ["1", "2"]`). Un título sin capítulos lista sus artículos directamente. Los grupos `kind: "disposiciones"` listan archivos de `disposiciones/` por su nombre; su `heading` es opcional (el preámbulo y la declaración no lo llevan). |
 
-Los epígrafes de títulos y capítulos (`heading`) se copian tal como están en el texto oficial vigente. Si una reforma cambió el epígrafe, `note` dice qué norma lo hizo y cómo decía antes.
+| `regulates` | Solo en un reglamento: la carpeta de la ley que desarrolla |
+| `replaces` | La carpeta de la norma que esta reemplazó por completo. Ver «Una norma que reemplaza a otra». |
+| `repealed` | Solo en una norma derogada: `from` (desde cuándo dejó de regir), `by` (la carpeta de la norma que la reemplazó) y `note` (en qué casos se sigue aplicando) |
+
+Los epígrafes de títulos y capítulos (`heading`) se copian tal como están en el texto oficial vigente. El Título Preliminar puede no llevarlo. Si una reforma cambió el epígrafe, `note` dice qué norma lo hizo y cómo decía antes.
 
 ## `modificatorias.json`
 
@@ -46,13 +50,39 @@ Una entrada por cada norma que cambia el texto, con una clave corta que usan los
 
 | Clave | Qué es |
 |---|---|
-| `kind` | `constitucion` o `ley` (el texto original), `ley-reforma`, `decreto-legislativo`, `sentencia-tc`, `ley-interpretativa` |
+| `kind` | `constitucion` o `ley` (el texto original), `ley-reforma`, `decreto-legislativo`, `decreto-supremo`, `sentencia-tc`, `ley-interpretativa` |
 | `label` | Cómo se cita: «Ley 31988», «STC 00019-2021-PI/TC» |
 | `title` | Resumen propio de Lege, corto. No es el título oficial de la norma. |
 | `published` | Fecha de publicación en El Peruano |
 | `approx` | `true` si la fecha de publicación está pendiente de verificar |
 
-La clave se forma así: `ley-NNNNN`, `dleg-NNNN` (decreto legislativo), `tc-EEEEE-AAAA` (número de expediente y año), y `original` para el primer texto de la ley.
+La clave se forma así: `ley-NNNNN`, `dleg-NNNN` (decreto legislativo), `ds-NNN-AAAA-sector` (decreto supremo), `tc-EEEEE-AAAA` (número de expediente y año), y `original` para el primer texto de la ley.
+
+## Una norma que reemplaza a otra: `correspondencias.json`
+
+Cuando una norma deroga a otra y la reescribe entera, como el reglamento de 2024 de la Ley 29733 con el de 2013, los números ya no coinciden: el artículo 9 de uno no es una versión nueva del artículo 9 del otro. Por eso **cada norma tiene su propia carpeta**, con su texto completo, y no se mezclan en un solo historial. La nueva lleva `replaces`, la anterior lleva `repealed`, y `correspondencias.json`, en la carpeta de la nueva, dice de dónde viene cada artículo:
+
+```json
+{
+  "norm": "ds-003-2013-jus",
+  "provisions": {
+    "art-10": { "change": "cambia", "from": ["art-16"], "note": "El plazo máximo para adecuarse a la revocación sube de 5 a 10 días." },
+    "art-37": { "change": "nuevo", "note": "Crea el Oficial de Datos Personales y dice quién debe nombrarlo." }
+  },
+  "dropped": { "art-124": "El nuevo reglamento no trae esta regla." }
+}
+```
+
+| Clave | Qué es |
+|---|---|
+| `norm` | La carpeta de la norma reemplazada |
+| `provisions` | Una entrada por cada artículo y disposición de la norma nueva |
+| `change` | `nuevo`: no tenía equivalente. `cambia`: la regla es distinta. `redaccion`: dice lo mismo, con otras palabras u otro orden. |
+| `from` | Los `id` de los artículos (o incisos) de la norma anterior que trataban lo mismo |
+| `note` | Qué cambió, en una o dos frases de Lege |
+| `dropped` | Los artículos de la norma anterior que no tienen equivalente, y por qué |
+
+Las correspondencias y sus notas son de Lege, no de la norma. El decreto que aprueba un reglamento (sus considerandos y sus propios artículos) no se incluye, solo el reglamento.
 
 ## Un artículo: `articulos/articulo-N.json`
 
@@ -89,6 +119,10 @@ En las leyes ordinarias, el nombre del archivo sigue el nombre que la ley da a s
 ### Numerales
 
 Cada ley nombra a su manera los elementos de sus listas. El `label` usa el nombre de la propia ley («Inciso 5» en la Constitución, «Numeral 5» o «Numeral 13.5» en la Ley 29733); el `id` siempre se forma con `-inc-` y el último número (`art-13-inc-5`).
+
+En los reglamentos, los párrafos numerados («37.1») se llaman «Párrafo 37.1», como los llama la propia norma, y las listas que llevan dentro son párrafos de esa misma parte. Si el texto oficial repite un número (los dos 34.6 del Decreto Supremo 016-2024-JUS), el segundo lleva `-bis` en el `id` y «(repetido)» en el `label`. Los artículos con números romanos se llaman igual que los demás: `articulo-iii.json`, `art-iii`, «Artículo III».
+
+Un cuadro dentro del texto se guarda como un párrafo por fila, con las columnas separadas por ` | `. La primera fila son los títulos.
 
 Si una reforma convierte una lista en texto corrido (artículo 38 de la Ley 29733), todas las versiones van completas en `versions`, sin `parts`, para que se puedan comparar. Un artículo que una norma vuelve a publicar sin cambios no lleva una versión nueva, sino una nota (artículo 3 de la Ley 29733).
 

@@ -1,0 +1,53 @@
+{
+  "id": "art-89",
+  "label": "Artículo 89",
+  "heading": {
+    "text": "Ámbito de aplicación de los códigos de conducta",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-89-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2013-05-08",
+          "norm": "original",
+          "text": [
+            "1. Los códigos de conducta tendrán carácter voluntario."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-89-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2013-05-08",
+          "norm": "original",
+          "text": [
+            "2. Los códigos de conducta de carácter sectorial podrán referirse a la totalidad o a parte de los tratamientos llevados a cabo por el sector, debiendo ser formulados por organizaciones representativas del mismo."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-89-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "2013-05-08",
+          "norm": "original",
+          "text": [
+            "3. Los códigos de conducta promovidos por una empresa o grupo empresarial deberán referirse a la totalidad de los tratamientos llevados a cabo por los mismos."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

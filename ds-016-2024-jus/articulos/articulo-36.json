@@ -1,0 +1,19 @@
+{
+  "id": "art-36",
+  "label": "Artículo 36",
+  "heading": {
+    "text": "Obligación del encargado del tratamiento",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2025-03-30",
+      "norm": "original",
+      "text": [
+        "El encargado del tratamiento debe informar de forma inmediata al titular del banco de datos personales o responsable del tratamiento del incidente de seguridad de los datos personales de las que tenga conocimiento."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

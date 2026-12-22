@@ -1,0 +1,19 @@
+{
+  "id": "art-102",
+  "label": "Artículo 102",
+  "heading": {
+    "text": "Requerimiento de información",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2025-03-30",
+      "norm": "original",
+      "text": [
+        "Cuando se formule denuncia, la Dirección de Fiscalización e Instrucción puede solicitar la documentación que estime oportuna al denunciante para el desarrollo de la fiscalización."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

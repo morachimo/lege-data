@@ -1,0 +1,95 @@
+{
+  "id": "art-5",
+  "label": "Artículo 5",
+  "heading": {
+    "text": "Ámbito de aplicación territorial",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2013-05-08",
+      "norm": "original",
+      "text": [
+        "Las disposiciones de la Ley y del presente reglamento son de aplicación al tratamiento de datos personales cuando:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-5-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2013-05-08",
+          "norm": "original",
+          "text": [
+            "1. Sea efectuado en un establecimiento ubicado en territorio peruano correspondiente al titular del banco de datos personales o de quien resulte responsable del tratamiento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-5-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2013-05-08",
+          "norm": "original",
+          "text": [
+            "2. Sea efectuado por un encargado del tratamiento, con independencia de su ubicación, a nombre de un titular de banco de datos personales establecido en territorio peruano o de quien sea el responsable del tratamiento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-5-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "2013-05-08",
+          "norm": "original",
+          "text": [
+            "3. El titular del banco de datos personales o quien resulte responsable del tratamiento no esté establecido en territorio peruano, pero le resulte aplicable la legislación peruana, por disposición contractual o del derecho internacional; y"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-5-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "2013-05-08",
+          "norm": "original",
+          "text": [
+            "4. El titular del banco de datos personales o quien resulte responsable no esté establecido en territorio peruano, pero utilice medios situados en dicho territorio, salvo que tales medios se utilicen únicamente con fines de tránsito que no impliquen un tratamiento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-5-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2013-05-08",
+        "norm": "original",
+        "text": [
+          "Para estos efectos, el responsable deberá proveer los medios que resulten necesarios para el efectivo cumplimiento de las obligaciones que imponen la Ley y el presente reglamento y designará un representante o implementar los mecanismos suficientes para estar en posibilidades de cumplir de manera efectiva, en territorio peruano, con las obligaciones que impone la legislación peruana.",
+          "Cuando el titular del banco de datos personales o quien resulte el responsable del tratamiento no se encuentre establecido en territorio peruano, pero el encargado del tratamiento lo esté, a este último le serán aplicables las disposiciones relativas a las medidas de seguridad contenidas en el presente reglamento.",
+          "En el caso de personas naturales, el establecimiento se entenderá como el local en donde se encuentre el principal asiento de sus negocios, o el que utilicen para el desempeño de sus actividades o su domicilio.",
+          "Tratándose de personas jurídicas, se entenderá como el establecimiento el local en el que se encuentre la administración principal del negocio. Si se trata de personas jurídicas residentes en el extranjero, se entenderá que es el local en el que se encuentre la administración principal del negocio en territorio peruano, o en su defecto el que designen, o cualquier instalación estable que permita el ejercicio efectivo o real de una actividad.",
+          "Si no fuera posible establecer la dirección del domicilio o del establecimiento, se le considerará con domicilio desconocido en territorio peruano."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

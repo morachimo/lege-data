@@ -1,0 +1,19 @@
+{
+  "id": "art-56",
+  "label": "Artículo 56",
+  "heading": {
+    "text": "Traslado de documentación no automatizada",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2025-03-30",
+      "norm": "original",
+      "text": [
+        "Siempre que se proceda al traslado físico de la documentación contenida en un banco de datos, debe adoptarse medidas dirigidas a impedir el acceso no autorizado, el mal uso, la manipulación y alteración de los datos personales objeto de traslado."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

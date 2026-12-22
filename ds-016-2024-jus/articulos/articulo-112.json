@@ -1,0 +1,45 @@
+{
+  "id": "art-112",
+  "label": "Artículo 112",
+  "heading": {
+    "text": "Contenido de la resolución de inicio del procedimiento sancionador",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-112-inc-1",
+      "label": "Párrafo 112.1",
+      "versions": [
+        {
+          "from": "2025-03-30",
+          "norm": "original",
+          "text": [
+            "112.1 La Dirección de Fiscalización e Instrucción notifica la resolución de imputación de cargos que contiene lo siguiente:",
+            "1. La identificación de la autoridad competente de imponer la sanción, identificando la norma que otorga dicha competencia.",
+            "2. Los hechos que motivan el inicio del procedimiento administrativo sancionador, que incluye la manifestación de los hechos que se atribuyen al administrado y de la calificación de las infracciones que tales hechos puedan constituir.",
+            "3. La identificación del administrado a quien se le abre procedimiento.",
+            "4. La sanción o sanciones, que en su caso se pudieran imponer.",
+            "5. El plazo para presentar los descargos y pruebas.",
+            "6. Las normas que tipifican los actos u omisiones como infracción administrativa."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-112-inc-2",
+      "label": "Párrafo 112.2",
+      "versions": [
+        {
+          "from": "2025-03-30",
+          "norm": "original",
+          "text": [
+            "112.2 A la notificación de la resolución de imputación de cargos se le anexa el Informe de fiscalización."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

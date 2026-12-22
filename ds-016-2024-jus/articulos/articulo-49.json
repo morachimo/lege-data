@@ -1,0 +1,30 @@
+{
+  "id": "art-49",
+  "label": "Artículo 49",
+  "heading": {
+    "text": "Controles para mantener las áreas seguras",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-49-inc-1",
+      "label": "Párrafo 49.1",
+      "versions": [
+        {
+          "from": "2025-03-30",
+          "norm": "original",
+          "text": [
+            "49.1 Los controles para mantener las áreas seguras son los siguientes:",
+            "1. Perímetros de seguridad que protegen áreas donde se realice el tratamiento de datos personales.",
+            "2. Controles apropiados de ingreso para asegurar que se le permita el acceso solo al personal autorizado.",
+            "3. Sistema contra desastres naturales, ataque maliciosos o accidentes.",
+            "4. Procedimientos para el trabajo en áreas seguras.",
+            "5. Control de puntos de acceso, áreas de despacho, carga y otros donde personas no autorizadas pueden ingresar al local, y de ser el caso aislar las instalaciones de procesamiento de la información para evitar el acceso no autorizado."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

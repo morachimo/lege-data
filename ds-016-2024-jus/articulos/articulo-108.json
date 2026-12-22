@@ -1,0 +1,44 @@
+{
+  "id": "art-108",
+  "label": "Artículo 108",
+  "heading": {
+    "text": "Informe de fiscalización",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-108-inc-1",
+      "label": "Párrafo 108.1",
+      "versions": [
+        {
+          "from": "2025-03-30",
+          "norm": "original",
+          "text": [
+            "108.1 La fiscalización concluye con la emisión de un informe que puede contener:",
+            "1. Constancia de conformidad de la actividad desarrollada por el administrado.",
+            "2. La recomendación de mejoras o correcciones de la actividad desarrollada por el administrado.",
+            "3. La advertencia de la existencia de incumplimientos no susceptibles de ameritar la determinación de responsabilidades administrativas.",
+            "4. La recomendación del inicio de un procedimiento con el fin de determinar las responsabilidades administrativas que correspondan.",
+            "5. Disposición de adopción de medidas correctivas, bajo apercibimiento de recomendar inicio de procedimiento sancionador."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-108-inc-2",
+      "label": "Párrafo 108.2",
+      "versions": [
+        {
+          "from": "2025-03-30",
+          "norm": "original",
+          "text": [
+            "108.2 El informe de la conclusión de la fiscalización debe ser elaborado en un plazo máximo de noventa (90) días, este plazo se inicia desde la fecha en que la Dirección de Fiscalización e Instrucción recibe la denuncia o da inicio de oficio a las actuaciones de fiscalización. El plazo establecido puede ser ampliado por una sola vez y hasta por un periodo de cuarenta y cinco (45) días, por decisión motivada, atendiendo a la complejidad de la materia fiscalizada."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

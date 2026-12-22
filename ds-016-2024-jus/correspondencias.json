@@ -1,0 +1,1013 @@
+{
+  "norm": "ds-003-2013-jus",
+  "provisions": {
+    "art-i": {
+      "change": "cambia",
+      "from": [
+        "art-1"
+      ],
+      "note": "Pone el acento en el entorno digital. Ya no dice que sus normas son de orden público."
+    },
+    "art-ii": {
+      "change": "nuevo",
+      "note": "Dice para qué existe el reglamento: proteger los datos personales frente a los riesgos de las nuevas tecnologías digitales."
+    },
+    "art-iii": {
+      "change": "cambia",
+      "from": [
+        "art-2"
+      ],
+      "note": "Pasa de 15 a 24 definiciones. Entran, entre otras, desindexación, elaboración de perfiles, incidente de seguridad y Oficial de Datos Personales. Los datos sensibles ahora mencionan los genéticos, los biométricos, los neuronales y la afiliación sindical."
+    },
+    "art-iv": {
+      "change": "cambia",
+      "from": [
+        "art-3"
+      ],
+      "note": "Se aplica aunque los datos no estén en un banco de datos. Antes solo cubría los que estaban en uno o iban a estarlo."
+    },
+    "art-v": {
+      "change": "cambia",
+      "from": [
+        "art-4"
+      ],
+      "note": "La excepción de las entidades públicas ya no vale cuando usan los datos para otros fines, como los de archivo o investigación."
+    },
+    "art-vi": {
+      "change": "cambia",
+      "from": [
+        "art-5"
+      ],
+      "note": "Alcanza a quienes, desde fuera del Perú, ofrecen bienes o servicios a personas ubicadas en el país o analizan su comportamiento."
+    },
+    "art-vii": {
+      "change": "cambia",
+      "from": [
+        "art-5"
+      ],
+      "note": "Detalla cómo se nombra al representante en el Perú y cómo se informa de ello. Antes bastaba con nombrarlo o tener otros mecanismos suficientes."
+    },
+    "art-viii": {
+      "change": "redaccion",
+      "from": [
+        "art-5"
+      ],
+      "note": "Son las mismas reglas que estaban al final del artículo 5, ahora en un artículo propio."
+    },
+    "art-ix": {
+      "change": "cambia",
+      "from": [
+        "art-6"
+      ],
+      "note": "Añade dos principios: transparencia y responsabilidad proactiva."
+    },
+    "art-1": {
+      "change": "cambia",
+      "from": [
+        "art-11"
+      ],
+      "note": "Añade que hace falta el consentimiento para todo fin que no esté entre las excepciones del artículo 14 de la Ley."
+    },
+    "art-2": {
+      "change": "redaccion",
+      "from": [
+        "art-12"
+      ],
+      "note": "La lista es la misma. El detalle de cada característica pasó a los artículos 3 a 6."
+    },
+    "art-3": {
+      "change": "redaccion",
+      "from": [
+        "art-12-inc-1"
+      ],
+      "note": "Dice lo mismo en un artículo propio. «Menores de edad» pasa a «niños, niñas y adolescentes»."
+    },
+    "art-4": {
+      "change": "redaccion",
+      "from": [
+        "art-12-inc-2"
+      ],
+      "note": "Dice lo mismo en un artículo propio."
+    },
+    "art-5": {
+      "change": "cambia",
+      "from": [
+        "art-12-inc-3"
+      ],
+      "note": "Separa qué es «expreso» y qué es «inequívoco», y remite al Código Civil para otras formas de consentir. Ya no menciona la conducta del titular como una de ellas."
+    },
+    "art-6": {
+      "change": "cambia",
+      "from": [
+        "art-12-inc-4"
+      ],
+      "note": "Obliga a informar más: decisiones automatizadas, plazo de conservación y cómo ejercer los derechos. Si los datos vienen de otra fuente, hay que poder decir cuál."
+    },
+    "art-7": {
+      "change": "redaccion",
+      "from": [
+        "art-13"
+      ],
+      "note": "Añade que publicar la política de privacidad también cumple el principio de transparencia."
+    },
+    "art-8": {
+      "change": "cambia",
+      "from": [
+        "art-14"
+      ],
+      "note": "Admite también la firma electrónica."
+    },
+    "art-9": {
+      "change": "redaccion",
+      "from": [
+        "art-15"
+      ],
+      "note": "Solo cambia la redacción."
+    },
+    "art-10": {
+      "change": "cambia",
+      "from": [
+        "art-16"
+      ],
+      "note": "El plazo máximo para adecuarse a la revocación sube de 5 a 10 días."
+    },
+    "art-11": {
+      "change": "cambia",
+      "from": [
+        "art-17"
+      ],
+      "note": "Los repertorios de jurisprudencia ya no tienen que estar anonimizados: basta que se publiquen conforme a ley. Al evaluar el acceso a datos de entidades públicas hay que valorar el efecto en otros derechos."
+    },
+    "art-12": {
+      "change": "cambia",
+      "from": [
+        "art-18"
+      ],
+      "note": "La definición de transferencia ya no excluye la entrega de datos al encargado. La de flujo transfronterizo pasó al artículo III."
+    },
+    "art-13": {
+      "change": "cambia",
+      "from": [
+        "art-19"
+      ],
+      "note": "Añade que toda transferencia debe informarse al titular de los datos."
+    },
+    "art-14": {
+      "change": "redaccion",
+      "from": [
+        "art-20"
+      ],
+      "note": "Solo cambia la redacción."
+    },
+    "art-15": {
+      "change": "cambia",
+      "from": [
+        "art-21"
+      ],
+      "note": "Dentro de un grupo empresarial hace falta el consentimiento, salvo las excepciones de la Ley. Antes bastaba un código de conducta inscrito."
+    },
+    "art-16": {
+      "change": "cambia",
+      "from": [
+        "art-22"
+      ],
+      "note": "Para otros fines, el receptor debe pedir un nuevo consentimiento cuando corresponda. Ya no dice que asume la condición de titular del banco de datos o responsable."
+    },
+    "art-17": {
+      "change": "redaccion",
+      "from": [
+        "art-23"
+      ],
+      "note": "Solo cambia la redacción."
+    },
+    "art-18": {
+      "change": "cambia",
+      "from": [
+        "art-24"
+      ],
+      "note": "Depende de si el país de destino protege los datos a un nivel adecuado. Si no, quien los envía debe dar garantías. Antes bastaba con que el receptor asumiera las mismas obligaciones."
+    },
+    "art-19": {
+      "change": "nuevo",
+      "note": "Dice con qué criterios la Autoridad decide si otro país protege los datos a un nivel adecuado."
+    },
+    "art-20": {
+      "change": "cambia",
+      "from": [
+        "art-25"
+      ],
+      "note": "Añade que la Autoridad publica modelos de cláusulas contractuales."
+    },
+    "art-21": {
+      "change": "cambia",
+      "from": [
+        "art-26"
+      ],
+      "note": "La Autoridad tiene 30 días para dar su opinión. La comunicación del flujo se inscribe en el Registro."
+    },
+    "art-22": {
+      "change": "cambia",
+      "from": [
+        "art-27",
+        "art-28"
+      ],
+      "note": "Reúne en uno los artículos 27 y 28. Añade que los mayores de 14 años consienten «de acuerdo a su capacidad»."
+    },
+    "art-23": {
+      "change": "redaccion",
+      "from": [
+        "art-29"
+      ],
+      "note": "Solo cambia la redacción."
+    },
+    "art-24": {
+      "change": "redaccion",
+      "from": [
+        "art-30"
+      ],
+      "note": "Solo cambia la redacción."
+    },
+    "art-25": {
+      "change": "nuevo",
+      "note": "Reglas para los servicios digitales: desde los 14 años consiente el adolescente; antes, sus padres o tutores. La plataforma debe hacer esfuerzos razonables para verificar quién consiente."
+    },
+    "art-26": {
+      "change": "nuevo",
+      "note": "Reglas para la publicidad: consentimiento directo, un solo primer contacto para pedirlo y una forma sencilla y gratuita de negarse, que se atiende en 10 días como máximo."
+    },
+    "art-27": {
+      "change": "cambia",
+      "from": [
+        "art-31",
+        "art-32"
+      ],
+      "note": "Reúne en uno los artículos 31 y 32. Ya no repite la obligación de adoptar medidas técnicas, legales y organizativas."
+    },
+    "art-28": {
+      "change": "redaccion",
+      "from": [
+        "art-33"
+      ],
+      "note": "Solo cambia la redacción."
+    },
+    "art-29": {
+      "change": "cambia",
+      "from": [
+        "art-34"
+      ],
+      "note": "Las subcontrataciones se informan a los titulares de los datos. La destrucción de los datos debe poder evidenciarse."
+    },
+    "art-30": {
+      "change": "cambia",
+      "from": [
+        "art-35"
+      ],
+      "note": "La supresión de los datos al terminar el servicio debe poder evidenciarse."
+    },
+    "art-31": {
+      "change": "cambia",
+      "from": [
+        "art-36"
+      ],
+      "note": "Los dos años de conservación pasan a ser un máximo, con excepciones. Ya no aclara que entregar datos al encargado no es una transferencia."
+    },
+    "art-32": {
+      "change": "redaccion",
+      "from": [
+        "art-37"
+      ],
+      "note": "Solo cambia la redacción."
+    },
+    "art-33": {
+      "change": "cambia",
+      "from": [
+        "art-38"
+      ],
+      "note": "En los casos de la lista, el subcontratado responde como titular del banco de datos. Ya no menciona al encargado."
+    },
+    "art-34": {
+      "change": "nuevo",
+      "note": "Obliga a notificar a la Autoridad los incidentes de seguridad graves en 48 horas, y a avisar en el mismo plazo a las personas cuyos derechos resulten afectados."
+    },
+    "art-35": {
+      "change": "nuevo",
+      "note": "Obliga a documentar todo incidente de seguridad."
+    },
+    "art-36": {
+      "change": "nuevo",
+      "note": "El encargado debe informar de inmediato del incidente al titular del banco de datos o al responsable."
+    },
+    "art-37": {
+      "change": "nuevo",
+      "note": "Crea el Oficial de Datos Personales y dice quién debe nombrarlo."
+    },
+    "art-38": {
+      "change": "nuevo",
+      "note": "Pide que el Oficial tenga conocimientos y práctica acreditados. Puede cumplir otras funciones o ser externo."
+    },
+    "art-39": {
+      "change": "nuevo",
+      "note": "Dice qué hace el Oficial: asesorar, verificar el cumplimiento y ser el punto de contacto de la Autoridad."
+    },
+    "art-40": {
+      "change": "nuevo",
+      "note": "Regula la evaluación de impacto antes de tratar los datos. Es voluntaria, y cuenta como atenuante si hay una sanción (artículo 125)."
+    },
+    "art-41": {
+      "change": "nuevo",
+      "note": "Define la disociación de datos y dice que es reversible."
+    },
+    "art-42": {
+      "change": "redaccion",
+      "from": [
+        "art-76",
+        "art-78"
+      ],
+      "note": "Reúne en uno los artículos 76 y 78, sin cambios de fondo."
+    },
+    "art-43": {
+      "change": "cambia",
+      "from": [
+        "art-77"
+      ],
+      "note": "Los códigos de conducta y el flujo transfronterizo salen de la lista. Añade que la inscripción es gratuita."
+    },
+    "art-44": {
+      "change": "cambia",
+      "from": [
+        "art-84"
+      ],
+      "note": "La modificación o cancelación se comunica con un formulario. Ya no pide decir qué pasará con los datos al cancelar el banco."
+    },
+    "art-45": {
+      "change": "cambia",
+      "from": [
+        "art-79",
+        "art-80",
+        "art-81",
+        "art-82",
+        "art-83",
+        "art-85",
+        "art-86",
+        "art-87",
+        "art-88"
+      ],
+      "note": "La inscripción pasa a ser de aprobación automática, con un formulario. Reemplaza el trámite de los artículos 79 a 83 y 85 a 88, que podía durar 30 días."
+    },
+    "art-46": {
+      "change": "cambia",
+      "from": [
+        "art-39"
+      ],
+      "note": "Es más detallado: revisar los privilegios cada semestre, conservar los registros de uso dos años y controlar las copias, la mensajería y el correo no institucionales."
+    },
+    "art-47": {
+      "change": "nuevo",
+      "note": "Obliga a tener un documento de seguridad aprobado y con fecha cierta, con políticas internas y un inventario de datos."
+    },
+    "art-48": {
+      "change": "cambia",
+      "from": [
+        "art-40"
+      ],
+      "note": "Ordena los controles en tres grupos, que desarrollan los artículos 49 a 51. La norma técnica de referencia pasa a ser la ISO/IEC 27001."
+    },
+    "art-49": {
+      "change": "nuevo",
+      "note": "Lista los controles para las áreas donde se tratan datos personales."
+    },
+    "art-50": {
+      "change": "nuevo",
+      "note": "Lista los controles para los equipos, dentro y fuera de las instalaciones."
+    },
+    "art-51": {
+      "change": "cambia",
+      "from": [
+        "art-40"
+      ],
+      "note": "Las copias de respaldo se hacen al menos una vez por semana, salvo que no haya habido cambios en los datos."
+    },
+    "art-52": {
+      "change": "redaccion",
+      "from": [
+        "art-41"
+      ],
+      "note": "Solo cambia la redacción."
+    },
+    "art-53": {
+      "change": "cambia",
+      "from": [
+        "art-42"
+      ],
+      "note": "Añade que las llaves o mecanismos de apertura se asignan de manera formal."
+    },
+    "art-54": {
+      "change": "redaccion",
+      "from": [
+        "art-43"
+      ],
+      "note": "El título aclara que vale para la documentación automatizada y la no automatizada."
+    },
+    "art-55": {
+      "change": "redaccion",
+      "from": [
+        "art-44"
+      ],
+      "note": "El registro de accesos ya no remite a las directivas de la Autoridad."
+    },
+    "art-56": {
+      "change": "redaccion",
+      "from": [
+        "art-45"
+      ],
+      "note": "Añade el mal uso y la alteración a lo que hay que impedir."
+    },
+    "art-57": {
+      "change": "redaccion",
+      "from": [
+        "art-46"
+      ],
+      "note": "Solo cambia la redacción."
+    },
+    "art-58": {
+      "change": "nuevo",
+      "note": "Dice cuándo un documento presentado como prueba tiene fecha cierta."
+    },
+    "art-59": {
+      "change": "cambia",
+      "from": [
+        "art-89"
+      ],
+      "note": "Un código de conducta puesto en marcha antes del procedimiento sancionador cuenta como atenuante."
+    },
+    "art-60": {
+      "change": "cambia",
+      "from": [
+        "art-90"
+      ],
+      "note": "Ordena el contenido en 11 puntos y añade mecanismos para asegurar la confidencialidad."
+    },
+    "art-61": {
+      "change": "redaccion",
+      "from": [
+        "art-47"
+      ],
+      "note": "El texto es el mismo."
+    },
+    "art-62": {
+      "change": "redaccion",
+      "from": [
+        "art-48"
+      ],
+      "note": "El texto es el mismo."
+    },
+    "art-63": {
+      "change": "redaccion",
+      "from": [
+        "art-49"
+      ],
+      "note": "Solo cambia la redacción."
+    },
+    "art-64": {
+      "change": "cambia",
+      "from": [
+        "art-50"
+      ],
+      "note": "La solicitud también puede dirigirse al encargado, si le toca atenderla."
+    },
+    "art-65": {
+      "change": "redaccion",
+      "from": [
+        "art-51"
+      ],
+      "note": "Solo cambia la redacción."
+    },
+    "art-66": {
+      "change": "cambia",
+      "from": [
+        "art-52"
+      ],
+      "note": "Si la solicitud llega al encargado, debe trasladarla en un máximo de 3 días, o de inmediato si trabaja con la base de datos del titular."
+    },
+    "art-67": {
+      "change": "cambia",
+      "from": [
+        "art-53"
+      ],
+      "note": "Incluye al encargado. La prohibición de cobrar tarifas adicionales ahora se refiere a los bancos de datos de entidades públicas; ante los privados, el ejercicio sigue siendo gratuito."
+    },
+    "art-68": {
+      "change": "cambia",
+      "from": [
+        "art-54"
+      ],
+      "note": "Incluye al encargado. Ya no dice que la respuesta se limita a los datos que se pidieron."
+    },
+    "art-69": {
+      "change": "cambia",
+      "from": [
+        "art-55"
+      ],
+      "note": "Los plazos son los mismos: 8, 20 y 10 días. Ya no da 10 días más para entregar la información después de responder."
+    },
+    "art-70": {
+      "change": "cambia",
+      "from": [
+        "art-56"
+      ],
+      "note": "El plazo para responder se suspende mientras la persona completa su solicitud."
+    },
+    "art-71": {
+      "change": "redaccion",
+      "from": [
+        "art-57"
+      ],
+      "note": "Solo cambia la redacción."
+    },
+    "art-72": {
+      "change": "redaccion",
+      "from": [
+        "art-58"
+      ],
+      "note": "Solo cambia la redacción."
+    },
+    "art-73": {
+      "change": "cambia",
+      "from": [
+        "art-59"
+      ],
+      "note": "La respuesta negativa también debe indicar que se puede acudir al Poder Judicial con un hábeas data."
+    },
+    "art-74": {
+      "change": "cambia",
+      "from": [
+        "art-60"
+      ],
+      "note": "Ya no prevé que la respuesta se limite a la parte de la información que la persona pidió."
+    },
+    "art-75": {
+      "change": "cambia",
+      "from": [
+        "art-61"
+      ],
+      "note": "Lista lo que se puede pedir: qué datos se tratan, cómo y por qué se recopilaron, quién lo solicitó y a quién se transfieren. Lo demás queda fuera del derecho de acceso."
+    },
+    "art-76": {
+      "change": "nuevo",
+      "note": "Crea el derecho a recibir los propios datos en un formato de uso común y a llevarlos a otro responsable. Rige desde el 30 de setiembre de 2025."
+    },
+    "art-77": {
+      "change": "redaccion",
+      "from": [
+        "art-62"
+      ],
+      "note": "Solo cambia la redacción."
+    },
+    "art-78": {
+      "change": "cambia",
+      "from": [
+        "art-63"
+      ],
+      "note": "Debe comprender lo que lista el artículo 75. Antes se pedía la totalidad del registro de la persona."
+    },
+    "art-79": {
+      "change": "redaccion",
+      "from": [
+        "art-64"
+      ],
+      "note": "Solo cambia la redacción."
+    },
+    "art-80": {
+      "change": "redaccion",
+      "from": [
+        "art-65"
+      ],
+      "note": "El texto es casi idéntico."
+    },
+    "art-81": {
+      "change": "redaccion",
+      "from": [
+        "art-66"
+      ],
+      "note": "Solo cambia la redacción."
+    },
+    "art-82": {
+      "change": "cambia",
+      "from": [
+        "art-67"
+      ],
+      "note": "Precisa que los datos quedan bloqueados mientras se evalúa si se eliminan."
+    },
+    "art-83": {
+      "change": "redaccion",
+      "from": [
+        "art-68"
+      ],
+      "note": "Solo cambia la redacción."
+    },
+    "art-84": {
+      "change": "redaccion",
+      "from": [
+        "art-69"
+      ],
+      "note": "Solo cambia la redacción."
+    },
+    "art-85": {
+      "change": "redaccion",
+      "from": [
+        "art-70"
+      ],
+      "note": "Solo cambia la redacción."
+    },
+    "art-86": {
+      "change": "cambia",
+      "from": [
+        "art-71"
+      ],
+      "note": "Añade el derecho a oponerse a la publicidad en cualquier momento, salvo que haya un contrato previo que la sustente, y a pedir la desindexación de los datos en internet."
+    },
+    "art-87": {
+      "change": "cambia",
+      "from": [
+        "art-72"
+      ],
+      "note": "Reconoce el derecho a no ser objeto de decisiones, automatizadas o no, que afecten de manera significativa a la persona. Antes solo había que informarle."
+    },
+    "art-88": {
+      "change": "cambia",
+      "from": [
+        "art-73"
+      ],
+      "note": "La reclamación va ahora a la Dirección de Protección de Datos Personales, ya no a la Dirección General."
+    },
+    "art-89": {
+      "change": "cambia",
+      "from": [
+        "art-74"
+      ],
+      "note": "Añade los requisitos de la Ley 27444 y, cuando corresponda, documentos que acrediten la afectación."
+    },
+    "art-90": {
+      "change": "nuevo",
+      "note": "El reclamado tiene 15 días para contestar la reclamación."
+    },
+    "art-91": {
+      "change": "redaccion",
+      "from": [
+        "art-74"
+      ],
+      "note": "Los plazos son los mismos: 30 días, que pueden ampliarse por otros 30."
+    },
+    "art-92": {
+      "change": "cambia",
+      "from": [
+        "art-74"
+      ],
+      "note": "Ahora cabe apelar ante la Dirección General. Antes solo se podía pedir una reconsideración."
+    },
+    "art-93": {
+      "change": "nuevo",
+      "note": "Permite pedir medidas cautelares en cualquier etapa del procedimiento trilateral."
+    },
+    "art-94": {
+      "change": "redaccion",
+      "from": [
+        "art-75"
+      ],
+      "note": "Cambia el nombre de las oficinas a cargo. El plazo sigue siendo de 5 días."
+    },
+    "art-95": {
+      "change": "cambia",
+      "from": [
+        "art-98"
+      ],
+      "note": "La fiscalización ya no se define solo como el paso previo a una sanción: también busca prevenir y gestionar riesgos."
+    },
+    "art-96": {
+      "change": "cambia",
+      "from": [
+        "art-99"
+      ],
+      "note": "Remite a las facultades de fiscalización de la Ley 27444. Ya no menciona al Director General entre quienes la inician."
+    },
+    "art-97": {
+      "change": "nuevo",
+      "note": "Distingue la fiscalización presencial de la que se hace en gabinete, por medios digitales."
+    },
+    "art-98": {
+      "change": "redaccion",
+      "from": [
+        "art-100"
+      ],
+      "note": "Solo cambia la redacción."
+    },
+    "art-99": {
+      "change": "redaccion",
+      "from": [
+        "art-101"
+      ],
+      "note": "Cambia el nombre de la oficina a cargo."
+    },
+    "art-100": {
+      "change": "redaccion",
+      "from": [
+        "art-102"
+      ],
+      "note": "Añade una remisión a la Ley 27444 sobre las notificaciones."
+    },
+    "art-101": {
+      "change": "cambia",
+      "from": [
+        "art-103"
+      ],
+      "note": "Quien denuncia puede pedir que se reserve su identidad."
+    },
+    "art-102": {
+      "change": "redaccion",
+      "from": [
+        "art-104"
+      ],
+      "note": "Cambia el nombre de la oficina a cargo."
+    },
+    "art-103": {
+      "change": "cambia",
+      "from": [
+        "art-106",
+        "art-109"
+      ],
+      "note": "La visita se hace sin aviso previo, salvo excepciones. El acta ya no requiere dos testigos."
+    },
+    "art-104": {
+      "change": "cambia",
+      "from": [
+        "art-107",
+        "art-108"
+      ],
+      "note": "Reúne en uno los artículos 107 y 108. Ya no pide que la orden de visita sea motivada."
+    },
+    "art-105": {
+      "change": "cambia",
+      "from": [
+        "art-110"
+      ],
+      "note": "El acta indica también el tipo de fiscalización y la información requerida. Ya no incluye testigos."
+    },
+    "art-106": {
+      "change": "redaccion",
+      "from": [
+        "art-111"
+      ],
+      "note": "Cambia «naturaleza sistemática» por «reiteración»."
+    },
+    "art-107": {
+      "change": "redaccion",
+      "from": [
+        "art-112"
+      ],
+      "note": "Solo cambia la redacción."
+    },
+    "art-108": {
+      "change": "cambia",
+      "from": [
+        "art-105",
+        "art-113"
+      ],
+      "note": "El informe puede dar conformidad, recomendar mejoras, advertir, disponer medidas correctivas o proponer un procedimiento sancionador. El plazo sigue siendo de 90 días, ampliable por 45."
+    },
+    "art-109": {
+      "change": "redaccion",
+      "from": [
+        "art-114"
+      ],
+      "note": "Solo cambia la redacción."
+    },
+    "art-110": {
+      "change": "cambia",
+      "from": [
+        "art-115"
+      ],
+      "note": "Separa a quien investiga de quien sanciona: una dirección instruye y otra resuelve. Antes una misma dirección hacía ambas cosas."
+    },
+    "art-111": {
+      "change": "cambia",
+      "from": [
+        "art-116",
+        "art-117"
+      ],
+      "note": "El procedimiento empieza con la notificación de los cargos. El denunciante puede apelar si se archiva su denuncia."
+    },
+    "art-112": {
+      "change": "cambia",
+      "from": [
+        "art-119"
+      ],
+      "note": "Los cargos deben citar las normas que tipifican la infracción y llevan anexo el informe de fiscalización."
+    },
+    "art-113": {
+      "change": "cambia",
+      "from": [
+        "art-120"
+      ],
+      "note": "Reconocer la responsabilidad en los descargos cuenta como atenuante. Ya no fija requisitos para ofrecer peritos y testigos."
+    },
+    "art-114": {
+      "change": "redaccion",
+      "from": [
+        "art-121"
+      ],
+      "note": "Cambia el nombre de la oficina a cargo."
+    },
+    "art-115": {
+      "change": "cambia",
+      "from": [
+        "art-122"
+      ],
+      "note": "La instrucción termina con un informe en 50 días, ampliables por otros 50. El administrado tiene 5 días para responderlo."
+    },
+    "art-116": {
+      "change": "cambia",
+      "from": [
+        "art-122"
+      ],
+      "note": "La resolución también se notifica al denunciante. Ya no fija un plazo de 20 días para resolver."
+    },
+    "art-117": {
+      "change": "nuevo",
+      "note": "Dice qué multa se aplica cuando hay varias infracciones a la vez."
+    },
+    "art-118": {
+      "change": "cambia",
+      "from": [
+        "art-123"
+      ],
+      "note": "La reconsideración se resuelve en 15 días, ya no en 30. La apelación sigue en 30."
+    },
+    "art-119": {
+      "change": "cambia",
+      "from": [
+        "art-122"
+      ],
+      "note": "Da reglas para la audiencia de informe oral, presencial o virtual. Antes solo se decía que podía solicitarse."
+    },
+    "art-120": {
+      "change": "nuevo",
+      "note": "Protege la información confidencial del procedimiento, como el secreto bancario o comercial."
+    },
+    "art-121": {
+      "change": "cambia",
+      "from": [
+        "art-118"
+      ],
+      "note": "Añade las medidas cautelares y sus requisitos."
+    },
+    "art-122": {
+      "change": "cambia",
+      "from": [
+        "art-118"
+      ],
+      "note": "Lista las medidas correctivas posibles, como dejar de tratar los datos o eliminarlos."
+    },
+    "art-123": {
+      "change": "cambia",
+      "from": [
+        "art-125"
+      ],
+      "note": "Las multas se calculan con la metodología aprobada en 2020. La reincidencia pasó al artículo 135."
+    },
+    "art-124": {
+      "change": "nuevo",
+      "note": "Para aplicar el tope de la multa, el administrado puede acreditar sus ingresos del año anterior."
+    },
+    "art-125": {
+      "change": "cambia",
+      "from": [
+        "art-126"
+      ],
+      "note": "Lista cuatro atenuantes, entre ellos el código de conducta y la evaluación de impacto. Ya no dice que la multa puede bajar del rango de la Ley."
+    },
+    "art-126": {
+      "change": "redaccion",
+      "from": [
+        "art-127"
+      ],
+      "note": "Solo cambia la redacción."
+    },
+    "art-127": {
+      "change": "cambia",
+      "from": [
+        "art-128"
+      ],
+      "note": "El descuento del 40 % se mantiene, pero solo si no se apela."
+    },
+    "art-128": {
+      "change": "redaccion",
+      "from": [
+        "art-129"
+      ],
+      "note": "El texto es el mismo."
+    },
+    "art-129": {
+      "change": "redaccion",
+      "from": [
+        "art-130"
+      ],
+      "note": "Los registros de sanciones y medidas pasan a ser parte del Registro Nacional."
+    },
+    "art-130": {
+      "change": "cambia",
+      "from": [
+        "art-131"
+      ],
+      "note": "La multa coercitiva se impone sin requerimiento previo y puede duplicarse hasta 100 UIT si el incumplimiento sigue. No se puede impugnar."
+    },
+    "art-131": {
+      "change": "redaccion",
+      "from": [
+        "art-132"
+      ],
+      "note": "Repite la regla general. Las listas de infracciones pasaron a los artículos 132 a 134."
+    },
+    "art-132": {
+      "change": "cambia",
+      "from": [
+        "art-132-inc-1"
+      ],
+      "note": "Pasa de 6 a 9 infracciones. Entran informar de forma incompleta, responder fuera de plazo, no comunicar el flujo transfronterizo y no nombrar al Oficial. Sale la infracción general por contravenir la Ley."
+    },
+    "art-133": {
+      "change": "cambia",
+      "from": [
+        "art-132-inc-2"
+      ],
+      "note": "Pasa de 8 a 13 infracciones. Entran, entre otras, no comunicar un incidente de seguridad e impedir el ingreso de los fiscalizadores."
+    },
+    "art-134": {
+      "change": "cambia",
+      "from": [
+        "art-132-inc-3"
+      ],
+      "note": "Pasa de 5 a 4 infracciones. Entra tratar datos sensibles sin medidas de seguridad cuando causa un perjuicio. Salen no cesar en el tratamiento indebido y afectar otros derechos fundamentales."
+    },
+    "art-135": {
+      "change": "cambia",
+      "from": [
+        "art-133"
+      ],
+      "note": "Cambia la regla: reincidir agrava la multa. Antes, la tercera infracción en un mismo año subía de categoría."
+    },
+    "disposicion-complementaria-final-1": {
+      "change": "nuevo",
+      "note": "Fija desde cuándo rige cada parte: el 30 de marzo de 2025 en general, con fechas propias para el Oficial de Datos Personales y la portabilidad."
+    },
+    "disposicion-complementaria-final-2": {
+      "change": "nuevo",
+      "note": "La Autoridad dicta las normas complementarias."
+    },
+    "disposicion-complementaria-final-3": {
+      "change": "cambia",
+      "from": [
+        "disposicion-complementaria-final-1"
+      ],
+      "note": "La interoperabilidad pasa de la ONGEI a la Secretaría de Gobierno y Transformación Digital."
+    },
+    "disposicion-complementaria-final-4": {
+      "change": "nuevo",
+      "note": "Crea la plataforma digital «Yo cuido mis datos personales» para reclamaciones y denuncias."
+    },
+    "disposicion-complementaria-final-5": {
+      "change": "nuevo",
+      "note": "Encarga al Ministerio y a la Secretaría de Gobierno y Transformación Digital promover la cultura de protección de datos."
+    },
+    "disposicion-complementaria-final-6": {
+      "change": "nuevo",
+      "note": "La Autoridad responde consultas en 30 días."
+    },
+    "disposicion-complementaria-transitoria-1": {
+      "change": "nuevo",
+      "note": "Las infracciones cometidas antes de que rigiera este reglamento se juzgan con el de 2013."
+    },
+    "disposicion-complementaria-transitoria-2": {
+      "change": "nuevo",
+      "note": "Los procedimientos que ya estaban en trámite siguen con el reglamento de 2013."
+    }
+  },
+  "dropped": {
+    "art-7": "El nuevo reglamento no desarrolla este principio, que sigue en el artículo 5 de la Ley. Los requisitos del consentimiento están en los artículos 2 a 6.",
+    "art-8": "El nuevo reglamento no desarrolla este principio, que sigue en el artículo 6 de la Ley.",
+    "art-9": "El nuevo reglamento no desarrolla este principio, que sigue en el artículo 8 de la Ley.",
+    "art-10": "El nuevo reglamento no desarrolla este principio, que sigue en el artículo 9 de la Ley.",
+    "art-91": "Los códigos de conducta ya no se inscriben, así que este trámite desaparece.",
+    "art-92": "Los códigos de conducta ya no se inscriben, así que este trámite desaparece.",
+    "art-93": "Los códigos de conducta ya no se inscriben, así que este trámite desaparece.",
+    "art-94": "Los códigos de conducta ya no se inscriben, así que este trámite desaparece.",
+    "art-95": "Los códigos de conducta ya no se inscriben, así que este trámite desaparece.",
+    "art-96": "Los códigos de conducta ya no se inscriben, así que este trámite desaparece.",
+    "art-97": "Los códigos de conducta ya no se inscriben, así que este trámite desaparece.",
+    "art-124": "El nuevo reglamento no trae esta regla.",
+    "disposicion-complementaria-final-2": "El nuevo reglamento no trae esta disposición.",
+    "disposicion-complementaria-final-3": "El nuevo reglamento no trae esta disposición.",
+    "disposicion-complementaria-transitoria-1": "Era una regla para la entrada en vigencia de 2013.",
+    "disposicion-complementaria-transitoria-2": "Era una regla para la entrada en vigencia de 2013.",
+    "disposicion-complementaria-transitoria-3": "Era una regla para la entrada en vigencia de 2013."
+  }
+}

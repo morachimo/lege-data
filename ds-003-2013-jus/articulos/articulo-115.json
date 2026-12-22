@@ -1,0 +1,49 @@
+{
+  "id": "art-115",
+  "label": "Artículo 115",
+  "heading": {
+    "text": "Autoridades del procedimiento sancionador",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2013-05-08",
+      "norm": "original",
+      "text": [
+        "Para efectos de la aplicación de las normas sobre el procedimiento sancionador establecido en la Ley, las autoridades son:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-115-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2013-05-08",
+          "norm": "original",
+          "text": [
+            "1. El Director de la Dirección de Sanciones es la autoridad que instruye y resuelve, en primera instancia, sobre la existencia de infracción e imposición o no de sanciones y sobre obligaciones accesorias tendientes a la protección de los datos personales. Asimismo, es competente para conducir y desarrollar la fase de investigación, y es responsable de llevar a cabo las actuaciones necesarias para determinar las circunstancias de la comisión, o no, de los actos contrarios a lo establecido en la Ley y el presente reglamento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-115-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2013-05-08",
+          "norm": "original",
+          "text": [
+            "2. El Director General de Protección de Datos Personales resuelve en segunda y última instancia el procedimiento sancionador y su decisión agota la vía administrativa."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

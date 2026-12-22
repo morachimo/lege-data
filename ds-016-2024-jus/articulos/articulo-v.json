@@ -1,0 +1,44 @@
+{
+  "id": "art-v",
+  "label": "Artículo V",
+  "heading": {
+    "text": "Excepciones al ámbito de aplicación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-v-inc-1",
+      "label": "Párrafo 5.1",
+      "versions": [
+        {
+          "from": "2025-03-30",
+          "norm": "original",
+          "text": [
+            "5.1 Las disposiciones de la Ley y del presente Reglamento no son de aplicación a los siguientes supuestos:",
+            "1. El tratamiento de datos personales realizado por personas naturales para fines exclusivamente domésticos, personales o relacionados con su vida privada o familiar.",
+            "2. Los datos personales contenidos o destinados a ser contenidos en bancos de datos personales de la administración pública, solo en tanto la finalidad vigente del tratamiento resulte necesaria para el estricto cumplimiento de competencias asignadas por ley a las respectivas entidades públicas y siempre que tengan por objeto:",
+            "a) La defensa nacional,",
+            "b) La seguridad pública,",
+            "c) El desarrollo de actividades en materia penal para la investigación y represión del delito."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-v-inc-2",
+      "label": "Párrafo 5.2",
+      "versions": [
+        {
+          "from": "2025-03-30",
+          "norm": "original",
+          "text": [
+            "5.2 En el caso de que las entidades públicas referidas en el numeral 2 del párrafo 5.1. del presente artículo realicen el tratamiento de datos personales para una finalidad distinta a la vinculada al estricto cumplimiento de sus competencias, o para fines de archivo, administrativos, investigación histórica, científica o estadística, les es aplicable lo dispuesto en la Ley y en el presente Reglamento en lo pertinente."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "art-132",
+  "label": "Artículo 132",
+  "heading": {
+    "text": "Infracciones",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2017-09-16",
+      "norm": "ds-019-2017-jus",
+      "text": [
+        "Las infracciones a la Ley Nº 29733, Ley de Protección de Datos Personales, o su Reglamento se califican como leves, graves y muy graves y se sancionan con multa de acuerdo al artículo 39 de la citada Ley."
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-132-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2017-09-16",
+          "norm": "ds-019-2017-jus",
+          "text": [
+            "1. Son infracciones leves",
+            "a) Realizar tratamiento de datos personales incumpliendo las medidas de seguridad establecidas en la normativa sobre la materia.",
+            "b) Recopilar datos personales que no sean necesarios, pertinentes ni adecuados con relación a las finalidades determinadas, explícitas y lícitas para las que requieren ser obtenidos.",
+            "c) No modificar o rectificar los datos personales objeto de tratamiento cuando se tenga conocimiento de su carácter inexacto o incompleto.",
+            "d) No suprimir los datos personales objeto de tratamiento cuando hayan dejado de ser necesarios, pertinentes o adecuados para la finalidad para la cual fueron recopilados o cuando hubiese vencido el plazo para su tratamiento. En estos casos, no se configura la infracción cuando media procedimiento de anonimización o disociación.",
+            "e) No inscribir o actualizar en el Registro Nacional los actos establecidos en el artículo 34 de la Ley.",
+            "f) Dar tratamiento a los datos personales contraviniendo las disposiciones de la Ley y su Reglamento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-132-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2017-09-16",
+          "norm": "ds-019-2017-jus",
+          "text": [
+            "2. Son infracciones graves:",
+            "a) No atender, impedir u obstaculizar el ejercicio de los derechos del titular de datos personales de acuerdo a lo establecido en el Título III de la Ley Nº 29733 y su Reglamento.",
+            "b) Dar tratamiento a los datos personales sin el consentimiento libre, expreso, inequívoco, previo e informado del titular, cuando el mismo sea necesario conforme a lo dispuesto en la Ley Nº 29733 y su Reglamento.",
+            "c) Realizar tratamiento de datos personales sensibles incumpliendo las medidas de seguridad establecidas en la normativa sobre la materia.",
+            "d) Recopilar datos personales sensibles que no sean necesarios, pertinentes ni adecuados con relación a las finalidades determinadas, explícitas y lícitas para las que requieren ser obtenidos.",
+            "e) Utilizar los datos personales obtenidos lícitamente para finalidades distintas de aquellas que motivaron su recopilación, salvo que medie procedimiento de anonimización o disociación.",
+            "f) Obstruir el ejercicio de la función fiscalizadora de la Autoridad.",
+            "g) Incumplir la obligación de confidencialidad establecida en el artículo 17 de la Ley Nº 29733.",
+            "h) No inscribir o actualizar en el Registro Nacional los actos establecidos en el artículo 34 de la Ley Nº 29733, a pesar de haber sido requerido para ello por la Autoridad en el marco de un procedimiento sancionador."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-132-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "2017-09-16",
+          "norm": "ds-019-2017-jus",
+          "text": [
+            "3. Son infracciones muy graves:",
+            "a) Dar tratamiento a los datos personales contraviniendo las obligaciones contenidas en la Ley Nº 29733 y su Reglamento, cuando con ello se impida o se atente contra el ejercicio de otros derechos fundamentales.",
+            "b) Recopilar datos personales mediante medios fraudulentos, desleales o ilícitos.",
+            "c) Suministrar documentos o información falsa a la Autoridad.",
+            "d) No cesar en el indebido tratamiento de datos personales cuando existiese un previo requerimiento de la Autoridad como resultado de un procedimiento sancionador o de un procedimiento trilateral de tutela.",
+            "e) No cumplir con las medidas correctivas establecidas por la Autoridad como resultado de un procedimiento trilateral de tutela."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "ds-019-2017-jus",
+      "text": "Este artículo se añadió en 2017, cuando la lista de infracciones pasó de la Ley al reglamento."
+    }
+  ]
+}

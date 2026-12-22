@@ -1,0 +1,92 @@
+{
+  "id": "art-62",
+  "label": "Artículo 62",
+  "heading": {
+    "text": "Medios para el cumplimiento del derecho de acceso",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2013-05-08",
+      "norm": "original",
+      "text": [
+        "La información correspondiente al derecho de acceso, a opción del titular de los datos personales, podrá suministrarse por escrito, por medios electrónicos, telefónicos, de imagen u otro idóneo para tal fin.",
+        "El titular de los datos personales podrá optar a través de algunos o varios de las siguientes formas:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-62-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2013-05-08",
+          "norm": "original",
+          "text": [
+            "1. Visualización en sitio."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-62-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2013-05-08",
+          "norm": "original",
+          "text": [
+            "2. Escrito, copia, fotocopia o facsímil."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-62-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "2013-05-08",
+          "norm": "original",
+          "text": [
+            "3. Transmisión electrónica de la respuesta, siempre que esté garantizada la identidad del interesado y la confidencialidad, integridad y recepción de la información."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-62-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "2013-05-08",
+          "norm": "original",
+          "text": [
+            "4. Cualquier otra forma o medio que sea adecuado a la configuración o implantación material del banco de datos personales o a la naturaleza del tratamiento, establecido por el titular del banco de datos personales o responsable del tratamiento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-62-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2013-05-08",
+        "norm": "original",
+        "text": [
+          "Cualquiera sea la forma a emplear, el acceso debe ser en formato claro, legible e inteligible, sin utilizar claves o códigos que requieran de dispositivos mecánicos para su adecuada comprensión y en su caso acompañada de una explicación. Asimismo, el acceso debe ser en lenguaje accesible al conocimiento medio de la población, de los términos que se utilicen. Sin perjuicio de lo cual, con el objeto de usar los medios de comunicación más ecológicos disponibles en cada caso, el responsable del tratamiento podrá acordar con el titular el uso de medios de reproducción de la información distintos a los establecidos en el presente reglamento."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

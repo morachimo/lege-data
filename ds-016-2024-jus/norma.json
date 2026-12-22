@@ -1,0 +1,328 @@
+{
+  "id": "ds-016-2024-jus",
+  "title": "Reglamento de la Ley de Protección de Datos Personales",
+  "subtitle": "Decreto Supremo 016-2024-JUS",
+  "published": "2024-11-30",
+  "inForce": "2025-03-30",
+  "regulates": "ley-29733",
+  "replaces": "ds-003-2013-jus",
+  "structure": [
+    {
+      "id": "titulo-preliminar",
+      "kind": "titulo",
+      "label": "Título Preliminar",
+      "articles": [
+        "i",
+        "ii",
+        "iii",
+        "iv",
+        "v",
+        "vi",
+        "vii",
+        "viii",
+        "ix"
+      ]
+    },
+    {
+      "id": "titulo-1",
+      "kind": "titulo",
+      "label": "Título I",
+      "heading": "Tratamiento de datos personales",
+      "children": [
+        {
+          "id": "titulo-1-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Consentimiento",
+          "articles": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10"
+          ]
+        },
+        {
+          "id": "titulo-1-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Limitaciones al consentimiento",
+          "articles": [
+            "11"
+          ]
+        },
+        {
+          "id": "titulo-1-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "Transferencia de datos personales",
+          "articles": [
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21"
+          ]
+        },
+        {
+          "id": "titulo-1-cap-4",
+          "kind": "capitulo",
+          "label": "Capítulo IV",
+          "heading": "Tratamientos especiales de datos personales",
+          "articles": [
+            "22",
+            "23",
+            "24",
+            "25",
+            "26",
+            "27",
+            "28",
+            "29",
+            "30",
+            "31",
+            "32",
+            "33"
+          ]
+        },
+        {
+          "id": "titulo-1-cap-5",
+          "kind": "capitulo",
+          "label": "Capítulo V",
+          "heading": "Obligaciones en materia de tratamiento de datos personales",
+          "articles": [
+            "34",
+            "35",
+            "36",
+            "37",
+            "38",
+            "39",
+            "40",
+            "41",
+            "42",
+            "43",
+            "44",
+            "45"
+          ]
+        },
+        {
+          "id": "titulo-1-cap-6",
+          "kind": "capitulo",
+          "label": "Capítulo VI",
+          "heading": "Medidas de seguridad",
+          "articles": [
+            "46",
+            "47",
+            "48",
+            "49",
+            "50",
+            "51",
+            "52",
+            "53",
+            "54",
+            "55",
+            "56",
+            "57",
+            "58"
+          ]
+        },
+        {
+          "id": "titulo-1-cap-7",
+          "kind": "capitulo",
+          "label": "Capítulo VII",
+          "heading": "Códigos de conducta",
+          "articles": [
+            "59",
+            "60"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-2",
+      "kind": "titulo",
+      "label": "Título II",
+      "heading": "Derechos del titular de datos personales",
+      "children": [
+        {
+          "id": "titulo-2-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Disposiciones generales",
+          "articles": [
+            "61",
+            "62",
+            "63",
+            "64",
+            "65",
+            "66",
+            "67",
+            "68",
+            "69",
+            "70",
+            "71",
+            "72",
+            "73"
+          ]
+        },
+        {
+          "id": "titulo-2-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Disposiciones especiales",
+          "articles": [
+            "74",
+            "75",
+            "76",
+            "77",
+            "78",
+            "79",
+            "80",
+            "81",
+            "82",
+            "83",
+            "84",
+            "85",
+            "86",
+            "87"
+          ]
+        },
+        {
+          "id": "titulo-2-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "Procedimiento de tutela",
+          "articles": [
+            "88",
+            "89",
+            "90",
+            "91",
+            "92",
+            "93",
+            "94"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-3",
+      "kind": "titulo",
+      "label": "Título III",
+      "heading": "Infracciones y sanciones",
+      "children": [
+        {
+          "id": "titulo-3-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Fiscalización",
+          "articles": [
+            "95",
+            "96",
+            "97",
+            "98",
+            "99",
+            "100",
+            "101",
+            "102",
+            "103",
+            "104",
+            "105",
+            "106",
+            "107",
+            "108",
+            "109"
+          ]
+        },
+        {
+          "id": "titulo-3-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Procedimiento sancionador",
+          "articles": [
+            "110",
+            "111",
+            "112",
+            "113",
+            "114",
+            "115",
+            "116",
+            "117",
+            "118",
+            "119",
+            "120"
+          ]
+        },
+        {
+          "id": "titulo-3-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "Medidas administrativas",
+          "articles": [
+            "121",
+            "122"
+          ]
+        },
+        {
+          "id": "titulo-3-cap-4",
+          "kind": "capitulo",
+          "label": "Capítulo IV",
+          "heading": "Sanciones",
+          "articles": [
+            "123",
+            "124",
+            "125",
+            "126",
+            "127",
+            "128",
+            "129",
+            "130"
+          ]
+        },
+        {
+          "id": "titulo-3-cap-5",
+          "kind": "capitulo",
+          "label": "Capítulo V",
+          "heading": "Infracciones",
+          "articles": [
+            "131",
+            "132",
+            "133",
+            "134",
+            "135"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "disposiciones-complementarias-finales",
+      "kind": "disposiciones",
+      "heading": "Disposiciones complementarias finales",
+      "disposiciones": [
+        "disposicion-complementaria-final-1",
+        "disposicion-complementaria-final-2",
+        "disposicion-complementaria-final-3",
+        "disposicion-complementaria-final-4",
+        "disposicion-complementaria-final-5",
+        "disposicion-complementaria-final-6"
+      ]
+    },
+    {
+      "id": "disposiciones-complementarias-transitorias",
+      "kind": "disposiciones",
+      "heading": "Disposiciones complementarias transitorias",
+      "disposiciones": [
+        "disposicion-complementaria-transitoria-1",
+        "disposicion-complementaria-transitoria-2"
+      ]
+    }
+  ]
+}

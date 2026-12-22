@@ -1,0 +1,55 @@
+{
+  "id": "art-96",
+  "label": "Artículo 96",
+  "heading": {
+    "text": "Inicio de la actividad de fiscalización",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-96-inc-1",
+      "label": "Párrafo 96.1",
+      "versions": [
+        {
+          "from": "2025-03-30",
+          "norm": "original",
+          "text": [
+            "96.1 La actividad de fiscalización se inicia siempre de oficio como consecuencia de:",
+            "1. Iniciativa directa de la Dirección de Fiscalización e Instrucción; o,",
+            "2. Por denuncia de cualquier entidad pública, persona natural o jurídica."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-96-inc-2",
+      "label": "Párrafo 96.2",
+      "versions": [
+        {
+          "from": "2025-03-30",
+          "norm": "original",
+          "text": [
+            "96.2 En todos los casos, la Dirección de Fiscalización e Instrucción requiere al titular del banco de datos personales, al encargado o a quien resulte responsable, información relativa al tratamiento de datos personales o la documentación necesaria."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-96-inc-3",
+      "label": "Párrafo 96.3",
+      "versions": [
+        {
+          "from": "2025-03-30",
+          "norm": "original",
+          "text": [
+            "96.3 Para efectos de la actividad fiscalizadora, la Dirección de Fiscalización e Instrucción está facultada para ejecutar las actividades dispuestas en el artículo 228-B de la Ley Nº 27444, Ley del Procedimiento Administrativo General u otro que la sustituya."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

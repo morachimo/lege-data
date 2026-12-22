@@ -1,0 +1,27 @@
+{
+  "id": "art-133",
+  "label": "Artículo 133",
+  "heading": {
+    "text": "Graduación en caso de reincidencia",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2017-09-16",
+      "norm": "ds-019-2017-jus",
+      "text": [
+        "En caso de reincidencia en la comisión de dos (02) infracciones leves, en un mismo año, la tercera infracción leve se sanciona como una infracción grave.",
+        "En caso de reincidencia en la comisión de dos (02) infracciones graves, en un mismo año, la tercera infracción grave se sanciona como una infracción muy grave."
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "ds-019-2017-jus",
+      "text": "Este artículo se añadió en 2017."
+    }
+  ]
+}

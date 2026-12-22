@@ -1,0 +1,63 @@
+{
+  "id": "art-131",
+  "label": "Artículo 131",
+  "heading": {
+    "text": "Aplicación de multas coercitivas",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2013-05-08",
+      "norm": "original",
+      "text": [
+        "En caso de incumplimiento de obligaciones accesorias a la sanción de multa impuesta por infracción a la Ley y el presente reglamento, la Dirección de Sanciones podrá imponer multas coercitivas de acuerdo a la siguiente graduación:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-131-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2013-05-08",
+          "norm": "original",
+          "text": [
+            "1. Por incumplimiento de obligaciones accesorias a la sanción de multa impuestas por infracciones leves, la multa coercitiva será desde cero coma dos a dos Unidades Impositivas Tributarias (0,2 a 2 UIT)."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-131-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2013-05-08",
+          "norm": "original",
+          "text": [
+            "2. Por incumplimiento de obligaciones accesorias a la sanción de multa impuestas por infracciones graves, la multa coercitiva será de dos a seis Unidades Impositivas Tributarias (2 a 6 UIT)."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-131-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "2013-05-08",
+          "norm": "original",
+          "text": [
+            "3. Por incumplimiento de obligaciones accesorias a la sanción de multa impuestas por infracciones muy graves, la multa coercitiva será de seis a diez Unidades Impositivas Tributarias (6 a 10 UIT)."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}
