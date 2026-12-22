@@ -1,6 +1,6 @@
 # Formato de los datos
 
-Cada ley vive en su propia carpeta, que se llama igual que su dirección en el sitio: `constitucion/`, `ley-29733/`, `codigo-civil/`. La lista completa está en el [README](README.md). Todas siguen el mismo formato. Este es el de la Constitución:
+Cada ley vive en su propia carpeta, que se llama igual que su dirección en el sitio: `constitucion/`, `ley-29733/`, `codigo-civil/`. Todas siguen el mismo formato; lo propio de una ley (cómo se llaman sus listas, qué no se incluye, de dónde sale un texto) está en [`particularidades/`](particularidades), en un archivo con el nombre de su carpeta. El de los tres reglamentos del Congreso es uno solo. Este es el de la Constitución:
 
 ```
 constitucion/
@@ -126,50 +126,6 @@ El Código Civil y el Código Procesal Civil se reformaron artículo por artícu
 - Cuando el SPIJ no muestra la redacción anterior (el subcapítulo de expropiación, el artículo 1069 del Código Civil), la historia empieza en la primera versión conocida y su `note` lo dice.
 
 El Nuevo Código Procesal Constitucional sigue las dos primeras reglas, pero sus sumillas sí son parte de la ley: el Congreso las aprobó con el texto.
-
-### Código de los Niños y Adolescentes
-
-Sigue las reglas de los códigos y sus sumillas son oficiales, con dos diferencias:
-
-- Sus listas van por letras («a)», «b)»), así que las letras son `parts` («Inciso h», `art-75-inc-h`). Varias leyes cambiaron una sola letra.
-- El Decreto Legislativo 1348 derogó los capítulos III, V y VI del título II del libro cuarto (artículos 183 a 192 y 200 a 228), pero se siguen aplicando hasta que el código nuevo llegue a cada distrito judicial. El SPIJ los marca como derogados; aquí siguen vigentes, con una nota en cada artículo. Cuando el calendario termine, se les agrega la versión vacía.
-
-### Código Tributario
-
-Sus sumillas son oficiales. La historia de cada artículo empieza con el Decreto Legislativo 816 (1996) y pasa por los textos únicos ordenados de 1999 y 2013, que conservan los números.
-
-- El título preliminar no tiene artículos sino normas con números romanos. Cada una es un archivo de `disposiciones/` (`norma-vii.json`, «Norma VII»).
-- Los `parts` son letras o números («Inciso b», «Numeral 4»), según la lista de cada artículo. Los artículos 118, 119 y 102-G van enteros porque sus listas están dentro de otras.
-- Las disposiciones finales y transitorias llevan los números del texto único ordenado de 2013, que reunió las del código con las de las leyes que lo reformaron. La versión de cada una dice de qué norma viene.
-- No se incluyen las tablas de infracciones y sanciones, que son un anexo.
-- El Decreto Legislativo 1533 cambia el artículo 39, pero todavía no rige: el artículo tiene una nota.
-
-### Ley General de Sociedades
-
-Sus sumillas son oficiales, aunque la propia ley dice que son solo indicativas (primera disposición final).
-
-- Los `parts` son números o letras («Numeral 3», «Inciso b»), según la lista de cada artículo. La segunda lista del artículo 188, que agregó el Decreto Legislativo 1332, va en su párrafo final.
-- El título único de la sección primera del libro segundo no tiene nombre, así que sus artículos cuelgan de la sección.
-- El SPIJ repite en el artículo 262-H el texto del 262-I. Aquí el 262-H lleva el texto de la Ley 28370, que lo incorporó.
-
-### Ley 27444 y sus textos únicos ordenados
-
-Un texto único ordenado (TUO) no cambia la ley: reúne en un solo texto lo que dicen la ley y sus reformas. La carpeta `ley-27444/` cuenta la historia de cada artículo desde la ley de 2001.
-
-- Los artículos llevan el número de la ley, que es también el del TUO de 2026 (Decreto Supremo 006-2026-JUS). El TUO de 2019 (Decreto Supremo 004-2019-JUS) los había renumerado; ese número va en `numbers`.
-- El texto es el de la ley y sus reformas. Si el TUO corrigió una remisión («artículo 112» por «artículo 123»), una nota lo dice.
-- Los párrafos numerados («20.1») y las listas («5.») se llaman «Numeral». Lo que va debajo de un numeral («20.1.1», los literales y los párrafos sin número) queda como párrafos del mismo numeral. Los principios del artículo IV tienen un nivel más (`art-iv-inc-1-4`, «Numeral 1.4»).
-- Si el párrafo inicial de un artículo aparece o desaparece con una reforma (artículo 236-A), todas las versiones van completas en `versions`.
-- Los artículos 33 y 34 estuvieron derogados entre 2008 y 2016, mientras rigió la Ley del Silencio Administrativo: su historia tiene una versión vacía en el medio.
-
-### Reglamentos del Congreso bicameral
-
-Son tres normas separadas, aprobadas el mismo día: `reglamento-congreso/` (común a las dos cámaras), `reglamento-senado/` y `reglamento-camara-diputados/`. Sus sumillas son oficiales.
-
-- Sus listas van por letras, que se llaman «Literal» (`art-2-inc-a`). Las listas numeradas dentro de un literal quedan como párrafos del literal. Si un artículo tiene dos listas (artículo 131 del reglamento de Diputados, 134 del Senado), va completo en `versions`.
-- El Reglamento del Congreso rige desde el 27 de julio de 2026, salvo su primera disposición transitoria, que rige desde el día siguiente a su publicación.
-- Los de las cámaras rigen desde el día siguiente a la publicación de los resultados de las Elecciones Generales 2026. Se toma la proclamación de diputados y senadores, publicada el 24 de junio de 2026, y la fecha lleva `approx: true` porque la norma no dice qué publicación cuenta.
-- Cada cámara modifica su reglamento con una resolución legislativa propia (`kind`: `resolucion-legislativa`).
 
 ### Preámbulo, disposiciones y declaración
 
