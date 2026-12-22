@@ -1,0 +1,58 @@
+{
+  "id": "art-24",
+  "label": "Artículo 24",
+  "heading": {
+    "text": "Causas de despido por la conducta del trabajador",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1997-03-28",
+      "norm": "original",
+      "text": [
+        "Son causas justas de despido relacionadas con la conducta del trabajador:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-24-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "a) La comisión de falta grave;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-24-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "b) La condena penal por delito doloso;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-24-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "c) La inhabilitación del trabajador."
+          ]
+        }
+      ]
+    }
+  ]
+}

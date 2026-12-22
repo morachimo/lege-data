@@ -1,0 +1,136 @@
+{
+  "id": "art-29",
+  "label": "Artículo 29",
+  "heading": {
+    "text": "Despido nulo",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1997-03-28",
+      "norm": "original",
+      "text": [
+        "Es nulo el despido que tenga por motivo:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-29-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "a) La afiliación a un sindicato o la participación en actividades sindicales;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-29-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "b) Ser candidato a representante de los trabajadores o actuar o haber actuado en esa calidad;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-29-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "c) Presentar una queja o participar en un proceso contra el empleador ante las autoridades competentes, salvo que configure la falta grave contemplada en el inciso f) del Artículo 25;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-29-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "d) La discriminación por razón de sexo, raza, religión, opinión o idioma;"
+          ]
+        },
+        {
+          "from": "2012-12-25",
+          "norm": "ley-29973",
+          "text": [
+            "d) La discriminación por razón de sexo, raza, religión, opinión, idioma, discapacidad o de cualquier otra índole;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-29-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "e) El embarazo si el despido se produce dentro de los 90 días anteriores o posteriores al parto."
+          ]
+        },
+        {
+          "from": "1999-10-20",
+          "norm": "ley-27185",
+          "text": [
+            "e) El embarazo, si el despido se produce en cualquier momento del período de gestación o dentro de los 90 (noventa) días posteriores al parto. Se presume que el despido tiene por motivo el embarazo, si el empleador no acredita en este caso la existencia de causa justa para despedir.",
+            "Lo dispuesto en el presente inciso es aplicable siempre que el empleador hubiere sido notificado documentalmente del embarazo en forma previa al despido y no enerva la facultad del empleador de despedir por causa justa."
+          ]
+        },
+        {
+          "from": "2015-11-26",
+          "norm": "ley-30367",
+          "text": [
+            "e) El embarazo, el nacimiento y sus consecuencias o la lactancia, si el despido se produce en cualquier momento del periodo de gestación o dentro de los 90 (noventa) días posteriores al nacimiento. Se presume que el despido tiene por motivo el embarazo, el nacimiento y sus consecuencias o la lactancia, si el empleador no acredita en estos casos la existencia de causa justa para despedir.",
+            "Lo dispuesto en el presente inciso es aplicable siempre que el empleador hubiere sido notificado documentalmente del embarazo en forma previa al despido y no enerva la facultad del empleador de despedir por causa justa ."
+          ]
+        },
+        {
+          "from": "2021-04-02",
+          "norm": "ley-31152",
+          "text": [
+            "e) El embarazo, el nacimiento y sus consecuencias o la lactancia, si el despido se produce en cualquier momento del periodo de gestación o dentro de los 90 (noventa) días posteriores al nacimiento. Se presume que el despido tiene por motivo el embarazo, el nacimiento y sus consecuencias o la lactancia si el empleador no acredita en estos casos la existencia de causa justa para despedir.",
+            "La disposición establecida en este inciso es aplicable también a la trabajadora durante el periodo de prueba regulado en el artículo 10, así como a la que presta servicios bajo el régimen de tiempo parcial de cuatro o menos horas diarias, dispuesto en el artículo 4.",
+            "Lo dispuesto en el presente inciso es aplicable siempre que el empleador hubiere sido notificado documentalmente del embarazo en forma previa al despido y no enerva la facultad del empleador de despedir por causa justa ."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-29-inc-f",
+      "label": "Literal f",
+      "versions": [
+        {
+          "from": "2025-09-05",
+          "norm": "ley-32431",
+          "text": [
+            "f) El diagnóstico de cáncer, su tratamiento y los efectos derivados, incluso, si el trabajador presta servicios por menos de cuatro horas diarias, se encuentra en período de prueba o tiene la condición de confianza."
+          ],
+          "note": "La Ley 32431 agregó este literal al artículo 65 del Decreto Legislativo 728, Ley de Fomento del Empleo, que en este texto único ordenado es el artículo 29. El texto del SPIJ todavía no lo muestra; se copia de El Peruano."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "La lista no es la única: otras leyes declaran nulos otros despidos, como el que discrimina por ser portador del VIH (Ley 26626)."
+    }
+  ]
+}

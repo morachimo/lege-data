@@ -1,0 +1,58 @@
+{
+  "id": "art-110",
+  "label": "Artículo 110",
+  "heading": {
+    "text": "Modalidades empresariales promovidas",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1997-03-28",
+      "norm": "original",
+      "text": [
+        "Las modalidades empresariales que la presente Ley promoverá dentro del marco de los procesos de reconversión productiva, serán las siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-110-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "a) Microempresas y pequeñas empresas, conforme a la Ley de la materia;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-110-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "b) Programas de accionariado difundido; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-110-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "c) Cooperativas de Trabajadores."
+          ]
+        }
+      ]
+    }
+  ]
+}

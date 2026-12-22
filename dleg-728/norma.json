@@ -1,0 +1,426 @@
+{
+  "id": "dleg-728",
+  "title": "Ley de Productividad y Competitividad Laboral",
+  "subtitle": "Decreto Legislativo 728, texto único ordenado",
+  "published": "1997-03-27",
+  "inForce": "1997-03-28",
+  "checked": "2026-12-22",
+  "about": "Es el texto único ordenado del Decreto Legislativo 728, aprobado por el Decreto Supremo 003-97-TR. Reordena las reglas del decreto de 1991 y sus reformas anteriores; el historial de Lege empieza en 1997 y no muestra esos cambios.",
+  "headingsNote": "El texto oficial no trae sumillas.",
+  "structure": [
+    {
+      "id": "titulo-preliminar",
+      "kind": "titulo",
+      "label": "Título Preliminar",
+      "children": [
+        {
+          "id": "titulo-preliminar-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Principios fundamentales",
+          "articles": [
+            "1",
+            "2"
+          ]
+        },
+        {
+          "id": "titulo-preliminar-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Ámbito de aplicación y ejecución",
+          "articles": [
+            "3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-1",
+      "kind": "titulo",
+      "label": "Título I",
+      "heading": "Del contrato de trabajo",
+      "children": [
+        {
+          "id": "titulo-1-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Normas generales",
+          "articles": [
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ]
+        },
+        {
+          "id": "titulo-1-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Del período de prueba",
+          "articles": [
+            "10"
+          ]
+        },
+        {
+          "id": "titulo-1-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "De la suspensión del contrato de trabajo",
+          "articles": [
+            "11",
+            "12",
+            "13",
+            "14",
+            "15"
+          ]
+        },
+        {
+          "id": "titulo-1-cap-4",
+          "kind": "capitulo",
+          "label": "Capítulo IV",
+          "heading": "De la extinción",
+          "articles": [
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26",
+            "27",
+            "28",
+            "29",
+            "30",
+            "31",
+            "32",
+            "33"
+          ]
+        },
+        {
+          "id": "titulo-1-cap-5",
+          "kind": "capitulo",
+          "label": "Capítulo V",
+          "heading": "De los derechos del trabajador",
+          "articles": [
+            "34",
+            "35",
+            "36",
+            "37",
+            "38",
+            "39",
+            "40",
+            "41",
+            "42"
+          ]
+        },
+        {
+          "id": "titulo-1-cap-6",
+          "kind": "capitulo",
+          "label": "Capítulo VI",
+          "heading": "De las situaciones especiales",
+          "articles": [
+            "43",
+            "44",
+            "45"
+          ]
+        },
+        {
+          "id": "titulo-1-cap-7",
+          "kind": "capitulo",
+          "label": "Capítulo VII",
+          "heading": "De la terminación de la relación de trabajo por causas objetivas",
+          "articles": [
+            "46",
+            "47",
+            "48",
+            "49",
+            "50",
+            "51",
+            "52"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-2",
+      "kind": "titulo",
+      "label": "Título II",
+      "heading": "De los contratos de trabajo sujetos a modalidad",
+      "children": [
+        {
+          "id": "titulo-2-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Del ámbito de aplicación",
+          "articles": [
+            "53",
+            "54",
+            "55",
+            "56"
+          ]
+        },
+        {
+          "id": "titulo-2-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Contratos de naturaleza temporal",
+          "children": [
+            {
+              "id": "titulo-2-cap-2-sub-1",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 1",
+              "heading": "Contrato por inicio o incremento de actividad",
+              "articles": [
+                "57"
+              ]
+            },
+            {
+              "id": "titulo-2-cap-2-sub-2",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 2",
+              "heading": "Contrato por necesidades del mercado",
+              "articles": [
+                "58"
+              ]
+            },
+            {
+              "id": "titulo-2-cap-2-sub-3",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 3",
+              "heading": "Contrato por reconversión empresarial",
+              "articles": [
+                "59"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "titulo-2-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "Contratos de naturaleza accidental",
+          "children": [
+            {
+              "id": "titulo-2-cap-3-sub-1",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 1",
+              "heading": "Contrato ocasional",
+              "articles": [
+                "60"
+              ]
+            },
+            {
+              "id": "titulo-2-cap-3-sub-2",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 2",
+              "heading": "Contrato de suplencia",
+              "articles": [
+                "61"
+              ]
+            },
+            {
+              "id": "titulo-2-cap-3-sub-3",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 3",
+              "heading": "Contrato de emergencia",
+              "articles": [
+                "62"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "titulo-2-cap-4",
+          "kind": "capitulo",
+          "label": "Capítulo IV",
+          "heading": "Contratos para obra o servicio",
+          "children": [
+            {
+              "id": "titulo-2-cap-4-sub-1",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 1",
+              "heading": "Contrato para obra determinada o servicio específico",
+              "articles": [
+                "63"
+              ]
+            },
+            {
+              "id": "titulo-2-cap-4-sub-2",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 2",
+              "heading": "Contrato intermitente",
+              "articles": [
+                "64",
+                "65",
+                "66"
+              ]
+            },
+            {
+              "id": "titulo-2-cap-4-sub-3",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 3",
+              "heading": "Contrato de temporada",
+              "articles": [
+                "67",
+                "68",
+                "69",
+                "70",
+                "71"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "titulo-2-cap-5",
+          "kind": "capitulo",
+          "label": "Capítulo V",
+          "heading": "Requisitos formales para la validez de los contratos",
+          "articles": [
+            "72",
+            "73"
+          ]
+        },
+        {
+          "id": "titulo-2-cap-6",
+          "kind": "capitulo",
+          "label": "Capítulo VI",
+          "heading": "Normas comunes",
+          "articles": [
+            "74",
+            "75",
+            "76"
+          ]
+        },
+        {
+          "id": "titulo-2-cap-7",
+          "kind": "capitulo",
+          "label": "Capítulo VII",
+          "heading": "Desnaturalización de los contratos",
+          "articles": [
+            "77",
+            "78"
+          ]
+        },
+        {
+          "id": "titulo-2-cap-8",
+          "kind": "capitulo",
+          "label": "Capítulo VIII",
+          "heading": "Derechos y beneficios",
+          "articles": [
+            "79"
+          ]
+        },
+        {
+          "id": "titulo-2-cap-9",
+          "kind": "capitulo",
+          "label": "Capítulo IX",
+          "heading": "De los otros contratos sujetos a modalidad",
+          "articles": [
+            "80",
+            "81",
+            "82",
+            "83"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-3",
+      "kind": "titulo",
+      "label": "Título III",
+      "heading": "Capacitación laboral y productividad",
+      "articles": [
+        "84",
+        "85",
+        "86"
+      ]
+    },
+    {
+      "id": "titulo-4",
+      "kind": "titulo",
+      "label": "Título IV",
+      "heading": "Del trabajo a domicilio",
+      "articles": [
+        "87",
+        "88",
+        "89",
+        "90",
+        "91",
+        "92",
+        "93",
+        "94",
+        "95",
+        "96"
+      ]
+    },
+    {
+      "id": "titulo-5",
+      "kind": "titulo",
+      "label": "Título V",
+      "heading": "De las empresas especiales",
+      "children": [
+        {
+          "id": "titulo-5-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "De las empresas de servicios temporales",
+          "articles": [
+            "97",
+            "98",
+            "99",
+            "100",
+            "101",
+            "102",
+            "103"
+          ]
+        },
+        {
+          "id": "titulo-5-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "De las empresas de servicios complementarios",
+          "articles": [
+            "104",
+            "105",
+            "106"
+          ]
+        }
+      ],
+      "note": "Derogado por la Ley 27626, publicada el 9 de enero de 2002."
+    },
+    {
+      "id": "titulo-6",
+      "kind": "titulo",
+      "label": "Título VI",
+      "heading": "Programas de reconversión productiva para empresas del sector informal urbano",
+      "articles": [
+        "107",
+        "108",
+        "109",
+        "110",
+        "111",
+        "112"
+      ]
+    },
+    {
+      "id": "titulo-7",
+      "kind": "titulo",
+      "label": "Título VII",
+      "heading": "Disposiciones complementarias, transitorias y derogatorias",
+      "disposiciones": [
+        "disposicion-complementaria-1",
+        "disposicion-complementaria-2",
+        "disposicion-complementaria-3",
+        "disposicion-complementaria-4",
+        "disposicion-complementaria-5",
+        "disposicion-complementaria-6"
+      ]
+    }
+  ]
+}

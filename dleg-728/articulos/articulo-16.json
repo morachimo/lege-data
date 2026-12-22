@@ -1,0 +1,123 @@
+{
+  "id": "art-16",
+  "label": "Artículo 16",
+  "heading": {
+    "text": "Causas de extinción del contrato de trabajo",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1997-03-28",
+      "norm": "original",
+      "text": [
+        "Son causas de extinción del contrato de trabajo:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-16-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "a) El fallecimiento del trabajador o del empleador si es persona natural;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-16-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "b) La renuncia o retiro voluntario del trabajador;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-16-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "c) La terminación de la obra o servicio, el cumplimiento de la condición resolutoria y el vencimiento del plazo en los contratos legalmente celebrados bajo modalidad;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-16-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "d) El mutuo disenso entre trabajador y empleador;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-16-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "e) La invalidez absoluta permanente;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-16-inc-f",
+      "label": "Literal f",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "f) La jubilación;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-16-inc-g",
+      "label": "Literal g",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "g) El despido, en los casos y forma permitidos por la Ley;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-16-inc-h",
+      "label": "Literal h",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "h) La terminación de la relación laboral por causa objetiva, en los casos y forma permitidos por la presente Ley."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "art-101",
+  "label": "Artículo 101",
+  "heading": {
+    "text": "Autorización y control de funcionamiento",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1997-03-28",
+      "norm": "original",
+      "text": [
+        "El Ministerio de Trabajo y Promoción Social aprobará las solicitudes de autorización de funcionamiento de las empresas de servicios temporales que cumplan con los requisitos exigidos en esta Ley. El control y vigilancia de las mismas corresponde a la Dirección de Empleo y Formación Profesional del Ministerio de Trabajo y Promoción Social."
+      ]
+    },
+    {
+      "from": "2002-01-10",
+      "norm": "ley-27626",
+      "text": [],
+      "note": "La Ley 27626, de intermediación laboral, derogó todo el título de las empresas especiales."
+    }
+  ]
+}

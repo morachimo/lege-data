@@ -1,0 +1,24 @@
+{
+  "id": "art-99",
+  "label": "Artículo 99",
+  "heading": {
+    "text": "Usuarios y límite de trabajadores",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1997-03-28",
+      "norm": "original",
+      "text": [
+        "Se denomina usuario a toda persona natural o jurídica que contrate los servicios de las Empresas de Servicios Temporales.",
+        "El número de trabajadores que podrá prestar servicios a través de estas empresas, no excederá del cincuenta por ciento (50%) del total de trabajadores del usuario."
+      ]
+    },
+    {
+      "from": "2002-01-10",
+      "norm": "ley-27626",
+      "text": [],
+      "note": "La Ley 27626, de intermediación laboral, derogó todo el título de las empresas especiales."
+    }
+  ]
+}

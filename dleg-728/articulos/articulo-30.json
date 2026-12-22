@@ -1,0 +1,165 @@
+{
+  "id": "art-30",
+  "label": "Artículo 30",
+  "heading": {
+    "text": "Actos de hostilidad equiparables al despido",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1997-03-28",
+      "norm": "original",
+      "text": [
+        "Son actos de hostilidad equiparables al despido los siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-30-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "a) La falta de pago de la remuneración en la oportunidad correspondiente, salvo razones de fuerza mayor o caso fortuito debidamente comprobados por el empleador;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-30-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "b) La reducción inmotivada de la remuneración o de la categoría;"
+          ]
+        },
+        {
+          "from": "2017-12-28",
+          "norm": "ley-30709",
+          "text": [
+            "b) La reducción de la categoría y de la remuneración. Asimismo, el incumplimiento de requisitos objetivos para el ascenso del trabajador."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-30-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "c) El traslado del trabajador a lugar distinto de aquel en el que preste habitualmente servicios, con el propósito de ocasionarle perjuicio;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-30-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "d) La inobservancia de medidas de higiene y seguridad que pueda afectar o poner en riesgo la vida y la salud del trabajador;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-30-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "e) El acto de violencia o el faltamiento grave de palabra en agravio del trabajador o de su familia;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-30-inc-f",
+      "label": "Literal f",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "f) Los actos de discriminación por razón de sexo, raza, religión, opinión o idioma;"
+          ]
+        },
+        {
+          "from": "2012-12-25",
+          "norm": "ley-29973",
+          "text": [
+            "f) Los actos de discriminación por razón de sexo, raza, religión, opinión, idioma, discapacidad o de cualquier otra índole;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-30-inc-g",
+      "label": "Literal g",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "g) Los actos contra la moral, el hostigamiento sexual y todos aquellos que constituyan actitudes deshonestas que afecten la dignidad del trabajador."
+          ]
+        },
+        {
+          "from": "2003-02-28",
+          "norm": "ley-27942",
+          "text": [
+            "g) Los actos contra la moral y todos aquellos que afecten la dignidad del trabajador."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-30-inc-h",
+      "label": "Literal h",
+      "versions": [
+        {
+          "from": "2012-12-25",
+          "norm": "ley-29973",
+          "text": [
+            "h) La negativa injustificada de realizar ajustes razonables en el lugar de trabajo para los trabajadores con discapacidad."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-30-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1997-03-28",
+        "norm": "original",
+        "text": [
+          "El trabajador, antes de accionar judicialmente deberá emplazar por escrito a su empleador imputandole el acto de hostilidad correspondiente, otorgándole un plazo razonable no menor de seis días naturales para que, efectúe su descargo o enmiende su conducta, segun sea el caso."
+        ]
+      },
+      {
+        "from": "2003-02-28",
+        "norm": "ley-27942",
+        "text": [
+          "El trabajador, antes de accionar judicialmente deberá emplazar por escrito a su empleador imputandole el acto de hostilidad correspondiente, otorgándole un plazo razonable no menor de seis días naturales para que, efectúe su descargo o enmiende su conducta, segun sea el caso.",
+          "Los actos de hostigamiento sexual se investigan y sancionan conforme a la ley sobre la materia"
+        ]
+      }
+    ]
+  }
+}

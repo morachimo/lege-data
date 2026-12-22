@@ -1,0 +1,25 @@
+{
+  "id": "art-100",
+  "label": "Artículo 100",
+  "heading": {
+    "text": "Trabajadores de planta y destacados",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1997-03-28",
+      "norm": "original",
+      "text": [
+        "Los trabajadores vinculados a las empresas de servicios temporales son de dos categorías: trabajadores de planta y trabajadores destacados.",
+        "Los trabajadores de planta son los que desarrollan su actividad en las dependencies y actividades propias de las empresas de servicios temporales.",
+        "Trabajadores destacados son aquellos que la empresa de servicios temporales envía a las dependencias de sus usuarios a cumplir la tarea o servicio contratado por éstos."
+      ]
+    },
+    {
+      "from": "2002-01-10",
+      "norm": "ley-27626",
+      "text": [],
+      "note": "La Ley 27626, de intermediación laboral, derogó todo el título de las empresas especiales."
+    }
+  ]
+}

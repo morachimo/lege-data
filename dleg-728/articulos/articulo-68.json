@@ -1,0 +1,58 @@
+{
+  "id": "art-68",
+  "label": "Artículo 68",
+  "heading": {
+    "text": "Contenido escrito del contrato de temporada",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1997-03-28",
+      "norm": "original",
+      "text": [
+        "En los contratos de trabajo de temporada necesariamente deberá constar por escrito lo siguiente:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-68-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "a) La duración de la temporada;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-68-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "b) La naturaleza de la actividad de la empresa establecimiento o explotación; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-68-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "c) La naturaleza de las labores del trabajador."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "art-46",
+  "label": "Artículo 46",
+  "heading": {
+    "text": "Causas objetivas de cese colectivo",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1997-03-28",
+      "norm": "original",
+      "text": [
+        "Son causas objetivas para la terminación colectiva de los contratos de trabajo:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-46-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "a) El caso fortuito y la fuerza mayor;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-46-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "b) Los motivos económicos, tecnológicos, estructurales o análogos;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-46-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "c) La disolución y liquidación de la empresa, y la quiebra;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-46-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "d) La reestructuración patrimonial sujeta al Decreto Legislativo N° 845."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "El Decreto Legislativo 845 fue reemplazado en 2002 por la Ley 27809, Ley General del Sistema Concursal."
+    }
+  ]
+}

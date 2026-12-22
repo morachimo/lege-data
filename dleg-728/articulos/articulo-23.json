@@ -1,0 +1,65 @@
+{
+  "id": "art-23",
+  "label": "Artículo 23",
+  "heading": {
+    "text": "Causas de despido por la capacidad del trabajador",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1997-03-28",
+      "norm": "original",
+      "text": [
+        "Son causas justas de despido relacionadas con la capacidad del trabajador:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-23-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "a) El detrimento de la facultad física o mental o la ineptitud sobrevenida, determinante para el desempeño de sus tareas;"
+          ]
+        },
+        {
+          "from": "2012-12-25",
+          "norm": "ley-29973",
+          "text": [
+            "a) Las deficiencias físicas, intelectuales, mentales o sensoriales sobrevenidas cuando, realizados los ajustes razonables correspondientes, impiden el desempeño de sus tareas, siempre que no exista un puesto vacante al que el trabajador pueda ser transferido y que no implique riesgos para su seguridad y salud o la de terceros;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-23-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "b) El rendimiento deficiente en relación con la capacidad del trabajador y con el rendimiento promedio en labores y bajo condiciones similares;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-23-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "1997-03-28",
+          "norm": "original",
+          "text": [
+            "c) La negativa injustificada del trabajador a someterse a examen médico previamente convenido o establecido por Ley, determinantes de la relación laboral, o a cumplir las medidas profilácticas o curativas prescritas por el médico para evitar enfermedades o accidentes."
+          ]
+        }
+      ]
+    }
+  ]
+}
