@@ -1,0 +1,69 @@
+{
+  "id": "art-129",
+  "label": "Artículo 129",
+  "heading": {
+    "text": "Definición",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-129-inc-1",
+      "label": "Numeral 129.1",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "129.1 Consiste en promover la abstención del ejercicio de la acción penal o la separación del proceso del adolescente que ha cometido una infracción que no reviste mayor gravedad, procurando brindarle orientación especializada, dirigida a lograr su rehabilitación y reinserción social por medio de la aplicación de programas de orientación con enfoque restaurativo, cuya duración no excede de doce (12) meses."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-129-inc-2",
+      "label": "Numeral 129.2",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "129.2 El Fiscal o el Juez dispone la remisión del adolescente a programas de orientación con enfoque restaurativo, entendiéndose por tales al conjunto de actividades convenientemente estructuradas que tienen por objeto estimular y promover el desarrollo personal y de integración social del adolescente respecto del cual se ha dictado la remisión; estos programas son elaborados, ejecutados y supervisados por el Ministerio Público o las instituciones autorizadas por éste."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-129-inc-3",
+      "label": "Numeral 129.3",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "129.3 Para su aplicación se requiere el compromiso y aceptación expreso del adolescente, sus padres, tutores o responsables, en su participación a los programas a los que se disponga su remisión."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-129-inc-4",
+      "label": "Numeral 129.4",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "129.4 Si fuera el caso, la remisión procurará el resarcimiento del daño a quien hubiere sido perjudicado."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Se aplicará cuando el código llegue a cada distrito judicial, entre junio de 2027 y agosto de 2032; hasta entonces rige el Código de los Niños y Adolescentes."
+    }
+  ]
+}

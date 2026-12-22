@@ -1,0 +1,726 @@
+{
+  "id": "codigo-penal-adolescentes",
+  "title": "Código de Responsabilidad Penal de Adolescentes",
+  "subtitle": "Decreto Legislativo 1348",
+  "published": "2017-01-07",
+  "inForce": "2018-03-25",
+  "checked": "2026-12-22",
+  "inForceNote": "El código rige desde el 25 de marzo de 2018, al día siguiente de publicarse su reglamento. Desde entonces se aplican las reglas sobre las medidas socioeducativas y su ejecución (artículos 148 a 179), salvo el artículo 175-A, que espera que empiece a funcionar en cada distrito el Programa de Intervención Reforzada. Lo demás se aplica distrito por distrito según un calendario oficial (Decreto Supremo 007-2026-JUS): empieza en Lima Norte el 1 de junio de 2027 y termina el 1 de agosto de 2032. El egreso (artículos 180 a 183) rige en todo el país desde el 16 de diciembre de 2026.",
+  "structure": [
+    {
+      "id": "titulo-preliminar",
+      "kind": "titulo",
+      "label": "Título Preliminar",
+      "articles": [
+        "i",
+        "ii",
+        "iii",
+        "iv",
+        "v",
+        "vi",
+        "vii",
+        "viii",
+        "ix",
+        "x",
+        "xi",
+        "xii",
+        "xiii",
+        "xiv"
+      ]
+    },
+    {
+      "id": "sec-1",
+      "kind": "seccion",
+      "label": "Sección I",
+      "heading": "Disposiciones generales",
+      "articles": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ]
+    },
+    {
+      "id": "sec-2",
+      "kind": "seccion",
+      "label": "Sección II",
+      "heading": "Jurisdicción y competencia, sujetos procesales y órganos auxiliares",
+      "children": [
+        {
+          "id": "sec-2-titulo-1",
+          "kind": "titulo",
+          "label": "Título I",
+          "heading": "Jurisdicción y competencia",
+          "children": [
+            {
+              "id": "sec-2-titulo-1-cap-1",
+              "kind": "capitulo",
+              "label": "Capítulo I",
+              "heading": "Jurisdicción especializada",
+              "articles": [
+                "9",
+                "10",
+                "11",
+                "12"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-2-titulo-2",
+          "kind": "titulo",
+          "label": "Título II",
+          "heading": "Sujetos procesales",
+          "children": [
+            {
+              "id": "sec-2-titulo-2-cap-1",
+              "kind": "capitulo",
+              "label": "Capítulo I",
+              "heading": "El Ministerio Público",
+              "articles": [
+                "13",
+                "14",
+                "15"
+              ]
+            },
+            {
+              "id": "sec-2-titulo-2-cap-2",
+              "kind": "capitulo",
+              "label": "Capítulo II",
+              "heading": "La Policía especializada",
+              "articles": [
+                "16",
+                "17",
+                "18"
+              ]
+            },
+            {
+              "id": "sec-2-titulo-2-cap-3",
+              "kind": "capitulo",
+              "label": "Capítulo III",
+              "heading": "Adolescentes y defensa legal",
+              "articles": [
+                "19",
+                "20",
+                "21",
+                "22",
+                "23"
+              ]
+            },
+            {
+              "id": "sec-2-titulo-2-cap-4",
+              "kind": "capitulo",
+              "label": "Capítulo IV",
+              "heading": "Defensa técnica",
+              "articles": [
+                "24",
+                "25"
+              ]
+            },
+            {
+              "id": "sec-2-titulo-2-cap-5",
+              "kind": "capitulo",
+              "label": "Capítulo V",
+              "heading": "La víctima - el agraviado",
+              "articles": [
+                "26",
+                "27",
+                "28",
+                "29"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-2-titulo-3",
+          "kind": "titulo",
+          "label": "Título III",
+          "heading": "Órganos auxiliares",
+          "articles": [
+            "30",
+            "31"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-3",
+      "kind": "seccion",
+      "label": "Sección III",
+      "heading": "La actividad procesal",
+      "children": [
+        {
+          "id": "sec-3-titulo-1",
+          "kind": "titulo",
+          "label": "Título I",
+          "heading": "Preceptos generales",
+          "children": [
+            {
+              "id": "sec-3-titulo-1-cap-1",
+              "kind": "capitulo",
+              "label": "Capítulo I",
+              "heading": "Las actuaciones procesales",
+              "children": [
+                {
+                  "id": "sec-3-titulo-1-cap-1-sub-1",
+                  "kind": "subcapitulo",
+                  "label": "Subcapítulo I",
+                  "heading": "Las formalidades",
+                  "articles": [
+                    "32",
+                    "33"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-3-titulo-2",
+          "kind": "titulo",
+          "label": "Título II",
+          "heading": "Medidas de coerción procesal",
+          "children": [
+            {
+              "id": "sec-3-titulo-2-cap-1",
+              "kind": "capitulo",
+              "label": "Capítulo I",
+              "heading": "Preceptos generales",
+              "articles": [
+                "34",
+                "35",
+                "36",
+                "37",
+                "38"
+              ]
+            },
+            {
+              "id": "sec-3-titulo-2-cap-2",
+              "kind": "capitulo",
+              "label": "Capítulo II",
+              "heading": "La detención",
+              "articles": [
+                "39",
+                "40",
+                "41",
+                "42",
+                "43",
+                "44",
+                "45",
+                "46",
+                "47"
+              ]
+            },
+            {
+              "id": "sec-3-titulo-2-cap-3",
+              "kind": "capitulo",
+              "label": "Capítulo III",
+              "heading": "Suspensión preventiva de derechos",
+              "articles": [
+                "48",
+                "49",
+                "50"
+              ]
+            },
+            {
+              "id": "sec-3-titulo-2-cap-4",
+              "kind": "capitulo",
+              "label": "Capítulo IV",
+              "heading": "Internación preventiva",
+              "children": [
+                {
+                  "id": "sec-3-titulo-2-cap-4-sub-1",
+                  "kind": "subcapitulo",
+                  "label": "Subcapítulo I",
+                  "heading": "Disposiciones generales",
+                  "articles": [
+                    "51",
+                    "52",
+                    "53",
+                    "54",
+                    "55",
+                    "56"
+                  ]
+                },
+                {
+                  "id": "sec-3-titulo-2-cap-4-sub-2",
+                  "kind": "subcapitulo",
+                  "label": "Subcapítulo II",
+                  "heading": "Duración de la internación preventiva",
+                  "articles": [
+                    "57",
+                    "58"
+                  ]
+                },
+                {
+                  "id": "sec-3-titulo-2-cap-4-sub-3",
+                  "kind": "subcapitulo",
+                  "label": "Subcapítulo III",
+                  "heading": "Prolongación del plazo de la internación preventiva",
+                  "articles": [
+                    "59"
+                  ]
+                },
+                {
+                  "id": "sec-3-titulo-2-cap-4-sub-4",
+                  "kind": "subcapitulo",
+                  "label": "Subcapítulo IV",
+                  "heading": "Variación de la internación preventiva",
+                  "articles": [
+                    "60",
+                    "61",
+                    "62"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "sec-3-titulo-2-cap-5",
+              "kind": "capitulo",
+              "label": "Capítulo V",
+              "heading": "La comparecencia",
+              "articles": [
+                "63",
+                "64",
+                "65"
+              ]
+            },
+            {
+              "id": "sec-3-titulo-2-cap-6",
+              "kind": "capitulo",
+              "label": "Capítulo VI",
+              "heading": "Internación domiciliaria",
+              "articles": [
+                "66",
+                "67",
+                "68",
+                "69",
+                "70",
+                "71"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-4",
+      "kind": "seccion",
+      "label": "Sección IV",
+      "heading": "El proceso de responsabilidad penal adolescente",
+      "children": [
+        {
+          "id": "sec-4-titulo-1",
+          "kind": "titulo",
+          "label": "Título I",
+          "heading": "Disposiciones generales",
+          "articles": [
+            "72",
+            "73",
+            "74"
+          ]
+        },
+        {
+          "id": "sec-4-titulo-2",
+          "kind": "titulo",
+          "label": "Título II",
+          "heading": "La investigación preparatoria",
+          "children": [
+            {
+              "id": "sec-4-titulo-2-cap-1",
+              "kind": "capitulo",
+              "label": "Capítulo I",
+              "heading": "Los actos iniciales de la investigación",
+              "articles": [
+                "75",
+                "76",
+                "77",
+                "78",
+                "79",
+                "80"
+              ]
+            },
+            {
+              "id": "sec-4-titulo-2-cap-2",
+              "kind": "capitulo",
+              "label": "Capítulo II",
+              "heading": "Investigación preparatoria",
+              "articles": [
+                "81",
+                "82",
+                "83",
+                "84",
+                "85",
+                "86",
+                "87",
+                "88",
+                "89",
+                "90",
+                "91"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-4-titulo-3",
+          "kind": "titulo",
+          "label": "Título III",
+          "heading": "Etapa intermedia",
+          "children": [
+            {
+              "id": "sec-4-titulo-3-cap-1",
+              "kind": "capitulo",
+              "label": "Capítulo I",
+              "heading": "El sobreseimiento",
+              "articles": [
+                "92",
+                "93",
+                "94",
+                "95",
+                "96"
+              ]
+            },
+            {
+              "id": "sec-4-titulo-3-cap-2",
+              "kind": "capitulo",
+              "label": "Capítulo II",
+              "heading": "La acusación",
+              "articles": [
+                "97",
+                "98",
+                "99",
+                "100"
+              ]
+            },
+            {
+              "id": "sec-4-titulo-3-cap-3",
+              "kind": "capitulo",
+              "label": "Capítulo III",
+              "heading": "El auto de enjuiciamiento",
+              "articles": [
+                "101",
+                "102"
+              ]
+            },
+            {
+              "id": "sec-4-titulo-3-cap-4",
+              "kind": "capitulo",
+              "label": "Capítulo IV",
+              "heading": "El auto de citación a juicio",
+              "articles": [
+                "103"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sec-4-titulo-4",
+          "kind": "titulo",
+          "label": "Título IV",
+          "heading": "El juicio oral",
+          "children": [
+            {
+              "id": "sec-4-titulo-4-cap-1",
+              "kind": "capitulo",
+              "label": "Capítulo I",
+              "heading": "Disposiciones generales",
+              "articles": [
+                "104",
+                "105"
+              ]
+            },
+            {
+              "id": "sec-4-titulo-4-cap-2",
+              "kind": "capitulo",
+              "label": "Capítulo II",
+              "heading": "Desarrollo del juicio",
+              "articles": [
+                "106",
+                "107"
+              ]
+            },
+            {
+              "id": "sec-4-titulo-4-cap-3",
+              "kind": "capitulo",
+              "label": "Capítulo III",
+              "heading": "La actuación probatoria",
+              "articles": [
+                "108",
+                "109",
+                "110"
+              ]
+            },
+            {
+              "id": "sec-4-titulo-4-cap-4",
+              "kind": "capitulo",
+              "label": "Capítulo IV",
+              "heading": "Los alegatos finales",
+              "articles": [
+                "111",
+                "112",
+                "113",
+                "114",
+                "115"
+              ]
+            },
+            {
+              "id": "sec-4-titulo-4-cap-5",
+              "kind": "capitulo",
+              "label": "Capítulo V",
+              "heading": "Determinación de responsabilidad del adolescente",
+              "articles": [
+                "116"
+              ]
+            },
+            {
+              "id": "sec-4-titulo-4-cap-6",
+              "kind": "capitulo",
+              "label": "Capítulo VI",
+              "heading": "Audiencia sobre la medida socioeducativa y la reparación civil",
+              "articles": [
+                "117"
+              ]
+            },
+            {
+              "id": "sec-4-titulo-4-cap-7",
+              "kind": "capitulo",
+              "label": "Capítulo VII",
+              "heading": "Contenido de la sentencia",
+              "articles": [
+                "118",
+                "119",
+                "120",
+                "121"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-5",
+      "kind": "seccion",
+      "label": "Sección V",
+      "heading": "Proceso especial de terminación anticipada",
+      "articles": [
+        "122",
+        "123",
+        "124",
+        "125",
+        "126"
+      ]
+    },
+    {
+      "id": "sec-6",
+      "kind": "seccion",
+      "label": "Sección VI",
+      "heading": "Salidas alternativas al proceso",
+      "children": [
+        {
+          "id": "sec-6-titulo-1",
+          "kind": "titulo",
+          "label": "Título I",
+          "heading": "Disposiciones generales",
+          "articles": [
+            "127",
+            "128"
+          ]
+        },
+        {
+          "id": "sec-6-titulo-2",
+          "kind": "titulo",
+          "label": "Título II",
+          "heading": "Remisión",
+          "articles": [
+            "129",
+            "130",
+            "131",
+            "132",
+            "133",
+            "134",
+            "135",
+            "136"
+          ]
+        },
+        {
+          "id": "sec-6-titulo-3",
+          "kind": "titulo",
+          "label": "Título III",
+          "heading": "Acuerdo reparatorio",
+          "articles": [
+            "137",
+            "138",
+            "139",
+            "140",
+            "141"
+          ]
+        },
+        {
+          "id": "sec-6-titulo-4",
+          "kind": "titulo",
+          "label": "Título IV",
+          "heading": "Mecanismo restaurativo",
+          "articles": [
+            "142",
+            "143",
+            "144",
+            "145",
+            "146",
+            "147"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-7",
+      "kind": "seccion",
+      "label": "Sección VII",
+      "heading": "Medidas socioeducativas",
+      "children": [
+        {
+          "id": "sec-7-titulo-1",
+          "kind": "titulo",
+          "label": "Título I",
+          "heading": "Disposiciones generales",
+          "articles": [
+            "148",
+            "149",
+            "150",
+            "151",
+            "152",
+            "153",
+            "154",
+            "155"
+          ]
+        },
+        {
+          "id": "sec-7-titulo-2",
+          "kind": "titulo",
+          "label": "Título II",
+          "heading": "Tipos de medidas socioeducativas",
+          "articles": [
+            "156",
+            "156-a",
+            "157"
+          ],
+          "children": [
+            {
+              "id": "sec-7-titulo-2-cap-1",
+              "kind": "capitulo",
+              "label": "Capítulo I",
+              "heading": "Medidas socioeducativas no privativas de libertad",
+              "articles": [
+                "158",
+                "159",
+                "160",
+                "161"
+              ]
+            },
+            {
+              "id": "sec-7-titulo-2-cap-2",
+              "kind": "capitulo",
+              "label": "Capítulo II",
+              "heading": "Medida socioeducativa privativa de libertad",
+              "articles": [
+                "162",
+                "163",
+                "163-a",
+                "164",
+                "165",
+                "166",
+                "166-a",
+                "166-b",
+                "167"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-8",
+      "kind": "seccion",
+      "label": "Sección VIII",
+      "heading": "Ejecución de las medidas socioeducativas",
+      "children": [
+        {
+          "id": "sec-8-titulo-1",
+          "kind": "titulo",
+          "label": "Título I",
+          "heading": "Disposiciones generales",
+          "articles": [
+            "168",
+            "169",
+            "170",
+            "171",
+            "172",
+            "172-a",
+            "173",
+            "174",
+            "174-a",
+            "175",
+            "175-a",
+            "176"
+          ]
+        },
+        {
+          "id": "sec-8-titulo-2",
+          "kind": "titulo",
+          "label": "Título II",
+          "heading": "Condiciones de la privación de libertad durante la internación",
+          "articles": [
+            "177",
+            "178",
+            "179"
+          ]
+        },
+        {
+          "id": "sec-8-titulo-3",
+          "kind": "titulo",
+          "label": "Título III",
+          "heading": "Egreso del adolescente",
+          "articles": [
+            "180",
+            "181",
+            "181-a",
+            "182",
+            "183"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "disposiciones-complementarias-finales",
+      "kind": "disposiciones",
+      "heading": "Disposiciones complementarias finales",
+      "disposiciones": [
+        "disposicion-complementaria-final-1",
+        "disposicion-complementaria-final-2",
+        "disposicion-complementaria-final-3",
+        "disposicion-complementaria-final-4",
+        "disposicion-complementaria-final-5",
+        "disposicion-complementaria-final-6"
+      ]
+    },
+    {
+      "id": "disposicion-complementaria-transitoria",
+      "kind": "disposiciones",
+      "heading": "Disposición complementaria transitoria",
+      "disposiciones": [
+        "disposicion-complementaria-transitoria-unica"
+      ]
+    },
+    {
+      "id": "disposicion-complementaria-derogatoria",
+      "kind": "disposiciones",
+      "heading": "Disposición complementaria derogatoria",
+      "disposiciones": [
+        "disposicion-complementaria-derogatoria-unica"
+      ]
+    }
+  ]
+}

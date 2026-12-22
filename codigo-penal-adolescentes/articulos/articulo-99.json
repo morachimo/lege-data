@@ -1,0 +1,69 @@
+{
+  "id": "art-99",
+  "label": "Artículo 99",
+  "heading": {
+    "text": "Audiencia Preliminar",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-99-inc-1",
+      "label": "Numeral 99.1",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "99.1 Presentados los escritos y requerimientos de los sujetos, el Juez señala día y hora para la realización de una audiencia preliminar, la que debe fijarse dentro de un plazo no menor de cinco (05) ni mayor de diez (10) días. Para la instalación de la audiencia es obligatoria la presencia del Fiscal y el defensor del adolescente. No pueden actuarse diligencias de investigación o de prueba específicas, salvo el trámite de prueba anticipada y la presentación de prueba documental, para decidir cualquiera de las solicitudes señaladas en el artículo anterior."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-99-inc-2",
+      "label": "Numeral 99.2",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "99.2 La audiencia es dirigida por el Juez de la Investigación Preparatoria y durante su realización, salvo lo dispuesto en este numeral no se admitirá la presentación de escritos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-99-inc-3",
+      "label": "Numeral 99.3",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "99.3 Instalada la audiencia, el Juez otorga la palabra por un tiempo breve y por su orden al Fiscal, a la defensa del actor civil, así como del adolescente y el tercero, los que debaten sobre la procedencia o admisibilidad de cada una de las cuestiones planteadas y la pertinencia de la prueba ofrecida. El Fiscal puede en la misma audiencia, presentando el escrito respectivo, modificar, aclarar o integrar la acusación en lo que no sea sustancial; en tanto no modifique los hechos y no coloque al adolescente en un estado de indefensión, el Juez, en ese mismo acto corre traslado a los demás sujetos procesales concurrentes para su absolución inmediata."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-99-inc-4",
+      "label": "Numeral 99.4",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "99.4 El Juez, bajo sanción de nulidad, debe explicar al adolescente la modificación, aclaración o integración en la acusación, conforme el numeral anterior."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Se aplicará cuando el código llegue a cada distrito judicial, entre junio de 2027 y agosto de 2032; hasta entonces rige el Código de los Niños y Adolescentes."
+    }
+  ]
+}

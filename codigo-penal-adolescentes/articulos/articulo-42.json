@@ -1,0 +1,43 @@
+{
+  "id": "art-42",
+  "label": "Artículo 42",
+  "heading": {
+    "text": "Motivación del auto de detención",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-42-inc-1",
+      "label": "Numeral 42.1",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "42.1 El auto de detención preliminar debe contener los datos de identidad del adolescente, la exposición sucinta de los hechos objeto de imputación, los fundamentos de hecho y de derecho, con mención expresa de las normas legales aplicables."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-42-inc-2",
+      "label": "Numeral 42.2",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "42.2 La orden de detención debe ser puesta en conocimiento de la Policía a la brevedad posible, quien la ejecutará de inmediato. Cuando se presenten circunstancias extraordinarias puede ordenarse el cumplimiento de la detención por correo electrónico, facsímil, telefónicamente u otro medio de comunicación válido que garantice la veracidad del mandato judicial. En todos estos casos la comunicación debe contener los datos de identidad personal del adolescente, conforme a lo indicado en el numeral dos del artículo anterior."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Se aplicará cuando el código llegue a cada distrito judicial, entre junio de 2027 y agosto de 2032; hasta entonces rige el Código de los Niños y Adolescentes."
+    }
+  ]
+}

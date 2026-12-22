@@ -1,0 +1,50 @@
+{
+  "id": "art-158",
+  "label": "Artículo 158",
+  "heading": {
+    "text": "Amonestación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-158-inc-1",
+      "label": "Numeral 158.1",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "158.1 La amonestación consiste en la llamada de atención que hace el Juez, oralmente, al adolescente exhortándolo a cumplir con las normas de convivencia social. Debe ser clara y directa, de manera que el adolescente y los responsables de su conducta comprendan la ilicitud de los hechos cometidos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-158-inc-2",
+      "label": "Numeral 158.2",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "158.2 La amonestación puede alcanzar a los padres, tutores o responsables del adolescente, cuando corresponda. En tales casos, el Juez extiende la llamada de atención oralmente, comprometiéndolos a que ejerzan mayor control sobre la conducta del adolescente y advirtiéndoles de las consecuencias jurídicas de reiterarse la infracción."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-158-inc-3",
+      "label": "Numeral 158.3",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "158.3 La ejecución de la amonestación queda condicionada al cumplimiento de las medidas accesorias, las que pueden ser dictadas por un plazo no mayor de seis (06) meses."
+          ]
+        }
+      ]
+    }
+  ]
+}

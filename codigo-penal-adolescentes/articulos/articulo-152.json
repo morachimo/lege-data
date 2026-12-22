@@ -1,0 +1,37 @@
+{
+  "id": "art-152",
+  "label": "Artículo 152",
+  "heading": {
+    "text": "Control",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-152-inc-1",
+      "label": "Numeral 152.1",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "152.1 El Juez de juzgamiento debe controlar periódicamente, la evolución de la medida socioeducativa impuesta, a fin de que el desarrollo de la misma no afecte el proceso de reinserción social del adolescente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-152-inc-2",
+      "label": "Numeral 152.2",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "152.2 Adicionalmente a los informes periódicos previstos en el Código, cuando el adolescente infractor incumple injustificada y reiteradamente la medida socioeducativa impuesta, el Equipo Técnico Interdisciplinario del Centro Juvenil o el Servicio de Orientación al Adolescente informa de inmediato al Juez de Juzgamiento y al Fiscal."
+          ]
+        }
+      ]
+    }
+  ]
+}

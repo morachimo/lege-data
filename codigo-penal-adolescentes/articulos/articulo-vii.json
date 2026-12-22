@@ -1,0 +1,56 @@
+{
+  "id": "art-vii",
+  "label": "Artículo VII",
+  "heading": {
+    "text": "Debido Proceso",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-vii-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "1. Todo adolescente tiene el derecho inviolable e irrestricto a que se le informe de sus derechos, a que se le comunique de inmediato y detalladamente la imputación formulada en su contra y a ser asistido por un abogado defensor de su elección o, en su caso, por un defensor público desde que es citado o detenido por la autoridad competente. También tiene derecho a que se le conceda un tiempo razonable para que prepare su defensa; a ejercer su autodefensa material; a intervenir, en plena igualdad, en la actividad probatoria; y, en las condiciones previstas por la Ley, a utilizar los medios de prueba pertinentes. El ejercicio del derecho de defensa se extiende a todo estado y grado del procedimiento, en la forma y oportunidad que la Ley señala."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-vii-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "2. Ningún adolescente puede ser obligado o inducido a declarar o a reconocer responsabilidad contra sí mismo o los miembros de su grupo familiar, compuesto por los cónyuges, ex cónyuges, convivientes, ex convivientes; padrastros, madrastras; ascendientes y descendientes; los parientes colaterales de los cónyuges y convivientes hasta el cuarto grado de consanguinidad y segundo de afinidad; y a quienes, sin tener cualquiera de las condiciones antes señaladas, habitan en el mismo hogar, siempre que no medien relaciones contractuales o laborales; y quienes hayan procreado hijos en común, independientemente que convivan o no, al momento de producirse la violencia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-vii-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "3. El proceso de responsabilidad penal del adolescente garantiza, también, el ejercicio de los derechos de información y de participación procesal al agraviado o perjudicado por la infracción. Las autoridades de la Administración de Justicia, están obligadas a velar por su protección y a brindarle un trato acorde con su condición."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Se aplicará cuando el código llegue a cada distrito judicial, entre junio de 2027 y agosto de 2032; hasta entonces rige el Código de los Niños y Adolescentes."
+    }
+  ]
+}

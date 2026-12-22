@@ -1,0 +1,73 @@
+{
+  "id": "art-109",
+  "label": "Artículo 109",
+  "heading": {
+    "text": "Declaración del adolescente",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-109-inc-1",
+      "label": "Numeral 109.1",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "109.1 Si el adolescente se abstiene de declarar total o parcialmente, el Juez le informa que, aunque no declare el juicio continuará, y se leen sus anteriores declaraciones prestadas ante el Fiscal."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-109-inc-2",
+      "label": "Numeral 109.2",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "109.2 Si el adolescente acepta, se sujeta a las siguientes reglas:",
+            "1. Aporta libre y oralmente relatos, aclaraciones y explicaciones sobre su caso;",
+            "2. El interrogatorio se orienta a aclarar las circunstancias del caso;",
+            "3. El interrogatorio está sujeto a que las preguntas que se formulen sean directas, claras, pertinentes y útiles; y",
+            "4. No son admisibles preguntas repetidas salvo la evidente necesidad de una respuesta aclaratoria. Tampoco están permitidas preguntas capciosas, impertinentes y las que contengan respuestas sugeridas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-109-inc-3",
+      "label": "Numeral 109.3",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "109.3 El Juez ejerce puntualmente sus poderes de dirección y declara, de oficio o a solicitud de parte, inadmisible las preguntas prohibidas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-109-inc-4",
+      "label": "Numeral 109.4",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "109.4 El último en intervenir es el abogado del acusado sometido a interrogatorio."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Se aplicará cuando el código llegue a cada distrito judicial, entre junio de 2027 y agosto de 2032; hasta entonces rige el Código de los Niños y Adolescentes."
+    }
+  ]
+}

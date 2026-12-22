@@ -1,0 +1,80 @@
+{
+  "id": "art-172-a",
+  "label": "Artículo 172-A",
+  "heading": {
+    "text": "Talleres productivos",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2024-09-29",
+      "norm": "dleg-1673",
+      "text": [
+        "Los adolescentes tienen acceso a programas de reinserción socio laboral de acuerdo a su formación o aptitudes personales, a través de talleres productivos a cargo del Centro Juvenil.",
+        "En el desarrollo de los talleres productivos, se consideran las siguientes disposiciones:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-172-a-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2024-09-29",
+          "norm": "dleg-1673",
+          "text": [
+            "1. Los talleres productivos son administrados por los Centros Juveniles."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-172-a-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2024-09-29",
+          "norm": "dleg-1673",
+          "text": [
+            "2. El encargado del Programa de Asistencia Post Internación promueve el acceso a los talleres productivos con las redes aliadas para los adolescentes que participan voluntariamente del citado Programa."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-172-a-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "2024-09-29",
+          "norm": "dleg-1673",
+          "text": [
+            "3. La autoridad a cargo de los Centros Juveniles promueve la comercialización de los productos elaborados en los talleres productivos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-172-a-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "2024-09-29",
+          "norm": "dleg-1673",
+          "text": [
+            "4. La autoridad a cargo de los Centros Juveniles podrá establecer alianzas estratégicas con el sector público y/o privado para la implementación y/o desarrollo de los talleres productivos, previa suscripción de convenios y/o acuerdos de cooperación interinstitucional, según corresponda."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "dleg-1756",
+      "text": "El Decreto Legislativo 1756 cambia en el numeral 2 el nombre del programa por «Programa de Asistencia Posterior al Egreso». El cambio todavía no rige: espera una resolución del Programa Nacional de Centros Juveniles."
+    }
+  ]
+}

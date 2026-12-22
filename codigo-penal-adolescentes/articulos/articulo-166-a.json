@@ -1,0 +1,37 @@
+{
+  "id": "art-166-a",
+  "label": "Artículo 166-A",
+  "heading": {
+    "text": "Casos especiales de traslado del interno mayor de 18 años a un Establecimiento Penitenciario",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-166-a-inc-1",
+      "label": "Numeral 166-A.1",
+      "versions": [
+        {
+          "from": "2024-09-29",
+          "norm": "dleg-1673",
+          "text": [
+            "166-A.1 El interno mayor de 18 años, que durante el cumplimiento de una medida socioeducativa, reciba sentencia condenatoria de pena privativa de libertad efectiva por la comisión de un ilícito penal debe ser trasladado a un establecimiento penitenciario, por disposición del juez penal."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-166-a-inc-2",
+      "label": "Numeral 166-A.2",
+      "versions": [
+        {
+          "from": "2024-09-29",
+          "norm": "dleg-1673",
+          "text": [
+            "166-A.2 Dicha medida es aplicable para los casos de aquellos que tienen la condición de no habido o de fugado del centro juvenil."
+          ]
+        }
+      ]
+    }
+  ]
+}

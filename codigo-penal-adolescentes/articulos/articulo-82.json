@@ -1,0 +1,74 @@
+{
+  "id": "art-82",
+  "label": "Artículo 82",
+  "heading": {
+    "text": "Formalización y continuación de la Investigación Preparatoria",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-82-inc-1",
+      "label": "Numeral 82.1",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "82.1 Si de la denuncia, del Informe Policial o de las Diligencias Preliminares, aparecen indicios reveladores de la existencia de una infracción, que la acción penal no ha prescrito, que se ha individualizado al adolescente imputado y que, si fuera el caso, se han satisfecho los requisitos de procedencia el Fiscal dispone la formalización y la continuación de la Investigación Preparatoria."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-82-inc-2",
+      "label": "Numeral 82.2",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "82.2 La disposición de formalización contiene:",
+            "1. Datos de identificación plena del adolescente;",
+            "2. Los hechos y la tipificación específica correspondiente. El Fiscal puede, si fuera el caso, consignar tipificaciones alternativas al hecho objeto de investigación, indicando los motivos de esa calificación;",
+            "3. El nombre del agraviado, si fuera posible;",
+            "4. Las diligencias que de inmediato deban actuarse; y,",
+            "5. Las medidas de coerción procesal personales o reales, que, de ser el caso, se requiere para el adolescente, contando para ello con el informe del Equipo Técnico Interdisciplinario, que la sustente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-82-inc-3",
+      "label": "Numeral 82.3",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "82.3 El Fiscal notifica, adjuntando la copia respectiva, la Disposición de formalización al Juez de la Investigación Preparatoria, al adolescente y al denunciante."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-82-inc-4",
+      "label": "Numeral 82.4",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "82.4 El Fiscal, si considera que las diligencias actuadas preliminarmente establecen suficientemente la realidad de la infracción y la intervención del adolescente imputado en su comisión, puede formular directamente acusación."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Se aplicará cuando el código llegue a cada distrito judicial, entre junio de 2027 y agosto de 2032; hasta entonces rige el Código de los Niños y Adolescentes."
+    }
+  ]
+}

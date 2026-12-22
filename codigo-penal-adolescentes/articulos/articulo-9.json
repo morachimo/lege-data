@@ -1,0 +1,152 @@
+{
+  "id": "art-9",
+  "label": "Artículo 9",
+  "heading": {
+    "text": "Juez de Investigación Preparatoria del Adolescente",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2018-03-25",
+      "norm": "original",
+      "text": [
+        "Durante la Investigación Preparatoria y la Etapa Intermedia, el Juez de Investigación Preparatoria del Adolescente, es competente para:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-9-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "a. Conocer las cuestiones planteadas por los sujetos procesales durante la Investigación Preparatoria."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-9-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "b. Imponer, modificar o hacer cesar las medidas limitativas de derechos impuestas al adolescente durante la Investigación Preparatoria."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-9-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "c. Realizar el control del plazo de la detención policial que fuera requerido por el adolescente o su abogado defensor, cuando se trate de los delitos de Tráfico Ilícito de Drogas, Terrorismo y Espionaje."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-9-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "d. Realizar el procedimiento para la actuación de la prueba anticipada."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-9-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "e. Aplicar la remisión judicial o el acuerdo reparatorio como salidas alternativas al proceso."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-9-inc-f",
+      "label": "Literal f",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "f. Llevar a cabo el procedimiento especial de Terminación Anticipada."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-9-inc-g",
+      "label": "Literal g",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "g. Conducir la Etapa Intermedia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-9-inc-h",
+      "label": "Literal h",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "h. Conocer de los demás casos que este Código y las Leyes determinen."
+          ]
+        },
+        {
+          "from": "2024-09-29",
+          "norm": "dleg-1673",
+          "text": [
+            "h) Ejercer el control de la ejecución de la medida y resolver las solicitudes de variación de la misma, así como de semilibertad. En estos casos el juez convoca a una audiencia para debatir la solicitud, con la presencia del adolescente con su abogado defensor y el fiscal."
+          ],
+          "status": "replaced",
+          "note": "El texto anterior de este literal pasó al literal i."
+        }
+      ]
+    },
+    {
+      "id": "art-9-inc-i",
+      "label": "Literal i",
+      "versions": [
+        {
+          "from": "2024-09-29",
+          "norm": "dleg-1673",
+          "text": [
+            "i) Conocer los demás casos que este Código y las Leyes determinen."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Se aplicará cuando el código llegue a cada distrito judicial, entre junio de 2027 y agosto de 2032; hasta entonces rige el Código de los Niños y Adolescentes."
+    }
+  ]
+}

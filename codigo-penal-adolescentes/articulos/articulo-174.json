@@ -1,0 +1,98 @@
+{
+  "id": "art-174",
+  "label": "Artículo 174",
+  "heading": {
+    "text": "Beneficio de semilibertad durante la internación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-174-inc-1",
+      "label": "Numeral 174.1",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "174.1 El adolescente que haya cumplido con las dos terceras partes de la internación puede solicitar la semilibertad para concurrir al trabajo o al centro educativo fuera del Centro Juvenil, como un paso previo a su egreso."
+          ]
+        },
+        {
+          "from": "2024-09-29",
+          "norm": "dleg-1673",
+          "text": [
+            "174.1 El Juez, el Centro Juvenil, el Servicio de Orientación al Adolescente o el que haga sus veces, pueden solicitar la colaboración de instituciones públicas o privadas en la consecución de los fines de la ejecución de las medidas.",
+            "Presentada la solicitud, el Juez convoca a una audiencia en el plazo máximo de cinco (05) días hábiles, para evaluar la solicitud, con la participación del adolescente, con su abogado defensor y el fiscal."
+          ],
+          "note": "El primer párrafo de este texto, tal como se publicó, repite el del numeral 171.1 y ya no menciona la semilibertad ni las dos terceras partes de la internación."
+        }
+      ]
+    },
+    {
+      "id": "art-174-inc-2",
+      "label": "Numeral 174.2",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "174.2 Esta medida se aplica durante el resto de la duración de la internación, pudiendo el Juez al concederla establecer las medidas accesorias del artículo 157."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-174-inc-3",
+      "label": "Numeral 174.3",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "174.3 Durante la duración de la semilibertad se aplica el incentivo dispuesto en el artículo 173."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-174-inc-4",
+      "label": "Numeral 174.4",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "174.4 El Fiscal solicita la revocatoria de la semilibertad en caso el adolescente incumpla injustificadamente las medidas accesorias dispuestas por el Juez, quien convoca a una audiencia para evaluar la solicitud."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-174-inc-5",
+      "label": "Numeral 174.5",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "174.5 Verificado el incumplimiento injustificado de las medidas accesorias, el Juez puede revocar la semilibertad, ordenando el retorno del adolescente al Centro Juvenil para que termine de cumplir la internación. El tiempo que el adolescente permaneció en libertad es computado como parte de la internación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-174-inc-6",
+      "label": "Numeral 174.6",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "174.6 La resolución que resuelva el pedido de revocatoria es apelable únicamente por el Fiscal o el adolescente."
+          ]
+        }
+      ]
+    }
+  ]
+}

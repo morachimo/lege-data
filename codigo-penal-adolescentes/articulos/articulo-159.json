@@ -1,0 +1,63 @@
+{
+  "id": "art-159",
+  "label": "Artículo 159",
+  "heading": {
+    "text": "Libertad asistida",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-159-inc-1",
+      "label": "Numeral 159.1",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "159.1 La libertad asistida consiste en cumplir programas educativos y recibir orientación, con la asistencia de especialistas y personas con conocimientos o aptitudes en el tratamiento del adolescente. Esta medida se aplica por un plazo mínimo de seis (06) y máximo de doce (12) meses."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-159-inc-2",
+      "label": "Numeral 159.2",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "159.2 Se ejecuta en entidades públicas o privadas que desarrollen programas educativos o de orientación para adolescentes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-159-inc-3",
+      "label": "Numeral 159.3",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "159.3 El Servicio de Orientación del adolescente o el que haga sus veces, supervisa los programas educativos o de orientación y administra el registro de las entidades que brindan dichos servicios a nivel nacional, para ello reglamentará estas funciones."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-159-inc-4",
+      "label": "Numeral 159.4",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "159.4 Las entidades donde se ejecuta la medida socioeducativa, o la institución a cargo de los Centros Juveniles, deben informar al Juez sobre el cumplimiento de la medida socioeducativa y sobre la evolución del adolescente infractor cada tres (03) meses o cuando se le requiera."
+          ]
+        }
+      ]
+    }
+  ]
+}

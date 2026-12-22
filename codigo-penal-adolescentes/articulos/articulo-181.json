@@ -1,0 +1,97 @@
+{
+  "id": "art-181",
+  "label": "Artículo 181",
+  "heading": {
+    "text": "Seguimiento y asistencia posterior al egreso",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-181-inc-1",
+      "label": "Numeral 181.1",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "181.1 La institución a cargo de los Centros Juveniles, debe incluir como parte del tratamiento del adolescente, el seguimiento y asistencia que se le debe brindar al menos durante los seis (06) meses posteriores a haber cumplido la medida socioeducativa."
+          ]
+        },
+        {
+          "from": "2026-12-16",
+          "norm": "dleg-1756",
+          "text": [
+            "181.1 La institución a cargo de los Centros Juveniles de Diagnóstico y Rehabilitación y de los Servicios de Orientación al Adolescente brinda seguimiento y asistencia a los adolescentes que hayan cumplido la medida socioeducativa, durante al menos doce (12) meses posteriores a su egreso, como parte de las acciones orientadas a dar continuidad a su proceso de reinserción social."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-181-inc-2",
+      "label": "Numeral 181.2",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "181.2 El seguimiento y asistencia incluye la atención por los profesionales del Centro Juvenil o el Servicio de Orientación al Adolescente en las necesidades sociales, psicológicas, legales, medicas, educativas y laborales del adolescente."
+          ]
+        },
+        {
+          "from": "2026-12-16",
+          "norm": "dleg-1756",
+          "text": [
+            "181.2 El seguimiento y asistencia incluye la atención por los profesionales del Centro Juvenil de Diagnóstico y Rehabilitación o del Servicio de Orientación al Adolescente en las necesidades sociales, psicológicas, legales, médicas, educativas y laborales del adolescente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-181-inc-3",
+      "label": "Numeral 181.3",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "181.3 El seguimiento y asistencia requiere del consentimiento del adolescente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-181-inc-4",
+      "label": "Numeral 181.4",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "181.4 Para el desarrollo del seguimiento y asistencia, el Centro Juvenil coordina con los diversos sectores del Estado y las instituciones públicas o privadas que considere conveniente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-181-inc-5",
+      "label": "Numeral 181.5",
+      "versions": [
+        {
+          "from": "2026-12-16",
+          "norm": "dleg-1756",
+          "text": [
+            "181.5 El adolescente participa activamente en la planificación, ejecución y evaluación de las acciones destinadas a su reinserción social posterior al egreso, de acuerdo con sus intereses, necesidades y objetivos personales. Para tal efecto, se elabora un plan de asistencia y seguimiento posterior al egreso que identifica sus necesidades prioritarias, las acciones previstas, los servicios requeridos y las entidades responsables de su atención, con participación del adolescente y respetando su autonomía progresiva y sus derechos."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "dleg-1756",
+      "text": "Las reglas sobre el egreso rigen en todo el país desde el 16 de diciembre de 2026, por la novena disposición complementaria final del Decreto Legislativo 1756. Hasta entonces, este título dependía del calendario por distritos."
+    }
+  ]
+}

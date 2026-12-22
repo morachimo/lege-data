@@ -1,0 +1,70 @@
+{
+  "id": "art-i",
+  "label": "Artículo I",
+  "heading": {
+    "text": "Responsabilidad penal especial",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-i-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "1. El adolescente entre catorce (14) y menos de dieciocho (18) años de edad, es sujeto de derechos y obligaciones, responde por la comisión de una infracción en virtud de una responsabilidad penal especial, considerándose para ello su edad y características personales."
+          ]
+        },
+        {
+          "from": "2024-09-29",
+          "norm": "dleg-1673",
+          "text": [
+            "1. El adolescente entre catorce (14) y menos de dieciocho (18) años de edad, es sujeto de derechos y obligaciones, responde por la comisión de una infracción en virtud de una responsabilidad penal especial, considerándose para ello su edad y características personales, en cumplimiento a los Tratados Internacionales que el Perú ha suscrito y que forman parte del ordenamiento legal nacional."
+          ]
+        },
+        {
+          "from": "2025-05-11",
+          "norm": "ley-32330",
+          "text": [
+            "1. El adolescente entre catorce (14) y menos de dieciocho (18) años de edad, es sujeto de derechos y obligaciones, y responde por la comisión de una infracción en virtud de una responsabilidad penal especial, considerándose para ello su edad y características personales. Si el adolescente tiene entre dieciséis (16) y menos de dieciocho (18) años y comete los delitos señalados en el numeral 2 del artículo 20 del Código Penal, se le aplicará responsabilidad penal ordinaria."
+          ]
+        },
+        {
+          "from": "2026-01-24",
+          "norm": "tc-00008-2025",
+          "text": [
+            "1. El adolescente entre catorce (14) y menos de dieciocho (18) años de edad, es sujeto de derechos y obligaciones, y responde por la comisión de una infracción en virtud de una responsabilidad penal especial, considerándose para ello su edad y características personales."
+          ],
+          "note": "El Tribunal Constitucional declaró inconstitucional la frase que sometía a la responsabilidad penal ordinaria a los adolescentes de 16 y 17 años por ciertos delitos."
+        }
+      ]
+    },
+    {
+      "id": "art-i-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "2. Para la imposición de una medida socioeducativa se requiere determinar la responsabilidad del adolescente. Está prohibida toda forma de responsabilidad objetiva."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "tc-00008-2025",
+      "text": "El Tribunal Constitucional interpretó que la edad mínima de imputabilidad penal es de 18 años: a los adolescentes de 16 y 17 se les juzga y sanciona en el sistema penal juvenil, no como adultos. El SPIJ marca como inconstitucional la frase que decía lo contrario; Lege muestra el texto sin ella."
+    },
+    {
+      "kind": "nota",
+      "text": "Se aplicará cuando el código llegue a cada distrito judicial, entre junio de 2027 y agosto de 2032; hasta entonces rige el Código de los Niños y Adolescentes."
+    }
+  ]
+}

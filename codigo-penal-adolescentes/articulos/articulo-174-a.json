@@ -1,0 +1,72 @@
+{
+  "id": "art-174-a",
+  "label": "Artículo 174-A",
+  "heading": {
+    "text": "Programas de tratamiento",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-12-16",
+      "norm": "dleg-1756",
+      "text": [
+        "Los programas aplicables a los adolescentes son:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-174-a-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-12-16",
+          "norm": "dleg-1756",
+          "text": [
+            "a) Programas de Tratamiento Regular;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-174-a-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-12-16",
+          "norm": "dleg-1756",
+          "text": [
+            "b) Programa de Intervención Intensiva;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-174-a-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-12-16",
+          "norm": "dleg-1756",
+          "text": [
+            "c) Programa de Intervención Reforzada;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-174-a-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2026-12-16",
+          "norm": "dleg-1756",
+          "text": [
+            "d) Programa de Asistencia Posterior al Egreso."
+          ]
+        }
+      ]
+    }
+  ]
+}

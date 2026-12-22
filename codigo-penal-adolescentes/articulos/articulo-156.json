@@ -1,0 +1,56 @@
+{
+  "id": "art-156",
+  "label": "Artículo 156",
+  "heading": {
+    "text": "Medidas socioeducativas",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-156-inc-1",
+      "label": "Numeral 156.1",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "156.1 El adolescente que comete un hecho tipificado como delito o falta, de acuerdo a la legislación penal, solo puede ser sometido a las siguientes medidas socioeducativas:",
+            "1. Medidas no privativas de libertad:",
+            "a. Amonestación;",
+            "b. Libertad asistida;",
+            "c. Prestación de servicios a la comunidad; y,",
+            "d. Libertad restringida",
+            "2. Internación en un centro juvenil."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-156-inc-2",
+      "label": "Numeral 156.2",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "156.2 Los padres, tutores o responsables del adolescente a quien se le imponga una medida socioeducativa tienen la obligación de apoyar su cumplimiento y ejecución."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-156-inc-3",
+      "label": "Numeral 156.3",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "156.3 La mayoría de edad adquirida durante el proceso o en el cumplimiento de la medida socioeducativa impuesta, no lo exime de culminar aquella."
+          ]
+        }
+      ]
+    }
+  ]
+}

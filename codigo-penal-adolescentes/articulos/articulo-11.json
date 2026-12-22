@@ -1,0 +1,99 @@
+{
+  "id": "art-11",
+  "label": "Artículo 11",
+  "heading": {
+    "text": "Salas Penales que conozcan de procesos para adolescentes infractores de las Cortes Superiores",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2018-03-25",
+      "norm": "original",
+      "text": [
+        "Compete a las Salas Penales de las Cortes Superiores en los casos suscitados en el proceso de responsabilidad penal del/la adolescente:"
+      ]
+    },
+    {
+      "from": "2024-09-29",
+      "norm": "dleg-1673",
+      "text": [
+        "Compete a las Salas Superiores con competencia en Sub Especialidad en Responsabilidad Penal de Adolescentes de las Cortes Superiores de Justicia en los casos suscitados en el proceso de responsabilidad penal del adolescente"
+      ],
+      "heading": "Salas Superiores con Sub Especialización en Responsabilidad Penal de Adolescentes de las Cortes Superiores"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-11-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "a. Conocer del recurso de apelación contra los autos y las sentencias expedidos por los Jueces de la Investigación Preparatoria y los Jueces de Juzgamiento."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-11-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "b. Dirimir las contiendas de competencia de los Jueces de Responsabilidad Juvenil del mismo o distinto distrito judicial, correspondiendo conocer y decidir en este último caso, a la Sala Penal del Distrito Judicial al que pertenezca el Juez que previno."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-11-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "c. Resolver los incidentes que se promuevan en su instancia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-11-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "d. Conocer del recurso de queja."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-11-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "e. Conocer los demás casos que este Código y las leyes especiales determinen."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Se aplicará cuando el código llegue a cada distrito judicial, entre junio de 2027 y agosto de 2032; hasta entonces rige el Código de los Niños y Adolescentes."
+    }
+  ]
+}

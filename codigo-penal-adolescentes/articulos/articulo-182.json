@@ -1,0 +1,46 @@
+{
+  "id": "art-182",
+  "label": "Artículo 182",
+  "heading": {
+    "text": "Coordinaciones interinstitucionales",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-182-inc-1",
+      "label": "Numeral 182.1",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "182.1 Para dar cumplimiento a la finalidad de la presente Ley y lograr la reinserción familiar, social y laboral de los adolescentes, la entidad a cargo de los Centros Juveniles coordina las acciones y estrategias con los sectores del Estado, así como con instituciones públicas y/o privadas, implementando los mecanismos necesarios con las autoridades nacionales, regionales y/o municipales, para implementar:",
+            "1. Los programas de atención durante la ejecución de las medidas socioeducativas.",
+            "2. El seguimiento y asistencia que le permitan al adolescente reestablecerse con la comunidad."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-182-inc-2",
+      "label": "Numeral 182.2",
+      "versions": [
+        {
+          "from": "2018-03-25",
+          "norm": "original",
+          "text": [
+            "182.2 Los sectores del Estado y los diversos niveles de Gobierno, deben coordinar con la entidad a cargo de los Centros Juveniles para coadyuvar en el cumplimiento de la finalidad del presente Código y lograr la reinserción familiar, social y laboral de los adolescentes."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "dleg-1756",
+      "text": "Las reglas sobre el egreso rigen en todo el país desde el 16 de diciembre de 2026, por la novena disposición complementaria final del Decreto Legislativo 1756. Hasta entonces, este título dependía del calendario por distritos."
+    }
+  ]
+}
