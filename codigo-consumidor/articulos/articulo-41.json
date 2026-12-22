@@ -1,0 +1,104 @@
+{
+  "id": "art-41",
+  "label": "Artículo 41",
+  "heading": {
+    "text": "Trato preferente de gestantes, niñas, niños, adultos mayores y personas con discapacidad",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-41-inc-1",
+      "label": "Numeral 41.1",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "41.1 El proveedor está en la obligación de garantizar la atención preferente de gestantes, niñas, niños, adultos mayores y personas con discapacidad, en todos los sistemas de atención con que cuente, debiendo facilitar al consumidor todos los mecanismos necesarios para denunciar el incumplimiento de esta norma bajo responsabilidad."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-41-inc-2",
+      "label": "Numeral 41.2",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "41.2 Respecto de los beneficiarios del trato preferente, el proveedor debe:"
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "art-41-inc-2-a",
+          "label": "Literal a",
+          "versions": [
+            {
+              "from": "2010-10-02",
+              "norm": "original",
+              "text": [
+                "a. Consignar en un lugar visible, de fácil acceso y con caracteres legibles su derecho a la atención preferente."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "art-41-inc-2-b",
+          "label": "Literal b",
+          "versions": [
+            {
+              "from": "2010-10-02",
+              "norm": "original",
+              "text": [
+                "b. Adecuar su infraestructura en lo que corresponda e implementar medidas garantizando su acceso y seguridad."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "art-41-inc-2-c",
+          "label": "Literal c",
+          "versions": [
+            {
+              "from": "2010-10-02",
+              "norm": "original",
+              "text": [
+                "c. Exonerarlos de turnos o cualquier otro mecanismo de espera."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "art-41-inc-2-d",
+          "label": "Literal d",
+          "versions": [
+            {
+              "from": "2010-10-02",
+              "norm": "original",
+              "text": [
+                "d. Implementar un mecanismo de presentación de quejas contra quienes incumplan con esta disposición."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-41-inc-3",
+      "label": "Numeral 41.3",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "41.3 El proveedor que incumple con lo establecido en esta norma y otras disposiciones sobre la materia es sancionado conforme a los procedimientos establecidos en las leyes, normas y reglamentos especiales."
+          ]
+        }
+      ]
+    }
+  ]
+}

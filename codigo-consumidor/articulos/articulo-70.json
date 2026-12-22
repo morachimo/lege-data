@@ -1,0 +1,124 @@
+{
+  "id": "art-70",
+  "label": "Artículo 70",
+  "heading": {
+    "text": "Planes y programas ofrecidos por los proveedores de servicios de salud",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2010-10-02",
+      "norm": "original",
+      "text": [
+        "Los proveedores de servicios de salud que ofrezcan programas o planes que otorguen beneficios similares o equivalentes a los seguros de salud, deben incluir en sus contratos las siguientes condiciones mínimas:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-70-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "a. Información clara y destacada sobre lo que es materia del servicio. Particularmente debe informarse al consumidor sobre las restricciones en lenguaje de fácil comprensión para una persona no versada en la materia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-70-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "b. Entrega bajo cargo del documento escrito en el que consten las condiciones del contrato."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-70-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "c. Entrega bajo cargo de una hoja resumen en la que consten las exclusiones, coberturas y condiciones relevantes de la póliza en términos comprensibles."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-70-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "d. Información sobre el monto de los beneficios y el precio del programa o plan de salud. La posibilidad de cualquier modificación del precio debe ser advertida de manera destacada al consumidor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-70-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "e. Información sobre las consecuencias de falta de pago del precio para acceder a los servicios y beneficios contratados."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-70-inc-f",
+      "label": "Literal f",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "f. Información sobre el alcance, riesgos o circunstancias excluidas de la cobertura del programa o plan de salud, las fechas y modalidades de pago del producto o servicio."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-70-inc-g",
+      "label": "Literal g",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "g. Información sobre los establecimientos en los cuales puede hacerse valer el servicio contratado y sobre el representante del proveedor encargado de atender los eventos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-70-inc-h",
+      "label": "Literal h",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "h. Información sobre la vigencia del producto o servicio y las condiciones para la renovación del contrato."
+          ]
+        }
+      ]
+    }
+  ]
+}

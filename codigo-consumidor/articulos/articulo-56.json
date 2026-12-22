@@ -1,0 +1,143 @@
+{
+  "id": "art-56",
+  "label": "Artículo 56",
+  "heading": {
+    "text": "Métodos comerciales coercitivos",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-56-inc-1",
+      "label": "Numeral 56.1",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "56.1 De manera enunciativa y no limitativa, el derecho de todo consumidor a la protección contra los métodos comerciales coercitivos implica que los proveedores no pueden:"
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "art-56-inc-1-a",
+          "label": "Literal a",
+          "versions": [
+            {
+              "from": "2010-10-02",
+              "norm": "original",
+              "text": [
+                "a. En los contratos de duración continuada o de tracto sucesivo, condicionar la venta de un producto o la prestación de un servicio a la adquisición de otro, salvo que, por su naturaleza o con arreglo al uso comercial, sean complementarios. La oferta de productos o servicios no complementarios debe garantizar que puedan ofrecerse por separado."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "art-56-inc-1-b",
+          "label": "Literal b",
+          "versions": [
+            {
+              "from": "2010-10-02",
+              "norm": "original",
+              "text": [
+                "b. Obligar al consumidor a asumir prestaciones que no ha pactado o a efectuar pagos por productos o servicios que no han sido requeridos previamente. En ningún caso puede interpretarse el silencio del consumidor como aceptación de dichas prestaciones o pagos, salvo que lo haya autorizado previamente de manera expresa."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "art-56-inc-1-c",
+          "label": "Literal c",
+          "versions": [
+            {
+              "from": "2010-10-02",
+              "norm": "original",
+              "text": [
+                "c. Modificar, sin el consentimiento expreso del consumidor, las condiciones y términos en los que adquirió un producto o contrató un servicio, inclusive si el proveedor considera que la modificación podría ser beneficiosa para el consumidor. No se puede presumir el silencio del consumidor como aceptación, salvo que él así lo haya autorizado expresamente y con anterioridad."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "art-56-inc-1-d",
+          "label": "Literal d",
+          "versions": [
+            {
+              "from": "2010-10-02",
+              "norm": "original",
+              "text": [
+                "d. Completar formularios, formatos, títulos valores y otros documentos emitidos incompletos por el consumidor, de manera distinta a la que fue expresamente acordada al momento de su suscripción."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "art-56-inc-1-e",
+          "label": "Literal e",
+          "versions": [
+            {
+              "from": "2010-10-02",
+              "norm": "original",
+              "text": [
+                "e. Establecer limitaciones injustificadas o no razonables al derecho del consumidor a poner fin a un contrato cuando legal o contractualmente se le haya reconocido ese derecho, o a emplear los mismos mecanismos de forma, lugar y medios utilizados en la celebración de los contratos para desvincularse de estos."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "art-56-inc-1-f",
+          "label": "Literal f",
+          "versions": [
+            {
+              "from": "2010-10-02",
+              "norm": "original",
+              "text": [
+                "f. Tomar ventaja indebida en las relaciones contractuales de duración continuada o de tracto sucesivo, en aquellas situaciones en las que el cambio de un proveedor resulta significativamente costoso para el consumidor."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "art-56-inc-1-g",
+          "label": "Literal g",
+          "versions": [
+            {
+              "from": "2010-10-02",
+              "norm": "original",
+              "text": [
+                "g. Exigir al consumidor la presentación de documentación innecesaria para la prestación del servicio que contrate o la entrega del producto adquirido, pudiendo, en todo caso, exigirse solo la documentación necesaria, razonable y pertinente de acuerdo con la etapa en la que se encuentre la prestación del producto o ejecución del servicio."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "art-56-inc-1-h",
+          "label": "Literal h",
+          "versions": [
+            {
+              "from": "2026-02-13",
+              "norm": "dleg-1729",
+              "text": [
+                "h) Emplear prácticas comerciales o estrategias, particularmente mediante plataformas, aplicaciones u otros canales digitales de comercio electrónico, que, a través del diseño, configuración o funcionamiento de interfaces de usuario en línea, limiten, distorsionen o manipulen la autonomía de la voluntad o la libertad de elección del consumidor, induciéndolo u obligándolo a tomar decisiones de consumo no deseadas y que como consecuencia le genere un perjuicio."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-56-inc-2",
+      "label": "Numeral 56.2",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "56.2 Se sujetan a estas limitaciones todas las ofertas de productos o servicios, sean estas efectuadas dentro o fuera de establecimientos comerciales o mediante métodos de contratación a distancia, cualquiera sea el medio de comunicación empleado para ello."
+          ]
+        }
+      ]
+    }
+  ]
+}

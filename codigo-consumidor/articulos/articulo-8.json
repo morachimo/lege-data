@@ -1,0 +1,18 @@
+{
+  "id": "art-8",
+  "label": "Artículo 8",
+  "heading": {
+    "text": "Información sobre productos manufacturados",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2010-10-02",
+      "norm": "original",
+      "text": [
+        "Toda información sobre productos de manufactura nacional proporcionada a los consumidores debe efectuarse en términos comprensibles en idioma castellano y de conformidad con el Sistema Legal de Unidades de Medida. Tratándose de productos de manufactura extranjera, debe brindarse en idioma castellano la información relacionada con los ingredientes, los componentes, las condiciones de las garantías, los manuales de uso, las advertencias y los riesgos previsibles, así como los cuidados a seguir en caso de que se produzca un daño."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "art-24",
+  "label": "Artículo 24",
+  "heading": {
+    "text": "Servicio de atención de reclamos",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-24-inc-1",
+      "label": "Numeral 24.1",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "24.1 Sin perjuicio del derecho de los consumidores de iniciar las acciones correspondientes ante las autoridades competentes, los proveedores están obligados a atender los reclamos presentados por sus consumidores y dar respuesta a los mismos en un plazo no mayor a treinta (30) días calendario. Dicho plazo puede ser extendido por otro igual cuando la naturaleza del reclamo lo justifique, situación que es puesta en conocimiento del consumidor antes de la culminación del plazo inicial."
+          ]
+        },
+        {
+          "from": "2022-05-21",
+          "norm": "ley-31435",
+          "text": [
+            "24.1 Sin perjuicio del derecho de los consumidores de iniciar las acciones correspondientes ante las autoridades competentes, los proveedores están obligados a atender los reclamos presentados por sus consumidores y dar respuesta a los mismos en un plazo no mayor de quince (15) días hábiles improrrogables."
+          ],
+          "note": "La ley entró en vigencia a los sesenta días calendario de su publicación."
+        }
+      ]
+    },
+    {
+      "id": "art-24-inc-2",
+      "label": "Numeral 24.2",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "24.2 En caso de que el proveedor cuente con una línea de atención de reclamos o con algún medio electrónico u otros similares para dicha finalidad, debe asegurarse que la atención sea oportuna y que no se convierta en un obstáculo al reclamo ante la empresa."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-24-inc-3",
+      "label": "Numeral 24.3",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "24.3 No puede condicionarse la atención de reclamos de consumidores o usuarios al pago previo del producto o servicio materia de dicho reclamo o del monto que hubiera motivado ello, o de cualquier otro pago."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-24-inc-4",
+      "label": "Numeral 24.4",
+      "versions": [
+        {
+          "from": "2026-02-13",
+          "norm": "dleg-1729",
+          "text": [
+            "24.4. Los proveedores que ofrezcan bienes o servicios a través de plataformas, aplicaciones u otros canales digitales de comercio electrónico deben contar con mecanismos accesibles, eficaces y permanentemente operativos para la atención de reclamos y resolución de controversias derivadas de dichas transacciones, que permitan al consumidor formular sus reclamos de manera directa y sin incurrir en costos o cargas innecesarios."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-24-inc-5",
+      "label": "Numeral 24.5",
+      "versions": [
+        {
+          "from": "2026-02-13",
+          "norm": "dleg-1729",
+          "text": [
+            "24.5. Los proveedores no domiciliados en el país que ofrezcan bienes o servicios a través de plataformas, aplicaciones u otros canales digitales de comercio electrónico dirigidos al mercado peruano que no cuenten con mecanismos para la atención de reclamos, implementan y mantienen operativa, como mínimo, una dirección de correo electrónico, que permita a los consumidores formular preguntas, reclamos, sugerencias y realizar cambios o devoluciones, según corresponda."
+          ]
+        }
+      ]
+    }
+  ]
+}

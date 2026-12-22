@@ -1,0 +1,72 @@
+{
+  "id": "art-155",
+  "label": "Artículo 155",
+  "heading": {
+    "text": "Reconocimiento y registro de las asociaciones de consumidores",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2010-10-02",
+      "norm": "original",
+      "text": [
+        "Para el reconocimiento de las asociaciones de consumidores, deben encontrarse inscritas en el registro especial a cargo del Indecopi, y cumplir los siguientes requisitos:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-155-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "a. Encontrarse inscritas en los registros públicos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-155-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "b. Tener las finalidades señaladas en el artículo 153, bien sea de carácter general, bien en relación con productos o servicios determinados."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-155-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "c. Cualquier otra obligación que establezca el Indecopi sobre el particular o en coordinación con los organismos reguladores de los servicios públicos."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-155-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2010-10-02",
+        "norm": "original",
+        "text": [
+          "El Indecopi establece mediante resolución de Consejo Directivo los mecanismos para la inscripción de las asociaciones de consumidores en el registro especial."
+        ]
+      }
+    ]
+  }
+}

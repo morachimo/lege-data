@@ -1,0 +1,26 @@
+{
+  "id": "art-37",
+  "label": "Artículo 37",
+  "heading": {
+    "text": "Etiquetado de alimentos genéticamente modificados",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-03-31",
+      "norm": "original",
+      "text": [
+        "Los alimentos que incorporen componentes genéticamente modificados deben indicarlo en sus etiquetas."
+      ],
+      "approx": true,
+      "note": "Este artículo empezó a regir ciento ochenta días después que el resto del código."
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "El reglamento de este artículo sigue pendiente: en 2025 se publicó un proyecto. El Indecopi ha resuelto que la obligación se puede exigir aun sin él (Resolución 2304-2019/SPC-INDECOPI)."
+    }
+  ]
+}

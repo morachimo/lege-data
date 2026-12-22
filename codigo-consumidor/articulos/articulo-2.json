@@ -1,0 +1,63 @@
+{
+  "id": "art-2",
+  "label": "Artículo 2",
+  "heading": {
+    "text": "Información relevante",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-2-inc-1",
+      "label": "Numeral 2.1",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "2.1 El proveedor tiene la obligación de ofrecer al consumidor toda la información relevante para tomar una decisión o realizar una elección adecuada de consumo, así como para efectuar un uso o consumo adecuado de los productos o servicios."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-2",
+      "label": "Numeral 2.2",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "2.2 La información debe ser veraz, suficiente, de fácil comprensión, apropiada, oportuna y fácilmente accesible, debiendo ser brindada en idioma castellano."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-3",
+      "label": "Numeral 2.3",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "2.3 Sin perjuicio de las exigencias concretas de las normas sectoriales correspondientes, para analizar la información relevante se tiene en consideración a toda aquella sin la cual no se hubiera adoptado la decisión de consumo o se hubiera efectuado en términos substancialmente distintos. Para ello se debe examinar si la información omitida desnaturaliza las condiciones en que se realizó la oferta al consumidor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-4",
+      "label": "Numeral 2.4",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "2.4 Al evaluarse la información, deben considerarse los problemas de confusión que generarían al consumidor el suministro de información excesiva o sumamente compleja, atendiendo a la naturaleza del producto adquirido o al servicio contratado."
+          ]
+        }
+      ]
+    }
+  ]
+}

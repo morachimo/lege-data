@@ -1,0 +1,119 @@
+{
+  "id": "art-109",
+  "label": "Artículo 109",
+  "heading": {
+    "text": "Medidas cautelares",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2010-10-02",
+      "norm": "original",
+      "text": [
+        "En cualquier etapa del procedimiento, de oficio o a pedido de parte, el Indecopi puede, dentro del ámbito de su correspondiente competencia, dictar una o varias de las siguientes medidas cautelares destinadas a asegurar el cumplimiento de la decisión definitiva:"
+      ]
+    },
+    {
+      "from": "2016-12-31",
+      "norm": "dleg-1308",
+      "text": [
+        "En cualquier etapa del procedimiento, de oficio o a pedido de parte, el órgano resolutivo puede, dentro del ámbito de su correspondiente competencia, dictar una o varias de las siguientes medidas cautelares destinadas a asegurar el cumplimiento de la decisión definitiva:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-109-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "a. La cesación de los actos materia de denuncia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-109-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "b. El comiso, el depósito o la inmovilización de los productos, etiquetas, envases y de cualquier otro bien que sea materia de denuncia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-109-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "c. La adopción de las medidas necesarias para que las autoridades aduaneras impidan el ingreso al país de los productos materia de denuncia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-109-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "d. El cierre temporal del establecimiento del denunciado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-109-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "e. Cualquier otra medida que tenga por objeto evitar que se produzca algún perjuicio derivado del acto denunciado o que tenga como finalidad la cesación de este."
+          ]
+        },
+        {
+          "from": "2016-12-31",
+          "norm": "dleg-1308",
+          "text": [
+            "e. Cualquier otra medida necesaria y adecuada a fin de salvaguardar la eficacia de la decisión final de la autoridad competente, considerando para tales efectos el peligro que podría conllevar la continuación de la conducta denunciada o la prolongación de sus efectos."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-109-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2010-10-02",
+        "norm": "original",
+        "text": [
+          "El Indecopi puede, de considerarlo pertinente, ordenar una medida cautelar distinta a la solicitada por la parte interesada. En caso de existir peligro actual o inminente si es que no se adoptan las medidas cautelares correspondientes, el secretario técnico puede imponerlas, con cargo a dar cuenta inmediatamente a la comisión. La comisión ratifica o levanta la medida cautelar impuesta. El Órgano Resolutivo de Procedimientos Sumarísimos en materia de protección al consumidor goza también de la facultad de ordenar medidas cautelares."
+        ]
+      },
+      {
+        "from": "2016-12-31",
+        "norm": "dleg-1308",
+        "text": [
+          "El órgano resolutivo puede, de considerarlo pertinente, ordenar una medida cautelar distinta a la solicitada por la parte interesada. En caso de existir peligro actual o inminente si es que no se adoptan las medidas cautelares correspondientes, el secretario técnico puede imponerlas, con cargo a dar cuenta inmediatamente a la comisión. La comisión ratifica o levanta la medida cautelar impuesta. El Órgano Resolutivo de Procedimientos Sumarísimos en materia de protección al consumidor goza también de la facultad de ordenar medidas cautelares."
+        ]
+      }
+    ]
+  }
+}

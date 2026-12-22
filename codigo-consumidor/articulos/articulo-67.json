@@ -1,0 +1,117 @@
+{
+  "id": "art-67",
+  "label": "Artículo 67",
+  "heading": {
+    "text": "Protección de la salud",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-67-inc-1",
+      "label": "Numeral 67.1",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "67.1 El proveedor de productos o servicios de salud está en la obligación de proteger la salud del consumidor, conforme a la normativa sobre la materia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-67-inc-2",
+      "label": "Numeral 67.2",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "67.2 La prestación de servicios y la comercialización de productos de salud a los consumidores se rigen por las disposiciones establecidas en la Ley núm. 26842, Ley General de Salud, normas complementarias, modificatorias o las que la sustituyan y en lo que no se oponga por las disposiciones del presente Código."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-67-inc-3",
+      "label": "Numeral 67.3",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "67.3 Los establecimientos de salud y los servicios médicos de apoyo tienen el deber de informar al consumidor, a sus familiares o allegados sobre las características del servicio, las condiciones económicas de la prestación y demás términos y condiciones, así como los aspectos esenciales vinculados al acto médico."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-67-inc-4",
+      "label": "Numeral 67.4",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "67.4 El derecho a la protección de la salud del consumidor es irrenunciable. Sin perjuicio del pleno reconocimiento de estos derechos conforme a la normativa de la materia, los consumidores tienen, de acuerdo al presente Código, entre otros, los siguientes derechos:"
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "art-67-inc-4-a",
+          "label": "Literal a",
+          "versions": [
+            {
+              "from": "2010-10-02",
+              "norm": "original",
+              "text": [
+                "a. A que se les brinde información veraz, oportuna y completa sobre las características, condiciones económicas y demás términos y condiciones del producto o servicio brindado."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "art-67-inc-4-b",
+          "label": "Literal b",
+          "versions": [
+            {
+              "from": "2010-10-02",
+              "norm": "original",
+              "text": [
+                "b. A que se les dé, en términos comprensibles y dentro de las consideraciones de ley, la información completa y continua sobre su proceso, diagnóstico, pronóstico y alternativas de tratamiento, así como sobre los riesgos, contraindicaciones, precauciones y advertencias sobre los productos o servicios brindados."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "art-67-inc-4-c",
+          "label": "Literal c",
+          "versions": [
+            {
+              "from": "2010-10-02",
+              "norm": "original",
+              "text": [
+                "c. A que se les comunique de forma suficiente, clara, oportuna, veraz y fácilmente accesible, todo lo necesario para que puedan dar su consentimiento informado, previo a la entrega de un producto o la provisión de un servicio."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-67-inc-5",
+      "label": "Numeral 67.5",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "67.5 Lo previsto en el Código no afecta las normas que en materia de salud otorguen condiciones más favorables al usuario."
+          ]
+        }
+      ]
+    }
+  ]
+}
