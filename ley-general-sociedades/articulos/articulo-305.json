@@ -1,0 +1,59 @@
+{
+  "id": "art-305",
+  "label": "Artículo 305",
+  "heading": {
+    "text": "Importe",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1998-01-01",
+      "norm": "original",
+      "text": [
+        "El importe total de las obligaciones, a la fecha de emisión, no podrá ser superior al patrimonio neto de la sociedad, con las siguientes excepciones:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-305-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "1. Que se haya otorgado garantía específica; o,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-305-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "2. Que la operación se realice para solventar el precio de bienes cuya adquisición o construcción hubiese contratado de antemano la sociedad; o,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-305-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "3. En los casos especiales que la ley lo permita."
+          ]
+        }
+      ]
+    }
+  ]
+}

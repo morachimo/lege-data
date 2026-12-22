@@ -1,0 +1,98 @@
+{
+  "id": "art-423",
+  "label": "Artículo 423",
+  "heading": {
+    "text": "Causales de irregularidad",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1998-01-01",
+      "norm": "original",
+      "text": [
+        "Es irregular la sociedad que no se ha constituido e inscrito conforme a esta ley o la situación de hecho que resulta de que dos o más personas actúan de manera manifiesta en sociedad sin haberla constituido e inscrito. En cualquier caso, una sociedad adquiere la condición de irregular:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-423-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "1. Transcurridos sesenta días desde que los socios fundadores han firmado el pacto social sin haber solicitado el otorgamiento de la escritura pública de constitución;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-423-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "2. Transcurridos treinta días desde que la asamblea designó al o los firmantes para otorgar la escritura pública sin que éstos hayan solicitado su otorgamiento;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-423-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "3. Transcurridos más de treinta días desde que se otorgó la escritura pública de constitución, sin que se haya solicitado su inscripción en el Registro;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-423-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "4. Transcurridos treinta días desde que quedó firme la denegatoria a la inscripción formulada por el Registro;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-423-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "5. Cuando se ha transformado sin observar las disposiciones de esta ley; o,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-423-inc-6",
+      "label": "Numeral 6",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "6. Cuando continúa en actividad no obstante haber incurrido en causal de disolución prevista en la ley, el pacto social o el estatuto."
+          ]
+        }
+      ]
+    }
+  ]
+}

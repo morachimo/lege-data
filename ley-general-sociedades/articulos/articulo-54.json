@@ -1,0 +1,98 @@
+{
+  "id": "art-54",
+  "label": "Artículo 54",
+  "heading": {
+    "text": "Contenido del pacto social",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1998-01-01",
+      "norm": "original",
+      "text": [
+        "El pacto social contiene obligatoriamente:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-54-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "1. Los datos de identificación de los fundadores. Si es persona natural, su nombre, domicilio, estado civil y el nombre del cónyuge en caso de ser casado; si es persona jurídica, su denominación o razón social, el lugar de su constitución, su domicilio, el nombre de quien la representa y el comprobante que acredita la representación;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-54-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "2. La manifestación expresa de la voluntad de los accionistas de constituir una sociedad anónima;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-54-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "3. El monto del capital y las acciones en que se divide;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-54-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "4. La forma como se paga el capital suscrito y el aporte de cada accionista en dinero o en otros bienes o derechos, con el informe de valorización correspondiente en estos casos;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-54-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "5. El nombramiento y los datos de identificación de los primeros administradores; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-54-inc-6",
+      "label": "Numeral 6",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "6. El estatuto que regirá el funcionamiento de la sociedad."
+          ]
+        }
+      ]
+    }
+  ]
+}

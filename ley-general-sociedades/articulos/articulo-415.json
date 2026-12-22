@@ -1,0 +1,72 @@
+{
+  "id": "art-415",
+  "label": "Artículo 415",
+  "heading": {
+    "text": "Término de las funciones de los liquidadores",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1998-01-01",
+      "norm": "original",
+      "text": [
+        "La función de los liquidadores termina:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-415-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "1. Por haberse realizado la liquidación;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-415-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "2. Por remoción acordada por la junta general o por renuncia. Para que la remoción o la renuncia surta efectos, conjuntamente con ella debe designarse nuevos liquidadores; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-415-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "3. Por resolución judicial emitida a solicitud de socios que, mediando justa causa, representen por lo menos la quinta parte del capital social. La solicitud se sustanciará conforme al trámite del proceso sumarísimo."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-415-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1998-01-01",
+        "norm": "original",
+        "text": [
+          "La responsabilidad de los liquidadores caduca a los dos años desde la terminación del cargo o desde el día en que se inscribe la extinción de la sociedad en el Registro."
+        ]
+      }
+    ]
+  }
+}

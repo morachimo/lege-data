@@ -1,0 +1,176 @@
+{
+  "id": "art-325",
+  "label": "Artículo 325",
+  "heading": {
+    "text": "Representante de los obligacionistas",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1998-01-01",
+      "norm": "original",
+      "text": [
+        "El Representante de los Obligacionistas es el intermediario entre la sociedad y el sindicato y tiene cuando menos, las facultades, derechos y responsabilidades siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-325-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "1. Presidir las asambleas de obligacionistas;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-325-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "2. Ejercer la representación legal del sindicato;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-325-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "3. Asistir, con voz pero sin voto, a las deliberaciones de la junta de accionistas o de socios, según el caso, de la sociedad emisora, informando a ésta de los acuerdos del sindicato y solicitando a la junta los informes que, a su juicio o al de la asamblea de obligacionistas, interese a éstos;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-325-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "4. Intervenir en los sorteos que se celebren en relación con los títulos; vigilar el pago de los intereses y del principal y, en general, cautelar los derechos de los obligacionistas;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-325-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "5. Designar a la persona natural que lo representará permanentemente ante la sociedad emisora en sus funciones de Representante de los Obligacionistas;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-325-inc-6",
+      "label": "Numeral 6",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "6. Designar a una persona natural para que forme parte del órgano administrador de la sociedad emisora, cuando la participación de un representante de los obligacionistas en dicho directorio estuviese prevista en la escritura pública de emisión;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-325-inc-7",
+      "label": "Numeral 7",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "7. Convocar a la junta de accionistas o de socios, según el caso, de la sociedad emisora si ocurriese un atraso mayor de ocho días en el pago de los intereses vencidos o en la amortización del principal;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-325-inc-8",
+      "label": "Numeral 8",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "8. Exigir y supervisar la ejecución del proceso de conversión de las obligaciones en acciones;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-325-inc-9",
+      "label": "Numeral 9",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "9. Verificar que las garantías de la emisión hayan sido debidamente constituidas, comprobando la existencia y el valor de los bienes afectados;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-325-inc-10",
+      "label": "Numeral 10",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "10. Cuidar que los bienes dados en garantía se encuentren, de acuerdo a su naturaleza, debidamente asegurados a favor del Representante de los Obligacionistas, en representación de los obligacionistas, al menos por un monto equivalente al importe garantizado; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-325-inc-11",
+      "label": "Numeral 11",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "11. Iniciar y proseguir las pretensiones judiciales y extrajudiciales, en especial las que tengan por objeto procurar el pago de los intereses y el capital adeudados, la ejecución de las garantías, la conversión de las obligaciones y la práctica de actos conservatorios."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-325-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1998-01-01",
+        "norm": "original",
+        "text": [
+          "En adición a las facultades, derechos y responsabilidades antes indicados, la escritura de emisión o la asamblea de obligacionistas podrá conferirle o atribuirle las que se estimen convenientes o necesarias."
+        ]
+      }
+    ]
+  }
+}

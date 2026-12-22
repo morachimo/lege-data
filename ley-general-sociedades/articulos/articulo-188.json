@@ -1,0 +1,125 @@
+{
+  "id": "art-188",
+  "label": "Artículo 188",
+  "heading": {
+    "text": "Atribuciones del gerente",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1998-01-01",
+      "norm": "original",
+      "text": [
+        "Las atribuciones del gerente se establecerán en el estatuto, al ser nombrado o por acto posterior.",
+        "Salvo disposición distinta del estatuto o acuerdo expreso de la junta general o del directorio, se presume que el gerente general goza de las siguientes atribuciones:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-188-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "1. Celebrar y ejecutar los actos y contratos ordinarios correspondientes al objeto social;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-188-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "2. Representar a la sociedad, con las facultades generales y especiales previstas en el Código Procesal Civil;"
+          ]
+        },
+        {
+          "from": "2008-09-01",
+          "norm": "dleg-1071",
+          "text": [
+            "2. Representar a la sociedad, con las facultades generales y especiales previstas en el Código Procesal Civil y las facultades previstas en la Ley de Arbitraje;"
+          ],
+          "note": "El decreto entró en vigencia el 1 de setiembre de 2008."
+        }
+      ]
+    },
+    {
+      "id": "art-188-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "3. Asistir, con voz pero sin voto, a las sesiones del directorio, salvo que éste acuerde sesionar de manera reservada;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-188-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "4. Asistir, con voz pero sin voto, a las sesiones de la junta general, salvo que ésta decida en contrario;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-188-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "5. Expedir constancias y certificaciones respecto del contenido de los libros y registros de la sociedad; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-188-inc-6",
+      "label": "Numeral 6",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "6. Actuar como secretario de las juntas de accionistas y del directorio."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-188-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2017-01-07",
+        "norm": "dleg-1332",
+        "text": [
+          "Sin perjuicio de lo indicado en el artículo 14, el gerente general para la gestión de la sociedad goza de las facultades siguientes:",
+          "1. Asistir con voz pero sin voto a las sesiones del directorio, salvo que éste acuerde sesionar de manera reservada;",
+          "2. Asistir con voz pero sin voto a las sesiones de la junta general, salvo que ésta decida en contrario;",
+          "3. Expedir constancias y certificaciones respecto del contenido de los libros y registro de la sociedad; y,",
+          "4. Actuar como secretario de las juntas de accionistas y del directorio.",
+          "Las limitaciones o restricciones a las facultades antes indicadas que no consten expresamente inscritas en la Partida Electrónica de la sociedad, no serán oponibles a terceros."
+        ]
+      }
+    ]
+  }
+}

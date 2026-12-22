@@ -1,0 +1,19 @@
+{
+  "id": "art-168",
+  "label": "Artículo 168",
+  "heading": {
+    "text": "Quórum de asistencia",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1998-01-01",
+      "norm": "original",
+      "text": [
+        "El quórum del directorio es la mitad más uno de sus miembros. Si el número de directores es impar, el quórum es el número entero inmediato superior al de la mitad de aquél.",
+        "El estatuto puede señalar un quórum mayor en forma general o para determinados asuntos, pero no es válida la disposición que exija la concurrencia de todos los directores."
+      ]
+    }
+  ]
+}

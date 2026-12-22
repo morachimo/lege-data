@@ -1,0 +1,59 @@
+{
+  "id": "art-68",
+  "label": "Artículo 68",
+  "heading": {
+    "text": "Extinción del proceso de constitución",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1998-01-01",
+      "norm": "original",
+      "text": [
+        "Se extingue el proceso de constitución:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-68-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "1. Si no se logra el mínimo de suscripciones en el plazo previsto en el programa;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-68-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "2. Si la asamblea resuelve no llevar a cabo la constitución de la sociedad, en cuyo caso debe reembolsarse los gastos a los fundadores, con cargo a los fondos aportados; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-68-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "3. Si la asamblea prevista en el programa no se realiza dentro del plazo indicado."
+          ]
+        }
+      ]
+    }
+  ]
+}

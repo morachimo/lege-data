@@ -1,0 +1,128 @@
+{
+  "id": "art-262-a",
+  "label": "Artículo 262-A",
+  "heading": {
+    "text": "Procedimiento de protección de accionistas minoritarios",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2004-10-31",
+      "norm": "ley-28370",
+      "text": [
+        "A fin de proteger efectivamente los derechos de los accionistas minoritarios, la Sociedad deberá publicar en un plazo que no excederá de los sesenta (60) días de realizada la Junta Obligatoria Anual a que se refiere el artículo 114:"
+      ]
+    },
+    {
+      "from": "2009-01-01",
+      "norm": "dleg-1061",
+      "text": [
+        "A fin de proteger efectivamente los derechos de los accionistas minoritarios, la sociedad deberá difundir en un plazo que no excederá de los sesenta (60) días de realizada la Junta Obligatoria Anual o transcurrido el plazo a que se refiere el artículo 114, lo que ocurra primero, con lo siguiente:"
+      ],
+      "note": "El decreto entró en vigencia el 1 de enero de 2009."
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-262-a-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2004-10-31",
+          "norm": "ley-28370",
+          "text": [
+            "1. El número total de acciones no reclamadas y el valor total de las mismas, según la cotización vigente en el mercado de valores. En caso de no existir cotización vigente, deberá consignarse el valor nominal de las acciones;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-262-a-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2004-10-31",
+          "norm": "ley-28370",
+          "text": [
+            "2. El monto total de los dividendos no cobrados y exigibles conforme al acuerdo de declaración de dividendos;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-262-a-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "2004-10-31",
+          "norm": "ley-28370",
+          "text": [
+            "3. El lugar donde se encuentran los listados con información detallada, así como el lugar y el horario de atención para que los accionistas minoritarios puedan reclamar sus acciones y/o cobrar sus dividendos;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-262-a-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "2004-10-31",
+          "norm": "ley-28370",
+          "text": [
+            "4. El listado de accionistas que no han reclamado sus acciones y/o dividendos; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-262-a-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "2004-10-31",
+          "norm": "ley-28370",
+          "text": [
+            "5. El monto de los gastos de difusión incurridos como consecuencia del procedimiento de protección."
+          ]
+        },
+        {
+          "from": "2009-01-01",
+          "norm": "dleg-1061",
+          "text": [],
+          "note": "El Decreto Legislativo 1061 derogó este numeral. El decreto entró en vigencia el 1 de enero de 2009."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-262-a-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2004-10-31",
+        "norm": "ley-28370",
+        "text": [
+          "Dicha publicación se efectuará en el Diario Oficial y en la página web de la Sociedad. A criterio de la Sociedad, adicionalmente, podrán utilizarse otros medios de difusión masiva.",
+          "Para aquellas sociedades que se encuentran en liquidación, situación de insolvencia o con patrimonio negativo, la obligación a que hace referencia el primer párrafo del presente artículo, se entenderá cumplida con la sola publicación de un aviso que indique el lugar donde se encuentre la información antes requerida y el horario de atención."
+        ]
+      },
+      {
+        "from": "2009-01-01",
+        "norm": "dleg-1061",
+        "text": [
+          "Dicha difusión deberá ser efectuada en la página web de la sociedad si la tuviera y en el Portal del Mercado de Valores de CONASEV. Adicionalmente, podrán utilizarse otros medios de difusión masiva.",
+          "Para aquellas sociedades que se encuentran en liquidación, situación de insolvencia o con patrimonio negativo, la obligación a que hace referencia el primer párrafo del presente artículo, se entenderá cumplida con la sola publicación de un aviso que indique el lugar donde se encuentre la información antes requerida y el horario de atención."
+        ],
+        "note": "El decreto entró en vigencia el 1 de enero de 2009."
+      }
+    ]
+  },
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "La Conasev es hoy la Superintendencia del Mercado de Valores (SMV): la Ley 29782 (2011) le cambió el nombre."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "art-123",
+  "label": "Artículo 123",
+  "heading": {
+    "text": "Lista de asistentes",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1998-01-01",
+      "norm": "original",
+      "text": [
+        "Antes de la instalación de la junta general, se formula la lista de asistentes expresando el carácter o representación de cada uno y el número de acciones propias o ajenas con que concurre, agrupándolas por clases si las hubiere.",
+        "Al final de la lista se determina el número de acciones representadas y su porcentaje respecto del total de las mismas con indicación del porcentaje de cada una de sus clases, si las hubiere."
+      ]
+    }
+  ]
+}

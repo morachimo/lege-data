@@ -1,0 +1,85 @@
+{
+  "id": "art-249",
+  "label": "Artículo 249",
+  "heading": {
+    "text": "Definición",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1998-01-01",
+      "norm": "original",
+      "text": [
+        "La sociedad anónima es abierta cuando se cumpla uno a más de las siguientes condiciones:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-249-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "1. Ha hecho oferta pública primaria de acciones u obligaciones convertibles en acciones;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-249-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "2. Tiene más de setecientos cincuenta accionistas;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-249-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "3. Más del treinta y cinco por ciento de su capital pertenece a ciento setenticinco o más accionistas, sin considerar dentro de este número aquellos accionistas cuya tenencia accionaria individual no alcance al dos por mil del capital o exceda del cinco por ciento del capital;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-249-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "4. Se constituya como tal; o,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-249-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "5. Todos los accionistas con derecho a voto aprueban por unanimidad la adaptación a dicho régimen."
+          ]
+        }
+      ]
+    }
+  ]
+}

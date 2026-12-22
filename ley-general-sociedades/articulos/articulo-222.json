@@ -1,0 +1,86 @@
+{
+  "id": "art-222",
+  "label": "Artículo 222",
+  "heading": {
+    "text": "La memoria",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1998-01-01",
+      "norm": "original",
+      "text": [
+        "En la memoria el directorio da cuenta a la junta general de la marcha y estado de los negocios, los proyectos desarrollados y los principales acontecimientos ocurridos durante el ejercicio, así como de la situación de la sociedad y los resultados obtenidos.",
+        "La memoria debe contener cuando menos:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-222-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "1. La indicación de las inversiones de importancia realizadas durante el ejercicio;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-222-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "2. La existencia de contingencias significativas;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-222-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "3. Los hechos de importancia ocurridos luego del cierre del ejercicio;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-222-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "4. Cualquier otra información relevante que la junta general deba conocer; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-222-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "5. Los demás informes y requisitos que señale la ley."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "id": "art-308",
+  "label": "Artículo 308",
+  "heading": {
+    "text": "Escritura pública e inscripción",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1998-01-01",
+      "norm": "original",
+      "text": [
+        "La emisión de obligaciones se hará constar en escritura pública, con intervención del Representante de los Obligacionistas. En la escritura se expresa:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-308-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "1. El nombre, el capital, el objeto, el domicilio y la duración de la sociedad emisora;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-308-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "2. Las condiciones de la emisión y de ser un programa de emisión, las de las distintas series o etapas de colocación;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-308-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "3. El valor nominal de las obligaciones, sus intereses, vencimientos, descuentos o primas si las hubiere y el modo y lugar de pago;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-308-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "4. El importe total de la emisión y, en su caso, el de cada una de sus series o etapas;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-308-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "5. Las garantías de la emisión, en su caso;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-308-inc-6",
+      "label": "Numeral 6",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "6. El régimen del sindicato de obligacionistas, así como las reglas fundamentales sobre sus relaciones con la sociedad; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-308-inc-7",
+      "label": "Numeral 7",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "7. Cualquier otro pacto o convenio propio de la emisión."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-308-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1998-01-01",
+        "norm": "original",
+        "text": [
+          "La colocación de las obligaciones puede iniciarse a partir de la fecha de la escritura pública de emisión. Si existen garantías inscribibles sólo puede iniciarse después de la inscripción de éstas."
+        ]
+      }
+    ]
+  }
+}

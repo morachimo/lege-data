@@ -1,0 +1,176 @@
+{
+  "id": "art-314",
+  "label": "Artículo 314",
+  "heading": {
+    "text": "Títulos",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1998-01-01",
+      "norm": "original",
+      "text": [
+        "El título o certificado de una obligación contiene:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-314-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "1. La designación específica de las obligaciones que representa y, de ser el caso, la serie a que pertenecen y si son convertibles en acciones o no;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-314-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "2. El nombre, domicilio y capital de la sociedad emisora y los datos de su inscripción en el Registro;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-314-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "3. La fecha de la escritura pública de la emisión y el nombre del notario ante quien se otorgó;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-314-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "4. El importe de la emisión y, de ser el caso, el de la serie;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-314-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "5. Las garantías específicas que la respaldan;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-314-inc-6",
+      "label": "Numeral 6",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "6. El valor nominal de cada obligación que representa, su vencimiento, modo y lugar de pago y régimen de intereses que le es aplicable;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-314-inc-7",
+      "label": "Numeral 7",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "7. El número de obligaciones que representa;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-314-inc-8",
+      "label": "Numeral 8",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "8. La indicación de si es al portador o nominativo y, en este último caso, el nombre del titular o beneficiario;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-314-inc-9",
+      "label": "Numeral 9",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "9. El número del título o certificado y la fecha de su expedición;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-314-inc-10",
+      "label": "Numeral 10",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "10. Las demás estipulaciones y condiciones de la emisión o serie; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-314-inc-11",
+      "label": "Numeral 11",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "11. La firma del representante de la sociedad emisora y la del Representante de los Obligacionistas."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-314-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1998-01-01",
+        "norm": "original",
+        "text": [
+          "El título o certificado podrá contener la información a que se refieren los incisos 5, 6 y 10 anteriores en forma resumida si se indica que ella aparece completa y detallada en un prospecto que se deposita en el Registro y en la Comisión Nacional Supervisora de Empresas y Valores antes de poner el título o certificado en circulación."
+        ]
+      }
+    ]
+  }
+}

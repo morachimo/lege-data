@@ -1,0 +1,85 @@
+{
+  "id": "art-330",
+  "label": "Artículo 330",
+  "heading": {
+    "text": "Rescate",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1998-01-01",
+      "norm": "original",
+      "text": [
+        "La sociedad emisora puede rescatar las obligaciones emitidas, a efecto de amortizarlas:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-330-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "1. Por pago anticipado, de conformidad con los términos de la escritura pública de emisión;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-330-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "2. Por oferta dirigida a todos los obligacionistas o a aquellos de una determinada serie;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-330-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "3. En cumplimiento de convenios celebrados con el sindicato de obligacionistas;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-330-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "4. Por adquisición en bolsa; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-330-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "5. Por conversión en acciones, de acuerdo con los titulares de las obligaciones o de conformidad con la escritura pública de emisión."
+          ]
+        }
+      ]
+    }
+  ]
+}

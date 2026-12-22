@@ -1,0 +1,85 @@
+{
+  "id": "art-322",
+  "label": "Artículo 322",
+  "heading": {
+    "text": "Competencia de la asamblea",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1998-01-01",
+      "norm": "original",
+      "text": [
+        "La asamblea de obligacionistas, debidamente convocada, tiene las siguientes facultades:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-322-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "1. Acordar lo necesario para la defensa de los intereses de los obligacionistas;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-322-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "2. Modificar, de acuerdo con la sociedad, las garantías establecidas y las condiciones de la emisión;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-322-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "3. Remover al Representante de los Obligacionistas y nombrar a su sustituto, corriendo en este caso con los gastos que origine la decisión;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-322-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "4. Disponer la iniciación de los procesos judiciales o administrativos correspondientes; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-322-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "5. Aprobar los gastos ocasionados por la defensa de los intereses comunes."
+          ]
+        }
+      ]
+    }
+  ]
+}

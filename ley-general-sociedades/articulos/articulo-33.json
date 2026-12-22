@@ -1,0 +1,72 @@
+{
+  "id": "art-33",
+  "label": "Artículo 33",
+  "heading": {
+    "text": "Nulidad del pacto social",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1998-01-01",
+      "norm": "original",
+      "text": [
+        "Una vez inscrita la escritura pública de constitución, la nulidad del pacto social sólo puede ser declarada:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-33-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "1. Por incapacidad o por ausencia de consentimiento válido de un número de socios fundadores que determine que la sociedad no cuente con la pluralidad de socios requerida por la ley;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-33-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "2. Por constituir su objeto alguna actividad contraria a las leyes que interesan al orden público o a las buenas costumbres; sin perjuicio de lo dispuesto en el artículo 410;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-33-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "3. Por contener estipulaciones contrarias a normas legales imperativas u omitir consignar aquellas que la ley exige; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-33-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "4. Por omisión de la forma obligatoria prescrita."
+          ]
+        }
+      ]
+    }
+  ]
+}

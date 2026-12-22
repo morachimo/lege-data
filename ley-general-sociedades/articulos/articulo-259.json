@@ -1,0 +1,59 @@
+{
+  "id": "art-259",
+  "label": "Artículo 259",
+  "heading": {
+    "text": "Aumento de capital sin derecho preferente",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1998-01-01",
+      "norm": "original",
+      "text": [
+        "En el aumento de capital por nuevos aportes a la sociedad anónima abierta se podrá establecer que los accionistas no tienen derecho preferente para suscribir las acciones que se creen siempre que se cumplan los siguientes requisitos:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-259-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "1. Que el acuerdo haya sido adoptado en la forma y con el quórum que corresponda, conforme a lo establecido en el artículo 257 y que además cuente con el voto de no menos del cuarenta por ciento de las acciones suscritas con derecho de voto; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-259-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "2. Que el aumento no esté destinado, directa o indirectamente, a mejorar la posición accionaria de alguno de los accionistas."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-259-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1998-01-01",
+        "norm": "original",
+        "text": [
+          "Excepcionalmente, se podrá adoptar el acuerdo con un número de votos menor al indicado en el inciso 1. anterior, siempre que las acciones a crearse vayan a ser objeto de oferta pública."
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "id": "art-262-b",
+  "label": "Artículo 262-B",
+  "heading": {
+    "text": "Solicitud de entrega de los títulos representativos de acciones y/o dividendos",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2004-10-31",
+      "norm": "ley-28370",
+      "text": [
+        "Los interesados deberán acudir al local de la Sociedad designado para estos efectos, para solicitar la entrega de sus acciones y/o los dividendos. Para tal fin, deberán presentar los siguientes documentos según se trate de personas naturales o jurídicas:"
+      ]
+    },
+    {
+      "from": "2013-06-27",
+      "norm": "ley-30050",
+      "text": [
+        "Para solicitar la entrega de sus acciones y/o los dividendos, los interesados deberán presentar los siguientes documentos según se trate de personas naturales o jurídicas:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-262-b-inc-a",
+      "label": "Inciso a",
+      "versions": [
+        {
+          "from": "2004-10-31",
+          "norm": "ley-28370",
+          "text": [
+            "a) Documento de identidad, adjuntando copia del mismo;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-262-b-inc-b",
+      "label": "Inciso b",
+      "versions": [
+        {
+          "from": "2004-10-31",
+          "norm": "ley-28370",
+          "text": [
+            "b) Los poderes que acrediten la representación del titular, de ser el caso;"
+          ]
+        },
+        {
+          "from": "2013-06-27",
+          "norm": "ley-30050",
+          "text": [
+            "b) Poderes que acrediten la representación del titular, de ser el caso;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-262-b-inc-c",
+      "label": "Inciso c",
+      "versions": [
+        {
+          "from": "2004-10-31",
+          "norm": "ley-28370",
+          "text": [
+            "c) Documentos que acrediten la condición de heredero o legatario, de ser el caso;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-262-b-inc-d",
+      "label": "Inciso d",
+      "versions": [
+        {
+          "from": "2004-10-31",
+          "norm": "ley-28370",
+          "text": [
+            "d) Documentos que acrediten la titularidad de las acciones, cuando corresponda."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-262-b-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2004-10-31",
+        "norm": "ley-28370",
+        "text": [
+          "Con la presentación de los documentos a que hubiere lugar, señalados en el presente artículo, la Sociedad entregará las acciones y/o los dividendos en un plazo de treinta (30) días. Vencido dicho plazo sin que exista un pronunciamiento de la Sociedad, se entenderá denegada la solicitud, quedando expedito el procedimiento administrativo de solución de controversias a que se refiere el artículo 262-F."
+        ]
+      },
+      {
+        "from": "2011-07-29",
+        "norm": "ley-29782",
+        "text": [
+          "Con la presentación de los documentos a que hubiere lugar, señalados en el presente artículo, la Sociedad entregará las acciones o los dividendos en un plazo máximo de treinta días. Vencido dicho plazo sin que exista un pronunciamiento de la Sociedad, se entenderá denegada la solicitud, quedando expedito el procedimiento de reclamación regulado en el artículo 262-F."
+        ]
+      },
+      {
+        "from": "2013-06-27",
+        "norm": "ley-30050",
+        "text": [
+          "Para la entrega de dividendos, los interesados podrán instruir a la sociedad que efectúe, en su favor, el respectivo depósito dinerario en una cuenta establecida en una empresa del sistema financiero nacional designada expresamente por los titulares para tal fin, cuando corresponda.",
+          "Con la presentación de los documentos a que hubiere lugar, señalados en el presente artículo, la sociedad entregará las acciones o los dividendos en un plazo máximo de treinta (30) días. Vencido dicho plazo, sin que exista un pronunciamiento de la sociedad, se entenderá denegada la solicitud, quedando expedito el procedimiento de reclamación regulado en el artículo 262-F."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "art-21-a",
+  "label": "Artículo 21-A",
+  "heading": {
+    "text": "Voto por medio electrónico o postal",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2009-01-01",
+      "norm": "dleg-1061",
+      "text": [
+        "Los accionistas o socios podrán para efectos de la determinación del quórum, así como para la respectiva votación y adopción de acuerdos, ejercer el derecho de voto por medio electrónico siempre que éste cuente con firma digital o por medio postal a cuyo efecto se requiere contar con firmas legalizadas.",
+        "Cuando se utilice firma digital, para ejercer el voto electrónico en la adopción de acuerdos, el acta electrónica resultante deberá ser almacenada mediante microforma digital, conforme a ley.",
+        "Cuando la sociedad aplique estas formas de voto deberá garantizar el respeto al derecho de intervención de cada accionista o socio, siendo responsabilidad del presidente de la junta el cumplimiento de la presente disposición.",
+        "La instalación de una junta o asamblea universal así como la voluntad social formada a través del voto electrónico o postal tiene los mismos efectos que una junta o asamblea realizada de manera presencial."
+      ],
+      "note": "El decreto entró en vigencia el 1 de enero de 2009."
+    },
+    {
+      "from": "2021-05-15",
+      "norm": "ley-31194",
+      "text": [
+        "Los órganos de las sociedades podrán realizar sesiones no presenciales, con la misma validez que las sesiones presenciales, a través de medios electrónicos u otros de naturaleza similar, de conformidad con lo establecido en su estatuto, garantizando la identificación, comunicación, participación, el ejercicio de los derechos de voz y voto de sus miembros y el correcto desarrollo de la sesión, siendo su cumplimiento de responsabilidad del que conforme al estatuto y la ley le corresponda convocarla o presidirla. Esta disposición no es aplicable cuando exista una prohibición legal o estatutaria.",
+        "Las sesiones no presenciales podrán ser convocadas por medios electrónicos u otros de naturaleza similar que permitan la obtención de la constancia de recepción o a través de los demás mecanismos previstos en la presente ley. Las actas de las sesiones no presenciales deberán estar firmadas por escrito o digitalmente por quienes están obligados conforme a ley o su estatuto, e insertadas en el libro de actas correspondiente. Estas podrán estar almacenadas, adicionalmente, en medios electrónicos u otros de naturaleza similar que garanticen la conservación del soporte, así como la autenticidad y legitimidad de los acuerdos adoptados.",
+        "El ejercicio del derecho de voto no presencial, en sesiones presenciales o no presenciales, se podrá realizar a través de firma digital, medios electrónicos u otros de naturaleza similar, o por medio escrito con firma legalizada."
+      ],
+      "heading": "Sesiones no presenciales y ejercicio de los derechos de voz y voto no presenciales",
+      "checked": "2026-12-22"
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "La Ley 31194 permite, además, que durante un régimen de excepción que impida reunirse las sociedades hagan sesiones no presenciales aunque su estatuto no las prevea."
+    }
+  ]
+}

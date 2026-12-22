@@ -1,0 +1,137 @@
+{
+  "id": "art-277",
+  "label": "Artículo 277",
+  "heading": {
+    "text": "Estipulaciones a ser incluidas en el pacto social",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1998-01-01",
+      "norm": "original",
+      "text": [
+        "El pacto social, en adición a las materias que contenga conforme a lo previsto en la presente Sección, debe incluir reglas relativas a:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-277-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "1. El régimen de administración y las obligaciones, facultades y limitaciones de representación y gestión que corresponden a los administradores;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-277-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "2. Los controles que se atribuyen a los socios no administradores respecto de la administración y la forma y procedimientos como ejercen los socios el derecho de información respecto de la marcha social;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-277-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "3. Las responsabilidades y consecuencias que se deriven para el socio que utiliza el patrimonio social o usa la firma social para fines ajenos a la sociedad;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-277-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "4. Las demás obligaciones de los socios para con la sociedad;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-277-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "5. La determinación de las remuneraciones que les correspondan a los socios y las limitaciones para el ejercicio de actividades ajenas a las de la sociedad;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-277-inc-6",
+      "label": "Numeral 6",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "6. La determinación de la forma cómo se reparten las utilidades o se soportan las pérdidas;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-277-inc-7",
+      "label": "Numeral 7",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "7. Los casos de separación o exclusión de los socios y los procedimientos que deben seguirse a tal efecto; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-277-inc-8",
+      "label": "Numeral 8",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "8. El procedimiento de liquidación y pago de la participación del socio separado o excluido, y el modo de resolver los casos de desacuerdo."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-277-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1998-01-01",
+        "norm": "original",
+        "text": [
+          "El pacto social podrá incluir también las demás reglas y procedimientos que, a juicio de los socios, sean necesarios o convenientes para la organización y funcionamiento de la sociedad, así como los demás pactos lícitos que deseen establecer, todo ello en cuanto que no colisione con los aspectos sustantivos de esta forma societaria."
+        ]
+      }
+    ]
+  }
+}

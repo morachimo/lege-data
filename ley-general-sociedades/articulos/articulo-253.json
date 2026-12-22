@@ -1,0 +1,112 @@
+{
+  "id": "art-253",
+  "label": "Artículo 253",
+  "heading": {
+    "text": "Control de CONASEV",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1998-01-01",
+      "norm": "original",
+      "text": [
+        "La Comisión Nacional Supervisora de Empresas y Valores está encargada de supervisar y controlar a la sociedad anónima abierta. A tal efecto y en adición a las atribuciones específicamente señaladas en esta sección, goza de las siguientes:"
+      ]
+    },
+    {
+      "from": "2002-03-24",
+      "norm": "ley-27649",
+      "text": [
+        "La Comisión Nacional Supervisora de Empresas y Valores está encargada de supervisar y controlar a la sociedad anónima abierta, estando facultada para reglamentar las disposiciones relativas a estas sociedades contenidas en la presente Sección, cuya supervisión y control se encuentra a su cargo. En ese sentido y en adición a las atribuciones específicamente señaladas en esta sección, goza de las siguientes:"
+      ],
+      "note": "La ley entró en vigencia a los sesenta días de su publicación."
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-253-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "1. Exigir la adaptación a sociedad anónima abierta, cuando corresponda;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-253-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "2. Exigir la adaptación de la sociedad anónima abierta a otra forma de sociedad anónima cuando sea el caso;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-253-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "3. Exigir la presentación de información financiera y, a requerimiento de accionistas que representen cuando menos el cinco por ciento del capital suscrito, otra información vinculada a la marcha societaria de que trata el artículo 261; y,"
+          ]
+        },
+        {
+          "from": "2011-07-29",
+          "norm": "ley-29782",
+          "text": [],
+          "note": "La Ley 29782 derogó este numeral."
+        }
+      ]
+    },
+    {
+      "id": "art-253-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "4. Convocar a junta general o a junta especial cuando la sociedad no cumpla con hacerlo en las oportunidades establecidas por la ley o el estatuto."
+          ]
+        },
+        {
+          "from": "2011-07-29",
+          "norm": "ley-29782",
+          "text": [],
+          "note": "La Ley 29782 derogó este numeral."
+        }
+      ]
+    },
+    {
+      "id": "art-253-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "2002-03-24",
+          "norm": "ley-27649",
+          "text": [
+            "5. Determinar las infracciones a las disposiciones contenidas en la presente Sección, así como a las normas que dicte CONASEV, de acuerdo a lo dispuesto en el presente artículo que constituyan conductas sancionables, así como imponer las sanciones correspondientes."
+          ],
+          "note": "La ley entró en vigencia a los sesenta días de su publicación."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "La Conasev es hoy la Superintendencia del Mercado de Valores (SMV): la Ley 29782 (2011) le cambió el nombre."
+    }
+  ]
+}
