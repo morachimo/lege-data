@@ -1,0 +1,47 @@
+{
+  "id": "ley-31814",
+  "title": "Ley que promueve el uso de la inteligencia artificial en favor del desarrollo económico y social del país",
+  "subtitle": "Ley 31814",
+  "published": "2023-07-05",
+  "inForce": "2023-07-06",
+  "checked": "2026-12-22",
+  "structure": [
+    {
+      "id": "titulo-preliminar",
+      "kind": "titulo",
+      "label": "Título Preliminar",
+      "disposiciones": [
+        "articulo-unico"
+      ]
+    },
+    {
+      "id": "capitulo-1",
+      "kind": "capitulo",
+      "label": "Capítulo I",
+      "heading": "Disposiciones generales",
+      "articles": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "id": "capitulo-2",
+      "kind": "capitulo",
+      "label": "Capítulo II",
+      "heading": "Autoridad Nacional",
+      "articles": [
+        "4",
+        "5"
+      ]
+    },
+    {
+      "id": "disposiciones-complementarias-finales",
+      "kind": "disposiciones",
+      "heading": "Disposición complementaria final",
+      "disposiciones": [
+        "disposicion-complementaria-final-unica"
+      ]
+    }
+  ]
+}

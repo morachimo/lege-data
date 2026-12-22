@@ -1,0 +1,59 @@
+{
+  "id": "art-30",
+  "label": "Artículo 30",
+  "heading": {
+    "text": "Evaluación de Impacto de riesgo alto",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-30-inc-1",
+      "label": "Párrafo 30.1",
+      "versions": [
+        {
+          "from": "2026-01-22",
+          "norm": "original",
+          "text": [
+            "30.1 Cuando un sistema basado en IA, se considere de riesgo alto, previo al desarrollo o implementación, se debe realizar un análisis de impacto a fin de identificar y minimizar los riesgos potenciales, garantizando que el sistema evite la afectación a los derechos fundamentales y asegurando que no perpetúen desigualdades o sesgos."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-30-inc-2",
+      "label": "Párrafo 30.2",
+      "versions": [
+        {
+          "from": "2026-01-22",
+          "norm": "original",
+          "text": [
+            "30.2 En caso se detecten riesgos que afecten los derechos fundamentales o genere decisiones automatizadas erróneas, el desarrollador o implementador debe adoptar las medidas necesarias para mitigar los impactos y realizar los ajustes necesarios previos a la implementación final. Estas medidas incluyen ajustes en los modelos, mejora en la calidad de los datos y mecanismos de supervisión humana, los mismos que deben quedar documentados, de ser requerido por una autoridad judicial o administrativa conforme a sus competencias."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-30-inc-3",
+      "label": "Párrafo 30.3",
+      "versions": [
+        {
+          "from": "2026-01-22",
+          "norm": "original",
+          "text": [
+            "30.3 La SGTD, en articulación con las autoridades competentes del Sistema Nacional de Transformación Digital, establece las normas complementarias para el cumplimiento de la Evaluación de Impacto de Riesgo Alto."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Se aplica por etapas, con plazos que dependen de la entidad o del sector: ver la Primera disposición complementaria final."
+    }
+  ]
+}

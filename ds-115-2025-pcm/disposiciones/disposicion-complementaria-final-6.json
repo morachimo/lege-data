@@ -1,0 +1,20 @@
+{
+  "id": "disposicion-complementaria-final-6",
+  "label": "Sexta disposición complementaria final",
+  "heading": {
+    "text": "Uso obligatorio de Normas Técnicas Peruanas",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-01-22",
+      "norm": "original",
+      "text": [
+        "Las entidades de la Administración Pública deben usar obligatoriamente la Norma Técnica Peruana NTP-ISO/IEC 27002 vigente, NTP-ISO 31000 vigente, para el diseño y la implementación de controles de seguridad de la información, ciberseguridad, protección de la privacidad y gestión de riesgos.",
+        "Las entidades de la Administración Pública pueden complementar estas Normas Técnicas Peruanas con otras normas, estándares o mejores prácticas técnicas, que sean relevantes para las necesidades de su sector, ámbito o dominio."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

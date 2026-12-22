@@ -1,0 +1,22 @@
+{
+  "id": "art-35",
+  "label": "Artículo 35",
+  "heading": {
+    "text": "Monitoreo y seguimiento del desarrollo y uso indebido de la IA y riesgo alto",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-01-22",
+      "norm": "original",
+      "text": [
+        "La SGTD, a través de la Subsecretaría de Tecnologías y Seguridad Digital (SSTSD), que administra el Centro Nacional de Seguridad Digital (CNSD), realiza acciones de monitoreo, con un enfoque preventivo, sobre el desarrollo e implementación de sistemas basados en IA, consideradas de uso indebido y riesgo alto, entre las que se encuentran:",
+        "a) Requerir información y remitir recomendaciones o alertas técnicas: Realizadas para evaluar el funcionamiento y los riesgos de los sistemas basados en IA.",
+        "b) Solicitar información que permita verificar el cumplimiento del presente Reglamento.",
+        "c) Articular con los Equipos de Respuestas ante Incidentes de Seguridad Digital (CSIRT por sus siglas en inglés Computer Security Incident Response Team), con las entidades de la Administración Pública, las entidades privadas, la academia y con los organismos nacionales e internacionales, según corresponda."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

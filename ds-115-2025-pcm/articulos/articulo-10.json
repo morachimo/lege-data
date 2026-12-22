@@ -1,0 +1,47 @@
+{
+  "id": "art-10",
+  "label": "Artículo 10",
+  "heading": {
+    "text": "De los instrumentos para la promoción, desarrollo, implementación y uso de la IA",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-10-inc-1",
+      "label": "Párrafo 10.1",
+      "versions": [
+        {
+          "from": "2026-01-22",
+          "norm": "original",
+          "text": [
+            "10.1 Son instrumentos para la promoción, desarrollo, implementación y uso de la IA, de manera enunciativa más no limitativa:",
+            "a) La Política Nacional de Transformación Digital (PNTD).",
+            "b) La Estrategia Nacional de Inteligencia Artificial (ENIA).",
+            "c) La Estrategia Nacional de Gobierno de Datos (ENGD).",
+            "d) El Centro Nacional de Datos (CND).",
+            "e) El Centro Nacional de Seguridad Digital (CNSD).",
+            "f) El Centro Nacional de Innovación Digital e Inteligencia Artificial (CNIDIA).",
+            "g) El Laboratorio de Gobierno y Transformación Digital.",
+            "h) Otros que proponga y establezca la PCM, a través de la SGTD."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-10-inc-2",
+      "label": "Párrafo 10.2",
+      "versions": [
+        {
+          "from": "2026-01-22",
+          "norm": "original",
+          "text": [
+            "10.2 La SGTD, puede convocar la participación de entidades de la Administración Pública de los distintos niveles de gobierno, expertos en la materia, organizaciones del sector privado, sociedad civil, la academia u otros actores relevantes para una sociedad digital para que, interactúen o usen los instrumentos para el desarrollo, implementación y uso de la IA, a fin de coadyuvar el desarrollo económico y social del país."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

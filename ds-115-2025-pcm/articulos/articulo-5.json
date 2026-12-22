@@ -1,0 +1,31 @@
+{
+  "id": "art-5",
+  "label": "Artículo 5",
+  "heading": {
+    "text": "Acrónimos",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-01-22",
+      "norm": "original",
+      "text": [
+        "En el presente Reglamento se emplean los siguientes acrónimos:",
+        "a) CND: Centro Nacional de Datos",
+        "b) CNIDIA: Centro Nacional de Innovación Digital e Inteligencia Artificial",
+        "c) CGTD: Comité de Gobierno y Transformación Digital",
+        "d) CONCYTEC: Consejo Nacional de Ciencia, Tecnología e Innovación",
+        "e) ENIA: Estrategia Nacional de Inteligencia Artificial",
+        "f) IA: Inteligencia Artificial",
+        "g) INACAL: Instituto Nacional de Calidad",
+        "h) PCM: Presidencia del Consejo de Ministros",
+        "i) PNTD: Política Nacional de Transformación Digital",
+        "j) PRODUCE: Ministerio de la Producción",
+        "k) SGTD: Secretaría de Gobierno y Transformación Digital",
+        "l) SNTD: Sistema Nacional de Transformación Digital"
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

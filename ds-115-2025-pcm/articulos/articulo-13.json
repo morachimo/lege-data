@@ -1,0 +1,67 @@
+{
+  "id": "art-13",
+  "label": "Artículo 13",
+  "heading": {
+    "text": "Formación de conocimientos y habilidades en IA",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-13-inc-1",
+      "label": "Párrafo 13.1",
+      "versions": [
+        {
+          "from": "2026-01-22",
+          "norm": "original",
+          "text": [
+            "13.1 La SGTD, promueve y articula con las entidades de la Administración Pública, organizaciones de la sociedad civil, la academia y el sector privado, la identificación y provisión de cursos, programas, talleres y otras modalidades formativas para crear capacidades en IA, a través de la Plataforma Nacional de Talento Digital."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-13-inc-2",
+      "label": "Párrafo 13.2",
+      "versions": [
+        {
+          "from": "2026-01-22",
+          "norm": "original",
+          "text": [
+            "13.2. La SGTD, articula con el Ministerio de Educación (MINEDU) la promoción del uso responsable, ético, transparente e inclusivo de la IA para desarrollo de las competencias estudiantiles en el marco del Currículo Nacional de la Educación Básica, con el objetivo de preparar al estudiantado para el futuro digital promoviendo la igualdad y cierre de brechas. Asimismo, se promueve la formación del personal docente en IA y tecnologías digitales para su aprovechamiento pedagógico en las instituciones educativas públicas y privadas."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-13-inc-3",
+      "label": "Párrafo 13.3",
+      "versions": [
+        {
+          "from": "2026-01-22",
+          "norm": "original",
+          "text": [
+            "13.3 La SGTD, fomenta y articula con los centros de educación técnico-productiva e institutos y escuelas de educación superior tecnológica y artística, universidad públicas y privadas, la implementación de programas de estudios, orientados al desarrollo de competencias en IA. Asimismo, fomenta la incorporación progresiva de contenidos relacionados con la IA en los programas de estudios vinculados a ingeniería de sistemas, ciberseguridad, ingeniería electrónica, ingeniería de software, ciencias de la computación, tecnologías de la información, matemáticas y demás disciplinas afines, con el objetivo de fortalecer el perfil profesional de los egresados y responder a las demandas de la transformación digital, promoviendo la participación igualitaria de las personas en la economía y sociedad digital."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-13-inc-4",
+      "label": "Párrafo 13.4",
+      "versions": [
+        {
+          "from": "2026-01-22",
+          "norm": "original",
+          "text": [
+            "13.4 El Ministerio de Defensa fomenta la formación de capacidades en su sector orientadas al ámbito de la Seguridad y Defensa Nacional, para lo cual articula con la SGTD, la academia y empresas del sector privado."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

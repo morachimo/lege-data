@@ -1,0 +1,20 @@
+{
+  "id": "art-5",
+  "label": "Artículo 5",
+  "heading": {
+    "text": "Informe al Congreso de la República",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2023-07-06",
+      "norm": "original",
+      "text": [
+        "La Autoridad Nacional remite un informe anual al Congreso de la República sobre los avances en la implementación de la Política Nacional de Transformación Digital y la Estrategia Nacional de Inteligencia Artificial.",
+        "En el caso de que se identifique amenazas graves o vulneración de ciberseguridad nacional, la Autoridad Nacional informa inmediatamente a la Comisión de Inteligencia del Congreso de la República."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}
