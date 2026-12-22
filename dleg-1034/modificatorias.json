@@ -1,0 +1,44 @@
+{
+  "original": {
+    "kind": "ley",
+    "label": "Texto original",
+    "title": "Ley de Represión de Conductas Anticompetitivas",
+    "published": "2008-06-25"
+  },
+  "dleg-1205": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1205",
+    "title": "Cambios al régimen de libre competencia: compromiso de cese, clemencia e investigación",
+    "published": "2015-09-23"
+  },
+  "dleg-1396": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1396",
+    "title": "Programa de recompensas, plazos y confidencialidad",
+    "published": "2018-09-07"
+  },
+  "dleg-1510": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1510",
+    "title": "Control previo de concentraciones empresariales",
+    "published": "2020-05-11"
+  },
+  "ley-31112": {
+    "kind": "ley-reforma",
+    "label": "Ley 31112",
+    "title": "Control previo de concentraciones empresariales",
+    "published": "2021-01-07"
+  },
+  "ley-31775": {
+    "kind": "ley-reforma",
+    "label": "Ley 31775",
+    "title": "Aviso al Ministerio Público sobre conductas anticompetitivas",
+    "published": "2023-06-07"
+  },
+  "dleg-1728": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1728",
+    "title": "Sin tasa para pedir medidas cautelares",
+    "published": "2026-02-12"
+  }
+}

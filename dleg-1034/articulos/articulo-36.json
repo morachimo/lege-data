@@ -1,0 +1,83 @@
+{
+  "id": "art-36",
+  "label": "Artículo 36",
+  "heading": {
+    "text": "Resolución final",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-36-inc-1",
+      "label": "Numeral 36.1",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "36.1. La Comisión tendrá un plazo de treinta (30) días hábiles contados a partir del vencimiento del plazo que tienen las partes para presentar alegatos finales, para emitir su pronunciamiento."
+          ]
+        },
+        {
+          "from": "2018-09-08",
+          "norm": "dleg-1396",
+          "text": [
+            "36.1. La Comisión tendrá un plazo de sesenta (60) días hábiles contados a partir del vencimiento del plazo que tienen las partes para presentar alegatos finales, para emitir su pronunciamiento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-36-inc-2",
+      "label": "Numeral 36.2",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "36.2. La resolución de la Comisión será motivada y decidirá todas las cuestiones que se deriven del expediente. En la resolución no se podrá atribuir responsabilidad a los involucrados por hechos que no hayan sido adecuadamente imputados en la instrucción del procedimiento."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-36-inc-3",
+      "label": "Numeral 36.3",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "36.3. La resolución se notificará a las partes comprendidas en el procedimiento en un plazo máximo de diez (10) días hábiles contados desde su expedición."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-36-inc-4",
+      "label": "Numeral 36.4",
+      "versions": [
+        {
+          "from": "2023-06-08",
+          "norm": "ley-31775",
+          "text": [
+            "36.4. El Instituto Nacional de Defensa de la Competencia y de la Protección de la Propiedad Intelectual (Indecopi) y el Organismo Supervisor de Inversión Privada en Telecomunicaciones (Osiptel) en el plazo máximo de 5 días hábiles contados a partir de la emisión de la resolución firme sobre la existencia de un acuerdo o práctica anticompetitiva sujeto a una prohibición absoluta establecida en el Decreto Legislativo 1034, Decreto Legislativo que aprueba la Ley de Represión de Conductas Anticompetitivas, o norma que lo sustituya, pone en conocimiento del Ministerio Público, bajo responsabilidad institucional, dicha resolución así como la calidad de la identidad del delator."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "ley-31775",
+      "text": "Cuando el Ministerio Público recibe la resolución de la que habla el numeral 36.4, debe iniciar una investigación por el delito de abuso del poder económico (segunda disposición complementaria final)."
+    },
+    {
+      "kind": "nota",
+      "text": "En el texto único ordenado de 2024 (Decreto Supremo 111-2024-PCM), este es el artículo 39."
+    }
+  ]
+}

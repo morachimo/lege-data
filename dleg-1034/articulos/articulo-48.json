@@ -1,0 +1,56 @@
+{
+  "id": "art-48",
+  "label": "Artículo 48",
+  "heading": {
+    "text": "Multas coercitivas por incumplimiento de medidas correctivas",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-48-inc-1",
+      "label": "Numeral 48.1",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "48.1. Si el obligado a cumplir una medida correctiva ordenada por la Comisión en su resolución final no lo hiciera, se le impondrá una multa coercitiva equivalente al veinticinco por ciento (25%) de la multa impuesta por infracción de la conducta anticompetitiva declarada. La multa coercitiva impuesta deberá ser pagada dentro del plazo de cinco (5) días hábiles, vencidos los cuales se ordenará su cobranza coactiva."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-48-inc-2",
+      "label": "Numeral 48.2",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "48.2. En caso de persistir el incumplimiento a que se refiere el párrafo anterior, la Comisión podrá imponer una nueva multa coercitiva, duplicando sucesivamente el monto de la última multa coercitiva impuesta, hasta que se cumpla la medida correctiva ordenada y hasta el límite de dieciséis (16) veces el monto de la multa coercitiva originalmente impuesta."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-48-inc-3",
+      "label": "Numeral 48.3",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "48.3. Las multas coercitivas impuestas no tienen naturaleza de sanción por infracción de la conducta anticompetitiva."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "En el texto único ordenado de 2024 (Decreto Supremo 111-2024-PCM), este es el artículo 51."
+    }
+  ]
+}

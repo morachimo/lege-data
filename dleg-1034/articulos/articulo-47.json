@@ -1,0 +1,43 @@
+{
+  "id": "art-47",
+  "label": "Artículo 47",
+  "heading": {
+    "text": "Multas coercitivas por incumplimiento de medidas cautelares",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-47-inc-1",
+      "label": "Numeral 47.1",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "47.1. Si el obligado a cumplir una medida cautelar ordenada por la Comisión o el Tribunal no lo hiciera, se le impondrá automáticamente una multa no menor de veinticinco (25) UIT ni mayor de ciento veinticinco (125) UIT, para cuya graduación se podrán tomar en cuenta los criterios señalados en el Artículo 44 de la presente Ley. La multa que corresponda deberá ser pagada dentro del plazo de cinco (5) días hábiles, vencidos los cuales se ordenará su cobranza coactiva."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-47-inc-2",
+      "label": "Numeral 47.2",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "47.2. En caso de persistir el incumplimiento a que se refiere el párrafo anterior, la Comisión podrá imponer una nueva multa, duplicando sucesivamente el monto de la última multa impuesta, hasta el límite de mil (1 000) UIT. Las multas impuestas no impiden a la Comisión imponer una sanción distinta al final del procedimiento."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "En el texto único ordenado de 2024 (Decreto Supremo 111-2024-PCM), este es el artículo 50."
+    }
+  ]
+}

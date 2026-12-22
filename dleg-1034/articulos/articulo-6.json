@@ -1,0 +1,50 @@
+{
+  "id": "art-6",
+  "label": "Artículo 6",
+  "heading": {
+    "text": "El mercado relevante",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-6-inc-1",
+      "label": "Numeral 6.1",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "6.1. El mercado relevante está integrado por el mercado de producto y el mercado geográfico."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-6-inc-2",
+      "label": "Numeral 6.2",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "6.2. El mercado de producto relevante es, por lo general, el bien o servicio materia de la conducta investigada y sus sustitutos. Para el análisis de sustitución, la autoridad de competencia evaluará, entre otros factores, las preferencias de los clientes o consumidores; las características, usos y precios de los posibles sustitutos; así como las posibilidades tecnológicas y el tiempo requerido para la sustitución."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-6-inc-3",
+      "label": "Numeral 6.3",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "6.3. El mercado geográfico relevante es el conjunto de zonas geográficas donde están ubicadas las fuentes alternativas de aprovisionamiento del producto relevante. Para determinar las alternativas de aprovisionamiento, la autoridad de competencia evaluará, entre otros factores, los costos de transporte y las barreras al comercio existentes."
+          ]
+        }
+      ]
+    }
+  ]
+}

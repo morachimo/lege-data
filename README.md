@@ -13,6 +13,7 @@ Este repositorio solo tiene datos. El sitio web se genera a partir de ellos en u
 | `constitucion/articulos/` | Un archivo por artículo, con sus incisos y cada versión desde el texto original. |
 | `constitucion/disposiciones/` | El preámbulo, las disposiciones finales, transitorias y especiales, y la declaración. |
 | `ley-29733/` | Ley de Protección de Datos Personales (2011), con los mismos archivos. |
+| `dleg-1034/` | Ley de Represión de Conductas Anticompetitivas (Decreto Legislativo 1034, de 2008): 52 artículos y sus disposiciones. |
 | `ds-016-2024-jus/` | El reglamento vigente de esa ley. `correspondencias.json` dice de dónde viene cada artículo y qué cambió. |
 | `ds-003-2013-jus/` | El reglamento anterior, derogado desde el 30 de marzo de 2025. |
 | `codigo-civil/` | Código Civil (Decreto Legislativo 295, de 1984): 2,149 artículos. |

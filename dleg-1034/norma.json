@@ -1,0 +1,267 @@
+{
+  "id": "dleg-1034",
+  "title": "Ley de Represión de Conductas Anticompetitivas",
+  "subtitle": "Decreto Legislativo 1034",
+  "published": "2008-06-25",
+  "inForce": "2008-07-25",
+  "checked": "2026-12-22",
+  "structure": [
+    {
+      "id": "titulo-1",
+      "kind": "titulo",
+      "label": "Título I",
+      "heading": "Disposiciones generales",
+      "articles": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    {
+      "id": "titulo-2",
+      "kind": "titulo",
+      "label": "Título II",
+      "heading": "Mercado relevante y posición de dominio",
+      "articles": [
+        "6",
+        "7"
+      ]
+    },
+    {
+      "id": "titulo-3",
+      "kind": "titulo",
+      "label": "Título III",
+      "heading": "De las conductas anticompetitivas",
+      "children": [
+        {
+          "id": "titulo-3-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Sobre la naturaleza de las prohibiciones",
+          "articles": [
+            "8",
+            "9"
+          ]
+        },
+        {
+          "id": "titulo-3-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Del abuso de la posición de dominio",
+          "articles": [
+            "10"
+          ]
+        },
+        {
+          "id": "titulo-3-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "De las prácticas colusorias horizontales",
+          "articles": [
+            "11"
+          ]
+        },
+        {
+          "id": "titulo-3-cap-4",
+          "kind": "capitulo",
+          "label": "Capítulo IV",
+          "heading": "De las prácticas colusorias verticales",
+          "articles": [
+            "12"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-4",
+      "kind": "titulo",
+      "label": "Título IV",
+      "heading": "De las autoridades de defensa de la libre competencia",
+      "articles": [
+        "13",
+        "14",
+        "15",
+        "16",
+        "17"
+      ]
+    },
+    {
+      "id": "titulo-5",
+      "kind": "titulo",
+      "label": "Título V",
+      "heading": "Del procedimiento administrativo sancionador",
+      "children": [
+        {
+          "id": "titulo-5-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "De la postulación",
+          "articles": [
+            "18",
+            "19",
+            "20",
+            "21",
+            "22"
+          ]
+        },
+        {
+          "id": "titulo-5-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "De las medidas cautelares",
+          "articles": [
+            "23",
+            "24"
+          ]
+        },
+        {
+          "id": "titulo-5-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "Del compromiso de cese y la solicitud de exoneración de sanción",
+          "articles": [
+            "25",
+            "26",
+            "26-a",
+            "26-b"
+          ]
+        },
+        {
+          "id": "titulo-5-cap-4",
+          "kind": "capitulo",
+          "label": "Capítulo IV",
+          "heading": "De la instrucción",
+          "articles": [
+            "27",
+            "28",
+            "29",
+            "30",
+            "30-a"
+          ]
+        },
+        {
+          "id": "titulo-5-cap-5",
+          "kind": "capitulo",
+          "label": "Capítulo V",
+          "heading": "De la información pública y confidencial",
+          "articles": [
+            "31",
+            "32"
+          ]
+        },
+        {
+          "id": "titulo-5-cap-6",
+          "kind": "capitulo",
+          "label": "Capítulo VI",
+          "heading": "De la conclusión del procedimiento en primera instancia",
+          "articles": [
+            "33",
+            "34",
+            "35",
+            "36"
+          ]
+        },
+        {
+          "id": "titulo-5-cap-7",
+          "kind": "capitulo",
+          "label": "Capítulo VII",
+          "heading": "Del procedimiento en segunda instancia",
+          "articles": [
+            "37",
+            "38",
+            "39",
+            "40",
+            "41"
+          ]
+        },
+        {
+          "id": "titulo-5-cap-8",
+          "kind": "capitulo",
+          "label": "Capítulo VIII",
+          "heading": "Prescripción de la infracción",
+          "articles": [
+            "42"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-6",
+      "kind": "titulo",
+      "label": "Título VI",
+      "heading": "Sanción y eliminación de conductas anticompetitivas",
+      "children": [
+        {
+          "id": "titulo-6-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "De la sanciones por la infracción administrativa",
+          "articles": [
+            "43",
+            "44",
+            "45"
+          ]
+        },
+        {
+          "id": "titulo-6-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Medidas correctivas",
+          "articles": [
+            "46"
+          ]
+        },
+        {
+          "id": "titulo-6-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "Multas coercitivas",
+          "articles": [
+            "47",
+            "48"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-7",
+      "kind": "titulo",
+      "label": "Título VII",
+      "heading": "Pretensión de indemnización",
+      "articles": [
+        "49"
+      ]
+    },
+    {
+      "id": "disposicion-complementaria-transitoria",
+      "kind": "disposiciones",
+      "heading": "Disposición complementaria transitoria",
+      "disposiciones": [
+        "disposicion-complementaria-transitoria-1"
+      ]
+    },
+    {
+      "id": "disposiciones-complementarias-derogatorias",
+      "kind": "disposiciones",
+      "heading": "Disposiciones complementarias derogatorias",
+      "disposiciones": [
+        "disposicion-complementaria-derogatoria-1",
+        "disposicion-complementaria-derogatoria-2"
+      ]
+    },
+    {
+      "id": "disposiciones-complementarias-finales",
+      "kind": "disposiciones",
+      "heading": "Disposiciones complementarias finales",
+      "disposiciones": [
+        "disposicion-complementaria-final-1",
+        "disposicion-complementaria-final-2",
+        "disposicion-complementaria-final-3",
+        "disposicion-complementaria-final-4",
+        "disposicion-complementaria-final-5"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "art-38",
+  "label": "Artículo 38",
+  "heading": {
+    "text": "Interposición del recurso de apelación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-38-inc-1",
+      "label": "Numeral 38.1",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "38.1. El recurso se presentará ante el órgano que expidió la resolución que se apela, el que lo remitirá al Tribunal, junto con el expediente principal, o en cuaderno por cuerda separada, según corresponda, y una vez comprobado que reúne los requisitos de admisibilidad y procedencia, en el plazo de quince (15) días hábiles. Frente a la declaración de inadmisible o improcedencia del recurso se podrá interponer recurso de queja ante el Tribunal."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-38-inc-2",
+      "label": "Numeral 38.2",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "38.2. Las partes interesadas en la determinación de la existencia de una conducta infractora y la imposición de una sanción sólo podrán apelar la resolución final cuando ésta haya exculpado al denunciado."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "En el texto único ordenado de 2024 (Decreto Supremo 111-2024-PCM), este es el artículo 41."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "art-7",
+  "label": "Artículo 7",
+  "heading": {
+    "text": "De la posición de dominio en el mercado",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-7-inc-1",
+      "label": "Numeral 7.1",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "7.1. Se entiende que un agente económico goza de posición de dominio en un mercado relevante cuando tiene la posibilidad de restringir, afectar o distorsionar en forma sustancial las condiciones de la oferta o demanda en dicho mercado, sin que sus competidores, proveedores o clientes puedan, en ese momento o en un futuro inmediato, contrarrestar dicha posibilidad, debido a factores tales como:",
+            "(a) Una participación significativa en el mercado relevante.",
+            "(b) Las características de la oferta y la demanda de los bienes o servicios.",
+            "(c) El desarrollo tecnológico o servicios involucrados.",
+            "(d) El acceso de competidores a fuentes de financiamiento y suministro así como a redes de distribución.",
+            "(e) La existencia de barreras a la entrada de tipo legal, económica o estratégica.",
+            "(f) La existencia de proveedores, clientes o competidores y el poder de negociación de éstos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-7-inc-2",
+      "label": "Numeral 7.2",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "7.2. La sola tenencia de posición de dominio no constituye una conducta ilícita."
+          ]
+        }
+      ]
+    }
+  ]
+}
