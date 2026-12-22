@@ -1,0 +1,26 @@
+{
+  "id": "art-170",
+  "label": "Artículo 170",
+  "heading": {
+    "text": "Audiencia",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2000-08-08",
+      "norm": "original",
+      "text": [
+        "Contestada la demanda o transcurrido el término para su contestación, el Juez fijará una fecha inaplazable para la audiencia. Ésta debe realizarse, bajo responsabilidad, dentro de los diez días siguientes de recibida la demanda, con intervención del Fiscal."
+      ]
+    },
+    {
+      "from": "2013-01-27",
+      "norm": "ley-29990",
+      "text": [
+        "Contestada la demanda o transcurrido el término para su contestación, el Juez fijará una fecha inaplazable para la audiencia. Esta debe realizarse, bajo responsabilidad, dentro de los diez días siguientes de recibida la demanda, con intervención del Fiscal.",
+        "En los procesos de violencia familiar no hay audiencia de conciliación."
+      ]
+    }
+  ]
+}

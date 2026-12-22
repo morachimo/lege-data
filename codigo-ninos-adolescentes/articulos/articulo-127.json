@@ -1,0 +1,27 @@
+{
+  "id": "art-127",
+  "label": "Artículo 127",
+  "heading": {
+    "text": "Declaración previa del estado de abandono",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2000-08-08",
+      "norm": "original",
+      "text": [
+        "La Adopción de niños o de adolescentes sólo procederá una vez declarado el estado de abandono, salvo los casos previstos en el Artículo 128 del presente Código."
+      ]
+    },
+    {
+      "from": "2018-02-11",
+      "norm": "dleg-1297",
+      "text": [
+        "La adopción de niños o de adolescentes sólo procede una vez declarada judicialmente el estado de desprotección familiar y adoptabilidad, salvo los casos previstos en el Artículo 128 del presente Código."
+      ],
+      "note": "El decreto entró en vigencia al día siguiente de publicarse su reglamento.",
+      "heading": "Declaración previa del estado de desprotección familiar y adoptabilidad"
+    }
+  ]
+}

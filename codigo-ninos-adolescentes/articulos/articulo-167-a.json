@@ -1,0 +1,133 @@
+{
+  "id": "art-167-a",
+  "label": "Artículo 167-A",
+  "heading": {
+    "text": "Contenido del auto admisorio para la demanda de alimentos",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2022-05-05",
+      "norm": "ley-31464",
+      "text": [
+        "El auto admisorio debe contener:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-167-a-inc-a",
+      "label": "Inciso a",
+      "versions": [
+        {
+          "from": "2022-05-05",
+          "norm": "ley-31464",
+          "text": [
+            "a) El requerimiento a la parte demandante para que subsane la demanda de alimentos, de ser el caso."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-167-a-inc-b",
+      "label": "Inciso b",
+      "versions": [
+        {
+          "from": "2022-05-05",
+          "norm": "ley-31464",
+          "text": [
+            "b) El apercibimiento de declararse la rebeldía del demandado y continuar el proceso, en caso de incumplimiento de lo establecido en el artículo 565 del Código Procesal Civil."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-167-a-inc-c",
+      "label": "Inciso c",
+      "versions": [
+        {
+          "from": "2022-05-05",
+          "norm": "ley-31464",
+          "text": [
+            "c) Fecha y hora para la realización de la audiencia única, la misma que no deberá ser posterior a los diez (10) días de notificada la demanda a las partes."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-167-a-inc-d",
+      "label": "Inciso d",
+      "versions": [
+        {
+          "from": "2022-05-05",
+          "norm": "ley-31464",
+          "text": [
+            "d) Adicionalmente a lo establecido en el artículo 564 del Código Procesal Civil, el mandato inimpugnable del Juez requiriendo de oficio los medios probatorios que necesiten ser actuados en la audiencia única."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-167-a-inc-e",
+      "label": "Inciso e",
+      "versions": [
+        {
+          "from": "2022-05-05",
+          "norm": "ley-31464",
+          "text": [
+            "e) Mandato inimpugnable del Juez requiriendo de oficio al empleador de la parte demandada información que le permita conocer la capacidad económica del obligado alimentista."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-167-a-inc-f",
+      "label": "Inciso f",
+      "versions": [
+        {
+          "from": "2022-05-05",
+          "norm": "ley-31464",
+          "text": [
+            "f) La medida cautelar de asignación anticipada de alimentos a favor del niño o adolescente alimentista, en aplicación de lo señalado en el artículo 675 del Código Procesal Civil."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-167-a-inc-g",
+      "label": "Inciso g",
+      "versions": [
+        {
+          "from": "2022-05-05",
+          "norm": "ley-31464",
+          "text": [
+            "g) Las demás medidas necesarias para garantizar el debido ejercicio del derecho de defensa de las partes y la adecuada ponderación del principio del interés superior del niño. Para tal efecto, el Juez podrá solicitar la asistencia del defensor público del Ministerio de Justicia y Derechos Humanos cuando lo requiera la parte demandante."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-167-a-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2022-05-05",
+        "norm": "ley-31464",
+        "text": [
+          "El especialista legal notifica el auto admisorio a las partes en el domicilio real y a través de la casilla electrónica y, de ser el caso, por correo electrónico o aplicaciones de servicios de mensajería instantánea para dispositivos móviles."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

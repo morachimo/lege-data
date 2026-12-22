@@ -1,0 +1,26 @@
+{
+  "id": "art-143",
+  "label": "Artículo 143",
+  "heading": {
+    "text": "Libre acceso",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2000-08-08",
+      "norm": "original",
+      "text": [
+        "El Fiscal, en ejercicio de sus atribuciones, tiene libre acceso a todo lugar en donde se presuma la violación de derechos del niño o adolescente."
+      ]
+    },
+    {
+      "from": "2018-02-11",
+      "norm": "dleg-1297",
+      "text": [
+        "El Fiscal, en ejercicio de sus atribuciones, tiene libre acceso a todo lugar en donde se presuma la violación de derechos del niño o adolescente, especialmente en los casos por riesgo o desprotección familiar."
+      ],
+      "note": "El decreto entró en vigencia al día siguiente de publicarse su reglamento."
+    }
+  ]
+}

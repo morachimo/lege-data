@@ -1,0 +1,18 @@
+{
+  "id": "art-100",
+  "label": "Artículo 100",
+  "heading": {
+    "text": "Juez competente",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2000-08-08",
+      "norm": "original",
+      "text": [
+        "El Juez especializado es competente para nombrar tutor y es el responsable de supervisar periódicamente el cumplimiento de su labor."
+      ]
+    }
+  ]
+}

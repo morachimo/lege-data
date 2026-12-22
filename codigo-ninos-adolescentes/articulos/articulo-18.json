@@ -1,0 +1,111 @@
+{
+  "id": "art-18",
+  "label": "Artículo 18",
+  "heading": {
+    "text": "A la protección por los Directores de los centros educativos",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2000-08-08",
+      "norm": "original",
+      "text": [
+        "Los Directores de los centros educativos comunicarán a la autoridad competente los casos de:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-18-inc-a",
+      "label": "Inciso a",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "a) Maltrato físico, psicológico, de acoso, abuso y violencia sexual en agravio de los alumnos;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-18-inc-b",
+      "label": "Inciso b",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "b) Reiterada repitencia y deserción escolar;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-18-inc-c",
+      "label": "Inciso c",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "c) Reiteradas faltas injustificadas;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-18-inc-d",
+      "label": "Inciso d",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "d) Consumo de sustancias tóxicas;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-18-inc-e",
+      "label": "Inciso e",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "e) Desamparo y otros casos que impliquen violación de los derechos del niño y adolescente;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-18-inc-f",
+      "label": "Inciso f",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "f) Rendimiento escolar de niños y adolescentes trabajadores; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-18-inc-g",
+      "label": "Inciso g",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "g) Otros hechos lesivos."
+          ]
+        }
+      ]
+    }
+  ]
+}

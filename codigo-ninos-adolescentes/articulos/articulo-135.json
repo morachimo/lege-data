@@ -1,0 +1,73 @@
+{
+  "id": "art-135",
+  "label": "Artículo 135",
+  "heading": {
+    "text": "Competencia",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2000-08-08",
+      "norm": "original",
+      "text": [
+        "La competencia del juez especializado se determina:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-135-inc-a",
+      "label": "Inciso a",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "a) Por el domicilio de los padres o responsables;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-135-inc-b",
+      "label": "Inciso b",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "b) Por el lugar donde se encuentra el niño o adolescente cuando faltan padres o responsables; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-135-inc-c",
+      "label": "Inciso c",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "c) Por el lugar donde se cometió el acto infractor o por el domicilio del adolescente infractor, de sus padres o responsables."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-135-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2000-08-08",
+        "norm": "original",
+        "text": [
+          "La ley establece la competencia en las materias de contenido civil y tutelar.",
+          "En los supuestos de conexión, la competencia en las materias de contenido penal se determinará conforme a las normas contenidas en el Código de Procedimientos Penales."
+        ]
+      }
+    ]
+  }
+}

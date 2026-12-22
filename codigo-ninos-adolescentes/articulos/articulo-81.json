@@ -1,0 +1,36 @@
+{
+  "id": "art-81",
+  "label": "Artículo 81",
+  "heading": {
+    "text": "Tenencia",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2000-08-08",
+      "norm": "original",
+      "text": [
+        "Cuando los padres estén separados de hecho, la Tenencia de los niños y adolescentes se determina de común acuerdo entre ellos y tomando en cuenta el parecer del niño y el adolescente. De no existir acuerdo o si éste resulta perjudicial para los hijos, la Tenencia la resolverá el juez especializado, dictando las medidas necesarias para su cumplimiento."
+      ]
+    },
+    {
+      "from": "2008-10-18",
+      "norm": "ley-29269",
+      "text": [
+        "Cuando los padres estén separados de hecho, la tenencia de los niños, niñas o adolescentes se determina de común acuerdo entre ellos y tomando en cuenta el parecer del niño, niña o adolescente. De no existir acuerdo o si este resulta perjudicial para los hijos, la tenencia la resolverá el juez especializado dictando las medidas necesarias para su cumplimiento, pudiendo disponer la tenencia compartida, salvaguardando en todo momento el interés superior del niño, niña o adolescente."
+      ]
+    },
+    {
+      "from": "2022-10-27",
+      "norm": "ley-31590",
+      "text": [
+        "Cuando los padres estén separados de hecho, la tenencia de los niños, niñas o adolescentes es asumida por ambos padres, excepto que no sea posible o resulte perjudicial para el menor.",
+        "Los padres en común acuerdo y tomado en cuenta el parecer del niño, niña o adolescente determinarán la forma de la tenencia compartida, de ser el caso, se formalizará con una conciliación extrajudicial.",
+        "De no existir acuerdo, el juez especializado debe otorgar, como primera opción, la tenencia compartida, dictando las medidas necesarias para su cumplimiento, pudiendo excepcionalmente disponer la tenencia exclusiva a uno de los padres, salvaguardando en todo momento el interés superior del niño, niña y adolescente."
+      ],
+      "heading": "Tenencia compartida",
+      "checked": "2026-12-22"
+    }
+  ]
+}

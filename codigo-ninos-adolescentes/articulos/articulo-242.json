@@ -1,0 +1,72 @@
+{
+  "id": "art-242",
+  "label": "Artículo 242",
+  "heading": {
+    "text": "Protección",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2000-08-08",
+      "norm": "original",
+      "text": [
+        "Al niño que comete infracción a la ley penal le corresponde las medidas de protección. El juez especializado podrá aplicar cualquiera de las siguientes medidas:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-242-inc-a",
+      "label": "Inciso a",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "a) El cuidado en el propio hogar, para lo cual se orientará a los padres o responsables para el cumplimiento de sus obligaciones, contando con apoyo y seguimiento temporal por Instituciones de Defensa;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-242-inc-b",
+      "label": "Inciso b",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "b) Participación en un programa oficial o comunitario de Defensa con atención educativa, de salud y social;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-242-inc-c",
+      "label": "Inciso c",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "c) Incorporación a una familia sustituta o colocación familiar; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-242-inc-d",
+      "label": "Inciso d",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "d) Atención Integral en un establecimiento de protección especial."
+          ]
+        }
+      ]
+    }
+  ]
+}

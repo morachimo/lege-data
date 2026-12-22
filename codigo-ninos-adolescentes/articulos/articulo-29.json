@@ -1,0 +1,274 @@
+{
+  "id": "art-29",
+  "label": "Artículo 29",
+  "heading": {
+    "text": "Funciones",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2000-08-08",
+      "norm": "original",
+      "text": [
+        "El PROMUDEH, como Ente Rector del sistema, es competente para:"
+      ]
+    },
+    {
+      "from": "2004-08-15",
+      "norm": "ley-28330",
+      "text": [
+        "El Ministerio de la Mujer y Desarrollo Social (MIMDES) como ente rector del Sistema:"
+      ]
+    },
+    {
+      "from": "2018-02-11",
+      "norm": "dleg-1297",
+      "text": [
+        "El Ministerio de la Mujer y Poblaciones Vulnerables como ente rector del Sistema:"
+      ],
+      "note": "El decreto entró en vigencia al día siguiente de publicarse su reglamento."
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-29-inc-a",
+      "label": "Inciso a",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "a) Formular, aprobar y coordinar la ejecución de las políticas orientadas a la atención integral de niños y adolescentes;"
+          ]
+        },
+        {
+          "from": "2004-08-15",
+          "norm": "ley-28330",
+          "text": [
+            "a) Formula, aprueba y coordina la ejecución de las políticas orientadas a la atención integral de niños y adolescentes;"
+          ]
+        },
+        {
+          "from": "2020-01-08",
+          "norm": "du-001-2020",
+          "text": [
+            "a) Formula, aprueba y coordina la ejecución de las políticas orientadas a la atención integral de niños y adolescentes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-29-inc-b",
+      "label": "Inciso b",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "b) Dictar normas técnicas y administrativas de carácter nacional y general sobre la atención del niño y del adolescente;"
+          ]
+        },
+        {
+          "from": "2004-08-15",
+          "norm": "ley-28330",
+          "text": [
+            "b) Dicta normas técnicas y administrativas de carácter nacional y general sobre la atención del niño y adolescente;"
+          ]
+        },
+        {
+          "from": "2020-01-08",
+          "norm": "du-001-2020",
+          "text": [
+            "b) Dicta norma técnicas y administrativas de carácter nacional y general sobre la atención integral del niño y adolescente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-29-inc-c",
+      "label": "Inciso c",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "c) Abrir investigaciones tutelares a niños y adolescentes en situación de riesgo y aplicar las medidas correspondientes;"
+          ]
+        },
+        {
+          "from": "2004-08-15",
+          "norm": "ley-28330",
+          "text": [
+            "c) Abre investigaciones tutelares a niños y adolescentes en situación de abandono y aplica las medidas correspondientes;"
+          ]
+        },
+        {
+          "from": "2018-02-11",
+          "norm": "dleg-1297",
+          "text": [
+            "c) Inicia procedimientos por situación de riesgo o desprotección familiar a niños y adolescentes y aplica las medidas correspondientes;"
+          ],
+          "note": "El decreto entró en vigencia al día siguiente de publicarse su reglamento."
+        },
+        {
+          "from": "2020-01-08",
+          "norm": "du-001-2020",
+          "text": [
+            "c) Inicia procedimientos por desprotección familiar a niños y adolescentes y aplica las medidas correspondientes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-29-inc-d",
+      "label": "Inciso d",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "d) Dirigir la Política Nacional de Adopciones a través de la Oficina de Adopciones de la Gerencia de Promoción de la Niñez y la Adolescencia;"
+          ]
+        },
+        {
+          "from": "2004-08-15",
+          "norm": "ley-28330",
+          "text": [
+            "d) Dirige y coordina la Política Nacional de Adopciones a través de la Secretaría Nacional de Adopciones y las sedes desconcentradas a nivel regional;"
+          ]
+        },
+        {
+          "from": "2020-01-08",
+          "norm": "du-001-2020",
+          "text": [
+            "d) Dirige y coordina la Política Nacional de Adopciones a través de la Secretaría Nacional de Adopciones y las sedes desconcentradas a nivel regional."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-29-inc-e",
+      "label": "Inciso e",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "e) Llevar los registros de los organismos privados y comunales dedicados a la niñez y la adolescencia;"
+          ]
+        },
+        {
+          "from": "2004-08-15",
+          "norm": "ley-28330",
+          "text": [
+            "e) Lleva los registros de los organismos privados y comunales dedicados a la niñez y la adolescencia;"
+          ]
+        },
+        {
+          "from": "2020-01-08",
+          "norm": "du-001-2020",
+          "text": [
+            "e) Lleva los registros de los organismos privados y comunales dedicados a la niñez y la adolescencia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-29-inc-f",
+      "label": "Inciso f",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "f) Regular el funcionamiento de los organismos públicos, privados y comunales que ejecutan programas y acciones dirigidos al niño y al adolescente, así como supervisar y evaluar el cumplimiento de sus fines;"
+          ]
+        },
+        {
+          "from": "2004-08-15",
+          "norm": "ley-28330",
+          "text": [
+            "f) Regula el funcionamiento de los organismos públicos, privados y comunales que ejecutan programas y acciones dirigidos al niño y adolescente, así como supervisa y evalúa el cumplimiento de sus fines;"
+          ]
+        },
+        {
+          "from": "2020-01-08",
+          "norm": "du-001-2020",
+          "text": [
+            "f) Regula el funcionamiento de los organismos públicos, privados y comunales que ejecutan programas y acciones dirigidos al niño y adolescente, así como supervisa y evalúa el cumplimiento de sus fines."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-29-inc-g",
+      "label": "Inciso g",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "g) Velar por el cumplimiento de las normas contenidas en la Convención sobre los Derechos del Niño, en el presente Código y en la legislación nacional; y"
+          ]
+        },
+        {
+          "from": "2004-08-15",
+          "norm": "ley-28330",
+          "text": [
+            "g) Vela por el cumplimiento de las normas contenidas en la Convención sobre los Derechos del Niño, en el presente Código y en la legislación nacional;"
+          ]
+        },
+        {
+          "from": "2020-01-08",
+          "norm": "du-001-2020",
+          "text": [
+            "g) Vela por el cumplimiento de las normas contenidas en la Convención sobre los Derechos del Niño, en el presente Código y en la legislación nacional."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-29-inc-h",
+      "label": "Inciso h",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "h) Todo lo demás que le corresponde de acuerdo a ley."
+          ]
+        },
+        {
+          "from": "2004-08-15",
+          "norm": "ley-28330",
+          "text": [
+            "h) Canaliza a las autoridades competentes los hechos que conozca de los que se desprenda la presunción de un delito o falta cometidos en agravio de niños y adolescentes; e,"
+          ],
+          "status": "replaced",
+          "note": "La cláusula general pasó al inciso i."
+        },
+        {
+          "from": "2020-01-08",
+          "norm": "du-001-2020",
+          "text": [
+            "h) Canaliza a las autoridades competentes los hechos que conozca de los que se desprenda la presunción de un delito o falta cometidos en agravio de niños y adolescentes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-29-inc-i",
+      "label": "Inciso i",
+      "versions": [
+        {
+          "from": "2004-08-15",
+          "norm": "ley-28330",
+          "text": [
+            "i) Todas las demás que le corresponde de acuerdo a ley."
+          ]
+        }
+      ]
+    }
+  ]
+}

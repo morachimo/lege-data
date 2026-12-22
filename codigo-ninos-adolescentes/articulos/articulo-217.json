@@ -1,0 +1,91 @@
+{
+  "id": "art-217",
+  "label": "Artículo 217",
+  "heading": {
+    "text": "Medidas",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2000-08-08",
+      "norm": "original",
+      "text": [
+        "El Juez podrá aplicar las medidas socio-educativas siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-217-inc-a",
+      "label": "Inciso a",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "a) Amonestación;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-217-inc-b",
+      "label": "Inciso b",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "b) Prestación de servicios a la comunidad;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-217-inc-c",
+      "label": "Inciso c",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "c) Libertad asistida;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-217-inc-d",
+      "label": "Inciso d",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "d) Libertad restringida; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-217-inc-e",
+      "label": "Inciso e",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "e) Internación en establecimiento para tratamiento."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "El Decreto Legislativo 1348 derogó este artículo, pero se sigue aplicando hasta que el Código de Responsabilidad Penal de Adolescentes llegue a cada distrito judicial, entre junio de 2027 y agosto de 2032."
+    }
+  ]
+}

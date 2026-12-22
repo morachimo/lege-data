@@ -1,0 +1,24 @@
+{
+  "id": "art-250",
+  "label": "Artículo 250",
+  "heading": {
+    "text": "Apelación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2000-08-08",
+      "norm": "original",
+      "text": [
+        "La resolución que declara al niño o adolescente en estado de abandono podrá ser apelada en el término de tres días ante la instancia judicial superior."
+      ]
+    },
+    {
+      "from": "2018-02-11",
+      "norm": "dleg-1297",
+      "text": [],
+      "note": "El decreto entró en vigencia al día siguiente de publicarse su reglamento."
+    }
+  ]
+}

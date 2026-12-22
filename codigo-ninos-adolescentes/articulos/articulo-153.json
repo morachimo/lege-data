@@ -1,0 +1,59 @@
+{
+  "id": "art-153",
+  "label": "Artículo 153",
+  "heading": {
+    "text": "Requisitos",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2000-08-08",
+      "norm": "original",
+      "text": [
+        "El personal de la Policía especializada, además de los requisitos establecidos en sus respectivas normas, deberá:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-153-inc-a",
+      "label": "Inciso a",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "a) Tener formación en las disciplinas propias del derecho del niño y el adolescente y en derecho de familia;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-153-inc-b",
+      "label": "Inciso b",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "b) Tener una conducta intachable; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-153-inc-c",
+      "label": "Inciso c",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "c) No tener antecedentes judiciales ni disciplinarios."
+          ]
+        }
+      ]
+    }
+  ]
+}

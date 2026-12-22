@@ -1,0 +1,24 @@
+{
+  "id": "art-201",
+  "label": "Artículo 201",
+  "heading": {
+    "text": "Custodia",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2000-08-08",
+      "norm": "original",
+      "text": [
+        "La Policía podrá confiar la custodia del adolescente a sus padres o responsables cuando los hechos no revistan gravedad, se haya verificado su domicilio y sus padres o responsables se comprometan a conducirlo ante el Fiscal cuando sean notificados."
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "El Decreto Legislativo 1348 derogó este artículo, pero se sigue aplicando hasta que el Código de Responsabilidad Penal de Adolescentes llegue a cada distrito judicial, entre junio de 2027 y agosto de 2032."
+    }
+  ]
+}

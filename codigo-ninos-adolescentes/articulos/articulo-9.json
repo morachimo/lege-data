@@ -1,0 +1,26 @@
+{
+  "id": "art-9",
+  "label": "Artículo 9",
+  "heading": {
+    "text": "A la libertad de opinión",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2000-08-08",
+      "norm": "original",
+      "text": [
+        "El niño y el adolescente que estuvieren en condiciones de formarse sus propios juicios tendrán derecho a expresar su opinión libremente en todos los asuntos que les afecten y por los medios que elijan, incluida la objeción de conciencia, y a que se tenga en cuenta sus opiniones en función de su edad y madurez."
+      ]
+    },
+    {
+      "from": "2026-05-30",
+      "norm": "ley-32617",
+      "text": [
+        "El niño y el adolescente que estuvieren en condiciones de formarse sus propios juicios tendrán derecho a expresar su opinión libremente en todos los asuntos que les afecten y por los medios que elijan, sin ningún tipo de discriminación incluida la objeción de conciencia, y a que se tenga en cuenta sus opiniones en función de su edad y madurez."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

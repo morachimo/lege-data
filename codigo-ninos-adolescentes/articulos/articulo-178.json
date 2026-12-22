@@ -1,0 +1,29 @@
+{
+  "id": "art-178",
+  "label": "Artículo 178",
+  "heading": {
+    "text": "Apelación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2000-08-08",
+      "norm": "original",
+      "text": [
+        "La Resolución que declara inadmisible o improcedente la demanda y la sentencia es apelable con efecto suspensivo, dentro de los tres días de notificada.",
+        "Las decisiones adoptadas por el Juez durante la audiencia son apelables, sin efecto suspensivo y tienen la calidad de diferidas."
+      ]
+    },
+    {
+      "from": "2022-05-05",
+      "norm": "ley-31464",
+      "text": [
+        "La resolución que declara inadmisible o improcedente la demanda y la sentencia es apelable con efecto suspensivo, dentro de los tres días de notificada.",
+        "Las decisiones adoptadas por el Juez durante la audiencia son apelables, sin efecto suspensivo y tienen la calidad de diferidas.",
+        "En el proceso de alimentos, la sentencia es apelable sin efecto suspensivo."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

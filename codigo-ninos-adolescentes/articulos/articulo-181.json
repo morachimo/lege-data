@@ -1,0 +1,59 @@
+{
+  "id": "art-181",
+  "label": "Artículo 181",
+  "heading": {
+    "text": "Apercibimientos",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2000-08-08",
+      "norm": "original",
+      "text": [
+        "Para el debido cumplimiento de sus resoluciones, el Juez puede imponer los siguientes apercibimientos:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-181-inc-a",
+      "label": "Inciso a",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "a) Multa de hasta cinco unidades de referencia procesal a la parte, autoridad, funcionario o persona;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-181-inc-b",
+      "label": "Inciso b",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "b) Allanamiento del lugar; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-181-inc-c",
+      "label": "Inciso c",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "c) Detención hasta por veinticuatro horas a quienes se resistan a su mandato, sin perjuicio de la acción penal a que hubiere lugar."
+          ]
+        }
+      ]
+    }
+  ]
+}

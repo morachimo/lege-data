@@ -1,0 +1,35 @@
+{
+  "id": "art-249",
+  "label": "Artículo 249",
+  "heading": {
+    "text": "Declaración judicial del estado de abandono",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2000-08-08",
+      "norm": "original",
+      "text": [
+        "El Juez especializado en un plazo que no excederá de quince días calendario, previo dictamen fiscal, expedirá resolución judicial que declara al niño o adolescente en estado de abandono. Para este efecto dispondrá las diligencias que estimare conveniente.",
+        "En el plazo de cinco días calendario, remitirá todo lo actuado al PROMUDEH."
+      ]
+    },
+    {
+      "from": "2004-08-15",
+      "norm": "ley-28330",
+      "text": [
+        "Recibido el expediente el Juez evaluará en un plazo no mayor de cinco (5) días si se han realizado las diligencias contempladas dentro del proceso, en caso contrario devolverá al MIMDES el expediente para el levantamiento de las observaciones.",
+        "El Juez, previa evaluación favorable del expediente, lo remitirá al Fiscal competente para que emita en un plazo no mayor de cinco (5) días su dictamen.",
+        "El Juez competente en un plazo que no excederá de quince (15) días calendario, previo dictamen fiscal, expedirá resolución judicial que se pronuncie sobre el estado de abandono del niño o adolescente.",
+        "Una vez declarada consentida la resolución judicial, y en un plazo que no excederá de cinco (5) días calendario remitirá todo lo actuado al MIMDES."
+      ]
+    },
+    {
+      "from": "2018-02-11",
+      "norm": "dleg-1297",
+      "text": [],
+      "note": "El decreto entró en vigencia al día siguiente de publicarse su reglamento."
+    }
+  ]
+}

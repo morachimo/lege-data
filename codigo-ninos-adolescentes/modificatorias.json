@@ -1,0 +1,194 @@
+{
+  "original": {
+    "kind": "codigo",
+    "label": "Texto original",
+    "title": "Código de los Niños y Adolescentes de 2000",
+    "published": "2000-08-07"
+  },
+  "ley-27473": {
+    "kind": "ley-reforma",
+    "label": "Ley 27473",
+    "title": "Precisa las causales de pérdida de la patria potestad y las normas que el código deroga",
+    "published": "2001-06-06"
+  },
+  "ley-27571": {
+    "kind": "ley-reforma",
+    "label": "Ley 27571",
+    "title": "Edad mínima de catorce años para trabajar",
+    "published": "2001-12-05"
+  },
+  "ley-28190": {
+    "kind": "ley-reforma",
+    "label": "Ley 28190",
+    "title": "Uso de menores para la mendicidad",
+    "published": "2004-03-18"
+  },
+  "ley-28330": {
+    "kind": "ley-reforma",
+    "label": "Ley 28330",
+    "title": "Investigación tutelar y estado de abandono",
+    "published": "2004-08-14"
+  },
+  "ley-28439": {
+    "kind": "ley-reforma",
+    "label": "Ley 28439",
+    "title": "Simplifica el proceso de alimentos",
+    "published": "2004-12-28"
+  },
+  "ley-28491": {
+    "kind": "ley-reforma",
+    "label": "Ley 28491",
+    "title": "Salud mental de los adolescentes internados",
+    "published": "2005-04-12"
+  },
+  "ley-28494": {
+    "kind": "ley-reforma",
+    "label": "Ley 28494",
+    "title": "Conciliación fiscal en asuntos de derecho de familia",
+    "published": "2005-04-14"
+  },
+  "dleg-990": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 990",
+    "title": "Pandillaje pernicioso y medidas desde los catorce años",
+    "published": "2007-07-22"
+  },
+  "ley-29194": {
+    "kind": "ley-reforma",
+    "label": "Ley 29194",
+    "title": "Pérdida de la patria potestad por delitos sexuales",
+    "published": "2008-01-25"
+  },
+  "ley-29269": {
+    "kind": "ley-reforma",
+    "label": "Ley 29269",
+    "title": "Incorpora la tenencia compartida",
+    "published": "2008-10-17"
+  },
+  "ley-29824": {
+    "kind": "ley-reforma",
+    "label": "Ley 29824",
+    "title": "Ley de Justicia de Paz",
+    "published": "2012-01-03"
+  },
+  "ley-29990": {
+    "kind": "ley-reforma",
+    "label": "Ley 29990",
+    "title": "Elimina la conciliación en los procesos por violencia familiar",
+    "published": "2013-01-26"
+  },
+  "ley-30076": {
+    "kind": "ley-reforma",
+    "label": "Ley 30076",
+    "title": "Reforma penal y procesal contra la inseguridad ciudadana",
+    "published": "2013-08-19"
+  },
+  "ley-30162": {
+    "kind": "ley-reforma",
+    "label": "Ley 30162",
+    "title": "Acogimiento familiar",
+    "published": "2014-01-29"
+  },
+  "ley-30292": {
+    "kind": "ley-reforma",
+    "label": "Ley 30292",
+    "title": "Amplía qué comprenden los alimentos",
+    "published": "2014-12-28"
+  },
+  "ley-30323": {
+    "kind": "ley-reforma",
+    "label": "Ley 30323",
+    "title": "Inhabilitación del parricida y del feminicida que tiene hijos con la víctima",
+    "published": "2015-05-07"
+  },
+  "dleg-1204": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1204",
+    "title": "Sanciones a los adolescentes infractores y su ejecución",
+    "published": "2015-09-23"
+  },
+  "ley-30403": {
+    "kind": "ley-reforma",
+    "label": "Ley 30403",
+    "title": "Prohíbe el castigo físico y humillante contra niñas, niños y adolescentes",
+    "published": "2015-12-30"
+  },
+  "dleg-1297": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1297",
+    "title": "Protección de niñas, niños y adolescentes sin cuidados parentales",
+    "published": "2016-12-30"
+  },
+  "dleg-1348": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1348",
+    "title": "Código de Responsabilidad Penal de Adolescentes",
+    "published": "2017-01-07"
+  },
+  "ley-30819": {
+    "kind": "ley-reforma",
+    "label": "Ley 30819",
+    "title": "Más pena por violencia contra las mujeres",
+    "published": "2018-07-13"
+  },
+  "dleg-1377": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1377",
+    "title": "Fortalece la protección de niñas, niños y adolescentes",
+    "published": "2018-08-24"
+  },
+  "ley-30886": {
+    "kind": "ley-reforma",
+    "label": "Ley 30886",
+    "title": "Viaje de menores sin permiso del padre o madre que debe alimentos",
+    "published": "2018-12-19"
+  },
+  "ley-30963": {
+    "kind": "ley-reforma",
+    "label": "Ley 30963",
+    "title": "Explotación sexual y prostitución de menores",
+    "published": "2019-06-18"
+  },
+  "du-001-2020": {
+    "kind": "decreto-urgencia",
+    "label": "Decreto de Urgencia 001-2020",
+    "title": "Protección de niñas, niños y adolescentes en riesgo o en desprotección familiar",
+    "published": "2020-01-07"
+  },
+  "ley-31464": {
+    "kind": "ley-reforma",
+    "label": "Ley 31464",
+    "title": "Alimentos: procesos más rápidos y por medios virtuales",
+    "published": "2022-05-04"
+  },
+  "ley-31590": {
+    "kind": "ley-reforma",
+    "label": "Ley 31590",
+    "title": "La tenencia compartida pasa a ser la regla",
+    "published": "2022-10-26"
+  },
+  "tc-00005-2020": {
+    "kind": "sentencia-tc",
+    "label": "STC 00005-2020-PI/TC",
+    "title": "Un proceso por terrorismo no basta para suspender la patria potestad",
+    "published": "2022-12-03"
+  },
+  "ley-31945": {
+    "kind": "ley-reforma",
+    "label": "Ley 31945",
+    "title": "Prohíbe el matrimonio de menores de edad",
+    "published": "2023-11-25"
+  },
+  "ley-32191": {
+    "kind": "ley-reforma",
+    "label": "Ley 32191",
+    "title": "Viaje al extranjero con autorización notarial de uno solo de los padres",
+    "published": "2024-12-13"
+  },
+  "ley-32617": {
+    "kind": "ley-reforma",
+    "label": "Ley 32617",
+    "title": "Cambia «discapacitados» por «con discapacidad»",
+    "published": "2026-05-29"
+  }
+}

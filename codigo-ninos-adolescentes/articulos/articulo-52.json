@@ -1,0 +1,59 @@
+{
+  "id": "art-52",
+  "label": "Artículo 52",
+  "heading": {
+    "text": "Competencia para autorizar el trabajo de adolescentes",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2000-08-08",
+      "norm": "original",
+      "text": [
+        "Tienen competencia para inscribir, autorizar y supervisar el trabajo de los adolescentes que cuenten con las edades señaladas en el artículo precedente:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-52-inc-a",
+      "label": "Inciso a",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "a) El Sector Trabajo, para trabajos por cuenta ajena o que se presten en relación de dependencia; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-52-inc-b",
+      "label": "Inciso b",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "b) Los municipios distritales y provinciales dentro de sus jurisdicciones, para trabajadores domésticos, por cuenta propia o que se realicen en forma independiente y dentro de su jurisdicción."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-52-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2000-08-08",
+        "norm": "original",
+        "text": [
+          "En todas las modalidades de trabajo, la inscripción tendrá carácter gratuito."
+        ]
+      }
+    ]
+  }
+}

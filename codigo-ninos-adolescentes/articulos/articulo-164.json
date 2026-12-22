@@ -1,0 +1,33 @@
+{
+  "id": "art-164",
+  "label": "Artículo 164",
+  "heading": {
+    "text": "Postulación del Proceso",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2000-08-08",
+      "norm": "original",
+      "text": [
+        "La demanda se presenta por escrito y contendrá los requisitos y anexos establecidos en los Artículos 424 y 425 del Código Procesal Civil. Para su presentación se tiene en cuenta lo dispuesto en la Sección Cuarta del Libro Primero del Código Procesal Civil."
+      ]
+    },
+    {
+      "from": "2004-12-29",
+      "norm": "ley-28439",
+      "text": [
+        "La demanda se presenta por escrito y contendrá los requisitos y anexos establecidos en los artículos 424 y 425 del Código Procesal Civil. No es exigible el concurso de abogados para los casos de alimentos. Para su presentación se tiene en cuenta lo dispuesto en la Sección Cuarta del Libro Primero del Código Procesal Civil."
+      ]
+    },
+    {
+      "from": "2022-05-05",
+      "norm": "ley-31464",
+      "text": [
+        "La demanda debe cumplir con los requisitos y anexos establecidos en los artículos 424 y 425 del Código Procesal Civil. No es exigible el concurso de abogados para los casos de alimentos. Para su presentación se tiene en cuenta lo dispuesto en la Sección Cuarta del Libro Primero del Código Procesal Civil."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}
