@@ -1,0 +1,45 @@
+{
+  "id": "art-1689",
+  "label": "Artículo 1689",
+  "heading": {
+    "text": "Presunciones del arrendamiento de duración determinada",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "A falta de acuerdo expreso, se presume que el arrendamiento es de duración determinada en los siguientes casos y por los períodos que se indican:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-1689-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1. Cuando el arrendamiento tenga una finalidad específica, se entiende pactado por el tiempo necesario para llevarla a cabo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1689-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2. Si se trata de predios ubicados en lugares de temporada, el plazo de arrendamiento será el de una temporada."
+          ]
+        }
+      ]
+    }
+  ]
+}

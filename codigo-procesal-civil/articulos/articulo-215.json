@@ -1,0 +1,45 @@
+{
+  "id": "art-215",
+  "label": "Artículo 215",
+  "heading": {
+    "text": "Divisibilidad",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Al valorar la declaración el Juez puede dividirla si:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-215-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. Comprende hechos diversos, independientes entre sí; o"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-215-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. Se demuestra la falsedad de una parte de lo declarado."
+          ]
+        }
+      ]
+    }
+  ]
+}

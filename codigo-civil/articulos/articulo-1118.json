@@ -1,0 +1,58 @@
+{
+  "id": "art-1118",
+  "label": "Artículo 1118",
+  "heading": {
+    "text": "Hipotecas legales",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Además de las hipotecas legales establecidas en otras leyes, se reconocen las siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-1118-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- La del inmueble enajenado sin que su precio haya sido pagado totalmente o lo haya sido con dinero de un tercero."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1118-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- La del inmueble para cuya fabricación o reparación se haya proporcionado trabajo o materiales por el contratista y por el monto que el comitente se haya obligado a pagarle."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1118-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- La de los inmuebles adquiridos en una partición con la obligación de hacer amortizaciones en dinero a otros de los copropietarios."
+          ]
+        }
+      ]
+    }
+  ]
+}

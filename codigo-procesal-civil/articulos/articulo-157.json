@@ -1,0 +1,63 @@
+{
+  "id": "art-157",
+  "label": "Artículo 157",
+  "heading": {
+    "text": "Notificación por cédula",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Sólo serán notificadas por cédula las siguientes resoluciones:",
+        "1. La que contiene el traslado de la demanda, de la reconvención y de sus contestaciones, si las hubieran;",
+        "2. La que contiene la admisión de un tercero con interés, de un sucesor procesal o de un sustituto procesal;",
+        "3. La que declara fundada una excepción o una defensa previa;",
+        "4. La que declara saneado el proceso;",
+        "5. La que contiene un juzgamiento anticipado del proceso;",
+        "6. La que cita a alguna de las audiencias previstas en este Código;",
+        "7. La que contiene una declaración de suspensión o de conclusión del proceso;",
+        "8. La que contiene una sentencia o alguna forma especial de conclusión del proceso;",
+        "9. La que contiene una medida cautelar;",
+        "10. Los autos y sentencias que expidan las Salas de la Corte Suprema; y",
+        "11. Otras resoluciones que el Juez disponga motivadamente."
+      ]
+    },
+    {
+      "from": "1997-06-16",
+      "norm": "ley-26808",
+      "text": [
+        "Sólo serán notificadas por cédula las siguientes resoluciones:",
+        "1. La que declara inadmisible o improcedente la demanda;",
+        "2. La que contiene el traslado de la demanda, de la reconvención y de sus contestaciones, si las hubiera;",
+        "3. La que contiene la admisión de un tercero con interés, de un sucesor procesal o de un sustituto procesal;",
+        "4. La que declara fundada una excepción o una defensa previa;",
+        "5. La que contiene un juzgamiento anticipado del proceso;",
+        "6. La que cita a alguna de las audiencias previstas en este Código;",
+        "7. La que contiene una declaración de suspensión o de conclusión del proceso;",
+        "8. La que contiene una sentencia o alguna forma especial de conclusión de un proceso;",
+        "9. La que contiene una medida cautelar;",
+        "10. Los autos y sentencias que expidan las salas de la Corte Suprema; y,",
+        "11. Otras resoluciones que el Juez disponga motivadamente."
+      ]
+    },
+    {
+      "from": "2001-10-07",
+      "norm": "ley-27524",
+      "text": [
+        "La notificación de todas las resoluciones judiciales, en todas las instancias, y aún en la Corte Suprema, se realiza por cédula."
+      ],
+      "status": "replaced",
+      "note": "La nueva redacción es distinta de principio a fin, por eso no se compara palabra por palabra con la anterior."
+    },
+    {
+      "from": "2014-07-13",
+      "norm": "ley-30229",
+      "text": [
+        "La notificación de las resoluciones judiciales, en todas las instancias, se realiza por vía electrónica a través de casillas electrónicas implementadas, de conformidad con lo establecido en el Texto Único Ordenado de la Ley Orgánica del Poder Judicial, aprobado con Decreto Supremo 017- 93-JUS, con las excepciones allí establecidas."
+      ],
+      "heading": "La notificación de las resoluciones judiciales"
+    }
+  ]
+}

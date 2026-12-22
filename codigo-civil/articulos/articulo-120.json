@@ -1,0 +1,28 @@
+{
+  "id": "art-120",
+  "label": "Artículo 120",
+  "heading": {
+    "text": "Disolución por atentar contra el orden público",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "El Ministerio Público puede pedir la disolución del comité al juez de primera instancia del lugar en que aquél tenga su domicilio, cuando sus actividades resulten contrarias al orden público o a las buenas costumbres. El juez resuelve en un plazo de quince días.",
+        "El juez puede ordenar, a solicitud del Ministerio Público, de oficio o a instancia de parte, la suspensión inmediata de las actividades del comité mientras se resuelve acerca de su disolución.",
+        "Dicha resolución se eleva en consulta a la Sala Civil de la Corte Superior respectiva, la que, oyendo a los interesados, resuelve en un plazo no mayor de quince días."
+      ]
+    },
+    {
+      "from": "1993-07-28",
+      "norm": "dleg-768",
+      "text": [
+        "Es de aplicación al Comité lo dispuesto en el artículo 96."
+      ],
+      "status": "replaced",
+      "note": "La nueva redacción es distinta de principio a fin, por eso no se compara palabra por palabra con la anterior. Rige desde que entró en vigencia el Código Procesal Civil."
+    }
+  ]
+}

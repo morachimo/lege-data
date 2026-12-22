@@ -1,0 +1,41 @@
+{
+  "id": "art-531",
+  "label": "Artículo 531",
+  "heading": {
+    "text": "Caducidad",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1999-05-21",
+      "norm": "ley-27117",
+      "text": [
+        "El derecho de expropiación de cualquier sujeto activo, caduca en los siguientes casos:",
+        "Cuando no se haya iniciado el procedimiento expropiatorio dentro del plazo de 6 (seis) meses contados a partir de la publicación o notificación de la norma declaratoria ejecutora de la expropiación.",
+        "Cuando no se hubiera terminado el procedimiento judicial de expropiación dentro de los 24 (veinticuatro) meses contados desde la publicación o notificación de la Resolución Suprema correspondiente.",
+        "La caducidad se produce de pleno derecho. El Juez de la causa la declara a petición de parte no pudiendo disponer nuevamente la expropiación del mismo bien por la misma causa, sino después de 5 (cinco) años de dicho vencimiento."
+      ],
+      "note": "La Ley 27117 reemplazó todo este subcapítulo en 1999. El SPIJ no muestra la redacción anterior."
+    },
+    {
+      "from": "2003-05-09",
+      "norm": "ley-27961",
+      "text": [
+        "El derecho de expropiación de cualquier sujeto activo caduca en los siguientes casos:",
+        "Cuando no se haya iniciado el procedimiento expropiatorio dentro del plazo de 6 (seis) meses contados a partir de la publicación o notificación de la norma declaratoria ejecutora de la expropiación.",
+        "Cuando no se hubiera terminado el procedimiento judicial de expropiación dentro de los 5 (cinco) años contados desde la publicación o notificación de la resolución suprema correspondiente.",
+        "La caducidad se produce de pleno derecho. El Juez de la causa la declara a petición de parte no pudiendo disponer nuevamente la expropiación del mismo bien por la misma causa, sino después de 5 (cinco) años de dicho vencimiento."
+      ]
+    },
+    {
+      "from": "2013-05-23",
+      "norm": "ley-30025",
+      "text": [
+        "El derecho de expropiación de cualquier sujeto activo caduca en los siguientes casos:",
+        "- Cuando no se haya iniciado el procedimiento expropiatorio dentro del plazo de seis meses contados a partir de la publicación o notificación de la norma que inicia la ejecución de la expropiación.",
+        "- Cuando no se hubiera terminado el procedimiento judicial de expropiación dentro de los siete años contados desde la publicación de la resolución suprema correspondiente.",
+        "La caducidad se produce de pleno derecho. El juez de la causa la declara a petición de parte no pudiendo disponer nuevamente la expropiación del mismo bien por la misma causa, sino después de un año de dicho vencimiento."
+      ]
+    }
+  ]
+}

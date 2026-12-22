@@ -1,0 +1,71 @@
+{
+  "id": "art-538",
+  "label": "Artículo 538",
+  "heading": {
+    "text": "Actos prohibidos a los tutores",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Se prohíbe a los tutores:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-538-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Comprar o tomar en arrendamiento los bienes del menor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-538-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Adquirir cualquier derecho o acción contra el menor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-538-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Disponer de los bienes del menor a título gratuito."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-538-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "4.- Arrendar por más de tres años los bienes del menor."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "art-ii",
+  "label": "Artículo II",
+  "heading": {
+    "text": "Ejercicio abusivo del derecho",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "La ley no ampara el abuso del derecho. El interesado puede exigir la adopción de las medidas necesarias para evitar o suprimir el abuso y, en su caso, la indemnización que corresponda."
+      ]
+    },
+    {
+      "from": "1992-12-12",
+      "norm": "dl-25940",
+      "text": [
+        "La ley no ampara el ejercicio ni la omisión abusivos de un derecho. Al demandar indemnización u otra pretensión, el interesado puede solicitar las medidas cautelares apropiadas para evitar o suprimir provisionalmente el abuso."
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "dleg-768",
+      "text": "El Decreto Legislativo 768 volvió a publicar este artículo sin cambiar su texto."
+    }
+  ]
+}

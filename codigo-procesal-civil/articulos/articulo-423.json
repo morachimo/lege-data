@@ -1,0 +1,28 @@
+{
+  "id": "art-423",
+  "label": "Artículo 423",
+  "heading": {
+    "text": "Pago de la multa",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "La multa debe pagarse inmediatamente después de impuesta. En caso contrario, devengan intereses legales y su exigencia es realizada de oficio por el Juez de la demanda al concluir el proceso, tan pronto quede consentida o ejecutoriada la resolución que aprueba la liquidación."
+      ]
+    },
+    {
+      "from": "2015-02-10",
+      "norm": "ley-30293",
+      "text": [
+        "La multa debe pagarse inmediatamente después de impuesta. En caso contrario, devengan intereses legales.",
+        "El Juez de la causa requiere al multado del pago. Si luego de diez días de haber sido notificado con la resolución correspondiente no se ha abonado el valor de la misma, se transfiere la resolución de multa para su cobro en la oficina correspondiente, la que dispone de facultades coactivas."
+      ],
+      "approx": true,
+      "note": "La ley entró en vigencia a los 30 días hábiles de su publicación.",
+      "heading": "Pago de multa"
+    }
+  ]
+}

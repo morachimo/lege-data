@@ -1,0 +1,85 @@
+{
+  "id": "art-505",
+  "label": "Artículo 505",
+  "heading": {
+    "text": "Requisitos especiales",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Además de lo dispuesto en los Artículos 424 y 425, la demanda debe cumplir con los siguientes requisitos adicionales:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-505-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. Se indicará en todo caso: el tiempo de la posesión del demandante y la de sus causantes; la fecha y forma de adquisición; la persona que, de ser el caso, tenga inscritos derechos sobre el bien; y, cuando corresponda, los nombres y lugar de notificación de los propietarios u ocupantes de los bienes colindantes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-505-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. Se describirá el bien con la mayor exactitud posible. En caso de inmueble se acompañarán: planos de ubicación y perimétricos, así como descripción de las edificaciones existentes, suscritos por ingeniero o arquitecto colegiado y debidamente visados por la autoridad municipal o administrativa correspondiente, según la naturaleza del bien; y, cuando sea el caso, certificación municipal o administrativa sobre la persona que figura como propietaria o poseedora del bien.",
+            "El Juez podrá, si lo considera necesario, exigir la presentación de los comprobantes de pago de los tributos que afecten al bien."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-505-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "3. Tratándose de bienes inscribibles en un registro público o privado, se acompañará, además, copia literal de los asientos respectivos de los últimos diez años, si se trata de inmuebles urbanos, o de cinco años si se trata de inmuebles rústicos o bienes muebles, o certificación que acredite que los bienes no se encuentran inscritos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-505-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "4. Se ofrecerá necesariamente como prueba la declaración testimonial de no menos de tres ni más de seis personas, mayores de veinticinco años, sin perjuicio de los demás medios probatorios que se estime pertinentes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-505-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "5. Tratándose de deslinde se ofrecerá como prueba, además, la inspección judicial del predio."
+          ]
+        }
+      ]
+    }
+  ]
+}

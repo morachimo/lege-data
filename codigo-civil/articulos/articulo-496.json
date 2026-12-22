@@ -1,0 +1,119 @@
+{
+  "id": "art-496",
+  "label": "Artículo 496",
+  "heading": {
+    "text": "Requisitos para la constitución del patrimonio familiar",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Para la constitución del patrimonio familiar se requiere:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-496-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Que el constituyente formalice solicitud ante el juez, en la que debe precisar su nombre y apellidos, edad, estado civil y domicilio; individualizar el predio que propone afectar; aportar la prueba instrumental de no hallarse el predio sujeto a hipoteca, anticresis o embargo registrado; y señalar a los beneficiarios con precisión del vínculo familiar que lo une a ellos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-496-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Que se acompañe a la solicitud, la minuta de constitución del patrimonio cuya autorización pide."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-496-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Que se publique un extracto de la solicitud por dos días interdiarios en el periódico donde lo hubiere o por aviso en el local del juzgado donde no lo hubiere."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-496-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "4. Que en el caso de no deducirse oposición, o resuelta por los trámites del juicio de menor cuantía la que se hubiese formulado, sea aprobada por el juez."
+          ]
+        },
+        {
+          "from": "1993-07-28",
+          "norm": "dleg-768",
+          "text": [
+            "4.- Que sea aprobada por el Juez, conforme a lo dispuesto para el proceso no contencioso."
+          ],
+          "status": "replaced",
+          "note": "La nueva redacción trata otra materia o es distinta de principio a fin, por eso no se compara con la anterior. Rige desde que entró en vigencia el Código Procesal Civil."
+        }
+      ]
+    },
+    {
+      "id": "art-496-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "5.- Que la minuta sea elevada a escritura pública."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-496-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "6.- Que sea inscrita en el registro respectivo."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-496-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1984-11-14",
+        "norm": "original",
+        "text": [
+          "En los casos de constitución, modificación o extinción del patrimonio familiar, el juez oirá la opinión del Ministerio Público antes de expedir resolución."
+        ]
+      }
+    ]
+  }
+}

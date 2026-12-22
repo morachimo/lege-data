@@ -1,0 +1,189 @@
+{
+  "id": "art-688",
+  "label": "Artículo 688",
+  "heading": {
+    "text": "Títulos ejecutivo y de ejecución",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Sólo se puede promover ejecución en virtud de:"
+      ]
+    },
+    {
+      "from": "2008-06-29",
+      "norm": "dleg-1069",
+      "text": [
+        "Sólo se puede promover ejecución en virtud de títulos ejecutivos de naturaleza judicial o extrajudicial según sea el caso. Son títulos ejecutivos los siguientes:"
+      ],
+      "status": "replaced",
+      "heading": "Títulos ejecutivos"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-688-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. Título ejecutivo; y"
+          ]
+        },
+        {
+          "from": "2008-06-29",
+          "norm": "dleg-1069",
+          "text": [
+            "1. Las resoluciones judiciales firmes;"
+          ],
+          "status": "replaced",
+          "note": "La nueva redacción trata otra materia o es distinta de principio a fin, por eso no se compara con la anterior."
+        }
+      ]
+    },
+    {
+      "id": "art-688-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. Título de ejecución."
+          ]
+        },
+        {
+          "from": "2008-06-29",
+          "norm": "dleg-1069",
+          "text": [
+            "2. Los laudos arbitrales firmes;"
+          ],
+          "status": "replaced",
+          "note": "La nueva redacción trata otra materia o es distinta de principio a fin, por eso no se compara con la anterior."
+        }
+      ]
+    },
+    {
+      "id": "art-688-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2008-06-29",
+          "norm": "dleg-1069",
+          "text": [
+            "3. Las Actas de Conciliación de acuerdo a ley;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-688-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2008-06-29",
+          "norm": "dleg-1069",
+          "text": [
+            "4. Los Títulos Valores que confieran la acción cambiaria, debidamente protestados o con la constancia de la formalidad sustitutoria del protesto respectiva; o, en su caso, con prescindencia de dicho protesto o constancia, conforme a lo previsto en la ley de la materia;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-688-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2008-06-29",
+          "norm": "dleg-1069",
+          "text": [
+            "5. La constancia de inscripción y titularidad expedida por la Institución de Compensación y Liquidación de Valores, en el caso de valores representados por anotación en cuenta, por los derechos que den lugar al ejercicio de la acción cambiaria, conforme a lo previsto en la ley de la materia;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-688-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "2008-06-29",
+          "norm": "dleg-1069",
+          "text": [
+            "6. La prueba anticipada que contiene un documento privado reconocido;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-688-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "2008-06-29",
+          "norm": "dleg-1069",
+          "text": [
+            "7. La copia certificada de la Prueba anticipada que contiene una absolución de posiciones, expresa o ficta;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-688-inc-8",
+      "label": "Inciso 8",
+      "versions": [
+        {
+          "from": "2008-06-29",
+          "norm": "dleg-1069",
+          "text": [
+            "8. El documento privado que contenga transacción extrajudicial;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-688-inc-9",
+      "label": "Inciso 9",
+      "versions": [
+        {
+          "from": "2008-06-29",
+          "norm": "dleg-1069",
+          "text": [
+            "9. El documento impago de renta por arrendamiento, siempre que se acredite instrumentalmente la relación contractual;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-688-inc-10",
+      "label": "Inciso 10",
+      "versions": [
+        {
+          "from": "2008-06-29",
+          "norm": "dleg-1069",
+          "text": [
+            "10. El testimonio de escritura pública;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-688-inc-11",
+      "label": "Inciso 11",
+      "versions": [
+        {
+          "from": "2008-06-29",
+          "norm": "dleg-1069",
+          "text": [
+            "11. Otros títulos a los que la ley les da mérito ejecutivo."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "art-1255",
+  "label": "Artículo 1255",
+  "heading": {
+    "text": "Desistimiento del ofrecimiento de pago",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "La consignación puede ser retirada por quien la efectuó, en los siguientes casos:"
+      ]
+    },
+    {
+      "from": "1993-07-28",
+      "norm": "dleg-768",
+      "text": [
+        "El deudor puede desistirse del pago ofrecido y, en su caso, retirar el depósito efectuado, en los casos siguientes:"
+      ],
+      "note": "Rige desde que entró en vigencia el Código Procesal Civil."
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-1255-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Antes de la aceptación por el acreedor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1255-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Cuando hay impugnación, mientras ésta no sea desestimada por resolución con autoridad de cosa juzgada."
+          ]
+        },
+        {
+          "from": "1993-07-28",
+          "norm": "dleg-768",
+          "text": [
+            "2.- Cuando hay oposición, mientras no sea desestimada por resolución con autoridad de cosa juzgada."
+          ],
+          "note": "Rige desde que entró en vigencia el Código Procesal Civil."
+        }
+      ]
+    }
+  ]
+}

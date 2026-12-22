@@ -1,0 +1,30 @@
+{
+  "id": "art-167",
+  "label": "Artículo 167",
+  "heading": {
+    "text": "Publicación de los edictos",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "La publicación de los edictos se hace en el diario oficial y en un diario de los de mayor circulación del lugar del último domicilio del citado, si fuera conocido o, en su defecto, del lugar del proceso. Se acredita su realización agregando al expediente el primer y el último ejemplares que contienen la notificación.",
+        "A falta de diarios en los lugares mencionados, la publicación se hace en la localidad más próxima que los tuviera, y el edicto se fijará, además, en la tablilla del Juzgado y en los sitios que aseguren su mayor difusión.",
+        "En atención a la cuantía del proceso, el Juez puede ordenar la prescindencia de la publicación, realizándose sólo en la tablilla del Juzgado y en los lugares que aseguren una mayor difusión."
+      ]
+    },
+    {
+      "from": "2015-06-19",
+      "norm": "ley-30293",
+      "text": [
+        "La publicación de los edictos se hace en el portal web oficial del Poder Judicial. Si ello no fuera posible por las condiciones tecnológicas o lejanía del órgano jurisdiccional, el edicto se publica en el diario de mayor circulación de la circunscripción. A falta de diarios, la publicación se hace en la localidad más próxima que los tuviera, debiéndose además fijar el edicto en la tablilla del Juzgado y en los sitios que aseguren su mayor difusión.",
+        "En todos los casos, la publicación debe efectuarse por un periodo de tres días hábiles acreditándose su realización, agregando al expediente la constancia de su publicación web emitida por el especialista o secretario judicial respectivo y la impresión de la publicación realizada en el portal institucional o, de ser el caso, el primer y el último ejemplar de las publicaciones realizadas en los diarios."
+      ],
+      "approx": true,
+      "note": "Este cambio entró en vigencia a los 120 días hábiles de publicada la ley.",
+      "heading": "Notificación por edictos"
+    }
+  ]
+}

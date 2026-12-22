@@ -1,0 +1,58 @@
+{
+  "id": "art-971",
+  "label": "Artículo 971",
+  "heading": {
+    "text": "Decisiones sobre el bien común",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Las decisiones sobre el bien común se adoptarán por:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-971-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Unanimidad, para disponer, gravar o arrendar el bien, darlo en comodato o introducir modificaciones en él."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-971-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Mayoría absoluta, para los actos de administración ordinaria. Los votos se computan por el valor de las cuotas."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-971-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1984-11-14",
+        "norm": "original",
+        "text": [
+          "En caso de empate, decide el juez por la vía incidental."
+        ]
+      }
+    ]
+  }
+}

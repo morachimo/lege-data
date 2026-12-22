@@ -1,0 +1,58 @@
+{
+  "id": "art-1260",
+  "label": "Artículo 1260",
+  "heading": {
+    "text": "Subrogación legal",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "La subrogación opera de pleno derecho en favor:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-1260-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- De quien paga una deuda a la cual estaba obligado, indivisible o solidariamente, con otro u otros."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1260-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- De quien por tener legítimo interés cumple la obligación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1260-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Del acreedor que paga la deuda del deudor común a otro acreedor que le es preferente."
+          ]
+        }
+      ]
+    }
+  ]
+}

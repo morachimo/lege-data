@@ -1,0 +1,45 @@
+{
+  "id": "art-2036",
+  "label": "Artículo 2036",
+  "heading": {
+    "text": "Instrumentos inscribibles",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Se inscriben en este registro:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-2036-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Los instrumentos en que conste el mandato o el poder de un modo general o para ciertos actos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2036-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Los instrumentos en que conste la sustitución, modificación y extinción del poder o mandato, en su caso."
+          ]
+        }
+      ]
+    }
+  ]
+}

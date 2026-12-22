@@ -1,0 +1,32 @@
+{
+  "id": "art-401",
+  "label": "Artículo 401",
+  "heading": {
+    "text": "Objeto",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "El recurso de queja tiene por objeto el reexamen de la resolución que declara inadmisible o improcedente un recurso de apelación o de casación. También procede contra la resolución que concede apelación en efecto distinto al solicitado."
+      ]
+    },
+    {
+      "from": "2009-05-29",
+      "norm": "ley-29364",
+      "text": [
+        "El recurso de queja tiene por objeto el reexamen de la resolución que declara inadmisible o improcedente un recurso de apelación. También procede contra la resolución que concede apelación en efecto distinto al solicitado."
+      ]
+    },
+    {
+      "from": "2022-10-27",
+      "norm": "ley-31591",
+      "text": [
+        "El recurso de queja tiene por objeto el reexamen de la resolución que declara inadmisible o improcedente el recurso de apelación o casación. También procede contra la resolución que concede apelación en efecto distinto al solicitado."
+      ],
+      "heading": "Objeto del recurso de queja"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "art-690-d",
+  "label": "Artículo 690-D",
+  "heading": {
+    "text": "Contradicción",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "2008-06-29",
+      "norm": "dleg-1069",
+      "text": [
+        "Dentro de cinco días de notificado el mandato ejecutivo, el ejecutado puede contradecir la ejecución y proponer excepciones procesales o defensas previas.",
+        "En el mismo escrito se presentarán los medios probatorios pertinentes; de lo contrario, el pedido será declarado inadmisible. Sólo son admisibles la declaración de parte, los documentos y la pericia",
+        "La contradicción sólo podrá fundarse según la naturaleza del título en:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-690-d-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2008-06-29",
+          "norm": "dleg-1069",
+          "text": [
+            "1. Inexigibilidad o iliquidez de la obligación contenida en el título;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-690-d-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2008-06-29",
+          "norm": "dleg-1069",
+          "text": [
+            "2. Nulidad formal o falsedad del título; o, cuando siendo éste un título valor emitido en forma incompleta, hubiere sido completado en forma contraria a los acuerdos adoptados, debiendo en este caso observarse la ley de la materia;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-690-d-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2008-06-29",
+          "norm": "dleg-1069",
+          "text": [
+            "3. La extinción de la obligación exigida;"
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-690-d-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2008-06-29",
+        "norm": "dleg-1069",
+        "text": [
+          "Cuando el mandato se sustente en título ejecutivo de naturaleza judicial, sólo podrá formularse contradicción, dentro del tercer día, si se alega el cumplimiento de lo ordenado o la extinción de la obligación, que se acredite con prueba instrumental.",
+          "La contradicción que se sustente en otras causales será rechazada liminarmente por el Juez, siendo esta decisión apelable sin efecto suspensivo."
+        ]
+      }
+    ]
+  }
+}

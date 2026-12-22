@@ -1,0 +1,28 @@
+{
+  "id": "art-1237",
+  "label": "Artículo 1237",
+  "heading": {
+    "text": "Deuda contraída en moneda extranjera",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Pueden concertarse obligaciones en moneda extranjera no prohibidas por leyes especiales.",
+        "El pago de una deuda en moneda extranjera puede hacerse en moneda nacional al tipo de cambio de venta del día y lugar del vencimiento de la obligación. Es nulo todo pacto en contrario.",
+        "En el caso previsto por el párrafo anterior, si el deudor retardara el pago, el acreedor puede exigir, a su elección, que la deuda sea pagada en moneda nacional según el tipo de cambio de venta de la fecha de vencimiento de la obligación, o el que rija el día del pago."
+      ]
+    },
+    {
+      "from": "1992-11-27",
+      "norm": "dl-25878",
+      "text": [
+        "Pueden concertarse obligaciones en moneda extranjera no prohibidas por leyes especiales.",
+        "Salvo pacto en contrario, el pago de una deuda en moneda extranjera puede hacerse en moneda nacional al tipo de cambio de venta del día y lugar del vencimiento de la obligación.",
+        "En el caso a que se refiere el párrafo anterior, si no hubiera mediado pacto en contrario en lo referido a la moneda de pago y el deudor retardara el pago, el acreedor puede exigir, a su elección, que el pago en moneda nacional se haga al tipo de cambio de venta en la fecha de vencimiento de la obligación, o al que rija el día del pago."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "art-465",
+  "label": "Artículo 465",
+  "heading": {
+    "text": "Saneamiento del proceso",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Tramitado el proceso conforme a esta SECCION y atendiendo a las modificaciones previstas para cada vía procedimental, el Juez, de oficio y aún cuando el emplazado haya sido declarado rebelde, expedirá resolución declarando:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-465-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. La existencia de una relación jurídica procesal válida; o,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-465-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. La nulidad y consiguiente conclusión del proceso por invalidez insubsanable de la relación, precisando sus defectos; o,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-465-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "3. La concesión de un plazo, si los defectos de la relación fuesen subsanables, según lo establecido para cada vía procedimental."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-465-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1993-07-28",
+        "norm": "original",
+        "text": [
+          "Subsanados los defectos, el Juez declarará saneado el proceso por existir una relación procesal válida. En caso contrario, lo declarará nulo y consiguientemente concluido.",
+          "La resolución que declara concluido el proceso o la que concede plazo para subsanar los defectos, es apelable con efecto suspensivo."
+        ]
+      }
+    ]
+  }
+}

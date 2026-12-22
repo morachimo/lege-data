@@ -18,7 +18,7 @@ for (const work of works) {
   const modif = load(join(dir, 'modificatorias.json'));
   if (!norma || !modif) continue;
 
-  const NORM_KINDS = ['constitucion', 'ley', 'ley-reforma', 'decreto-legislativo', 'decreto-supremo', 'sentencia-tc', 'ley-interpretativa'];
+  const NORM_KINDS = ['constitucion', 'codigo', 'ley', 'ley-reforma', 'decreto-legislativo', 'decreto-ley', 'decreto-supremo', 'sentencia-tc', 'ley-interpretativa'];
   for (const [k, n] of Object.entries(modif)) {
     const w = `${work}/modificatorias.json ${k}`;
     only(n, ['kind', 'label', 'title', 'published', 'approx'], w);
@@ -33,8 +33,8 @@ for (const work of works) {
 
   const listed = [], listedDisp = [];
   const walk = (nodes, w) => (nodes || []).forEach(n => {
-    if (!['titulo', 'capitulo', 'disposiciones'].includes(n.kind)) fail(w, `${n.id}: kind "${n.kind}" no es válido`);
-    if (!n.id || (n.kind !== 'disposiciones' && (!n.label || (!n.heading && n.id !== 'titulo-preliminar')))) fail(w, `${n.id || '?'}: faltan id, label o heading`);
+    if (!['libro', 'seccion', 'titulo', 'capitulo', 'subcapitulo', 'disposiciones'].includes(n.kind)) fail(w, `${n.id}: kind "${n.kind}" no es válido`);
+    if (!n.id || (n.kind !== 'disposiciones' && (!n.label || (!n.heading && !['titulo-preliminar', 'titulo-final'].includes(n.id))))) fail(w, `${n.id || '?'}: faltan id, label o heading`);
     only(n, ['id', 'kind', 'label', 'heading', 'note', 'articles', 'disposiciones', 'children'], `${w} ${n.id}`);
     (n.disposiciones || []).forEach(d => listedDisp.push(d));
     (n.articles || []).forEach(a => listed.push(String(a)));

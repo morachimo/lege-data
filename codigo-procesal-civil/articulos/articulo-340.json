@@ -1,0 +1,45 @@
+{
+  "id": "art-340",
+  "label": "Artículo 340",
+  "heading": {
+    "text": "Clases de desistimiento",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "El desistimiento puede ser:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-340-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. Del proceso o de algún acto procesal; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-340-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. De la pretensión."
+          ]
+        }
+      ]
+    }
+  ]
+}

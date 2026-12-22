@@ -1,0 +1,71 @@
+{
+  "id": "art-1796",
+  "label": "Artículo 1796",
+  "heading": {
+    "text": "Obligaciones del mandante",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "El mandante está obligado frente al mandatario:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-1796-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- A facilitarle los medios necesarios para la ejecución del mandato y para el cumplimiento de las obligaciones que a tal fin haya contraído, salvo pacto distinto."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1796-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- A pagarle la retribución que le corresponda y a hacerle provisión de ella según los usos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1796-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- A reembolsarle los gastos efectuados para el desempeño del mandato, con los intereses legales desde el día en que fueron efectuados."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1796-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "4.- A indemnizarle los daños y perjuicios sufridos como consecuencia del mandato."
+          ]
+        }
+      ]
+    }
+  ]
+}

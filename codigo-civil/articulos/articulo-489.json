@@ -1,0 +1,58 @@
+{
+  "id": "art-489",
+  "label": "Artículo 489",
+  "heading": {
+    "text": "Bienes afectados patrimonio familiar",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Puede ser objeto del patrimonio familiar:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-489-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- La casa habitación de la familia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-489-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Un predio destinado a la agricultura, la artesanía, la industria o el comercio."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-489-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1984-11-14",
+        "norm": "original",
+        "text": [
+          "El patrimonio familiar no puede exceder de lo necesario para la morada o el sustento de los beneficiarios."
+        ]
+      }
+    ]
+  }
+}

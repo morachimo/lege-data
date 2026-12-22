@@ -1,0 +1,77 @@
+{
+  "id": "art-475",
+  "label": "Artículo 475",
+  "heading": {
+    "text": "Prelación de obligados a pasar alimentos",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Los alimentos, cuando sean dos o más los obligados a darlos, se prestan en el orden siguiente:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-475-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Por el cónyuge."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-475-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Por los descendientes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-475-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Por los ascendientes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-475-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "4.- Por los hermanos."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "El Decreto Ley 26102 anunció en 1992 un cambio en este artículo, pero no publicó un texto nuevo."
+    }
+  ]
+}

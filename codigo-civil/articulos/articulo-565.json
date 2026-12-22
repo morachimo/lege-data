@@ -1,0 +1,64 @@
+{
+  "id": "art-565",
+  "label": "Artículo 565",
+  "heading": {
+    "text": "Fines de la curatela",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "La curatela se instituye para:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-565-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Los incapaces mayores de edad."
+          ]
+        },
+        {
+          "from": "2018-09-05",
+          "norm": "dleg-1384",
+          "text": [],
+          "note": "El Decreto Legislativo 1384 suprimió este inciso."
+        }
+      ]
+    },
+    {
+      "id": "art-565-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- La administración de bienes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-565-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Asuntos determinados."
+          ]
+        }
+      ]
+    }
+  ]
+}

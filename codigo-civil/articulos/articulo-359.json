@@ -1,0 +1,24 @@
+{
+  "id": "art-359",
+  "label": "Artículo 359",
+  "heading": {
+    "text": "Consulta de la sentencia",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Si no se apela de la sentencia que declara el divorcio, será consultada."
+      ]
+    },
+    {
+      "from": "2004-11-14",
+      "norm": "ley-28384",
+      "text": [
+        "Si no se apela la sentencia que declara el divorcio, ésta será consultada, con excepción de aquella que declara el divorcio en mérito de la sentencia de separación convencional."
+      ]
+    }
+  ]
+}

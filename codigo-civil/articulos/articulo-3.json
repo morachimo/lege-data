@@ -1,0 +1,26 @@
+{
+  "id": "art-3",
+  "label": "Artículo 3",
+  "heading": {
+    "text": "Capacidad de Goce",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Toda persona tiene el goce de los derechos civiles, salvo las excepciones expresamente establecidas por ley."
+      ]
+    },
+    {
+      "from": "2018-09-05",
+      "norm": "dleg-1384",
+      "text": [
+        "Toda persona tiene capacidad jurídica para el goce y ejercicio de sus derechos.",
+        "La capacidad de ejercicio solo puede ser restringida por ley. Las personas con discapacidad tienen capacidad de ejercicio en igualdad de condiciones en todos los aspectos de la vida."
+      ],
+      "heading": "Capacidad jurídica"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "art-265",
+  "label": "Artículo 265",
+  "heading": {
+    "text": "Matrimonio fuera del local municipal",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "El alcalde puede, excepcionalmente, celebrar el matrimonio fuera del local de la municipalidad."
+      ]
+    },
+    {
+      "from": "2022-12-16",
+      "norm": "ley-31643",
+      "text": [
+        "El alcalde o el notario pueden, excepcionalmente, celebrar el matrimonio fuera del local de la municipalidad o de la notaría."
+      ],
+      "heading": "Matrimonio fuera del municipio o la notaría"
+    }
+  ]
+}

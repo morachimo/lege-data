@@ -1,0 +1,27 @@
+{
+  "id": "art-395",
+  "label": "Artículo 395",
+  "heading": {
+    "text": "Plazo para sentenciar",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "La Sala expedirá sentencia dentro de cincuenta días contados desde la vista de la causa."
+      ]
+    },
+    {
+      "from": "2022-10-27",
+      "norm": "ley-31591",
+      "text": [
+        "Los únicos medios de prueba que proceden son los documentos que acreditan la existencia del precedente judicial o de la ley extranjera y su sentido, en los procesos sobre derecho internacional privado."
+      ],
+      "status": "replaced",
+      "note": "La nueva redacción es distinta de principio a fin, por eso no se compara palabra por palabra con la anterior.",
+      "heading": "Actividad probatoria de las partes"
+    }
+  ]
+}

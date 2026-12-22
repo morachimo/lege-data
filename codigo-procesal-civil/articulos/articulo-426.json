@@ -1,0 +1,139 @@
+{
+  "id": "art-426",
+  "label": "Artículo 426",
+  "heading": {
+    "text": "Inadmisibilidad de la demanda",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "El Juez declarará inadmisible la demanda cuando:"
+      ]
+    },
+    {
+      "from": "2015-02-10",
+      "norm": "ley-30293",
+      "text": [
+        "El Juez declara inadmisible la demanda cuando:"
+      ],
+      "approx": true,
+      "note": "La ley entró en vigencia a los 30 días hábiles de su publicación."
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-426-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. No tenga los requisitos legales;"
+          ]
+        },
+        {
+          "from": "2015-02-10",
+          "norm": "ley-30293",
+          "text": [
+            "1. No tenga los requisitos legales."
+          ],
+          "approx": true,
+          "note": "La ley entró en vigencia a los 30 días hábiles de su publicación."
+        }
+      ]
+    },
+    {
+      "id": "art-426-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. No se acompañen los anexos exigidos por ley;"
+          ]
+        },
+        {
+          "from": "2015-02-10",
+          "norm": "ley-30293",
+          "text": [
+            "2. No se acompañan los anexos exigidos por ley."
+          ],
+          "approx": true,
+          "note": "La ley entró en vigencia a los 30 días hábiles de su publicación."
+        }
+      ]
+    },
+    {
+      "id": "art-426-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "3. El petitorio sea incompleto o impreciso; o"
+          ]
+        },
+        {
+          "from": "2015-02-10",
+          "norm": "ley-30293",
+          "text": [
+            "3. El petitorio sea incompleto o impreciso."
+          ],
+          "approx": true,
+          "note": "La ley entró en vigencia a los 30 días hábiles de su publicación."
+        }
+      ]
+    },
+    {
+      "id": "art-426-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "4. La vía procedimental propuesta no corresponda a la naturaleza del petitorio o al valor de éste, salvo que la ley permita su adaptación."
+          ]
+        },
+        {
+          "from": "2015-02-10",
+          "norm": "ley-30293",
+          "text": [
+            "4. Contenga una indebida acumulación de pretensiones."
+          ],
+          "approx": true,
+          "status": "replaced",
+          "note": "La nueva redacción trata otra materia o es distinta de principio a fin, por eso no se compara con la anterior. La ley entró en vigencia a los 30 días hábiles de su publicación."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-426-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1993-07-28",
+        "norm": "original",
+        "text": [
+          "En estos casos el Juez ordenará al demandante subsane la omisión o defecto en un plazo no mayor de diez días. Si el demandante no cumpliera con lo ordenado, el Juez rechazará la demanda y ordenará el archivo del expediente."
+        ]
+      },
+      {
+        "from": "2015-02-10",
+        "norm": "ley-30293",
+        "text": [
+          "En estos casos el Juez ordenará al demandante subsane la omisión o defecto en un plazo no mayor de diez días. Si el demandante no cumpliera con lo ordenado a criterio del Juez, este rechaza la demanda y ordena el archivo del expediente."
+        ],
+        "approx": true,
+        "note": "La ley entró en vigencia a los 30 días hábiles de su publicación."
+      }
+    ]
+  }
+}

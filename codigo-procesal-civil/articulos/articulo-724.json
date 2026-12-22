@@ -1,0 +1,31 @@
+{
+  "id": "art-724",
+  "label": "Artículo 724",
+  "heading": {
+    "text": "Saldo deudor",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Si después del remate del bien dado en garantía, hubiera saldo deudor, éste será exigible mediante proceso ejecutivo."
+      ]
+    },
+    {
+      "from": "2008-06-29",
+      "norm": "dleg-1069",
+      "text": [
+        "Si después del remate del bien dado en garantía, hubiera saldo deudor, se proseguirá la ejecución dentro del mismo proceso, conforme a lo establecido para las obligaciones de dar suma de dinero."
+      ]
+    },
+    {
+      "from": "2015-09-27",
+      "norm": "dleg-1231",
+      "text": [
+        "Cuando se acredite que el bien dado en garantía no cubriera el íntegro del saldo deudor, se proseguirá la ejecución dentro del mismo o diferente proceso."
+      ]
+    }
+  ]
+}

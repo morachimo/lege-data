@@ -1,0 +1,24 @@
+{
+  "id": "art-566",
+  "label": "Artículo 566",
+  "heading": {
+    "text": "Requisito indispensable para la curatela",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "No se puede nombrar curador para los incapaces sin que preceda declaración judicial de interdicción, salvo en el caso del inciso 8 del artículo 44."
+      ]
+    },
+    {
+      "from": "2018-09-05",
+      "norm": "dleg-1384",
+      "text": [
+        "No se puede nombrar curador para las personas con capacidad de ejercicio restringida contempladas en el artículo 44 en los numerales 4 al 7 sin que preceda declaración judicial de interdicción."
+      ]
+    }
+  ]
+}

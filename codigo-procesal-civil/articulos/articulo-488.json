@@ -1,0 +1,31 @@
+{
+  "id": "art-488",
+  "label": "Artículo 488",
+  "heading": {
+    "text": "Competencia",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Son competentes para dirigir los procesos abreviados los Jueces Civiles y los de Paz Letrados. Estos últimos son competentes cuando la cuantía de la pretensión es mayor de veinte y hasta cincuenta Unidades de Referencia Procesal."
+      ]
+    },
+    {
+      "from": "1999-07-12",
+      "norm": "ley-27155",
+      "text": [
+        "Son competentes para conocer los procesos abreviados los Jueces Civiles y los de Paz Letrados, salvo en aquellos casos en que la ley atribuye su conocimiento a otros órganos jurisdiccionales. Los Juzgados de Paz Letrados son competentes cuando la cuantía de la pretensión es mayor de veinte y hasta cincuenta unidades de referencia procesal."
+      ]
+    },
+    {
+      "from": "2007-06-30",
+      "norm": "ley-29057",
+      "text": [
+        "Son competentes para conocer los procesos abreviados los Jueces Civiles, los de Paz Letrados, salvo en aquellos casos en que la ley atribuye su conocimiento a otros órganos jurisdiccionales. Los Juzgados de Paz Letrados son competentes cuando la cuantía de la pretensión es mayor de cien y hasta quinientas Unidades de Referencia Procesal; cuando supere este monto, los Jueces Civiles."
+      ]
+    }
+  ]
+}

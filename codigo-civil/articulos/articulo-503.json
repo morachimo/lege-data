@@ -1,0 +1,64 @@
+{
+  "id": "art-503",
+  "label": "Artículo 503",
+  "heading": {
+    "text": "Facultades para nombrar tutor",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Tienen facultad de nombrar tutor, en testamento o por escritura pública:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-503-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- El padre o la madre sobreviviente, para los hijos que estén bajo su patria potestad."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-503-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- El abuelo o la abuela, para los nietos que estén sujetos a su tutela legítima."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-503-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Cualquier testador, para el que instituya heredero o legatario, si éste careciera de tutor nombrado por el padre o la madre y de tutor legítimo y la cuantía de la herencia o del legado bastare para los alimentos del menor."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "El Decreto Ley 26102 anunció en 1992 un cambio en este artículo, pero no publicó un texto nuevo."
+    }
+  ]
+}

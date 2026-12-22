@@ -1,0 +1,136 @@
+{
+  "id": "art-316",
+  "label": "Artículo 316",
+  "heading": {
+    "text": "Cargas de la sociedad",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Son de cargo de la sociedad:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-316-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- El sostenimiento de la familia y la educación de los hijos comunes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-316-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Los alimentos que uno de los cónyuges esté obligado por ley a dar a otras personas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-316-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- El importe de lo donado o prometido a los hijos comunes por ambos cónyuges."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-316-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "4.- Las mejoras necesarias y las reparaciones de mera conservación o mantenimiento hechas en los predios propios, así como las retribuciones y tributos que los afecten."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-316-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "5.- Las mejoras útiles y de recreo que la sociedad decida introducir en bienes propios de uno de los cónyuges con consentimiento de éste."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-316-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "6.- Las mejoras y reparaciones realizadas en los bienes sociales, así como los tributos y retribuciones que los afecten."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-316-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "7.- Los atrasos o réditos devengados de las obligaciones a que estuviesen afectos tanto los bienes propios como los sociales, cualquiera que sea la época a que correspondan."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-316-inc-8",
+      "label": "Inciso 8",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "8.- Las cargas que pesan sobre los usufructuarios respecto de los bienes propios de cada cónyuge."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-316-inc-9",
+      "label": "Inciso 9",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "9.- Los gastos que cause la administración de la sociedad."
+          ]
+        }
+      ]
+    }
+  ]
+}

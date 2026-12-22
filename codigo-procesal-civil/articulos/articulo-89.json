@@ -1,0 +1,59 @@
+{
+  "id": "art-89",
+  "label": "Artículo 89",
+  "heading": {
+    "text": "Acumulación subjetiva de pretensiones originaria y sucesiva",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "La acumulación subjetiva de pretensiones originaria se presenta cuando la demanda es interpuesta por varias personas o es dirigida contra varias personas.",
+        "La acumulación subjetiva de pretensiones sucesiva se presenta en los siguientes casos:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-89-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. Cuando un tercero legitimado incorpora al proceso otra u otras pretensiones; o"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-89-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. Cuando dos o más pretensiones intentadas en dos o más procesos autónomos, se reúnen en un proceso único."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-89-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1993-07-28",
+        "norm": "original",
+        "text": [
+          "En este último caso, atendiendo a la conexidad y a la eventual diferencia de trámite de los procesos acumulados, el Juez puede disponer su desacumulación en el trámite, reservándose el derecho de expedir una sóla sentencia."
+        ]
+      }
+    ]
+  }
+}

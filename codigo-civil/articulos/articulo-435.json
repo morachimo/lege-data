@@ -1,0 +1,45 @@
+{
+  "id": "art-435",
+  "label": "Artículo 435",
+  "heading": {
+    "text": "Curador para administración de bienes del menor",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "El juez puede confiar a un curador, en todo o en parte, la administración de los bienes de los hijos sujetos a la patria potestad de uno solo de los padres:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-435-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Cuando lo pida el mismo padre indicando la persona del curador."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-435-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Cuando el otro padre lo ha nombrado en su testamento y el juez estimare conveniente esta medida. El nombramiento puede recaer en una persona jurídica."
+          ]
+        }
+      ]
+    }
+  ]
+}

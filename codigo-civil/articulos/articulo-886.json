@@ -1,0 +1,157 @@
+{
+  "id": "art-886",
+  "label": "Artículo 886",
+  "heading": {
+    "text": "Bienes muebles",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Son muebles:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-886-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Los vehículos terrestres de cualquier clase."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-886-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Las fuerzas naturales susceptibles de apropiación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-886-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Las construcciones en terreno ajeno, hechas para un fin temporal."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-886-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "4.- Los materiales de construcción o procedentes de una demolición si no están unidos al suelo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-886-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "5.- Los títulos valores de cualquier clase o los instrumentos donde conste la adquisición de créditos o de derechos personales."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-886-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "6.- Los derechos patrimoniales de autor, de inventor, de patentes, nombres, marcas y otros similares."
+          ]
+        },
+        {
+          "from": "2025-03-03",
+          "norm": "dleg-1400",
+          "text": [
+            "6.- Los derechos patrimoniales de autor, derechos de patente, nombres comerciales, marcas y otros derechos de propiedad intelectual."
+          ],
+          "note": "Se publicó en 2018, pero solo empezó a regir cuando se puso en marcha el sistema informativo de garantías mobiliarias."
+        }
+      ]
+    },
+    {
+      "id": "art-886-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "7.- Las rentas o pensiones de cualquier clase."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-886-inc-8",
+      "label": "Inciso 8",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "8.- Las acciones o participaciones que cada socio tenga en sociedades o asociaciones, aunque a éstas pertenezcan bienes inmuebles."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-886-inc-9",
+      "label": "Inciso 9",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "9.- Los demás bienes que puedan llevarse de un lugar a otro."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-886-inc-10",
+      "label": "Inciso 10",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "10.- Los demás bienes no comprendidos en el artículo 885."
+          ]
+        }
+      ]
+    }
+  ]
+}

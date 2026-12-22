@@ -1,0 +1,58 @@
+{
+  "id": "art-770",
+  "label": "Artículo 770",
+  "heading": {
+    "text": "Objeto",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Es objeto de este proceso:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-770-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. El nombramiento de administrador judicial; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-770-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. La aprobación de la relación de bienes sobre los que se va a ejercer la administración."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-770-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1993-07-28",
+        "norm": "original",
+        "text": [
+          "Cuando haya desacuerdo sobre el segundo punto, se nombrará al administrador y éste deberá iniciar proceso de inventario."
+        ]
+      }
+    ]
+  }
+}

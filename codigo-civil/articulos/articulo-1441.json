@@ -1,0 +1,45 @@
+{
+  "id": "art-1441",
+  "label": "Artículo 1441",
+  "heading": {
+    "text": "Extensión de la excesiva onerosidad de la prestación",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Las disposiciones contenidas en el artículo 1440 se aplican:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-1441-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- A los contratos conmutativos de ejecución inmediata, cuando la prestación a cargo de una de las partes ha sido diferida por causa no imputable a ella."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1441-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- A los contratos aleatorios, cuando la excesiva onerosidad se produce por causas extrañas al riesgo propio del contrato."
+          ]
+        }
+      ]
+    }
+  ]
+}

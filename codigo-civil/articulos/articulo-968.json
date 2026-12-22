@@ -1,0 +1,71 @@
+{
+  "id": "art-968",
+  "label": "Artículo 968",
+  "heading": {
+    "text": "Causales de extinción de la propiedad",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "La propiedad se extingue por:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-968-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Adquisición del bien por otra persona."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-968-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Destrucción o pérdida total o consumo del bien."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-968-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Expropiación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-968-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "4.- Abandono del bien durante veinte años, en cuyo caso pasa el predio al dominio del Estado."
+          ]
+        }
+      ]
+    }
+  ]
+}

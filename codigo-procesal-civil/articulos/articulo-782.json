@@ -1,0 +1,104 @@
+{
+  "id": "art-782",
+  "label": "Artículo 782",
+  "heading": {
+    "text": "Admisibilidad",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Adicionalmente a lo previsto en el Artículo 751, la persona que quiera adoptar a otra acompañará:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-782-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. Copia certificada de su partida de nacimiento y de matrimonio, si es casado;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-782-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. Copia certificada de la partida de nacimiento del adoptado y de su matrimonio, si es casado;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-782-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "3. Los medios probatorios destinados a acreditar su solvencia moral;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-782-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "4. Documento que acredite que las cuentas de su administración han sido aprobadas, si el solicitante ha sido representante legal del adoptado;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-782-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "5. Copia certificada del inventario y valorización judicial de los bienes que tuviera el adoptado; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-782-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "6. Garantía otorgada por el adoptante, suficiente a criterio del Juez, si el adoptado fuera incapaz."
+          ]
+        },
+        {
+          "from": "2018-09-05",
+          "norm": "dleg-1384",
+          "text": [
+            "6. Garantía otorgada por el adoptante, suficiente a criterio del Juez, si el adoptado fuera una persona contemplada en el artículo 43 o 44 del Código Civil."
+          ]
+        }
+      ]
+    }
+  ]
+}

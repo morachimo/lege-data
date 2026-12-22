@@ -1,0 +1,95 @@
+{
+  "id": "art-108",
+  "label": "Artículo 108",
+  "heading": {
+    "text": "Sucesión procesal",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Por la sucesión procesal un sujeto ocupa el lugar de otro en un proceso, al reemplazarlo como titular activo o pasivo del derecho discutido. Se presenta la sucesión procesal cuando:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-108-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. Fallecida una persona que sea parte en el proceso, es reemplazada por su sucesor, salvo disposición legal en contrario;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-108-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. Al extinguirse o fusionarse una persona jurídica, sus sucesores en el derecho discutido comparecen y continúan el proceso;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-108-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "3. El adquirente por acto entre vivos de un derecho discutido, sucede en el proceso al enajenante. De haber oposición, el enajenante se mantiene en el proceso como litisconsorte de su sucesor; o"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-108-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "4. Cuando el plazo del derecho discutido vence durante el proceso y el sujeto que adquiere o recupera el derecho, sucede en el proceso al que lo perdió."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-108-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1993-07-28",
+        "norm": "original",
+        "text": [
+          "En los casos de los incisos 1. y 2., la falta de comparecencia de los sucesores, determina que continúe el proceso con un curador procesal.",
+          "Será nula la actividad procesal que se realice después que una de las partes perdió la titularidad del derecho discutido. Sin embargo, si transcurridos treinta días no comparece el sucesor al proceso, éste proseguirá con un curador procesal, nombrado a pedido de parte."
+        ]
+      },
+      {
+        "from": "2015-02-10",
+        "norm": "ley-30293",
+        "text": [
+          "En los casos de los incisos 1. y 2., la falta de comparecencia de los sucesores, determina que continúe el proceso con un curador procesal.",
+          "Será nula la actividad procesal que se realice después que una de las partes perdió la capacidad o titularidad del derecho discutido, siempre que dicho acto le pueda haber generado indefensión. Si transcurridos treinta días no comparece el sucesor al proceso, el Juez debe designar a un curador procesal, de oficio o a pedido de parte."
+        ],
+        "approx": true,
+        "note": "La ley entró en vigencia a los 30 días hábiles de su publicación."
+      }
+    ]
+  }
+}

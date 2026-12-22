@@ -1,0 +1,24 @@
+{
+  "id": "art-2010",
+  "label": "Artículo 2010",
+  "heading": {
+    "text": "Título que da mérito a la inscripción",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "La inscripción se hace en virtud de título que conste en instrumento público, salvo disposición contraria."
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "ley-26741",
+      "text": "La Ley 26741 volvió a publicar este artículo sin cambiar su texto."
+    }
+  ]
+}

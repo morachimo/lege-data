@@ -1,0 +1,98 @@
+{
+  "id": "art-61",
+  "label": "Artículo 61",
+  "heading": {
+    "text": "Curadoría procesal",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "El curador procesal es un Abogado nombrado por el Juez a pedido de interesado, que interviene en el proceso en los siguientes casos:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-61-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. Cuando no sea posible emplazar válidamente al demandado por ser indeterminado, incierto o con domicilio o residencia ignorados, según lo dispuesto por el Artículo 435;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-61-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. Cuando no se pueda establecer o se suspenda la relación procesal por incapacidad de la parte o de su representante legal;"
+          ]
+        },
+        {
+          "from": "2018-09-05",
+          "norm": "dleg-1384",
+          "text": [
+            "2. Cuando no se pueda establecer o se suspenda la relación procesal por restricción de la capacidad de ejercicio de la parte o de su representante legal;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-61-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "3. Cuando exista falta, ausencia o impedimento del representante del incapaz, según lo dispuesto por el Artículo 66; o"
+          ]
+        },
+        {
+          "from": "2018-09-05",
+          "norm": "dleg-1384",
+          "text": [
+            "3. Cuando exista falta, ausencia o impedimento del representante de la persona con capacidad de ejercicio restringida, según lo dispuesto por el artículo 66; o"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-61-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "4. Cuando no comparece el sucesor procesal, en los casos que así corresponda, según lo dispuesto por el Artículo 108."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-61-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1993-07-28",
+        "norm": "original",
+        "text": [
+          "Concluye la actuación del curador procesal si la parte o su representante legal comparecen al haber adquirido o recuperado su capacidad procesal."
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "art-554",
+  "label": "Artículo 554",
+  "heading": {
+    "text": "Causales de remoción del tutor",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Será removido de la tutela:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-554-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- El que incurra en alguno de los impedimentos del artículo 515, si no renuncia al cargo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-554-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- El que cause perjuicio al menor en su persona o intereses."
+          ]
+        }
+      ]
+    }
+  ]
+}

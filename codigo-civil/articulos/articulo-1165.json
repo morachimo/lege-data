@@ -1,0 +1,58 @@
+{
+  "id": "art-1165",
+  "label": "Artículo 1165",
+  "heading": {
+    "text": "Reglas de imposibilidad de prestaciones elegidas por deudor",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Cuando la elección corresponde al deudor, la imposibilidad de una o más prestaciones se rige por las reglas siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-1165-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Si todas las prestaciones son imposibles por causas imputables al deudor, la obligación queda resuelta y éste debe devolver al acreedor la contraprestación, si la hubiere, y asimismo debe pagar la correspondiente indemnización de daños y perjuicios referidos a la última prestación que fuera imposible."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1165-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Si algunas prestaciones son imposibles, el deudor escoge entre las subsistentes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1165-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Si todas las prestaciones son imposibles por causas no imputables al deudor, se extingue la obligación."
+          ]
+        }
+      ]
+    }
+  ]
+}

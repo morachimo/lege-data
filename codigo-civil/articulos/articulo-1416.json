@@ -1,0 +1,24 @@
+{
+  "id": "art-1416",
+  "label": "Artículo 1416",
+  "heading": {
+    "text": "Plazo del compromiso de contratar",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "El plazo del compromiso de contratar será no mayor de un año y cualquier exceso se reducirá a este límite. A falta de plazo convencional rige el máximo fijado por este artículo."
+      ]
+    },
+    {
+      "from": "2001-02-08",
+      "norm": "ley-27420",
+      "text": [
+        "El plazo del compromiso de contratar debe ser determinado o determinable. Si no se estableciera el plazo, éste será de un año."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "art-344",
+  "label": "Artículo 344",
+  "heading": {
+    "text": "Revocación de consentimiento",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Cuando se solicite la separación por mutuo disenso citará el juez a comparendo, pudiendo revocar su consentimiento cualquiera de las partes dentro de los treinta días posteriores a esta diligencia."
+      ]
+    },
+    {
+      "from": "1993-07-28",
+      "norm": "dleg-768",
+      "text": [
+        "Cuando se solicite la separación convencional cualquiera de las partes puede revocar su consentimiento dentro de los treinta días naturales siguientes a la audiencia."
+      ],
+      "note": "Rige desde que entró en vigencia el Código Procesal Civil."
+    }
+  ]
+}

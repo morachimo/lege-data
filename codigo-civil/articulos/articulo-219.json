@@ -1,0 +1,129 @@
+{
+  "id": "art-219",
+  "label": "Artículo 219",
+  "heading": {
+    "text": "Causales de nulidad",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "El acto jurídico es nulo:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-219-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Cuando falta la manifestación de voluntad del agente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-219-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Cuando se haya practicado por persona absolutamente incapaz, salvo lo dispuesto en el artículo 1358."
+          ]
+        },
+        {
+          "from": "2018-09-05",
+          "norm": "dleg-1384",
+          "text": [],
+          "note": "El Decreto Legislativo 1384 suprimió este inciso."
+        }
+      ]
+    },
+    {
+      "id": "art-219-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Cuando su objeto es física o jurídicamente imposible o cuando sea indeterminable."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-219-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "4.- Cuando su fin sea ilícito."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-219-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "5.- Cuando adolezca de simulación absoluta."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-219-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "6.- Cuando no revista la forma prescrita bajo sanción de nulidad."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-219-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "7.- Cuando la ley lo declara nulo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-219-inc-8",
+      "label": "Inciso 8",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "8.- En el caso del artículo V del Título Preliminar, salvo que la ley establezca sanción diversa."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "id": "art-85",
+  "label": "Artículo 85",
+  "heading": {
+    "text": "Requisitos de la acumulación objetiva",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Se pueden acumular pretensiones en un proceso siempre que éstas:"
+      ]
+    },
+    {
+      "from": "2011-12-29",
+      "norm": "ley-29821",
+      "text": [
+        "Se pueden acumular pretensiones en un proceso siempre que estas:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-85-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. Sean de competencia del mismo Juez;"
+          ]
+        },
+        {
+          "from": "2011-12-29",
+          "norm": "ley-29821",
+          "text": [
+            "1. Sean de competencia del mismo juez;"
+          ]
+        },
+        {
+          "from": "2015-02-10",
+          "norm": "ley-30293",
+          "text": [
+            "1. Sean de competencia del mismo Juez;"
+          ],
+          "approx": true,
+          "note": "La ley entró en vigencia a los 30 días hábiles de su publicación."
+        }
+      ]
+    },
+    {
+      "id": "art-85-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. No sean contrarias entre sí, salvo que sean propuestas en forma subordinada o alternativa; y"
+          ]
+        },
+        {
+          "from": "2015-02-10",
+          "norm": "ley-30293",
+          "text": [
+            "2. No sean contrarias entre sí, salvo que sean propuestas en forma subordinada o alternativa;"
+          ],
+          "approx": true,
+          "note": "La ley entró en vigencia a los 30 días hábiles de su publicación."
+        }
+      ]
+    },
+    {
+      "id": "art-85-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "3. Sean tramitables en una misma vía procedimental."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-85-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1993-07-28",
+        "norm": "original",
+        "text": [
+          "Se exceptúan de estos requisitos los casos expresamente establecidos en este Código."
+        ]
+      },
+      {
+        "from": "2011-12-29",
+        "norm": "ley-29821",
+        "text": [
+          "Se exceptúan de estos requisitos los casos expresamente establecidos en este Código y por ley."
+        ]
+      },
+      {
+        "from": "2015-02-10",
+        "norm": "ley-30293",
+        "text": [
+          "Se exceptúan de estos requisitos los casos expresamente establecidos en este Código y leyes especiales.",
+          "También son supuestos de acumulación los siguientes:",
+          "a. Cuando las pretensiones sean tramitadas en distinta vía procedimental, en cuyo caso, las pretensiones acumuladas se tramitan en la vía procedimental más larga prevista para alguna de las pretensiones acumuladas.",
+          "b. Cuando las pretensiones sean de competencia de Jueces distintos, en cuyo caso la competencia para conocer las pretensiones acumuladas corresponderá al órgano jurisdiccional de mayor grado."
+        ],
+        "approx": true,
+        "status": "replaced",
+        "note": "La ley entró en vigencia a los 30 días hábiles de su publicación."
+      }
+    ]
+  }
+}

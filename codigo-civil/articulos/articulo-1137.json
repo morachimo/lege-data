@@ -1,0 +1,58 @@
+{
+  "id": "art-1137",
+  "label": "Artículo 1137",
+  "heading": {
+    "text": "Pérdida del bien",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "La pérdida del bien puede producirse:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-1137-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Por perecer o ser inútil para el acreedor por daño parcial."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1137-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Por desaparecer de modo que no se tenga noticias de él o, aun teniéndolas, no se pueda recobrar."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1137-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Por quedar fuera del comercio."
+          ]
+        }
+      ]
+    }
+  ]
+}

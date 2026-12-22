@@ -1,0 +1,25 @@
+{
+  "id": "art-795",
+  "label": "Artículo 795",
+  "heading": {
+    "text": "Remoción del albacea",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Deja de ser albacea el que no empieza la facción de inventarios dentro de los noventa días contados desde la muerte del testador o dentro de los treinta días de haber sido requerido para ello, notarial o judicialmente."
+      ]
+    },
+    {
+      "from": "1993-07-28",
+      "norm": "dleg-768",
+      "text": [
+        "Puede solicitarse, como proceso sumarísimo, la remoción del albacea que no ha empezado la facción de inventarios dentro de los noventa días de la muerte del testador, o de protocolizado el testamento, o de su nombramiento judicial, lo que corresponda, o dentro de los treinta días de haber sido requerido notarialmente con tal objeto por los sucesores."
+      ],
+      "note": "Rige desde que entró en vigencia el Código Procesal Civil."
+    }
+  ]
+}

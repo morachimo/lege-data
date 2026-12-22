@@ -1,0 +1,79 @@
+{
+  "id": "art-309",
+  "label": "Artículo 309",
+  "heading": {
+    "text": "Improcedencia de la recusación",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "No son recusables:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-309-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. Los Jueces que conocen del trámite de la recusación;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-309-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. Los Jueces comisionados y quienes deben dirimir conflictos de competencia; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-309-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "3. Los Jueces que conocen de los procesos no contenciosos."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-309-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1993-07-28",
+        "norm": "original",
+        "text": [
+          "Sólo procede recusación en los procesos cuyo trámite prevea la audiencia de conciliación. Excepcionalmente, en el proceso ejecutivo procederá recusación siempre que la causal se sustente en documento fehaciente y sea propuesta dentro del plazo para la contradicción. No se admitirá segunda recusación contra el mismo Juez en el mismo proceso, excepto si se acompaña documento fehaciente que pruebe la causal. En ningún caso se puede recusar por tercera vez al mismo Juez en el mismo proceso."
+        ]
+      },
+      {
+        "from": "2008-08-27",
+        "norm": "dleg-1070",
+        "text": [
+          "Excepcionalmente, en el proceso ejecutivo procederá recusación siempre que la causal se sustente en documento fehaciente y sea propuesta dentro del plazo para la contradicción. No se admitirá segunda recusación contra el mismo Juez en el mismo proceso, excepto si se acompaña documento fehaciente que pruebe la causal. En ningún caso se puede recusar por tercera vez al mismo Juez en el mismo proceso."
+        ],
+        "note": "Rige desde esta fecha en Lima, Trujillo, Arequipa y el Cono Norte de Lima. En el resto del país entró en vigencia por etapas, según los calendarios que aprobó el Ministerio de Justicia hasta 2014."
+      }
+    ]
+  }
+}

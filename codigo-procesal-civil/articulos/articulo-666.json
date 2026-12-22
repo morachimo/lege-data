@@ -1,0 +1,45 @@
+{
+  "id": "art-666",
+  "label": "Artículo 666",
+  "heading": {
+    "text": "Obligaciones del interventor informador",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "El informador está obligado:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-666-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. Informar por escrito al Juez, en las fechas señaladas por éste, respecto de las comprobaciones sobre el movimiento económico de la empresa intervenida, así como otros temas que interesen a la materia controvertida; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-666-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. Dar cuenta inmediata al Juez sobre los hechos que considere perjudiciales al titular de la medida cautelar, o que obsten el ejercicio de la intervención."
+          ]
+        }
+      ]
+    }
+  ]
+}

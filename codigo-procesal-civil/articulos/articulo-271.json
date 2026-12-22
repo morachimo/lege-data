@@ -1,0 +1,27 @@
+{
+  "id": "art-271",
+  "label": "Artículo 271",
+  "heading": {
+    "text": "Honorario",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "El Juez fijará el honorario de los peritos. Está obligada al pago la parte que ofrece la prueba. Cuando es ordenada de oficio, el honorario será pagado proporcionalmente por las partes."
+      ]
+    },
+    {
+      "from": "2015-02-10",
+      "norm": "ley-30293",
+      "text": [
+        "El Juez fija el honorario de los peritos, estando obligada al pago la parte que ofrece la prueba. Si no lo hiciera dentro del plazo que el Juez le señale, éste puede ordenar que se prescinda del medio probatorio, salvo que la otra parte ofrezca efectuar el pago, con cargo a repetir.",
+        "Cuando el medio probatorio es ordenado de oficio, el honorario será pagado proporcionalmente por las partes. El incumplimiento de una parte faculta a la otra a efectuar el pago con cargo a repetición."
+      ],
+      "approx": true,
+      "note": "La ley entró en vigencia a los 30 días hábiles de su publicación."
+    }
+  ]
+}

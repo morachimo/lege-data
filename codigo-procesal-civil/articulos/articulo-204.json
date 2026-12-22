@@ -1,0 +1,38 @@
+{
+  "id": "art-204",
+  "label": "Artículo 204",
+  "heading": {
+    "text": "El acta de la audiencia",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "El Secretario respectivo redactará un acta dictada por el Juez que contendrá:",
+        "1. Lugar y fecha de la audiencia, así como el expediente al que corresponde;",
+        "2. Nombre de los intervinientes y, en su caso, de los ausentes; y,",
+        "3. Resumen de lo actuado.",
+        "Los intervinientes pueden sugerir al Juez la adición, precisión o rectificación de alguna incidencia.",
+        "Para la elaboración del acta el Secretario respectivo puede usar cualquier medio técnico que la haga expeditiva y segura.",
+        "El acta será suscrita por el Juez, el Secretario y todos los intervinientes. Si alguno se negara a firmarla, se dejará constancia del hecho. El original del acta se conservará en el archivo del Juzgado, debiendo previamente el Secretario incorporar al expediente copia autorizada por el Juez."
+      ]
+    },
+    {
+      "from": "2015-02-10",
+      "norm": "ley-30293",
+      "text": [
+        "La audiencia de pruebas es registrada en video o en audio, en soporte individualizado que se incorpora al expediente. Se entrega una copia a las partes dejándose constancia en el expediente de dicha entrega. En los casos en que esto no sea posible, se levanta el acta respectiva, la cual contendrá:",
+        "a. Lugar y fecha de la audiencia, así como el expediente al que corresponde.",
+        "b. Nombre de los intervinientes y, en su caso, de los ausentes.",
+        "c. Resumen de lo actuado.",
+        "Los intervinientes pueden sugerir al Juez la adición, precisión o rectificación de alguna incidencia.",
+        "Para la elaboración del acta o su grabación, el secretario respectivo puede usar cualquier medio técnico que la haga expeditiva y segura.",
+        "El acta será suscrita por el Juez, el secretario y todos los intervinientes. Si alguno se negara a firmarla, se dejará constancia del hecho. El original del acta se conservará en el archivo del juzgado, debiendo previamente el secretario incorporar al expediente copia autorizada por el Juez."
+      ],
+      "approx": true,
+      "note": "La ley entró en vigencia a los 30 días hábiles de su publicación."
+    }
+  ]
+}

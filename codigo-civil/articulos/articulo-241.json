@@ -1,0 +1,121 @@
+{
+  "id": "art-241",
+  "label": "Artículo 241",
+  "heading": {
+    "text": "Impedimentos Absolutos",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "No pueden contraer matrimonio:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-241-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1. Los impúberes. El juez puede dispensar este impedimento por motivos graves, siempre que el varón tenga dieciséis años cumplidos y la mujer catorce."
+          ]
+        },
+        {
+          "from": "1999-11-15",
+          "norm": "ley-27201",
+          "text": [
+            "1. Los adolescentes. El juez puede dispensar este impedimento por motivos justificados, siempre que los contrayentes tengan, como mínimo, dieciséis años cumplidos y manifiesten expresamente su voluntad de casarse."
+          ]
+        },
+        {
+          "from": "2023-11-26",
+          "norm": "ley-31945",
+          "text": [
+            "1. Las personas menores de dieciocho años de edad."
+          ],
+          "status": "replaced",
+          "note": "La nueva redacción trata otra materia o es distinta de principio a fin, por eso no se compara con la anterior."
+        }
+      ]
+    },
+    {
+      "id": "art-241-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Los que adolecieren de enfermedad crónica, contagiosa y trasmisible por herencia, o de vicio que constituya peligro para la prole."
+          ]
+        },
+        {
+          "from": "2018-09-05",
+          "norm": "dleg-1384",
+          "text": [
+            "2.- Las personas con capacidad de ejercicio restringida contempladas en el artículo 44 numeral 9, en tanto no exista manifestación de la voluntad expresa o tácita sobre esta materia."
+          ],
+          "status": "replaced",
+          "note": "La nueva redacción trata otra materia o es distinta de principio a fin, por eso no se compara con la anterior."
+        }
+      ]
+    },
+    {
+      "id": "art-241-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Los que padecieren crónicamente de enfermedad mental, aunque tengan intervalos lúcidos."
+          ]
+        },
+        {
+          "from": "2018-09-05",
+          "norm": "dleg-1384",
+          "text": [],
+          "note": "El Decreto Legislativo 1384 suprimió este inciso."
+        }
+      ]
+    },
+    {
+      "id": "art-241-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "4.- Los sordomudos, los ciegosordos y los ciegomudos que no supieren expresar su voluntad de manera indubitable."
+          ]
+        },
+        {
+          "from": "2012-12-25",
+          "norm": "ley-29973",
+          "text": [],
+          "note": "La Ley 29973 suprimió este inciso."
+        }
+      ]
+    },
+    {
+      "id": "art-241-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "5.- Los casados."
+          ]
+        }
+      ]
+    }
+  ]
+}

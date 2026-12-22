@@ -1,0 +1,26 @@
+{
+  "id": "art-706",
+  "label": "Artículo 706",
+  "heading": {
+    "text": "Procedencia",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Si el título ejecutivo contiene una obligación de hacer, el proceso se tramita conforme a lo dispuesto para la ejecución de obligación de dar suma de dinero, con las modificaciones del presente Subcapítulo.",
+        "En la demanda se indicará el valor aproximado que representa el cumplimiento de la obligación; así como la persona que, en caso de negativa del ejecutado y cuando la naturaleza de la prestación lo permita, se encargue de cumplirla."
+      ]
+    },
+    {
+      "from": "2008-06-29",
+      "norm": "dleg-1069",
+      "text": [
+        "Si el título ejecutivo contiene una obligación de hacer, el proceso se tramita conforme a lo dispuesto en las disposiciones generales, con las modificaciones del presente Subcapítulo.",
+        "En la demanda se indicará el valor aproximado que representa el cumplimiento de la obligación; así como la persona que, en caso de negativa del ejecutado y cuando la naturaleza de la prestación lo permita, se encargue de cumplirla."
+      ]
+    }
+  ]
+}

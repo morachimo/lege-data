@@ -1,0 +1,84 @@
+{
+  "id": "art-818",
+  "label": "Artículo 818",
+  "heading": {
+    "text": "Requisitos y anexos",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Además de lo dispuesto por el Artículo 751 en cuanto sea aplicable, a la solicitud se anexará:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-818-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. La copia certificada de la partida de defunción o de la declaración judicial de muerte presunta del testador, y certificación registral de no figurar inscrito otro testamento."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-818-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. Copia certificada, tratándose del testamento cerrado, del acta notarial extendida cuando fue otorgado o, en defecto de ésta, certificación de existencia del testamento emitida por el notario que lo conserve bajo su custodia;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-818-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "3. El documento que contenga el testamento ológrafo o el sobre que presuntamente lo contenga; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-818-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "4. Constancia registral de la inscripción del testamento conforme al Artículo 825, en los casos de testamento militar, marítimo o aéreo que hubieran sido entregados al Juez por la autoridad respectiva."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-818-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1993-07-28",
+        "norm": "original",
+        "text": [
+          "En todos los casos previstos anteriormente se indicará el nombre y domicilio de los herederos o legatarios."
+        ]
+      }
+    ]
+  }
+}

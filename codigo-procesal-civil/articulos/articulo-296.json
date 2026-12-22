@@ -1,0 +1,58 @@
+{
+  "id": "art-296",
+  "label": "Artículo 296",
+  "heading": {
+    "text": "Apercibimientos",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Si el emplazado no cumpliera con actuar el medio probatorio para el que fue citado, se aplicarán los siguientes apercibimientos:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-296-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. En el reconocimiento se tendrá por verdadero el documento;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-296-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. En la exhibición se tendrá por verdadera la copia presentada o por ciertas las afirmaciones concretas sobre el contenido del documento; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-296-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "3. En la absolución de posiciones se tendrán por absueltas en sentido afirmativo las preguntas del interrogatorio presentado."
+          ]
+        }
+      ]
+    }
+  ]
+}

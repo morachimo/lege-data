@@ -1,0 +1,2010 @@
+{
+  "id": "codigo-procesal-civil",
+  "title": "Código Procesal Civil",
+  "subtitle": "Decreto Legislativo 768, texto único ordenado",
+  "published": "1993-04-22",
+  "inForce": "1993-07-28",
+  "headingsNote": "Sumillas de la edición oficial del texto único ordenado de 1993. Son referenciales: orientan la lectura, pero no son parte de la norma.",
+  "structure": [
+    {
+      "id": "titulo-preliminar",
+      "kind": "titulo",
+      "label": "Título Preliminar",
+      "articles": [
+        "i",
+        "ii",
+        "iii",
+        "iv",
+        "v",
+        "vi",
+        "vii",
+        "viii",
+        "ix",
+        "x"
+      ]
+    },
+    {
+      "id": "seccion-1",
+      "kind": "seccion",
+      "label": "Sección Primera",
+      "heading": "Jurisdicción, acción y competencia",
+      "children": [
+        {
+          "id": "seccion-1-titulo-1",
+          "kind": "titulo",
+          "label": "Título I",
+          "heading": "Jurisdicción y acción",
+          "articles": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ]
+        },
+        {
+          "id": "seccion-1-titulo-2",
+          "kind": "titulo",
+          "label": "Título II",
+          "heading": "Competencia",
+          "children": [
+            {
+              "id": "seccion-1-titulo-2-cap-1",
+              "kind": "capitulo",
+              "label": "Capítulo I",
+              "heading": "Disposiciones Generales",
+              "articles": [
+                "5",
+                "6",
+                "7",
+                "8",
+                "9",
+                "10",
+                "11",
+                "12",
+                "13",
+                "14",
+                "15",
+                "16",
+                "17",
+                "18",
+                "19",
+                "20",
+                "21",
+                "22",
+                "23",
+                "24",
+                "25",
+                "26",
+                "27",
+                "28",
+                "29",
+                "30",
+                "31",
+                "32",
+                "33",
+                "34"
+              ]
+            },
+            {
+              "id": "seccion-1-titulo-2-cap-2",
+              "kind": "capitulo",
+              "label": "Capítulo II",
+              "heading": "Cuestionamiento de la Competencia",
+              "articles": [
+                "35",
+                "36",
+                "37",
+                "38",
+                "39",
+                "40",
+                "41",
+                "42",
+                "43",
+                "44",
+                "45",
+                "46"
+              ]
+            },
+            {
+              "id": "seccion-1-titulo-2-cap-3",
+              "kind": "capitulo",
+              "label": "Capítulo III",
+              "heading": "Competencia internacional",
+              "articles": [
+                "47"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seccion-2",
+      "kind": "seccion",
+      "label": "Sección Segunda",
+      "heading": "Sujetos del proceso",
+      "children": [
+        {
+          "id": "seccion-2-titulo-1",
+          "kind": "titulo",
+          "label": "Título I",
+          "heading": "Órganos judiciales y sus auxiliares",
+          "children": [
+            {
+              "id": "seccion-2-titulo-1-cap-1",
+              "kind": "capitulo",
+              "label": "Capítulo I",
+              "heading": "Juzgados y Cortes",
+              "articles": [
+                "48",
+                "49"
+              ]
+            },
+            {
+              "id": "seccion-2-titulo-1-cap-2",
+              "kind": "capitulo",
+              "label": "Capítulo II",
+              "heading": "Deberes, facultades y responsabilidades de los Jueces en el proceso",
+              "articles": [
+                "50",
+                "51",
+                "52",
+                "53"
+              ]
+            },
+            {
+              "id": "seccion-2-titulo-1-cap-3",
+              "kind": "capitulo",
+              "label": "Capítulo III",
+              "heading": "Auxiliares jurisdiccionales y Organos de auxilio judicial",
+              "articles": [
+                "54",
+                "55",
+                "56"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "seccion-2-titulo-2",
+          "kind": "titulo",
+          "label": "Título II",
+          "heading": "Comparecencia al proceso",
+          "children": [
+            {
+              "id": "seccion-2-titulo-2-cap-1",
+              "kind": "capitulo",
+              "label": "Capítulo I",
+              "heading": "Disposiciones generales",
+              "articles": [
+                "57",
+                "58",
+                "59",
+                "60",
+                "61",
+                "62"
+              ]
+            },
+            {
+              "id": "seccion-2-titulo-2-cap-2",
+              "kind": "capitulo",
+              "label": "Capítulo II",
+              "heading": "Representación procesal",
+              "articles": [
+                "63",
+                "64",
+                "65",
+                "66",
+                "67"
+              ]
+            },
+            {
+              "id": "seccion-2-titulo-2-cap-3",
+              "kind": "capitulo",
+              "label": "Capítulo III",
+              "heading": "Apoderado judicial",
+              "articles": [
+                "68",
+                "69",
+                "70",
+                "71",
+                "72",
+                "73",
+                "74",
+                "75",
+                "76",
+                "77",
+                "78",
+                "79"
+              ]
+            },
+            {
+              "id": "seccion-2-titulo-2-cap-4",
+              "kind": "capitulo",
+              "label": "Capítulo IV",
+              "heading": "Representacion judicial por Abogado, Procuración oficiosa y Representacion de los intereses difusos",
+              "articles": [
+                "80",
+                "81",
+                "82"
+              ]
+            },
+            {
+              "id": "seccion-2-titulo-2-cap-5",
+              "kind": "capitulo",
+              "label": "Capítulo V",
+              "heading": "Acumulación",
+              "articles": [
+                "83",
+                "84",
+                "85",
+                "86",
+                "87",
+                "88",
+                "89",
+                "90",
+                "91"
+              ]
+            },
+            {
+              "id": "seccion-2-titulo-2-cap-6",
+              "kind": "capitulo",
+              "label": "Capítulo VI",
+              "heading": "Litisconsorcio",
+              "articles": [
+                "92",
+                "93",
+                "94",
+                "95",
+                "96"
+              ]
+            },
+            {
+              "id": "seccion-2-titulo-2-cap-7",
+              "kind": "capitulo",
+              "label": "Capítulo VII",
+              "heading": "Intervención de terceros, Extromisión y Sucesión procesal",
+              "articles": [
+                "97",
+                "98",
+                "99",
+                "100",
+                "101",
+                "102",
+                "103",
+                "104",
+                "105",
+                "106",
+                "107",
+                "108"
+              ]
+            },
+            {
+              "id": "seccion-2-titulo-2-cap-8",
+              "kind": "capitulo",
+              "label": "Capítulo VIII",
+              "heading": "Deberes y responsabilidades de las partes, de sus Abogados y de sus apoderados en el proceso",
+              "articles": [
+                "109",
+                "110",
+                "111",
+                "112"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "seccion-2-titulo-3",
+          "kind": "titulo",
+          "label": "Título III",
+          "heading": "Ministerio Público",
+          "articles": [
+            "113",
+            "114",
+            "115",
+            "116",
+            "117",
+            "118"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seccion-3",
+      "kind": "seccion",
+      "label": "Sección Tercera",
+      "heading": "Actividad procesal",
+      "children": [
+        {
+          "id": "seccion-3-titulo-1",
+          "kind": "titulo",
+          "label": "Título I",
+          "heading": "Forma de los actos procesales",
+          "children": [
+            {
+              "id": "seccion-3-titulo-1-cap-1",
+              "kind": "capitulo",
+              "label": "Capítulo I",
+              "heading": "Actos procesales del Juez",
+              "articles": [
+                "119",
+                "119-a",
+                "120",
+                "121",
+                "122",
+                "123",
+                "124",
+                "125",
+                "126",
+                "127",
+                "128"
+              ]
+            },
+            {
+              "id": "seccion-3-titulo-1-cap-2",
+              "kind": "capitulo",
+              "label": "Capítulo II",
+              "heading": "Actos procesales de las partes",
+              "articles": [
+                "129",
+                "130",
+                "131",
+                "132",
+                "133",
+                "134",
+                "135"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "seccion-3-titulo-2",
+          "kind": "titulo",
+          "label": "Título II",
+          "heading": "Formación del expediente",
+          "articles": [
+            "136",
+            "137",
+            "138",
+            "139",
+            "140"
+          ]
+        },
+        {
+          "id": "seccion-3-titulo-3",
+          "kind": "titulo",
+          "label": "Título III",
+          "heading": "Tiempo en los actos procesales",
+          "articles": [
+            "141",
+            "142",
+            "143",
+            "144",
+            "145",
+            "146",
+            "147"
+          ]
+        },
+        {
+          "id": "seccion-3-titulo-4",
+          "kind": "titulo",
+          "label": "Título IV",
+          "heading": "Oficios y exhortos",
+          "articles": [
+            "148",
+            "149",
+            "150",
+            "151",
+            "152",
+            "153",
+            "154"
+          ]
+        },
+        {
+          "id": "seccion-3-titulo-5",
+          "kind": "titulo",
+          "label": "Título V",
+          "heading": "Notificaciones",
+          "articles": [
+            "155",
+            "156",
+            "157",
+            "158",
+            "159",
+            "160",
+            "161",
+            "162",
+            "163",
+            "164",
+            "165",
+            "166",
+            "167",
+            "168",
+            "169",
+            "170"
+          ]
+        },
+        {
+          "id": "seccion-3-titulo-6",
+          "kind": "titulo",
+          "label": "Título VI",
+          "heading": "Nulidad de los actos procesales",
+          "articles": [
+            "171",
+            "172",
+            "173",
+            "174",
+            "175",
+            "176",
+            "177",
+            "178"
+          ]
+        },
+        {
+          "id": "seccion-3-titulo-7",
+          "kind": "titulo",
+          "label": "Título VII",
+          "heading": "Auxilio judicial",
+          "articles": [
+            "179",
+            "180",
+            "181",
+            "182",
+            "183",
+            "184",
+            "185",
+            "186",
+            "187"
+          ]
+        },
+        {
+          "id": "seccion-3-titulo-8",
+          "kind": "titulo",
+          "label": "Título VIII",
+          "heading": "Medios probatorios",
+          "children": [
+            {
+              "id": "seccion-3-titulo-8-cap-1",
+              "kind": "capitulo",
+              "label": "Capítulo I",
+              "heading": "Disposiciones Generales",
+              "articles": [
+                "188",
+                "189",
+                "190",
+                "191",
+                "192",
+                "193",
+                "194",
+                "195",
+                "196",
+                "197",
+                "198",
+                "199",
+                "200",
+                "201"
+              ]
+            },
+            {
+              "id": "seccion-3-titulo-8-cap-2",
+              "kind": "capitulo",
+              "label": "Capítulo II",
+              "heading": "Audiencia de pruebas",
+              "articles": [
+                "202",
+                "203",
+                "204",
+                "205",
+                "206",
+                "207",
+                "208",
+                "209",
+                "210",
+                "211",
+                "212"
+              ]
+            },
+            {
+              "id": "seccion-3-titulo-8-cap-3",
+              "kind": "capitulo",
+              "label": "Capítulo III",
+              "heading": "Declaración de parte",
+              "articles": [
+                "213",
+                "214",
+                "215",
+                "216",
+                "217",
+                "218",
+                "219",
+                "220",
+                "221"
+              ]
+            },
+            {
+              "id": "seccion-3-titulo-8-cap-4",
+              "kind": "capitulo",
+              "label": "Capítulo IV",
+              "heading": "Declaración de testigos",
+              "articles": [
+                "222",
+                "223",
+                "224",
+                "225",
+                "226",
+                "227",
+                "228",
+                "229",
+                "230",
+                "231",
+                "232"
+              ]
+            },
+            {
+              "id": "seccion-3-titulo-8-cap-5",
+              "kind": "capitulo",
+              "label": "Capítulo V",
+              "heading": "Documentos",
+              "articles": [
+                "233",
+                "234",
+                "235",
+                "236",
+                "237",
+                "238",
+                "239",
+                "240",
+                "241",
+                "242",
+                "243",
+                "244",
+                "245",
+                "246",
+                "247",
+                "248",
+                "249",
+                "250",
+                "251",
+                "252",
+                "253",
+                "254",
+                "255",
+                "256",
+                "257",
+                "258",
+                "259",
+                "260",
+                "261"
+              ]
+            },
+            {
+              "id": "seccion-3-titulo-8-cap-6",
+              "kind": "capitulo",
+              "label": "Capítulo VI",
+              "heading": "Pericia",
+              "articles": [
+                "262",
+                "263",
+                "264",
+                "265",
+                "266",
+                "267",
+                "268",
+                "269",
+                "270",
+                "271"
+              ]
+            },
+            {
+              "id": "seccion-3-titulo-8-cap-7",
+              "kind": "capitulo",
+              "label": "Capítulo VII",
+              "heading": "Inspección Judicial",
+              "articles": [
+                "272",
+                "273",
+                "274"
+              ]
+            },
+            {
+              "id": "seccion-3-titulo-8-cap-8",
+              "kind": "capitulo",
+              "label": "Capítulo VIII",
+              "heading": "Sucedáneos de los medios probatorios",
+              "articles": [
+                "275",
+                "276",
+                "277",
+                "278",
+                "279",
+                "280",
+                "281",
+                "282",
+                "283"
+              ]
+            },
+            {
+              "id": "seccion-3-titulo-8-cap-9",
+              "kind": "capitulo",
+              "label": "Capítulo IX",
+              "heading": "Prueba anticipada",
+              "articles": [
+                "284",
+                "285",
+                "286",
+                "287",
+                "288",
+                "289",
+                "290",
+                "291",
+                "292",
+                "293",
+                "294",
+                "295",
+                "296",
+                "297",
+                "298",
+                "299"
+              ]
+            },
+            {
+              "id": "seccion-3-titulo-8-cap-10",
+              "kind": "capitulo",
+              "label": "Capítulo X",
+              "heading": "Cuestiones probatorias",
+              "articles": [
+                "300",
+                "301",
+                "302",
+                "303",
+                "304"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "seccion-3-titulo-9",
+          "kind": "titulo",
+          "label": "Título IX",
+          "heading": "Impedimento, recusación, excusación y abstención",
+          "articles": [
+            "305",
+            "306",
+            "307",
+            "308",
+            "309",
+            "310",
+            "311",
+            "312",
+            "313",
+            "314",
+            "315",
+            "316"
+          ]
+        },
+        {
+          "id": "seccion-3-titulo-10",
+          "kind": "titulo",
+          "label": "Título X",
+          "heading": "Interrupción, suspensión y conclusión del proceso",
+          "articles": [
+            "317",
+            "318",
+            "319",
+            "320",
+            "321",
+            "322"
+          ]
+        },
+        {
+          "id": "seccion-3-titulo-11",
+          "kind": "titulo",
+          "label": "Título XI",
+          "heading": "Formas especiales de conclusión del proceso",
+          "children": [
+            {
+              "id": "seccion-3-titulo-11-cap-1",
+              "kind": "capitulo",
+              "label": "Capítulo I",
+              "heading": "Conciliación",
+              "articles": [
+                "323",
+                "324",
+                "325",
+                "326",
+                "327",
+                "328",
+                "329"
+              ]
+            },
+            {
+              "id": "seccion-3-titulo-11-cap-2",
+              "kind": "capitulo",
+              "label": "Capítulo II",
+              "heading": "Allanamiento y Reconocimiento",
+              "articles": [
+                "330",
+                "331",
+                "332",
+                "333"
+              ]
+            },
+            {
+              "id": "seccion-3-titulo-11-cap-3",
+              "kind": "capitulo",
+              "label": "Capítulo III",
+              "heading": "Transacción judicial",
+              "articles": [
+                "334",
+                "335",
+                "336",
+                "337",
+                "338",
+                "339"
+              ]
+            },
+            {
+              "id": "seccion-3-titulo-11-cap-4",
+              "kind": "capitulo",
+              "label": "Capítulo IV",
+              "heading": "Desistimiento",
+              "articles": [
+                "340",
+                "341",
+                "342",
+                "343",
+                "344",
+                "345"
+              ]
+            },
+            {
+              "id": "seccion-3-titulo-11-cap-5",
+              "kind": "capitulo",
+              "label": "Capítulo V",
+              "heading": "Abandono",
+              "articles": [
+                "346",
+                "347",
+                "348",
+                "349",
+                "350",
+                "351",
+                "352",
+                "353",
+                "354"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "seccion-3-titulo-12",
+          "kind": "titulo",
+          "label": "Título XII",
+          "heading": "Medios impugnatorios",
+          "children": [
+            {
+              "id": "seccion-3-titulo-12-cap-1",
+              "kind": "capitulo",
+              "label": "Capítulo I",
+              "heading": "Disposiciones Generales",
+              "articles": [
+                "355",
+                "356",
+                "357",
+                "358",
+                "359",
+                "360",
+                "361"
+              ]
+            },
+            {
+              "id": "seccion-3-titulo-12-cap-2",
+              "kind": "capitulo",
+              "label": "Capítulo II",
+              "heading": "Reposición",
+              "articles": [
+                "362",
+                "363"
+              ]
+            },
+            {
+              "id": "seccion-3-titulo-12-cap-3",
+              "kind": "capitulo",
+              "label": "Capítulo III",
+              "heading": "Apelación",
+              "articles": [
+                "364",
+                "365",
+                "366",
+                "367",
+                "368",
+                "369",
+                "370",
+                "371",
+                "372",
+                "373",
+                "374",
+                "375",
+                "376",
+                "377",
+                "378",
+                "379",
+                "380",
+                "381",
+                "382",
+                "383"
+              ]
+            },
+            {
+              "id": "seccion-3-titulo-12-cap-4",
+              "kind": "capitulo",
+              "label": "Capítulo IV",
+              "heading": "Casación",
+              "articles": [
+                "384",
+                "385",
+                "386",
+                "387",
+                "388",
+                "389",
+                "390",
+                "391",
+                "392",
+                "392-a",
+                "393",
+                "394",
+                "395",
+                "396",
+                "397",
+                "398",
+                "399",
+                "400"
+              ]
+            },
+            {
+              "id": "seccion-3-titulo-12-cap-5",
+              "kind": "capitulo",
+              "label": "Capítulo V",
+              "heading": "Queja",
+              "articles": [
+                "401",
+                "402",
+                "403",
+                "404",
+                "405"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "seccion-3-titulo-13",
+          "kind": "titulo",
+          "label": "Título XIII",
+          "heading": "Aclaración y corrección de resoluciones",
+          "articles": [
+            "406",
+            "407"
+          ]
+        },
+        {
+          "id": "seccion-3-titulo-14",
+          "kind": "titulo",
+          "label": "Título XIV",
+          "heading": "Consulta",
+          "articles": [
+            "408",
+            "409"
+          ]
+        },
+        {
+          "id": "seccion-3-titulo-15",
+          "kind": "titulo",
+          "label": "Título XV",
+          "heading": "Costas y costos",
+          "articles": [
+            "410",
+            "411",
+            "412",
+            "413",
+            "414",
+            "415",
+            "416",
+            "417",
+            "418",
+            "419"
+          ]
+        },
+        {
+          "id": "seccion-3-titulo-16",
+          "kind": "titulo",
+          "label": "Título XVI",
+          "heading": "Multas",
+          "articles": [
+            "420",
+            "421",
+            "422",
+            "423"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seccion-4",
+      "kind": "seccion",
+      "label": "Sección Cuarta",
+      "heading": "Postulación del proceso",
+      "children": [
+        {
+          "id": "seccion-4-titulo-1",
+          "kind": "titulo",
+          "label": "Título I",
+          "heading": "Demanda y emplazamiento",
+          "articles": [
+            "424",
+            "425",
+            "426",
+            "427",
+            "428",
+            "429",
+            "430",
+            "431",
+            "432",
+            "433",
+            "434",
+            "435",
+            "436",
+            "437",
+            "438",
+            "439",
+            "440",
+            "441"
+          ]
+        },
+        {
+          "id": "seccion-4-titulo-2",
+          "kind": "titulo",
+          "label": "Título II",
+          "heading": "Contestación y reconvención",
+          "articles": [
+            "442",
+            "443",
+            "444",
+            "445"
+          ]
+        },
+        {
+          "id": "seccion-4-titulo-3",
+          "kind": "titulo",
+          "label": "Título III",
+          "heading": "Excepciones y defensas previas",
+          "articles": [
+            "446",
+            "447",
+            "448",
+            "449",
+            "450",
+            "451",
+            "452",
+            "453",
+            "454",
+            "455",
+            "456",
+            "457"
+          ]
+        },
+        {
+          "id": "seccion-4-titulo-4",
+          "kind": "titulo",
+          "label": "Título IV",
+          "heading": "Rebeldía",
+          "articles": [
+            "458",
+            "459",
+            "460",
+            "461",
+            "462",
+            "463",
+            "464"
+          ]
+        },
+        {
+          "id": "seccion-4-titulo-5",
+          "kind": "titulo",
+          "label": "Título V",
+          "heading": "Saneamiento del proceso",
+          "articles": [
+            "465",
+            "466",
+            "467"
+          ]
+        },
+        {
+          "id": "seccion-4-titulo-6",
+          "kind": "titulo",
+          "label": "Título VI",
+          "heading": "Audiencia conciliatoria, o de fijación de puntos controvertidos y saneamiento probatorio",
+          "articles": [
+            "468",
+            "469",
+            "470",
+            "471",
+            "472"
+          ]
+        },
+        {
+          "id": "seccion-4-titulo-7",
+          "kind": "titulo",
+          "label": "Título VII",
+          "heading": "Juzgamiento anticipado del proceso",
+          "children": [
+            {
+              "id": "seccion-4-titulo-7-cap-1",
+              "kind": "capitulo",
+              "label": "Capítulo I",
+              "heading": "Juzgamiento anticipado del proceso",
+              "articles": [
+                "473"
+              ]
+            },
+            {
+              "id": "seccion-4-titulo-7-cap-2",
+              "kind": "capitulo",
+              "label": "Capítulo II",
+              "heading": "Conclusión anticipada del proceso",
+              "articles": [
+                "474"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seccion-5",
+      "kind": "seccion",
+      "label": "Sección Quinta",
+      "heading": "Procesos contenciosos",
+      "children": [
+        {
+          "id": "seccion-5-titulo-1",
+          "kind": "titulo",
+          "label": "Título I",
+          "heading": "Proceso de conocimiento",
+          "children": [
+            {
+              "id": "seccion-5-titulo-1-cap-1",
+              "kind": "capitulo",
+              "label": "Capítulo I",
+              "heading": "Disposiciones generales",
+              "articles": [
+                "475",
+                "476",
+                "477",
+                "478",
+                "479"
+              ]
+            },
+            {
+              "id": "seccion-5-titulo-1-cap-2",
+              "kind": "capitulo",
+              "label": "Capítulo II",
+              "heading": "Disposiciones especiales",
+              "children": [
+                {
+                  "id": "seccion-5-titulo-1-cap-2-subcap-1",
+                  "kind": "subcapitulo",
+                  "label": "Subcapítulo 1",
+                  "heading": "Separación de cuerpos o divorcio por causal",
+                  "articles": [
+                    "480",
+                    "481",
+                    "482",
+                    "483",
+                    "484",
+                    "485"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "seccion-5-titulo-2",
+          "kind": "titulo",
+          "label": "Título II",
+          "heading": "Proceso abreviado",
+          "children": [
+            {
+              "id": "seccion-5-titulo-2-cap-1",
+              "kind": "capitulo",
+              "label": "Capítulo I",
+              "heading": "Disposiciones generales",
+              "articles": [
+                "486",
+                "487",
+                "488",
+                "489",
+                "490",
+                "491",
+                "492",
+                "493",
+                "494"
+              ]
+            },
+            {
+              "id": "seccion-5-titulo-2-cap-2",
+              "kind": "capitulo",
+              "label": "Capítulo II",
+              "heading": "Disposiciones especiales",
+              "children": [
+                {
+                  "id": "seccion-5-titulo-2-cap-2-subcap-1",
+                  "kind": "subcapitulo",
+                  "label": "Subcapítulo 1",
+                  "heading": "Retracto",
+                  "articles": [
+                    "495",
+                    "496",
+                    "497",
+                    "498",
+                    "499",
+                    "500",
+                    "501",
+                    "502",
+                    "503"
+                  ]
+                },
+                {
+                  "id": "seccion-5-titulo-2-cap-2-subcap-2",
+                  "kind": "subcapitulo",
+                  "label": "Subcapítulo 2",
+                  "heading": "Título supletorio, Prescripción adquisitiva y Rectificación o delimitación de áreas o linderos",
+                  "articles": [
+                    "504",
+                    "505",
+                    "506",
+                    "506-a",
+                    "507",
+                    "508"
+                  ]
+                },
+                {
+                  "id": "seccion-5-titulo-2-cap-2-subcap-3",
+                  "kind": "subcapitulo",
+                  "label": "Subcapítulo 3",
+                  "heading": "Responsabilidad civil de los Jueces",
+                  "articles": [
+                    "509",
+                    "510",
+                    "511",
+                    "512",
+                    "513",
+                    "514",
+                    "515",
+                    "516",
+                    "517",
+                    "518"
+                  ]
+                },
+                {
+                  "id": "seccion-5-titulo-2-cap-2-subcap-4",
+                  "kind": "subcapitulo",
+                  "label": "Subcapítulo 4",
+                  "heading": "Expropiación",
+                  "note": "La Ley 27117 reemplazó este subcapítulo en 1999.",
+                  "articles": [
+                    "519",
+                    "520",
+                    "521",
+                    "522",
+                    "523",
+                    "523-a",
+                    "524",
+                    "525",
+                    "526",
+                    "527",
+                    "528",
+                    "529",
+                    "530",
+                    "531",
+                    "532"
+                  ]
+                },
+                {
+                  "id": "seccion-5-titulo-2-cap-2-subcap-5",
+                  "kind": "subcapitulo",
+                  "label": "Subcapítulo 5",
+                  "heading": "Tercería",
+                  "articles": [
+                    "533",
+                    "534",
+                    "535",
+                    "536",
+                    "537",
+                    "538",
+                    "539"
+                  ]
+                },
+                {
+                  "id": "seccion-5-titulo-2-cap-2-subcap-6",
+                  "kind": "subcapitulo",
+                  "label": "Subcapítulo 6",
+                  "heading": "Impugnación de acto o resolución administrativa",
+                  "articles": [
+                    "540",
+                    "541",
+                    "542",
+                    "543",
+                    "544",
+                    "545"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "seccion-5-titulo-3",
+          "kind": "titulo",
+          "label": "Título III",
+          "heading": "Proceso sumarísimo",
+          "children": [
+            {
+              "id": "seccion-5-titulo-3-cap-1",
+              "kind": "capitulo",
+              "label": "Capítulo I",
+              "heading": "Disposiciones Generales",
+              "articles": [
+                "546",
+                "547",
+                "548",
+                "549",
+                "550",
+                "551",
+                "552",
+                "553",
+                "554",
+                "555",
+                "556",
+                "557",
+                "558",
+                "559"
+              ]
+            },
+            {
+              "id": "seccion-5-titulo-3-cap-2",
+              "kind": "capitulo",
+              "label": "Capítulo II",
+              "heading": "Disposiciones especiales",
+              "children": [
+                {
+                  "id": "seccion-5-titulo-3-cap-2-subcap-1",
+                  "kind": "subcapitulo",
+                  "label": "Subcapítulo 1",
+                  "heading": "Alimentos",
+                  "articles": [
+                    "560",
+                    "561",
+                    "562",
+                    "563",
+                    "564",
+                    "565",
+                    "565-a",
+                    "566",
+                    "566-a",
+                    "567",
+                    "568",
+                    "569",
+                    "570",
+                    "571",
+                    "572"
+                  ]
+                },
+                {
+                  "id": "seccion-5-titulo-3-cap-2-subcap-2",
+                  "kind": "subcapitulo",
+                  "label": "Subcapítulo 2",
+                  "heading": "Separación convencional y divorcio ulterior",
+                  "articles": [
+                    "573",
+                    "574",
+                    "575",
+                    "576",
+                    "577",
+                    "578",
+                    "579",
+                    "580"
+                  ]
+                },
+                {
+                  "id": "seccion-5-titulo-3-cap-2-subcap-3",
+                  "kind": "subcapitulo",
+                  "label": "Subcapítulo 3",
+                  "heading": "Interdicción",
+                  "articles": [
+                    "581",
+                    "582",
+                    "583",
+                    "584"
+                  ]
+                },
+                {
+                  "id": "seccion-5-titulo-3-cap-2-subcap-4",
+                  "kind": "subcapitulo",
+                  "label": "Subcapítulo 4",
+                  "heading": "Desalojo",
+                  "articles": [
+                    "585",
+                    "586",
+                    "587",
+                    "588",
+                    "589",
+                    "590",
+                    "591",
+                    "592",
+                    "593",
+                    "594",
+                    "595",
+                    "596"
+                  ]
+                },
+                {
+                  "id": "seccion-5-titulo-3-cap-2-subcap-5",
+                  "kind": "subcapitulo",
+                  "label": "Subcapítulo 5",
+                  "heading": "Interdictos",
+                  "articles": [
+                    "597",
+                    "598",
+                    "599",
+                    "600",
+                    "601",
+                    "602",
+                    "603",
+                    "604",
+                    "605",
+                    "606",
+                    "607"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "seccion-5-titulo-4",
+          "kind": "titulo",
+          "label": "Título IV",
+          "heading": "Proceso cautelar",
+          "children": [
+            {
+              "id": "seccion-5-titulo-4-cap-1",
+              "kind": "capitulo",
+              "label": "Capítulo I",
+              "heading": "Medidas Cautelares",
+              "children": [
+                {
+                  "id": "seccion-5-titulo-4-cap-1-subcap-1",
+                  "kind": "subcapitulo",
+                  "label": "Subcapítulo 1",
+                  "heading": "Disposiciones generales",
+                  "articles": [
+                    "608",
+                    "609",
+                    "610",
+                    "611",
+                    "612",
+                    "613",
+                    "614",
+                    "615",
+                    "616",
+                    "617",
+                    "618",
+                    "619",
+                    "620",
+                    "621",
+                    "622",
+                    "623",
+                    "624",
+                    "625",
+                    "626",
+                    "627",
+                    "628",
+                    "629",
+                    "630",
+                    "631",
+                    "632",
+                    "633",
+                    "634"
+                  ]
+                },
+                {
+                  "id": "seccion-5-titulo-4-cap-1-subcap-2",
+                  "kind": "subcapitulo",
+                  "label": "Subcapítulo 2",
+                  "heading": "Procedimiento cautelar",
+                  "articles": [
+                    "635",
+                    "636",
+                    "637",
+                    "638",
+                    "639",
+                    "640",
+                    "641"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "seccion-5-titulo-4-cap-2",
+              "kind": "capitulo",
+              "label": "Capítulo II",
+              "heading": "Medidas cautelares específicas",
+              "children": [
+                {
+                  "id": "seccion-5-titulo-4-cap-2-subcap-1",
+                  "kind": "subcapitulo",
+                  "label": "Subcapítulo 1",
+                  "heading": "Medidas para futura ejecución forzada",
+                  "articles": [
+                    "642",
+                    "643",
+                    "644",
+                    "645",
+                    "646",
+                    "647",
+                    "647-a",
+                    "648",
+                    "649",
+                    "650",
+                    "651",
+                    "652",
+                    "653",
+                    "654",
+                    "655",
+                    "656",
+                    "657",
+                    "658",
+                    "659",
+                    "660",
+                    "661",
+                    "662",
+                    "663",
+                    "664",
+                    "665",
+                    "666",
+                    "667",
+                    "668",
+                    "669",
+                    "670",
+                    "671",
+                    "672",
+                    "673"
+                  ]
+                },
+                {
+                  "id": "seccion-5-titulo-4-cap-2-subcap-2",
+                  "kind": "subcapitulo",
+                  "label": "Subcapítulo 2",
+                  "heading": "Medidas temporales sobre el fondo",
+                  "articles": [
+                    "674",
+                    "675",
+                    "676",
+                    "677",
+                    "678",
+                    "679",
+                    "680",
+                    "681"
+                  ]
+                },
+                {
+                  "id": "seccion-5-titulo-4-cap-2-subcap-3",
+                  "kind": "subcapitulo",
+                  "label": "Subcapítulo 3",
+                  "heading": "Medidas Innovativas",
+                  "articles": [
+                    "682",
+                    "683",
+                    "684",
+                    "685",
+                    "686"
+                  ]
+                },
+                {
+                  "id": "seccion-5-titulo-4-cap-2-subcap-4",
+                  "kind": "subcapitulo",
+                  "label": "Subcapítulo 4",
+                  "heading": "Medida de no innovar",
+                  "articles": [
+                    "687"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "seccion-5-titulo-5",
+          "kind": "titulo",
+          "label": "Título V",
+          "heading": "Proceso único de ejecución",
+          "note": "El Decreto Legislativo 1069 cambió en 2008 el nombre de este título. Antes decía: «Procesos de ejecución».",
+          "children": [
+            {
+              "id": "seccion-5-titulo-5-cap-1",
+              "kind": "capitulo",
+              "label": "Capítulo I",
+              "heading": "Disposiciones Generales",
+              "articles": [
+                "688",
+                "689",
+                "690",
+                "690-a",
+                "690-b",
+                "690-c",
+                "690-d",
+                "690-e",
+                "690-f",
+                "691",
+                "692",
+                "692-a"
+              ]
+            },
+            {
+              "id": "seccion-5-titulo-5-cap-2",
+              "kind": "capitulo",
+              "label": "Capítulo II",
+              "heading": "Proceso Único de Ejecución",
+              "note": "El Decreto Legislativo 1069 cambió en 2008 el nombre de este capítulo. Antes decía: «Proceso Ejecutivo».",
+              "children": [
+                {
+                  "id": "seccion-5-titulo-5-cap-2-subcap-1",
+                  "kind": "subcapitulo",
+                  "label": "Subcapítulo I",
+                  "heading": "Disposiciones Especiales",
+                  "note": "El Decreto Legislativo 1069 cambió en 2008 el nombre de este subcapítulo. Antes decía: «Disposiciones Generales».",
+                  "articles": [
+                    "693",
+                    "694",
+                    "695",
+                    "696"
+                  ]
+                },
+                {
+                  "id": "seccion-5-titulo-5-cap-2-subcap-2",
+                  "kind": "subcapitulo",
+                  "label": "Subcapítulo 2",
+                  "heading": "Ejecución de obligación de dar suma de dinero",
+                  "note": "El Decreto Legislativo 1069 derogó este subcapítulo en 2008.",
+                  "articles": [
+                    "697",
+                    "698",
+                    "699",
+                    "700",
+                    "701",
+                    "702",
+                    "703"
+                  ]
+                },
+                {
+                  "id": "seccion-5-titulo-5-cap-2-subcap-3",
+                  "kind": "subcapitulo",
+                  "label": "Subcapítulo 3",
+                  "heading": "Ejecución de obligación de dar bien mueble determinado",
+                  "articles": [
+                    "704",
+                    "705",
+                    "705-a"
+                  ]
+                },
+                {
+                  "id": "seccion-5-titulo-5-cap-2-subcap-4",
+                  "kind": "subcapitulo",
+                  "label": "Subcapítulo 4",
+                  "heading": "Ejecución de obligación de hacer",
+                  "articles": [
+                    "706",
+                    "707",
+                    "708",
+                    "709"
+                  ]
+                },
+                {
+                  "id": "seccion-5-titulo-5-cap-2-subcap-5",
+                  "kind": "subcapitulo",
+                  "label": "Subcapítulo 5",
+                  "heading": "Ejecución de Obligaciones de no hacer",
+                  "articles": [
+                    "710",
+                    "711",
+                    "712"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "seccion-5-titulo-5-cap-3",
+              "kind": "capitulo",
+              "label": "Capítulo III",
+              "heading": "Ejecución de resoluciones judiciales",
+              "note": "El Decreto Legislativo 1069 cambió en 2008 el nombre de este capítulo. Antes decía: «Proceso de ejecución de resoluciones judiciales».",
+              "articles": [
+                "713",
+                "714",
+                "715",
+                "716",
+                "717",
+                "718",
+                "719"
+              ]
+            },
+            {
+              "id": "seccion-5-titulo-5-cap-4",
+              "kind": "capitulo",
+              "label": "Capítulo IV",
+              "heading": "Ejecución de garantías",
+              "note": "El Decreto Legislativo 1069 cambió en 2008 el nombre de este capítulo. Antes decía: «Proceso de ejecución de garantías».",
+              "articles": [
+                "720",
+                "721",
+                "722",
+                "723",
+                "724"
+              ]
+            },
+            {
+              "id": "seccion-5-titulo-5-cap-5",
+              "kind": "capitulo",
+              "label": "Capítulo V",
+              "heading": "Ejecución forzada",
+              "children": [
+                {
+                  "id": "seccion-5-titulo-5-cap-5-subcap-1",
+                  "kind": "subcapitulo",
+                  "label": "Subcapítulo 1",
+                  "heading": "Disposiciones Generales",
+                  "articles": [
+                    "725",
+                    "726",
+                    "727"
+                  ]
+                },
+                {
+                  "id": "seccion-5-titulo-5-cap-5-subcap-2",
+                  "kind": "subcapitulo",
+                  "label": "Subcapítulo 2",
+                  "heading": "Remate",
+                  "articles": [
+                    "728",
+                    "729",
+                    "730",
+                    "731",
+                    "732",
+                    "733",
+                    "734",
+                    "735",
+                    "736",
+                    "737",
+                    "738",
+                    "739",
+                    "740",
+                    "741",
+                    "742",
+                    "743"
+                  ]
+                },
+                {
+                  "id": "seccion-5-titulo-5-cap-5-subcap-3",
+                  "kind": "subcapitulo",
+                  "label": "Subcapítulo 3",
+                  "heading": "Adjudicación",
+                  "articles": [
+                    "744",
+                    "745"
+                  ]
+                },
+                {
+                  "id": "seccion-5-titulo-5-cap-5-subcap-4",
+                  "kind": "subcapitulo",
+                  "label": "Subcapítulo 4",
+                  "heading": "Pago",
+                  "articles": [
+                    "746",
+                    "747",
+                    "748"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seccion-6",
+      "kind": "seccion",
+      "label": "Sección Sexta",
+      "heading": "Procesos no contenciosos",
+      "children": [
+        {
+          "id": "seccion-6-titulo-1",
+          "kind": "titulo",
+          "label": "Título I",
+          "heading": "Disposiciones generales",
+          "articles": [
+            "749",
+            "750",
+            "751",
+            "752",
+            "753",
+            "754",
+            "755",
+            "756",
+            "757",
+            "758",
+            "759",
+            "760",
+            "761",
+            "762"
+          ]
+        },
+        {
+          "id": "seccion-6-titulo-2",
+          "kind": "titulo",
+          "label": "Título II",
+          "heading": "Disposiciones especiales",
+          "children": [
+            {
+              "id": "seccion-6-titulo-2-subcap-1",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 1",
+              "heading": "Inventario",
+              "articles": [
+                "763",
+                "764",
+                "765",
+                "766",
+                "767",
+                "768"
+              ]
+            },
+            {
+              "id": "seccion-6-titulo-2-subcap-2",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 2",
+              "heading": "Administración judicial de bienes",
+              "articles": [
+                "769",
+                "770",
+                "771",
+                "772",
+                "773",
+                "774",
+                "775",
+                "776",
+                "777",
+                "778",
+                "779",
+                "780"
+              ]
+            },
+            {
+              "id": "seccion-6-titulo-2-subcap-3",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 3",
+              "heading": "Adopción",
+              "articles": [
+                "781",
+                "782",
+                "783",
+                "784",
+                "785"
+              ]
+            },
+            {
+              "id": "seccion-6-titulo-2-subcap-4",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 4",
+              "heading": "Autorización para disponer derechos de incapaces",
+              "articles": [
+                "786",
+                "787",
+                "788",
+                "789"
+              ]
+            },
+            {
+              "id": "seccion-6-titulo-2-subcap-5",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 5",
+              "heading": "Declaración de desaparición, ausencia o muerte presunta",
+              "articles": [
+                "790",
+                "791",
+                "792",
+                "793",
+                "794"
+              ]
+            },
+            {
+              "id": "seccion-6-titulo-2-subcap-6",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 6",
+              "heading": "Patrimonio familiar",
+              "articles": [
+                "795",
+                "796",
+                "797",
+                "798",
+                "799",
+                "800",
+                "801"
+              ]
+            },
+            {
+              "id": "seccion-6-titulo-2-subcap-7",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 7",
+              "heading": "Ofrecimiento de pago y consignación",
+              "articles": [
+                "802",
+                "803",
+                "804",
+                "805",
+                "806",
+                "807",
+                "808",
+                "809",
+                "810",
+                "811",
+                "812",
+                "813",
+                "814",
+                "815",
+                "816"
+              ]
+            },
+            {
+              "id": "seccion-6-titulo-2-subcap-8",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 8",
+              "heading": "Comprobación de testamento",
+              "articles": [
+                "817",
+                "818",
+                "819",
+                "820",
+                "821",
+                "822",
+                "823",
+                "824",
+                "825"
+              ]
+            },
+            {
+              "id": "seccion-6-titulo-2-subcap-9",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 9",
+              "heading": "Inscripción y rectificación de partida",
+              "articles": [
+                "826",
+                "827",
+                "828",
+                "829"
+              ]
+            },
+            {
+              "id": "seccion-6-titulo-2-subcap-10",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 10",
+              "heading": "Sucesión intestada",
+              "articles": [
+                "830",
+                "831",
+                "832",
+                "833",
+                "834",
+                "835",
+                "836"
+              ]
+            },
+            {
+              "id": "seccion-6-titulo-2-subcap-11",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 11",
+              "heading": "Reconocimiento de resoluciones judiciales y laudos expedidos en el extranjero",
+              "articles": [
+                "837",
+                "838",
+                "839",
+                "840"
+              ]
+            },
+            {
+              "id": "seccion-6-titulo-2-subcap-12",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 12",
+              "heading": "Establecimiento de apoyos y salvaguardias",
+              "note": "El Decreto Legislativo 1384 incorporó este subcapítulo en 2018.",
+              "articles": [
+                "841",
+                "842",
+                "843",
+                "844",
+                "845",
+                "846",
+                "847"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "disposiciones-finales",
+      "kind": "disposiciones",
+      "heading": "Disposiciones finales",
+      "disposiciones": [
+        "disposicion-final-1",
+        "disposicion-final-2",
+        "disposicion-final-3",
+        "disposicion-final-4",
+        "disposicion-final-5",
+        "disposicion-final-6",
+        "disposicion-final-7",
+        "disposicion-final-8",
+        "disposicion-final-9",
+        "disposicion-final-10",
+        "disposicion-final-11",
+        "disposicion-final-12",
+        "disposicion-final-13",
+        "disposicion-final-14",
+        "disposicion-final-15",
+        "disposicion-final-16",
+        "disposicion-final-17",
+        "disposicion-final-18",
+        "disposicion-final-19",
+        "disposicion-final-20",
+        "disposicion-final-21",
+        "disposicion-final-22",
+        "disposicion-final-23"
+      ]
+    },
+    {
+      "id": "disposiciones-transitorias",
+      "kind": "disposiciones",
+      "heading": "Disposiciones transitorias",
+      "disposiciones": [
+        "disposicion-transitoria-1",
+        "disposicion-transitoria-2",
+        "disposicion-transitoria-3",
+        "disposicion-transitoria-4",
+        "disposicion-transitoria-5"
+      ]
+    },
+    {
+      "id": "disposiciones-modificatorias",
+      "kind": "disposiciones",
+      "heading": "Disposiciones modificatorias",
+      "disposiciones": [
+        "disposicion-modificatoria-1",
+        "disposicion-modificatoria-2",
+        "disposicion-modificatoria-3",
+        "disposicion-modificatoria-4",
+        "disposicion-modificatoria-5",
+        "disposicion-modificatoria-6",
+        "disposicion-modificatoria-7"
+      ]
+    },
+    {
+      "id": "disposiciones-derogatorias",
+      "kind": "disposiciones",
+      "heading": "Disposiciones derogatorias",
+      "disposiciones": [
+        "disposicion-derogatoria-1",
+        "disposicion-derogatoria-2"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "art-20",
+  "label": "Artículo 20",
+  "heading": {
+    "text": "Nombre del hijo matrimonial",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Al hijo matrimonial le corresponden el primer apellido del padre y el primero de la madre."
+      ]
+    },
+    {
+      "from": "2006-04-26",
+      "norm": "ley-28720",
+      "text": [
+        "Al hijo le corresponde el primer apellido del padre y el primero de la madre."
+      ],
+      "heading": "Apellidos del hijo"
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "El Tribunal Constitucional interpretó que este artículo no fija un orden entre el apellido paterno y el materno (expediente 02970-2019-PHC/TC, publicado el 13 de octubre de 2021)."
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "art-123",
+  "label": "Artículo 123",
+  "heading": {
+    "text": "Cosa Juzgada",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Una resolución adquiere la autoridad de cosa juzgada cuando:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-123-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. No proceden contra ella otros medios impugnatorios que los ya resueltos; o"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-123-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. Las partes renuncian expresamente a interponer medios impugnatorios o dejan transcurrir los plazos sin formularlos."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-123-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1993-07-28",
+        "norm": "original",
+        "text": [
+          "La cosa juzgada sólo alcanza a las partes y a quienes de ellas deriven sus derechos. Sin embargo, se puede extender a los terceros cuyos derechos dependen de los de las partes o a los terceros de cuyos derechos dependen los de las partes, si hubieran sido citados con la demanda.",
+          "La resolución que adquiere la autoridad de cosa juzgada es inmutable, sin perjuicio de lo dispuesto en los Artículos 178 y 407."
+        ]
+      }
+    ]
+  }
+}

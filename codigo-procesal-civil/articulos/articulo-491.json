@@ -1,0 +1,183 @@
+{
+  "id": "art-491",
+  "label": "Artículo 491",
+  "heading": {
+    "text": "Plazos",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Los plazos máximos aplicables a este proceso son:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-491-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. Tres días para interponer tachas u oposiciones a los medios probatorios, contados desde la notificación de las resoluciones que los tienen por ofrecidos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-491-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. Tres días para absolver las tachas u oposiciones."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-491-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "3. Cinco días para interponer excepciones o defensas previas, contados desde la notificación de la demanda o de la reconvención."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-491-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "4. Cinco días para absolver el traslado de las excepciones o defensas previas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-491-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "5. Diez días para contestar la demanda y reconvenir."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-491-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "6. Cinco días para ofrecer medios probatorios si en la contestación se invocan hechos no expuestos en la demanda o en la reconvención, conforme al Artículo 440."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-491-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "7. Diez días para absolver el traslado de la reconvención."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-491-inc-8",
+      "label": "Inciso 8",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "8. Quince días para la realización de la audiencia de saneamiento procesal y conciliación referida en el Artículo 493, contados desde el vencimiento del plazo para contestar la demanda o reconvenir."
+          ]
+        },
+        {
+          "from": "2008-08-27",
+          "norm": "dleg-1070",
+          "text": [
+            "8. Diez días para la expedición del auto de saneamiento contados desde el vencimiento del plazo para contestar la demanda o reconvenir."
+          ],
+          "note": "Rige desde esta fecha en Lima, Trujillo, Arequipa y el Cono Norte de Lima. En el resto del país entró en vigencia por etapas, según los calendarios que aprobó el Ministerio de Justicia hasta 2014."
+        }
+      ]
+    },
+    {
+      "id": "art-491-inc-9",
+      "label": "Inciso 9",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "9. Veinte días para la realización de la audiencia de pruebas, conforme al segundo párrafo del Artículo 471."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-491-inc-10",
+      "label": "Inciso 10",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "10. Cinco días para la realización de las audiencias especial y complementaria, de ser el caso."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-491-inc-11",
+      "label": "Inciso 11",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "11. Veinticinco días para expedir sentencia, conforme al Artículo 211."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-491-inc-12",
+      "label": "Inciso 12",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "12. Cinco días para apelar la sentencia, conforme al Artículo 373."
+          ]
+        }
+      ]
+    }
+  ]
+}

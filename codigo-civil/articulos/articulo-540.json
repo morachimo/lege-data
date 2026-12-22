@@ -1,0 +1,45 @@
+{
+  "id": "art-540",
+  "label": "Artículo 540",
+  "heading": {
+    "text": "Obligación del tutor a dar cuenta",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "El tutor está obligado a dar cuenta de su administración:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-540-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Anualmente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-540-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Al acabarse la tutela o cesar en el cargo."
+          ]
+        }
+      ]
+    }
+  ]
+}

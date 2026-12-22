@@ -1,0 +1,58 @@
+{
+  "id": "art-365",
+  "label": "Artículo 365",
+  "heading": {
+    "text": "Procedencia",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Procede apelación:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-365-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. Contra las sentencias, excepto las impugnables con recurso de casación y las excluídas por convenio entre las partes;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-365-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. Contra los autos, excepto los que se expidan en la tramitación de una articulación y los que este Código excluya; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-365-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "3. En los casos expresamente establecidos en este Código."
+          ]
+        }
+      ]
+    }
+  ]
+}

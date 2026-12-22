@@ -1,0 +1,72 @@
+{
+  "id": "art-2058",
+  "label": "Artículo 2058",
+  "heading": {
+    "text": "Competencia en acciones patrimoniales",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Los tribunales peruanos tienen competencia para conocer de los juicios originados por el ejercicio de acciones de contenido patrimonial aun contra personas domiciliadas en país extranjero, en los casos siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-2058-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Cuando se ventilen acciones relativas a derechos reales sobre bienes situados en la República. Tratándose de predios dicha competencia es exclusiva."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2058-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Cuando se ventilen acciones relativas a obligaciones que deban ejecutarse en el territorio de la República o que deriven de contratos celebrados o de hechos realizados en dicho territorio. Tratándose de acciones civiles derivadas de delitos o faltas perpetrados o cuyos resultados se hayan producido en la República, dicha competencia es exclusiva."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2058-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Cuando las partes se sometan expresa o tácitamente a su jurisdicción. Salvo convención en contrario, contemporáneo o anterior a la sumisión, la elección del tribunal es exclusiva."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-2058-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2008-09-01",
+        "norm": "dleg-1071",
+        "text": [
+          "Este artículo se aplica exclusivamente a la competencia de tribunales judiciales y no afecta la facultad que tienen las partes para someter a arbitraje acciones de contenido patrimonial."
+        ],
+        "note": "El decreto entró en vigencia el 1 de setiembre de 2008."
+      }
+    ]
+  }
+}

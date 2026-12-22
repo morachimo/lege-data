@@ -1,0 +1,30 @@
+{
+  "id": "art-21",
+  "label": "Artículo 21",
+  "heading": {
+    "text": "Nombre del hijo extramatrimonial",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Al hijo extramatrimonial le corresponden los apellidos del progenitor que lo haya reconocido. Si es reconocido por ambos lleva el primer apellido de los dos.",
+        "Rige la misma regla en caso de filiación por declaración judicial."
+      ]
+    },
+    {
+      "from": "2006-04-26",
+      "norm": "ley-28720",
+      "text": [
+        "Cuando el padre o la madre efectúe separadamente la inscripción del nacimiento del hijo nacido fuera del vínculo matrimonial, podrá revelar el nombre de la persona con quien lo hubiera tenido. En este supuesto, el hijo llevará el apellido del padre o de la madre que lo inscribió, así como del presunto progenitor, en este último caso no establece vínculo de filiación.",
+        "Luego de la inscripción, dentro de los treinta (30) días, el registrador, bajo responsabilidad, pondrá en conocimiento del presunto progenitor tal hecho, de conformidad con el reglamento.",
+        "Cuando la madre no revele la identidad del padre, podrá inscribir a su hijo con sus apellidos."
+      ],
+      "status": "replaced",
+      "note": "La nueva redacción es distinta de principio a fin, por eso no se compara palabra por palabra con la anterior.",
+      "heading": "Inscripción del nacimiento"
+    }
+  ]
+}

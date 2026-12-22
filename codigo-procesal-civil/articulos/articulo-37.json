@@ -1,0 +1,27 @@
+{
+  "id": "art-37",
+  "label": "Artículo 37",
+  "heading": {
+    "text": "La incompetencia por razón del territorio",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "La incompetencia por razón del territorio sólo puede ser invocada por el demandado como excepción o como inhibitoria, cuando no se haya producido la prórroga de la competencia. Elegida una vía no podrá utilizarse la otra."
+      ]
+    },
+    {
+      "from": "2005-06-17",
+      "norm": "ley-28544",
+      "text": [
+        "La competencia de los Jueces de Paz Letrados y de Paz sólo se cuestiona mediante excepción."
+      ],
+      "status": "replaced",
+      "note": "La nueva redacción es distinta de principio a fin, por eso no se compara palabra por palabra con la anterior.",
+      "heading": "Cuestionamiento exclusivo"
+    }
+  ]
+}

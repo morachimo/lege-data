@@ -1,0 +1,29 @@
+{
+  "id": "art-40",
+  "label": "Artículo 40",
+  "heading": {
+    "text": "Comunicación a terceros del cambio de domicilio",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "El cambio de domicilio no puede oponerse a los acreedores si no ha sido puesto en su conocimiento mediante comunicación indubitable."
+      ]
+    },
+    {
+      "from": "2002-05-15",
+      "norm": "ley-27723",
+      "text": [
+        "El deudor deberá comunicar al acreedor el cambio de domicilio señalado para el cumplimiento de la prestación obligacional, dentro de los treinta (30) días de ocurrido el hecho, bajo responsabilidad civil y/o penal a que hubiere lugar.",
+        "El deudor y los terceros ajenos a la relación obligacional con el acreedor, están facultados para oponer a éste el cambio de su domicilio.",
+        "La oponibilidad al cambio de domicilio se efectuará mediante comunicación indubitable."
+      ],
+      "status": "replaced",
+      "note": "La nueva redacción es distinta de principio a fin, por eso no se compara palabra por palabra con la anterior.",
+      "heading": "Oposición al cambio de domicilio"
+    }
+  ]
+}

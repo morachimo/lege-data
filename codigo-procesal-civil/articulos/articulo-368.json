@@ -1,0 +1,59 @@
+{
+  "id": "art-368",
+  "label": "Artículo 368",
+  "heading": {
+    "text": "Efectos",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "El recurso de apelación se concede:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-368-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. Con efecto suspensivo, por lo que la eficacia de la resolución recurrida queda suspendida hasta la notificación de la que ordena se cumpla lo dispuesto por el superior.",
+            "Sin perjuicio de la suspensión, el Juez que expidió la resolución impugnada puede seguir conociendo las cuestiones que se tramitan en cuaderno aparte. Asimismo, puede, a pedido de parte y en decisión debidamente motivada, disponer medidas cautelares que eviten que la suspensión produzca agravio irreparable."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-368-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. Sin efecto suspensivo, por lo que la eficacia de la resolución impugnada se mantiene, incluso para el cumplimiento de ésta."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-368-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1993-07-28",
+        "norm": "original",
+        "text": [
+          "Al conceder la apelación, el Juez precisará el efecto en que concede el recurso y si es diferida, en su caso."
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "art-599",
+  "label": "Artículo 599",
+  "heading": {
+    "text": "Curatela especial de bienes",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "El juez de primera instancia, de oficio o a pedido del Ministerio Público o de cualquier persona que tenga legítimo interés, deberá proveer a la administración de los bienes cuyo cuidado no incumbe a nadie, e instituir una curatela, especialmente:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-599-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Cuando los derechos sucesorios son inciertos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-599-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Cuando por cualquier causa, la asociación o el comité no puedan seguir funcionando, sin haberse previsto solución alguna en el estatuto respectivo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-599-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Cuando una persona sea incapaz de administrar por sí misma sus bienes o de escoger mandatario, sin que proceda el nombramiento de curador."
+          ]
+        },
+        {
+          "from": "2018-09-05",
+          "norm": "dleg-1384",
+          "text": [],
+          "note": "El Decreto Legislativo 1384 suprimió este inciso."
+        }
+      ]
+    }
+  ]
+}

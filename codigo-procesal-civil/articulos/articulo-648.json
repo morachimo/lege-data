@@ -1,0 +1,244 @@
+{
+  "id": "art-648",
+  "label": "Artículo 648",
+  "heading": {
+    "text": "Bienes inembargables",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Son inembargables:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-648-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. Los bienes constituidos en patrimonio familiar, sin perjuicio de lo dispuesto por el Artículo 492 del Código Civil;"
+          ]
+        },
+        {
+          "from": "1996-04-25",
+          "norm": "ley-26599",
+          "text": [
+            "1. Los Bienes del Estado",
+            "Las resoluciones judiciales o administrativas, consentidas o ejecutoriadas que dispongan el pago de obligaciones a cargo del Estado, sólo serán atendidas con las partidas previamente presupuestadas del Sector al que correspondan;"
+          ],
+          "status": "replaced",
+          "note": "El contenido anterior de este inciso pasó al inciso 2."
+        },
+        {
+          "from": "1997-03-08",
+          "norm": "tc-00006-1997",
+          "text": [],
+          "note": "El Tribunal Constitucional declaró inconstitucional este inciso."
+        }
+      ]
+    },
+    {
+      "id": "art-648-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. Las prendas de estricto uso personal, libros y alimentos básicos del obligado y de sus parientes con los que conforma una unidad familiar, así como los bienes que resultan indispensables para su subsistencia;"
+          ]
+        },
+        {
+          "from": "1996-04-25",
+          "norm": "ley-26599",
+          "text": [
+            "2. Los bienes constituidos en patrimonio familiar, sin perjuicio de lo dispuesto por el Artículo 492 del Código Civil;"
+          ],
+          "status": "replaced",
+          "note": "El contenido anterior de este inciso pasó al inciso 3."
+        }
+      ]
+    },
+    {
+      "id": "art-648-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "3. Los vehículos, máquinas, utensilios y herramientas indispensables para el ejercicio directo de la profesión, oficio, enseñanza o aprendizaje del obligado;"
+          ]
+        },
+        {
+          "from": "1996-04-25",
+          "norm": "ley-26599",
+          "text": [
+            "3. Las prendas de estricto uso personal, libros y alimentos básicos del obligado y de sus parientes con los que conforma una unidad familiar, así como los bienes que resultan indispensables para su subsistencia;"
+          ],
+          "status": "replaced",
+          "note": "El contenido anterior de este inciso pasó al inciso 4."
+        }
+      ]
+    },
+    {
+      "id": "art-648-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "4. Las insignias condecorativas, los uniformes de los funcionarios y servidores del Estado y las armas y equipos de los miembros de las Fuerzas Armadas y de la Policía Nacional;"
+          ]
+        },
+        {
+          "from": "1996-04-25",
+          "norm": "ley-26599",
+          "text": [
+            "4. Los vehículos, máquinas, utensilios y herramientas indispensables para el ejercicio directo de la profesión, oficio, enseñanza o aprendizaje del obligado;"
+          ],
+          "status": "replaced",
+          "note": "El contenido anterior de este inciso pasó al inciso 5."
+        }
+      ]
+    },
+    {
+      "id": "art-648-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "5. Las remuneraciones y pensiones, cuando no excedan de cinco Unidades de Referencia Procesal. El exceso es embargable hasta una tercera parte.",
+            "Cuando se trate de garantizar obligaciones alimenticias, el embargo procederá hasta el sesenta por ciento del total de los ingresos, con la sóla deducción de los descuentos establecidos por ley;"
+          ]
+        },
+        {
+          "from": "1996-04-25",
+          "norm": "ley-26599",
+          "text": [
+            "5. Las insignias condecorativas, los uniformes de los funcionarios y servidores del Estado y las armas y equipos de los miembros de las Fuerzas Armadas y de la Policía Nacional;"
+          ],
+          "status": "replaced",
+          "note": "El contenido anterior de este inciso pasó al inciso 6."
+        }
+      ]
+    },
+    {
+      "id": "art-648-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "6. Las pensiones alimenticias;"
+          ]
+        },
+        {
+          "from": "1996-04-25",
+          "norm": "ley-26599",
+          "text": [
+            "6. Las remuneraciones y pensiones, cuando no excedan de cinco Unidades de Referencia Procesal. El exceso es embargable hasta una tercera parte.",
+            "Cuando se trata de garantizar obligaciones alimentarias, el embargado procederá hasta el sesenta por ciento del total de los ingresos, con la sola deducción de los descuentos establecidos por ley;"
+          ],
+          "status": "replaced",
+          "note": "La nueva redacción trata otra materia o es distinta de principio a fin, por eso no se compara con la anterior."
+        }
+      ]
+    },
+    {
+      "id": "art-648-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "7. Los bienes muebles de los templos religiosos; y,"
+          ]
+        },
+        {
+          "from": "1996-04-25",
+          "norm": "ley-26599",
+          "text": [
+            "7. Las pensiones alimentarias;"
+          ],
+          "status": "replaced",
+          "note": "El contenido anterior de este inciso pasó al inciso 8."
+        }
+      ]
+    },
+    {
+      "id": "art-648-inc-8",
+      "label": "Inciso 8",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "8. Los sepulcros."
+          ]
+        },
+        {
+          "from": "1996-04-25",
+          "norm": "ley-26599",
+          "text": [
+            "8. Los bienes muebles de los templos religiosos; y,"
+          ],
+          "status": "replaced",
+          "note": "El contenido anterior de este inciso pasó al inciso 9."
+        }
+      ]
+    },
+    {
+      "id": "art-648-inc-9",
+      "label": "Inciso 9",
+      "versions": [
+        {
+          "from": "1996-04-25",
+          "norm": "ley-26599",
+          "text": [
+            "9. Los sepulcros."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-648-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1993-07-28",
+        "norm": "original",
+        "text": [
+          "No obstante, pueden afectarse los bienes señalados en los incisos 2. y 3., cuando se trata de garantizar el pago del precio en que han sido adquiridos.También pueden afectarse los frutos de los bienes inembargables."
+        ]
+      },
+      {
+        "from": "1996-04-25",
+        "norm": "ley-26599",
+        "text": [
+          "No obstante, pueden afectarse los bienes señalados en los incisos 3. y 4., cuando se trata de garantizar el pago del precio en que han sido adquiridos.También pueden afectarse los frutos de los bienes inembargables, con excepción de los que generen los bienes señalados en el inciso 1."
+        ]
+      }
+    ]
+  },
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "tc-00006-1997",
+      "text": "El Tribunal Constitucional precisó que siguen siendo inembargables los bienes del Estado de dominio público, por el artículo 73 de la Constitución."
+    }
+  ]
+}

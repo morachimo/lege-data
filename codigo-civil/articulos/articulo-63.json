@@ -1,0 +1,58 @@
+{
+  "id": "art-63",
+  "label": "Artículo 63",
+  "heading": {
+    "text": "Procedencia de declaración judicial de muerte presunta",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Procede la declaración de muerte presunta, sin que sea indispensable la de ausencia, a solicitud de cualquier interesado o del Ministerio Público en los siguientes casos:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-63-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Cuando hayan transcurrido diez años desde las últimas noticias del desaparecido o cinco si éste tuviere más de ochenta años de edad."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-63-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Cuando hayan transcurrido dos años si la desaparición se produjo en circunstancias constitutivas de peligro de muerte. El plazo corre a partir de la cesación del evento peligroso."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-63-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Cuando exista certeza de la muerte, sin que el cadáver sea encontrado o reconocido."
+          ]
+        }
+      ]
+    }
+  ]
+}

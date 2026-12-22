@@ -1,0 +1,132 @@
+{
+  "id": "art-520",
+  "label": "Artículo 520",
+  "heading": {
+    "text": "Requisitos de la demanda",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1999-05-21",
+      "norm": "ley-27117",
+      "text": [
+        "Además de los requisitos y anexos previstos en los Artículos 424 y 425, la demanda deberá estar acompañada de:"
+      ],
+      "note": "La Ley 27117 reemplazó todo este subcapítulo en 1999. El SPIJ no muestra la redacción anterior."
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-520-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1999-05-21",
+          "norm": "ley-27117",
+          "text": [
+            "1. Copias autenticadas de las disposiciones legales autoritativa o dispositiva y ejecutora de la expropiación."
+          ],
+          "note": "La Ley 27117 reemplazó todo este subcapítulo en 1999. El SPIJ no muestra la redacción anterior."
+        }
+      ]
+    },
+    {
+      "id": "art-520-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1999-05-21",
+          "norm": "ley-27117",
+          "text": [
+            "2. Copia certificada de los asientos registrales del bien por expropiar o en su caso, certificación de que el bien no está inscrito. En este caso se deberán acompañar los documentos públicos o privados que acrediten la condición del propietario o del poseedor, en su caso."
+          ],
+          "note": "La Ley 27117 reemplazó todo este subcapítulo en 1999. El SPIJ no muestra la redacción anterior."
+        }
+      ]
+    },
+    {
+      "id": "art-520-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1999-05-21",
+          "norm": "ley-27117",
+          "text": [
+            "3. Documentos técnicos de identificación y evaluación del bien a expropiar conforme al destino previsto. Cuando se trate de inmuebles rústicos o urbanos se acompaña copia certificada de los planos de ubicación y perimétricos y la memoria descriptiva del bien, extendidos conforme a la ley de la materia."
+          ],
+          "note": "La Ley 27117 reemplazó todo este subcapítulo en 1999. El SPIJ no muestra la redacción anterior."
+        }
+      ]
+    },
+    {
+      "id": "art-520-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1999-05-21",
+          "norm": "ley-27117",
+          "text": [
+            "4. Tasación debidamente motivada del valor comercial actualizado del bien a la fecha de la resolución ejecutora de la expropiación, de acuerdo a lo establecido en el Artículo 16 de la Ley General de Expropiaciones."
+          ],
+          "note": "La Ley 27117 reemplazó todo este subcapítulo en 1999. El SPIJ no muestra la redacción anterior."
+        }
+      ]
+    },
+    {
+      "id": "art-520-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1999-05-21",
+          "norm": "ley-27117",
+          "text": [
+            "5. La comunicación mediante la cual el sujeto activo ofrece un monto por indemnización justipreciada."
+          ],
+          "note": "La Ley 27117 reemplazó todo este subcapítulo en 1999. El SPIJ no muestra la redacción anterior."
+        }
+      ]
+    },
+    {
+      "id": "art-520-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "1999-05-21",
+          "norm": "ley-27117",
+          "text": [
+            "6. Compensación debidamente documentada presentada por el sujeto pasivo de la expropiación en su oportunidad de acuerdo a lo establecido en el párrafo primero del Artículo 9 de la Ley General de Expropiaciones. Este requisito no es exigible en el supuesto que contempla el párrafo quinto del Artículo 9 de la referida ley."
+          ],
+          "note": "La Ley 27117 reemplazó todo este subcapítulo en 1999. El SPIJ no muestra la redacción anterior."
+        }
+      ]
+    },
+    {
+      "id": "art-520-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "1999-05-21",
+          "norm": "ley-27117",
+          "text": [
+            "7. Certificado de consignación de la indemnización justipreciada que incluya el valor de la tasación comercial actualizado y la compensación propuesta por el sujeto pasivo a favor del expropiado cuando corresponda, de acuerdo a lo dispuesto por la Ley General de Expropiaciones."
+          ],
+          "note": "La Ley 27117 reemplazó todo este subcapítulo en 1999. El SPIJ no muestra la redacción anterior."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-520-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1999-05-21",
+        "norm": "ley-27117",
+        "text": [
+          "Se declarará inadmisible la demanda cuando no se haya consignado a favor del sujeto pasivo la indemnización justipreciada, cuando así lo exija la Ley General de Expropiaciones."
+        ],
+        "note": "La Ley 27117 reemplazó todo este subcapítulo en 1999. El SPIJ no muestra la redacción anterior."
+      }
+    ]
+  }
+}

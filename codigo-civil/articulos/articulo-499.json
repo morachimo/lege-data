@@ -1,0 +1,84 @@
+{
+  "id": "art-499",
+  "label": "Artículo 499",
+  "heading": {
+    "text": "Causales de extinción de patrimonio familiar",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "El patrimonio familiar se extingue:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-499-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Cuando todos sus beneficiarios dejan de serlo conforme al artículo 498."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-499-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Cuando, sin autorización del juez, los beneficiarios dejan de habitar en la vivienda o de trabajar el predio durante un año continuo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-499-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Cuando, habiendo necesidad o mediado causa grave, el juez, a pedido de los beneficiarios, lo declara extinguido."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-499-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "4.- Cuando el inmueble sobre el cual recae fuere expropiado. En este caso, el producto de la expropiación debe ser depositado en una institución de crédito para constituir un nuevo patrimonio familiar. Durante un año, el justiprecio depositado será inembargable. Cualquiera de los beneficiarios puede exigir dentro de los seis primeros meses, que se constituya el nuevo patrimonio. Si al término del año mencionado no se hubiere constituido o promovido la constitución de un nuevo patrimonio, el dinero será entregado al propietario de los bienes expropiados."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-499-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1984-11-14",
+        "norm": "original",
+        "text": [
+          "Las mismas reglas son de aplicación en los casos de destrucción del inmueble cuando ella genera una indemnización."
+        ]
+      }
+    ]
+  }
+}

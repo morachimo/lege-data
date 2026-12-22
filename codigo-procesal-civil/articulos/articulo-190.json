@@ -1,0 +1,86 @@
+{
+  "id": "art-190",
+  "label": "Artículo 190",
+  "heading": {
+    "text": "Pertinencia e improcedencia",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Los medios probatorios deben referirse a los hechos y a la costumbre cuando ésta sustenta la pretensión. Los que no tengan esa finalidad, serán declarados improcedentes por el Juez.",
+        "Son también improcedentes los medios de prueba que tiendan a establecer:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-190-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. Hechos no controvertidos, imposibles, o que sean notorios o de pública evidencia;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-190-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. Hechos afirmados por una de las partes y admitidos por la otra en la contestación de la demanda, de la reconvención o en la audiencia de fijación de puntos controvertidos.",
+            "Sin embargo, el Juez puede ordenar la actuación de medios probatorios cuando se trate de derechos indisponibles o presuma dolo o fraude procesales;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-190-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "3. Los hechos que la ley presume sin admitir prueba en contrario; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-190-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "4. El derecho nacional, que debe ser aplicado de oficio por los Jueces. En el caso del derecho extranjero, la parte que lo invoque debe realizar actos destinados a acreditar la existencia de la norma extranjera y su sentido."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-190-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1993-07-28",
+        "norm": "original",
+        "text": [
+          "La declaración de improcedencia la hará el Juez en la audiencia de fijación de puntos controvertidos. Esta decisión es apelable sin efecto suspensivo. El medio de prueba será actuado por el Juez si el superior revoca su resolución antes que se expida sentencia. En caso contrario, el superior la actuará antes de sentenciar."
+        ]
+      }
+    ]
+  }
+}

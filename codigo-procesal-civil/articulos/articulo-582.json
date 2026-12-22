@@ -1,0 +1,45 @@
+{
+  "id": "art-582",
+  "label": "Artículo 582",
+  "heading": {
+    "text": "Anexos específicos",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Adicionalmente a lo previsto en el Artículo 548, a la demanda se acompañará:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-582-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. Si se trata de pródigos y de los que incurren en mala gestión: el ofrecimiento de no menos de tres testigos y los documentos que acrediten los hechos que se invocan; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-582-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. En los demás casos: la certificación médica sobre el estado del presunto interdicto, la que se entiende expedida bajo juramento o promesa de veracidad, debiendo ser ratificada en la audiencia respectiva."
+          ]
+        }
+      ]
+    }
+  ]
+}

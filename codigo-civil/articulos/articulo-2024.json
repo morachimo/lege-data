@@ -1,0 +1,136 @@
+{
+  "id": "art-2024",
+  "label": "Artículo 2024",
+  "heading": {
+    "text": "Libros que conforman el Registro de Personas Jurídicas",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Este registro consta de los siguientes libros:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-2024-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- De asociaciones."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2024-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- De fundaciones."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2024-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- De comités."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2024-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "4.- De sociedades civiles."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2024-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "5.- De comunidades campesinas y nativas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2024-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "6.- De cooperativas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2024-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "7.- De empresas de propiedad social."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2024-inc-8",
+      "label": "Inciso 8",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "8.- De empresas de derecho público."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2024-inc-9",
+      "label": "Inciso 9",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "9.- De los demás que establece la ley."
+          ]
+        }
+      ]
+    }
+  ]
+}

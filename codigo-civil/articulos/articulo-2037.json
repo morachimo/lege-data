@@ -1,0 +1,40 @@
+{
+  "id": "art-2037",
+  "label": "Artículo 2037",
+  "heading": {
+    "text": "Lugar de inscripción",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Las inscripciones se hacen en la oficina del lugar donde se va a ejercer el mandato o el poder."
+      ]
+    },
+    {
+      "from": "1992-12-12",
+      "norm": "dl-25940",
+      "text": [
+        "Las inscripciones se hacen el Registro del lugar donde permanentemente se va a ejercer el mandato o la representación."
+      ]
+    },
+    {
+      "from": "1993-07-28",
+      "norm": "dleg-768",
+      "text": [
+        "Las inscripciones se hacen en el Registro del lugar donde permanentemente se va a ejercer el mandato o la representación."
+      ],
+      "note": "Rige desde que entró en vigencia el Código Procesal Civil."
+    },
+    {
+      "from": "2024-11-13",
+      "norm": "dleg-1626",
+      "text": [
+        "Las inscripciones en el Registro de Mandatos y Poderes se hacen en la oficina registral indicada por el interesado en la rogatoria del título."
+      ],
+      "note": "El cambio entró en vigencia a los 90 días de su publicación."
+    }
+  ]
+}

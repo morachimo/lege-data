@@ -1,0 +1,71 @@
+{
+  "id": "art-504",
+  "label": "Artículo 504",
+  "heading": {
+    "text": "Tramitación",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Se tramita como proceso abreviado la demanda que formula:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-504-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. El propietario de un bien que carece de documentos que acrediten su derecho, contra su inmediato transferente o los anteriores a éste, o sus respectivos sucesores para obtener el otorgamiento del título de propiedad correspondiente;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-504-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. El poseedor para que se le declare propietario por prescripción; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-504-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "3. El propietario o poseedor para que se rectifiquen el área o los linderos, o para que se limiten éstos mediante deslinde."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-504-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1993-07-28",
+        "norm": "original",
+        "text": [
+          "Este proceso sólo se impulsará a pedido de parte."
+        ]
+      }
+    ]
+  }
+}

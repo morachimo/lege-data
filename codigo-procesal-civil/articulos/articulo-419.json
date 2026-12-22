@@ -1,0 +1,28 @@
+{
+  "id": "art-419",
+  "label": "Artículo 419",
+  "heading": {
+    "text": "Pago de las costas y costos",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Las costas y costos deben pagarse inmediatamente después de ejecutoriada la resolución que las apruebe. En caso de mora, devengan intereses legales.",
+        "El pago se exige ante el Juez de la demanda. Las resoluciones que se expidan son inimpugnables."
+      ]
+    },
+    {
+      "from": "2015-02-10",
+      "norm": "ley-30293",
+      "text": [
+        "El reembolso de las costas y costos se exige ante el Juez de la ejecución y se efectúa dentro del tercer día de quedar firme la resolución que las aprueba. Vencido el plazo, la falta de pago genera intereses legales."
+      ],
+      "approx": true,
+      "note": "La ley entró en vigencia a los 30 días hábiles de su publicación.",
+      "heading": "Reembolso de las costas y costos"
+    }
+  ]
+}

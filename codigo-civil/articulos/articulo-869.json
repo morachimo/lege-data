@@ -1,0 +1,58 @@
+{
+  "id": "art-869",
+  "label": "Artículo 869",
+  "heading": {
+    "text": "Cargas de la masa hereditaria",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Son de cargo de la masa hereditaria:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-869-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Los gastos del funeral y, en su caso, los de incineración, que se pagan preferentemente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-869-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Los gastos provenientes de la última enfermedad del causante."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-869-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Los gastos de administración."
+          ]
+        }
+      ]
+    }
+  ]
+}

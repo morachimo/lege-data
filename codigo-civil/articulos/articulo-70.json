@@ -1,0 +1,24 @@
+{
+  "id": "art-70",
+  "label": "Artículo 70",
+  "heading": {
+    "text": "Actos inscribibles en los registros del estado civil",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Los registros del estado civil son públicos. En ellos se inscriben los nacimientos, los matrimonios y las defunciones.",
+        "El reglamento de dichos registros determina los demás actos inscribibles conforme a ley."
+      ]
+    },
+    {
+      "from": "1995-07-13",
+      "norm": "ley-26497",
+      "text": [],
+      "note": "La Ley 26497 derogó este artículo."
+    }
+  ]
+}

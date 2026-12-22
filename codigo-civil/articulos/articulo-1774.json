@@ -1,0 +1,58 @@
+{
+  "id": "art-1774",
+  "label": "Artículo 1774",
+  "heading": {
+    "text": "Obligacion del contratista",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "El contratista está obligado:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-1774-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- A hacer la obra en la forma y plazos convenidos en el contrato o, en su defecto, en el que se acostumbre."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1774-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- A dar inmediato aviso al comitente de los defectos del suelo o de la mala calidad de los materiales proporcionados por éste, si se descubren antes o en el curso de la obra y pueden comprometer su ejecución regular."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1774-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- A pagar los materiales que reciba, si éstos, por negligencia o impericia del contratista, quedan en imposibilidad de ser utilizados para la realización de la obra."
+          ]
+        }
+      ]
+    }
+  ]
+}

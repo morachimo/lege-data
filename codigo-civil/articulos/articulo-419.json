@@ -1,0 +1,27 @@
+{
+  "id": "art-419",
+  "label": "Artículo 419",
+  "heading": {
+    "text": "Ejercicio conjunto de la patria potestad",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "La patria potestad se ejerce conjuntamente por el padre y la madre durante el matrimonio, correspondiendo a ambos la representación legal del hijo.",
+        "En caso de disentimiento, resuelve el juez de menores en la vía incidental."
+      ]
+    },
+    {
+      "from": "1993-07-28",
+      "norm": "dleg-768",
+      "text": [
+        "La patria potestad se ejerce conjuntamente por el padre y la madre durante el matrimonio, correspondiendo a ambos la representación legal del hijo.",
+        "En caso de disentimiento, resuelve el Juez del Niño y Adolescente, conforme al proceso sumarísimo."
+      ],
+      "note": "Rige desde que entró en vigencia el Código Procesal Civil."
+    }
+  ]
+}

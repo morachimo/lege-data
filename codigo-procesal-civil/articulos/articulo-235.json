@@ -1,0 +1,92 @@
+{
+  "id": "art-235",
+  "label": "Artículo 235",
+  "heading": {
+    "text": "Documento público",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Es documento público:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-235-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. El otorgado por funcionario público en ejercicio de sus atribuciones; y"
+          ]
+        },
+        {
+          "from": "2014-01-29",
+          "norm": "ley-30161",
+          "text": [
+            "1. El otorgado por funcionario público en ejercicio de sus atribuciones;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-235-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. La escritura pública y demás documentos otorgados ante o por notario público, según la ley de la materia."
+          ]
+        },
+        {
+          "from": "2014-01-29",
+          "norm": "ley-30161",
+          "text": [
+            "2. La escritura pública y demás documentos otorgados ante o por notario público, según la ley de la materia; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-235-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2014-01-29",
+          "norm": "ley-30161",
+          "text": [
+            "3. Todo aquel al que las leyes especiales le otorguen dicha condición."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-235-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1993-07-28",
+        "norm": "original",
+        "text": [
+          "La copia del documento público tiene el mismo valor que el original, si está certificada por Auxiliar jurisdiccional respectivo, notario público o fedatario, según corresponda."
+        ]
+      },
+      {
+        "from": "2014-01-29",
+        "norm": "ley-30161",
+        "text": [
+          "La copia del documento público tiene el mismo valor que el original, si está certificada por auxiliar jurisdiccional respectivo, notario público o fedatario, según corresponda."
+        ]
+      }
+    ]
+  }
+}

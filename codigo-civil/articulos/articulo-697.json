@@ -1,0 +1,32 @@
+{
+  "id": "art-697",
+  "label": "Artículo 697",
+  "heading": {
+    "text": "Testador invidente, sordo e impedido de firmar",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Si el testador es ciego o analfabeto, deberá leérsele el testamento dos veces, una por el notario y otra por el testigo testamentario que el testador designe. Si el testador es sordo el testamento será leído en alta voz por él mismo, en el registro del notario. Si el testador no sabe o no puede firmar lo hará a su ruego el testigo testamentario que él designe, de todo lo cual se hará mención en el testamento."
+      ]
+    },
+    {
+      "from": "2012-12-25",
+      "norm": "ley-29973",
+      "text": [
+        "Si el testador es analfabeto, deberá leérsele el testamento dos veces, una por el notario y otra por el testigo testamentario que el testador designe. Si el testador es una persona con discapacidad por deficiencia visual, el testamento podrá ser leído por él mismo utilizando alguna ayuda técnica o podrá leérselo el notario o el testigo testamentario que el testador designe. Si el testador es una persona con discapacidad por deficiencia auditiva o de lenguaje, el testamento será leído por él mismo en el registro del notario o con el apoyo de un intérprete. Si el testador no sabe o no puede firmar, lo hará a su ruego el testigo testamentario que él designe, de todo lo cual se hará mención en el testamento."
+      ],
+      "heading": "Testigo testamentario a ruego"
+    },
+    {
+      "from": "2018-09-05",
+      "norm": "dleg-1384",
+      "text": [
+        "Si el testador es analfabeto, deberá leérsele el testamento dos veces, una por el notario y otra por el testigo testamentario que el testador designe. Si el testador no sabe o no puede firmar, lo hará a través del uso de la huella dactilar, de todo lo cual se mencionará en el testamento. En caso no tenga huella dactilar, el notario debe hacer uso de cualquier otro medio de verificación que permita acreditar la identidad del testador."
+      ]
+    }
+  ]
+}

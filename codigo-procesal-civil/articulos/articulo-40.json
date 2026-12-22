@@ -1,0 +1,27 @@
+{
+  "id": "art-40",
+  "label": "Artículo 40",
+  "heading": {
+    "text": "Comunicación de la inhibición al demandante",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Recibido el oficio, el Juez comunicará al demandante la interposición de la inhibitoria y dispondrá la suspensión del proceso. El demandante puede contradecir la inhibitoria y ofrecer medios probatorios dentro de tercer día de notificado.",
+        "Si el Juez se inhibe, se remite el proceso al Juez solicitante para que asuma el conocimiento del mismo.",
+        "Si el Juez se considera competente, remitirá todo lo actuado, inclusive el principal, al superior que deba dirimir la competencia, comunicando al Juez solicitante."
+      ]
+    },
+    {
+      "from": "2005-06-17",
+      "norm": "ley-28544",
+      "text": [
+        "Si el Juez de la demanda se considera competente suspenderá el proceso y remitirá todo lo actuado, inclusive el principal, al superior que deba dirimir la competencia, oficiando al Juez de la contienda."
+      ],
+      "heading": "Conflicto de competencia"
+    }
+  ]
+}

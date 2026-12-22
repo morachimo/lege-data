@@ -1,0 +1,27 @@
+{
+  "id": "art-207",
+  "label": "Artículo 207",
+  "heading": {
+    "text": "Incapacidad circunstancial",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "No participará en la audiencia, a criterio del Juez, el convocado que al momento de su realización se encuentre manifiestamente incapacitado.",
+        "El Juez tomará las medidas que las circunstancias aconsejen, dejando constancia en acta de su decisión."
+      ]
+    },
+    {
+      "from": "2018-09-05",
+      "norm": "dleg-1384",
+      "text": [
+        "No participa en la audiencia, a criterio del Juez, el convocado que al momento de su realización se encuentre en estado de coma, conforme al numeral 9 del artículo 44 del Código Civil y siempre que no haya designado un apoyo con anterioridad.",
+        "El Juez tomará las medidas que las circunstancias aconsejen, dejando constancia en acta de su decisión."
+      ],
+      "heading": "Capacidad de ejercicio restringida circunstancial"
+    }
+  ]
+}

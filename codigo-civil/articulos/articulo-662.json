@@ -1,0 +1,45 @@
+{
+  "id": "art-662",
+  "label": "Artículo 662",
+  "heading": {
+    "text": "Responsabilidad ultra vires hereditatis",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Pierde el beneficio otorgado en el artículo 661 el heredero que:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-662-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Oculta dolosamente bienes hereditarios."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-662-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Simula deudas o dispone de los bienes dejados por el causante, en perjuicio de los derechos de los acreedores de la sucesión."
+          ]
+        }
+      ]
+    }
+  ]
+}

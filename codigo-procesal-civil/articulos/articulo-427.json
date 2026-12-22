@@ -1,0 +1,177 @@
+{
+  "id": "art-427",
+  "label": "Artículo 427",
+  "heading": {
+    "text": "Improcedencia de la demanda",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "El Juez declarará improcedente la demanda cuando:"
+      ]
+    },
+    {
+      "from": "2015-02-10",
+      "norm": "ley-30293",
+      "text": [
+        "El Juez declara improcedente la demanda cuando:"
+      ],
+      "approx": true,
+      "note": "La ley entró en vigencia a los 30 días hábiles de su publicación."
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-427-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. El demandante carezca evidentemente de legitimidad para obrar;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-427-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. El demandante carezca manifiestamente de interés para obrar;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-427-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "3. Advierta la caducidad del derecho;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-427-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "4. Carezca de competencia;"
+          ]
+        },
+        {
+          "from": "2015-02-10",
+          "norm": "ley-30293",
+          "text": [
+            "4. No exista conexión lógica entre los hechos y el petitorio; o"
+          ],
+          "approx": true,
+          "status": "replaced",
+          "note": "La nueva redacción trata otra materia o es distinta de principio a fin, por eso no se compara con la anterior. La ley entró en vigencia a los 30 días hábiles de su publicación."
+        }
+      ]
+    },
+    {
+      "id": "art-427-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "5. No exista conexión lógica entre los hechos y el petitorio;"
+          ]
+        },
+        {
+          "from": "2015-02-10",
+          "norm": "ley-30293",
+          "text": [
+            "5. El petitorio fuese jurídica o físicamente imposible."
+          ],
+          "approx": true,
+          "status": "replaced",
+          "note": "El contenido anterior de este inciso pasó al inciso 4. La ley entró en vigencia a los 30 días hábiles de su publicación."
+        }
+      ]
+    },
+    {
+      "id": "art-427-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "6. El petitorio fuese jurídica o físicamente imposible; o"
+          ]
+        },
+        {
+          "from": "2015-02-10",
+          "norm": "ley-30293",
+          "text": [],
+          "approx": true,
+          "note": "Su contenido pasó al inciso 5. La ley entró en vigencia a los 30 días hábiles de su publicación."
+        }
+      ]
+    },
+    {
+      "id": "art-427-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "7. Contenga una indebida acumulación de pretensiones."
+          ]
+        },
+        {
+          "from": "2015-02-10",
+          "norm": "ley-30293",
+          "text": [],
+          "approx": true,
+          "note": "La Ley 30293 suprimió este inciso. La ley entró en vigencia a los 30 días hábiles de su publicación."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-427-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1993-07-28",
+        "norm": "original",
+        "text": [
+          "Si el Juez estimara que la demanda es manifiestamente improcedente, la declara así de plano expresando los fundamentos de su decisión y devolviendo los anexos.",
+          "Si la resolución que declara la improcedencia fuese apelada, el Juez pondrá en conocimiento del demandado el recurso interpuesto. La resolución superior que resuelva en definitiva la improcedencia, produce efectos para ambas partes."
+        ]
+      },
+      {
+        "from": "2015-02-10",
+        "norm": "ley-30293",
+        "text": [
+          "Si el Juez estima que la demanda es manifiestamente improcedente, la declara así de plano expresando los fundamentos de su decisión y devolviendo los anexos. Si el defecto se refiere a alguna de las pretensiones, la declaración de improcedencia se limita a aquellas que adolezcan del defecto advertido por el Juez.",
+          "Si la resolución que declara la improcedencia fuese apelada, el Juez pone en conocimiento del demandado el recurso interpuesto. La resolución superior que resuelva en definitiva la improcedencia, produce efectos para ambas partes."
+        ],
+        "approx": true,
+        "note": "La ley entró en vigencia a los 30 días hábiles de su publicación."
+      }
+    ]
+  }
+}

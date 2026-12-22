@@ -1,0 +1,58 @@
+{
+  "id": "art-520",
+  "label": "Artículo 520",
+  "heading": {
+    "text": "Requisitos previos al ejercicio de la tutela",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Son requisitos previos al ejercicio de la tutela:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-520-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- La facción de inventario judicial de los bienes del menor, con intervención de éste si tiene dieciséis años cumplidos. Hasta que se realice esta diligencia, los bienes quedan en depósito."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-520-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- La constitución de garantía hipotecaria o prendaria, o de fianza si le es imposible al tutor dar alguna de aquéllas, para asegurar la responsabilidad de su gestión. Tratándose del tutor legítimo, se estará a lo dispuesto en el artículo 426."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-520-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- El discernimiento del cargo. El tutor en el discernimiento del cargo está obligado a prometer que guardará fielmente la persona y bienes del menor, así como a declarar si es su acreedor y el monto de su crédito bajo sanción de perderlo o si es su deudor o fiador del deudor."
+          ]
+        }
+      ]
+    }
+  ]
+}

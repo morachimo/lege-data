@@ -1,0 +1,84 @@
+{
+  "id": "art-1738",
+  "label": "Artículo 1738",
+  "heading": {
+    "text": "Obligaciones del comodatario",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Son obligaciones del comodatario:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-1738-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Custodiar y conservar el bien con la mayor diligencia y cuidado, siendo responsable de la pérdida o deterioro que no provenga de su naturaleza o del uso ordinario."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1738-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Emplear el bien para el uso determinado en el contrato o, en su defecto, según la naturaleza del mismo y la costumbre, siendo responsable del deterioro o pérdida provenientes del abuso."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1738-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Permitir que el comodante inspeccione el bien para establecer su estado de uso y conservación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1738-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "4.- Pagar los gastos ordinarios indispensables que exija la conservación y uso del bien."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1738-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "5.- Devolver el bien en el plazo estipulado o, en su defecto, después del uso para el que fue dado en comodato."
+          ]
+        }
+      ]
+    }
+  ]
+}

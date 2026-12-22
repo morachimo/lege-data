@@ -1,0 +1,45 @@
+{
+  "id": "art-745",
+  "label": "Artículo 745",
+  "heading": {
+    "text": "Causales de desheredación de ascendientes",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Son causales de desheredación de los ascendientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-745-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Haber negado injustificadamente los alimentos a sus descendientes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-745-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Haber incurrido el ascendiente en alguna de las causas por las que se pierde la patria potestad o haber sido privado de ella."
+          ]
+        }
+      ]
+    }
+  ]
+}

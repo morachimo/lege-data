@@ -1,0 +1,46 @@
+{
+  "id": "art-728",
+  "label": "Artículo 728",
+  "heading": {
+    "text": "Tasación",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Una vez firme la resolución judicial que ordena llevar adelante la ejecución, el Juez dispondrá la tasación de los bienes a ser rematados.",
+        "El auto que ordena la tasación contiene:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-728-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. El nombramiento de dos peritos; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-728-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. El plazo dentro del cual, luego de su aceptación, deben presentar su dictamen, bajo apercibimiento de subrogación y multa, la que no será mayor de cuatro Unidades de Referencia Procesal."
+          ]
+        }
+      ]
+    }
+  ]
+}

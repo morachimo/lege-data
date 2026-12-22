@@ -1,0 +1,81 @@
+{
+  "id": "art-687",
+  "label": "Artículo 687",
+  "heading": {
+    "text": "Incapacidad para otorgar testamento",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Son incapaces de otorgar testamento:"
+      ]
+    },
+    {
+      "from": "2018-09-05",
+      "norm": "dleg-1384",
+      "text": [
+        "No pueden otorgar testamento:"
+      ],
+      "heading": "Imposibilitados para otorgar testamento"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-687-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Los menores de edad, salvo el caso previsto en el artículo 46."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-687-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Los comprendidos en los artículos 43, incisos 2 y 3, y 44, incisos 2, 3, 6 y 7."
+          ]
+        },
+        {
+          "from": "2018-09-05",
+          "norm": "dleg-1384",
+          "text": [
+            "2.- Los comprendidos en el artículo 44 numerales 6, 7 y 9."
+          ],
+          "status": "replaced",
+          "note": "La nueva redacción trata otra materia o es distinta de principio a fin, por eso no se compara con la anterior."
+        }
+      ]
+    },
+    {
+      "id": "art-687-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Los que carecen, en el momento de testar, por cualquier causa, aunque sea transitoria, de la lucidez mental y de la libertad necesarias para el otorgamiento de este acto."
+          ]
+        },
+        {
+          "from": "2018-09-05",
+          "norm": "dleg-1384",
+          "text": [],
+          "note": "El Decreto Legislativo 1384 suprimió este inciso."
+        }
+      ]
+    }
+  ]
+}

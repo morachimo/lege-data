@@ -1,0 +1,24 @@
+{
+  "id": "art-x",
+  "label": "Artículo X",
+  "heading": {
+    "text": "Vacíos de la ley",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "La Corte Suprema de Justicia, el Tribunal de Garantías Constitucionales y el Fiscal de la Nación están obligados a dar cuenta al Congreso de los vacíos o defectos de la legislación.",
+        "Tienen la misma obligación los jueces y fiscales respecto de sus correspondientes superiores."
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "El Tribunal de Garantías Constitucionales es hoy el Tribunal Constitucional."
+    }
+  ]
+}

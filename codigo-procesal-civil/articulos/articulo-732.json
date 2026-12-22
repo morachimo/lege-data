@@ -1,0 +1,34 @@
+{
+  "id": "art-732",
+  "label": "Artículo 732",
+  "heading": {
+    "text": "Retribución del martillero",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "El Juez fijará la retribución del martillero público atendiendo a la naturaleza y complejidad de la labor que haya desplegado."
+      ]
+    },
+    {
+      "from": "2004-10-31",
+      "norm": "ley-28371",
+      "text": [
+        "El Juez fijará los honorarios del Martillero Público de acuerdo al arancel establecido en el reglamento de la Ley del Martillero Público. En el caso de subastarse el bien, serán de cargo del comprador del bien."
+      ],
+      "status": "replaced",
+      "note": "La nueva redacción es distinta de principio a fin, por eso no se compara palabra por palabra con la anterior."
+    },
+    {
+      "from": "2008-06-29",
+      "norm": "dleg-1069",
+      "text": [
+        "El Juez fijará los honorarios del Martillero Público de acuerdo al arancel establecido en el reglamento de la Ley del Martillero público. En el caso de subastarse el bien, serán de cargo del comprador del bien.",
+        "Sin perjuicio de lo expuesto, el Juez puede regular sus alcances atendiendo a su participación y/ o intervención en el remate del bien y demás incidencias de la ejecución, conforme al Título XV de este Código."
+      ]
+    }
+  ]
+}

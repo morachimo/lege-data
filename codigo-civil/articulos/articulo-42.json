@@ -1,0 +1,35 @@
+{
+  "id": "art-42",
+  "label": "Artículo 42",
+  "heading": {
+    "text": "Plena capacidad de ejercicio",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Tienen plena capacidad de ejercicio de sus derechos civiles las personas que hayan cumplido dieciocho años de edad, salvo lo dispuesto en los artículos 43 y 44."
+      ]
+    },
+    {
+      "from": "2018-09-05",
+      "norm": "dleg-1384",
+      "text": [
+        "Toda persona mayor de dieciocho años tiene plena capacidad de ejercicio. Esto incluye a todas las personas con discapacidad, en igualdad de condiciones con las demás y en todos los aspectos de la vida, independientemente de si usan o requieren de ajustes razonables o apoyos para la manifestación de su voluntad.",
+        "Excepcionalmente tienen plena capacidad de ejercicio los mayores de catorce años y menores de dieciocho años que contraigan matrimonio, o quienes ejerciten la paternidad."
+      ],
+      "status": "replaced",
+      "note": "La nueva redacción es distinta de principio a fin, por eso no se compara palabra por palabra con la anterior.",
+      "heading": "Capacidad de ejercicio plena"
+    },
+    {
+      "from": "2023-11-26",
+      "norm": "ley-31945",
+      "text": [
+        "Toda persona mayor de dieciocho años tiene plena capacidad de ejercicio. Esto incluye a todas las personas con discapacidad, en igualdad de condiciones con las demás y en todos los aspectos de la vida, independientemente de si usan o requieren de ajustes razonables o apoyos para la manifestación de su voluntad."
+      ]
+    }
+  ]
+}

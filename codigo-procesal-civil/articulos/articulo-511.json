@@ -1,0 +1,27 @@
+{
+  "id": "art-511",
+  "label": "Artículo 511",
+  "heading": {
+    "text": "Competencia de grado",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Cuando la responsabilidad se atribuya a un Juez Civil, Juez de Paz Letrado o Juez de Paz, es competente la Sala Civil de turno del Distrito Judicial correspondiente.",
+        "La Sala Civil de la Corte Suprema es competente respecto de la responsabilidad atribuida a los vocales de la propia Corte Suprema y de las Cortes Superiores."
+      ]
+    },
+    {
+      "from": "2009-05-29",
+      "norm": "ley-29364",
+      "text": [
+        "El Juez Especializado en lo Civil, o el Juez Mixto, en su caso, es el competente para conocer los procesos de responsabilidad civil de los jueces, inclusive si la responsabilidad fuera atribuida a los Vocales de las Cortes Superiores y de la Corte Suprema."
+      ],
+      "status": "replaced",
+      "note": "La nueva redacción es distinta de principio a fin, por eso no se compara palabra por palabra con la anterior."
+    }
+  ]
+}

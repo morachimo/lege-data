@@ -1,0 +1,34 @@
+{
+  "id": "art-392",
+  "label": "Artículo 392",
+  "heading": {
+    "text": "Improcedencia del recurso",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Igualmente, antes de la vista de la causa, la Sala aprecia el cumplimiento de los requisitos establecidos en el Artículo 388. El incumplimiento de alguno de ellos da lugar a la declaración de improcedencia debidamente fundamentada."
+      ]
+    },
+    {
+      "from": "2009-05-29",
+      "norm": "ley-29364",
+      "text": [
+        "El incumplimiento de cualquiera de los requisitos previstos en el artículo 388 da lugar a la improcedencia del recurso"
+      ]
+    },
+    {
+      "from": "2022-10-27",
+      "norm": "ley-31591",
+      "text": [
+        "La interposición del recurso suspende los efectos de la resolución impugnada."
+      ],
+      "status": "replaced",
+      "note": "La nueva redacción es distinta de principio a fin, por eso no se compara palabra por palabra con la anterior.",
+      "heading": "Efecto del recurso de casación"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "art-648",
+  "label": "Artículo 648",
+  "heading": {
+    "text": "Apelación de resoluciones del Consejo presidido por Juez de Paz",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "De las resoluciones del consejo presidido por el juez de paz pueden apelar el juez de primera instancia:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-648-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Cualquiera de sus miembros que haya disentido de la mayoría al votarse el acuerdo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-648-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- El tutor o el curador."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-648-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Cualquier pariente del menor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-648-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "4.- Cualquier otro interesado en la decisión."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-648-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1984-11-14",
+        "norm": "original",
+        "text": [
+          "El plazo para apelar es de cinco días, salvo lo dispuesto en el artículo 650."
+        ]
+      }
+    ]
+  }
+}

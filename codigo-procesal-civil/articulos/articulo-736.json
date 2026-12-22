@@ -1,0 +1,58 @@
+{
+  "id": "art-736",
+  "label": "Artículo 736",
+  "heading": {
+    "text": "Reglas comunes al remate",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "En el acto de remate se observarán las siguientes reglas:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-736-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. La base de la postura será el equivalente a las dos terceras partes del valor de tasación, no admitiéndose oferta inferior;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-736-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. Cuando el remate comprenda más de un bien, se debe preferir a quien ofrezca adquirirlos conjuntamente, siempre que el precio no sea inferior a la suma de las ofertas individuales; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-736-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "3. Cuando se remate más de un bien, el acto se dará por concluido, bajo responsabilidad, cuando el producto de lo ya rematado, es suficiente para pagar todas las obligaciones exigibles en la ejecución y las costas y costos del proceso."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "art-1188",
+  "label": "Artículo 1188",
+  "heading": {
+    "text": "Extinción de solidaridad",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "La novación, compensación, condonación o transacción entre el acreedor y uno de los deudores solidarios sobre la totalidad de la obligación, libera a los demás codeudores.",
+        "En estos casos las relaciones entre el deudor que practicó tales actos y sus codeudores, se rigen por las reglas siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-1188-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- En la novación, los codeudores responden, a su elección, por su parte en la obligación primitiva o por la proporción que les habría correspondido en la nueva obligación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1188-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- En la compensación, los codeudores responden por su parte."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1188-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- En la condonación, se extingue la obligación de los codeudores."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1188-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "4.- En la transacción, los codeudores responden, a su elección, por su parte en la obligación original o por la proporción que les habría correspondido en las prestaciones resultantes de la transacción."
+          ]
+        }
+      ]
+    }
+  ]
+}

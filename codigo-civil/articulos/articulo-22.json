@@ -1,0 +1,27 @@
+{
+  "id": "art-22",
+  "label": "Artículo 22",
+  "heading": {
+    "text": "Nombre del adoptado",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "El adoptado lleva los apellidos del adoptante o adoptantes."
+      ]
+    },
+    {
+      "from": "2013-09-23",
+      "norm": "ley-30084",
+      "text": [
+        "El adoptado lleva los apellidos del adoptante o adoptantes.",
+        "El hijo de uno de los cónyuges o concubinos puede ser adoptado por el otro. En tal caso, lleva como primer apellido el del padre adoptante y como segundo el de la madre biológica o, el primer apellido del padre biológico y el primer apellido de la madre adoptante, según sea el caso."
+      ],
+      "status": "replaced",
+      "note": "La nueva redacción es distinta de principio a fin, por eso no se compara palabra por palabra con la anterior."
+    }
+  ]
+}

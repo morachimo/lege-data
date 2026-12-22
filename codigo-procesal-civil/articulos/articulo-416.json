@@ -1,0 +1,29 @@
+{
+  "id": "art-416",
+  "label": "Artículo 416",
+  "heading": {
+    "text": "Desistimiento y abandono en la condena en costas y costos",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Si el proceso acaba por desistimiento, las costas y costos son de cargo de quien se desiste, salvo pacto en contrario. Quien se desista de la pretensión paga las costas y costos del proceso.",
+        "El abandono de la instancia determina la condena en costas y costos del demandante."
+      ]
+    },
+    {
+      "from": "2015-02-10",
+      "norm": "ley-30293",
+      "text": [
+        "Si el proceso concluye por desistimiento, ya sea del proceso o de la pretensión, quien se desista es condenado en costas y costos, salvo pacto en contrario.",
+        "El abandono del proceso determina la condena en costas y costos del demandante."
+      ],
+      "approx": true,
+      "note": "La ley entró en vigencia a los 30 días hábiles de su publicación.",
+      "heading": "Condena en costas y costos en el desistimiento y el abandono"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "art-522",
+  "label": "Artículo 522",
+  "heading": {
+    "text": "Requisitos de la contestación",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1999-05-21",
+      "norm": "ley-27117",
+      "text": [
+        "La contestación debe cumplir con los requisitos del Artículo 442 y sólo puede sustentarse en:"
+      ],
+      "note": "La Ley 27117 reemplazó todo este subcapítulo en 1999. El SPIJ no muestra la redacción anterior."
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-522-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1999-05-21",
+          "norm": "ley-27117",
+          "text": [
+            "1. Caducidad del derecho, cuando la demanda de expropiación se hubiera interpuesto después de 6 (seis) meses de publicada o notificada, lo primero que ocurra, la disposición legal que autorice o disponga la expropiación."
+          ],
+          "note": "La Ley 27117 reemplazó todo este subcapítulo en 1999. El SPIJ no muestra la redacción anterior."
+        }
+      ]
+    },
+    {
+      "id": "art-522-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1999-05-21",
+          "norm": "ley-27117",
+          "text": [
+            "2. Nulidad, ilegalidad, inadmisibilidad o incompatibilidad constitucional del dispositivo legal que autorice o disponga la expropiación."
+          ],
+          "note": "La Ley 27117 reemplazó todo este subcapítulo en 1999. El SPIJ no muestra la redacción anterior."
+        }
+      ]
+    },
+    {
+      "id": "art-522-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1999-05-21",
+          "norm": "ley-27117",
+          "text": [
+            "3. Disconformidad con la tasación comercial actualizada."
+          ],
+          "note": "La Ley 27117 reemplazó todo este subcapítulo en 1999. El SPIJ no muestra la redacción anterior."
+        }
+      ]
+    }
+  ]
+}

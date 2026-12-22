@@ -1,0 +1,58 @@
+{
+  "id": "art-1793",
+  "label": "Artículo 1793",
+  "heading": {
+    "text": "Obligaciones del mandatario",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "El mandatario está obligado:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-1793-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- A practicar personalmente, salvo disposición distinta, los actos comprendidos en el mandato y sujetarse a las instrucciones del mandante."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1793-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- A comunicar sin retardo al mandante la ejecución del mandato."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1793-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- A rendir cuentas de su actuación en la oportunidad fijada o cuando lo exija el mandante."
+          ]
+        }
+      ]
+    }
+  ]
+}

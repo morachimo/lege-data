@@ -1,0 +1,162 @@
+{
+  "id": "art-44",
+  "label": "Artículo 44",
+  "heading": {
+    "text": "Incapacidad relativa",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Son relativamente incapaces:"
+      ]
+    },
+    {
+      "from": "2018-09-05",
+      "norm": "dleg-1384",
+      "text": [
+        "Tienen capacidad de ejercicio restringida:"
+      ],
+      "heading": "Capacidad de ejercicio restringida"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-44-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Los mayores de dieciséis y menores de dieciocho años de edad."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-44-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Los retardados mentales."
+          ]
+        },
+        {
+          "from": "2018-09-05",
+          "norm": "dleg-1384",
+          "text": [],
+          "note": "El Decreto Legislativo 1384 suprimió este inciso."
+        }
+      ]
+    },
+    {
+      "id": "art-44-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Los que adolecen de deterioro mental que les impide expresar su libre voluntad."
+          ]
+        },
+        {
+          "from": "2018-09-05",
+          "norm": "dleg-1384",
+          "text": [],
+          "note": "El Decreto Legislativo 1384 suprimió este inciso."
+        }
+      ]
+    },
+    {
+      "id": "art-44-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "4.- Los pródigos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-44-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "5.- Los que incurren en mala gestión."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-44-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "6.- Los ebrios habituales."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-44-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "7.- Los toxicómanos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-44-inc-8",
+      "label": "Inciso 8",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "8.- Los que sufren pena que lleva anexa la interdicción civil."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-44-inc-9",
+      "label": "Inciso 9",
+      "versions": [
+        {
+          "from": "2018-09-05",
+          "norm": "dleg-1384",
+          "text": [
+            "9.- Las personas que se encuentren en estado de coma, siempre que no hubiera designado un apoyo con anterioridad."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Las personas de los incisos 6 y 7 que tienen certificado de discapacidad pueden designar apoyos y salvaguardias (Decreto Legislativo 1384)."
+    }
+  ]
+}

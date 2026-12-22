@@ -1,0 +1,97 @@
+{
+  "id": "art-245",
+  "label": "Artículo 245",
+  "heading": {
+    "text": "Fecha cierta",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Un documento privado adquiere fecha cierta y produce eficacia jurídica como tal en el proceso desde:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-245-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. La muerte del otorgante;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-245-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. La presentación del documento ante funcionario público;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-245-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "3. La presentación del documento ante notario público, para que certifique la fecha o legalice las firmas;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-245-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "4. La difusión a través de un medio público de fecha determinada o determinable; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-245-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "5. Otros casos análogos."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-245-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1993-07-28",
+        "norm": "original",
+        "text": [
+          "Excepcionalmente, el Juez puede considerar como fecha cierta la que haya sido determinada por medios técnicos que le produzcan convicción."
+        ]
+      }
+    ]
+  }
+}

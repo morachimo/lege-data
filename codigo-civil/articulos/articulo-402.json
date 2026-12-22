@@ -1,0 +1,139 @@
+{
+  "id": "art-402",
+  "label": "Artículo 402",
+  "heading": {
+    "text": "Procedencia de la declaración judicial de paternidad extramatrimonial",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "La paternidad extramatrimonial puede ser judicialmente declarada:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-402-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1. Cuando exista escrito indubitado del padre que la admita."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-402-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2. Cuando el hijo se halle, o se hubiese hallado hasta un año antes de la demanda, en la posesión constante del estado de hijo extramatrimonial, comprobado por actos directos del padre o de su familia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-402-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3. Cuando el presunto padre hubiera vivido en concubinato con la madre en la época de la concepción. Para este efecto se considera que hay concubinato cuando un varón y una mujer, sin estar casados entre sí, hacen vida de tales."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-402-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "4. En los casos de violación, rapto o retención violenta de la mujer, cuando la época del delito coincida con la de la concepción."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-402-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "5. En caso de seducción cumplida con promesa de matrimonio en época contemporánea con la concepción, siempre que la promesa conste de manera indubitable."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-402-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "1999-01-07",
+          "norm": "ley-27048",
+          "text": [
+            "6. Cuando se acredite el vínculo parental entre el presunto padre y el hijo a través de la prueba del ADN u otras pruebas genéticas o científicas con igual o mayor grado de certeza. Ante la negativa de someterse a alguna de las pruebas luego de haber sido debidamente notificada bajo apercibimiento por segunda vez, el Juez evaluará tal negativa, las pruebas presentadas y la conducta procesal del demandado declarando la paternidad o al hijo como alimentista, correspondiéndole los derechos contemplados en el Artículo 415."
+          ]
+        },
+        {
+          "from": "2005-01-09",
+          "norm": "ley-28457",
+          "text": [
+            "6. Cuando se acredite el vínculo parental entre el presunto padre y el hijo a través de la prueba del ADN u otras pruebas genéticas o científicas con igual o mayor grado de certeza."
+          ]
+        },
+        {
+          "from": "2018-08-25",
+          "norm": "dleg-1377",
+          "text": [
+            "6. Cuando se acredite el vínculo parental entre el presunto padre y el hijo o hija a través de la prueba de ADN u otras pruebas genéticas o científicas con igual o mayor grado de certeza. El juez desestimará las presunciones de los incisos precedentes cuando se hubiera realizado una prueba genética u otra de validez científica con igual o mayor grado de certeza."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-402-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1999-01-07",
+        "norm": "ley-27048",
+        "text": [
+          "Lo dispuesto en el presente inciso no es aplicable respecto del hijo de la mujer casada cuyo marido no hubiese negado la paternidad.",
+          "El Juez desestimará las presunciones de los incisos precedentes cuando se hubiera realizado una prueba genética u otra de validez científica con igual o mayor grado de certeza."
+        ]
+      },
+      {
+        "from": "2005-01-09",
+        "norm": "ley-28457",
+        "text": [
+          "Lo dispuesto en el presente inciso no es aplicable respecto del hijo de la mujer casada cuyo marido no hubiese negado la paternidad.",
+          "El juez desestimará las presunciones de los incisos precedentes cuando se hubiera realizado una prueba genética u otra de validez científica con igual o mayor grado de certeza."
+        ]
+      },
+      {
+        "from": "2018-08-25",
+        "norm": "dleg-1377",
+        "text": [],
+        "note": "El Decreto Legislativo 1377 suprimió este párrafo."
+      }
+    ]
+  }
+}

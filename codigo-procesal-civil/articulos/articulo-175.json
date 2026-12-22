@@ -1,0 +1,71 @@
+{
+  "id": "art-175",
+  "label": "Artículo 175",
+  "heading": {
+    "text": "Inadmisibilidad o improcedencia del pedido de nulidad",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "El pedido de nulidad será declarado inadmisible o improcedente, según corresponda, cuando:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-175-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. Se formule por quien ha propiciado, permitido o dado lugar al vicio;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-175-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. Se sustente en causal no prevista en este Código;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-175-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "3. Se trate de cuestión anteriormente resuelta; o"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-175-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "4. La invalidez haya sido saneada, convalidada o subsanada."
+          ]
+        }
+      ]
+    }
+  ]
+}

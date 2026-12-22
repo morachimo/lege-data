@@ -1,0 +1,26 @@
+{
+  "id": "art-709",
+  "label": "Artículo 709",
+  "heading": {
+    "text": "Obligación de formalizar",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Cuando el título contenga obligación de formalizar un documento, el Juez mandará que el ejecutado cumpla su obligación dentro del plazo de cinco días.",
+        "Vencido el plazo sin que se formule contradicción o resuelta ésta declarándose infundada, el Juez ordenará al ejecutado cumpla con el mandato ejecutivo, bajo apercibimiento de hacerlo en su nombre."
+      ]
+    },
+    {
+      "from": "2008-06-29",
+      "norm": "dleg-1069",
+      "text": [
+        "Cuando el título contenga obligación de formalizar un documento, el Juez mandará que el ejecutado cumpla su obligación dentro del plazo de tres días.",
+        "Vencido el plazo sin que se formule contradicción o resuelta ésta declarándose infundada, el Juez ordenará al ejecutado cumpla con el mandato ejecutivo, bajo apercibimiento de hacerlo en su nombre."
+      ]
+    }
+  ]
+}

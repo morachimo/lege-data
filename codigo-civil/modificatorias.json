@@ -1,0 +1,452 @@
+{
+  "original": {
+    "kind": "codigo",
+    "label": "Texto original",
+    "title": "Código Civil de 1984",
+    "published": "1984-07-25"
+  },
+  "ley-25291": {
+    "kind": "ley-reforma",
+    "label": "Ley 25291",
+    "title": "Contrato de obra: compensación por variaciones y pagos parciales",
+    "published": "1990-12-24"
+  },
+  "dleg-653": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 653",
+    "title": "Ley de promoción de las inversiones agrarias: deroga la regla sobre predios rústicos",
+    "published": "1991-08-01"
+  },
+  "dleg-757": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 757",
+    "title": "Inversión privada: el arrendatario deja de tener derecho de retracto",
+    "published": "1991-11-13"
+  },
+  "ley-25372": {
+    "kind": "ley-reforma",
+    "label": "Ley 25372",
+    "title": "Inscribir a representantes de personas jurídicas sin escritura pública",
+    "published": "1991-12-27"
+  },
+  "dl-25878": {
+    "kind": "decreto-ley",
+    "label": "Decreto Ley 25878",
+    "title": "Pago de deudas en moneda extranjera",
+    "published": "1992-11-26"
+  },
+  "dl-25935": {
+    "kind": "decreto-ley",
+    "label": "Decreto Ley 25935",
+    "title": "Ley General de Arbitraje de 1992",
+    "published": "1992-12-10"
+  },
+  "dl-25940": {
+    "kind": "decreto-ley",
+    "label": "Decreto Ley 25940",
+    "title": "Corrige el Código Procesal Civil antes de su entrada en vigencia",
+    "published": "1992-12-11"
+  },
+  "dl-26102": {
+    "kind": "decreto-ley",
+    "label": "Decreto Ley 26102",
+    "title": "Código de los Niños y Adolescentes de 1992",
+    "published": "1992-12-29"
+  },
+  "dleg-768": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 768",
+    "title": "Código Procesal Civil: adapta el Código Civil a los nuevos procesos",
+    "published": "1993-04-22"
+  },
+  "ley-26189": {
+    "kind": "ley-reforma",
+    "label": "Ley 26189",
+    "title": "Límites y formalidades de la donación",
+    "published": "1993-05-22"
+  },
+  "ley-26205": {
+    "kind": "ley-reforma",
+    "label": "Ley 26205",
+    "title": "Avisos matrimoniales por radio donde no hay periódico",
+    "published": "1993-07-02"
+  },
+  "ley-26364": {
+    "kind": "ley-reforma",
+    "label": "Ley 26364",
+    "title": "Requisitos para inscribir actos de personas jurídicas",
+    "published": "1994-10-02"
+  },
+  "ley-26451": {
+    "kind": "ley-reforma",
+    "label": "Ley 26451",
+    "title": "Corrige el texto sobre el cumplimiento parcial imposible",
+    "published": "1995-05-11"
+  },
+  "ley-26497": {
+    "kind": "ley-reforma",
+    "label": "Ley 26497",
+    "title": "Crea el Reniec y deroga las reglas sobre registros del estado civil",
+    "published": "1995-07-12"
+  },
+  "ley-26572": {
+    "kind": "ley-reforma",
+    "label": "Ley 26572",
+    "title": "Ley General de Arbitraje de 1996",
+    "published": "1996-01-05"
+  },
+  "ley-26589": {
+    "kind": "ley-reforma",
+    "label": "Ley 26589",
+    "title": "Restituye el Registro Personal",
+    "published": "1996-04-18"
+  },
+  "ley-26598": {
+    "kind": "ley-reforma",
+    "label": "Ley 26598",
+    "title": "Cálculo del valor de un pago",
+    "published": "1996-04-24"
+  },
+  "dleg-845": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 845",
+    "title": "Ley de Reestructuración Patrimonial",
+    "published": "1996-09-21"
+  },
+  "ley-26680": {
+    "kind": "ley-reforma",
+    "label": "Ley 26680",
+    "title": "Sucesión del Estado y de la Beneficencia Pública",
+    "published": "1996-11-08"
+  },
+  "ley-26707": {
+    "kind": "ley-reforma",
+    "label": "Ley 26707",
+    "title": "Sucesión intestada ante notario y su registro",
+    "published": "1996-12-12"
+  },
+  "ley-26741": {
+    "kind": "ley-reforma",
+    "label": "Ley 26741",
+    "title": "Título que da mérito a la inscripción registral",
+    "published": "1997-01-11"
+  },
+  "tc-00018-1996": {
+    "kind": "sentencia-tc",
+    "label": "STC 018-96-I/TC",
+    "title": "Sevicia y conducta deshonrosa ya no dependen de la educación y costumbres de los cónyuges",
+    "published": "1997-05-13"
+  },
+  "ley-26813": {
+    "kind": "ley-reforma",
+    "label": "Ley 26813",
+    "title": "Funciones del Consejo de Supervigilancia de Fundaciones",
+    "published": "1997-06-20"
+  },
+  "ley-26981": {
+    "kind": "ley-reforma",
+    "label": "Ley 26981",
+    "title": "Adopción administrativa de menores de edad",
+    "published": "1998-10-03"
+  },
+  "ley-27048": {
+    "kind": "ley-reforma",
+    "label": "Ley 27048",
+    "title": "Prueba de ADN en los procesos de filiación",
+    "published": "1999-01-06"
+  },
+  "ley-27118": {
+    "kind": "ley-reforma",
+    "label": "Ley 27118",
+    "title": "Casarse de nuevo tras enviudar o divorciarse",
+    "published": "1999-05-23"
+  },
+  "ley-27184": {
+    "kind": "ley-reforma",
+    "label": "Ley 27184",
+    "title": "Responsabilidad de los menores con discernimiento",
+    "published": "1999-10-18"
+  },
+  "ds-014-99-itinci": {
+    "kind": "decreto-supremo",
+    "label": "Decreto Supremo 014-99-ITINCI",
+    "title": "Texto único ordenado de la Ley de Reestructuración Patrimonial",
+    "published": "1999-11-01"
+  },
+  "ley-27201": {
+    "kind": "ley-reforma",
+    "label": "Ley 27201",
+    "title": "Capacidad de los padres y madres adolescentes",
+    "published": "1999-11-14"
+  },
+  "ley-27291": {
+    "kind": "ley-reforma",
+    "label": "Ley 27291",
+    "title": "Contratos por medios electrónicos y firma electrónica",
+    "published": "2000-06-24"
+  },
+  "ley-27420": {
+    "kind": "ley-reforma",
+    "label": "Ley 27420",
+    "title": "Plazos de los contratos preparatorios y resolución de la compraventa",
+    "published": "2001-02-07"
+  },
+  "ley-27442": {
+    "kind": "ley-reforma",
+    "label": "Ley 27442",
+    "title": "Trámite judicial y administrativo de la adopción",
+    "published": "2001-04-02"
+  },
+  "ley-27495": {
+    "kind": "ley-reforma",
+    "label": "Ley 27495",
+    "title": "Separación de hecho como causal de divorcio",
+    "published": "2001-07-07"
+  },
+  "ley-27646": {
+    "kind": "ley-reforma",
+    "label": "Ley 27646",
+    "title": "Alimentos para hijos mayores de edad que estudian",
+    "published": "2002-01-23"
+  },
+  "ley-27723": {
+    "kind": "ley-reforma",
+    "label": "Ley 27723",
+    "title": "Cambio de domicilio del deudor",
+    "published": "2002-05-14"
+  },
+  "ley-27809": {
+    "kind": "ley-reforma",
+    "label": "Ley 27809",
+    "title": "Ley General del Sistema Concursal",
+    "published": "2002-08-08"
+  },
+  "ley-28384": {
+    "kind": "ley-reforma",
+    "label": "Ley 28384",
+    "title": "Reduce a dos meses el plazo para pedir el divorcio",
+    "published": "2004-11-13"
+  },
+  "ley-28413": {
+    "kind": "ley-reforma",
+    "label": "Ley 28413",
+    "title": "Ausencia por desaparición forzada",
+    "published": "2004-12-11"
+  },
+  "ley-28439": {
+    "kind": "ley-reforma",
+    "label": "Ley 28439",
+    "title": "Simplifica el proceso de alimentos",
+    "published": "2004-12-28"
+  },
+  "ley-28457": {
+    "kind": "ley-reforma",
+    "label": "Ley 28457",
+    "title": "Filiación judicial de paternidad extramatrimonial",
+    "published": "2005-01-08"
+  },
+  "ley-28677": {
+    "kind": "ley-reforma",
+    "label": "Ley 28677",
+    "title": "Ley de la Garantía Mobiliaria",
+    "published": "2006-03-01"
+  },
+  "ley-28720": {
+    "kind": "ley-reforma",
+    "label": "Ley 28720",
+    "title": "Inscripción de hijos extramatrimoniales con el apellido del otro progenitor",
+    "published": "2006-04-25"
+  },
+  "ley-29032": {
+    "kind": "ley-reforma",
+    "label": "Ley 29032",
+    "title": "Partida de nacimiento nueva tras el reconocimiento",
+    "published": "2007-06-05"
+  },
+  "ley-29194": {
+    "kind": "ley-reforma",
+    "label": "Ley 29194",
+    "title": "Restitución de la patria potestad",
+    "published": "2008-01-25"
+  },
+  "ley-29227": {
+    "kind": "ley-reforma",
+    "label": "Ley 29227",
+    "title": "Separación y divorcio en municipalidades y notarías",
+    "published": "2008-05-16"
+  },
+  "dleg-1071": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1071",
+    "title": "Ley de Arbitraje de 2008",
+    "published": "2008-06-28"
+  },
+  "ley-29274": {
+    "kind": "ley-reforma",
+    "label": "Ley 29274",
+    "title": "Capacidad de los adolescentes para reconocer a sus hijos y reclamar alimentos",
+    "published": "2008-10-28"
+  },
+  "ley-29633": {
+    "kind": "ley-reforma",
+    "label": "Ley 29633",
+    "title": "Elegir con anticipación al propio curador",
+    "published": "2010-12-17"
+  },
+  "ley-29973": {
+    "kind": "ley-reforma",
+    "label": "Ley 29973",
+    "title": "Ley General de la Persona con Discapacidad",
+    "published": "2012-12-24"
+  },
+  "ley-30007": {
+    "kind": "ley-reforma",
+    "label": "Ley 30007",
+    "title": "Derechos sucesorios en la unión de hecho",
+    "published": "2013-04-17"
+  },
+  "ley-30084": {
+    "kind": "ley-reforma",
+    "label": "Ley 30084",
+    "title": "Apellidos del hijo adoptado por la pareja de su madre o padre",
+    "published": "2013-09-22"
+  },
+  "ley-30162": {
+    "kind": "ley-reforma",
+    "label": "Ley 30162",
+    "title": "Acogimiento familiar",
+    "published": "2014-01-29"
+  },
+  "ley-30179": {
+    "kind": "ley-reforma",
+    "label": "Ley 30179",
+    "title": "Quince años para que prescriba la pensión de alimentos",
+    "published": "2014-04-06"
+  },
+  "ley-30230": {
+    "kind": "ley-reforma",
+    "label": "Ley 30230",
+    "title": "Defensa de la posesión sin acudir al juez",
+    "published": "2014-07-12"
+  },
+  "ley-30292": {
+    "kind": "ley-reforma",
+    "label": "Ley 30292",
+    "title": "Amplía qué comprenden los alimentos",
+    "published": "2014-12-28"
+  },
+  "ley-30311": {
+    "kind": "ley-reforma",
+    "label": "Ley 30311",
+    "title": "Adopción por parejas en unión de hecho",
+    "published": "2015-03-18"
+  },
+  "ley-30313": {
+    "kind": "ley-reforma",
+    "label": "Ley 30313",
+    "title": "Cancelación de inscripciones por suplantación de identidad",
+    "published": "2015-03-26"
+  },
+  "ley-30323": {
+    "kind": "ley-reforma",
+    "label": "Ley 30323",
+    "title": "Patria potestad y delitos contra la familia",
+    "published": "2015-05-07"
+  },
+  "ley-30364": {
+    "kind": "ley-reforma",
+    "label": "Ley 30364",
+    "title": "Ley contra la violencia hacia las mujeres y la familia",
+    "published": "2015-11-23"
+  },
+  "ley-30403": {
+    "kind": "ley-reforma",
+    "label": "Ley 30403",
+    "title": "Prohíbe el castigo físico y humillante contra niñas, niños y adolescentes",
+    "published": "2015-12-30"
+  },
+  "ley-30473": {
+    "kind": "ley-reforma",
+    "label": "Ley 30473",
+    "title": "Donación de órganos y tejidos",
+    "published": "2016-06-29"
+  },
+  "ley-30490": {
+    "kind": "ley-reforma",
+    "label": "Ley 30490",
+    "title": "Ley de la Persona Adulta Mayor: exclusión de la herencia",
+    "published": "2016-07-21"
+  },
+  "dleg-1297": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1297",
+    "title": "Protección de niñas, niños y adolescentes sin cuidados parentales",
+    "published": "2016-12-30"
+  },
+  "ley-30550": {
+    "kind": "ley-reforma",
+    "label": "Ley 30550",
+    "title": "Reconoce el trabajo doméstico no remunerado en los alimentos",
+    "published": "2017-04-05"
+  },
+  "dleg-1377": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1377",
+    "title": "Fortalece la protección de niñas, niños y adolescentes",
+    "published": "2018-08-24"
+  },
+  "dleg-1384": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1384",
+    "title": "Capacidad jurídica de las personas con discapacidad",
+    "published": "2018-09-04"
+  },
+  "dleg-1400": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1400",
+    "title": "Régimen de Garantía Mobiliaria",
+    "published": "2018-09-10"
+  },
+  "ley-31309": {
+    "kind": "ley-reforma",
+    "label": "Ley 31309",
+    "title": "Moderniza la inscripción registral",
+    "published": "2021-07-24"
+  },
+  "ley-31338": {
+    "kind": "ley-reforma",
+    "label": "Ley 31338",
+    "title": "Testamento por escritura pública: medios informáticos y apoyos",
+    "published": "2021-08-11"
+  },
+  "ley-31643": {
+    "kind": "ley-reforma",
+    "label": "Ley 31643",
+    "title": "Matrimonio civil ante notario",
+    "published": "2022-12-15"
+  },
+  "ley-31945": {
+    "kind": "ley-reforma",
+    "label": "Ley 31945",
+    "title": "Prohíbe el matrimonio de menores de edad",
+    "published": "2023-11-25"
+  },
+  "ley-32006": {
+    "kind": "ley-reforma",
+    "label": "Ley 32006",
+    "title": "Alimentos: carga de probar los ingresos",
+    "published": "2024-04-24"
+  },
+  "dleg-1626": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1626",
+    "title": "Registros públicos: mandatos, poderes y sucesiones",
+    "published": "2024-08-15"
+  },
+  "ley-32228": {
+    "kind": "ley-reforma",
+    "label": "Ley 32228",
+    "title": "Principios de los procesos de familia",
+    "published": "2025-01-08"
+  }
+}

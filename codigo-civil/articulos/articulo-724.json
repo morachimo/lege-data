@@ -1,0 +1,24 @@
+{
+  "id": "art-724",
+  "label": "Artículo 724",
+  "heading": {
+    "text": "Herederos forzosos",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Son herederos forzosos los hijos y los demás descendientes, los padres y los demás ascendientes, y el cónyuge."
+      ]
+    },
+    {
+      "from": "2013-04-18",
+      "norm": "ley-30007",
+      "text": [
+        "Son herederos forzosos los hijos y los demás descendientes, los padres y los demás ascendientes, el cónyuge o, en su caso, el integrante sobreviviente de la unión de hecho."
+      ]
+    }
+  ]
+}

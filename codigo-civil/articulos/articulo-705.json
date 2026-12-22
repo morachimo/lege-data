@@ -1,0 +1,129 @@
+{
+  "id": "art-705",
+  "label": "Artículo 705",
+  "heading": {
+    "text": "Personas impedidas de ser testigos testamentarios",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Están impedidos de ser testigos testamentarios:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-705-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Los que son incapaces de otorgar testamento."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-705-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Los sordos, los ciegos y los mudos."
+          ]
+        },
+        {
+          "from": "2012-12-25",
+          "norm": "ley-29973",
+          "text": [],
+          "note": "La Ley 29973 suprimió este inciso."
+        }
+      ]
+    },
+    {
+      "id": "art-705-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Los analfabetos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-705-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "4.- Los herederos y los legatarios en el testamento en que son instituidos y sus cónyuges, ascendientes, descendientes y hermanos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-705-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "5.- Los que tienen con el testador los vínculos de relación familiar indicados en el inciso anterior."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-705-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "6.- Los acreedores del testador, cuando no pueden justificar su crédito sino con la declaración testamentaria."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-705-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "7.- El cónyuge y los parientes del notario, dentro del cuarto grado de consanguinidad o segundo de afinidad, y los dependientes del notario o de otros notarios."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-705-inc-8",
+      "label": "Inciso 8",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "8.- Los cónyuges en un mismo testamento."
+          ]
+        }
+      ]
+    }
+  ]
+}

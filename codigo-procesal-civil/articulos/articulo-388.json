@@ -1,0 +1,155 @@
+{
+  "id": "art-388",
+  "label": "Artículo 388",
+  "heading": {
+    "text": "Requisitos de procedencia",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Son requisitos de fondo del recurso de casación:"
+      ]
+    },
+    {
+      "from": "2009-05-29",
+      "norm": "ley-29364",
+      "text": [
+        "Son requisitos de procedencia del recurso de casación:"
+      ]
+    },
+    {
+      "from": "2022-10-27",
+      "norm": "ley-31591",
+      "text": [
+        "Son causales para interponer recurso de casación:"
+      ],
+      "status": "replaced",
+      "heading": "Causales"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-388-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. Que el recurrente no hubiera consentido previamente la resolución adversa de primera instancia, cuando ésta fuere confirmada por la resolución objeto del recurso;"
+          ]
+        },
+        {
+          "from": "2009-05-29",
+          "norm": "ley-29364",
+          "text": [
+            "1. Que el recurrente no hubiera consentido previamente la resolución adversa de primera instancia, cuando esta fuere confirmada por la resolución objeto del recurso;"
+          ]
+        },
+        {
+          "from": "2022-10-27",
+          "norm": "ley-31591",
+          "text": [
+            "1. Si la sentencia o auto ha sido expedido con inobservancia de algunas de las garantías constitucionales de carácter procesal o material, o con una indebida o errónea aplicación de dichas garantías."
+          ],
+          "status": "replaced",
+          "note": "La nueva redacción trata otra materia o es distinta de principio a fin, por eso no se compara con la anterior."
+        }
+      ]
+    },
+    {
+      "id": "art-388-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. Que se fundamente con claridad y precisión, expresando en cuál de las causales descritas en el Artículo 386 se sustenta y, según sea el caso:",
+            "2.1. Cómo debe ser la debida aplicación o cuál la interpretación correcta de la norma de derecho material;",
+            "2.2. Cuál debe ser la norma de derecho material aplicable al caso; o",
+            "2.3. En qué ha consistido la afectación del derecho al debido proceso o cuál ha sido la formalidad procesal incumplida."
+          ]
+        },
+        {
+          "from": "2009-05-29",
+          "norm": "ley-29364",
+          "text": [
+            "2. describir con claridad y precisión la infracción normativa o el apartamiento del precedente judicial;"
+          ],
+          "status": "replaced",
+          "note": "La nueva redacción trata otra materia o es distinta de principio a fin, por eso no se compara con la anterior."
+        },
+        {
+          "from": "2022-10-27",
+          "norm": "ley-31591",
+          "text": [
+            "2. Si la sentencia o auto incurre o deriva de una inobservancia de las normas legales de carácter procesal sancionadas con la nulidad."
+          ],
+          "status": "replaced",
+          "note": "La nueva redacción trata otra materia o es distinta de principio a fin, por eso no se compara con la anterior."
+        }
+      ]
+    },
+    {
+      "id": "art-388-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2009-05-29",
+          "norm": "ley-29364",
+          "text": [
+            "3. demostrar la incidencia directa de la infracción sobre la decisión impugnada;"
+          ]
+        },
+        {
+          "from": "2022-10-27",
+          "norm": "ley-31591",
+          "text": [
+            "3. Si la sentencia o auto importa una indebida aplicación, una errónea interpretación o una falta de aplicación de la ley o de otras normas jurídicas necesarias para su aplicación."
+          ],
+          "status": "replaced",
+          "note": "La nueva redacción trata otra materia o es distinta de principio a fin, por eso no se compara con la anterior."
+        }
+      ]
+    },
+    {
+      "id": "art-388-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2009-05-29",
+          "norm": "ley-29364",
+          "text": [
+            "4. indicar si el pedido casatorio es anulatorio o revocatorio. Si fuese anulatorio, se precisará si es total o parcial, y si es este último, se indicará hasta donde debe alcanzar la nulidad. Si fuera revocatorio, se precisará en qué debe consistir la actuación de la Sala. Si el recurso contuviera ambos pedidos, deberá entenderse el anulatorio como principal y el revocatorio como subordinado."
+          ]
+        },
+        {
+          "from": "2022-10-27",
+          "norm": "ley-31591",
+          "text": [
+            "4. Si la sentencia o auto ha sido expedido con falta de motivación o manifiesta ilogicidad de la motivación, cuando el vicio resulte de su propio tenor."
+          ],
+          "status": "replaced",
+          "note": "La nueva redacción trata otra materia o es distinta de principio a fin, por eso no se compara con la anterior."
+        }
+      ]
+    },
+    {
+      "id": "art-388-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2022-10-27",
+          "norm": "ley-31591",
+          "text": [
+            "5. Si la sentencia o auto se aparta de las decisiones vinculantes del Tribunal Constitucional o de la Corte Suprema."
+          ]
+        }
+      ]
+    }
+  ]
+}

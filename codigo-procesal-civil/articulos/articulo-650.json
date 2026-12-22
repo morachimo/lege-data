@@ -1,0 +1,27 @@
+{
+  "id": "art-650",
+  "label": "Artículo 650",
+  "heading": {
+    "text": "Embargo de inmueble no inscrito",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Cuando se trata de inmueble no inscrito, la afectación puede limitarse al bien mismo, con exclusión de sus frutos, debiendo nombrarse necesariamente como depositario al propio obligado. Esta afectación no lo obliga al pago de renta, pero deberá conservar la posesión inmediata."
+      ]
+    },
+    {
+      "from": "2008-06-29",
+      "norm": "dleg-1069",
+      "text": [
+        "Cuando se trata de inmueble no inscrito, la afectación puede limitarse al bien mismo, con exclusión de sus frutos, debiendo nombrarse necesariamente como depositario al propio obligado. Esta afectación no lo obliga al pago de renta, pero deberá conservar la posesión inmediata.",
+        "En este supuesto el Juez a pedido de parte, dispondrá la inmatriculación del predio, sólo para fines de la anotación de la medida cautelar.",
+        "También en caso que se acredite, de modo fehaciente que el bien pertenece al deudor y se encuentra inscrito a nombre de otro; deberá notificarse con la medida cautelar a quien aparece como titular en el registro; la medida se anotará en la partida respectiva; la subasta se llevará adelante una vez regularizado el tracto sucesivo registral."
+      ],
+      "heading": "Embargo de inmueble sin inscripción registral o inscrito a nombre de tercera persona"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "art-226",
+  "label": "Artículo 226",
+  "heading": {
+    "text": "Incapacidad en beneficio propio",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "La incapacidad de una de las partes no puede ser invocada por la otra en su propio beneficio, salvo cuando es indivisible el objeto del derecho de la obligación común."
+      ]
+    },
+    {
+      "from": "2018-09-05",
+      "norm": "dleg-1384",
+      "text": [
+        "Cuando hubiere más de un sujeto que integre una misma parte, la capacidad de ejercicio restringida del artículo 44 de uno de ellos no puede ser invocada por la otra que integre la misma parte, salvo cuando es indivisible la prestación o su objeto."
+      ],
+      "heading": "Capacidad de ejercicio restringida en beneficio propio"
+    }
+  ]
+}

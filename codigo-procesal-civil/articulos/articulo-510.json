@@ -1,0 +1,45 @@
+{
+  "id": "art-510",
+  "label": "Artículo 510",
+  "heading": {
+    "text": "Presunción de dolo o culpa inexcusable",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Se presume que el Juez actúa con dolo o culpa inexcusable cuando:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-510-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "1. La resolución contraría su propio criterio sustentado anteriormente en causa similar, salvo que motive los fundamentos del cambio."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-510-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1993-07-28",
+          "norm": "original",
+          "text": [
+            "2. Resuelve en discrepancia con la opinión del Ministerio Público o en discordia, según sea el caso, en temas sobre los que existe jurisprudencia obligatoria o uniforme, o en base a fundamentos insostenibles."
+          ]
+        }
+      ]
+    }
+  ]
+}

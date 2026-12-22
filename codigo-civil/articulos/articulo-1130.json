@@ -1,0 +1,26 @@
+{
+  "id": "art-1130",
+  "label": "Artículo 1130",
+  "heading": {
+    "text": "Nulidad del pacto comisorio",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Aunque no se cumpla la obligación, el retenedor no adquiere la propiedad del bien retenido. Es nulo el pacto contrario."
+      ]
+    },
+    {
+      "from": "2025-03-03",
+      "norm": "dleg-1400",
+      "text": [
+        "Aunque no se cumpla la obligación, el retenedor no adquiere la propiedad del bien retenido. Es nulo el pacto contrario, con excepción de los casos de adjudicación del bien al acreedor pactados bajo el Decreto Legislativo que aprueba el Régimen de Garantía Mobiliaria."
+      ],
+      "note": "Se publicó en 2018, pero solo empezó a regir cuando se puso en marcha el sistema informativo de garantías mobiliarias.",
+      "heading": "Nulidad de pacto comisorio"
+    }
+  ]
+}

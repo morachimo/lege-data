@@ -1,0 +1,84 @@
+{
+  "id": "art-632",
+  "label": "Artículo 632",
+  "heading": {
+    "text": "Personas impedidas de ser miembros del Consejo de Familia",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "No pueden ser miembros del consejo:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-632-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- El tutor ni el curador."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-632-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Los que están impedidos para ser tutores o curadores."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-632-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Las personas a quienes el padre o la madre, el abuelo o la abuela hubiesen excluído de este cargo en su testamento o por escritura pública."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-632-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "4.- Los hijos de la persona que por abuso de la patria potestad de lugar a su formación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-632-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "5.- Los padres, en caso que el consejo se forme en vida de ellos, salvo lo dispuesto en el artículo 624."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "id": "art-1994",
+  "label": "Artículo 1994",
+  "heading": {
+    "text": "Causales de suspensión de la prescripción",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Se suspende la prescripción:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-1994-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Cuando los incapaces no están bajo la guarda de sus representantes legales."
+          ]
+        },
+        {
+          "from": "2018-09-05",
+          "norm": "dleg-1384",
+          "text": [
+            "1.- Cuando las personas con capacidad de ejercicio restringida contempladas en el artículo 44 incisos del 1 al 8 no cuentan con sus representantes legales."
+          ],
+          "status": "replaced",
+          "note": "La nueva redacción trata otra materia o es distinta de principio a fin, por eso no se compara con la anterior."
+        }
+      ]
+    },
+    {
+      "id": "art-1994-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Entre los cónyuges, durante la vigencia de la sociedad de gananciales."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1994-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Entre las personas comprendidas en el artículo 326."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1994-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "4.- Entre los menores y sus padres o tutores durante la patria potestad o la tutela."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1994-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "5.- Entre los incapaces y sus curadores, durante el ejercicio de la curatela."
+          ]
+        },
+        {
+          "from": "2018-09-05",
+          "norm": "dleg-1384",
+          "text": [
+            "5.- Entre las personas con capacidad de ejercicio restringida contempladas en el artículo 44 numeral 9 y las personas que le prestan apoyos necesarios, durante el ejercicio del apoyo brindado."
+          ],
+          "status": "replaced",
+          "note": "La nueva redacción trata otra materia o es distinta de principio a fin, por eso no se compara con la anterior."
+        }
+      ]
+    },
+    {
+      "id": "art-1994-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "6.- Durante el tiempo que transcurra entre la petición y el nombramiento del curador de bienes, en los casos que procede."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1994-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "7.- Entre las personas jurídicas y sus administradores, mientras éstos continúen en el ejercicio del cargo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1994-inc-8",
+      "label": "Inciso 8",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "8.- Mientras sea imposible reclamar el derecho ante un tribunal peruano."
+          ]
+        }
+      ]
+    }
+  ]
+}

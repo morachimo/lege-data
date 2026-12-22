@@ -1,0 +1,27 @@
+{
+  "id": "art-712",
+  "label": "Artículo 712",
+  "heading": {
+    "text": "Gastos de la ejecución",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1993-07-28",
+      "norm": "original",
+      "text": [
+        "Los gastos que demande la ejecución son de cargo del ejecutado y se cobran conforme al Título XV de la SECCION TERCERA de este Código."
+      ]
+    },
+    {
+      "from": "2008-06-29",
+      "norm": "dleg-1069",
+      "text": [
+        "Designada la persona que va a deshacer lo hecho y determinado su costo, sea por el presupuesto presentado por el ejecutante o por una pericia ordenada por el Juez, se proseguirá la ejecución dentro del mismo proceso, conforme a lo establecido para las obligaciones de dar suma de dinero."
+      ],
+      "status": "replaced",
+      "note": "La nueva redacción es distinta de principio a fin, por eso no se compara palabra por palabra con la anterior.",
+      "heading": "Ejecución de la obligación por un tercero"
+    }
+  ]
+}

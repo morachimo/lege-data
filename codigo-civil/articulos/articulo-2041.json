@@ -1,0 +1,39 @@
+{
+  "id": "art-2041",
+  "label": "Artículo 2041",
+  "heading": {
+    "text": "Registros de Sucesiones Intestadas",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Se inscriben en este registro las resoluciones ejecutoriadas que pongan fin al procedimiento sobre declaratoria de herederos y a los juicios contradictorios.",
+        "Son materia de anotación preventiva las demandas que, a criterio del juez, sean inscribibles."
+      ]
+    },
+    {
+      "from": "1993-07-28",
+      "norm": "dleg-768",
+      "text": [
+        "Se inscriben obligatoriamente en este registro:",
+        "1. Las solicitudes de declaración de herederos.",
+        "2. Las resoluciones firmes que ponen fin al proceso en el que se solicita la declaración.",
+        "3. La demanda y las sentencias firmes a que se refiere el Artículo 664."
+      ],
+      "note": "Rige desde que entró en vigencia el Código Procesal Civil."
+    },
+    {
+      "from": "1996-12-13",
+      "norm": "ley-26707",
+      "text": [
+        "Se inscriben obligatoriamente en este registro las actas notariales y las resoluciones judiciales ejecutoriadas que declaran a los herederos del causante. Asimismo, se inscribirán las anotaciones preventivas de la solicitud de sucesión intestada que mande el notario como las demandas que a criterio del juez, sean inscribibles."
+      ],
+      "status": "replaced",
+      "note": "La nueva redacción es distinta de principio a fin, por eso no se compara palabra por palabra con la anterior.",
+      "heading": "Actos y resoluciones inscribibles"
+    }
+  ]
+}

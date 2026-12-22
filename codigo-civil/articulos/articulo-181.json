@@ -1,0 +1,81 @@
+{
+  "id": "art-181",
+  "label": "Artículo 181",
+  "heading": {
+    "text": "Caducidad de plazo",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "El deudor pierde el derecho a utilizar el plazo:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-181-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "1.- Cuando resulta insolvente después de contraída la obligación, salvo que garantice la deuda."
+          ]
+        },
+        {
+          "from": "1993-07-28",
+          "norm": "dleg-768",
+          "text": [
+            "1.- Cuando resulta insolvente después de contraída la obligación, salvo que garantice la deuda.",
+            "Se presume la insolvencia del deudor si dentro de los quince días de su emplazamiento judicial, no garantiza la deuda o no señala bienes libres de gravamen por valor suficiente para el cumplimiento de su prestación."
+          ],
+          "note": "Rige desde que entró en vigencia el Código Procesal Civil."
+        }
+      ]
+    },
+    {
+      "id": "art-181-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "2.- Cuando no otorgue al acreedor las garantías a que se hubiese comprometido."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-181-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1984-11-14",
+          "norm": "original",
+          "text": [
+            "3.- Cuando las garantías disminuyeren por acto propio del deudor, o desaparecieren por causa no imputable a éste, a menos que sean inmediatamente sustituídas por otras equivalentes, a satisfacción del acreedor."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-181-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1993-07-28",
+        "norm": "dleg-768",
+        "text": [
+          "La pérdida del derecho al plazo por las causales indicadas en los incisos precedentes, se declara a petición del interesado y se tramita como proceso sumarísimo. Son especialmente procedentes las medidas cautelares destinadas a asegurar la satisfacción del crédito."
+        ],
+        "note": "Rige desde que entró en vigencia el Código Procesal Civil."
+      }
+    ]
+  }
+}

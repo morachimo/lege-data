@@ -1,0 +1,17 @@
+{
+  "id": "art-800",
+  "label": "Artículo 800",
+  "heading": {
+    "text": "Reviviscencia de testamento anterior",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1984-11-14",
+      "norm": "original",
+      "text": [
+        "Si el testamento que revoca uno anterior es revocado a su vez por otro posterior, reviven las disposiciones del primero, a menos que el testador exprese su voluntad contraria."
+      ]
+    }
+  ]
+}
