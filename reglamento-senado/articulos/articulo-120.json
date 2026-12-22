@@ -1,0 +1,97 @@
+{
+  "id": "art-120",
+  "label": "Artículo 120",
+  "heading": {
+    "text": "Procedimiento para el consentimiento del ingreso de tropas extranjeras con armas de guerra en el territorio de la República",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "El consentimiento del Senado para el ingreso de tropas extranjeras con armas de guerra en el territorio de la república se rige por las siguientes reglas:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-120-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) La solicitud para el ingreso de tropas extranjeras con armas de guerra, presentada por el presidente de la República, debe estar acompañada del acuerdo aprobatorio del Consejo de Ministros, debe especificar los motivos y contener la cantidad del personal militar, la relación de equipos transeúntes y el tiempo de permanencia en el territorio peruano y, de ser el caso, el carácter de urgencia."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-120-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) La comisión competente en materia de defensa nacional tiene un plazo máximo de veinte días hábiles para dictaminar. En el dictamen debe señalarse que la autorización que se solicita no afecta en forma alguna la soberanía e integridad territorial ni que constituye instalación de bases militares."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-120-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "c) El dictamen es publicado en el portal web institucional del Senado por un plazo no menor de tres días hábiles, salvo exoneración establecida en el literal g) del artículo 35."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-120-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "d) La aprobación de la autorización del Senado requiere el voto favorable de la mayoría simple de sus miembros. De aprobarse se emite la resolución legislativa correspondiente."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-120-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2026-06-25",
+        "approx": true,
+        "norm": "original",
+        "text": [
+          "Concluidas las actividades desarrolladas en el marco de la resolución legislativa de autorización de ingreso de tropas extranjeras, el ministro de Defensa presenta al Senado un informe."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

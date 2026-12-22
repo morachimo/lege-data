@@ -1,0 +1,21 @@
+{
+  "id": "art-51",
+  "label": "Artículo 51",
+  "heading": {
+    "text": "Grupos parlamentarios",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "Los grupos parlamentarios son conjuntos de diputados miembros de un mismo partido político o alianza que lograron alcanzar representación parlamentaria en la Cámara de Diputados a través del proceso de elecciones y que comparten ideas, principios o intereses comunes o afines.",
+        "No está permitida la creación de grupos parlamentarios con nomenclatura diferente a los partidos o alianzas que alcanzaron representación en el Congreso de la República."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

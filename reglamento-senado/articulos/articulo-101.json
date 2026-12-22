@@ -1,0 +1,97 @@
+{
+  "id": "art-101",
+  "label": "Artículo 101",
+  "heading": {
+    "text": "Proposiciones parlamentarias",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "Las proposiciones parlamentarias son instrumentos destinados a promover el desarrollo de los procedimientos parlamentarios. Las proposiciones parlamentarias son las siguientes:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-101-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) Proposiciones legislativas conforme al artículo 105 de la Constitución Política del Perú, para autorizar al presidente de la República para salir del país, para el ingreso de tropas al territorio nacional y para la aprobación de tratados."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-101-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) Proposiciones de resolución legislativa del Senado."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-101-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "c) Mociones de orden del día."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-101-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "d) Pedidos al Pleno."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-101-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "e) Pedidos de información."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

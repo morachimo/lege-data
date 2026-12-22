@@ -1,0 +1,19 @@
+{
+  "id": "art-42",
+  "label": "Artículo 42",
+  "heading": {
+    "text": "Periodo parlamentario",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-07-27",
+      "norm": "original",
+      "text": [
+        "El periodo parlamentario comprende desde la instalación de un nuevo Congreso de la República elegido por sufragio popular hasta la instalación del elegido en el siguiente proceso electoral. Tiene una duración ordinaria de cinco años; sin embargo, la Cámara de Diputados puede durar un tiempo menor como consecuencia de su disolución por el presidente de la República en los términos que establece el artículo 134 de la Constitución Política del Perú, en cuyo caso la nueva Cámara de Diputados elegida completa el periodo parlamentario en curso."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

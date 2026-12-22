@@ -54,7 +54,7 @@ Una entrada por cada norma que cambia el texto, con una clave corta que usan los
 
 | Clave | Qué es |
 |---|---|
-| `kind` | `constitucion`, `codigo` o `ley` (el texto original), `ley-reforma`, `decreto-legislativo`, `decreto-ley`, `decreto-supremo`, `decreto-urgencia`, `sentencia-tc`, `ley-interpretativa` |
+| `kind` | `constitucion`, `codigo` o `ley` (el texto original), `ley-reforma`, `decreto-legislativo`, `decreto-ley`, `decreto-supremo`, `decreto-urgencia`, `resolucion-legislativa`, `sentencia-tc`, `ley-interpretativa` |
 | `label` | Cómo se cita: «Ley 31988», «STC 00019-2021-PI/TC» |
 | `title` | Resumen propio de Lege, corto. No es el título oficial de la norma. |
 | `published` | Fecha de publicación en El Peruano |
@@ -161,6 +161,15 @@ Un texto único ordenado (TUO) no cambia la ley: reúne en un solo texto lo que 
 - Los párrafos numerados («20.1») y las listas («5.») se llaman «Numeral». Lo que va debajo de un numeral («20.1.1», los literales y los párrafos sin número) queda como párrafos del mismo numeral. Los principios del artículo IV tienen un nivel más (`art-iv-inc-1-4`, «Numeral 1.4»).
 - Si el párrafo inicial de un artículo aparece o desaparece con una reforma (artículo 236-A), todas las versiones van completas en `versions`.
 - Los artículos 33 y 34 estuvieron derogados entre 2008 y 2016, mientras rigió la Ley del Silencio Administrativo: su historia tiene una versión vacía en el medio.
+
+### Reglamentos del Congreso bicameral
+
+Son tres normas separadas, aprobadas el mismo día: `reglamento-congreso/` (común a las dos cámaras), `reglamento-senado/` y `reglamento-camara-diputados/`. Sus sumillas son oficiales.
+
+- Sus listas van por letras, que se llaman «Literal» (`art-2-inc-a`). Las listas numeradas dentro de un literal quedan como párrafos del literal. Si un artículo tiene dos listas (artículo 131 del reglamento de Diputados, 134 del Senado), va completo en `versions`.
+- El Reglamento del Congreso rige desde el 27 de julio de 2026, salvo su primera disposición transitoria, que rige desde el día siguiente a su publicación.
+- Los de las cámaras rigen desde el día siguiente a la publicación de los resultados de las Elecciones Generales 2026. Se toma la proclamación de diputados y senadores, publicada el 24 de junio de 2026, y la fecha lleva `approx: true` porque la norma no dice qué publicación cuenta.
+- Cada cámara modifica su reglamento con una resolución legislativa propia (`kind`: `resolucion-legislativa`).
 
 ### Preámbulo, disposiciones y declaración
 

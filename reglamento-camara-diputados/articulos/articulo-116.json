@@ -1,0 +1,159 @@
+{
+  "id": "art-116",
+  "label": "Artículo 116",
+  "heading": {
+    "text": "Procedimiento de urgencia",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "Se sujetan a este procedimiento las proposiciones legislativas presentadas por la Presidencia de la República con el carácter de urgencia, de conformidad con lo establecido en el artículo 105 de la Constitución Política del Perú, y las que acuerde la Junta de Portavoces sobre proposiciones legislativas que contengan plazos constitucionales y legales cuyo vencimiento sea inminente o las que, por su naturaleza, exijan este tratamiento.",
+        "Las proposiciones legislativas calificadas de urgencia se rigen por las siguientes reglas:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-116-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) Las proposiciones legislativas del Poder Ejecutivo deben tener anexada el acta del acuerdo de la referida urgencia."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-116-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) El plazo para dictaminar es de hasta quince días hábiles, improrrogables."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-116-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "c) La publicación del dictamen es por un día calendario."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-116-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "d) Se incorporan de oficio en la agenda del Pleno de la Cámara."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-116-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "e) Tienen preferencia en el debate."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-116-inc-f",
+      "label": "Literal f",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "f) La deliberación se desarrolla según el tiempo que establezca la Junta de Portavoces, con sujeción al principio de proporcionalidad."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-116-inc-g",
+      "label": "Literal g",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "g) Al término del debate, el presidente de la comisión dictaminadora puede presentar un nuevo texto sustitutorio, siempre que cuente con la firma de los voceros que representen por lo menos la mayoría simple de los diputados, el cual, luego de su publicación en el sistema de proyectos del portal web institucional de la Cámara, se vota en la misma sesión."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-116-inc-h",
+      "label": "Literal h",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "h) La propuesta legislativa aprobada por el Pleno de la Cámara se publica en el portal y la Presidencia de la Cámara de Diputados remite, de manera inmediata, el expediente al Senado, para su respectivo trámite."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-116-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2026-06-25",
+        "approx": true,
+        "norm": "original",
+        "text": [
+          "Las proposiciones calificadas de urgencia pueden ser exoneradas del trámite de envío a comisiones, de dictamen y de publicación del dictamen presentado con acuerdo de la Junta de Portavoces, de no menos de tres quintos de los miembros de la Cámara de Diputados allí representados.",
+          "La excepción estipulada en el párrafo anterior no se aplica para proposiciones sobre normas del Reglamento de la Cámara de Diputados, del Reglamento del Congreso de la República, sobre reforma constitucional, leyes orgánicas ni a proposiciones sobre materia tributaria o presupuestal, las cuales se tramitan por su respectivo procedimiento legislativo."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

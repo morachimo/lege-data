@@ -1,0 +1,68 @@
+{
+  "id": "art-169",
+  "label": "Artículo 169",
+  "heading": {
+    "text": "Apremios",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "Las comisiones de investigación pueden utilizar los siguientes apremios:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-169-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) Solicitar que la persona citada sea conducida por la fuerza pública cuando no comparezca en el día y la hora señalados, o se resista a exhibir o entregar documentos que tenga en su poder y que sean necesarios para el esclarecimiento de los hechos investigados."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-169-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) Solicitar que se autorice el allanamiento de domicilios y locales para practicar incautación de libros, archivos, documentos y registros que guarden relación con el objeto de la investigación."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-169-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2026-06-25",
+        "approx": true,
+        "norm": "original",
+        "text": [
+          "Las solicitudes para que se practiquen los apremios se presentan ante el juez especializado en lo penal, quien accede a la petición y ordena que se realice por el mérito de la solicitud y previa evaluación de los argumentos presentados por la comisión de investigación.",
+          "En el supuesto contemplado en el literal a), siempre que la persona citada no se presente al segundo llamado de la comisión, el juez puede dictar, a solicitud expresa de esta, orden de captura contra el citado, a fin de hacer efectivo el requerimiento de la comisión de investigación. Al hacerse efectiva la orden de captura, la Policía Nacional del Perú pone al detenido a disposición del juez penal de turno e informa inmediatamente, por cualquier medio, al presidente de la comisión de investigación para que, bajo responsabilidad, se realice en un plazo no mayor de cuarenta y ocho horas la sesión en la que se proporcione el testimonio requerido."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

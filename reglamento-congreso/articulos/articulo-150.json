@@ -1,0 +1,78 @@
+{
+  "id": "art-150",
+  "label": "Artículo 150",
+  "heading": {
+    "text": "Inhibición y recusación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-07-27",
+      "norm": "original",
+      "text": [
+        "Los miembros de la comisión de ética parlamentaria no pueden participar en el proceso de investigación y deben abstenerse de intervenir en los actos procesales o de emitir su voto cuando ocurra alguna de las siguientes circunstancias:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-150-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "a) Sean parte de los hechos denunciados."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-150-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "b) Tengan parentesco hasta el cuarto grado de consanguinidad o segundo de afinidad con el denunciante o con el denunciado."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-150-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "c) Tengan conflicto de intereses con los involucrados en la investigación."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-150-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2026-07-27",
+        "norm": "original",
+        "text": [
+          "Los miembros de la comisión que hubieran denunciado el hecho a investigarse y que no se encuentren en los supuestos señalados en el párrafo precedente pueden intervenir en el proceso, absteniéndose solo de emitir su voto.",
+          "El denunciado puede recusar a cualquier miembro de la comisión cuando considere que ha incurrido en alguna de las causales de inhibición, hasta antes de que la comisión proceda a votar el informe. La comisión evalúa la recusación oportunamente."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

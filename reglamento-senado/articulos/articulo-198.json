@@ -1,0 +1,97 @@
+{
+  "id": "art-198",
+  "label": "Artículo 198",
+  "heading": {
+    "text": "Parámetros de idoneidad",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "La idoneidad debe ser apreciada tanto por quien propone como por quien designa, elige o ratifica al funcionario público. En consecuencia, no pueden ser considerados candidatos idóneos los siguientes:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-198-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) Los condenados por sentencia firme por la comisión de delitos dolosos."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-198-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) Los inhabilitados o suspendidos para ejercer función pública por sentencia judicial firme condenatoria o por resolución legislativa del Congreso o del Senado."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-198-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "c) Los que se encuentren con sanciones registradas en el Registro Nacional de Sanciones contra Servidores Civiles establecido en el artículo 242 de la Ley 27444, Ley del Procedimiento Administrativo General."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-198-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "d) Los que se encuentren inscritos en el Registro de Deudores Alimentarios Morosos establecido por la Ley 28970, Ley que crea el Registro de Deudores Alimentarios Morosos."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-198-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "e) Los que se encuentren registrados en el Registro de Deudores de Reparaciones Civiles establecido por la Ley 30353, Ley que crea el Registro de Deudores de Reparaciones Civiles (REDERECI)."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

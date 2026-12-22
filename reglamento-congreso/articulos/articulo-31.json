@@ -1,0 +1,105 @@
+{
+  "id": "art-31",
+  "label": "Artículo 31",
+  "heading": {
+    "text": "Estructura orgánica del Congreso de la República",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-07-27",
+      "norm": "original",
+      "text": [
+        "El Congreso de la República, que reúne a senadores y diputados, tiene la siguiente estructura orgánica:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-31-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "a) El Pleno del Congreso de la República"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-31-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "b) La Presidencia del Congreso de la República"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-31-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "c) La Mesa Directiva del Congreso de la República"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-31-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "d) La Junta de Portavoces Conjunta"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-31-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "e) La Comisión Directiva del Congreso de la República"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-31-inc-f",
+      "label": "Literal f",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "f) La Comisión Bicameral de Presupuesto y de la Cuenta General de la República."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

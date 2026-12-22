@@ -1,0 +1,82 @@
+{
+  "id": "art-168",
+  "label": "Artículo 168",
+  "heading": {
+    "text": "Procedimiento de control sobre los decretos de urgencia",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "El control parlamentario sobre los decretos de urgencia se realiza de acuerdo con las siguientes reglas:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-168-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) Dentro de las veinticuatro horas posteriores a la publicación del decreto de urgencia, el presidente de la República da cuenta por escrito al Senado, adjuntando copia del referido decreto de urgencia y su exposición de motivos. El incumplimiento de este plazo por parte del presidente de la República no impide el control parlamentario con arreglo a la presente norma."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-168-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) Recibido el oficio, a más tardar el día hábil siguiente, el presidente del Senado envía el expediente a la Comisión de Control Político sobre los Actos Normativos del Poder Ejecutivo y Regímenes de Excepción, para su estudio y dictamen."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-168-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "c) El dictamen se publica en el portal web institucional del Senado."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-168-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "d) Los dictámenes que concluyen que los decretos de urgencia cumplen con los parámetros de control establecidos en el artículo 167 son puestos en conocimiento de la Junta de Portavoces, con lo cual concluye el procedimiento de control."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

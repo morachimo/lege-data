@@ -1,0 +1,82 @@
+{
+  "id": "art-175",
+  "label": "Artículo 175",
+  "heading": {
+    "text": "Etapas del procedimiento de acusación constitucional en la Cámara de Diputados",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "El procedimiento de acusación constitucional en la Cámara de Diputados se desarrolla en las siguientes etapas:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-175-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) La etapa de calificación, que inicia con la presentación de la denuncia constitucional y finaliza con la aprobación del informe de calificación respectivo."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-175-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) La etapa de investigación, que inicia con el otorgamiento del plazo de investigación y finaliza cuando se da término a la audiencia respectiva. En esta etapa se inicia el plazo para emitir la propuesta de informe final."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-175-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "c) La presentación del informe final, que inicia con el otorgamiento de plazo para presentar la propuesta de informe final y finaliza con la votación respectiva en la Cámara de Diputados. En esta etapa se nombra a la comisión acusadora señalada en el artículo 188."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-175-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2026-06-25",
+        "approx": true,
+        "norm": "original",
+        "text": [
+          "Los plazos en todas las etapas se computan a partir del día siguiente de la notificación más el término de la distancia, de ser el caso."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

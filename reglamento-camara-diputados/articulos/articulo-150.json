@@ -1,0 +1,20 @@
+{
+  "id": "art-150",
+  "label": "Artículo 150",
+  "heading": {
+    "text": "Envío al archivo",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "Cuando el Pleno de la Cámara de Diputados rechaza la propuesta legislativa, se envía al archivo. No puede presentarse la misma proposición u otra que verse sobre idéntica materia hasta el siguiente periodo anual de sesiones, salvo que lo acuerde la mitad más uno del número legal de diputados."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

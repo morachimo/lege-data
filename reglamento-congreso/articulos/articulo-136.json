@@ -1,0 +1,68 @@
+{
+  "id": "art-136",
+  "label": "Artículo 136",
+  "heading": {
+    "text": "Calificación de la denuncia",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-07-27",
+      "norm": "original",
+      "text": [
+        "Luego de presentada la denuncia, la Comisión de Ética Parlamentaria tiene un plazo de hasta quince días hábiles para determinar si el hecho denunciado amerita el inicio de una investigación. Dicho plazo puede prorrogarse por única vez con el voto favorable de la mayoría de los miembros de la comisión, atendiendo a la complejidad de la indagación o al número de denunciados. La prórroga no puede exceder de cinco días hábiles adicionales.",
+        "Para tal efecto, la comisión procede a realizar la indagación preliminar sobre el hecho denunciado, realizando las acciones que considere necesarias para el mejor conocimiento de los hechos; además, puede citar a las partes, así como proponer un acuerdo conciliatorio de conformidad con lo dispuesto en el artículo 143. La etapa de indagación es reservada.",
+        "Culminado el periodo de indagación preliminar, se verifica:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-136-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "a) Si el hecho denunciado infringe la ética parlamentaria."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-136-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "b) Si los indicios o las pruebas presentadas u ofrecidas permiten llevar a cabo la investigación."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-136-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2026-07-27",
+        "norm": "original",
+        "text": [
+          "Las denuncias que no contengan una relación lógica entre el petitorio y su fundamentación son declaradas improcedentes.",
+          "Culminado el plazo de indagación preliminar, se pone en conocimiento del Pleno de la Comisión de Ética Parlamentaria el informe de calificación respectivo.",
+          "La comisión, con la votación de la mayoría simple de sus miembros, dispone el inicio de la investigación.",
+          "Cuando la comisión inicia una investigación de oficio, se pronuncia sobre el cumplimiento de los requisitos señalados en los literales a) y b) del párrafo tercero del presente artículo."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "disposicion-complementaria-final-2",
+  "label": "Segunda disposición complementaria final",
+  "heading": {
+    "text": "Límite presupuestal",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-07-27",
+      "norm": "original",
+      "text": [
+        "La implementación de las cámaras legislativas se financia con cargo al presupuesto institucional del Congreso de la República. El presupuesto institucional del Congreso de la República no puede sobrepasar el 0.6 % del Presupuesto General de la República."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

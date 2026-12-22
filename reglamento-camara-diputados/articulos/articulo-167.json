@@ -1,0 +1,69 @@
+{
+  "id": "art-167",
+  "label": "Artículo 167",
+  "heading": {
+    "text": "Comparecencia",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "Las autoridades, los funcionarios, los servidores públicos y cualquier persona están en la obligación de comparecer ante las comisiones de investigación y proporcionar las informaciones testimoniales y documentarias que requieran. Los requerimientos para comparecer se formulan mediante oficio, cédula o citación pública; deben constar los datos necesarios para que la persona citada conozca del apercibimiento y de las responsabilidades en que pudiera incurrir en caso de resistencia.",
+        "El requerimiento a las personas jurídicas se entiende dirigido a quien sea su representante legal.",
+        "Quienes comparezcan ante las comisiones de investigación tienen los siguientes derechos:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-167-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) Ser informados con anticipación sobre el asunto que motiva su concurrencia. Pueden acudir a ellas en compañía de un abogado."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-167-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) Tienen derecho de solicitar copia de la transcripción de su intervención. Si por alguna razón no fuera grabada, pueden solicitar copia de la parte del acta que corresponda."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-167-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "c) Las personas que deban comparecer y se encuentren fuera de la capital de la República o del país, tienen derecho al reembolso de pasajes y viáticos por cuenta de la Cámara de Diputados, salvo que los diputados se trasladen al lugar donde aquellas se encuentren."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

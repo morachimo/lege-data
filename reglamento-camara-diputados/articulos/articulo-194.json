@@ -1,0 +1,82 @@
+{
+  "id": "art-194",
+  "label": "Artículo 194",
+  "heading": {
+    "text": "Vacancia por permanente incapacidad física",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "En caso de permanente incapacidad física del presidente de la República que impida el ejercicio del cargo, el Pleno del Congreso puede declarar la vacancia conforme al siguiente procedimiento:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-194-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) Se inicia el procedimiento mediante moción de orden del día firmada por no menos del 30 % del número legal de diputados. El oficial mayor de la Cámara de Diputados remite este documento a las instituciones que conforman la junta médica, la cual está integrada por cinco miembros: tres médicos de la más alta calidad científica designados por el Colegio Médico del Perú, un médico especializado del Instituto de Medicina Legal y el médico tratante."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-194-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) El Pleno de la Cámara de Diputados se reúne en un plazo no mayor de dos días hábiles de presentada la solicitud o moción de orden del día para convocar a la junta médica que certifica, mediante informe, la incapacidad física permanente en un plazo máximo de cinco días hábiles de convocada."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-194-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "c) Presentado el informe, el presidente de la Cámara de Diputados convoca a sesión del Pleno el día hábil siguiente para debatir y votar la vacancia por incapacidad física."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-194-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "d) El acuerdo que declara la vacancia de la Presidencia de la República por la causal prevista en este artículo requiere una votación favorable de la mitad más uno del número legal de diputados. Una vez adoptado el acuerdo, se remite al Senado para la continuación del trámite."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

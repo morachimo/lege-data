@@ -1,0 +1,97 @@
+{
+  "id": "art-117",
+  "label": "Artículo 117",
+  "heading": {
+    "text": "Beneficios y exoneraciones tributarias y tratamiento tributario especial",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "El procedimiento para la aprobación de las propuestas legislativas sobre beneficios y exoneraciones tributarias o el tratamiento tributario especial en determinada zona del país remitidas por la Cámara de Diputados se rigen por el procedimiento legislativo ordinario previsto para el Senado en este reglamento, con las siguientes características:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-117-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) Para la aprobación de la propuesta legislativa en la comisión dictaminadora se solicita informe previo documental y, de ser el caso, informe oral del ministro de Economía y Finanzas, aun cuando la iniciativa haya sido presentada por el Poder Ejecutivo."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-117-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) La presidencia de la comisión dictaminadora o, alternativamente, la Mesa Directiva puede solicitar la participación del ministro de Economía y Finanzas en el debate en el Pleno para aclarar cualquier aspecto de la propuesta legislativa contenida en el dictamen."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-117-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "c) La aprobación en el Pleno de las propuestas legislativas de índole tributaria referidas a beneficios o exoneraciones requiere de la votación favorable de más de la mitad del número legal de miembros del Senado."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-117-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "d) La aprobación en el Pleno de las propuestas legislativas de índole tributaria referidas a establecer selectiva y temporalmente un tratamiento tributario especial en determinada zona del país requiere la votación favorable de los dos tercios del número legal de miembros del Senado."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-117-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2026-06-25",
+        "approx": true,
+        "norm": "original",
+        "text": [
+          "Estas reglas se aplican también para las propuestas legislativas remitidas por la Cámara de Diputados de modificación o derogación de leyes referidas a beneficios o exoneraciones tributarias o de tratamiento tributario especial en determinada zona del país."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

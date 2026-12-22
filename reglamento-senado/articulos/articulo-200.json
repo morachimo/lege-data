@@ -1,0 +1,128 @@
+{
+  "id": "art-200",
+  "label": "Artículo 200",
+  "heading": {
+    "text": "Elección del defensor del pueblo",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "La elección del defensor del pueblo se realiza conforme a las normas del numeral 2 del artículo 102-A y en el artículo 161 de la Constitución Política del Perú, el presente reglamento y la respectiva ley orgánica.",
+        "El procedimiento se rige por los siguientes parámetros:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-200-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) La elección del defensor del pueblo se efectúa dentro de los sesenta días calendario anteriores a la conclusión del mandato. El defensor del pueblo cesa por el vencimiento del plazo de designación, siempre que haya sido elegido su sucesor."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-200-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) La Comisión de Procedimientos Especiales dispone que se publique en el portal web institucional del Senado la convocatoria para la presentación de propuestas de los grupos parlamentarios y de la ciudadanía en general para el cargo de defensor del pueblo, presentadas con las respectivas hojas de vida, otorgando un plazo de diez días hábiles para que los ciudadanos formulen tachas contra los candidatos, debidamente motivadas y probadas documentalmente, bajo responsabilidad. Resuelve las tachas presentadas en el plazo máximo de diez días hábiles; estas decisiones son motivadas e inapelables. Cita en un plazo no mayor de tres días hábiles a los candidatos para la entrevista personal sobre su trayectoria personal, académica y profesional, entre otros temas."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-200-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "c) La comisión presenta el informe que contiene la propuesta de selección de los candidatos para el cargo de defensor del pueblo, en un plazo de veinte días hábiles. Se publica en el portal web institucional del Senado."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-200-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "d) El presidente del Senado convoca a sesión del Pleno en el término no inferior a cinco días de presentado el informe para que se proceda a la elección del defensor del pueblo."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-200-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "e) En sesión del Pleno del Senado se debate y vota la propuesta contenida en el informe presentado por la comisión. La votación se efectúa, candidato por candidato, en el orden que presente la Comisión. Una vez conseguida la mayoría de los dos tercios del número legal de miembros del Senado, queda realizada la elección."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-200-inc-f",
+      "label": "Literal f",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "f) La elección del defensor del pueblo se formaliza mediante resolución legislativa del Senado."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-200-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2026-06-25",
+        "approx": true,
+        "norm": "original",
+        "text": [
+          "En caso de que no se alcance la mencionada mayoría, la comisión procede en un plazo máximo de diez días hábiles a formular sucesivas propuestas hasta lograr la elección."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

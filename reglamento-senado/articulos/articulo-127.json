@@ -1,0 +1,67 @@
+{
+  "id": "art-127",
+  "label": "Artículo 127",
+  "heading": {
+    "text": "Procedimiento según resultado de la votación en la primera legislatura ordinaria",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "La votación alcanzada en el Senado determina la continuación del trámite de la reforma constitucional de acuerdo con lo siguiente:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-127-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) Si la Cámara de Diputados aprobó la reforma constitucional por mayoría absoluta de sus miembros y el Senado la aprueba con mayoría absoluta del número legal de senadores, la reforma constitucional prosigue su trámite para la ratificación mediante referéndum."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-127-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) Si la Cámara de Diputados aprobó la reforma constitucional por una votación favorable superior a los dos tercios del número legal de sus miembros y el Senado la aprueba con una votación favorable superior a los dos tercios del número legal de senadores, la reforma constitucional prosigue el trámite para su ratificación en la siguiente legislatura ordinaria sucesiva en la Cámara de Diputados y en el Senado, respectivamente."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-127-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "c) Si el Senado no alcanza la votación dispuesta en los literales a) o b), respectivamente, la iniciativa de reforma constitucional se archiva."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

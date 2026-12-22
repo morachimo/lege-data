@@ -1,0 +1,98 @@
+{
+  "id": "art-97",
+  "label": "Artículo 97",
+  "heading": {
+    "text": "Definición y clases de procedimientos parlamentarios",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "Los procedimientos parlamentarios son el conjunto de actos sucesivos e integrados que se realizan conforme al mandato de la Constitución Política del Perú, para promover el debate y los acuerdos de la Cámara destinados a aprobar proposiciones legislativas y no legislativas, y a realizar actos de control político, de conformidad con lo dispuesto en el artículo 102-B de la Constitución Política del Perú, y en lo previsto en el presente reglamento.",
+        "Los procedimientos parlamentarios son los siguientes:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-97-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) Procedimiento legislativo."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-97-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) Procedimiento de control político."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-97-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "c) Procedimiento de acusación constitucional."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-97-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "d) Procedimientos especiales. Comprende la presentación del informe anual del defensor del pueblo y los demás informes que se le soliciten, y el control que regula el cumplimiento de la Ley 27806, Ley de Transparencia y Acceso a la Información Pública."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-97-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2026-06-25",
+        "approx": true,
+        "norm": "original",
+        "text": [
+          "El trámite documentario se realiza a través de medios virtuales y tecnológicos establecidos para tal fin, salvo que por razones de inmediatez o imposibilidad técnica se determine la utilización de medios alternativos o físicos, garantizando en todo momento la continuidad, legalidad y transparencia del procedimiento."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

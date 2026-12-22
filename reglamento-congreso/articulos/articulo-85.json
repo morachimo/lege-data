@@ -1,0 +1,66 @@
+{
+  "id": "art-85",
+  "label": "Artículo 85",
+  "heading": {
+    "text": "Técnicas de coordinación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-07-27",
+      "norm": "original",
+      "text": [
+        "Para los fines establecidos en los artículos 83 y 84, los órganos parlamentarios pueden emplear las siguientes técnicas:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-85-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "a) Las conferencias. Son espacios de coordinación entre los miembros de los órganos parlamentarios de ambas cámaras para el tratamiento e información de asuntos de interés del Estado, del Congreso de la República, de las cámaras y de sus órganos parlamentarios.",
+            "Existen conferencias de carácter obligatorio y de carácter facultativo, conforme a los supuestos y procedimientos que establezcan los reglamentos de cada cámara. La asistencia de los convocados a las conferencias es obligatoria, sin que ello suponga la obligación de adoptar acuerdos.",
+            "Pueden participar, por invitación, otros funcionarios públicos o terceros relacionados con el asunto o asuntos materia de la conferencia.",
+            "El desarrollo de las conferencias se sujeta, en lo que corresponda, a las reglas de las sesiones."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-85-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "b) Las reuniones periódicas. Son espacios en los que los órganos parlamentarios pueden reunirse para tratar asuntos comunes a estos."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-85-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "c) Otros mecanismos de coordinación entre cámaras."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

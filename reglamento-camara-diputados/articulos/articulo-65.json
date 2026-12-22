@@ -1,0 +1,20 @@
+{
+  "id": "art-65",
+  "label": "Artículo 65",
+  "heading": {
+    "text": "Verificación del quórum para inicio de la sesión",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "En la fecha y la hora señaladas para que se realice la sesión, el presidente ordena que se verifique el quórum. Si este es conforme, anuncia que hay quórum en la sala y procede a iniciar la sesión. De no haber quórum en la sala, el presidente lo anuncia y suspende la sesión, convocando para nueva hora o fecha y ordenando la publicación de los nombres de los diputados que, con su ausencia, han impedido que se realice la sesión. De esta lista solo son excluidos los diputados que se encuentren de licencia o en sesión de comisión con la debida autorización."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

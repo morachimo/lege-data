@@ -1,0 +1,105 @@
+{
+  "id": "art-77",
+  "label": "Artículo 77",
+  "heading": {
+    "text": "Aprobación de la Cuenta General de la República",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-07-27",
+      "norm": "original",
+      "text": [
+        "La Cuenta General de la República se aprueba conforme a las siguientes reglas:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-77-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "a) El presidente del Congreso convoca a sesión a los senadores y diputados, conforme a las reglas establecidas en el presente reglamento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-77-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "b) Luego de la sustentación del dictamen por parte del presidente de la Comisión Bicameral, se procede al debate con la intervención únicamente de los voceros de los grupos parlamentarios, a fin de fijar posición sobre la materia."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-77-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "c) El Congreso de la República se pronuncia en un plazo que vence el 30 de noviembre."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-77-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "d) Si el Congreso de la República no se pronuncia en el plazo señalado, el dictamen de la Comisión Bicameral se remite al Poder Ejecutivo dentro de los quince días calendario siguientes para que la promulgue por decreto legislativo."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-77-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "e) El plazo para la promulgación por el Poder Ejecutivo es dentro de los quince días calendario siguientes de recibido el dictamen."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-77-inc-f",
+      "label": "Literal f",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "f) Si el Congreso aprueba el dictamen negativo emitido por la Comisión Bicameral, comunica dicho acuerdo al presidente de la República."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

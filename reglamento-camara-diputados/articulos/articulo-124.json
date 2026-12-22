@@ -1,0 +1,52 @@
+{
+  "id": "art-124",
+  "label": "Artículo 124",
+  "heading": {
+    "text": "Procedimiento según el resultado de la votación en la Cámara de Diputados en la primera legislatura ordinaria",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "La votación alcanzada en la Cámara de Diputados determina la forma de continuación del trámite de aprobación de la reforma constitucional, conforme a lo siguiente:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-124-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) Si se consigue el voto favorable superior a la mayoría absoluta del número legal de miembros de la Cámara de Diputados, se remite al Senado, donde se requiere igual o mayor votación para su ratificación mediante referéndum."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-124-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) Si se aprueba con el voto de un número superior a los dos tercios del número legal de miembros de la Cámara de Diputados, se envía al Senado, donde se requiere igual o mayor votación para que se configure su aprobación en primera legislatura, siempre que la votación en ambas cámaras se hubiera realizado en la misma legislatura ordinaria."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

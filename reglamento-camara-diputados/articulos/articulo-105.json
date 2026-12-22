@@ -1,0 +1,67 @@
+{
+  "id": "art-105",
+  "label": "Artículo 105",
+  "heading": {
+    "text": "Procedimientos legislativos especiales",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "Los procedimientos legislativos especiales se rigen por las normas del procedimiento legislativo ordinario, en lo que les resulta aplicable, con las singularidades establecidas en este capítulo. Se aplican a las siguientes proposiciones legislativas:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-105-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) Las remitidas por el Poder Ejecutivo con el carácter de urgencia y las que acuerde la Junta de Portavoces."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-105-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) Las referidas a leyes sobre beneficios o exoneraciones de índole tributario y las que establezcan selectiva y temporalmente un tratamiento tributario especial en determinada zona del país."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-105-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "c) Las relativas a la aprobación, modificación y derogación de las normas del presente reglamento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

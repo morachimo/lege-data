@@ -1,0 +1,82 @@
+{
+  "id": "art-161",
+  "label": "Artículo 161",
+  "heading": {
+    "text": "Conformación e instalación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "La Cámara de Diputados puede iniciar investigaciones sobre cualquier asunto de interés público. La investigación se orienta al esclarecimiento de hechos, de acuerdo con las siguientes reglas:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-161-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) Las comisiones de investigación se constituyen por solicitud presentada por un grupo parlamentario mediante moción de orden del día. Para su admisión a debate se requiere el voto aprobatorio del 35 % de los miembros de la Cámara de Diputados. Se aprueba con el 45 % de votos."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-161-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) La integran entre cinco y nueve diputados, propuestos por el presidente de la Cámara, respetando, hasta donde sea posible, los principios de pluralidad y proporcionalidad de los grupos parlamentarios. A fin de garantizar el debido proceso, no la integran quienes hayan solicitado su constitución."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-161-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "c) La comisión se instala dentro de los cinco días posteriores a la comunicación que reciban los miembros que la integran. La comunicación contiene el acuerdo del Pleno de la Cámara sobre el asunto de interés público materia de la investigación, que delimita su competencia y el plazo otorgado por el Pleno."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-161-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "d) La Mesa Directiva de la Cámara de Diputados puede disponer que se contrate a profesionales y técnicos especializados para que apoyen el trabajo de las comisiones de investigación, así como los servicios necesarios. La solicitud la hace el presidente de la comisión con acuerdo de sus miembros. Debe fundamentar el pedido en forma adecuada."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

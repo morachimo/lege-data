@@ -1,0 +1,501 @@
+{
+  "id": "reglamento-congreso",
+  "title": "Reglamento del Congreso de la República del Perú",
+  "subtitle": "Resolución Legislativa del Congreso 004-2025-2026-CR",
+  "published": "2025-11-13",
+  "inForce": "2025-11-14",
+  "checked": "2026-12-22",
+  "about": "Es el reglamento común a las dos cámaras. Reemplazó al del Congreso unicameral. El Senado y la Cámara de Diputados tienen, además, su propio reglamento.",
+  "structure": [
+    {
+      "id": "titulo-preliminar",
+      "kind": "titulo",
+      "label": "Título Preliminar",
+      "heading": "Principios generales",
+      "articles": [
+        "i",
+        "ii",
+        "iii",
+        "iv",
+        "v",
+        "vi",
+        "vii",
+        "viii",
+        "ix",
+        "x",
+        "xi",
+        "xii",
+        "xiii"
+      ]
+    },
+    {
+      "id": "titulo-1",
+      "kind": "titulo",
+      "label": "Título I",
+      "heading": "Disposiciones generales",
+      "children": [
+        {
+          "id": "titulo-1-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Sistema bicameral, atribuciones y funciones",
+          "articles": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11"
+          ]
+        },
+        {
+          "id": "titulo-1-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Proceso de constitución del Congreso de la República",
+          "articles": [
+            "12",
+            "13",
+            "14",
+            "15"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-2",
+      "kind": "titulo",
+      "label": "Título II",
+      "heading": "Estatuto de los representantes del Congreso de la República",
+      "children": [
+        {
+          "id": "titulo-2-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Denominación, mandato representativo y garantías de la función",
+          "articles": [
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25"
+          ]
+        },
+        {
+          "id": "titulo-2-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Derechos y deberes funcionales, régimen disciplinario y reemplazo por el accesitario",
+          "articles": [
+            "26",
+            "27",
+            "28",
+            "29"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-3",
+      "kind": "titulo",
+      "label": "Título III",
+      "heading": "Organización del Congreso de la República",
+      "children": [
+        {
+          "id": "titulo-3-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Estructura orgánica del Congreso bicameral",
+          "articles": [
+            "30",
+            "31",
+            "32",
+            "33",
+            "34",
+            "35",
+            "36",
+            "37",
+            "38"
+          ]
+        },
+        {
+          "id": "titulo-3-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Grupos parlamentarios",
+          "articles": [
+            "39",
+            "40",
+            "41"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-4",
+      "kind": "titulo",
+      "label": "Título IV",
+      "heading": "Funcionamiento del Congreso de la República",
+      "children": [
+        {
+          "id": "titulo-4-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Periodos, sesiones, quórum",
+          "articles": [
+            "42",
+            "43",
+            "44",
+            "45",
+            "46",
+            "47",
+            "48",
+            "49",
+            "50",
+            "51",
+            "52",
+            "53",
+            "54",
+            "55",
+            "56",
+            "57",
+            "58"
+          ]
+        },
+        {
+          "id": "titulo-4-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Sesiones ordinarias del Pleno del Congreso",
+          "articles": [
+            "59",
+            "60",
+            "61"
+          ]
+        },
+        {
+          "id": "titulo-4-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "Votaciones en el Pleno del Congreso",
+          "articles": [
+            "62",
+            "63",
+            "64"
+          ]
+        },
+        {
+          "id": "titulo-4-cap-4",
+          "kind": "capitulo",
+          "label": "Capítulo IV",
+          "heading": "Planteamiento de cuestiones y reglas de orden en las sesiones",
+          "articles": [
+            "65",
+            "66",
+            "67"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-5",
+      "kind": "titulo",
+      "label": "Título V",
+      "heading": "Procedimientos parlamentarios del Congreso de la República",
+      "children": [
+        {
+          "id": "titulo-5-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Procedimiento de aprobación de las leyes de presupuesto, de endeudamiento y de equilibrio financiero",
+          "articles": [
+            "68",
+            "69",
+            "70",
+            "71",
+            "72"
+          ]
+        },
+        {
+          "id": "titulo-5-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Procedimiento de aprobación de créditos suplementarios, transferencias de partidas y habilitaciones",
+          "articles": [
+            "73"
+          ]
+        },
+        {
+          "id": "titulo-5-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "Procedimiento de aprobación de la cuenta general de la República",
+          "articles": [
+            "74",
+            "75",
+            "76",
+            "77"
+          ]
+        },
+        {
+          "id": "titulo-5-cap-4",
+          "kind": "capitulo",
+          "label": "Capítulo IV",
+          "heading": "Procedimiento de las proposiciones legislativas sobre el Reglamento del Congreso de la República",
+          "articles": [
+            "78",
+            "79",
+            "80"
+          ]
+        },
+        {
+          "id": "titulo-5-cap-5",
+          "kind": "capitulo",
+          "label": "Capítulo V",
+          "heading": "Observaciones del presidente de la República a las autógrafas de ley",
+          "articles": [
+            "81",
+            "82"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-6",
+      "kind": "titulo",
+      "label": "Título VI",
+      "heading": "Coordinación entre las cámaras",
+      "children": [
+        {
+          "id": "titulo-6-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Relaciones y técnicas de coordinación",
+          "articles": [
+            "83",
+            "84",
+            "85"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-7",
+      "kind": "titulo",
+      "label": "Título VII",
+      "heading": "Comisión Permanente",
+      "children": [
+        {
+          "id": "titulo-7-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Conformación, funcionamiento y atribuciones",
+          "articles": [
+            "86",
+            "87",
+            "88",
+            "89",
+            "90",
+            "91",
+            "92"
+          ]
+        },
+        {
+          "id": "titulo-7-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Delegación de facultades a la Comisión Permanente del Congreso",
+          "articles": [
+            "93",
+            "94",
+            "95"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-8",
+      "kind": "titulo",
+      "label": "Título VIII",
+      "heading": "Asuntos interparlamentarios",
+      "articles": [
+        "96",
+        "97",
+        "98",
+        "99",
+        "100"
+      ]
+    },
+    {
+      "id": "titulo-9",
+      "kind": "titulo",
+      "label": "Título IX",
+      "heading": "Administración parlamentaria",
+      "articles": [
+        "101",
+        "102",
+        "103",
+        "104",
+        "105",
+        "106",
+        "107",
+        "108",
+        "109",
+        "110",
+        "111",
+        "112",
+        "113"
+      ]
+    },
+    {
+      "id": "titulo-10",
+      "kind": "titulo",
+      "label": "Título X",
+      "heading": "Ética parlamentaria",
+      "children": [
+        {
+          "id": "titulo-10-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Disposiciones generales",
+          "articles": [
+            "114",
+            "115",
+            "116"
+          ]
+        },
+        {
+          "id": "titulo-10-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Principios y normas de conducta en el ejercicio del cargo parlamentario",
+          "articles": [
+            "117",
+            "118",
+            "119",
+            "120"
+          ]
+        },
+        {
+          "id": "titulo-10-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "Rendición de cuentas del trabajo parlamentario",
+          "articles": [
+            "121",
+            "122"
+          ]
+        },
+        {
+          "id": "titulo-10-cap-4",
+          "kind": "capitulo",
+          "label": "Capítulo IV",
+          "heading": "Viajes oficiales, donaciones y uso de bienes y servicios",
+          "articles": [
+            "123",
+            "124",
+            "125"
+          ]
+        },
+        {
+          "id": "titulo-10-cap-5",
+          "kind": "capitulo",
+          "label": "Capítulo V",
+          "heading": "Relaciones interparlamentarias y con el personal",
+          "articles": [
+            "126",
+            "127",
+            "128"
+          ]
+        },
+        {
+          "id": "titulo-10-cap-6",
+          "kind": "capitulo",
+          "label": "Capítulo VI",
+          "heading": "Comisiones de ética parlamentaria",
+          "articles": [
+            "129",
+            "130",
+            "131"
+          ]
+        },
+        {
+          "id": "titulo-10-cap-7",
+          "kind": "capitulo",
+          "label": "Capítulo VII",
+          "heading": "Procedimiento de investigación",
+          "articles": [
+            "132",
+            "133",
+            "134",
+            "135",
+            "136",
+            "137",
+            "138",
+            "139",
+            "140",
+            "141",
+            "142",
+            "143",
+            "144",
+            "145",
+            "146",
+            "147",
+            "148",
+            "149",
+            "150",
+            "151",
+            "152"
+          ]
+        },
+        {
+          "id": "titulo-10-cap-8",
+          "kind": "capitulo",
+          "label": "Capítulo VIII",
+          "heading": "Procedimiento de consultas",
+          "articles": [
+            "153"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "disposiciones-complementarias-finales",
+      "kind": "disposiciones",
+      "heading": "Disposiciones complementarias finales",
+      "disposiciones": [
+        "disposicion-complementaria-final-1",
+        "disposicion-complementaria-final-2",
+        "disposicion-complementaria-final-3"
+      ]
+    },
+    {
+      "id": "disposiciones-complementarias-transitorias",
+      "kind": "disposiciones",
+      "heading": "Disposiciones complementarias transitorias",
+      "disposiciones": [
+        "disposicion-complementaria-transitoria-1",
+        "disposicion-complementaria-transitoria-2",
+        "disposicion-complementaria-transitoria-3"
+      ]
+    },
+    {
+      "id": "disposiciones-complementarias-derogatorias",
+      "kind": "disposiciones",
+      "heading": "Disposición complementaria derogatoria",
+      "disposiciones": [
+        "disposicion-complementaria-derogatoria-1"
+      ]
+    }
+  ]
+}

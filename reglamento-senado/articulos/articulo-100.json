@@ -1,0 +1,97 @@
+{
+  "id": "art-100",
+  "label": "Artículo 100",
+  "heading": {
+    "text": "Definición y clases de procedimientos parlamentarios",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "Los procedimientos parlamentarios son el conjunto de actos sucesivos e integrados que se realizan conforme al mandato de la Constitución Política del Perú, para revisar, debatir y aprobar proposiciones legislativas, realizar actos de control político y de elección, designación, ratificación y remoción de altos funcionarios del Estado. Los procedimientos parlamentarios son los siguientes:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-100-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) Procedimiento legislativo"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-100-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) Procedimientos del control político"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-100-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "c) Procedimientos especiales"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-100-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "d) Procedimiento de acusación constitucional."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-100-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2026-06-25",
+        "approx": true,
+        "norm": "original",
+        "text": [
+          "El trámite documentario se realiza a través de medios virtuales y tecnológicos establecidos para tal fin, salvo que por razones de inmediatez o imposibilidad técnica se determine la utilización de medios alternativos o físicos, garantizando en todo momento la continuidad, legalidad y transparencia del procedimiento."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

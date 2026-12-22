@@ -1,0 +1,96 @@
+{
+  "id": "art-61",
+  "label": "Artículo 61",
+  "heading": {
+    "text": "Reglas de debate",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-07-27",
+      "norm": "original",
+      "text": [
+        "En el debate de los asuntos contenidos en la agenda de las sesiones del Pleno del Congreso se observan las siguientes reglas:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-61-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "a) Los dictámenes, los informes o las proposiciones no son leídas en el Pleno, salvo que el presidente lo estime necesario. En todo caso, solo se lee de preferencia la parte resolutiva o la sumilla."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-61-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "b) El presidente, el vicepresidente o el secretario de la Comisión Bicameral, respetando dicha prelación, sustenta el dictamen o el informe recaído sobre la proposición sometida a su consideración.",
+            "La Comisión Bicameral está facultada para delegar la referida sustentación en alguno de sus miembros, designación que opera en forma supletoria a aquella establecida en el literal a). Si hay dictamen en minoría, lo sustenta uno de los firmantes por el mismo tiempo de la sustentación del dictamen en mayoría. Si el dictamen o informe es por unanimidad, se procede a votar; sin embargo, el presidente puede otorgar el uso de la palabra a cada grupo parlamentario de cada cámara para que exponga las razones de su posición. Primero se debate el dictamen en mayoría; si es aprobado, se archiva el de minoría. Si es rechazado el de mayoría, se debate el de minoría."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-61-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "c) Los senadores y diputados, durante el desarrollo del debate en el Pleno del Congreso, pueden presentar aportes y sugerencias a la fórmula legal del dictamen, los que deben ser entregados por escrito y firmado, en cuyo caso, el presidente de la comisión dictaminadora puede:",
+            "1. Considerar aceptar propuestas de modificación a la fórmula legal del dictamen, para lo cual solicita al presidente del Congreso que se pase a cuarto intermedio a fin de consensuar el nuevo texto sustitutorio.",
+            "La aprobación de la propuesta del nuevo texto sustitutorio requiere la firma de los voceros que representen por lo menos la mayoría simple de los senadores y diputados, el que debe ser publicado en el portal web institucional del Congreso de la República a fin de levantar el cuarto intermedio y continuar con el debate plenario.",
+            "Levantado el cuarto intermedio, el presidente de la comisión sustenta la propuesta del nuevo texto sustitutorio. Luego, el presidente del Congreso otorga el uso de la palabra conforme a las reglas del debate para su posterior votación.",
+            "2. No aceptar propuestas de modificación a la fórmula legal del dictamen, en cuyo caso hace expresa dicha posición y solicita al presidente del Congreso que se proceda a votar en sus términos."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-61-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "d) No puede modificarse la fórmula legal aprobada en comisión sin aporte o sugerencia producto del debate ni aprobarse con cargo a redacción."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-61-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "e) La Junta de Portavoces Conjunta acuerda si hay o no debate general de los temas de la agenda y fija el tiempo máximo de debate y acuerda el sistema a utilizarse para el uso de la palabra y la votación de los senadores y diputados."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

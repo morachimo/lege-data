@@ -1,0 +1,20 @@
+{
+  "id": "art-88",
+  "label": "Artículo 88",
+  "heading": {
+    "text": "Rectificación de la votación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "Cualquier diputado puede solicitar que se rectifique la votación solo cuando esta se haya realizado a mano alzada y exista duda sobre su resultado. Para tal efecto, el presidente solicita que los diputados expresen su voto poniéndose de pie y permaneciendo en dicha posición. Cuando la votación se efectúe mediante el Sistema de Votación Electrónica, no procede la rectificación. En este caso, y por excepción, el presidente puede ordenar que se repita la votación utilizando el procedimiento antes mencionado."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

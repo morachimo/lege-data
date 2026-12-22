@@ -1,0 +1,24 @@
+{
+  "id": "art-100",
+  "label": "Artículo 100",
+  "heading": {
+    "text": "Admisión y debate de las mociones de orden del día",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "Las mociones de orden del día son fundamentadas por su autor y por los grupos opositores. Su admisión a debate requiere el voto favorable de la mayoría de los diputados hábiles, salvo disposición constitucional o reglamentaria diferente.",
+        "Las mociones de saludo se tramitan directamente ante la Junta de Portavoces, salvo casos excepcionales, a criterio del presidente.",
+        "Los pedidos de censura a los miembros de la Mesa Directiva a los que hace referencia el literal e) del artículo 99 requieren de no menos del 15 % del número legal de diputados para ser presentados. Su admisión a debate se consulta de manera inmediata durante la sesión del Pleno, salvo que sean presentados en un momento distinto, en cuyo caso se realiza indefectiblemente en la siguiente sesión.",
+        "Las reglas del debate son definidas por la Mesa Directiva o, cuando corresponda, por la Junta de Portavoces. También se aplican para la adopción de otro tipo de acuerdos.",
+        "Las mociones aprobadas por el Pleno de la Cámara de Diputados sobre declaraciones de necesidad pública o interés nacional son remitidas al presidente del Congreso para su envío a la Presidencia de la República y a las entidades públicas que correspondan, a fin de que tomen conocimiento y actúen conforme a sus competencias."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

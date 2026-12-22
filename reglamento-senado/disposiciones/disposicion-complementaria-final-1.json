@@ -1,0 +1,20 @@
+{
+  "id": "disposicion-complementaria-final-1",
+  "label": "Primera disposición complementaria final",
+  "heading": {
+    "text": "Vigencia del Reglamento",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "El presente reglamento entra en vigor a partir del día siguiente de la publicación en el diario oficial El Peruano de los resultados de las Elecciones Generales 2026 que proclame el Jurado Nacional de Elecciones (JNE)."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

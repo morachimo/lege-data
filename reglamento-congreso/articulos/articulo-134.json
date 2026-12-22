@@ -1,0 +1,21 @@
+{
+  "id": "art-134",
+  "label": "Artículo 134",
+  "heading": {
+    "text": "Requisitos para la presentación de denuncias",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-07-27",
+      "norm": "original",
+      "text": [
+        "La denuncia de parte presentada debe contener: sumilla, nombre del denunciante, copia del documento nacional de identidad, domicilio, correo electrónico —de tenerlo—, nombre del denunciado, fundamentos de hecho y, cuando corresponda, fundamentos de derecho; así como acompañar los medios probatorios que sustenten la denuncia.",
+        "Cuando la denuncia es presentada por dos o más personas, debe indicarse el nombre y la dirección de un único representante, quien actúa en nombre de todos los denunciantes durante la investigación. De no existir dicha indicación, se presume que el representante es la persona cuya firma aparece en primer lugar en el escrito de la denuncia.",
+        "Cuando la denuncia es presentada por un parlamentario no es requisito indispensable la presentación de la copia del documento nacional de identidad."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

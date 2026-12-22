@@ -1,0 +1,113 @@
+{
+  "id": "art-194",
+  "label": "Artículo 194",
+  "heading": {
+    "text": "Acuerdos y trámite para declarar la vacancia de la Presidencia de la República",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "La vacancia de la Presidencia de la República se acuerda de conformidad con las siguientes reglas:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-194-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) El Senado acuerda la vacancia de la Presidencia de la República por muerte por la mayoría de senadores."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-194-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) El acuerdo que declara la vacancia de la Presidencia de la República por la causal de incapacidad física requiere una votación favorable de la mitad más uno del número legal de miembros del Senado."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-194-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "c) El acuerdo que declara la vacancia de la Presidencia de la República por la causal de incapacidad moral requiere una votación calificada no menor de los dos tercios del número legal de miembros del Senado."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-194-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "d) El acuerdo que declara la vacancia de la Presidencia de la República por la causal de renuncia, requiere de la mayoría de los miembros del Senado."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-194-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "e) El acuerdo que declara la vacancia de la Presidencia de la República por la causal de salir del territorio nacional sin permiso del Congreso o no regresar a él dentro del plazo fijado, requiere la votación favorable de la mitad más uno del número legal de miembros del Senado."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-194-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2026-06-25",
+        "approx": true,
+        "norm": "original",
+        "text": [
+          "La resolución que declara la vacancia se publica en el diario oficial El Peruano dentro de las veinticuatro horas siguientes de aprobado el acuerdo. En su defecto, el presidente del Senado remite el acuerdo al presidente del Congreso, quien ordena que se publique en el portal web institucional del Congreso de la República y en uno de los diarios de mayor circulación nacional, sin perjuicio de las responsabilidades a que hubiere lugar.",
+          "La resolución que declara la vacancia rige desde su publicación o su comunicación al despacho presidencial o al del presidente del Consejo de Ministros, lo que ocurra primero. El presidente del Senado remite el acuerdo al presidente del Congreso, quien cita a sesión del Pleno del Congreso de manera inmediata a fin de convocar a quien sucede en la Presidencia de la República, de conformidad con lo establecido en el artículo 115 de la Constitución Política del Perú."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

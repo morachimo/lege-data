@@ -1,0 +1,35 @@
+{
+  "id": "art-131",
+  "label": "Artículo 131",
+  "heading": {
+    "text": "Estructura de las sesiones de las comisiones",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "Las sesiones ordinarias de la comisión se desarrollan conforme al siguiente orden:",
+        "a) Verificación del quórum",
+        "b) Apertura de la sesión",
+        "c) Aprobación del acta de la sesión anterior",
+        "d) Despacho",
+        "e) Informes",
+        "f) Pedidos",
+        "g) Orden del día",
+        "h) Finalización o suspensión de la sesión.",
+        "Es atribución del presidente la modificación de este orden por propia iniciativa o por acuerdo de la comisión.",
+        "Tratándose de sesiones no ordinarias, convocadas para abordar materias específicas, el orden es el siguiente:",
+        "a) Verificación del quórum",
+        "b) Apertura de la sesión",
+        "c) Orden del día",
+        "d) Materia de la convocatoria",
+        "e) Finalización de la sesión."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

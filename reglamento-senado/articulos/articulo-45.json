@@ -1,0 +1,21 @@
+{
+  "id": "art-45",
+  "label": "Artículo 45",
+  "heading": {
+    "text": "Informe de gestión",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "Al término de su mandato, los presidentes de las comisiones presentan al presidente del Senado, para dar cuenta a la Junta de Portavoces, el informe de la labor realizada.",
+        "En el caso de las comisiones ordinarias, dicho informe se presenta hasta el 15 de julio."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

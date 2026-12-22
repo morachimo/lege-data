@@ -1,0 +1,112 @@
+{
+  "id": "art-158",
+  "label": "Artículo 158",
+  "heading": {
+    "text": "Cuestión de confianza",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "La Cámara de Diputados también hace efectiva la responsabilidad política del Consejo de Ministros o de los ministros por separado mediante el rechazo de la cuestión de confianza, de acuerdo con las siguientes reglas:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-158-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) La cuestión de confianza solo se plantea por iniciativa ministerial y en sesión del Pleno de la Cámara de Diputados. En caso de que se plantee cuestión de confianza respecto de la aprobación de una iniciativa ministerial, esta debe referirse a materias de competencia del Poder Ejecutivo relacionadas a la concreción de su política general de Gobierno, entre las cuales no se encuentran las relativas a la aprobación o no de reformas constitucionales, ni iniciativas que afecten los procedimientos y las competencias exclusivas y excluyentes de la Cámara de Diputados, del Senado, del Congreso de la República o de otros organismos constitucionales autónomos, ni las que condicione el sentido de alguna decisión del Congreso de la República bajo un término o plazo para el pronunciamiento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-158-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) Puede presentarla el presidente del Consejo de Ministros a nombre del Consejo en su conjunto o cualquiera de los ministros. En el primer caso, debe incluir el acta en que conste el acuerdo tomado por el Consejo."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-158-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "c) Es debatida en la misma sesión que se plantee o en la siguiente."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-158-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "d) Concluido el debate es aprobada o rechazada mediante votación. El resultado de la votación es comunicado de inmediato al presidente de la República, mediante oficio firmado por el presidente de la Cámara de Diputados y uno de los vicepresidentes. Solo la Cámara de Diputados puede interpretar el sentido de su decisión."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-158-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "e) Si la cuestión de confianza fuera rechazada, el ministro o el presidente del Consejo de Ministros que la presentó debe renunciar."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-158-inc-f",
+      "label": "Literal f",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "f) La Junta de Portavoces rechaza de plano cualquier proposición de confianza presentada por diputados o por cualquier funcionario que no sea ministro de Estado o las que no cumplan con lo señalado en el literal a). El rechazo de plano acordado no equivale ni califica como denegatoria, rehusamiento ni rechazo de la cuestión de confianza."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

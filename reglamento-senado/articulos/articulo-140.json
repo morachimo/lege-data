@@ -1,0 +1,142 @@
+{
+  "id": "art-140",
+  "label": "Artículo 140",
+  "heading": {
+    "text": "Estructura básica de los dictámenes",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "Los dictámenes deben incluir como mínimo lo siguiente:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-140-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) La exposición debidamente sustentada del problema público que se pretende resolver, la evidencia que lo sustenta y la determinación de los actores y grupos de interés que se verían afectados directa o indirectamente."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-140-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) El objetivo general y los objetivos específicos consistentes con el problema que se pretende resolver."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-140-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "c) Una sumilla de las opiniones técnicas solicitadas y recibidas, y las que hubieran hecho llegar los ciudadanos y sus organizaciones."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-140-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "d) La referencia al estudio de antecedentes legislativos o normas relacionadas."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-140-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "e) El efecto de la propuesta sobre la legislación nacional, con precisión de las normas cuya derogación o modificación se propone."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-140-inc-f",
+      "label": "Literal f",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "f) La ponderación del impacto de la futura norma legal, realizada conforme al análisis costo-beneficio, que incluya la identificación de los actores y grupos de interés que se verían afectados por la futura norma legal, los efectos monetarios y no monetarios de la propuesta, el impacto económico y, cuando corresponda, el impacto presupuestal. Cuando corresponda, la evaluación de impactos considera también los impactos ambientales."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-140-inc-g",
+      "label": "Literal g",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "g) Conclusión y la fórmula legal propuesta."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-140-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2026-06-25",
+        "approx": true,
+        "norm": "original",
+        "text": [
+          "Los dictámenes de ley y de resolución legislativa deben considerar los criterios de técnica y calidad legislativa."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

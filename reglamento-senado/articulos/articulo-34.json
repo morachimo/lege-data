@@ -1,0 +1,20 @@
+{
+  "id": "art-34",
+  "label": "Artículo 34",
+  "heading": {
+    "text": "Junta de Portavoces",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "La Junta de Portavoces del Senado está compuesta por la Mesa Directiva y por un vocero por cada grupo parlamentario, quien tiene un voto proporcional al número de miembros que componen su grupo parlamentario. A cada vocero titular le corresponde un suplente elegido por cada grupo parlamentario."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

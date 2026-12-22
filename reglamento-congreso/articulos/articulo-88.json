@@ -1,0 +1,19 @@
+{
+  "id": "art-88",
+  "label": "Artículo 88",
+  "heading": {
+    "text": "Quórum",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-07-27",
+      "norm": "original",
+      "text": [
+        "El quórum es la mitad más uno del número legal de miembros de la Comisión Permanente del Congreso."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

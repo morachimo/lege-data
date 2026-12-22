@@ -1,0 +1,97 @@
+{
+  "id": "art-139",
+  "label": "Artículo 139",
+  "heading": {
+    "text": "Pronunciamiento en los dictámenes",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "Los dictámenes pueden concluir en cualquiera de las siguientes recomendaciones:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-139-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) La aprobación de la proposición en sus términos."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-139-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) La aprobación de la proposición con modificaciones. Para este efecto se acompaña el respectivo texto sustitutorio."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-139-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "c) La inhibición de la comisión por no tener competencia en la materia de la proposición."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-139-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "d) La no aprobación de la proposición y su envío al archivo."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-139-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2026-06-25",
+        "approx": true,
+        "norm": "original",
+        "text": [
+          "No requieren dictamen y se archivan, mediante decreto con el voto de la mayoría simple de los integrantes de la comisión, las proposiciones que son manifiestamente incompatibles con la Constitución Política del Perú; las que proponen pedidos de declaraciones de necesidad pública o interés nacional, salvo lo dispuesto en el artículo 99; o las que no cumplen los requisitos establecidos para su presentación, dando cuenta a la comisión e informándose a la Oficialía Mayor."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

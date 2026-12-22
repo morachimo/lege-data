@@ -1,0 +1,77 @@
+{
+  "id": "art-145",
+  "label": "Artículo 145",
+  "heading": {
+    "text": "Sanciones éticas",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-07-27",
+      "norm": "original",
+      "text": [
+        "Según la gravedad de la falta y aplicando los principios de razonabilidad y proporcionalidad, la Comisión de Ética Parlamentaria puede imponer las siguientes sanciones:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-145-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "a) Recomendación pública."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-145-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "b) Amonestación escrita pública."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-145-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "c) Amonestación escrita pública con multa."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-145-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "d) Recomendación al Pleno de la cámara que integra el parlamentario, para la suspensión en el ejercicio del cargo y el descuento de sus haberes de tres hasta ciento veinte días de legislatura."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,649 @@
+{
+  "id": "reglamento-senado",
+  "title": "Reglamento del Senado",
+  "subtitle": "Resolución Legislativa del Congreso 006-2025-2026-CR",
+  "published": "2025-11-13",
+  "inForce": "2026-06-25",
+  "checked": "2026-12-22",
+  "about": "El reglamento rige desde el día siguiente a la publicación de los resultados de las Elecciones Generales 2026 en El Peruano. Lege toma la publicación de los senadores proclamados (Resolución 1412-2026-JNE, del 24 de junio de 2026); los resultados de la elección presidencial se publicaron el 5 de julio.",
+  "structure": [
+    {
+      "id": "titulo-1",
+      "kind": "titulo",
+      "label": "Título I",
+      "heading": "Disposiciones generales",
+      "articles": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ]
+    },
+    {
+      "id": "titulo-2",
+      "kind": "titulo",
+      "label": "Título II",
+      "heading": "Constitución del Senado y elección de la Mesa Directiva",
+      "children": [
+        {
+          "id": "titulo-2-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Proceso de constitución del Senado",
+          "articles": [
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16"
+          ]
+        },
+        {
+          "id": "titulo-2-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Procedimiento de elección de la Mesa Directiva del Senado",
+          "articles": [
+            "17"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-3",
+      "kind": "titulo",
+      "label": "Título III",
+      "heading": "Estatuto de los senadores",
+      "children": [
+        {
+          "id": "titulo-3-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Disposiciones generales",
+          "articles": [
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24"
+          ]
+        },
+        {
+          "id": "titulo-3-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Derechos y deberes funcionales de los senadores y reemplazo por el accesitario",
+          "articles": [
+            "25",
+            "26",
+            "27",
+            "28"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-4",
+      "kind": "titulo",
+      "label": "Título IV",
+      "heading": "Organización del Senado",
+      "children": [
+        {
+          "id": "titulo-4-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Disposiciones generales",
+          "articles": [
+            "29",
+            "30",
+            "31"
+          ]
+        },
+        {
+          "id": "titulo-4-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Pleno",
+          "articles": [
+            "32",
+            "33"
+          ]
+        },
+        {
+          "id": "titulo-4-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "Junta de Portavoces",
+          "articles": [
+            "34",
+            "35",
+            "36"
+          ]
+        },
+        {
+          "id": "titulo-4-cap-4",
+          "kind": "capitulo",
+          "label": "Capítulo IV",
+          "heading": "Presidencia",
+          "articles": [
+            "37"
+          ]
+        },
+        {
+          "id": "titulo-4-cap-5",
+          "kind": "capitulo",
+          "label": "Capítulo V",
+          "heading": "Mesa Directiva",
+          "articles": [
+            "38",
+            "39"
+          ]
+        },
+        {
+          "id": "titulo-4-cap-6",
+          "kind": "capitulo",
+          "label": "Capítulo VI",
+          "heading": "Las comisiones",
+          "children": [
+            {
+              "id": "titulo-4-cap-6-subcap-1",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 1",
+              "heading": "Disposiciones generales",
+              "articles": [
+                "40",
+                "41",
+                "42",
+                "43",
+                "44",
+                "45"
+              ]
+            },
+            {
+              "id": "titulo-4-cap-6-subcap-2",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 2",
+              "heading": "Comisiones ordinarias legislativas",
+              "articles": [
+                "46",
+                "47",
+                "48"
+              ]
+            },
+            {
+              "id": "titulo-4-cap-6-subcap-3",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 3",
+              "heading": "Comisiones ordinarias no legislativas",
+              "articles": [
+                "49",
+                "50",
+                "51",
+                "52"
+              ]
+            },
+            {
+              "id": "titulo-4-cap-6-subcap-4",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 4",
+              "heading": "Comisión de Control Político sobre los actos Normativos del Poder Ejecutivo y Regímenes de Excepción",
+              "articles": [
+                "53"
+              ]
+            },
+            {
+              "id": "titulo-4-cap-6-subcap-5",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 5",
+              "heading": "Comisiones especiales",
+              "articles": [
+                "54"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "titulo-4-cap-7",
+          "kind": "capitulo",
+          "label": "Capítulo VII",
+          "heading": "Grupos parlamentarios",
+          "articles": [
+            "55",
+            "56",
+            "57",
+            "58",
+            "59",
+            "60"
+          ]
+        },
+        {
+          "id": "titulo-4-cap-8",
+          "kind": "capitulo",
+          "label": "Capítulo VIII",
+          "heading": "Servicio parlamentario",
+          "articles": [
+            "61",
+            "62",
+            "63",
+            "64",
+            "65",
+            "66"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-5",
+      "kind": "titulo",
+      "label": "Título V",
+      "heading": "Deliberación en el Pleno del Senado",
+      "children": [
+        {
+          "id": "titulo-5-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Disposiciones generales",
+          "articles": [
+            "67",
+            "68",
+            "69",
+            "70",
+            "71",
+            "72",
+            "73",
+            "74",
+            "75",
+            "76",
+            "77"
+          ]
+        },
+        {
+          "id": "titulo-5-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Debate de proposiciones legislativas",
+          "articles": [
+            "78",
+            "79",
+            "80",
+            "81",
+            "82",
+            "83"
+          ]
+        },
+        {
+          "id": "titulo-5-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "Deliberación de proposiciones no legislativas",
+          "articles": [
+            "84",
+            "85"
+          ]
+        },
+        {
+          "id": "titulo-5-cap-4",
+          "kind": "capitulo",
+          "label": "Capítulo IV",
+          "heading": "Debate de control político",
+          "articles": [
+            "86"
+          ]
+        },
+        {
+          "id": "titulo-5-cap-5",
+          "kind": "capitulo",
+          "label": "Capítulo V",
+          "heading": "Deliberación de medidas disciplinarias",
+          "articles": [
+            "87"
+          ]
+        },
+        {
+          "id": "titulo-5-cap-6",
+          "kind": "capitulo",
+          "label": "Capítulo VI",
+          "heading": "Votaciones",
+          "children": [
+            {
+              "id": "titulo-5-cap-6-subcap-1",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 1",
+              "heading": "Disposiciones generales",
+              "articles": [
+                "88",
+                "89",
+                "90",
+                "91",
+                "92",
+                "93"
+              ]
+            },
+            {
+              "id": "titulo-5-cap-6-subcap-2",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 2",
+              "heading": "Articulaciones especiales",
+              "articles": [
+                "94",
+                "95"
+              ]
+            },
+            {
+              "id": "titulo-5-cap-6-subcap-3",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 3",
+              "heading": "Reglas de orden en las sesiones",
+              "articles": [
+                "96",
+                "97",
+                "98",
+                "99"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-6",
+      "kind": "titulo",
+      "label": "Título VI",
+      "heading": "Procedimientos parlamentarios",
+      "children": [
+        {
+          "id": "titulo-6-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Disposiciones generales",
+          "articles": [
+            "100",
+            "101",
+            "102",
+            "103",
+            "104",
+            "105",
+            "106",
+            "107"
+          ]
+        },
+        {
+          "id": "titulo-6-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Procedimiento legislativo",
+          "articles": [
+            "108",
+            "109",
+            "110",
+            "111",
+            "112",
+            "113",
+            "114"
+          ]
+        },
+        {
+          "id": "titulo-6-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "Procedimientos legislativos especiales",
+          "articles": [
+            "115",
+            "116",
+            "117",
+            "118",
+            "119",
+            "120",
+            "121"
+          ]
+        },
+        {
+          "id": "titulo-6-cap-4",
+          "kind": "capitulo",
+          "label": "Capítulo IV",
+          "heading": "Procedimiento de reforma constitucional",
+          "articles": [
+            "122",
+            "123",
+            "124",
+            "125",
+            "126",
+            "127",
+            "128",
+            "129"
+          ]
+        },
+        {
+          "id": "titulo-6-cap-5",
+          "kind": "capitulo",
+          "label": "Capítulo V",
+          "heading": "Procedimiento en las comisiones",
+          "children": [
+            {
+              "id": "titulo-6-cap-5-subcap-1",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 1",
+              "heading": "Disposiciones generales",
+              "articles": [
+                "130",
+                "131",
+                "132",
+                "133",
+                "134",
+                "135",
+                "136",
+                "137",
+                "138"
+              ]
+            },
+            {
+              "id": "titulo-6-cap-5-subcap-2",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 2",
+              "heading": "Dictámenes",
+              "articles": [
+                "139",
+                "140",
+                "141",
+                "142"
+              ]
+            },
+            {
+              "id": "titulo-6-cap-5-subcap-3",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 3",
+              "heading": "Debate en comisiones",
+              "articles": [
+                "143",
+                "144"
+              ]
+            },
+            {
+              "id": "titulo-6-cap-5-subcap-4",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 4",
+              "heading": "Informes de las comisiones",
+              "articles": [
+                "145"
+              ]
+            },
+            {
+              "id": "titulo-6-cap-5-subcap-5",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 5",
+              "heading": "Control político en comisiones",
+              "articles": [
+                "146",
+                "147"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "titulo-6-cap-6",
+          "kind": "capitulo",
+          "label": "Capítulo VI",
+          "heading": "Conclusión del procedimiento legislativo con intervención de las dos cámaras",
+          "articles": [
+            "148",
+            "149",
+            "150",
+            "151",
+            "152"
+          ]
+        },
+        {
+          "id": "titulo-6-cap-7",
+          "kind": "capitulo",
+          "label": "Capítulo VII",
+          "heading": "Procedimientos de control político",
+          "articles": [
+            "153",
+            "154"
+          ]
+        },
+        {
+          "id": "titulo-6-cap-8",
+          "kind": "capitulo",
+          "label": "Capítulo VIII",
+          "heading": "Procedimiento de control político sobre los actos normativos del Poder Ejecutivo",
+          "children": [
+            {
+              "id": "titulo-6-cap-8-subcap-1",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 1",
+              "heading": "Control sobre los tratados internacionales ejecutivos",
+              "articles": [
+                "155",
+                "156",
+                "157",
+                "158",
+                "159"
+              ]
+            },
+            {
+              "id": "titulo-6-cap-8-subcap-2",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 2",
+              "heading": "Control sobre la legislación delegada",
+              "articles": [
+                "160",
+                "161",
+                "162",
+                "163",
+                "164",
+                "165"
+              ]
+            },
+            {
+              "id": "titulo-6-cap-8-subcap-3",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 3",
+              "heading": "Control sobre los decretos de urgencia",
+              "articles": [
+                "166",
+                "167",
+                "168",
+                "169",
+                "170",
+                "171"
+              ]
+            },
+            {
+              "id": "titulo-6-cap-8-subcap-4",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 4",
+              "heading": "Control sobre los decretos de urgencia durante el interregno parlamentario",
+              "articles": [
+                "172",
+                "173"
+              ]
+            },
+            {
+              "id": "titulo-6-cap-8-subcap-5",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 5",
+              "heading": "Control sobre los decretos supremos que declaran régimen de excepción",
+              "articles": [
+                "174",
+                "175",
+                "176",
+                "177",
+                "178",
+                "179"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "titulo-6-cap-9",
+          "kind": "capitulo",
+          "label": "Capítulo IX",
+          "heading": "Procedimiento de acusación constitucional",
+          "articles": [
+            "180",
+            "181",
+            "182",
+            "183",
+            "184",
+            "185",
+            "186",
+            "187",
+            "188",
+            "189",
+            "190",
+            "191"
+          ]
+        },
+        {
+          "id": "titulo-6-cap-10",
+          "kind": "capitulo",
+          "label": "Capítulo X",
+          "heading": "Vacancia de la Presidencia de la República",
+          "articles": [
+            "192",
+            "193",
+            "194",
+            "195"
+          ]
+        },
+        {
+          "id": "titulo-6-cap-11",
+          "kind": "capitulo",
+          "label": "Capítulo XI",
+          "heading": "Procedimientos especiales",
+          "articles": [
+            "196",
+            "197",
+            "198",
+            "199",
+            "200",
+            "201",
+            "202",
+            "203",
+            "204"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "disposiciones-complementarias-finales",
+      "kind": "disposiciones",
+      "heading": "Disposiciones complementarias finales",
+      "disposiciones": [
+        "disposicion-complementaria-final-1",
+        "disposicion-complementaria-final-2",
+        "disposicion-complementaria-final-3"
+      ]
+    }
+  ]
+}

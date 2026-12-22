@@ -1,0 +1,142 @@
+{
+  "id": "art-99",
+  "label": "Artículo 99",
+  "heading": {
+    "text": "Mociones de orden del día",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "Las mociones de orden del día son propuestas mediante las cuales los diputados solicitan al Pleno que se adopten acuerdos sobre asuntos importantes para los intereses del país y las relaciones con el Gobierno. Se presentan en la mesa de partes de la Cámara y proceden en los siguientes casos:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-99-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) Solicitud de conformación de comisiones de investigación."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-99-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) Solicitud de conformación de comisiones especiales, a través de grupos parlamentarios."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-99-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "c) Pedidos de interpelación y de invitación al Consejo de Ministros o a los ministros en forma individual para informar. También es aplicable cuando se trata de la concurrencia de los gobernadores regionales para exponer ante el Pleno o las comisiones."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-99-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "d) Pedidos de censura al Consejo de Ministros en su conjunto o a los ministros en forma individual."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-99-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "e) Pedidos de censura a los miembros de la Mesa Directiva."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-99-inc-f",
+      "label": "Literal f",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "f) Pedidos para que el Pleno se pronuncie sobre cualquier asunto de interés nacional o asuntos cuyo procedimiento no se encuentre establecido."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-99-inc-g",
+      "label": "Literal g",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "g) Las propuestas de vacancia por la causal prevista en el numeral 2 del artículo 113 de la Constitución Política del Perú, se presentan ante la mesa de partes del Congreso de la República y su trámite y discusión se desarrollan conforme a las reglas contenidas en el presente reglamento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-99-inc-h",
+      "label": "Literal h",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "h) Pedidos de declaraciones de necesidad pública o interés nacional a iniciativa de los diputados, por intermedio de sus grupos parlamentarios. Los proyectos de ley de alto interés público o de necesidad pública a los que se refieren los artículos 60 y 70 de la Constitución Política del Perú se tramitan por la vía del procedimiento legislativo ordinario."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

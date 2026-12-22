@@ -1,0 +1,98 @@
+{
+  "id": "art-118",
+  "label": "Artículo 118",
+  "heading": {
+    "text": "Proposiciones sobre aprobación, modificación y derogación de normas del Reglamento de la Cámara de Diputados",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "Las proposiciones de resolución legislativa relativas a la aprobación, la modificación y la derogación de las normas del Reglamento de la Cámara de Diputados se rigen por las siguientes reglas:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-118-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) Las proposiciones de resolución legislativa son presentadas únicamente por los grupos parlamentarios de la Cámara de Diputados. Cualquier propuesta que no provenga de los diputados agrupados se rechaza de plano."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-118-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) Las proposiciones de resolución legislativa son dictaminadas por la comisión competente en materia reglamentaria en los noventa días hábiles."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-118-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "c) El dictamen es publicado en el portal web institucional de la Cámara de Diputados por un plazo de siete días calendario."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-118-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "d) El debate y la deliberación siguen las mismas reglas del procedimiento ordinario legislativo."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-118-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2026-06-25",
+        "approx": true,
+        "norm": "original",
+        "text": [
+          "La aprobación, modificación o derogación de normas del Reglamento de la Cámara de Diputados requiere la votación favorable de más de la mitad del número legal de miembros de la Cámara de Diputados.",
+          "Las resoluciones legislativas de la Cámara de Diputados las publica el presidente del Congreso en el diario oficial El Peruano y en el portal web institucional de la Cámara de Diputados."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

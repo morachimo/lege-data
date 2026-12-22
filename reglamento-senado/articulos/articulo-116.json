@@ -1,0 +1,144 @@
+{
+  "id": "art-116",
+  "label": "Artículo 116",
+  "heading": {
+    "text": "Procedimiento de urgencia",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "Se sujetan a este procedimiento las propuestas legislativas remitidas por la Cámara de Diputados, procesadas bajo el procedimiento de urgencia previsto en el Reglamento de la Cámara de Diputados y las que acuerde excepcionalmente la Junta de Portavoces sobre las proposiciones legislativas de exclusiva competencia del Senado, que requieren ser tratadas por el Pleno de manera inmediata o las que, por su naturaleza de especial trascendencia, exijan este tratamiento.",
+        "Las proposiciones calificadas de urgencia se rigen por las siguientes reglas:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-116-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) El plazo para dictaminar es de hasta siete días hábiles, improrrogables."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-116-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) La publicación del dictamen es por un día calendario."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-116-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "c) Se incorporan de oficio en la agenda del Pleno del Senado."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-116-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "d) Tienen preferencia en el debate. No puede debatirse otro asunto si antes no se ha tratado la proposición legislativa calificada de urgencia."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-116-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "e) La deliberación se desarrolla según el tiempo que establezca la Junta de Portavoces, con sujeción al principio de proporcionalidad."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-116-inc-f",
+      "label": "Literal f",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "f) Al término del debate, el presidente de la comisión dictaminadora, con el acuerdo previo de los voceros que representen la mayoría simple de los senadores, puede presentar un nuevo texto sustitutorio, el cual, luego de su publicación en el sistema de proyectos del portal web institucional del Senado, se vota en la misma sesión."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-116-inc-g",
+      "label": "Literal g",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "g) Para la aprobación de las propuestas legislativas remitidas por la Cámara de Diputados bajo el procedimiento de urgencia, se requiere una votación favorable de la mitad más uno de los senadores presentes, salvo disposición distinta para su aprobación. Igual regla se aplica para la aprobación de las proposiciones legislativas de exclusiva competencia del Senado, o las que, por su naturaleza de especial trascendencia, las califique así la Junta de Portavoces bajo el procedimiento de urgencia."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-116-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2026-06-25",
+        "approx": true,
+        "norm": "original",
+        "text": [
+          "Las proposiciones calificadas de urgencia pueden ser exoneradas del trámite de envío a comisiones, de dictamen y de publicación del dictamen presentado, mediante acuerdo de la Junta de Portavoces, de no menos de tres quintos de los miembros del Senado allí representados.",
+          "La excepción estipulada en el párrafo anterior no se aplica para las proposiciones sobre normas del Reglamento del Senado, del Reglamento del Congreso de la República, sobre reforma constitucional, leyes orgánicas ni a proposiciones sobre materia tributaria o presupuestal; las cuales se tramitan por su respectivo procedimiento legislativo."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

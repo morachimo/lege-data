@@ -1,0 +1,82 @@
+{
+  "id": "art-80",
+  "label": "Artículo 80",
+  "heading": {
+    "text": "Debate en el Pleno",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "Corresponde a la Junta de Portavoces acordar si habrá o no debate general de los dictámenes o de las proposiciones de ley. Para tal efecto, puede determinar alternativamente alguna de las siguientes opciones:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-80-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) Acordar que pueden hacer uso de la palabra los senadores que lo soliciten distribuyendo el tiempo máximo acordado para el debate en relación proporcional entre los distintos grupos parlamentarios."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-80-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) Acordar que solo pueden hacer uso de la palabra los voceros de los grupos parlamentarios, por el tiempo establecido proporcionalmente, a efectos de fijar la posición del grupo sobre cada asunto."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-80-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "c) Acordar en forma adicional la concesión del uso de la palabra por un tiempo breve para réplicas y dúplicas."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-80-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2026-06-25",
+        "approx": true,
+        "norm": "original",
+        "text": [
+          "Cuando la Junta de Portavoces acuerde que habrá debate general para una determinada proposición de ley, también acuerda el tiempo del debate general y, en atención a lo solicitado por el presidente de la comisión dictaminadora, el que corresponda al debate por partes, indicando en este último supuesto si se desarrolla por títulos, capítulos, secciones o artículo por artículo."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

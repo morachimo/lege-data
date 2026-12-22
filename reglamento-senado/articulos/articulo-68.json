@@ -1,0 +1,70 @@
+{
+  "id": "art-68",
+  "label": "Artículo 68",
+  "heading": {
+    "text": "Quórum y mayorías en el Senado",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "Para el cómputo del quórum y la verificación del resultado de las votaciones en los casos en que se exijan mayorías especiales, se tienen en cuenta los siguientes conceptos:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-68-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) Número legal de senadores. Es el total de senadores electos. Este número puede incrementarse de conformidad con el artículo 90 de la Constitución Política del Perú y la Ley Orgánica."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-68-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) Número hábil de senadores. Es el número legal de senadores al que se le resta el número de senadores que se encuentren con licencia acordada por Mesa Directiva del Senado, los que se encuentren suspendidos y los no incorporados."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-68-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2026-06-25",
+        "approx": true,
+        "norm": "original",
+        "text": [
+          "El quórum para la realización de las sesiones del Pleno del Senado es la mitad más uno del número hábil de senadores. No se incluye en el número hábil a los senadores autorizados para asistir a una comisión. Cuando exista duda sobre el número de senadores presentes en la sesión, cualquier senador puede solicitar que antes de la votación se verifique el quórum.",
+          "El quórum para la realización de las sesiones de las distintas comisiones del Senado es de la mitad más uno del número hábil de sus miembros. Los acuerdos se toman con el voto de la mayoría simple de todos los miembros presentes al momento de la votación, incluido el voto del presidente. En caso de producirse empate en la votación, el presidente tiene un voto dirimente. No aplica esta regla para la Junta de Portavoces.",
+          "Los acuerdos se adoptan con la mayoría simple de los senadores presentes al momento de la votación, salvo que la Constitución Política del Perú, este reglamento o el Reglamento del Congreso de la República, según corresponda, establezcan mayorías específicas diferentes.",
+          "En caso de que, en el Pleno, la Comisión Permanente, las comisiones o de cualquier otro órgano del Senado, el número de abstenciones sea mayor que el de los votos a favor o en contra, el asunto queda sin resolver para volver a someter el tema a votación en la misma o en una siguiente sesión."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "art-50",
+  "label": "Artículo 50",
+  "heading": {
+    "text": "Sesiones reservadas",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-07-27",
+      "norm": "original",
+      "text": [
+        "El presidente del Congreso o de la respectiva cámara puede proponer al Pleno que determinado asunto se trate en sesión reservada por contener materias que pudieran afectar la intimidad de las personas involucradas, especialmente de menores de edad, o cuya difusión pudiera afectar una investigación por ilícito penal del Ministerio Público o del Poder Judicial. El acuerdo del Pleno se aprueba con mayoría simple. Las votaciones de los asuntos tratados en sesiones reservadas se realizan necesariamente en sesión pública."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}
