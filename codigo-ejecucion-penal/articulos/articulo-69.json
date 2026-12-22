@@ -1,0 +1,28 @@
+{
+  "id": "art-69",
+  "label": "Artículo 69",
+  "heading": {
+    "text": "Definición del tratamiento penitenciario",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "61"
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "El tratamiento penitenciario es individualizado y grupal. Consiste en la utilización de métodos médicos, biológicos, psicológicos, psiquiátricos, pedagógicos, sociales, laborales y todos aquéllos que permitan obtener el objetivo del tratamiento de acuerdo a las características propias del interno."
+      ],
+      "approx": true
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "dleg-1761",
+      "text": "Todavía no rige un cambio que hizo este decreto: define el tratamiento como intervenciones individuales y grupales según las necesidades criminógenas de cada persona, con programas médicos, psicológicos, sociales y otros. Se aplicará desde el día siguiente a la publicación del decreto supremo que adecúe el Reglamento del Código. Mientras tanto rige el texto de arriba."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "art-71",
+  "label": "Artículo 71",
+  "heading": {
+    "text": "Clasificación del interno",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "63"
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "El interno es clasificado en grupos homogéneos diferenciados, en el Establecimiento Penitenciario o sección del mismo que le corresponda, determinándose el programa de tratamiento individualizado."
+      ],
+      "approx": true
+    },
+    {
+      "from": "2025-05-11",
+      "norm": "ley-32330",
+      "text": [
+        "63.1 El interno es clasificado en grupos homogéneos diferenciados, en el establecimiento penitenciario o sección del mismo que le corresponda, determinándose el programa de tratamiento individualizado.",
+        "63.2 En el caso de los internos de dieciséis a veintiún años, estos serán separados absolutamente de los de mayor edad, de acuerdo con los demás criterios de separación."
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "dleg-1761",
+      "text": "Todavía no rige un cambio que hizo este decreto: la clasificación se hará por evaluación individual y criterios técnicos basados en evidencia, y desaparece la regla sobre los internos de dieciséis a veintiún años. Se aplicará desde el día siguiente a la publicación del decreto supremo que adecúe el Reglamento del Código. Mientras tanto rige el texto de arriba."
+    },
+    {
+      "kind": "nota",
+      "norm": "tc-00008-2025",
+      "text": "El Tribunal Constitucional interpretó que la referencia a los 16 años en el párrafo 63.2 (numeración del Decreto Legislativo 654) debe entenderse como referida a personas de 18 años en adelante."
+    }
+  ]
+}

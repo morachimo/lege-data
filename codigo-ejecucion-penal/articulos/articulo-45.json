@@ -1,0 +1,21 @@
+{
+  "id": "art-45",
+  "label": "Artículo 45",
+  "heading": {
+    "text": "Entrevista con Abogado Defensor",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "40"
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "El interno tiene derecho a entrevistarse y comunicarse en privado con su abogado defensor, en un ambiente adecuado. Este derecho no puede ser suspendido ni intervenido, bajo responsabilidad del Director del Establecimiento Penitenciario."
+      ],
+      "approx": true
+    }
+  ]
+}

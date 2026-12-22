@@ -1,0 +1,44 @@
+{
+  "id": "art-114",
+  "label": "Artículo 114",
+  "heading": {
+    "text": "Establecimientos Especiales",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "104"
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "Los Establecimientos Especiales son aquellos en los que prevalece el carácter asistencial y comprenden:",
+        "1.- Centros hospitalarios.",
+        "2.- Centros psiquiátricos.",
+        "3.- Centros geriátricos.",
+        "4.- Centros para madres con hijos, los mismos que cuentan con un local para guardería infantil.",
+        "5.- Centros para la ejecución de las medidas de seguridad determinadas por el Código Penal."
+      ],
+      "approx": true
+    },
+    {
+      "from": "2026-12-20",
+      "norm": "dleg-1761",
+      "text": [
+        "El Ministerio de Justicia y Derechos Humanos, a través del INPE y en coordinación con el Ministerio de Salud, es responsable de la puesta en funcionamiento del establecimiento de Salud Mental Penitenciaria para personas judicializadas en condición de inimputabilidad.",
+        "En dicho establecimiento se realiza funciones de custodia, atención psiquiátrica especializada, hospitalización y seguimiento clínico u otros servicios compatibles de acuerdo con sus necesidades o al tratamiento penitenciario, bajo un enfoque multisectorial que articule las competencias de los sectores correspondientes."
+      ],
+      "status": "replaced",
+      "note": "La nueva redacción es distinta de principio a fin, por eso no se compara palabra por palabra con la anterior.",
+      "heading": "Establecimiento de Salud Mental Penitenciaria"
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "dleg-1761",
+      "text": "La puesta en funcionamiento del establecimiento de salud mental penitenciaria depende del presupuesto, la infraestructura, el personal y las demás condiciones necesarias."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "art-109",
+  "label": "Artículo 109",
+  "heading": {
+    "text": "Establecimientos de régimen semi-abierto",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "99"
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "Los Establecimientos de régimen semi-abierto se caracterizan por una mayor libertad en las actividades comunes, en las relaciones familiares, sociales y recreativas del interno."
+      ],
+      "approx": true
+    },
+    {
+      "from": "2026-02-13",
+      "norm": "dleg-1736",
+      "text": [
+        "99.1 Los Establecimientos de régimen semiabierto se caracterizan por una mayor libertad en las actividades comunes, en las relaciones familiares, sociales y recreativas del interno. El interno se encuentra sujeto a evaluación periódica para estimar su permanencia en dicho régimen o la regresión, según corresponda.",
+        "99.2 Los establecimientos de régimen semi-abierto están destinados a internos sentenciados quienes acceden al trabajo asistido externo."
+      ],
+      "approx": true,
+      "note": "El decreto se aplica de forma progresiva; la fecha es la del día siguiente a su publicación.",
+      "heading": "Establecimientos del régimen semiabierto"
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "dleg-1736",
+      "text": "El Decreto Legislativo 1736 se aplica de forma progresiva, según un calendario que aprueba el Ministerio de Justicia después de un plan piloto de 24 meses."
+    }
+  ]
+}

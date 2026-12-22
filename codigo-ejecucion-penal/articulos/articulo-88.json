@@ -1,0 +1,41 @@
+{
+  "id": "art-88",
+  "label": "Artículo 88",
+  "heading": {
+    "text": "Ambientes y zonas específicas del servicio médico del Establecimiento Penitenciario",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "79"
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "Los Establecimientos Penitenciarios están dotados de ambientes destinados a hospital, enfermería o tópico, según sus necesidades, con el equipo e instrumental médico correspondiente.",
+        "Igualmente, cuentan con zonas específicas de aislamiento para casos de enfermedades infecto-contagiosas, para el tratamiento psiquiátrico y para la atención de los toxicómanos y alcohólicos."
+      ],
+      "approx": true
+    },
+    {
+      "from": "2015-09-27",
+      "norm": "dleg-1239",
+      "text": [
+        "Los establecimientos penitenciarios están dotados de ambientes destinados a atenciones de urgencias y emergencias, ambulatorias y/o de internamiento, según sus necesidades, con el equipo, recurso humano e instrumental médico correspondiente; asimismo, deben estar de acuerdo a las categorías de establecimientos de salud establecidos por el Ministerio de Salud y deben encontrarse registrados en el Registro Nacional de IPRESS administrado por SUSALUD.",
+        "Igualmente cuentan con zonas específicas de aislamiento para casos de enfermedades infectocontagiosas y para el tratamiento psiquiátrico y para la atención de los toxicómanos y alcohólicos."
+      ],
+      "heading": "Ambientes para los servicios de salud"
+    },
+    {
+      "from": "2021-02-28",
+      "norm": "ds-003-2021-jus",
+      "text": [
+        "88.1 Los establecimientos penitenciarios están dotados de ambientes destinados a atenciones de urgencias y emergencias, ambulatorias y/o de internamiento, según sus necesidades, con el equipo, recurso humano e instrumental médico correspondiente; asimismo, deben estar de acuerdo a las categorías de establecimientos de salud establecidos por el Ministerio de Salud y deben encontrarse registrados en el Registro Nacional de IPRESS administrado por SUSALUD.",
+        "88.2 Igualmente cuentan con zonas específicas de aislamiento para casos de enfermedades infectocontagiosas y para el tratamiento psiquiátrico y para la atención de los toxicómanos y alcohólicos."
+      ],
+      "status": "renumbered",
+      "note": "El texto único ordenado de 2021 cambió la numeración de este artículo, no su contenido."
+    }
+  ]
+}

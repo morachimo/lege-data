@@ -1,0 +1,28 @@
+{
+  "id": "art-42",
+  "label": "Artículo 42",
+  "heading": {
+    "text": "Condiciones para las visitas",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "39"
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "Las visitas se realizan en ambientes especiales, horarios, periodicidad y condiciones que establece el Reglamento."
+      ],
+      "approx": true
+    },
+    {
+      "from": "2017-01-07",
+      "norm": "dleg-1325",
+      "text": [
+        "El ingreso, número, tipo, periodicidad, horario, tiempo de permanencia y otras condiciones para las visitas, en los establecimientos penitenciarios, así como los ambientes destinados para tal fin y artículos permitidos, se establece en el Reglamento."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "art-108",
+  "label": "Artículo 108",
+  "heading": {
+    "text": "Establecimientos de régimen cerrado",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "98"
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "Los Establecimientos de régimen cerrado se clasifican en ordinarios y especiales.",
+        "Los Establecimientos de régimen cerrado ordinario se caracterizan por el estricto control y limitación en las actividades comunes y en las relaciones con el exterior.",
+        "Los Establecimientos de régimen cerrado especial son destinados al interno sentenciado de difícil readaptación y, excepcionalmente, en ambientes separados al procesado que tenga esa condición, dando cuenta a la autoridad competente."
+      ],
+      "approx": true
+    },
+    {
+      "from": "2021-02-28",
+      "norm": "ds-003-2021-jus",
+      "text": [
+        "108.1 Los Establecimientos de régimen cerrado se clasifican en ordinarios y especiales.",
+        "108.2 Los Establecimientos de régimen cerrado ordinario se caracterizan por el estricto control y limitación en las actividades comunes y en las relaciones con el exterior.",
+        "108.3 Los Establecimientos de régimen cerrado especial son destinados al interno sentenciado de difícil readaptación y, excepcionalmente, en ambientes separados al procesado que tenga esa condición, dando cuenta a la autoridad competente."
+      ],
+      "status": "renumbered",
+      "note": "El texto único ordenado de 2021 cambió la numeración de este artículo, no su contenido."
+    },
+    {
+      "from": "2026-12-20",
+      "norm": "dleg-1761",
+      "text": [
+        "Los establecimientos de régimen cerrado se clasifican en:",
+        "1. Establecimientos de régimen cerrado especial: Son aquellos destinados a internos que requieren mayores medidas de seguridad y control, debido a las dificultades que presentan para su readaptación social, y en los que se aplican condiciones de internamiento más estrictas que las del régimen cerrado ordinario, conforme a las disposiciones del presente Código y su reglamento.",
+        "2. Establecimiento de régimen cerrado ordinario: Son aquellos destinados a internos sujetos a medidas de seguridad y control propias del régimen cerrado, en los que se desarrollan actividades de tratamiento penitenciario, fortalecimiento de capacidades y servicios asistenciales, de acuerdo con las normas establecidas para este régimen."
+      ],
+      "status": "replaced",
+      "note": "La nueva redacción es distinta de principio a fin, por eso no se compara palabra por palabra con la anterior."
+    }
+  ]
+}

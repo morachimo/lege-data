@@ -1,0 +1,28 @@
+{
+  "id": "art-70",
+  "label": "Artículo 70",
+  "heading": {
+    "text": "Individualización del tratamiento",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "62"
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "Para individualizar el tratamiento se hace el estudio integral del interno mediante la observación y los exámenes que correspondan, a efecto de formular el diagnóstico y pronóstico criminológico."
+      ],
+      "approx": true
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "dleg-1761",
+      "text": "Todavía no rige un cambio que hizo este decreto: la individualización se basará en una evaluación integral, que orienta un plan de intervención individualizado. Se aplicará desde el día siguiente a la publicación del decreto supremo que adecúe el Reglamento del Código. Mientras tanto rige el texto de arriba."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "art-17",
+  "label": "Artículo 17",
+  "heading": {
+    "text": "Derecho de queja y petición",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "14"
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "El interno tiene derecho a formular quejas y peticiones ante el Director del Establecimiento Penitenciario.",
+        "En caso de no ser atendido, el interno puede recurrir, por cualquier medio, al representante del Ministerio Público."
+      ],
+      "approx": true
+    }
+  ]
+}

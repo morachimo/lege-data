@@ -1,0 +1,28 @@
+{
+  "id": "art-68",
+  "label": "Artículo 68",
+  "heading": {
+    "text": "Objetivo del tratamiento penitenciario",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "60"
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "El tratamiento penitenciario tiene como objetivo la reeducación, rehabilitación y reincorporación del interno a la sociedad."
+      ],
+      "approx": true
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "dleg-1761",
+      "text": "Todavía no rige un cambio que hizo este decreto: el tratamiento buscará la reeducación, rehabilitación y reincorporación con intervenciones individualizadas y basadas en evidencia. Se aplicará desde el día siguiente a la publicación del decreto supremo que adecúe el Reglamento del Código. Mientras tanto rige el texto de arriba."
+    }
+  ]
+}

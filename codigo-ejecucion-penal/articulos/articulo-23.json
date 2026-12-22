@@ -1,0 +1,21 @@
+{
+  "id": "art-23",
+  "label": "Artículo 23",
+  "heading": {
+    "text": "Certificado de libertad",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "20"
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "Al momento de su liberación, se entrega al interno un certificado de libertad."
+      ],
+      "approx": true
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "art-110",
+  "label": "Artículo 110",
+  "heading": {
+    "text": "Establecimientos de régimen abierto",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "100"
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "Los Establecimientos de régimen abierto son aquellos exentos de vigilancia, en los que el interno se desenvuelve en condiciones similares a las de la vida en libertad, sin perjuicio de la evaluación de su conducta."
+      ],
+      "approx": true
+    }
+  ]
+}

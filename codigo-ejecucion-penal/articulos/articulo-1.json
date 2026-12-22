@@ -1,0 +1,18 @@
+{
+  "id": "art-1",
+  "label": "Artículo 1",
+  "heading": {
+    "text": "Derechos del interno",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "El interno goza de los mismos derechos que el ciudadano en libertad sin más limitaciones que las impuestas por la ley y la sentencia respectiva."
+      ],
+      "approx": true
+    }
+  ]
+}

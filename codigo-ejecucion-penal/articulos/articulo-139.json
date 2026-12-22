@@ -1,0 +1,31 @@
+{
+  "id": "art-139",
+  "label": "Artículo 139",
+  "heading": {
+    "text": "Finalidad de la Asistencia Post-penitenciaria",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "125"
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "La Asistencia Post-penitenciaria tiene como finalidad apoyar al liberado para su reincorporación a la sociedad. Sus actividades complementan las acciones del tratamiento penitenciario."
+      ],
+      "approx": true
+    },
+    {
+      "from": "2026-12-20",
+      "norm": "dleg-1761",
+      "text": [
+        "La asistencia postpenitenciaria comprende el acompañamiento, seguimiento y prestación gratuita de servicios especializados a las personas que han cumplido la pena impuesta en establecimientos penitenciarios o de medio libre, con la finalidad de dar continuidad a su proceso de reinserción social. Es de acceso voluntario y se brinda a través de entidades públicas o privadas, en el marco de sus respectivas competencias y finalidades."
+      ],
+      "status": "replaced",
+      "note": "La nueva redacción es distinta de principio a fin, por eso no se compara palabra por palabra con la anterior.",
+      "heading": "Asistencia Post-penitenciaria"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "art-148",
+  "label": "Artículo 148",
+  "heading": {
+    "text": "Recursos del INPE",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "140"
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "Constituyen recursos del Instituto Nacional Penitenciario:",
+        "1.- Los ingresos y recursos dispuestos en la ley de presupuesto; así como los saldos que resulten al cierre de cada ejercicio presupuestal.",
+        "2.- La quinta parte de los bienes y el dinero decomisados y de las multas impuestas por la comisión de delitos y faltas.",
+        "3.- El monto de la reparación civil que no hubiera sido reclamada por su beneficiario dentro de los dos años siguientes a su consignación.",
+        "4.- Las donaciones y legados que se hagan en su favor.",
+        "5.- Los créditos internos y externos que sean concertados de acuerdo a Ley.",
+        "6.- Los demás que señale la Ley y el Reglamento."
+      ],
+      "approx": true
+    },
+    {
+      "from": "2017-01-07",
+      "norm": "dleg-1328",
+      "text": [
+        "Constituyen recursos del Instituto Nacional Penitenciario:",
+        "2.- La quinta parte de los bienes y el dinero decomisados y de las multas impuestas por la comisión de delitos y faltas.",
+        "3.- El monto de la reparación civil que no hubiera sido reclamada por su beneficiario dentro de los dos años siguientes a su consignación."
+      ],
+      "note": "El decreto derogó varios numerales de la lista."
+    },
+    {
+      "from": "2021-02-28",
+      "norm": "ds-003-2021-jus",
+      "text": [
+        "Constituyen recursos del Instituto Nacional Penitenciario:",
+        "1.- La quinta parte de los bienes y el dinero decomisados y de las multas impuestas por la comisión de delitos y faltas.",
+        "2.- El monto de la reparación civil que no hubiera sido reclamada por su beneficiario dentro de los dos años siguientes a su consignación."
+      ],
+      "status": "renumbered",
+      "note": "El texto único ordenado de 2021 cambió la numeración de este artículo, no su contenido."
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "dleg-1747",
+      "text": "El Decreto Legislativo 1710 (2026) había ordenado derogar este artículo cuando terminara la fusión del INPE en una nueva superintendencia. El Decreto Legislativo 1747 derogó ese decreto antes, así que el artículo sigue vigente."
+    }
+  ]
+}

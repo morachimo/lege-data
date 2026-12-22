@@ -1,0 +1,22 @@
+{
+  "id": "art-99",
+  "label": "Artículo 99",
+  "heading": {
+    "text": "Competencia de la Asistencia Legal",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "89"
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "La asistencia legal absuelve las consultas que formule el interno, prestándole el más adecuado asesoramiento. Asume, de manera preferente, la defensa del interno indigente.",
+        "En ningún caso interfiere en la defensa del interno que designe abogado particular."
+      ],
+      "approx": true
+    }
+  ]
+}

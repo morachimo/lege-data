@@ -1,0 +1,80 @@
+{
+  "id": "art-65",
+  "label": "Artículo 65",
+  "heading": {
+    "text": "Estímulos y recompensas",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "59"
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "Los actos que evidencian en el interno espíritu de solidaridad y sentido de responsabilidad, tanto en el comportamiento personal como en la actividad organizada en el Establecimiento Penitenciario, son estimulados mediante recompensas que otorga el Consejo Técnico Penitenciario y que son anotadas en su expediente personal.",
+        "Estas recompensas son:"
+      ],
+      "approx": true
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-65-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1991-08-18",
+          "norm": "original",
+          "text": [
+            "1.- Autorización para trabajar en horas extraordinarias."
+          ],
+          "approx": true
+        }
+      ]
+    },
+    {
+      "id": "art-65-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1991-08-18",
+          "norm": "original",
+          "text": [
+            "2.- Desempeñar labores auxiliares de la Administración Penitenciaria, que no impliquen funciones autoritativas."
+          ],
+          "approx": true
+        }
+      ]
+    },
+    {
+      "id": "art-65-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1991-08-18",
+          "norm": "original",
+          "text": [
+            "3.- Concesión extraordinaria de comunicaciones y visitas."
+          ],
+          "approx": true
+        }
+      ]
+    },
+    {
+      "id": "art-65-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "1991-08-18",
+          "norm": "original",
+          "text": [
+            "4.- Otras que determine el Reglamento."
+          ],
+          "approx": true
+        }
+      ]
+    }
+  ]
+}

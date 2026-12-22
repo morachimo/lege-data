@@ -1,0 +1,21 @@
+{
+  "id": "art-101",
+  "label": "Artículo 101",
+  "heading": {
+    "text": "Prohibición de los miembros de la Asistencia Legal",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "91"
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "Los miembros de la asistencia legal estan prohibidos de ejercer la defensa particular de los internos."
+      ],
+      "approx": true
+    }
+  ]
+}

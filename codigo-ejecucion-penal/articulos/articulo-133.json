@@ -1,0 +1,32 @@
+{
+  "id": "art-133",
+  "label": "Artículo 133",
+  "heading": {
+    "text": "Prestación de servicios a la comunidad",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "119"
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "La pena de prestación de servicios a la comunidad obliga al penado a trabajos gratuitos en entidades asistenciales, hospitalarias, escuelas, orfanatos y otras instituciones similares u obras públicas.",
+        "La Administración Penitenciaria coordina con las instituciones referidas a efectos de conocer las necesidades de las mismas para asignar la prestación de servicios."
+      ],
+      "approx": true
+    },
+    {
+      "from": "2021-02-28",
+      "norm": "ds-003-2021-jus",
+      "text": [
+        "133.1 La pena de prestación de servicios a la comunidad obliga al penado a trabajos gratuitos en entidades asistenciales, hospitalarias, escuelas, orfanatos y otras instituciones similares u obras públicas.",
+        "133.2 La Administración Penitenciaria coordina con las instituciones referidas a efectos de conocer las necesidades de las mismas para asignar la prestación de servicios."
+      ],
+      "status": "renumbered",
+      "note": "El texto único ordenado de 2021 cambió la numeración de este artículo, no su contenido."
+    }
+  ]
+}

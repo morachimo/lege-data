@@ -1,0 +1,20 @@
+{
+  "id": "art-123",
+  "label": "Artículo 123",
+  "heading": {
+    "text": "Traslado excepcional de internos por medidas de seguridad",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "112-A"
+  },
+  "versions": [
+    {
+      "from": "2017-01-07",
+      "norm": "dleg-1325",
+      "text": [
+        "El interno que pone en riesgo la seguridad penitenciaria o atenta contra la integridad del personal penitenciario o policial, o es encontrado en flagrancia delictiva o esté involucrado en la comisión de un delito, que pongan en riesgo la seguridad ciudadana, será trasladado por la causal de seguridad penitenciaria a otro establecimiento penitenciario que determine el INPE, en un plazo máximo de 48 horas, bajo responsabilidad funcional."
+      ]
+    }
+  ]
+}

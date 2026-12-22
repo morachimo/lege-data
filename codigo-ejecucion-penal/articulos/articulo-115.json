@@ -1,0 +1,45 @@
+{
+  "id": "art-115",
+  "label": "Artículo 115",
+  "heading": {
+    "text": "Servicios necesarios del Establecimiento Penitenciario",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "105"
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "Los Establecimientos Penitenciarios cuentan con los servicios necesarios, incluyendo ambientes para enfermería, escuela, biblioteca, talleres, instalaciones deportivas y recreativas, locutorios y salas anexas para relaciones familiares y todo aquello que permite desarrollar en los internos una vida en colectividad organizada y una adecuada clasificación en relación con los fines que, en cada caso, les están atribuídos."
+      ],
+      "approx": true
+    },
+    {
+      "from": "2015-09-27",
+      "norm": "dleg-1239",
+      "text": [
+        "Los Establecimientos Penitenciarios cuentan con los servicios necesarios, incluyendo ambientes para enfermería, escuela, biblioteca, talleres, instalaciones deportivas y recreativas, locutorios y salas anexas para relaciones familiares y todo aquello que permite desarrollar en los internos una vida en colectividad organizada y una adecuada clasificación en relación con los fines que, en cada caso, les están atribuidos. De acuerdo al régimen penitenciario establecido, la administración penitenciaria establecerá el control del dinero y de las compras de artículos a través de medios electrónicos, coadyuvando a la seguridad penitenciaria."
+      ]
+    },
+    {
+      "from": "2026-02-13",
+      "norm": "dleg-1736",
+      "text": [
+        "105.1. Los Establecimientos Penitenciarios del régimen cerrado cuentan con los servicios necesarios, incluyendo ambientes para enfermería, escuela, biblioteca, talleres, instalaciones deportivas y recreativas, locutorios y salas anexas para relaciones familiares y todo aquello que permite desarrollar en los internos una vida en colectividad organizada y una adecuada clasificación en relación con los fines que, en cada caso, les están atribuidos. De acuerdo con el régimen penitenciario establecido, la administración penitenciaria establecerá el control del dinero y de las compras de artículos a través de medios electrónicos, coadyuvando a la seguridad penitenciaria.",
+        "105.2. Los Establecimientos Penitenciarios del régimen semi-abierto cuentan con los servicios necesarios, como orientación laboral, seguimiento del desempeño laboral del interno sentenciado y gestión de contratos, remuneraciones y aportes a la administración penitenciaria; control de ingreso y salida; evaluación periódica de conducta y riesgo; servicios de psicología y trabajo social; posibilidad de visita dentro del establecimiento penitenciario; y salida del establecimiento penitenciario por horas determinadas, con fines de salud, educativos, terapéuticos, familiares o de reinserción social, bajo condiciones específicas de control, supervisión y retorno obligatorio; así como registro y control del cumplimiento de obligaciones económicas."
+      ],
+      "approx": true,
+      "note": "El decreto se aplica de forma progresiva; la fecha es la del día siguiente a su publicación."
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "dleg-1736",
+      "text": "El Decreto Legislativo 1736 se aplica de forma progresiva, según un calendario que aprueba el Ministerio de Justicia después de un plan piloto de 24 meses."
+    }
+  ]
+}

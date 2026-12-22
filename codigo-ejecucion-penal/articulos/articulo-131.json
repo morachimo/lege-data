@@ -1,0 +1,30 @@
+{
+  "id": "art-131",
+  "label": "Artículo 131",
+  "heading": {
+    "text": "Coordinaciones de la Administración Penitenciaria",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "117"
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "La Administración Penitenciaria mantiene coordinaciones con las Fuerzas Armadas, Policía Nacional y organismos públicos y privados, para asegurar un eficiente apoyo en lo planes y acciones de seguridad."
+      ],
+      "approx": true
+    },
+    {
+      "from": "2021-02-28",
+      "norm": "ds-003-2021-jus",
+      "text": [
+        "La Administración Penitenciaria mantiene coordinaciones con las Fuerzas Armadas, Policía Nacional y organismos públicos y privados, para asegurar un eficiente apoyo en los planes y acciones de seguridad."
+      ],
+      "status": "renumbered",
+      "note": "El texto único ordenado de 2021 corrigió una errata: «en los planes»."
+    }
+  ]
+}

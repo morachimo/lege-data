@@ -1,0 +1,18 @@
+{
+  "id": "art-9",
+  "label": "Artículo 9",
+  "heading": {
+    "text": "Información al interno",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "Al ingresar a un Establecimiento Penitenciario, el interno es informado de sus derechos y obligaciones y se le entrega una cartilla con las normas de vida que rigen en el Establecimiento. Si es analfabeto, dicha información le es proporcionada oralmente."
+      ],
+      "approx": true
+    }
+  ]
+}

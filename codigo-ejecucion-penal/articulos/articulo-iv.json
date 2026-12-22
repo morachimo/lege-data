@@ -1,0 +1,45 @@
+{
+  "id": "art-iv",
+  "label": "Artículo IV",
+  "heading": {
+    "text": "Sistema progresivo",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "El tratamiento penitenciario se realiza mediante el sistema progresivo."
+      ],
+      "approx": true
+    },
+    {
+      "from": "2025-05-11",
+      "norm": "ley-32330",
+      "text": [
+        "El tratamiento penitenciario para los internos mayores de veintiún años se lleva a cabo mediante el sistema progresivo, mientras que para los internos de dieciséis a veintiún años se utiliza el sistema de individualización científica."
+      ],
+      "heading": "Sistemas de tratamiento penitenciario"
+    },
+    {
+      "from": "2026-12-20",
+      "norm": "dleg-1761",
+      "text": [
+        "4.1 La ejecución penal se rige según el sistema de intervención individualizada y control de riesgos.",
+        "4.2 La intervención individualizada se produce cuando el sistema promueve que toda intervención penitenciaria debe adecuarse a las características, necesidades criminógenas, capacidades y condiciones particulares de la población penitenciaria, evitando intervenciones uniformes para personas con perfiles diferenciados.",
+        "4.3 El control de riesgos comprende las diferentes acciones de seguridad e inteligencia penitenciaria que buscan anticipar conductas delictivas o violentas dentro y fuera de los establecimientos penitenciarios, optimizando los recursos del Estado para garantizar la seguridad y la reinserción social."
+      ],
+      "status": "replaced",
+      "note": "La nueva redacción es distinta de principio a fin, por eso no se compara palabra por palabra con la anterior.",
+      "heading": "Sistema penitenciario"
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "tc-00008-2025",
+      "text": "Sobre el texto que la Ley 32330 dio a este artículo: el Tribunal Constitucional interpretó que la referencia a los 16 años en el artículo IV debe entenderse como referida a personas de 18 años en adelante."
+    }
+  ]
+}

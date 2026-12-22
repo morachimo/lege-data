@@ -1,0 +1,21 @@
+{
+  "id": "art-89",
+  "label": "Artículo 89",
+  "heading": {
+    "text": "Servicio médico particular",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "80"
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "El interno puede solicitar, asumiendo su costo, los servicios médicos de profesionales ajenos al Establecimiento Penitenciario."
+      ],
+      "approx": true
+    }
+  ]
+}

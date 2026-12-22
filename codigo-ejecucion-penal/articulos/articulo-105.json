@@ -1,0 +1,35 @@
+{
+  "id": "art-105",
+  "label": "Artículo 105",
+  "heading": {
+    "text": "Clases de Establecimientos Penitenciarios",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "95"
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "Los Establecimientos Penitenciarios se clasifican en:",
+        "1.- Establecimientos de Procesados.",
+        "2.- Establecimientos de Sentenciados.",
+        "3.- Establecimientos de Mujeres.",
+        "4.- Establecimientos Especiales."
+      ],
+      "approx": true
+    },
+    {
+      "from": "2026-12-20",
+      "norm": "dleg-1761",
+      "text": [
+        "Son espacios que, cumpliendo las condiciones de seguridad y control correspondientes, están destinados al desarrollo actividades orientadas a la reinserción social. Pueden ser establecimientos penitenciarios, espacios de trabajo voluntario y establecimientos de medio libre."
+      ],
+      "status": "replaced",
+      "note": "La nueva redacción es distinta de principio a fin, por eso no se compara palabra por palabra con la anterior.",
+      "heading": "Centros de reinserción social"
+    }
+  ]
+}

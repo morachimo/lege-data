@@ -1,0 +1,39 @@
+{
+  "id": "art-61",
+  "label": "Artículo 61",
+  "heading": {
+    "text": "Revocación de la liberación condicional",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "56"
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "La liberación condicional se revoca si el beneficiado comete nuevo delito doloso o incumple las reglas de conducta establecidas en el artículo 58 del Código Penal, en cuanto sean aplicables."
+      ],
+      "approx": true
+    },
+    {
+      "from": "2010-01-20",
+      "norm": "ley-29499",
+      "text": [
+        "La liberación condicional se revoca si el beneficiado comete nuevo delito doloso; incumple las reglas de conducta establecidas en el artículo 58 del Código Penal, en cuanto sean aplicables; o infringe la adecuada utilización y custodia del mecanismo de vigilancia electrónica personal."
+      ],
+      "approx": true,
+      "note": "La ley entró en vigencia por distritos judiciales, según un calendario oficial; Lima, Lima Norte, Lima Sur y Callao quedaron fuera del calendario, a la espera del concurso público y de los mecanismos de vigilancia electrónica. La fecha es la del día siguiente a su publicación."
+    },
+    {
+      "from": "2016-12-31",
+      "norm": "dleg-1296",
+      "text": [
+        "Los beneficios penitenciarios de semi-libertad o liberación condicional se revocan si el beneficiado comete un nuevo delito doloso; incumple las reglas de conducta establecidas en el artículo 55 de la presente norma; o infringe la adecuada utilización y custodia del mecanismo de vigilancia electrónica personal."
+      ],
+      "note": "El decreto fijó a quién se aplica este cambio: a quienes tengan sentencia firme desde el día siguiente de su entrada en vigencia.",
+      "heading": "Revocatoria"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "art-102",
+  "label": "Artículo 102",
+  "heading": {
+    "text": "Asistencia psicológica",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "92"
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "La asistencia psicológica realiza el estudio de la personalidad del interno y aplica los métodos adecuados para alcanzar los fines del tratamiento."
+      ],
+      "approx": true
+    }
+  ]
+}

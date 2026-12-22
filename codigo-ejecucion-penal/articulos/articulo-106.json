@@ -1,0 +1,36 @@
+{
+  "id": "art-106",
+  "label": "Artículo 106",
+  "heading": {
+    "text": "Establecimientos de procesados",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "96"
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "Los Establecimientos de Procesados son aquellos destinados a la detención y custodia del interno en proceso de investigación y juzgamiento. En estos Establecimientos funcionan Centros de Observación y Clasificación."
+      ],
+      "approx": true
+    },
+    {
+      "from": "2026-12-20",
+      "norm": "dleg-1761",
+      "text": [
+        "Son instalaciones administradas por el INPE destinadas a la ejecución de penas privativas de libertad efectivas, en las que se desarrollan acciones de custodia, seguridad y tratamiento penitenciario orientadas a lograr la resocialización de la persona privada de libertad.",
+        "Los establecimientos penitenciarios se clasifican en:",
+        "1.- Establecimientos de Procesados.",
+        "2.- Establecimientos de Sentenciados.",
+        "3.- Establecimientos de Mujeres.",
+        "4.- Establecimientos de Salud Mental Penitenciaria."
+      ],
+      "status": "replaced",
+      "note": "La nueva redacción es distinta de principio a fin, por eso no se compara palabra por palabra con la anterior.",
+      "heading": "Establecimientos penitenciarios"
+    }
+  ]
+}

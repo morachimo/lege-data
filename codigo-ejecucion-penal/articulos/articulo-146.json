@@ -1,0 +1,28 @@
+{
+  "id": "art-146",
+  "label": "Artículo 146",
+  "heading": {
+    "text": "Organización y régimen laboral",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "132"
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "El personal penitenciario se organiza jerárquicamente y está sujeto a un régimen laboral y de remuneración especiales."
+      ],
+      "approx": true
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "dleg-826",
+      "text": "El Decreto Legislativo 826 dejó en suspenso este título en 1996, y la Ley 26814 amplió la suspensión hasta el 31 de diciembre de 1998. Terminado ese plazo, volvió a regir."
+    }
+  ]
+}

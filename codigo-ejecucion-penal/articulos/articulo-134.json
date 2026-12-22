@@ -1,0 +1,32 @@
+{
+  "id": "art-134",
+  "label": "Artículo 134",
+  "heading": {
+    "text": "Aptitudes del penado y lugar de la ejecución",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "120"
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "Para asignar los servicios, se tiene en cuenta las aptitudes, ocupación u oficio, edad y estado de salud del penado.",
+        "La prestación de servicios se realiza, preferentemente, en el lugar del domicilio del penado."
+      ],
+      "approx": true
+    },
+    {
+      "from": "2021-02-28",
+      "norm": "ds-003-2021-jus",
+      "text": [
+        "134.1 Para asignar los servicios, se tiene en cuenta las aptitudes, ocupación u oficio, edad y estado de salud del penado.",
+        "134.2 La prestación de servicios se realiza, preferentemente, en el lugar del domicilio del penado."
+      ],
+      "status": "renumbered",
+      "note": "El texto único ordenado de 2021 cambió la numeración de este artículo, no su contenido."
+    }
+  ]
+}

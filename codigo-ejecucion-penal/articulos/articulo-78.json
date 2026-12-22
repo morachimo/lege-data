@@ -1,0 +1,21 @@
+{
+  "id": "art-78",
+  "label": "Artículo 78",
+  "heading": {
+    "text": "Interno analfabeto",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "70"
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "El interno analfabeto participa obligatoriamente en los programas de alfabetización y educación primaria para adultos."
+      ],
+      "approx": true
+    }
+  ]
+}

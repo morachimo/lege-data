@@ -1,0 +1,21 @@
+{
+  "id": "art-112",
+  "label": "Artículo 112",
+  "heading": {
+    "text": "Establecimientos de Mujeres",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "102"
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "Los Establecimientos de Mujeres están a cargo, exclusivamente, de personal femenino. La asistencia legal, médica y religiosa podrá estar a cargo de varones."
+      ],
+      "approx": true
+    }
+  ]
+}
