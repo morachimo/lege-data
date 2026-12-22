@@ -1,0 +1,49 @@
+{
+  "id": "art-121",
+  "label": "Artículo 121",
+  "heading": {
+    "text": "Naturaleza",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2003-05-28",
+      "norm": "original",
+      "text": [
+        "Los vecinos ejercen los siguientes derechos de control:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-121-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "1. Revocatoria de autoridades municipales"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-121-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "2. Demanda de rendición de cuentas"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

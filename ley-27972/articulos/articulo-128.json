@@ -1,0 +1,60 @@
+{
+  "id": "art-128",
+  "label": "Artículo 128",
+  "heading": {
+    "text": "Creación de municipalidades de centros poblados",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2003-05-28",
+      "norm": "original",
+      "text": [
+        "Las municipalidades de centros poblados son creadas por ordenanza de la municipalidad provincial, que determina además:",
+        "1. La delimitación territorial.",
+        "2. El régimen de organización interior.",
+        "3. Las funciones que se le delegan.",
+        "4. Los recursos que se le asignan.",
+        "5. Sus atribuciones administrativas y económico-tributarias."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2019-04-25",
+      "norm": "ley-30937",
+      "text": [
+        "Las municipalidades de centros poblados son órganos de administración de las funciones y los servicios públicos locales que les son delegados y se rigen por las disposiciones de la presente ley. Son creadas por ordenanza de la municipalidad provincial, con el voto favorable de los dos tercios del número legal de regidores.",
+        "La ordenanza de creación precisa:",
+        "1. El centro poblado de referencia y su ámbito geográfico de responsabilidad.",
+        "2. El régimen de organización interna.",
+        "3. Las funciones y la prestación de servicios públicos locales que se le delegan.",
+        "4. Los recursos que se le asignan para el cumplimiento de las funciones y de la prestación de servicios públicos locales delegados.",
+        "No se pueden emitir ordenanzas de creación en zonas en las que exista conflicto demarcatorio ni tampoco durante el último año del periodo de gestión municipal."
+      ],
+      "heading": "Creación",
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2020-11-29",
+      "norm": "ley-31079",
+      "text": [
+        "Las municipalidades de centros poblados son órganos del gobierno local, encargados de la administración y ejecución de las funciones y los servicios públicos locales que les son delegados y se rigen por las disposiciones de la presente ley. Son creadas por ordenanza de la municipalidad provincial, con el voto favorable de los dos tercios del número legal de regidores.",
+        "La ordenanza de creación precisa:",
+        "1. El centro poblado de referencia y su ámbito geográfico de responsabilidad.",
+        "2. El régimen de organización interna.",
+        "3. Las funciones y la prestación de servicios públicos locales que se le delegan.",
+        "4. Los recursos que se le asignan para el cumplimiento de las funciones y de la prestación de servicios públicos locales delegados.",
+        "5. Sus atribuciones administrativas y económico-tributarias.",
+        "No se puede emitir ordenanzas de creación en zonas en las que exista conflicto demarcatorio ni tampoco durante el último año del periodo de gestión municipal."
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "La Ley 32387, de 2025, estableció por cinco años una moratoria para crear municipalidades de centros poblados. La Ley 32711, de 2026, exceptuó los trámites que ya cumplían todos los requisitos del artículo 129."
+    }
+  ]
+}

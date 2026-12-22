@@ -1,0 +1,91 @@
+{
+  "id": "art-160",
+  "label": "Artículo 160",
+  "heading": {
+    "text": "Funciones",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2003-05-28",
+      "norm": "original",
+      "text": [
+        "La alcaldía metropolitana tiene además a su cargo las siguientes funciones:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-160-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "1. Regular y promover el desarrollo de las organizaciones, asociaciones y juntas de vecinos;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-160-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "2. Disponer la delegación de funciones específicas a sus municipalidades distritales;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-160-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "3. Nombrar a sus representantes ante los organismos o comisiones que formen los poderes públicos;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-160-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "4. Disponer el despliegue del Cuerpo Metropolitano de Vigilancia para garantizar el cumplimiento de sus disposiciones; y"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-160-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "5. Resolver, en última instancia administrativa, los asuntos derivados del ejercicio de sus funciones."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

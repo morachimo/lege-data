@@ -1,0 +1,27 @@
+{
+  "id": "disposicion-complementaria-12",
+  "label": "Duodécima disposición complementaria",
+  "heading": {
+    "text": "Adecuación de los centros poblados existentes",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "2003-05-28",
+      "norm": "original",
+      "text": [
+        "Las municipalidades de centros poblados creadas a la vigencia de la presente ley adecuan su funcionamiento, en lo que sea pertinente, a las normas dispuestas en la presente ley.",
+        "Los centros poblados creados por resoluciones expresas se adecuan a lo previsto en la presente Ley, manteniendo su existencia en mérito a la adecuación respectiva y las ordenanzas que sobre el particular se expidan.",
+        "El período de los alcaldes y regidores de los centros poblados existentes se adecua a lo previsto en la presente ley."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2019-04-25",
+      "norm": "ley-30937",
+      "text": [],
+      "note": "Derogada por la Ley 30937.",
+      "checked": "2026-12-22"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "art-41",
+  "label": "Artículo 41",
+  "heading": {
+    "text": "Acuerdos",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2003-05-28",
+      "norm": "original",
+      "text": [
+        "Los acuerdos son decisiones, que toma el concejo, referidas a asuntos específicos de interés público, vecinal o institucional, que expresan la voluntad del órgano de gobierno para practicar un determinado acto o sujetarse a una conducta o norma institucional."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2022-03-07",
+      "norm": "ley-31433",
+      "text": [
+        "Los acuerdos son decisiones, que toma el concejo, referidas a asuntos específicos de interés público, vecinal o institucional, que expresan la voluntad del órgano de gobierno para practicar un determinado acto o sujetarse a una conducta o norma institucional. Los acuerdos aprobados, cuando así lo requieran, incluyen un plan de implementación que establezca las acciones a realizar, señalando metas, plazos y financiamiento, según corresponda."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

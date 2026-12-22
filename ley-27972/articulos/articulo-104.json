@@ -1,0 +1,105 @@
+{
+  "id": "art-104",
+  "label": "Artículo 104",
+  "heading": {
+    "text": "Funciones",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2003-05-28",
+      "norm": "original",
+      "text": [
+        "Corresponde al Consejo de Coordinación Local Distrital:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-104-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "1. Coordinar y concertar el Plan de Desarrollo Municipal Distrital Concertado y el Presupuesto Participativo Distrital."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-104-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "2. Proponer la elaboración de proyectos de inversión y de servicios públicos locales."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-104-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "3. Proponer convenios de cooperación distrital para la prestación de servicios públicos."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-104-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "4. Promover la formación de Fondos de Inversión como estímulo a la inversión privada en apoyo del desarrollo económico local sostenible."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-104-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "5. Otras que le encargue o solicite el Concejo Municipal Distrital."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-104-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2003-05-28",
+        "norm": "original",
+        "text": [
+          "El Consejo de Coordinación Local Distrital no ejerce funciones ni actos de gobierno."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

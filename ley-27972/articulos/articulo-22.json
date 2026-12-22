@@ -1,0 +1,207 @@
+{
+  "id": "art-22",
+  "label": "Artículo 22",
+  "heading": {
+    "text": "Vacancia del cargo de alcalde o regidor",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2003-05-28",
+      "norm": "original",
+      "text": [
+        "El cargo de alcalde o regidor se declara vacante por el concejo municipal, en los siguientes casos:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-22-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "1. Muerte;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-22-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "2. Asunción de otro cargo proveniente de mandato popular;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-22-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "3. Enfermedad o impedimento físico permanente que impida el desempeño normal de sus funciones;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-22-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "4. Ausencia de la respectiva jurisdicción municipal por más de 30 (treinta) días consecutivos, sin autorización del concejo municipal;"
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2007-01-25",
+          "norm": "ley-28961",
+          "text": [
+            "4. Ausencia de la respectiva jurisdicción municipal por más de treinta (30) días consecutivos, sin autorización del concejo municipal;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-22-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "5. Cambio de domicilio fuera de la respectiva jurisdicción municipal;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-22-inc-6",
+      "label": "Numeral 6",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "6. Sentencia judicial emitida en última instancia por delito doloso;"
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2007-01-25",
+          "norm": "ley-28961",
+          "text": [
+            "6. Condena consentida o ejecutoriada por delito doloso con pena privativa de la libertad;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-22-inc-7",
+      "label": "Numeral 7",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "7. Inconcurrencia injustificada a 3 (tres) sesiones ordinarias consecutivas o 6 (seis) no consecutivas durante 3 (tres) meses;"
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2007-01-25",
+          "norm": "ley-28961",
+          "text": [
+            "7. Inconcurrencia injustificada a tres (3) sesiones ordinarias consecutivas o seis (6) no consecutivas durante tres (3) meses;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-22-inc-8",
+      "label": "Numeral 8",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "8. Nepotismo, conforme a ley de la materia;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-22-inc-9",
+      "label": "Numeral 9",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "9. Por incurrir en la causal establecida en el artículo 63 de la presente ley;"
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2007-01-25",
+          "norm": "ley-28961",
+          "text": [
+            "9. Por incurrir en la causal establecida en el artículo 63 de la presente Ley;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-22-inc-10",
+      "label": "Numeral 10",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "10. Por sobrevenir algunos de los impedimentos establecidos en la Ley de Elecciones Municipales, después de la elección."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-22-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2003-05-28",
+        "norm": "original",
+        "text": [
+          "Para efecto del numeral 5 no se considera cambio de domicilio el señalamiento de más de un domicilio, siempre que uno de ellos se mantenga dentro de la circunscripción territorial."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

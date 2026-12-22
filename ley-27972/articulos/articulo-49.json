@@ -1,0 +1,43 @@
+{
+  "id": "art-49",
+  "label": "Artículo 49",
+  "heading": {
+    "text": "Clausura, retiro o demolición",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2003-05-28",
+      "norm": "original",
+      "text": [
+        "La autoridad municipal puede ordenar la clausura transitoria o definitiva de edificios, establecimientos o servicios cuando su funcionamiento está prohibido legalmente o constituye peligro o riesgo para la seguridad de las personas y la propiedad privada o la seguridad pública, o infrinjan las normas reglamentarias o de seguridad del sistema de defensa civil, o produzcan olores, humos, ruidos u otros efectos perjudiciales para la salud o la tranquilidad del vecindario.",
+        "La autoridad municipal puede ordenar el retiro de materiales o la demolición de obras e instalaciones que ocupen las vías públicas o mandar ejecutar la orden por cuenta del infractor; con el auxilio de la fuerza pública o a través del ejecutor coactivo, cuando corresponda.",
+        "La autoridad municipal puede demandar autorización judicial en la vía sumarísima para la demolición de obras inmobiliarias que contravengan las normas legales, reglamentos y ordenanzas municipales."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2023-10-29",
+      "norm": "ley-31914",
+      "text": [
+        "La autoridad municipal puede ordenar la clausura temporal o definitiva de edificios, establecimientos o servicios, conforme a ley.",
+        "La autoridad municipal puede ordenar el retiro de materiales o la demolición de obras e instalaciones que ocupen las vías públicas o mandar ejecutar la orden por cuenta del infractor; con el auxilio de la fuerza pública o a través del ejecutor coactivo, cuando corresponda.",
+        "La autoridad municipal puede demandar autorización judicial en la vía sumarísima para la demolición de obras inmobiliarias que contravengan las normas legales, reglamentos y ordenanzas municipales."
+      ],
+      "note": "La Ley 31914 dispuso que los procedimientos de clausura en trámite se adecúen a sus cambios.",
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2024-05-26",
+      "norm": "ley-32035",
+      "text": [
+        "La autoridad municipal puede ordenar la clausura temporal o definitiva de edificios, establecimientos o servicios, conforme a ley.",
+        "La autoridad municipal puede ordenar el retiro de materiales que ocupen las vías públicas o mandar ejecutar la orden por cuenta del infractor con el auxilio de la fuerza pública o a través del ejecutor coactivo, cuando corresponda."
+      ],
+      "heading": "Clausura o retiro",
+      "note": "La Ley 32035 cambió el segundo párrafo, derogó el tercero y puso al artículo la sumilla «Clausura o retiro»: la demolición se regula desde entonces en los artículos 52-A y 52-B. Los procedimientos de demolición en curso se adecúan a ella.",
+      "checked": "2026-12-22"
+    }
+  ]
+}

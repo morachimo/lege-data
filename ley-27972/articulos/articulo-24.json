@@ -1,0 +1,50 @@
+{
+  "id": "art-24",
+  "label": "Artículo 24",
+  "heading": {
+    "text": "Reemplazo en caso de vacancia o ausencia",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2003-05-28",
+      "norm": "original",
+      "text": [
+        "En caso de vacancia o ausencia del alcalde lo reemplaza el Teniente Alcalde que es el primer regidor hábil que sigue en su propia lista electoral.",
+        "En caso de vacancia del regidor, lo reemplaza:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-24-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "1. Al Teniente Alcalde, el regidor hábil que sigue en su propia lista electoral."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-24-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "2. A los regidores, los suplentes, respetando la precedencia establecida en su propia lista electoral."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

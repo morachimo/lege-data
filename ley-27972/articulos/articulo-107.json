@@ -1,0 +1,133 @@
+{
+  "id": "art-107",
+  "label": "Artículo 107",
+  "heading": {
+    "text": "Funciones",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2003-05-28",
+      "norm": "original",
+      "text": [
+        "La Junta de Delegados Vecinales Comunales tiene entre sus funciones:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-107-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "1. Concertar y proponer las prioridades de gasto e inversión dentro del distrito y los centros poblados."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-107-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "2. Proponer las políticas de salubridad."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-107-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "3. Apoyar la seguridad ciudadana por ejecutarse en el distrito."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-107-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "4. Apoyar el mejoramiento de la calidad de los servicios públicos locales y la ejecución de obras municipales."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-107-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "5. Organizar los torneos y competencias vecinales y escolares del distrito en el ámbito deportivo y en el cultural."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-107-inc-6",
+      "label": "Numeral 6",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "6. Fiscalizar la ejecución de los planes de desarrollo municipal."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-107-inc-7",
+      "label": "Numeral 7",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "7. Las demás que le delegue la municipalidad distrital."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-107-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2003-05-28",
+        "norm": "original",
+        "text": [
+          "El primer regidor de la municipalidad distrital la convoca y preside. El alcalde podrá asistir a las sesiones, en cuyo caso la presidirá."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

@@ -1,0 +1,738 @@
+{
+  "id": "ley-27972",
+  "title": "Ley Orgánica de Municipalidades",
+  "subtitle": "Ley 27972",
+  "published": "2003-05-27",
+  "inForce": "2003-05-28",
+  "checked": "2026-12-22",
+  "structure": [
+    {
+      "id": "titulo-preliminar",
+      "kind": "titulo",
+      "label": "Título Preliminar",
+      "articles": [
+        "i",
+        "ii",
+        "iii",
+        "iv",
+        "v",
+        "vi",
+        "vii",
+        "viii",
+        "ix",
+        "x"
+      ]
+    },
+    {
+      "id": "titulo-1",
+      "kind": "titulo",
+      "label": "Título I",
+      "heading": "Disposiciones generales",
+      "children": [
+        {
+          "id": "titulo-1-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo Único",
+          "heading": "El objeto y alcance de la ley y las clases de municipalidades",
+          "articles": [
+            "1",
+            "2",
+            "3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-2",
+      "kind": "titulo",
+      "label": "Título II",
+      "heading": "La organización de los gobiernos locales",
+      "children": [
+        {
+          "id": "titulo-2-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo Único",
+          "heading": "Los órganos de los gobiernos locales",
+          "articles": [
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "children": [
+            {
+              "id": "titulo-2-cap-1-subcap-1",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo I",
+              "heading": "El concejo municipal",
+              "articles": [
+                "9",
+                "10",
+                "11",
+                "12",
+                "13",
+                "13-a",
+                "14",
+                "15",
+                "16",
+                "17",
+                "18",
+                "19"
+              ]
+            },
+            {
+              "id": "titulo-2-cap-1-subcap-2",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo II",
+              "heading": "La alcaldía",
+              "articles": [
+                "20",
+                "21",
+                "22",
+                "23",
+                "24",
+                "25"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-3",
+      "kind": "titulo",
+      "label": "Título III",
+      "heading": "Los actos administrativos y de administración de las municipalidades",
+      "children": [
+        {
+          "id": "titulo-3-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "La administración municipal",
+          "children": [
+            {
+              "id": "titulo-3-cap-1-subcap-1",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo I",
+              "heading": "La estructura administrativa",
+              "articles": [
+                "26",
+                "27",
+                "28"
+              ]
+            },
+            {
+              "id": "titulo-3-cap-1-subcap-2",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo II",
+              "heading": "La defensa judicial de los intereses y derechos de los gobiernos locales",
+              "articles": [
+                "29"
+              ]
+            },
+            {
+              "id": "titulo-3-cap-1-subcap-3",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo III",
+              "heading": "La fiscalización y el control",
+              "articles": [
+                "30",
+                "31"
+              ]
+            },
+            {
+              "id": "titulo-3-cap-1-subcap-4",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo IV",
+              "heading": "La gestión municipal",
+              "articles": [
+                "32",
+                "33",
+                "34",
+                "35",
+                "36"
+              ]
+            },
+            {
+              "id": "titulo-3-cap-1-subcap-5",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo V",
+              "heading": "El trabajador municipal",
+              "articles": [
+                "37"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "titulo-3-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Las normas municipales y los procedimientos administrativos",
+          "children": [
+            {
+              "id": "titulo-3-cap-2-subcap-1",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo I",
+              "heading": "Las normas municipales",
+              "articles": [
+                "38",
+                "39",
+                "40",
+                "41",
+                "42",
+                "43",
+                "44",
+                "45"
+              ]
+            },
+            {
+              "id": "titulo-3-cap-2-subcap-2",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo II",
+              "heading": "La capacidad sancionadora",
+              "articles": [
+                "46",
+                "47",
+                "48",
+                "49"
+              ]
+            },
+            {
+              "id": "titulo-3-cap-2-subcap-3",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo III",
+              "heading": "Los procedimientos administrativos",
+              "articles": [
+                "50",
+                "51",
+                "52"
+              ]
+            },
+            {
+              "id": "titulo-3-cap-2-subcap-4",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo IV",
+              "heading": "Las medidas correctivas",
+              "articles": [
+                "52-a",
+                "52-b"
+              ],
+              "note": "La Ley 32035 incorporó este subcapítulo en 2024."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-4",
+      "kind": "titulo",
+      "label": "Título IV",
+      "heading": "El régimen económico municipal",
+      "children": [
+        {
+          "id": "titulo-4-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "El presupuesto",
+          "children": [
+            {
+              "id": "titulo-4-cap-1-subcap-1",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo Único",
+              "heading": "Los presupuestos participativos municipales y la contabilidad",
+              "articles": [
+                "53",
+                "54"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "titulo-4-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "El patrimonio municipal",
+          "children": [
+            {
+              "id": "titulo-4-cap-2-subcap-1",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo I",
+              "heading": "Disposiciones generales",
+              "articles": [
+                "55"
+              ]
+            },
+            {
+              "id": "titulo-4-cap-2-subcap-2",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo II",
+              "heading": "Los bienes municipales",
+              "articles": [
+                "56",
+                "57",
+                "58",
+                "59",
+                "60",
+                "61",
+                "62",
+                "63",
+                "64",
+                "65",
+                "66",
+                "67",
+                "68"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "titulo-4-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "Las rentas municipales",
+          "articles": [
+            "69"
+          ]
+        },
+        {
+          "id": "titulo-4-cap-4",
+          "kind": "capitulo",
+          "label": "Capítulo IV",
+          "heading": "El sistema tributario municipal",
+          "children": [
+            {
+              "id": "titulo-4-cap-4-subcap-1",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo Único",
+              "heading": "Disposiciones generales",
+              "articles": [
+                "70"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "titulo-4-cap-5",
+          "kind": "capitulo",
+          "label": "Capítulo V",
+          "heading": "La banca municipal",
+          "children": [
+            {
+              "id": "titulo-4-cap-5-subcap-1",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo Único",
+              "heading": "Las cajas municipales de ahorro y crédito",
+              "articles": [
+                "71",
+                "72"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-5",
+      "kind": "titulo",
+      "label": "Título V",
+      "heading": "Las competencias y funciones específicas de los gobiernos locales",
+      "children": [
+        {
+          "id": "titulo-5-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Las competencias y funciones específicas generales",
+          "articles": [
+            "73",
+            "74",
+            "75",
+            "76",
+            "77"
+          ]
+        },
+        {
+          "id": "titulo-5-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Las competencias y funciones específicas",
+          "articles": [
+            "78",
+            "79",
+            "80",
+            "81",
+            "82",
+            "83",
+            "84",
+            "85",
+            "86",
+            "87"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-6",
+      "kind": "titulo",
+      "label": "Título VI",
+      "heading": "El uso de la propiedad en armonía con el bien común",
+      "children": [],
+      "articles": [
+        "88",
+        "89",
+        "90",
+        "91",
+        "92",
+        "93",
+        "94",
+        "95",
+        "96"
+      ]
+    },
+    {
+      "id": "titulo-7",
+      "kind": "titulo",
+      "label": "Título VII",
+      "heading": "Los planes de desarrollo municipal concertados y los órganos de coordinación",
+      "children": [
+        {
+          "id": "titulo-7-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Disposiciones generales",
+          "articles": [
+            "97"
+          ]
+        },
+        {
+          "id": "titulo-7-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Consejo de Coordinación Local Provincial",
+          "articles": [
+            "98",
+            "99",
+            "100",
+            "101"
+          ]
+        },
+        {
+          "id": "titulo-7-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "Consejo de Coordinación Local Distrital",
+          "articles": [
+            "102",
+            "103",
+            "104",
+            "105"
+          ]
+        },
+        {
+          "id": "titulo-7-cap-4",
+          "kind": "capitulo",
+          "label": "Capítulo IV",
+          "heading": "La Junta de Delegados Vecinales Comunales",
+          "articles": [
+            "106",
+            "107",
+            "108",
+            "109",
+            "110"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-8",
+      "kind": "titulo",
+      "label": "Título VIII",
+      "heading": "Los derechos de participación y control vecinal",
+      "children": [
+        {
+          "id": "titulo-8-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Disposición general",
+          "articles": [
+            "111"
+          ]
+        },
+        {
+          "id": "titulo-8-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "La participación de los vecinos en el gobierno local",
+          "articles": [
+            "112",
+            "113",
+            "114",
+            "115",
+            "116",
+            "117",
+            "118",
+            "119",
+            "119-a",
+            "120"
+          ]
+        },
+        {
+          "id": "titulo-8-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "Los derechos de control vecinal a los gobiernos locales",
+          "articles": [
+            "121",
+            "122"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-9",
+      "kind": "titulo",
+      "label": "Título IX",
+      "heading": "Las relaciones interinstitucionales y conflictos de competencias",
+      "children": [
+        {
+          "id": "titulo-9-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Las relaciones con el Gobierno Nacional y los gobiernos regionales",
+          "articles": [
+            "123"
+          ]
+        },
+        {
+          "id": "titulo-9-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Las relaciones entre municipalidades",
+          "articles": [
+            "124",
+            "125",
+            "126"
+          ]
+        },
+        {
+          "id": "titulo-9-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "Los conflictos de competencias",
+          "articles": [
+            "127"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-10",
+      "kind": "titulo",
+      "label": "Título X",
+      "heading": "Las municipalidades de centro poblado y las fronterizas",
+      "children": [
+        {
+          "id": "titulo-10-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Las municipalidades de los centros poblados",
+          "children": [
+            {
+              "id": "titulo-10-cap-1-subcap-1",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo Único",
+              "heading": "La creación; las autoridades, las limitaciones y los recursos",
+              "articles": [
+                "128",
+                "129",
+                "130",
+                "131",
+                "132",
+                "133",
+                "134",
+                "135"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "titulo-10-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Las municipalidades fronterizas",
+          "children": [
+            {
+              "id": "titulo-10-cap-2-subcap-1",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo Único",
+              "heading": "Definición, participación e integración",
+              "articles": [
+                "136",
+                "137",
+                "138"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-11",
+      "kind": "titulo",
+      "label": "Título XI",
+      "heading": "La promoción del desarrollo municipal en zonas rurales",
+      "children": [
+        {
+          "id": "titulo-11-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo Único",
+          "heading": "Definición, competencias y desarrollo de municipios en zonas rurales",
+          "articles": [
+            "139",
+            "140",
+            "141",
+            "142",
+            "143",
+            "144",
+            "145",
+            "146",
+            "147"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-12",
+      "kind": "titulo",
+      "label": "Título XII",
+      "heading": "La transparencia fiscal y la neutralidad política",
+      "children": [
+        {
+          "id": "titulo-12-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo Único",
+          "heading": "Disposiciones generales",
+          "articles": [
+            "148",
+            "149",
+            "150"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-13",
+      "kind": "titulo",
+      "label": "Título XIII",
+      "heading": "La Municipalidad Metropolitana",
+      "children": [
+        {
+          "id": "titulo-13-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Disposiciones generales",
+          "articles": [
+            "151",
+            "152",
+            "153",
+            "154",
+            "155"
+          ]
+        },
+        {
+          "id": "titulo-13-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "El Concejo Metropolitano",
+          "articles": [
+            "156",
+            "157"
+          ]
+        },
+        {
+          "id": "titulo-13-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "La alcaldía metropolitana",
+          "articles": [
+            "158",
+            "159",
+            "160"
+          ]
+        },
+        {
+          "id": "titulo-13-cap-4",
+          "kind": "capitulo",
+          "label": "Capítulo IV",
+          "heading": "Las competencias y funciones metropolitanas especiales",
+          "articles": [
+            "161"
+          ]
+        },
+        {
+          "id": "titulo-13-cap-5",
+          "kind": "capitulo",
+          "label": "Capítulo V",
+          "heading": "La Asamblea Metropolitana",
+          "articles": [
+            "162"
+          ]
+        },
+        {
+          "id": "titulo-13-cap-6",
+          "kind": "capitulo",
+          "label": "Capítulo VI",
+          "heading": "Los órganos de asesoramiento metropolitano",
+          "articles": [
+            "163",
+            "164",
+            "165"
+          ]
+        },
+        {
+          "id": "titulo-13-cap-7",
+          "kind": "capitulo",
+          "label": "Capítulo VI",
+          "heading": "Las rentas metropolitanas especiales",
+          "articles": [
+            "166"
+          ],
+          "note": "El cuerpo de la ley repite «Capítulo VI»; su índice lo llama «Capítulo VII»."
+        }
+      ]
+    },
+    {
+      "id": "disposiciones-complementarias",
+      "kind": "disposiciones",
+      "heading": "Disposiciones complementarias",
+      "disposiciones": [
+        "disposicion-complementaria-1",
+        "disposicion-complementaria-2",
+        "disposicion-complementaria-3",
+        "disposicion-complementaria-4",
+        "disposicion-complementaria-5",
+        "disposicion-complementaria-6",
+        "disposicion-complementaria-7",
+        "disposicion-complementaria-8",
+        "disposicion-complementaria-9",
+        "disposicion-complementaria-10",
+        "disposicion-complementaria-11",
+        "disposicion-complementaria-12",
+        "disposicion-complementaria-13",
+        "disposicion-complementaria-14",
+        "disposicion-complementaria-15",
+        "disposicion-complementaria-16",
+        "disposicion-complementaria-17",
+        "disposicion-complementaria-18",
+        "disposicion-complementaria-19",
+        "disposicion-complementaria-20",
+        "disposicion-complementaria-21",
+        "disposicion-complementaria-22",
+        "disposicion-complementaria-23",
+        "disposicion-complementaria-24",
+        "disposicion-complementaria-25"
+      ]
+    }
+  ]
+}

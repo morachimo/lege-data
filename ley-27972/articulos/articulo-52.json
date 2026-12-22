@@ -1,0 +1,77 @@
+{
+  "id": "art-52",
+  "label": "Artículo 52",
+  "heading": {
+    "text": "Acciones judiciales",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2003-05-28",
+      "norm": "original",
+      "text": [
+        "Agotada la vía administrativa proceden las siguientes acciones:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-52-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "1. Acción de inconstitucionalidad ante el Tribunal Constitucional contra las ordenanzas municipales que contravengan la Constitución."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-52-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "2. Acción popular ante el Poder Judicial contra los decretos de alcaldía que aprueben normas reglamentarias y/o de aplicación de las ordenanzas o resuelvan cualquier asunto de carácter general en contravención de las normas legales vigentes."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-52-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "3. Acción contencioso-administrativa, contra los acuerdos del concejo municipal y las resoluciones que resuelvan asuntos de carácter administrativo."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-52-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2003-05-28",
+        "norm": "original",
+        "text": [
+          "Las acciones se interponen en los términos que señalan las leyes de la materia. Si no hubiera ley especial que precise el término, éste se fija en 30 (treinta) días hábiles, computados desde el día siguiente de publicación o notificación, según sea el caso."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

@@ -1,0 +1,589 @@
+{
+  "id": "art-20",
+  "label": "Artículo 20",
+  "heading": {
+    "text": "Atribuciones del alcalde",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2003-05-28",
+      "norm": "original",
+      "text": [
+        "Son atribuciones del alcalde:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-20-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "1. Defender y cautelar los derechos e intereses de la municipalidad y los vecinos;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-20-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "2. Convocar, presidir y dar por concluidas las sesiones del concejo municipal;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-20-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "3. Ejecutar los acuerdos del concejo municipal, bajo responsabilidad;"
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2022-03-07",
+          "norm": "ley-31433",
+          "text": [
+            "3. Ejecutar, bajo responsabilidad, los acuerdos del concejo municipal de conformidad con su plan de implementación;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-20-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "4. Proponer al concejo municipal proyectos de ordenanzas y acuerdos;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-20-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "5. Promulgar las ordenanzas y disponer su publicación;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-20-inc-6",
+      "label": "Numeral 6",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "6. Dictar decretos y resoluciones de alcaldía, con sujeción a las leyes y ordenanzas;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-20-inc-7",
+      "label": "Numeral 7",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "7. Dirigir la formulación y someter a aprobación del concejo el plan integral de desarrollo sostenible local y el programa de inversiones concertado con la sociedad civil;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-20-inc-8",
+      "label": "Numeral 8",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "8. Dirigir la ejecución de los planes de desarrollo municipal;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-20-inc-9",
+      "label": "Numeral 9",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "9. Someter a aprobación del concejo municipal, bajo responsabilidad y dentro de los plazos y modalidades establecidos en la Ley Anual de Presupuesto de la República, el Presupuesto Municipal Participativo, debidamente equilibrado y financiado;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-20-inc-10",
+      "label": "Numeral 10",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "10. Aprobar el presupuesto municipal, en caso de que el concejo municipal no lo apruebe dentro del plazo previsto en la presente ley;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-20-inc-11",
+      "label": "Numeral 11",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "11. Someter a aprobación del concejo municipal, dentro del primer trimestre del ejercicio presupuestal siguiente y bajo responsabilidad, el balance general y la memoria del ejercicio económico fenecido;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-20-inc-12",
+      "label": "Numeral 12",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "12. Proponer al concejo municipal la creación, modificación, supresión o exoneración de contribuciones, tasas, arbitrios, derechos y licencias; y, con acuerdo del concejo municipal, solicitar al Poder Legislativo la creación de los impuestos que considere necesarios;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-20-inc-13",
+      "label": "Numeral 13",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "13. Someter al concejo municipal la aprobación del sistema de gestión ambiental local y de sus instrumentos, dentro del marco del sistema de gestión ambiental nacional y regional;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-20-inc-14",
+      "label": "Numeral 14",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "14. Proponer al concejo municipal los proyectos de reglamento interno del concejo municipal, los de personal, los administrativos y todos los que sean necesarios para el gobierno y la administración municipal;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-20-inc-15",
+      "label": "Numeral 15",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "15. Informar al concejo municipal mensualmente respecto al control de la recaudación de los ingresos municipales y autorizar los egresos de conformidad con la ley y el presupuesto aprobado;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-20-inc-16",
+      "label": "Numeral 16",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "16. Celebrar matrimonios civiles de los vecinos, de acuerdo con las normas del Código Civil;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-20-inc-17",
+      "label": "Numeral 17",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "17. Designar y cesar al gerente municipal y, a propuesta de éste, a los demás funcionarios de confianza;"
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2022-03-07",
+          "norm": "ley-31433",
+          "text": [
+            "17. Designar y cesar al gerente municipal y, a propuesta de este, a los demás funcionarios y directivos públicos de confianza, cumpliendo con los requisitos previamente establecidos en la normativa vigente y en los documentos de gestión interna que regulan el perfil de cada puesto;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-20-inc-18",
+      "label": "Numeral 18",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "18. Autorizar las licencias solicitadas por los funcionarios y demás servidores de la municipalidad;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-20-inc-19",
+      "label": "Numeral 19",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "19. Cumplir y hacer cumplir las disposiciones municipales con el auxilio del serenazgo y la Policía Nacional;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-20-inc-20",
+      "label": "Numeral 20",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "20. Delegar sus atribuciones políticas en un regidor hábil y las administrativas en el gerente municipal;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-20-inc-21",
+      "label": "Numeral 21",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "21. Proponer al concejo municipal la realización de auditorías, exámenes especiales y otros actos de control;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-20-inc-22",
+      "label": "Numeral 22",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "22. Implementar, bajo responsabilidad, las recomendaciones contenidas en los informes de auditoría interna;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-20-inc-23",
+      "label": "Numeral 23",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "23. Celebrar los actos, contratos y convenios necesarios para el ejercicio de sus funciones;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-20-inc-24",
+      "label": "Numeral 24",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "24. Proponer la creación de empresas municipales bajo cualquier modalidad legalmente permitida, sugerir la participación accionaria, y recomendar la concesión de obras de infraestructura y servicios públicos municipales;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-20-inc-25",
+      "label": "Numeral 25",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "25. Supervisar la recaudación municipal, el buen funcionamiento y los resultados económicos y financieros de las empresas municipales y de las obras y servicios públicos municipales ofrecidos directamente o bajo delegación al sector privado;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-20-inc-26",
+      "label": "Numeral 26",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "26. Presidir las Comisiones Provinciales de Formalización de la Propiedad Informal o designar a su representante, en aquellos lugares en que se implementen;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-20-inc-27",
+      "label": "Numeral 27",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "27. Otorgar los títulos de propiedad emitidos en el ámbito de su jurisdicción y competencia;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-20-inc-28",
+      "label": "Numeral 28",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "28. Nombrar, contratar, cesar y sancionar a los servidores municipales de carrera;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-20-inc-29",
+      "label": "Numeral 29",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "29. Proponer al concejo municipal las operaciones de crédito interno y externo, conforme a Ley;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-20-inc-30",
+      "label": "Numeral 30",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "30. Presidir el comité de defensa civil de su jurisdicción;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-20-inc-31",
+      "label": "Numeral 31",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "31. Suscribir convenios con otras municipalidades para la ejecución de obras y prestación de servicios comunes;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-20-inc-32",
+      "label": "Numeral 32",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "32. Atender y resolver los pedidos que formulen las organizaciones vecinales o, de ser el caso, tramitarlos ante el concejo municipal;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-20-inc-33",
+      "label": "Numeral 33",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "33. Resolver en ultima instancia administrativa los asuntos de su competencia de acuerdo al Texto Único de Procedimientos Administrativos de la Municipalidad;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-20-inc-34",
+      "label": "Numeral 34",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "34. Proponer al concejo municipal espacios de concertación y participación vecinal;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-20-inc-35",
+      "label": "Numeral 35",
+      "versions": [
+        {
+          "from": "2003-05-28",
+          "norm": "original",
+          "text": [
+            "35. Las demás que le correspondan de acuerdo a ley."
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2022-03-07",
+          "norm": "ley-31433",
+          "text": [
+            "35. Presidir, instalar y convocar al comité provincial o distrital de seguridad ciudadana, según sea el caso;"
+          ],
+          "status": "replaced",
+          "note": "La Ley 31433 reordenó el final de la lista: la regla general («las demás») pasó al numeral 38 y aquí quedó el comité de seguridad ciudadana, que estaba en el numeral 36.",
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-20-inc-36",
+      "label": "Numeral 36",
+      "versions": [
+        {
+          "from": "2013-07-01",
+          "norm": "ley-30055",
+          "text": [
+            "36. Presidir, instalar y convocar al comité provincial o distrital de seguridad ciudadana, según sea el caso."
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2022-03-07",
+          "norm": "ley-31433",
+          "text": [
+            "36. Convocar, bajo responsabilidad, como mínimo a dos audiencias públicas distritales o provinciales, conforme a la circunscripción de gobierno local;"
+          ],
+          "status": "replaced",
+          "note": "La Ley 31433 puso aquí las audiencias públicas. El comité de seguridad ciudadana pasó al numeral 35.",
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-20-inc-37",
+      "label": "Numeral 37",
+      "versions": [
+        {
+          "from": "2022-03-07",
+          "norm": "ley-31433",
+          "text": [
+            "37. Proponer al concejo municipal las ternas de candidatos para la designación del secretario técnico del procedimiento administrativo disciplinario y del coordinador de la unidad funcional de integridad institucional;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-20-inc-38",
+      "label": "Numeral 38",
+      "versions": [
+        {
+          "from": "2022-03-07",
+          "norm": "ley-31433",
+          "text": [
+            "38. Las demás que le correspondan de acuerdo a ley."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}
