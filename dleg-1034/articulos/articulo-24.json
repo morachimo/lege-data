@@ -1,0 +1,121 @@
+{
+  "id": "art-24",
+  "label": "Artículo 24",
+  "heading": {
+    "text": "Requisitos para el dictado de medidas cautelares",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2008-07-25",
+      "norm": "original",
+      "text": [
+        "Para el otorgamiento de una medida cautelar, la Comisión deberá verificar el cumplimiento concurrente de los siguientes requisitos:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-24-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "(a) El pago de la tasa por derecho de trámite ascendente a media (1/2) Unidad Impositiva Tributaria;"
+          ]
+        },
+        {
+          "from": "2026-02-13",
+          "norm": "dleg-1728",
+          "text": [
+            "(a) La verosimilitud de la denuncia;"
+          ],
+          "status": "replaced",
+          "note": "Ya no se exige pagar una tasa, que era el primer requisito. Este literal recoge ahora la verosimilitud, que estaba en el literal (b).",
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-24-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "(b) La verosimilitud de la denuncia;"
+          ]
+        },
+        {
+          "from": "2026-02-13",
+          "norm": "dleg-1728",
+          "text": [
+            "(b) El peligro en la demora del pronunciamiento final; y,"
+          ],
+          "status": "replaced",
+          "note": "El contenido anterior de este literal pasó al literal (a).",
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-24-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "(c) El peligro en la demora del pronunciamiento final; y,"
+          ]
+        },
+        {
+          "from": "2026-02-13",
+          "norm": "dleg-1728",
+          "text": [
+            "(c) La posibilidad de lo pedido."
+          ],
+          "status": "replaced",
+          "note": "El contenido anterior de este literal pasó al literal (b).",
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-24-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "(d) La posibilidad de lo pedido."
+          ]
+        },
+        {
+          "from": "2026-02-13",
+          "norm": "dleg-1728",
+          "text": [],
+          "note": "El contenido anterior de este literal pasó al literal (c).",
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "dleg-1728",
+      "text": "Se aplica también a los procedimientos que ya estaban en trámite."
+    },
+    {
+      "kind": "nota",
+      "norm": "dleg-1728",
+      "text": "El texto único ordenado de 2024 todavía muestra los requisitos anteriores, porque es previo a esta reforma."
+    }
+  ]
+}

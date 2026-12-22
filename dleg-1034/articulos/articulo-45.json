@@ -1,0 +1,43 @@
+{
+  "id": "art-45",
+  "label": "Artículo 45",
+  "heading": {
+    "text": "Prescripción de la sanción",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-45-inc-1",
+      "label": "Numeral 45.1",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "45.1. La acción para exigir el cumplimiento de las sanciones prescribe a los tres (3) años contados desde el día siguiente a aquél en que la resolución por la que se impone la sanción quede firme."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-45-inc-2",
+      "label": "Numeral 45.2",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "45.2. Interrumpirá la prescripción de la sanción, la iniciación, con conocimiento del interesado, del procedimiento de ejecución coactiva. El cómputo del plazo se volverá a iniciar si el procedimiento de ejecución coactiva permaneciera paralizado durante más de treinta (30) días hábiles por causa no imputable al infractor."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "En el texto único ordenado de 2024 (Decreto Supremo 111-2024-PCM), este es el artículo 48."
+    }
+  ]
+}

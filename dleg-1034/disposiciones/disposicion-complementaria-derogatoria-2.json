@@ -1,0 +1,46 @@
+{
+  "id": "disposicion-complementaria-derogatoria-2",
+  "label": "Segunda disposición complementaria derogatoria",
+  "heading": {
+    "text": "Derogación expresa",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2008-07-25",
+      "norm": "original",
+      "text": [
+        "Quedan derogadas expresamente a partir de la vigencia de la presente Ley, las siguientes normas:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "disposicion-complementaria-derogatoria-2-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "a) El Decreto Legislativo Nº 701 y sus normas modificatorias, complementarias, sustitutorias y reglamentarias; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "disposicion-complementaria-derogatoria-2-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "b) Los Artículos 232 y 233 y el Numeral 3 del Artículo 241 del Código Penal."
+          ]
+        }
+      ]
+    }
+  ]
+}

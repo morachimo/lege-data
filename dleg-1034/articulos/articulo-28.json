@@ -1,0 +1,89 @@
+{
+  "id": "art-28",
+  "label": "Artículo 28",
+  "heading": {
+    "text": "Medios de prueba",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-28-inc-1",
+      "label": "Numeral 28.1",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "28.1. La Secretaría Técnica podrá actuar, o las partes ofrecer, los siguientes medios probatorios:",
+            "a) Documentos;",
+            "b) Declaración de parte;",
+            "c) Testimonios;",
+            "d) Inspecciones;",
+            "e) Pericias; u,",
+            "f) Otras pruebas si a criterio de la Secretaría Técnica son necesarias para el esclarecimiento de los hechos denunciados o imputados."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-28-inc-2",
+      "label": "Numeral 28.2",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "28.2. En caso fuera necesario realizar una inspección, ésta será efectuada por la Secretaría Técnica o por el funcionario designado por ésta para dicho efecto. Siempre que se realice una inspección deberá levantarse un acta que será firmada por quien se encuentre a cargo de ella, así como por los interesados, quienes ejerzan su representación o por el encargado del almacén, oficina o establecimiento correspondiente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-28-inc-3",
+      "label": "Numeral 28.3",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "28.3. Tanto para la actuación de las pruebas como para la realización de las diligencias, la Secretaría Técnica o el funcionario designado por ésta podrá requerir la intervención de la Policía Nacional, sin necesidad de notificación previa, para garantizar el cumplimiento de sus funciones;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-28-inc-4",
+      "label": "Numeral 28.4",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "28.4. Los medios probatorios deberán ser costeados por quien los ofrezca. Los costos de aquellos que sean ordenados por la autoridad podrán ser distribuidos entre el imputado y quien haya presentado la denuncia de parte, de ser el caso, al finalizar el procedimiento y dependiendo de su resultado."
+          ]
+        },
+        {
+          "from": "2026-02-13",
+          "norm": "dleg-1728",
+          "text": [
+            "28.4. Los medios probatorios deberán ser costeados por quien los ofrezca."
+          ],
+          "note": "Se aplica también a los procedimientos que ya estaban en trámite.",
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "dleg-1728",
+      "text": "El texto único ordenado de 2024 es previo a esta reforma y muestra el numeral 28.4 anterior."
+    },
+    {
+      "kind": "nota",
+      "text": "En el texto único ordenado de 2024 (Decreto Supremo 111-2024-PCM), este es el artículo 30."
+    }
+  ]
+}

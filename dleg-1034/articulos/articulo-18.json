@@ -1,0 +1,79 @@
+{
+  "id": "art-18",
+  "label": "Artículo 18",
+  "heading": {
+    "text": "Formas de iniciación del procedimiento",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-18-inc-1",
+      "label": "Numeral 18.1",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "18.1. El procedimiento sancionador de investigación y sanción de conductas anticompetitivas se inicia siempre de oficio, bien por iniciativa de la Secretaría Técnica o por denuncia de parte."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-18-inc-2",
+      "label": "Numeral 18.2",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "18.2. En el procedimiento trilateral sancionador promovido por una denuncia de parte, el denunciante es un colaborador en el procedimiento de investigación, conservando la Secretaría Técnica la titularidad de la acción de oficio."
+          ]
+        },
+        {
+          "from": "2015-09-24",
+          "norm": "dleg-1205",
+          "text": [
+            "18.2. En el procedimiento sancionador promovido por una denuncia de parte, el denunciante es un colaborador en el procedimiento de investigación, conservando la Secretaría Técnica la titularidad de la acción de oficio."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-18-inc-3",
+      "label": "Numeral 18.3",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "18.3. El procedimiento sancionador podrá ser iniciado cuando la conducta denunciada se está ejecutando, cuando exista amenaza de que se produzca e, inclusive, cuando ya hubiera cesado sus efectos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-18-inc-4",
+      "label": "Numeral 18.4",
+      "versions": [
+        {
+          "from": "2020-05-12",
+          "norm": "dleg-1510",
+          "text": [
+            "18.4. Mediante resolución debidamente motivada, la Secretaría Técnica puede, en ejercicio de una facultad discrecional, no iniciar ni instruir un procedimiento administrativo sancionador cuando determine, en función a los criterios previstos en el artículo 44 de la presente Ley, que una conducta sujeta a la prohibición relativa no esté en capacidad de tener un efecto significativo sobre la competencia. En este supuesto, la Secretaría Técnica puede imponer, de oficio o a solicitud del investigado, la implementación de acciones que restablezcan o promuevan la competencia y aseguren el cumplimiento de la Ley. La Comisión aprueba los Lineamientos para el ejercicio de esta facultad discrecional, a propuesta de la Secretaría Técnica."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "ley-31112",
+      "text": "La Ley 31112 derogó el Decreto Legislativo 1510 y volvió a aprobar el numeral 18.4 con las mismas palabras. Rige desde el 14 de junio de 2021 y por eso no figura como una versión nueva."
+    }
+  ]
+}

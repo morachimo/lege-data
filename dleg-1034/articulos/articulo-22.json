@@ -1,0 +1,37 @@
+{
+  "id": "art-22",
+  "label": "Artículo 22",
+  "heading": {
+    "text": "Plazo para la presentación de descargos",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-22-inc-1",
+      "label": "Numeral 22.1",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "22.1. El denunciado o denunciados podrán contestar los cargos imputados en la resolución de inicio del procedimiento en un plazo de treinta (30) días hábiles, presentando los argumentos que estime convenientes y ofreciendo las pruebas correspondientes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-22-inc-2",
+      "label": "Numeral 22.2",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "22.2. Durante el plazo mencionado en el párrafo precedente, otras partes con interés legítimo pueden apersonarse al procedimiento, expresando los argumentos y ofreciendo las pruebas que resulten relevantes, previo cumplimiento de los requisitos para formular una denuncia de parte."
+          ]
+        }
+      ]
+    }
+  ]
+}

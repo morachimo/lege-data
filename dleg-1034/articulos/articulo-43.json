@@ -1,0 +1,120 @@
+{
+  "id": "art-43",
+  "label": "Artículo 43",
+  "heading": {
+    "text": "El monto de las multas",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-43-inc-1",
+      "label": "Numeral 43.1",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "43.1. Las conductas anticompetitivas serán sancionadas por la Comisión, sobre la base de Unidades Impositivas Tributarias (UIT), con las siguientes multas:",
+            "a) Si la infracción fuera calificada como leve, una multa de hasta quinientas (500) UIT, siempre que dicha multa no supere el ocho por ciento (8%) de las ventas o ingresos brutos percibidos por el infractor, o su grupo económico, relativos a todas sus actividades económicas, correspondientes al ejercicio inmediato anterior al de la expedición de la resolución de la Comisión;",
+            "b) Si la infracción fuera calificada como grave, una multa de hasta mil (1 000) UIT, siempre que dicha multa no supere el diez por ciento (10%) de las ventas o ingresos brutos percibidos por el infractor, o su grupo económico, relativos a todas sus actividades económicas, correspondientes al ejercicio inmediato anterior al de la resolución de la Comisión; o,",
+            "c) Si la infracción fuera calificada como muy grave, una multa superior a mil (1 000) UIT, siempre que dicha multa no supere el doce por ciento (12%) de las ventas o ingresos brutos percibidos por el infractor, o su grupo económico, relativos a todas sus actividades económicas, correspondientes al ejercicio inmediato anterior al de la resolución de la Comisión."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-43-inc-2",
+      "label": "Numeral 43.2",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "43.2. En caso de tratarse de colegios profesionales o gremios de empresas, o agentes económicos que hubieran iniciado sus actividades después del 1 de enero del ejercicio anterior, la multa no podrá superar, en ningún caso, las mil (1 000) UIT."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-43-inc-3",
+      "label": "Numeral 43.3",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "43.3. Además de la sanción que a criterio de la Comisión corresponde imponer a los infractores, cuando se trate de una persona jurídica, sociedad irregular, patrimonio autónomo o entidad, se podrá imponer una multa de hasta cien (100) UIT a cada uno de sus representantes legales o a las personas que integran los órganos de dirección o administración según se determine su responsabilidad en las infracciones cometidas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-43-inc-4",
+      "label": "Numeral 43.4",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "43.4. La reincidencia se considerará circunstancia agravante, por lo que la sanción aplicable no deberá ser menor que la sanción precedente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-43-inc-5",
+      "label": "Numeral 43.5",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "43.5. Para calcular el monto de las multas a aplicarse de acuerdo a la presente Ley, se utilizará la UIT vigente a la fecha de pago efectivo o ejecución coactiva de la sanción."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-43-inc-6",
+      "label": "Numeral 43.6",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "43.6. La multa aplicable será rebajada en un veinticinco por ciento (25%) cuando el infractor cancele su monto con anterioridad a la culminación del término para impugnar la resolución de la Comisión que puso fin a la instancia y en tanto no interponga recurso impugnativo alguno contra dicha resolución."
+          ]
+        },
+        {
+          "from": "2015-09-24",
+          "norm": "dleg-1205",
+          "text": [
+            "43.6. La multa aplicable será rebajada en un quince por ciento (15%) cuando el infractor cancele su monto con anterioridad a la culminación del término para impugnar la resolución de la Comisión que puso fin a la instancia y en tanto no interponga recurso impugnativo alguno contra dicha resolución."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-43-inc-7",
+      "label": "Numeral 43.7",
+      "versions": [
+        {
+          "from": "2015-09-24",
+          "norm": "dleg-1205",
+          "text": [
+            "43.7. La presentación de información falsa, o el ocultamiento, destrucción o alteración de información o cualquier libro, registro o documento que haya sido requerido por la Secretaría Técnica, la Comisión o el Tribunal, o que sea relevante para efectos de la decisión que se adopte, o el incumplimiento injustificado de los requerimientos de información que formulen, o la negativa a comparecer, o el entorpecimiento del ejercicio de las funciones de la Secretaría Técnica, la Comisión o el Tribunal, podrán ser sancionadas por la Comisión o el Tribunal, según corresponda, con multa no mayor de mil (1000) UIT, siempre que dicha multa no supere el diez por ciento (10%) de las ventas o ingresos brutos percibidos por el infractor, o su grupo económico, correspondientes al ejercicio inmediato anterior a la decisión de la Comisión; sin perjuicio de la responsabilidad penal que corresponda."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "En el texto único ordenado de 2024 (Decreto Supremo 111-2024-PCM), este es el artículo 46."
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "art-19",
+  "label": "Artículo 19",
+  "heading": {
+    "text": "Requisitos de la denuncia de parte",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2008-07-25",
+      "norm": "original",
+      "text": [
+        "La denuncia de parte que imputa la realización de conductas anticompetitivas, deberá contener:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-19-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "(a) Nombre, denominación o razón social del denunciante, su domicilio y los poderes correspondientes, de ser el caso."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-19-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "(b) Indicios razonables de la presunta existencia de una o más conductas anticompetitivas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-19-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "(c) Identificación de los presuntos responsables, siempre que sea posible."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-19-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "(d) El comprobante de pago de la tasa por derecho de tramitación del procedimiento sancionador. Esta tasa está exceptuada del límite en cuanto al monto establecido en la Ley del Procedimiento Administrativo General."
+          ]
+        }
+      ]
+    }
+  ]
+}

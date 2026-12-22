@@ -1,0 +1,64 @@
+{
+  "id": "art-2",
+  "label": "Artículo 2",
+  "heading": {
+    "text": "Ámbito de aplicación subjetivo",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-2-inc-1",
+      "label": "Numeral 2.1",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "2.1. La presente Ley se aplica a las personas naturales o jurídicas, sociedades irregulares, patrimonios autónomos u otras entidades de derecho público o privado, estatales o no, con o sin fines de lucro, que en el mercado oferten o demanden bienes o servicios o cuyos asociados, afiliados, agremiados o integrantes realicen dicha actividad. Se aplica también a quienes ejerzan la dirección, gestión o representación de los sujetos de derecho antes mencionados, en la medida que hayan tenido participación en el planeamiento, realización o ejecución de la infracción administrativa."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-2",
+      "label": "Numeral 2.2",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "2.2. Las personas naturales que actúan en nombre y por encargo de las personas jurídicas, sociedades irregulares, patrimonios autónomos o entidades mencionadas en el párrafo anterior, con sus actos generan responsabilidad en éstas, sin que sea exigible para tal efecto condiciones de representación civil."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-3",
+      "label": "Numeral 2.3",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "2.3. A los efectos de la presente Ley, cuando se haga referencia a cualquiera de las personas, sociedades irregulares, patrimonios autónomos o entidades antes mencionadas, se utilizará el término “agente económico”. También se utilizará este término para referirse a empresas de un mismo grupo económico."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-4",
+      "label": "Numeral 2.4",
+      "versions": [
+        {
+          "from": "2015-09-24",
+          "norm": "dleg-1205",
+          "text": [
+            "2.4. La Ley se aplicará también a las personas naturales o jurídicas que, sin competir en el mercado en el que se producen las conductas materia de investigación, actúen como planificadores, intermediarios o facilitadores de una infracción sujeta a la prohibición absoluta. Se incluye en esta disposición a los funcionarios, directivos y servidores públicos, en lo que no corresponda al ejercicio regular de sus funciones."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

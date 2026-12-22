@@ -1,0 +1,63 @@
+{
+  "id": "art-12",
+  "label": "Artículo 12",
+  "heading": {
+    "text": "Prácticas colusorias verticales",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-12-inc-1",
+      "label": "Numeral 12.1",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "12.1. Se entiende por prácticas colusorias verticales los acuerdos, decisiones, recomendaciones o prácticas concertadas realizados por agentes económicos que operan en planos distintos de la cadena de producción, distribución o comercialización, que tengan por objeto o efecto restringir, impedir o falsear la libre competencia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-12-inc-2",
+      "label": "Numeral 12.2",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "12.2. Las conductas ilícitas verticales podrán consistir en los supuestos tipificados a modo de ejemplo en los numerales 10.2 del Artículo 10 y 11.1 del Artículo 11 de la presente Ley, según corresponda."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-12-inc-3",
+      "label": "Numeral 12.3",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "12.3. La configuración de una práctica colusoria vertical requiere que al menos una de las partes involucradas tenga, de manera previa al ejercicio de la práctica, posición de dominio en el mercado relevante."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-12-inc-4",
+      "label": "Numeral 12.4",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "12.4. Las prácticas colusorias verticales constituyen prohibiciones relativas."
+          ]
+        }
+      ]
+    }
+  ]
+}

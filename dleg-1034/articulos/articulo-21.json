@@ -1,0 +1,80 @@
+{
+  "id": "art-21",
+  "label": "Artículo 21",
+  "heading": {
+    "text": "Resolución de inicio del procedimiento",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-21-inc-1",
+      "label": "Numeral 21.1",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "21.1. La Secretaría Técnica se pronunciará sobre la admisión a trámite de una denuncia de parte luego de verificar el cumplimiento de los requisitos formales exigidos en el Texto Único de Procedimientos Administrativos - TUPA del INDECOPI, la competencia de la Comisión y la existencia de indicios razonables de infracción a la presente Ley."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-21-inc-2",
+      "label": "Numeral 21.2",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "21.2. La resolución de imputación de cargos o de inicio del procedimiento deberá contener:",
+            "a) La identificación de agente o agentes económicos a los que se imputa la presunta infracción;",
+            "b) Una sucinta exposición de los hechos que motivan la instauración del procedimiento, la calificación jurídica de la posible infracción y, en su caso, las sanciones que pudieran corresponder;",
+            "c) La identificación del órgano competente para la resolución del caso, indicando la norma que le atribuya dicha competencia; y,",
+            "d) La indicación del derecho a formular descargos y el plazo para su ejercicio."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-21-inc-3",
+      "label": "Numeral 21.3",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "21.3. La resolución de inicio del procedimiento se informará a la Comisión en un plazo no mayor de cinco (5) días hábiles y, en este mismo plazo, se notificará a los agentes económicos denunciados y a quienes presentaron la denuncia de parte, las que se consideran apersonadas al procedimiento por dicha presentación, de ser el caso."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-21-inc-4",
+      "label": "Numeral 21.4",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "21.4. La resolución que declare inadmisible o improcedente la denuncia es impugnable ante el Tribunal en el plazo de quince (15) días hábiles."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-21-inc-5",
+      "label": "Numeral 21.5",
+      "versions": [
+        {
+          "from": "2008-07-25",
+          "norm": "original",
+          "text": [
+            "21.5. Admitida a trámite la denuncia, si la Secretaría Técnica lo considera pertinente, publicará una nota sucinta sobre su objeto, de manera que cualquiera con interés legítimo pueda apersonarse al procedimiento o simplemente aportar información a la investigación. Dicha nota se publicará en la página web del INDECOPI, en el Diario Oficial El Peruano y en uno de los diarios de mayor circulación en el territorio nacional."
+          ]
+        }
+      ]
+    }
+  ]
+}
