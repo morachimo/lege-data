@@ -1,0 +1,53 @@
+{
+  "id": "art-38",
+  "label": "Artículo 38",
+  "heading": {
+    "text": "Compra pública de innovación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-38-inc-1",
+      "label": "Numeral 38.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "38.1. Las entidades contratantes utilizan la compra pública de innovación (CPI) para la generación de soluciones innovadoras soportadas por actividades de investigación y desarrollo cuando dicha solución no esté disponible en el mercado o requiera de adaptaciones, ajustes o mejoras que impliquen la incorporación de elementos innovadores."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-38-inc-2",
+      "label": "Numeral 38.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "38.2. La CPI conlleva la asunción de riesgos vinculados al proceso de innovación, el diseño de medidas de mitigación de dichos riesgos y reconoce la participación de todos aquellos actores que puedan aportar a la identificación de soluciones, productos y servicios que mejoren la prestación de los servicios públicos e impacten positivamente en el desarrollo de innovación en el sector privado."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-38-inc-3",
+      "label": "Numeral 38.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "38.3. El procedimiento de selección de la CPI, la titularidad de los derechos de uso generados de las actividades de investigación y desarrollo, así como el estándar de rendición de cuentas, incluido el sustento de la decisión de optar por este tipo de contratación, son establecidos en el reglamento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

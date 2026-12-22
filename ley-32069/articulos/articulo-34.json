@@ -1,0 +1,39 @@
+{
+  "id": "art-34",
+  "label": "Artículo 34",
+  "heading": {
+    "text": "Contratos menores",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-34-inc-1",
+      "label": "Numeral 34.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "34.1. Se consideran contratos menores a aquellos celebrados por las entidades contratantes cuyos montos sean iguales o inferiores a ocho Unidades Impositivas Tributarias (UIT), vigentes al momento de la contratación, y que no requieren procedimientos de selección para su contratación. Los contratos menores se encuentran sujetos a la supervisión del OECE."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-34-inc-2",
+      "label": "Numeral 34.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "34.2. Las entidades contratantes publican en la Pladicop la información referida a los contratos menores. Esta debe garantizar la trazabilidad de las operaciones, salvaguardando la flexibilidad de dicha modalidad de contratación, de acuerdo con las disposiciones establecidas en el reglamento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

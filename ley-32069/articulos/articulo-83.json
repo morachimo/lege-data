@@ -1,0 +1,39 @@
+{
+  "id": "art-83",
+  "label": "Artículo 83",
+  "heading": {
+    "text": "Controversias pasibles de arbitraje",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-83-inc-1",
+      "label": "Numeral 83.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "83.1. Todas las controversias surgidas entre las partes sobre la validez, nulidad, interpretación, ejecución, terminación o eficacia del contrato se resuelven mediante arbitraje, salvo que lo contrario se halle expresamente previsto en la presente ley."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-83-inc-2",
+      "label": "Numeral 83.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "83.2. En todos los casos, bajo responsabilidad de la autoridad de la gestión administrativa, el convenio arbitral debe adoptar la forma de una cláusula incluida en el contrato, y debe ajustarse a las disposiciones de la presente ley y su reglamento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

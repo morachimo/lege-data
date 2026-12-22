@@ -1,0 +1,316 @@
+{
+  "id": "art-11",
+  "label": "Artículo 11",
+  "heading": {
+    "text": "Definición y funciones del OECE",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-11-inc-1",
+      "label": "Numeral 11.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "11.1. El OECE es un organismo técnico especializado adscrito al Ministerio de Economía y Finanzas, con personería jurídica de derecho público, que constituye pliego presupuestal y goza de autonomía técnica, administrativa, funcional, económica y financiera."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-11-inc-2",
+      "label": "Numeral 11.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "11.2. El OECE brinda asistencia técnica y orientación, y supervisa el cumplimiento de la normativa de contratación pública y el desarrollo de todo el proceso de contratación con sujeción a la presente ley, para contribuir a la eficiencia del Sistema Nacional de Abastecimiento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-11-inc-3",
+      "label": "Numeral 11.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "11.3. El OECE tiene las siguientes funciones:"
+          ],
+          "checked": "2026-12-22"
+        }
+      ],
+      "parts": [
+        {
+          "id": "art-11-inc-3-a",
+          "label": "Literal a",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "a) Brindar asistencia técnica y orientación en la normativa de contratación pública, a las entidades públicas, como parte de las estrategias en la gestión eficiente de los procesos de contratación, las que pueden incluir el acompañamiento en los procesos de contratación, de acuerdo con lo que establezca el reglamento."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-11-inc-3-b",
+          "label": "Literal b",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "b) Supervisar de forma selectiva o aleatoria, incluso a pedido de parte, la gestión de los procesos de contratación, incluyendo los contratos menores. Asimismo, suspender los procedimientos de selección en los que, durante las acciones de supervisión, se identifiquen riesgos o transgresiones que impidan el cumplimiento de los fines de la contratación."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-11-inc-3-c",
+          "label": "Literal c",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "c) Orientar a los usuarios en el manejo de la Plataforma Digital para las Contrataciones Públicas (Pladicop), incluyendo el Registro Nacional de Proveedores (RNP)."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-11-inc-3-d",
+          "label": "Literal d",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "d) Administrar, diseñar, desarrollar, operar, integrar datos y evaluar el desempeño de la Pladicop, en el marco del principio de eficacia y eficiencia."
+              ],
+              "checked": "2026-12-22",
+              "note": "Este texto no llegó a regir: la Ley 32187 lo cambió antes de que la ley entrara en vigencia."
+            },
+            {
+              "from": "2025-04-22",
+              "norm": "ley-32187",
+              "text": [
+                "d)Administrar, diseñar, desarrollar, gestionar e integrar datos, y evaluar el desempeño de las herramientas digitales a su cargo, las cuales forman parte de la Pladicop."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-11-inc-3-e",
+          "label": "Literal e",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "e) Integrar, procesar y evaluar la información registrada en la Pladicop para generar evidencias sobre el desempeño de las entidades públicas, de los proveedores y de los efectos de la normativa de contratación pública."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-11-inc-3-f",
+          "label": "Literal f",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "f) Diseñar, formular, aprobar y difundir directivas y lineamientos en materia de su competencia, así como de las plataformas o herramientas que administra, incluidas las de gestión para el cumplimiento de su rol supervisor y de acompañamiento. Los anteproyectos de alcance general deben ser prepublicados para fomentar la participación de los actores de la compra pública en su diseño y formulación."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-11-inc-3-g",
+          "label": "Literal g",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "g) Absolver consultas sobre el sentido o alcance de la normativa de contrataciones públicas, formuladas por las entidades contratantes y por el sector privado y la sociedad civil, de acuerdo a lo establecido en el reglamento. Las consultas solicitadas por entidades públicas son gratuitas."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-11-inc-3-h",
+          "label": "Literal h",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "h) Administrar el Registro Nacional de Proveedores (RNP)."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-11-inc-3-i",
+          "label": "Literal i",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "i) Desarrollar acciones de capacitación y difusión sobre la aplicación de la presente ley y su reglamento para evaluar su impacto cuantitativo y cualitativo. Asimismo, emitir la certificación de los responsables de las áreas involucradas en las contrataciones públicas, conforme a las disposiciones de la DGA."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-11-inc-3-j",
+          "label": "Literal j",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "j) Administrar y sistematizar el Banco de Laudos Arbitrales sobre contrataciones públicas."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-11-inc-3-k",
+          "label": "Literal k",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "k) Administrar el Registro de Instituciones Arbitrales y Centros de Administración de Juntas de Prevención y Resolución de Disputas que resuelven controversias en materia de contrataciones públicas."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-11-inc-3-l",
+          "label": "Literal l",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "l) Supervisar de oficio, de manera selectiva o aleatoria, o incluso a pedido de parte, el cumplimiento de los requisitos establecidos en el reglamento para ser incluidos o excluidos en el Registro de Instituciones Arbitrales y Centros de Administración de Juntas de Prevención y Resolución de disputas que resuelven controversias en contrataciones públicas."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-11-inc-3-m",
+          "label": "Literal m",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "m) Sancionar a las instituciones arbitrales y centros de administración de juntas de prevención y resolución de disputas que resuelven controversias en materia de contrataciones públicas, conforme a las disposiciones establecidas en la presente ley y su reglamento."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-11-inc-3-n",
+          "label": "Literal n",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "n) Aprobar el Código de Ética para Arbitraje en Contrataciones Públicas."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-11-inc-3-o",
+          "label": "Literal o",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "o) Exigir coactivamente el pago de sus acreencias o el cumplimiento de las obligaciones que correspondan."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-11-inc-4",
+      "label": "Numeral 11.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "11.4. Las entidades contratantes se encuentran obligadas, bajo responsabilidad, a brindar de manera oportuna la información u opinión técnica requerida por el OECE en el ejercicio de sus funciones."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-11-inc-5",
+      "label": "Numeral 11.5",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "11.5. Para el cumplimiento de las funciones establecidas en los literales a) y b) del párrafo 11.3, el OECE aprueba un Plan Anual de Supervisión y Asistencia Técnica, en el cual, sobre la base de la Programación Multianual de Bienes, Servicios y Obras (PMBSO), se determinan el tipo y la cuantía de las contrataciones por supervisar y las entidades contratantes que reciben asistencia técnica obligatoria en sus contrataciones. El OECE puede asistir técnicamente a otras entidades contratantes, de oficio o a solicitud de estas, conforme lo establezca el reglamento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-11-inc-6",
+      "label": "Numeral 11.6",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "11.6. Como parte del cumplimiento de la función establecida en el literal e) del párrafo 11.3 del presente artículo, el OECE elabora informes semestrales mediante los cuales se evidencia el comportamiento de las entidades contratantes, así como los resultados de los procedimientos de selección convocados."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "disposicion-complementaria-transitoria-1",
+  "label": "Primera disposición complementaria transitoria",
+  "heading": {
+    "text": "Integración de la información de las plataformas sobre contrataciones públicas",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2025-04-22",
+      "norm": "original",
+      "text": [
+        "1. La Pladicop es parte de los sistemas de información que administra el Ministerio de Economía y Finanzas. La información del Sistema Electrónico de Contrataciones del Estado (SEACE), el RNP, la Plataforma para contratos menores y otros sistemas complementarios sobre contrataciones públicas forman parte de la Pladicop. La integración de la información de dichos sistemas es progresiva y su implementación está a cargo del OECE.",
+        "2. La obligatoriedad del uso de la Plataforma para contratos menores se implementa de manera progresiva, conforme a las disposiciones del reglamento."
+      ],
+      "checked": "2026-12-22",
+      "note": "Este texto no llegó a regir: la Ley 32187 lo cambió antes de que la ley entrara en vigencia."
+    },
+    {
+      "from": "2025-04-22",
+      "norm": "ley-32187",
+      "text": [
+        "1. La información del Sistema Electrónico de Contrataciones del Estado (SEACE), el RNP, la herramienta digital para contratos menores y otros sistemas complementarios sobre contrataciones públicas forman parte de la Pladicop.",
+        "La integración de las herramientas digitales que conforman la Pladicop es progresiva. Esta integración es coordinada entre los actores que administran dichas herramientas.",
+        "2. La obligatoriedad del uso de la Plataforma para contratos menores se implementa de manera progresiva, conforme a las disposiciones del reglamento."
+      ],
+      "heading": "Integración de las herramientas digitales que conforman la Pladicop",
+      "checked": "2026-12-22"
+    }
+  ]
+}

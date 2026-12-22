@@ -1,0 +1,19 @@
+{
+  "id": "art-1",
+  "label": "Artículo 1",
+  "heading": {
+    "text": "Objeto de la Ley",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2025-04-22",
+      "norm": "original",
+      "text": [
+        "La presente ley tiene por objeto establecer el marco normativo para efectivizar la contratación oportuna de bienes, servicios y obras, así como regular, en el marco del Sistema Nacional de Abastecimiento, la participación de los actores involucrados en el proceso de contratación pública."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

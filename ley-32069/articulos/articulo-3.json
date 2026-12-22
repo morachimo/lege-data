@@ -1,0 +1,209 @@
+{
+  "id": "art-3",
+  "label": "Artículo 3",
+  "heading": {
+    "text": "Ámbito de aplicación de la Ley",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-3-inc-1",
+      "label": "Numeral 3.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "3.1. La presente ley es aplicable para la contratación de bienes, servicios y obras, siempre que las entidades contratantes asuman el pago con fondos públicos. Los contratos menores se rigen por esta ley."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-2",
+      "label": "Numeral 3.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "3.2. Se encuentran comprendidos dentro de los alcances de la ley, bajo el término genérico de entidad contratante:"
+          ],
+          "checked": "2026-12-22"
+        }
+      ],
+      "parts": [
+        {
+          "id": "art-3-inc-2-a",
+          "label": "Literal a",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "a) El Poder Legislativo, de conformidad con el artículo 94 de la Constitución Política del Perú y el Reglamento del Congreso de la República, el Poder Judicial y los organismos constitucionalmente autónomos."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-3-inc-2-b",
+          "label": "Literal b",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "b) Los ministerios, sus organismos públicos, programas y proyectos especiales."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-3-inc-2-c",
+          "label": "Literal c",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "c) Los gobiernos regionales, sus programas y proyectos."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-3-inc-2-d",
+          "label": "Literal d",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "d) Los gobiernos locales, sus programas y proyectos."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-3-inc-2-e",
+          "label": "Literal e",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "e) Las universidades públicas."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-3-inc-2-f",
+          "label": "Literal f",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "f) Las empresas del Estado pertenecientes a los tres niveles de gobierno."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-3-inc-2-g",
+          "label": "Literal g",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "g) Los fondos constituidos total o parcialmente con recursos públicos, sean de derecho público o de derecho privado."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-3-inc-2-h",
+          "label": "Literal h",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "h) El Seguro Social de Salud (ESSALUD)."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-3-inc-2-i",
+          "label": "Literal i",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "i) Las Fuerzas Armadas."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-3-inc-2-j",
+          "label": "Literal j",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "j) La Policía Nacional del Perú."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-3-inc-2-k",
+          "label": "Literal k",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "k) Los órganos desconcentrados."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-3-inc-2-l",
+          "label": "Literal l",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "l) Las organizaciones creadas conforme al ordenamiento jurídico nacional con autonomía y capacidad para gestionar sus contrataciones."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

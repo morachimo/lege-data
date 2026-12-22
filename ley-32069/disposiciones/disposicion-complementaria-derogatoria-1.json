@@ -1,0 +1,91 @@
+{
+  "id": "disposicion-complementaria-derogatoria-1",
+  "label": "Única disposición complementaria derogatoria",
+  "heading": {
+    "text": "Derogación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2025-04-22",
+      "norm": "original",
+      "text": [
+        "Se derogan los siguientes dispositivos y disposiciones, a partir de la vigencia de la presente norma:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "disposicion-complementaria-derogatoria-1-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "a) Ley 30225, Ley de Contrataciones del Estado, salvo su décima disposición complementaria final, que se mantiene vigente en tanto no se apruebe el acuerdo de consejo directivo emitido bajo el amparo de la presente ley. El acuerdo debe ser emitido en un plazo máximo de sesenta días calendario contado a partir de la entrada en vigor de la presente ley."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "disposicion-complementaria-derogatoria-1-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "b) Decreto Legislativo 1341, Decreto Legislativo que modifica la Ley 30225, Ley de Contrataciones del Estado."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "disposicion-complementaria-derogatoria-1-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "c) Decreto Legislativo 1444, Decreto Legislativo que modifica la Ley 30225, Ley de Contrataciones del Estado."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "disposicion-complementaria-derogatoria-1-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "d) Decreto Legislativo 1018, Decreto Legislativo que crea la Central de Compras Públicas - Perú Compras."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "disposicion-complementaria-derogatoria-1-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "e) Segundo párrafo del numeral 2 del artículo 8 del Decreto Legislativo 1071, Decreto Legislativo que norma el arbitraje."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

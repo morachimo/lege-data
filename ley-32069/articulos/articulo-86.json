@@ -1,0 +1,53 @@
+{
+  "id": "art-86",
+  "label": "Artículo 86",
+  "heading": {
+    "text": "Contracautela",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-86-inc-1",
+      "label": "Numeral 86.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "86.1. El contratista que solicite una medida cautelar en la vía judicial o arbitral está obligado a ofrecer una contracautela en favor de la entidad contratante. Procede como contracautela la caución juratoria para contrataciones de hasta 200 UIT, así como para la contratación con micro y pequeñas empresas. En los demás casos, la contracautela es la carta fianza financiera, patrimonial o bancaria, incondicional, solidaria, irrevocable y de realización automática en el país, en favor de la entidad contratante, bajo responsabilidad de las empresas que las emiten, de ser el caso. Las demás condiciones se establecen en el reglamento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-86-inc-2",
+      "label": "Numeral 86.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "86.2. El juez o el tribunal arbitral que reciba la solicitud cautelar verifica el cumplimiento de los requisitos exigidos al momento de recibir la contracautela. Constituye causal de nulidad de la medida cautelar en caso se conceda con inobservancia de tales requisitos."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-86-inc-3",
+      "label": "Numeral 86.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "86.3. En los casos que la medida cautelar se refiera a pretensiones relativas a la validez, resolución o eficacia del contrato, el valor de la contracautela debe reflejar los potenciales daños y no debe ser menor a la garantía de fiel cumplimiento. Si la controversia se refiere a una pretensión cuantificable y el monto en disputa es menor que la garantía de fiel cumplimiento, el valor de la contracautela es equivalente al monto de la pretensión referida en la solicitud cautelar."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

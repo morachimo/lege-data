@@ -1,0 +1,154 @@
+{
+  "id": "art-81",
+  "label": "Artículo 81",
+  "heading": {
+    "text": "Controversias pasibles de conciliación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-81-inc-1",
+      "label": "Numeral 81.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "81.1. Las partes pueden pactar en el contrato la conciliación como mecanismo de solución de las controversias, previo al inicio del arbitraje.",
+            "Son controversias materias de conciliación las siguientes:"
+          ],
+          "checked": "2026-12-22"
+        }
+      ],
+      "parts": [
+        {
+          "id": "art-81-inc-1-a",
+          "label": "Literal a",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "a) Resolución de contrato."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-81-inc-1-b",
+          "label": "Literal b",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "b) Ampliación de plazo contractual."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-81-inc-1-c",
+          "label": "Literal c",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "c) Recepción y conformidad de la prestación."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-81-inc-1-d",
+          "label": "Literal d",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "d) Valorizaciones o metrados."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-81-inc-1-e",
+          "label": "Literal e",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "e) Liquidación de contrato."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-81-inc-1-f",
+          "label": "Literal f",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "f) Los que versen respecto de las obligaciones de las partes durante la ejecución del contrato."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-81-inc-1-g",
+          "label": "Literal g",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "g) Otras dispuestas en el reglamento."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-81-inc-2",
+      "label": "Numeral 81.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "81.2. La nulidad de contrato no es materia de conciliación."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-81-inc-3",
+      "label": "Numeral 81.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "81.3. En el caso de contratos menores, las partes pactan la conciliación como mecanismo de solución de las controversias."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

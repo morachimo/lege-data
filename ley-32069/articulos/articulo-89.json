@@ -1,0 +1,95 @@
+{
+  "id": "art-89",
+  "label": "Artículo 89",
+  "heading": {
+    "text": "Multa",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-89-inc-1",
+      "label": "Numeral 89.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "89.1. La sanción de multa es impuesta por la comisión de las infracciones señaladas en los literales a), b), c), d) y e), del párrafo 87.1 del artículo 87 de la presente ley, siempre que se trate de la primera o segunda comisión de infracción en los últimos cuatro años."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-89-inc-2",
+      "label": "Numeral 89.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "89.2. La multa no es menor de 3 % ni mayor del 10 % del monto de la oferta económica o del contrato. En ningún caso puede ser inferior a una UIT. Si no pudiera determinarse el monto de la oferta económica o del contrato, la multa será entre una y quince UIT."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-89-inc-3",
+      "label": "Numeral 89.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "89.3. En el caso de las micro y pequeñas empresas, la multa no puede ser mayor al 8 % de la oferta económica o del contrato. Cuando no se pueda determinar el monto de la oferta económica o el contrato, la multa no puede ser mayor a ocho UIT."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-89-inc-4",
+      "label": "Numeral 89.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "89.4. En el caso de los contratos menores y aquellos derivados de los catálogos electrónicos de acuerdo marco cuyo valor corresponda a contratos menores, el Tribunal de Contrataciones Públicas puede imponer una multa por debajo de los montos indicados."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-89-inc-5",
+      "label": "Numeral 89.5",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "89.5. En caso de no pagarse la multa impuesta en el plazo establecido, el OECE puede iniciar los actos de ejecución coactiva correspondientes. La falta de pago de la multa es un criterio de graduación para las siguientes infracciones cometidas por el proveedor."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-89-inc-6",
+      "label": "Numeral 89.6",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "89.6. El reglamento establece descuentos de hasta el 30 % por el pronto pago de las multas."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

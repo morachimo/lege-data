@@ -1,0 +1,119 @@
+{
+  "id": "art-85",
+  "label": "Artículo 85",
+  "heading": {
+    "text": "Reglas generales aplicables a las medidas cautelares",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-85-inc-1",
+      "label": "Numeral 85.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "85.1. Las medidas cautelares presentadas respecto de los contratos en aplicación de la presente ley, tanto en la vía judicial como en la arbitral, se rigen por las siguientes reglas, según corresponda:"
+          ],
+          "checked": "2026-12-22"
+        }
+      ],
+      "parts": [
+        {
+          "id": "art-85-inc-1-a",
+          "label": "Literal a",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "a) Es competente para resolver las solicitudes cautelares interpuestas antes de la constitución del tribunal arbitral, en donde no sea de aplicación el arbitraje de emergencia, el juez subespecializado en lo comercial o, de no existir tal subespecialidad, el juez civil. La competencia por razón del territorio corresponde al juez del lugar señalado por la entidad contratante como su domicilio en el correspondiente contrato. Esta competencia es improrrogable y puede ser declarada de oficio por el juez como justificación para declarar la improcedencia de la medida cautelar solicitada. La contravención a lo dispuesto en el presente literal constituye causal de nulidad de las medidas cautelares otorgadas por la autoridad judicial."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-85-inc-1-b",
+          "label": "Literal b",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "b) La solicitud cautelar judicial no representa una renuncia al arbitraje. Una vez constituido el tribunal arbitral, este asume competencia para conocer la medida cautelar en el estado en que se encuentre."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-85-inc-1-c",
+          "label": "Literal c",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "c) Previa a su decisión, el juez o el tribunal arbitral, según corresponda, deben evaluar la irreversibilidad de la medida, así como el perjuicio que de esta se derive contra el interés público."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-85-inc-1-d",
+          "label": "Literal d",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "d) No procede la concesión de una medida cautelar por el juez o el tribunal arbitral sin traslado previo a la contraparte."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-85-inc-1-e",
+          "label": "Literal e",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "e) No proceden las medidas cautelares destinadas a impedir, paralizar o retrasar el inicio o continuidad de la ejecución de obras en salud, educación, infraestructura vial y saneamiento, y la gestión y conservación por niveles de servicio para el mantenimiento vial."
+              ],
+              "checked": "2026-12-22"
+            },
+            {
+              "from": "2026-02-05",
+              "norm": "dleg-1715",
+              "text": [
+                "e) No proceden las medidas cautelares destinadas a impedir, paralizar o retrasar el inicio o continuidad de la ejecución de obras en salud, educación, infraestructura hidráulica, infraestructura vial y saneamiento, y la gestión y conservación por niveles de servicio para el mantenimiento vial."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-85-inc-2",
+      "label": "Numeral 85.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "85.2. En todo lo no previsto y, siempre que las referidas medidas cautelares no se opongan a la presente norma, se aplica el Decreto Legislativo 1071, Decreto Legislativo que norma el arbitraje, o el Código Procesal Civil, en ese orden de prelación."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

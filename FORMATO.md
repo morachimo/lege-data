@@ -139,7 +139,7 @@ Cada ley nombra a su manera los elementos de sus listas. El `label` usa el nombr
 
 En los reglamentos, los párrafos numerados («37.1») se llaman «Párrafo 37.1», como los llama la propia norma, y las listas que llevan dentro son párrafos de esa misma parte. Si el texto oficial repite un número (los dos 34.6 del Decreto Supremo 016-2024-JUS), el segundo lleva `-bis` en el `id` y «(repetido)» en el `label`. Los artículos con números romanos se llaman igual que los demás: `articulo-iii.json`, `art-iii`, «Artículo III».
 
-Un cuadro dentro del texto se guarda como un párrafo por fila, con las columnas separadas por ` | `. La primera fila son los títulos.
+Un cuadro dentro del texto se guarda como un párrafo por fila, con las columnas separadas por ` | `. La primera fila son los títulos. Si una celda tiene varios párrafos o viñetas, se separan con un salto de línea (`\n`) dentro de la celda.
 
 Si una reforma convierte una lista en texto corrido (artículo 38 de la Ley 29733), todas las versiones van completas en `versions`, sin `parts`, para que se puedan comparar. Un artículo que una norma vuelve a publicar sin cambios no lleva una versión nueva, sino una nota (artículo 3 de la Ley 29733).
 

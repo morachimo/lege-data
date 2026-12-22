@@ -1,0 +1,125 @@
+{
+  "id": "art-63",
+  "label": "Artículo 63",
+  "heading": {
+    "text": "Modificaciones contractuales",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-63-inc-1",
+      "label": "Numeral 63.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "63.1. Los contratos celebrados dentro del alcance de la presente ley y su reglamento pueden modificarse, por acuerdo de las partes, por disposición de la entidad contratante o a solicitud del contratista, para alcanzar la finalidad del contrato de manera oportuna y eficiente y en consideración a la estrategia de contratación. La modificación es aprobada por la autoridad de la gestión administrativa, con la excepción de los supuestos establecidos en la presente ley y el reglamento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-63-inc-2",
+      "label": "Numeral 63.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "63.2. Las modificaciones contractuales no deben afectar el equilibrio económico financiero del contrato; en caso contrario, la parte beneficiada debe compensar económicamente a la parte perjudicada para restablecer dicho equilibrio, en aplicación del principio de equidad."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-63-inc-3",
+      "label": "Numeral 63.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "63.3. Son supuestos para la modificación del contrato:"
+          ],
+          "checked": "2026-12-22"
+        }
+      ],
+      "parts": [
+        {
+          "id": "art-63-inc-3-a",
+          "label": "Literal a",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "a) La ejecución de prestaciones adicionales."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-63-inc-3-b",
+          "label": "Literal b",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "b) La reducción de prestaciones."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-63-inc-3-c",
+          "label": "Literal c",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "c) La autorización de ampliaciones de plazo."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-63-inc-3-d",
+          "label": "Literal d",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "d) La modificación por hecho sobreviniente a la suscripción del contrato no imputable a las partes, según las condiciones que establezca el reglamento."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-63-inc-3-e",
+          "label": "Literal e",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "e) Otros contemplados en el reglamento o en los contratos estandarizados de ingeniería y construcción de uso internacional."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

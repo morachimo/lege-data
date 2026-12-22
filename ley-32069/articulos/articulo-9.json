@@ -1,0 +1,91 @@
+{
+  "id": "art-9",
+  "label": "Artículo 9",
+  "heading": {
+    "text": "Actores del proceso de contratación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2025-04-22",
+      "norm": "original",
+      "text": [
+        "En el proceso de contratación pública participan los siguientes actores:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-9-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "a) La Dirección General de Abastecimiento del Ministerio de Economía y Finanzas (DGA)."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-9-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "b) El Organismo Especializado para las Contrataciones Públicas Eficientes (OECE)."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-9-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "c) La Central de Compras Públicas (Perú Compras)."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-9-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "d) Las entidades contratantes."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-9-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "e) Los proveedores."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

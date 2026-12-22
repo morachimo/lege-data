@@ -1,0 +1,77 @@
+{
+  "id": "art-95",
+  "label": "Artículo 95",
+  "heading": {
+    "text": "Infracciones administrativas a instituciones arbitrales y centros de administración de juntas de prevención y resolución de disputas",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2025-04-22",
+      "norm": "original",
+      "text": [
+        "Las sanciones que aplica el OECE por las infracciones, sin perjuicio de las responsabilidades civiles o penales a que hubiera lugar, son las siguientes:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-95-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "a) Amonestación escrita."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-95-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "b) Multa."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-95-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "c) Retiro temporal del registro de instituciones arbitrales y centros de administración de juntas de prevención y resolución de disputas que administra el OECE."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-95-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "d) Exclusión del registro de instituciones arbitrales y centros de administración de juntas de prevención y resolución de disputas que administra el OECE."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

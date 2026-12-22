@@ -1,0 +1,39 @@
+{
+  "id": "disposicion-complementaria-transitoria-7",
+  "label": "Séptima disposición complementaria transitoria",
+  "heading": {
+    "text": "Implementación de la validación de impedimentos en la Ficha Única de Proveedor (FUP)",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "disposicion-complementaria-transitoria-7-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "1. En tanto culmine el proceso de implementación de la validación de impedimentos en la FUP del RNP, la verificación de no existencia de los impedimentos indicados en el párrafo 30.1 del artículo 30 de la presente ley, se realiza mediante la presentación de la declaración jurada de no encontrarse impedido para ser participante, postor, contratista o subcontratista. El OECE informa a las entidades contratantes, mediante comunicado, el inicio de la verificación del impedimento mediante la referida FUP."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "disposicion-complementaria-transitoria-7-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "2. Las entidades públicas distintas al OECE, responsables de las bases de datos o registros necesarios para la implementación de la validación de impedimentos en la FUP, realizan las acciones correspondientes para brindar el acceso al OECE a la referida información, ya sea mediante mecanismos de interoperabilidad u otros, bajo responsabilidad de dichas entidades. Asimismo, son responsables de que la información que obre en sus registros sea veraz y se encuentre debidamente actualizada."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

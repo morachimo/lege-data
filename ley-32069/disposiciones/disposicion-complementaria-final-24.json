@@ -1,0 +1,39 @@
+{
+  "id": "disposicion-complementaria-final-24",
+  "label": "Vigésima cuarta disposición complementaria final",
+  "heading": {
+    "text": "Protección y promoción de la competencia y prevención del delito",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "disposicion-complementaria-final-24-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "1. Cuando las entidades contratantes, el OECE o el Tribunal de Contrataciones Públicas verifiquen la existencia de conductas anticompetitivas en un procedimiento de selección en los términos de la normativa especial, deben remitir toda la información pertinente a la Secretaría Técnica de la Comisión de Defensa de la Libre Competencia del Indecopi para que esta, de ser el caso, inicie el procedimiento administrativo sancionador correspondiente contra los presuntos responsables. Esta decisión debe ser mantenida en reserva y no debe ser notificada a los presuntos responsables a fin de asegurar la eficacia de la investigación."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "disposicion-complementaria-final-24-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "2. Cuando el OECE, en el marco de sus funciones, tome conocimiento de que un requisito o regla en los documentos del procedimiento de selección afectan la competencia, contraviniendo los principios de publicidad, libertad de concurrencia y competencia, ordena a la entidad contratante que los elimine. Adicionalmente, si el OECE toma conocimiento de la existencia de indicios de delito, debe remitir toda la información pertinente al Ministerio Público."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "art-26",
+  "label": "Artículo 26",
+  "heading": {
+    "text": "Responsabilidades en el proceso de contratación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-26-inc-1",
+      "label": "Numeral 26.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "26.1. La organización, elaboración de la documentación y conducción del proceso de contratación, el cual incluye la ejecución del contrato hasta su conclusión, así como la adopción de decisiones discrecionales cuando correspondan, son responsabilidad de los funcionarios y servidores de la entidad contratante con independencia del régimen jurídico de su vínculo, habiendo priorizado los principios de publicidad y valor por dinero, así como los enfoques de la ley que cautelan la efectividad de los resultados de las decisiones adoptadas."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-26-inc-2",
+      "label": "Numeral 26.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "26.2. La determinación de las responsabilidades en el proceso de contratación pública se realiza de acuerdo con el régimen jurídico que vincule a las personas, señaladas en el párrafo precedente, con la entidad contratante."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-26-inc-3",
+      "label": "Numeral 26.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "26.3. Las entidades contratantes son responsables de prevenir y solucionar, de manera efectiva, los conflictos de intereses que puedan surgir en el proceso de contratación."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "id": "art-31",
+  "label": "Artículo 31",
+  "heading": {
+    "text": "Ficha Única del Proveedor (FUP)",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-31-inc-1",
+      "label": "Numeral 31.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "31.1. La Ficha Única del Proveedor (FUP) del RNP consolida la información relevante de los proveedores, sobre la base de la información administrada por el OECE y provenientes de otras fuentes externas mediante mecanismos de interoperabilidad."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-31-inc-2",
+      "label": "Numeral 31.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "31.2. En la FUP se informa respecto de los proveedores que tengan los siguientes impedimentos previstos en el párrafo 30.1 del artículo 30:"
+          ],
+          "checked": "2026-12-22"
+        }
+      ],
+      "parts": [
+        {
+          "id": "art-31-inc-2-a",
+          "label": "Literal a",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "a) De carácter personal: tipos 1.A, 1.B, 1.C, 1.D y 1.E."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-31-inc-2-b",
+          "label": "Literal b",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "b) Por parentesco: tipos 2.A, 2.B y 2.C."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-31-inc-2-c",
+          "label": "Literal c",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "c) Respecto de personas jurídicas o por representación: tipos 3.C y 3.D."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-31-inc-2-d",
+          "label": "Literal d",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "d) Derivados de sanciones administrativas, civiles y penales o por inclusión en otros registros: tipos 4.A, 4.C, 4.D y 4.E."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-31-inc-3",
+      "label": "Numeral 31.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "31.3. El OECE es responsable de realizar las acciones para que la FUP, mediante mecanismos de interoperabilidad con otras entidades o sobre la base de lo declarado por los propios proveedores, contenga la información necesaria para la determinación del impedimento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-31-inc-4",
+      "label": "Numeral 31.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "31.4. La FUP contiene información histórica de los proveedores, incluyendo los contratos que hubiera suscrito y los procedimientos de selección en los que hubiera participado, entre otros. Las entidades contratantes no pueden exigir a los proveedores la información que conste en la FUP."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

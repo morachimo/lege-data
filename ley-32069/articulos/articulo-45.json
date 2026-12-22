@@ -1,0 +1,63 @@
+{
+  "id": "art-45",
+  "label": "Artículo 45",
+  "heading": {
+    "text": "Proceso de contratación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2025-04-22",
+      "norm": "original",
+      "text": [
+        "El proceso de contratación es el conjunto de etapas, procedimientos y actividades desarrollados por las entidades contratantes con el objeto de abastecerse de bienes, servicios u obras. Este consta de tres fases:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-45-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "a) Actuaciones preparatorias."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-45-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "b) Selección."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-45-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "c) Ejecución contractual."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

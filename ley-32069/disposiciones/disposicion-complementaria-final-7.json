@@ -1,0 +1,39 @@
+{
+  "id": "disposicion-complementaria-final-7",
+  "label": "Séptima disposición complementaria final",
+  "heading": {
+    "text": "Contrataciones de las empresas del Estado",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "disposicion-complementaria-final-7-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "1. Los insumos directamente utilizados en los procesos productivos por las empresas del Estado que se dediquen a la producción de bienes o prestación de servicios pueden ser contratados a través de proveedores nacionales o internacionales mediante el procedimiento de selección y las condiciones que especifique el reglamento, a precios de mercado, siempre que se verifique una situación de escasez acreditada por el titular de la entidad. No se requiere la verificación de una situación de escasez en el caso de empresas que por la naturaleza de su actividad requieran un suministro periódico o continuo, incluida la entrega en un solo acto de los insumos, bienes o servicios."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "disposicion-complementaria-final-7-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "2. La lista de los insumos directamente vinculados en los procesos productivos, que corresponden a cada empresa, es establecida mediante resolución ministerial del Ministerio de Economía y Finanzas."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

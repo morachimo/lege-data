@@ -1,0 +1,139 @@
+{
+  "id": "art-13",
+  "label": "Artículo 13",
+  "heading": {
+    "text": "Requisitos para la designación de los miembros del consejo directivo y del presidente ejecutivo",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-13-inc-1",
+      "label": "Numeral 13.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "13.1. Para ser designado miembro del consejo directivo o presidente ejecutivo del OECE, se requiere lo siguiente:"
+          ],
+          "checked": "2026-12-22"
+        }
+      ],
+      "parts": [
+        {
+          "id": "art-13-inc-1-a",
+          "label": "Literal a",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "a) Contar con reconocida solvencia e idoneidad profesional. Este requisito se acredita con la comprobación de no menos de cinco años de experiencia en cargos directivos o no menos de ocho años de experiencia en temas afines a las materias reguladas en esta norma."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-13-inc-1-b",
+          "label": "Literal b",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "b) Contar con título profesional universitario."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-13-inc-1-c",
+          "label": "Literal c",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "c) No tener sentencia condenatoria consentida o ejecutoriada por delito doloso ni encontrarse inhabilitado administrativa o judicialmente para ejercer la función pública o para el ejercicio profesional."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-13-inc-1-d",
+          "label": "Literal d",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "d) No estar inmerso en causal de impedimento para el ejercicio de la función pública."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-13-inc-1-e",
+          "label": "Literal e",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "e) No haber sido declarado insolvente ni haber ejercido cargos directivos en personas jurídicas declaradas en quiebra, durante por lo menos un año previo a la designación."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-13-inc-1-f",
+          "label": "Literal f",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "f) No estar inhabilitado ni impedido para contratar con el Estado conforme a la presente ley."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-13-inc-1-g",
+          "label": "Literal g",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "g) No tener participación en personas jurídicas que tengan contrato vigente con el Estado al momento de la designación."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-13-inc-2",
+      "label": "Numeral 13.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "13.2. La designación de los miembros del consejo directivo y del presidente ejecutivo se realiza mediante resolución suprema refrendada por el ministro de Economía y Finanzas."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

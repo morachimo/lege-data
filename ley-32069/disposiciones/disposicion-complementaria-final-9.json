@@ -1,0 +1,39 @@
+{
+  "id": "disposicion-complementaria-final-9",
+  "label": "Novena disposición complementaria final",
+  "heading": {
+    "text": "Colaboración entre entidades",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "disposicion-complementaria-final-9-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "1. Bajo responsabilidad, de manera gratuita y sin límite de consultas, en el marco de la legislación vigente sobre la materia, todas las entidades públicas de las que se pueda requerir información deben proporcionar el acceso a la información pertinente y oportuna con la finalidad de que la DGA, el OECE y Perú Compras puedan desarrollar las funciones que la presente ley les otorga."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "disposicion-complementaria-final-9-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "2. Se efectúa el acceso a la información mediante mecanismos de interoperabilidad entre las entidades públicas, salvaguardando las reservas o excepciones previstas por ley. Las entidades que no cuenten con las capacidades tecnológicas para interoperar con la Pladicop proporcionan el acceso a la información mediante cualquier otro canal digital o físico."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

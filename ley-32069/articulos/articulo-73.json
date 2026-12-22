@@ -1,0 +1,92 @@
+{
+  "id": "art-73",
+  "label": "Artículo 73",
+  "heading": {
+    "text": "Oportunidad de presentación de recurso de apelación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-73-inc-1",
+      "label": "Numeral 73.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "73.1. El recurso de apelación solo puede interponerse después de los siguientes hechos:"
+          ],
+          "checked": "2026-12-22"
+        }
+      ],
+      "parts": [
+        {
+          "id": "art-73-inc-1-a",
+          "label": "Literal a",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "a) Otorgamiento de la buena pro."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-73-inc-1-b",
+          "label": "Literal b",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "b) Declaración de desierto."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-73-inc-1-c",
+          "label": "Literal c",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "c) Publicación de los resultados de adjudicación, en los procedimientos para implementar o extender la vigencia de los catálogos electrónicos de acuerdos marco."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-73-inc-2",
+      "label": "Numeral 73.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "73.2. La garantía por interposición del recurso de apelación debe otorgarse a favor de la entidad contratante o del OECE, según corresponda. El monto de la garantía es de hasta el 0.5 % de la cuantía del procedimiento de selección o del ítem que se decida impugnar. En ningún caso la garantía es mayor de cincuenta UIT. Salvo para las micro y pequeñas empresas cuyo límite es veinticinco UIT vigentes al momento de interponer el recurso de apelación."
+          ],
+          "checked": "2026-12-22",
+          "note": "Este texto no llegó a regir: la Ley 32187 lo cambió antes de que la ley entrara en vigencia."
+        },
+        {
+          "from": "2025-04-22",
+          "norm": "ley-32187",
+          "text": [
+            "73.2 La garantía por interposición del recurso de apelación debe otorgarse a favor de la entidad contratante o del OECE, según corresponda. El monto de la garantía es de hasta el 3% de la cuantía del procedimiento de selección o del ítem que se decida impugnar. En el caso de las micro y pequeñas empresas, el monto de la garantía es del 0.5% de la cuantía del procedimiento de selección o del ítem que se decida impugnar hasta el límite de veinticinco (25) UIT vigentes al momento de interponer el recurso de apelación."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

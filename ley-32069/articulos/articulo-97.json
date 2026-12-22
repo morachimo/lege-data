@@ -1,0 +1,39 @@
+{
+  "id": "art-97",
+  "label": "Artículo 97",
+  "heading": {
+    "text": "Multa",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-97-inc-1",
+      "label": "Numeral 97.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "97.1. La sanción de multa se aplica por la comisión de las infracciones señaladas en los literales e), f) y g) del párrafo 94.2 del artículo 94 de la presente ley. Asimismo, se aplica en caso de las infracciones señaladas en los literales a), b), c) y d) del párrafo 94.2 del artículo 94 de la presente ley, a partir de la segunda infracción cometida."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-97-inc-2",
+      "label": "Numeral 97.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "97.2. La multa por imponerse no será menor que una UIT ni mayor que cinco UIT. En caso de no pagar la multa impuesta en el plazo establecido, el OECE puede iniciar los actos de ejecución coactiva que corresponda."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

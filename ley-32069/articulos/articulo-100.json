@@ -1,0 +1,53 @@
+{
+  "id": "art-100",
+  "label": "Artículo 100",
+  "heading": {
+    "text": "Criterios para la aplicación de sanciones por OECE",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-100-inc-1",
+      "label": "Numeral 100.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "100.1. La responsabilidad derivada de las infracciones previstas en el párrafo 94.2 del artículo 94 es objetiva, salvo en aquellos tipos infractores que admitan la posibilidad de justificar la conducta."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-100-inc-2",
+      "label": "Numeral 100.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "100.2. El reglamento establece las reglas del procedimiento sancionador, los rangos correspondientes a las sanciones establecidas en los literales b) y c) del párrafo 94.2 del artículo 94 de la presente ley. La gradualidad, proporcionalidad, caducidad, eximentes de responsabilidad de la imposición de la sanción y demás reglas necesarias se determinan conforme a lo previsto en al párrafo 92.2 del artículo 92 de la presente ley."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-100-inc-3",
+      "label": "Numeral 100.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "100.3. Las infracciones establecidas en el presente artículo prescriben, a los cuatro años de cometidas, en concordancia con lo establecido en el artículo 252 del Texto Único Ordenado de la Ley 27444, Ley del Procedimiento Administrativo General, aprobado mediante Decreto Supremo 004-2019-JUS."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

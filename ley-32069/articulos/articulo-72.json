@@ -1,0 +1,53 @@
+{
+  "id": "art-72",
+  "label": "Artículo 72",
+  "heading": {
+    "text": "Supuestos impugnables",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-72-inc-1",
+      "label": "Numeral 72.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "72.1. Las discrepancias surgidas entre la entidad contratante y los participantes o postores en un procedimiento de selección, y las surgidas en los procedimientos para implementar o extender la vigencia de los catálogos electrónicos de acuerdos marco, solamente pueden dar lugar a la interposición del recurso de apelación."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-72-inc-2",
+      "label": "Numeral 72.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "72.2. A través de dicho recurso se pueden impugnar los actos dictados durante el desarrollo del procedimiento que sean anteriores al perfeccionamiento del contrato."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-72-inc-3",
+      "label": "Numeral 72.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "72.3. No se pueden impugnar las contrataciones no sujetas a procedimiento competitivo ni las actuaciones que establece el reglamento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

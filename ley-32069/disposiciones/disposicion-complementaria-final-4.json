@@ -1,0 +1,49 @@
+{
+  "id": "disposicion-complementaria-final-4",
+  "label": "Cuarta disposición complementaria final",
+  "heading": {
+    "text": "Excepción al ejercicio del derecho de acceso a la información",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2025-04-22",
+      "norm": "original",
+      "text": [
+        "Se exceptúa el ejercicio del derecho de acceso a la información en los siguientes casos:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "disposicion-complementaria-final-4-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "1. Por calificar como información confidencial, la contenida en el banco de preguntas utilizado para la rendición de las evaluaciones para la certificación de los compradores públicos, y la información, con respecto a las ofertas, originada en los catalógos electrónicos de acuerdo marco y que contenga secretos comerciales y hojas de vidas de personas de conformidad con el numeral 6 del artículo 17 del Texto Único Ordenado de la Ley 27806, Ley de Transparencia y Acceso a la Información Pública, aprobado por Decreto Supremo 021-2019-JUS."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "disposicion-complementaria-final-4-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "2. La información que constituya secreto bancario, tributario, comercial, industrial, tecnológico y bursátil que se revele como consecuencia de la negociación derivada de los mecanismos diferenciados de adquisición para la adquisición de tecnologías sanitarias para el diagnóstico y tratamiento de enfermedades raras y huérfanas, de enfermedades oncológicas y de enfermedades de alto costo, a la que hace referencia el numeral 2 del artículo 17 del Texto Único Ordenado de la Ley 27806, Ley de Transparencia y Acceso a la Información Pública, aprobado por Decreto Supremo 021-2019-JUS."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

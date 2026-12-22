@@ -1,0 +1,167 @@
+{
+  "id": "art-68",
+  "label": "Artículo 68",
+  "heading": {
+    "text": "Resolución del contrato",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-68-inc-1",
+      "label": "Numeral 68.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "68.1. Cualquiera de las partes puede resolver, total o parcialmente, el contrato en los siguientes supuestos:"
+          ],
+          "checked": "2026-12-22"
+        }
+      ],
+      "parts": [
+        {
+          "id": "art-68-inc-1-a",
+          "label": "Literal a",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "a) Caso fortuito o fuerza mayor que imposibilite la continuación del contrato."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-68-inc-1-b",
+          "label": "Literal b",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "b) Incumplimiento de obligaciones contractuales, por causa atribuible a la parte que incumple."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-68-inc-1-c",
+          "label": "Literal c",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "c) Hecho sobreviniente al perfeccionamiento del contrato, de supuesto distinto al caso fortuito o fuerza mayor, no imputable a ninguna de las partes, que imposibilite la continuación del contrato."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-68-inc-1-d",
+          "label": "Literal d",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "d) Por incumplimiento de la cláusula anticorrupción."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-68-inc-1-e",
+          "label": "Literal e",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "e) Por la presentación de documentación falsa o inexacta durante la ejecución contractual."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "art-68-inc-1-f",
+          "label": "Literal f",
+          "versions": [
+            {
+              "from": "2025-04-22",
+              "norm": "original",
+              "text": [
+                "f) Configuración de la condición de terminación anticipada establecida en el contrato, de acuerdo con los supuestos que se establezcan en el reglamento para su aplicación."
+              ],
+              "checked": "2026-12-22"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-68-inc-2",
+      "label": "Numeral 68.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "68.2. Cuando la resolución del contrato se produce por causa imputable a una de las partes, corresponde resarcir los daños y perjuicios acreditados."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-68-inc-3",
+      "label": "Numeral 68.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "68.3. En caso de corrupción de funcionarios o servidores no corresponde el pago de resarcimiento por daños y perjuicios al contratista, aun cuando este último no lo haya propiciado."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-68-inc-4",
+      "label": "Numeral 68.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "68.4. El reglamento establece las condiciones y procedimientos para resolver los contratos."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-68-inc-5",
+      "label": "Numeral 68.5",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "68.5. En el caso de los mecanismos diferenciados de adquisición para la contratación de tecnologías sanitarias para el diagnóstico y tratamiento de enfermedades raras y huérfanas, enfermedades oncológicas y de enfermedades de alto costo y en los contratos estandarizados de ingeniería y construcción de uso internacional, rige lo establecido en los respectivos contratos."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

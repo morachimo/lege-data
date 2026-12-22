@@ -1,0 +1,39 @@
+{
+  "id": "disposicion-complementaria-final-12",
+  "label": "Duodécima disposición complementaria final",
+  "heading": {
+    "text": "Remisión de información a la Contraloría General de la República",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "disposicion-complementaria-final-12-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "1. El OECE y Perú Compras informan a la Contraloría General de la República las trasgresiones observadas en el ejercicio de sus funciones cuando existan indicios razonables de perjuicio económico o perjuicio a la prestación de servicios al Estado, o de comisión de delito o de infracciones graves o muy graves por responsabilidad administrativa funcional de acuerdo con el marco legal vigente."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "disposicion-complementaria-final-12-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "2. El supervisor de obra está obligado a remitir a la Contraloría General de la República, cuando este órgano lo solicite y bajo responsabilidad, la información de la ejecución de la obra, de acuerdo con los lineamientos regulados por dicho organismo autónomo de control a través de directiva. Esta obligación no representa la paralización del plazo de ejecución de obra, sin perjuicio del ejercicio del control simultáneo que realice la Contraloría General de la República o el órgano de control al que este encargue, de ser el caso."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

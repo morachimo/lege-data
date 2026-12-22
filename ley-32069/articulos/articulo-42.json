@@ -1,0 +1,81 @@
+{
+  "id": "art-42",
+  "label": "Artículo 42",
+  "heading": {
+    "text": "Estandarización de requerimientos",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-42-inc-1",
+      "label": "Numeral 42.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "42.1. La estandarización de requerimientos es el proceso realizado para uniformizar los términos de referencia, especificaciones técnicas, requisitos de calificación o condiciones de ejecución contractual de los bienes, servicios, u obras, según corresponda; así como para identificar la naturaleza de los bienes y servicios con el propósito de determinar su estandarización."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-42-inc-2",
+      "label": "Numeral 42.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "42.2. La estandarización debe sustentarse sobre la base de argumentos técnicos o económicos que justifiquen la decisión de estandarizar."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-42-inc-3",
+      "label": "Numeral 42.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "42.3. Los instrumentos para la estandarización de requerimientos son la ficha técnica y la ficha de homologación, las cuales son de uso obligatorio para las entidades contratantes, con independencia del monto de contratación, salvo las excepciones previstas en el reglamento. Los citados instrumentos también son de uso obligatorio en aquellas contrataciones que no se encuentren bajo el ámbito de la ley o estén sujetas a otro régimen de contratación."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-42-inc-4",
+      "label": "Numeral 42.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "42.4. El proceso de estandarización de requerimientos para generar fichas técnicas es conducido y ejecutado por Perú Compras."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-42-inc-5",
+      "label": "Numeral 42.5",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "42.5. El proceso de estandarización de requerimientos para generar fichas de homologación en el ámbito de su competencia es ejecutado por los ministerios a través de su equipo de homologación, sujeto a las disposiciones que establezca Perú Compras."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}
