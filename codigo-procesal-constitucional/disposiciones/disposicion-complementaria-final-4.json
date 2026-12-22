@@ -1,0 +1,27 @@
+{
+  "id": "disposicion-complementaria-final-4",
+  "label": "Cuarta disposición complementaria final",
+  "heading": {
+    "text": "Exoneración de tasas judiciales",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2021-07-24",
+      "norm": "original",
+      "text": [
+        "Los procesos constitucionales se encuentran exonerados del pago de tasas judiciales, con excepción de los procesos de amparo contra resolución judicial interpuesto por personas jurídicas."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2022-10-06",
+      "norm": "ley-31583",
+      "text": [
+        "Los procesos constitucionales se encuentran exonerados del pago de tasas judiciales, con excepción de los procesos de amparo contra resolución judicial, laudo arbitral o proceso parlamentario interpuesto por personas jurídicas con fines de lucro."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

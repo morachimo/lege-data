@@ -1,0 +1,32 @@
+{
+  "id": "art-111",
+  "label": "Artículo 111",
+  "heading": {
+    "text": "Calificación de la demanda",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2021-07-24",
+      "norm": "original",
+      "text": [
+        "Si el Tribunal Constitucional estima que existe materia de conflicto cuya resolución sea de su competencia, declara admisible la demanda y dispone los emplazamientos correspondientes. Se requiere del voto conforme de cinco (5) magistrados para declarar su inadmisibilidad.",
+        "El procedimiento se sujeta, en cuanto sea aplicable, a las disposiciones que regulan el proceso de inconstitucionalidad.",
+        "El Tribunal puede solicitar a las partes las informaciones, aclaraciones o precisiones que juzgue necesarias para su decisión. En todo caso, debe resolver dentro de los sesenta días hábiles desde que se interpuso la demanda."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2024-11-06",
+      "norm": "ley-32153",
+      "text": [
+        "Si el Tribunal Constitucional estima que existe materia de conflicto cuya resolución sea de su competencia, declara admisible la demanda y dispone los emplazamientos correspondientes. Se requiere del voto conforme de cuatro magistrados para declarar su inadmisibilidad.",
+        "El procedimiento se sujeta, en cuanto sea aplicable, a las disposiciones que regulan el proceso de inconstitucionalidad.",
+        "El Tribunal puede solicitar a las partes las informaciones, aclaraciones o precisiones que juzgue necesarias para su decisión. En todo caso, debe resolver dentro de los sesenta días hábiles desde que se interpuso la demanda."
+      ],
+      "note": "Los procesos iniciados antes del 6 de noviembre de 2024 siguen con las reglas anteriores, salvo los que ya estaban en trámite ante el Tribunal Constitucional.",
+      "checked": "2026-12-22"
+    }
+  ]
+}

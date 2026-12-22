@@ -1,0 +1,166 @@
+{
+  "id": "art-101",
+  "label": "Artículo 101",
+  "heading": {
+    "text": "Anexos de la demanda",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2021-07-24",
+      "norm": "original",
+      "text": [
+        "A la demanda se acompañan, en su caso:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-101-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "1) Certificación del acuerdo adoptado en Consejo de Ministros, cuando el demandante sea el presidente de la República;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-101-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "2) certificación de las firmas correspondientes por el oficial mayor del Congreso si los actores son el 25% del número legal de congresistas;"
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2024-11-06",
+          "norm": "ley-32153",
+          "text": [
+            "2) certificación del acuerdo adoptado por la Sala Plena de la Corte Suprema de Justicia de la República; cuando el demandante sea el presidente del Poder Judicial;"
+          ],
+          "status": "replaced",
+          "note": "El contenido anterior de este inciso pasó al inciso 4.",
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-101-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "3) certificación por el Jurado Nacional de Elecciones, en los formatos que proporcione el Tribunal, y según el caso, si los actores son cinco mil ciudadanos o el uno por ciento de los ciudadanos del respectivo ámbito territorial, conforme al artículo 203, inciso 6), de la Constitución;"
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2024-11-06",
+          "norm": "ley-32153",
+          "text": [
+            "3) certificación del acuerdo adoptado por la Junta de Fiscales Supremos cuando el demandante sea el fiscal de la Nación;"
+          ],
+          "status": "replaced",
+          "note": "El contenido anterior de este inciso pasó al inciso 5.",
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-101-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "4) certificación del acuerdo adoptado en la junta directiva del respectivo colegio profesional; o"
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2024-11-06",
+          "norm": "ley-32153",
+          "text": [
+            "4) certificación de las firmas correspondientes por el oficial mayor del Congreso si los actores son el 25% del número legal de congresistas;"
+          ],
+          "status": "replaced",
+          "note": "El contenido anterior de este inciso pasó al inciso 6.",
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-101-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "5) certificación del acuerdo adoptado en el consejo de coordinación regional o en el concejo provincial, cuando el actor sea gobernador de región o alcalde provincial, respectivamente."
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2024-11-06",
+          "norm": "ley-32153",
+          "text": [
+            "5) certificación por el Jurado Nacional de Elecciones, en los formatos que proporcione el Tribunal, y según el caso, si los actores son cinco mil ciudadanos o el uno por ciento de los ciudadanos del respectivo ámbito territorial, conforme al artículo 203, inciso 6), de la Constitución;"
+          ],
+          "status": "replaced",
+          "note": "El contenido anterior de este inciso pasó al inciso 7.",
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-101-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "2024-11-06",
+          "norm": "ley-32153",
+          "text": [
+            "6) certificación del acuerdo adoptado en la junta directiva del respectivo colegio profesional; o"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-101-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "2024-11-06",
+          "norm": "ley-32153",
+          "text": [
+            "7) certificación del acuerdo adoptado en el consejo de coordinación regional o en el concejo provincial, cuando el actor sea gobernador de región o alcalde provincial, respectivamente."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "ley-32153",
+      "text": "Los procesos iniciados antes del 6 de noviembre de 2024 siguen con las reglas anteriores, salvo los que ya estaban en trámite ante el Tribunal Constitucional."
+    }
+  ]
+}

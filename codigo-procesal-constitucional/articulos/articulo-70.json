@@ -1,0 +1,150 @@
+{
+  "id": "art-70",
+  "label": "Artículo 70",
+  "heading": {
+    "text": "Causales de improcedencia",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2021-07-24",
+      "norm": "original",
+      "text": [
+        "No procede el proceso de cumplimiento:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-70-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "1) Contra las resoluciones dictadas por el Poder Judicial, el Tribunal Constitucional y el Jurado Nacional de Elecciones;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-70-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "2) contra el Congreso de la República para exigir la aprobación o la insistencia de una ley;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-70-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "3) para la protección de derechos que puedan ser garantizados mediante los procesos de amparo, habeas data y habeas corpus;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-70-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "4) cuando se interpone con la exclusiva finalidad de impugnar la validez de un acto administrativo;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-70-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "5) cuando se demanda el ejercicio de potestades expresamente calificadas por la ley como discrecionales por parte de una autoridad o funcionario;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-70-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "6) en los supuestos en los que proceda interponer el proceso competencial;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-70-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "7) cuando no se cumplió con el requisito especial de la demanda previsto por el artículo 73 del presente código; y,"
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2022-10-06",
+          "norm": "ley-31583",
+          "text": [
+            "7) cuando no se cumplió con el requisito especial de la demanda previsto por el artículo 69 del presente código; y,"
+          ],
+          "note": "Corrige la remisión: el requisito especial de la demanda está en el artículo 69, no en el 73.",
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-70-inc-8",
+      "label": "Inciso 8",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "8) si la demanda se interpuso luego de vencido el plazo de sesenta días contados desde la fecha de recepción de la notificación notarial."
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2022-10-06",
+          "norm": "ley-31583",
+          "text": [
+            "8) si la demanda se interpuso luego de vencido el plazo de sesenta días contados luego de transcurridos los diez días útiles desde el momento de recepción de la comunicación de fecha cierta."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

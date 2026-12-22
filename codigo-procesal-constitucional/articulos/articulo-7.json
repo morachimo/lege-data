@@ -1,0 +1,119 @@
+{
+  "id": "art-7",
+  "label": "Artículo 7",
+  "heading": {
+    "text": "Causales de improcedencia",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2021-07-24",
+      "norm": "original",
+      "text": [
+        "No proceden los procesos constitucionales cuando:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-7-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "1. Los hechos y el petitorio de la demanda no están referidos en forma directa al contenido constitucionalmente protegido del derecho invocado."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-7-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "2. Existan vías procedimentales específicas, igualmente satisfactorias, para la protección del derecho constitucional amenazado o vulnerado, salvo cuando se trate del proceso de habeas corpus."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-7-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "3. El agraviado haya recurrido previamente a otro proceso judicial para pedir tutela respecto de su derecho constitucional."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-7-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "4. No se hayan agotado las vías previas, salvo en los casos previstos por este código y en el proceso de habeas corpus."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-7-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "5. Cuando haya litispendencia por la interposición de otro proceso constitucional."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-7-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "6. Si se trata de conflictos constitucionales surgidos entre los poderes del Estado o de entidades de la administración pública entre sí. Tampoco procede entre los gobiernos regionales, locales o de ellos entre sí ni contra el Poder Legislativo, el Poder Ejecutivo y el Poder Judicial interpuesto por un gobierno local, regional o entidad pública alguna. En estos casos, la controversia se tramita por la vía de los procesos de inconstitucionalidad o de competencia, según corresponda."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-7-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "7. Ha vencido el plazo para interponer la demanda, con excepción del proceso de habeas corpus."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

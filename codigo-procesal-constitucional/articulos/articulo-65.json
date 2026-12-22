@@ -1,0 +1,63 @@
+{
+  "id": "art-65",
+  "label": "Artículo 65",
+  "heading": {
+    "text": "Objeto",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2021-07-24",
+      "norm": "original",
+      "text": [
+        "Es objeto del proceso de cumplimiento ordenar que el funcionario o autoridad pública renuente:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-65-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "1) Dé cumplimiento a una norma legal o ejecute un acto administrativo firme; o"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-65-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "2) se pronuncie expresamente cuando las normas legales le ordenan emitir una resolución administrativa o dictar un reglamento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-65-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2021-07-24",
+        "norm": "original",
+        "text": [
+          "No es objeto del proceso de cumplimiento el acto administrativo que contenga el reconocimiento o pago de devengados ni de obligaciones que deben determinarse en órgano jurisdiccional especializado o estación probatoria distinta a los juzgados especializados en lo constitucional."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

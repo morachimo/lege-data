@@ -1,0 +1,77 @@
+{
+  "id": "art-38",
+  "label": "Artículo 38",
+  "heading": {
+    "text": "Contenido de sentencia fundada",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2021-07-24",
+      "norm": "original",
+      "text": [
+        "La resolución que declara fundada la demanda de habeas corpus dispondrá alguna de las siguientes medidas:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-38-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "1) La puesta en libertad de la persona privada arbitrariamente de este derecho; o"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-38-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "2) que continúe la situación de privación de libertad de acuerdo con las disposiciones legales aplicables al caso, pero si el juez lo considerase necesario, ordenará cambiar las condiciones de la detención, sea en el mismo establecimiento o en otro, o bajo la custodia de personas distintas de las que hasta entonces la ejercían; o"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-38-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "3) que la persona privada de libertad sea puesta inmediatamente a disposición del juez competente, si la agresión se produjo por haber transcurrido el plazo legalmente establecido para su detención; o"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-38-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "4) que cese el agravio producido, disponiendo las medidas necesarias para evitar que el acto vuelva a repetirse."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

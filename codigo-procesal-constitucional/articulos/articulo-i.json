@@ -1,0 +1,19 @@
+{
+  "id": "art-i",
+  "label": "Artículo I",
+  "heading": {
+    "text": "Alcances",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2021-07-24",
+      "norm": "original",
+      "text": [
+        "El presente código regula los procesos constitucionales de habeas corpus, amparo, habeas data, cumplimiento, inconstitucionalidad, acción popular y los conflictos de competencia previstos en los artículos 200 y 202, inciso 3), de la Constitución."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

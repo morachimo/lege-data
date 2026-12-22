@@ -1,0 +1,77 @@
+{
+  "id": "art-108",
+  "label": "Artículo 108",
+  "heading": {
+    "text": "Legitimación y representación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2021-07-24",
+      "norm": "original",
+      "text": [
+        "El Tribunal Constitucional conoce de los conflictos que se susciten sobre las competencias o atribuciones asignadas directamente por la Constitución o las leyes orgánicas que delimiten los ámbitos propios de los poderes del Estado, los órganos constitucionales, los gobiernos regionales o municipales, y que opongan:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-108-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "1) Al Poder Ejecutivo con uno o más gobiernos regionales o municipales;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-108-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "2) a dos o más gobiernos regionales, municipales o de ellos entre sí; o"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-108-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "3) a los poderes del Estado entre sí o con cualquiera de los demás órganos constitucionales, o a estos entre sí."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-108-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2021-07-24",
+        "norm": "original",
+        "text": [
+          "Los poderes o entidades estatales en conflicto actuarán en el proceso a través de sus titulares. Tratándose de entidades de composición colegiada, la decisión requerirá contar con la aprobación del respectivo pleno."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "id": "art-52",
+  "label": "Artículo 52",
+  "heading": {
+    "text": "Sentencia",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2021-07-24",
+      "norm": "original",
+      "text": [
+        "La sentencia que resuelve los procesos a que se refiere el presente título, contiene, según sea el caso:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-52-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "1) La identificación del demandante."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-52-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "2) La identificación de la autoridad, funcionario o persona autora de la violación o amenaza de un derecho constitucional; o de aquél que es renuente a acatar una norma legal o un acto administrativo."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-52-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "3) La determinación precisa del derecho constitucional vulnerado o amenazado, o las consideraciones por las cuales no ha sido infringido o amenazado; o de ser el caso, la determinación de la obligación incumplida."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-52-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "4) La fundamentación que conduce a la decisión adoptada."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-52-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "5) La decisión adoptada señalando, en su caso, bajo responsabilidad, el mandato concreto dispuesto."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

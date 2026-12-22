@@ -1,0 +1,64 @@
+{
+  "id": "art-102",
+  "label": "Artículo 102",
+  "heading": {
+    "text": "Calificación de la demanda",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2021-07-24",
+      "norm": "original",
+      "text": [
+        "Interpuesta la demanda, el Tribunal la califica dentro de un plazo que no puede exceder de diez días. Su inadmisibilidad es acordada con el voto conforme de cuatro magistrados.",
+        "El Tribunal resuelve la inadmisibilidad de la demanda, si concurre alguno de los siguientes supuestos:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-102-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "1) Que en la demanda se hubiera omitido alguno de los requisitos previstos en el artículo 100; o"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-102-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "2) que no se acompañen los anexos a que se refiere el artículo 101."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-102-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2021-07-24",
+        "norm": "original",
+        "text": [
+          "El Tribunal concederá un plazo no mayor de cinco días si el requisito omitido es susceptible de ser subsanado. Si vencido el plazo no se subsana el defecto de inadmisibilidad, el Tribunal, en resolución debidamente motivada e inimpugnable, declara la improcedencia de la demanda y la conclusión del proceso."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

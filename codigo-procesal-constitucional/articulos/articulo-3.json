@@ -1,0 +1,20 @@
+{
+  "id": "art-3",
+  "label": "Artículo 3",
+  "heading": {
+    "text": "Turno",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2021-07-24",
+      "norm": "original",
+      "text": [
+        "El inicio de los procesos constitucionales se sujetará a lo establecido para el turno en cada distrito judicial, salvo en los procesos de habeas corpus donde los jueces constitucionales se rigen por sus propias reglas de competencia.",
+        "Si el demandante conoce, antes de demandar o durante el proceso, que el funcionario contra quien dirige la demanda ya no ocupa tal cargo, puede solicitar al juez que este no sea emplazado con la demanda."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

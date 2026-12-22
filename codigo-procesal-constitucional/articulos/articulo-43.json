@@ -1,0 +1,78 @@
+{
+  "id": "art-43",
+  "label": "Artículo 43",
+  "heading": {
+    "text": "Agotamiento de las vías previas",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2021-07-24",
+      "norm": "original",
+      "text": [
+        "El amparo solo procede cuando se hayan agotado las vías previas. En caso de duda sobre el agotamiento de la vía previa se preferirá dar trámite a la demanda de amparo.",
+        "No será exigible el agotamiento de las vías previas si:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-43-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "1) Una resolución, que no sea la última en la vía administrativa, es ejecutada antes de vencerse el plazo para que quede consentida;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-43-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "2) por el agotamiento de la vía previa la agresión pudiera convertirse en irreparable;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-43-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "3) la vía previa no se encuentra expresamente regulada o ha sido iniciada innecesariamente por el afectado; o"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-43-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "4) no se resuelve la vía previa en los plazos fijados para su resolución."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

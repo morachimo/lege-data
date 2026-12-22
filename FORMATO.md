@@ -1,6 +1,6 @@
 # Formato de los datos
 
-Cada ley vive en su propia carpeta, que se llama igual que su dirección en el sitio: `constitucion/`, `ley-29733/` (Ley de Protección de Datos Personales), `ds-016-2024-jus/` (su reglamento), `codigo-civil/`, `codigo-procesal-civil/`, `codigo-penal/`, `codigo-procesal-penal/`. Todas siguen el mismo formato. Este es el de la Constitución:
+Cada ley vive en su propia carpeta, que se llama igual que su dirección en el sitio: `constitucion/`, `ley-29733/` (Ley de Protección de Datos Personales), `ds-016-2024-jus/` (su reglamento), `codigo-civil/`, `codigo-procesal-civil/`, `codigo-penal/`, `codigo-procesal-penal/`, `codigo-procesal-constitucional/`. Todas siguen el mismo formato. Este es el de la Constitución:
 
 ```
 constitucion/
@@ -121,6 +121,8 @@ El Código Civil y el Código Procesal Civil se reformaron artículo por artícu
 - Si una ley cambió la numeración, cada inciso sigue a su número; `note` dice a cuál pasó su contenido.
 - El Código Procesal Civil parte del texto único ordenado de 1993, que rige desde el 28 de julio de 1993. Los cambios anteriores a esa fecha ya están en él. Los cambios que el propio Código hizo en el Código Civil llevan la norma `dleg-768`.
 - Cuando el SPIJ no muestra la redacción anterior (el subcapítulo de expropiación, el artículo 1069 del Código Civil), la historia empieza en la primera versión conocida y su `note` lo dice.
+
+El Nuevo Código Procesal Constitucional sigue las dos primeras reglas, pero sus sumillas sí son parte de la ley: el Congreso las aprobó con el texto.
 
 ### Preámbulo, disposiciones y declaración
 

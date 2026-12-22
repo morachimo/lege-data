@@ -1,0 +1,20 @@
+{
+  "id": "art-116",
+  "label": "Artículo 116",
+  "heading": {
+    "text": "Pronunciamiento del Tribunal Constitucional",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2021-07-24",
+      "norm": "original",
+      "text": [
+        "Dentro de un plazo máximo de veinte días tratándose de las resoluciones denegatorias de los procesos de habeas corpus, y treinta cuando se trata de los procesos de amparo, habeas data y de cumplimiento, el Tribunal Constitucional, bajo responsabilidad, se pronunciará sobre el recurso interpuesto.",
+        "Si el Tribunal considera que la resolución impugnada ha sido expedida incurriéndose en un vicio del proceso que ha afectado el sentido de la decisión, la anulará y ordenará que se reponga el trámite al estado inmediato anterior a la ocurrencia del vicio. Sin embargo, si el vicio incurrido solo alcanza a la resolución impugnada, el Tribunal la revoca y procede a pronunciarse sobre el fondo."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

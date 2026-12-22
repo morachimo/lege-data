@@ -1,0 +1,53 @@
+{
+  "id": "art-22",
+  "label": "Artículo 22",
+  "heading": {
+    "text": "Recurso de apelación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2021-07-24",
+      "norm": "original",
+      "text": [
+        "El recurso de apelación en los procesos constitucionales de habeas corpus, amparo, habeas data y de cumplimiento procede contra las resoluciones que las partes consideran que los agravia. Los plazos para impugnarlas son:",
+        "a) En el proceso de habeas corpus es de dos días hábiles.",
+        "b) En los procesos de amparo, habeas data y de cumplimiento es de tres días hábiles.",
+        "c) De forma excepcional, se permitirá la apelación por salto en casos de resoluciones judiciales en proceso de ejecución de sentencia, cuando se verifique una inacción en su ejecución o cuando se decida en contra de la protección otorgada al derecho fundamental agredido y se desproteja los derechos fundamentales cuya protección ya se otorgó.",
+        "No procede la apelación por salto cuando:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-22-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "1) El cumplimiento de la sentencia comporte un debate sobre la cuantificación del monto de la pensión de cesantía o jubilación, de los devengados o de los reintegros de los intereses de las costas o de los costos."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-22-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "2) El mandato de la sentencia constitucional cuya ejecución se pretende se establece en forma clara y expresa que es de cumplimiento progresivo."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}
