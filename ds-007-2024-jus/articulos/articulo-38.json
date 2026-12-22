@@ -1,0 +1,81 @@
+{
+  "id": "art-38",
+  "label": "Artículo 38",
+  "heading": {
+    "text": "Desclasificación de la información secreta y reservada",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-38-inc-1",
+      "label": "Párrafo 38.1",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "38.1 La información clasificada como secreta puede desclasificarse antes del plazo de clasificación previsto, cuando su publicidad ya no configure riesgo o afectación a los bienes o intereses jurídicos protegidos por el artículo 15 de la Ley."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-38-inc-2",
+      "label": "Párrafo 38.2",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "38.2 La información clasificada como reservada debe desclasificarse una vez que desaparezca la causa que originó tal clasificación."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-38-inc-3",
+      "label": "Párrafo 38.3",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "38.3 La desclasificación de la información secreta o reservada se inicia de oficio o a solicitud de cualquier persona. En ambos casos, a partir de la desclasificación, la información es de acceso público."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-38-inc-4",
+      "label": "Párrafo 38.4",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "38.4 La desclasificación se realiza mediante resolución debidamente motivada de el/la titular del sector o pliego, según corresponda, o de el/la funcionario/a designado/a por este, quien necesariamente deberá tener competencia para emitir resoluciones."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-38-inc-5",
+      "label": "Párrafo 38.5",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "38.5 La negativa de la desclasificación por parte de la entidad deberá ser comunicada al/a la solicitante por escrito y sustentando las razones de la decisión."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

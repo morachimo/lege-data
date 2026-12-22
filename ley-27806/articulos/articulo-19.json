@@ -1,0 +1,40 @@
+{
+  "id": "art-19",
+  "label": "Artículo 19",
+  "heading": {
+    "text": "Información parcial",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "numbers": {
+    "ley-27806": "16"
+  },
+  "versions": [
+    {
+      "from": "2002-08-04",
+      "norm": "original",
+      "text": [
+        "En caso de que un documento contenga, en forma parcial, información que, conforme al Artículo 14 de esta Ley, no sea de acceso público, la entidad de la Administración Pública deberá permitir el acceso a la información disponible del documento."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2003-02-05",
+      "norm": "ley-27927",
+      "text": [
+        "En caso de que un documento contenga, en forma parcial, información que, conforme a los artículos 15, 15-A y 15-B de esta Ley, no sea de acceso público, la entidad de la Administración Pública deberá permitir el acceso a la información disponible del documento."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2019-12-12",
+      "norm": "ds-021-2019-jus",
+      "text": [
+        "En caso de que un documento contenga, en forma parcial, información que, conforme a los artículos 15, 16 y 17 de esta Ley, no sea de acceso público, la entidad de la Administración Pública deberá permitir el acceso a la información disponible del documento."
+      ],
+      "status": "renumbered",
+      "note": "El texto único ordenado de 2019 puso al día los números de artículo y las referencias; no cambió la regla.",
+      "checked": "2026-12-22"
+    }
+  ]
+}

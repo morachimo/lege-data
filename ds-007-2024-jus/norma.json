@@ -1,0 +1,301 @@
+{
+  "id": "ds-007-2024-jus",
+  "title": "Reglamento de la Ley de Transparencia y Acceso a la Información Pública",
+  "subtitle": "Decreto Supremo 007-2024-JUS",
+  "published": "2024-05-16",
+  "inForce": "2024-05-17",
+  "checked": "2026-12-22",
+  "regulates": "ley-27806",
+  "inForceNote": "Los artículos 62 a 67, sobre el procedimiento sancionador contra personas jurídicas privadas, rigen desde el 16 de febrero de 2025, nueve meses después de la publicación.",
+  "about": "El reglamento cita los artículos con los números de la Ley 27806: el artículo 15-B de la ley, por ejemplo, es el artículo 17 del texto único ordenado. El formato de solicitud de su anexo no está incluido. Reemplazó al reglamento de 2003 (Decreto Supremo 072-2003-PCM).",
+  "structure": [
+    {
+      "id": "titulo-preliminar",
+      "kind": "titulo",
+      "label": "Título Preliminar",
+      "heading": "Disposiciones generales",
+      "articles": [
+        "i",
+        "ii",
+        "iii",
+        "iv",
+        "v"
+      ]
+    },
+    {
+      "id": "titulo-1",
+      "kind": "titulo",
+      "label": "Título I",
+      "heading": "Obligaciones del funcionariado en materia de transparencia y acceso a la información pública y reglas para su adecuado cumplimiento",
+      "children": [
+        {
+          "id": "titulo-1-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Obligaciones del funcionariado en materia de transparencia y acceso a la información pública",
+          "articles": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ]
+        },
+        {
+          "id": "titulo-1-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Reglas para el cumplimiento de las obligaciones del funcionariado en materia de transparencia y acceso a la información pública",
+          "articles": [
+            "7",
+            "8",
+            "9",
+            "10",
+            "11"
+          ]
+        },
+        {
+          "id": "titulo-1-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "Reglas para la adecuada actuación de el/la funcionario/a responsable de atender las solicitudes de acceso a la información",
+          "articles": [
+            "12"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-2",
+      "kind": "titulo",
+      "label": "Título II",
+      "heading": "Procedimiento de atención de las solicitudes de acceso a la información pública",
+      "children": [
+        {
+          "id": "titulo-2-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Requisitos de la solicitud y subsanación",
+          "articles": [
+            "13",
+            "14",
+            "15",
+            "16"
+          ]
+        },
+        {
+          "id": "titulo-2-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Presentación de las solicitudes de acceso a la información pública",
+          "articles": [
+            "17",
+            "18",
+            "19",
+            "20"
+          ]
+        },
+        {
+          "id": "titulo-2-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "Del plazo de atención de las solicitudes de acceso a la información",
+          "articles": [
+            "21",
+            "22"
+          ]
+        },
+        {
+          "id": "titulo-2-cap-4",
+          "kind": "capitulo",
+          "label": "Capítulo IV",
+          "heading": "Uso de la prórroga para la entrega de información",
+          "articles": [
+            "23",
+            "24"
+          ]
+        },
+        {
+          "id": "titulo-2-cap-5",
+          "kind": "capitulo",
+          "label": "Capítulo V",
+          "heading": "Costos de reproducción",
+          "articles": [
+            "25",
+            "26",
+            "27"
+          ]
+        },
+        {
+          "id": "titulo-2-cap-6",
+          "kind": "capitulo",
+          "label": "Capítulo VI",
+          "heading": "Entrega de la información",
+          "articles": [
+            "28",
+            "29",
+            "30",
+            "31"
+          ]
+        },
+        {
+          "id": "titulo-2-cap-7",
+          "kind": "capitulo",
+          "label": "Capítulo VII",
+          "heading": "Procesamiento de datos preexistentes",
+          "articles": [
+            "32"
+          ]
+        },
+        {
+          "id": "titulo-2-cap-8",
+          "kind": "capitulo",
+          "label": "Capítulo VIII",
+          "heading": "Modalidades de notificación al solicitante",
+          "articles": [
+            "33"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-3",
+      "kind": "titulo",
+      "label": "Título III",
+      "heading": "Trámite del recurso de apelación",
+      "articles": [
+        "34",
+        "35"
+      ]
+    },
+    {
+      "id": "titulo-4",
+      "kind": "titulo",
+      "label": "Título IV",
+      "heading": "Accesibilidad de la información contenida en correos electrónicos institucionales",
+      "articles": [
+        "36",
+        "37"
+      ]
+    },
+    {
+      "id": "titulo-5",
+      "kind": "titulo",
+      "label": "Título V",
+      "heading": "Tratamiento de la información restringida",
+      "articles": [
+        "38",
+        "39",
+        "40",
+        "41",
+        "42"
+      ]
+    },
+    {
+      "id": "titulo-6",
+      "kind": "titulo",
+      "label": "Título VI",
+      "heading": "Publicación de información en el Portal de Transparencia Estándar",
+      "articles": [
+        "43",
+        "44",
+        "45",
+        "46",
+        "47",
+        "48"
+      ]
+    },
+    {
+      "id": "titulo-7",
+      "kind": "titulo",
+      "label": "Título VII",
+      "heading": "Conservación de la información",
+      "articles": [
+        "49",
+        "50",
+        "51",
+        "52"
+      ]
+    },
+    {
+      "id": "titulo-8",
+      "kind": "titulo",
+      "label": "Título VIII",
+      "heading": "Informe anual sobre solicitudes de acceso a la información pública",
+      "articles": [
+        "53"
+      ]
+    },
+    {
+      "id": "titulo-9",
+      "kind": "titulo",
+      "label": "Título IX",
+      "heading": "Procedimiento sancionador",
+      "children": [
+        {
+          "id": "titulo-9-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Disposiciones generales",
+          "articles": [
+            "54",
+            "55",
+            "56"
+          ]
+        },
+        {
+          "id": "titulo-9-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Procedimiento sancionador contra funcionarios y servidores",
+          "articles": [
+            "57",
+            "58",
+            "59",
+            "60",
+            "61"
+          ]
+        },
+        {
+          "id": "titulo-9-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "Procedimiento sancionador contra personas jurídicas bajo el régimen privado",
+          "articles": [
+            "62",
+            "63",
+            "64",
+            "65",
+            "66",
+            "67"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "disposiciones-complementarias-finales",
+      "kind": "disposiciones",
+      "heading": "Disposiciones complementarias finales",
+      "disposiciones": [
+        "disposicion-complementaria-final-1",
+        "disposicion-complementaria-final-2",
+        "disposicion-complementaria-final-3",
+        "disposicion-complementaria-final-4",
+        "disposicion-complementaria-final-5",
+        "disposicion-complementaria-final-6"
+      ]
+    },
+    {
+      "id": "disposiciones-complementarias-transitorias",
+      "kind": "disposiciones",
+      "heading": "Disposiciones complementarias transitorias",
+      "disposiciones": [
+        "disposicion-complementaria-transitoria-1",
+        "disposicion-complementaria-transitoria-2",
+        "disposicion-complementaria-transitoria-3",
+        "disposicion-complementaria-transitoria-4"
+      ]
+    }
+  ]
+}

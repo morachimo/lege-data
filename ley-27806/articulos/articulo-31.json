@@ -1,0 +1,24 @@
+{
+  "id": "art-31",
+  "label": "Artículo 31",
+  "heading": {
+    "text": "Consistencia del Marco Macroeconómico Multianual con los Presupuestos y otras Leyes Anuales",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "numbers": {
+    "ley-27806": "29",
+    "ds-043-2003-pcm": "32"
+  },
+  "versions": [
+    {
+      "from": "2002-08-04",
+      "norm": "original",
+      "text": [
+        "1. La exposición de motivos de la Ley Anual de Presupuesto, incluirá un cuadro de consistencia con el Marco Macroeconómico Multianual, desagregado los ingresos, gastos y resultado económico para el conjunto de las entidades dentro del ámbito de la Ley Anual de Presupuesto, del resto de entidades que conforman el Sector Público Consolidado.",
+        "2. La exposición de motivos de la Ley Anual de Endeudamiento, incluirá la sustentación de su compatibilidad con el déficit y el consiguiente aumento de deuda previsto en el Marco Macroeconómico Multianual."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

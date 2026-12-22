@@ -1,0 +1,63 @@
+{
+  "id": "art-3",
+  "label": "Artículo 3",
+  "heading": {
+    "text": "Obligaciones de el/la funcionario/a responsable del Portal de Transparencia Estándar",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2024-05-17",
+      "norm": "original",
+      "text": [
+        "Las obligaciones de el/la funcionario/a responsable del Portal de Transparencia Estándar, bajo responsabilidad, son las siguientes:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-3-inc-1",
+      "label": "Párrafo 3.1",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "3.1 Implementar el Portal de Transparencia Estándar, en caso la entidad no cuente con él, en coordinación con las unidades orgánicas u órganos correspondientes."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-2",
+      "label": "Párrafo 3.2",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "3.2 Recabar la información a ser difundida en el Portal de Transparencia Estándar de acuerdo con lo establecido en los artículos 5, 22 y, cuando corresponda, 39 de la Ley."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-3",
+      "label": "Párrafo 3.3",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "3.3 Mantener actualizada la información contenida en el Portal de Transparencia Estándar conforme a las reglas sobre la materia, señalando en él la fecha de la última actualización."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

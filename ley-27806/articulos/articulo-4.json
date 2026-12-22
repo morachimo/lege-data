@@ -1,0 +1,33 @@
+{
+  "id": "art-4",
+  "label": "Artículo 4",
+  "heading": {
+    "text": "Responsabilidades y Sanciones",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2002-08-04",
+      "norm": "original",
+      "text": [
+        "Todas las entidades de la Administración Pública quedan obligadas a cumplir lo estipulado en la presente norma.",
+        "Los funcionarios o servidores públicos que incumplieran con las disposiciones a que se refiere esta Ley serán sancionados por la comisión de una falta grave, pudiendo ser incluso denunciados penalmente por la comisión de delito de Abuso de Autoridad a que hace referencia el Artículo 377 del Código Penal.",
+        "El cumplimiento de esta disposición no podrá dar lugar a represalias contra los funcionarios responsables de entregar la información solicitada."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2019-12-12",
+      "norm": "ds-021-2019-jus",
+      "text": [
+        "Todas las entidades de la Administración Pública quedan obligadas a cumplir lo estipulado en la presente norma.",
+        "Los funcionarios o servidores públicos que incumplieran con las disposiciones a que se refiere esta Ley serán sancionados por la comisión de una falta grave, pudiendo ser incluso denunciados penalmente por la comisión de delito de Abuso de Autoridad a que hace referencia el artículo 377 del Código Penal.",
+        "El cumplimiento de esta disposición no podrá dar lugar a represalias contra los funcionarios responsables de entregar la información solicitada."
+      ],
+      "status": "renumbered",
+      "note": "El texto único ordenado de 2019 solo cambió mayúsculas, puntuación o erratas.",
+      "checked": "2026-12-22"
+    }
+  ]
+}

@@ -1,0 +1,315 @@
+{
+  "id": "art-59",
+  "label": "Artículo 59",
+  "heading": {
+    "text": "Infracciones",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2024-05-17",
+      "norm": "original",
+      "text": [
+        "Constituyen infracciones graves, las siguientes conductas:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-59-inc-1",
+      "label": "Párrafo 59.1",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "59.1 Negarse a recibir las solicitudes de acceso a la información."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-59-inc-2",
+      "label": "Párrafo 59.2",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "59.2 Impedir u obstaculizar el ejercicio de funciones de la Autoridad Nacional de Transparencia y Acceso a la Información Pública."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-59-inc-3",
+      "label": "Párrafo 59.3",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "59.3 Atender las solicitudes de acceso a la información pública fuera del plazo legal o la fecha establecida en la prórroga, sin justificación alguna."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-59-inc-4",
+      "label": "Párrafo 59.4",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "59.4 Hacer uso indebido de la prórroga regulada en el inciso g) del artículo 11 de la Ley, alegando supuestos no contemplados por este y/o estableciendo fechas no razonables para la entrega de información."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-59-inc-5",
+      "label": "Párrafo 59.5",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "59.5 Atender las solicitudes de información entregando información desactualizada, incompleta e inexacta."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-59-inc-6",
+      "label": "Párrafo 59.6",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "59.6 No implementar el Portal de Transparencia Estándar o, cuando no se cuente con la infraestructura tecnológica para ello, no publicar y/o difundir los contenidos de información en él regulados a través de periódicos murales u otros mecanismos de difusión en un lugar visible de la entidad."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-59-inc-7",
+      "label": "Párrafo 59.7",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "59.7 No actualizar la información contenida en los Portales de Transparencia Estándar de acuerdo a los plazos establecidos por la normativa vigente; o actualizarla de manera incompleta, inexacta o ininteligible."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-59-inc-8",
+      "label": "Párrafo 59.8",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "59.8 No incorporar el procedimiento de acceso a la información pública en el TUPA de la entidad, o incorporarlo contraviniendo las disposiciones del Decreto Supremo N° 164-2020-PCM, que aprueba el Procedimiento Administrativo Estandarizado de Acceso a la Información Pública u otro que lo sustituya."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-59-inc-9",
+      "label": "Párrafo 59.9",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "59.9 No designar al/a la funcionario/a responsable de atender las solicitudes de acceso a la información y/o de la implementación y actualización del Portal de Transparencia Estándar."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-59-inc-10",
+      "label": "Párrafo 59.10",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "59.10 Exigir requisitos distintos o adicionales a los contemplados por ley para atender las solicitudes de información."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-59-inc-11",
+      "label": "Párrafo 59.11",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "59.11 Aprobar o efectuar cobros adicionales que no guarden relación con el costo de la reproducción de la información."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-59-inc-12",
+      "label": "Párrafo 59.12",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "59.12 No brindar atención a las solicitudes de acceso a la información pública."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-59-inc-13",
+      "label": "Párrafo 59.13",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "59.13 Impedir injustificadamente el acceso directo a la información solicitada."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-59-inc-14",
+      "label": "Párrafo 59.14",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "59.14 Denegar información atribuyéndole indebidamente la calidad de secreta, reservada o confidencial."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-59-inc-15",
+      "label": "Párrafo 59.15",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "59.15 Clasificar información, incumpliendo lo dispuesto en la Ley y los lineamientos de clasificación establecidos de conformidad con el artículo 5 del Decreto Legislativo Nº 1353."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-59-inc-16",
+      "label": "Párrafo 59.16",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "59.16 Incumplir la obligación de colaboración con la Autoridad Nacional de Transparencia y Acceso a la Información Pública."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-59-inc-17",
+      "label": "Párrafo 59.17",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "59.17 No remitir, dentro del plazo establecido, la información solicitada por la Autoridad Nacional de Transparencia y Acceso a la Información Pública."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-59-inc-18",
+      "label": "Párrafo 59.18",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "59.18 Incumplir injustificadamente con los plazos y actuaciones establecidas en el artículo 26 del presente Reglamento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-59-inc-19",
+      "label": "Párrafo 59.19",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "59.19 No elevar el recurso de apelación al Tribunal de Transparencia y Acceso a la Información Pública en el plazo señalado."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-59-inc-20",
+      "label": "Párrafo 59.20",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "59.20 No brindar la información requerida por el funcionario responsable de atender las solicitudes de acceso a la información, para la atención de las mismas."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-59-inc-21",
+      "label": "Párrafo 59.21",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "59.21 No brindar la información requerida por el funcionario responsable de la implementación y actualización del Portal de Transparencia Estándar, para el registro y actualización oportuna del mismo."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "art-30",
+  "label": "Artículo 30",
+  "heading": {
+    "text": "Entrega de información vía correo electrónico u otros medios de transmisión de datos a distancia o medios digitales",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-30-inc-1",
+      "label": "Párrafo 30.1",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "30.1 Cuando el/la solicitante opte por la entrega de información vía correo electrónico, aplicaciones móviles de mensajería instantánea, casilla electrónica creada conforme a la Ley N° 31736, Ley que regula la notificación administrativa mediante casilla electrónica, Casilla Única Electrónica, conforme la Ley de Gobierno Digital y su Reglamento, o cualquier otro medio de transmisión de datos a distancia, puede enviarse a través de estos medios si la naturaleza de la información solicitada así lo permite."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-30-inc-2",
+      "label": "Párrafo 30.2",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "30.2 La información solicitada puede enviarse a través del enlace exacto y directo dentro del Portal de Transparencia Estándar, de la sede digital de la entidad o de cualquier otro canal digital que la contenga, de archivos adjuntos o de un enlace en la plataforma o servicio digital habilitado. En este último caso, deben brindarse las instrucciones para el acceso."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-30-inc-3",
+      "label": "Párrafo 30.3",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "30.3 El envío de la información se entiende válidamente efectuado cuando se reciba respuesta de recepción desde la dirección electrónica, aplicación móvil o medio señalado por el/la solicitante o esta sea generada en forma automática que garantice que la notificación ha sido efectuada, de acuerdo con lo dispuesto en el artículo 20 de la Ley Nº 27444, Ley del Procedimiento Administrativo General, Ley de Gobierno Digital y su reglamento, y Ley N° 31736, Ley que regula la notificación electrónica mediante casilla electrónica."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-30-inc-4",
+      "label": "Párrafo 30.4",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "30.4 La entrega de información a través de estos medios no genera costos de reproducción. El plazo de vigencia del enlace en la plataforma o servicio digital habilitado para descarga de la información no puede ser menor a treinta (30) días calendarios."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

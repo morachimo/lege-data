@@ -1,0 +1,56 @@
+{
+  "id": "art-22",
+  "label": "Artículo 22",
+  "heading": {
+    "text": "Cómputo del plazo para solicitudes recibidas por canales digitales",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-22-inc-1",
+      "label": "Párrafo 22.1",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "22.1 Los canales digitales implementados para la recepción de solicitudes deben contar con un horario de atención de veinticuatro (24) horas del día y los siete (7) días de la semana."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-22-inc-2",
+      "label": "Párrafo 22.2",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "22.2 La recepción de solicitudes a través de los canales digitales implementados se sujeta a las siguientes reglas para el cómputo del plazo:",
+            "22.2.1 Desde las 00:00 horas hasta el término del horario de atención de la entidad de un día hábil, se consideran recibidos el mismo día.",
+            "22.2.2 Después del horario de atención de la entidad hasta las 23:59 horas, se consideran recibidos el día hábil siguiente.",
+            "22.2.3 Los sábados, domingos, feriados o cualquier otro día inhábil, se consideran recibidos al primer día hábil siguiente."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-22-inc-3",
+      "label": "Párrafo 22.3",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "22.3 Los plazos para el pronunciamiento de las entidades se contabilizan a partir del primer día hábil siguiente de haber sido recibida la solicitud."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

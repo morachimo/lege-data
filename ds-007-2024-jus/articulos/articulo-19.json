@@ -1,0 +1,53 @@
+{
+  "id": "art-19",
+  "label": "Artículo 19",
+  "heading": {
+    "text": "Encauzamiento interno de la solicitud",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-19-inc-1",
+      "label": "Párrafo 19.1",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "19.1 De conformidad con el inciso a) del artículo 11 de la Ley, las dependencias de la entidad deben encauzar las solicitudes de información que reciban hacia el/la funcionario/a responsable de atender las solicitudes dentro del mismo día de su presentación, más el término de la distancia, para las dependencias desconcentradas territorialmente."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-19-inc-2",
+      "label": "Párrafo 19.2",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "19.2 La solicitud debe estar dirigida al/a la funcionario/a responsable de atender las solicitudes de acceso a la información. Si el/la solicitante no hubiese incluido el nombre de dicho/a funcionario/a o lo hubiera hecho incorrectamente, la unidad de recepción documentaria de la entidad debe canalizar la solicitud al/a la funcionario/a responsable de atender las solicitudes de acceso a la información."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-19-inc-3",
+      "label": "Párrafo 19.3",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "19.3 El incumplimiento de la obligación de encauzamiento en el plazo establecido acarrea responsabilidad administrativa, debiendo el/la funcionario/a obligado tener en consideración el plazo para la entrega de la información solicitada, conforme al inciso b) del artículo 11 de la Ley."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

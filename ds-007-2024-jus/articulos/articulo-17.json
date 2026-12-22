@@ -1,0 +1,81 @@
+{
+  "id": "art-17",
+  "label": "Artículo 17",
+  "heading": {
+    "text": "Canales para la presentación de la solicitud de información y algunas consideraciones en los pedidos de acceso directo",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-17-inc-1",
+      "label": "Párrafo 17.1",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "17.1 La solicitud de acceso a la información pública puede ser presentada por cualquier persona natural o jurídica ante la unidad de recepción documentaria de la entidad, a través de un formulario digital, un correo electrónico establecido para tal fin o a través de cualquier otro medio idóneo que para tales efectos establezcan las entidades."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-17-inc-2",
+      "label": "Párrafo 17.2",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "17.2 Los medios establecidos para la presentación de solicitudes de acceso a la información pública deben generar una constancia o cargo de recepción que por lo menos indique la fecha, hora y lugar de presentación."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-17-inc-3",
+      "label": "Párrafo 17.3",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "17.3 Los formularios digitales deben contar con un espacio de caracteres suficientes para consignar el pedido de información y permitir la opción de carga de documentos adjuntos."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-17-inc-4",
+      "label": "Párrafo 17.4",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "17.4 Los pedidos de acceso directo no están supeditados a la presentación de una solicitud escrita o formulario. Se conceden de manera inmediata, durante el horario de atención al público y siempre que el integro de la información sea público o se hayan elaborado versiones públicas. Finalizada la atención, la entidad genera una constancia de conformidad del acceso brindado y consigna en el Registro regulado en el artículo 2 numeral 2.12 del presente Reglamento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-17-inc-5",
+      "label": "Párrafo 17.5",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "17.5 Si la información solicitada por acceso directo obra en un archivo central de la entidad, la cual imposibilita su concesión inmediata, corresponde programar día y hora para su acceso. La fecha programada no debe superar los cinco (05) días hábiles, contabilizados desde el día siguiente hábil a la presentación del pedido."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

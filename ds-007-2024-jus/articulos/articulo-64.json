@@ -1,0 +1,77 @@
+{
+  "id": "art-64",
+  "label": "Artículo 64",
+  "heading": {
+    "text": "Infracciones muy graves",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2025-02-16",
+      "norm": "original",
+      "text": [
+        "Constituyen infracciones muy graves, las siguientes conductas:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-64-inc-1",
+      "label": "Párrafo 64.1",
+      "versions": [
+        {
+          "from": "2025-02-16",
+          "norm": "original",
+          "text": [
+            "64.1 Sustraer, destruir, extraviar, alterar y/o mutilar, total o parcialmente, las solicitudes de acceso a la información a las que esté obligada a entregar de conformidad con el artículo 9 de la Ley."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-64-inc-2",
+      "label": "Párrafo 64.2",
+      "versions": [
+        {
+          "from": "2025-02-16",
+          "norm": "original",
+          "text": [
+            "64.2 Emitir reglamentos, directivas, instrucciones u órdenes que contravengan el régimen jurídico de acceso a la información o que tengan por efecto el incumplimiento de las obligaciones contenidas en dicho régimen al que se encuentra obligada."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-64-inc-3",
+      "label": "Párrafo 64.3",
+      "versions": [
+        {
+          "from": "2025-02-16",
+          "norm": "original",
+          "text": [
+            "64.3 Incumplir con lo ordenado por el Tribunal de Transparencia y Acceso a la Información Pública en el ejercicio de sus funciones."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-64-inc-4",
+      "label": "Párrafo 64.4",
+      "versions": [
+        {
+          "from": "2025-02-16",
+          "norm": "original",
+          "text": [
+            "64.4 Denegar solicitudes de acceso a la información sin expresar motivación o con motivación aparente."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

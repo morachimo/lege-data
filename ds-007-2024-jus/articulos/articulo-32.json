@@ -1,0 +1,39 @@
+{
+  "id": "art-32",
+  "label": "Artículo 32",
+  "heading": {
+    "text": "Procesamiento de datos preexistentes",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-32-inc-1",
+      "label": "Párrafo 32.1",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "32.1 Conforme a lo dispuesto en el artículo 13 de la Ley, no configura un supuesto de denegatoria de la información, el procesamiento de datos preexistentes que deba estar disponible por mandato legal o que lo esté porque la información de hecho exista en una base de datos electrónica, salvaguardando las excepciones previstas en los artículos 15, 15-A y 15-B de la Ley."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-32-inc-2",
+      "label": "Párrafo 32.2",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "32.2 Este procesamiento consiste en la presentación de la información bajo cualquier forma de clasificación, agrupación o similar que permita su utilización."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

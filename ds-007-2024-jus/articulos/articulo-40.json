@@ -1,0 +1,39 @@
+{
+  "id": "art-40",
+  "label": "Artículo 40",
+  "heading": {
+    "text": "Sobre la evaluación de la confidencialidad de la información",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-40-inc-1",
+      "label": "Párrafo 40.1",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "40.1 La información confidencial no requiere ser clasificada bajo el mismo procedimiento previsto en la Ley para la información secreta y reservada. No obstante, si la entidad lo estima conveniente, puede encargar esta labor al/a la funcionario/a responsable del área poseedora."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-40-inc-2",
+      "label": "Párrafo 40.2",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "40.2 Las entidades pueden desarrollar procedimientos y/o emitir directivas internas que, sin contravenir las disposiciones reguladas en la normativa de transparencia y acceso a la información pública, coadyuven a la labor de el/la funcionario/a responsable del área poseedora de evaluar la confidencialidad de la información que obra en su poder."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

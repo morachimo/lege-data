@@ -1,0 +1,53 @@
+{
+  "id": "art-16",
+  "label": "Artículo 16",
+  "heading": {
+    "text": "Subsanación de requisitos obligatorios",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-16-inc-1",
+      "label": "Párrafo 16.1",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "16.1 Cuando la solicitud presente algún defecto u omisión en los requisitos obligatorios, la entidad debe requerir la subsanación al/a la solicitante en el plazo máximo de dos (2) días hábiles contados a partir del día siguiente de la recepción de la solicitud. De no hacerlo en dicho plazo, la solicitud se considera admitida en los términos en los que fue formulada. El requerimiento de subsanación debe indicar expresamente qué es lo que requiere ser aclarado o precisado."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-16-inc-2",
+      "label": "Párrafo 16.2",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "16.2 Una vez comunicado el requerimiento de subsanación, el/la solicitante cuenta con un plazo máximo de dos (2) días hábiles para subsanar contados a partir del día siguiente de la notificación. De no hacerlo en dicho plazo, la solicitud se considera no presentada, y se procede a su archivo, comunicándose esta circunstancia al/a la solicitante."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-16-inc-3",
+      "label": "Párrafo 16.3",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "16.3 El plazo de atención de la solicitud se empieza a computar a partir del día hábil siguiente de la subsanación del defecto u omisión del requisito obligatorio."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

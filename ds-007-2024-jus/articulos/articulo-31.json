@@ -1,0 +1,39 @@
+{
+  "id": "art-31",
+  "label": "Artículo 31",
+  "heading": {
+    "text": "Archivo de la solicitud por no recoger la información",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-31-inc-1",
+      "label": "Párrafo 31.1",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "31.1 Si el/la solicitante, habiendo cancelado los costos de reproducción, no se apersona a la entidad a recoger la información solicitada dentro del plazo de treinta (30) días calendarios, contabilizados a partir del día siguiente de su puesta a disposición, su solicitud es archivada."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-31-inc-2",
+      "label": "Párrafo 31.2",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "31.2 De archivarse la solicitud, no procede la devolución de los costos de reproducción de la información. No obstante, en caso aún posea la información reproducida, la entidad puede entregar la misma, salvo que haya sido eliminada conforme a los procedimientos archivísticos."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

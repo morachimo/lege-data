@@ -1,0 +1,28 @@
+{
+  "id": "art-2",
+  "label": "Artículo 2",
+  "heading": {
+    "text": "Entidades de la Administración Pública",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2002-08-04",
+      "norm": "original",
+      "text": [
+        "Para efectos de la presente Ley se entiende por entidades de la Administración Pública a las señaladas en el Artículo I del Título Preliminar de la Ley Nº 27444, Ley del Procedimiento Administrativo General.",
+        "Las Fuerzas Armadas y la Policía Nacional del Perú responden las solicitudes de información a través del Ministerio de Defensa y del Ministerio del Interior, respectivamente."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2003-02-05",
+      "norm": "ley-27927",
+      "text": [
+        "Para efectos de la presente Ley se entiende por entidades de la Administración Pública a las señaladas en el Artículo I del Título Preliminar de la Ley Nº 27444, Ley del Procedimiento Administrativo General."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

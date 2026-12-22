@@ -1,0 +1,43 @@
+{
+  "id": "art-22",
+  "label": "Artículo 22",
+  "heading": {
+    "text": "Informe anual al Congreso de la República",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "numbers": {
+    "ley-27806": "19"
+  },
+  "versions": [
+    {
+      "from": "2002-08-04",
+      "norm": "original",
+      "text": [
+        "La Presidencia del Consejo de Ministros remite un informe anual al Congreso de la República en el que da cuenta sobre las solicitudes pedidos de información atendidos y no atendidos.",
+        "Para efectos de lo señalado en el párrafo anterior la Presidencia del Consejo de Ministros se encarga de reunir de todas las entidades de la Administración Pública la información a que se refiere el párrafo anterior."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2019-12-12",
+      "norm": "ds-021-2019-jus",
+      "text": [
+        "La Autoridad Nacional de Transparencia y Acceso a la Información Pública remite un informe anual al Congreso de la República en el que da cuenta sobre las solicitudes pedidos de información atendidos y no atendidos.",
+        "Para efectos de lo señalado en el párrafo anterior la Autoridad Nacional de Transparencia y Acceso a la Información Pública se encarga de reunir de todas las entidades de la Administración Pública la información a que se refiere el párrafo anterior."
+      ],
+      "status": "renumbered",
+      "note": "Desde 2017 este informe le toca a la Autoridad Nacional de Transparencia y Acceso a la Información Pública (Decreto Legislativo 1353). El texto único ordenado de 2019 lo recoge en la redacción.",
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2023-06-14",
+      "norm": "ley-31783",
+      "text": [
+        "La Autoridad Nacional de Transparencia y Acceso a la Información Pública (ANTAIP) remite un informe anual al Congreso de la República en el que da cuenta sobre las solicitudes de acceso a la información pública atendidas y no atendidas, así como sobre el nivel de cumplimiento en la actualización de la información pública en los portales de transparencia.",
+        "Para tal efecto, la Autoridad Nacional de Transparencia y Acceso a la Información Pública (ANTAIP) se encarga de recabar la información de las entidades y elaborar el informe referido en el párrafo anterior."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

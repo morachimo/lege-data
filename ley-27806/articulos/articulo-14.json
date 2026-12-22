@@ -1,0 +1,29 @@
+{
+  "id": "art-14",
+  "label": "Artículo 14",
+  "heading": {
+    "text": "Responsabilidades",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2002-08-04",
+      "norm": "original",
+      "text": [
+        "El funcionario público responsable de dar información que de modo arbitrario obstruya el acceso del solicitante a la información requerida, o la suministre en forma incompleta u obstaculice de cualquier modo el cumplimiento de esta Ley, se encontrará incurso en los alcances del Artículo 4 de la presente Ley."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2019-12-12",
+      "norm": "ds-021-2019-jus",
+      "text": [
+        "El funcionario público responsable de dar información que de modo arbitrario obstruya el acceso del solicitante a la información requerida, o la suministre en forma incompleta u obstaculice de cualquier modo el cumplimiento de esta Ley, se encontrará incurso en los alcances del artículo 4 de la presente Ley."
+      ],
+      "status": "renumbered",
+      "note": "El texto único ordenado de 2019 solo cambió mayúsculas, puntuación o erratas.",
+      "checked": "2026-12-22"
+    }
+  ]
+}

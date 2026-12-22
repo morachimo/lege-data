@@ -1,0 +1,67 @@
+{
+  "id": "art-9",
+  "label": "Artículo 9",
+  "heading": {
+    "text": "Designación del funcionariado responsable de atender las solicitudes de acceso a la información en la Sede Central, Órganos Desconcentrados y/u Oficinas Desconcentradas",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-9-inc-1",
+      "label": "Párrafo 9.1",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "9.1 Las entidades, en función de su dimensión, pueden designar uno/a o varios/as funcionarios/as responsables de atender las solicitudes de acceso a la información pública en su sede central."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-9-inc-2",
+      "label": "Párrafo 9.2",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "9.2 Las entidades que cuenten con órganos desconcentrados y/u oficinas desconcentradas, deben designar en cada una de ellas al/a la funcionario/a responsable de atender las solicitudes de acceso a la información que se requiera al amparo de la Ley, con el objeto de que las mismas puedan tramitarse con mayor celeridad."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-9-inc-3",
+      "label": "Párrafo 9.3",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "9.3 En caso la entidad designe varios/as funcionarios/as responsables de atender las solicitudes de acceso a la información pública identifica a un/a funcionario/a principal, quien realiza el seguimiento de las solicitudes de información que se presentan ante ella y gestiona centralizadamente el Registro regulado en el artículo 2 numeral 2.12 del presente Reglamento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-9-inc-4",
+      "label": "Párrafo 9.4",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "9.4 El funcionariado responsable de atender las solicitudes de acceso a la información pública que no tienen la condición de funcionario/a principal puede gestionar registros auxiliares de las solicitudes de información que tramiten en su ámbito de acción, sin embargo, deben reportar al/a la funcionario/a principal para que este pueda cumplir con las obligaciones señaladas precedentemente."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

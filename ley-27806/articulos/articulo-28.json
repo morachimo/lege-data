@@ -1,0 +1,36 @@
+{
+  "id": "art-28",
+  "label": "Artículo 28",
+  "heading": {
+    "text": "Información que debe publicar la Oficina de Normalización Previsional (ONP)",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "numbers": {
+    "ley-27806": "25"
+  },
+  "versions": [
+    {
+      "from": "2002-08-04",
+      "norm": "original",
+      "text": [
+        "La ONP, en calidad de Secretaría Técnica del Fondo Consolidado de Reserva Previsional (FCR), publicará, adicionalmente a lo establecido en el artículo 21, lo siguiente:",
+        "1. Los Estados Financieros de cierre del ejercicio fiscal de Fondo Consolidado de Reserva Previsional (FCR) y del Fondo Nacional de Ahorro Público (FONAHPU), antes del 31 de marzo de cada año.",
+        "2. Información referente a la situación de los activos financieros del FCR y del FONAHPU, colocados en las entidades financieras y no financieras y en organismos multilaterales donde se encuentren depositados los recursos de los referidos Fondos, así como los costos de administración, las tasas de interés, y los intereses devengados, trimestralmente."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2019-12-12",
+      "norm": "ds-021-2019-jus",
+      "text": [
+        "La ONP, en calidad de Secretaría Técnica del Fondo Consolidado de Reserva Previsional (FCR), publicará, adicionalmente a lo establecido en el artículo 25, lo siguiente:",
+        "1. Los Estados Financieros de cierre del ejercicio fiscal de Fondo Consolidado de Reserva Previsional (FCR) y del Fondo Nacional de Ahorro Público (FONAHPU), antes del 31 de marzo de cada año.",
+        "2. Información referente a la situación de los activos financieros del FCR y del FONAHPU, colocados en las entidades financieras y no financieras y en organismos multilaterales donde se encuentren depositados los recursos de los referidos Fondos, así como los costos de administración, las tasas de interés, y los intereses devengados, trimestralmente."
+      ],
+      "status": "renumbered",
+      "note": "El texto único ordenado de 2019 puso al día los números de artículo y las referencias; no cambió la regla.",
+      "checked": "2026-12-22"
+    }
+  ]
+}

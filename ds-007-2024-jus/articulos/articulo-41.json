@@ -1,0 +1,53 @@
+{
+  "id": "art-41",
+  "label": "Artículo 41",
+  "heading": {
+    "text": "Sobre la remisión de información restringida a otras entidades públicas",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-41-inc-1",
+      "label": "Párrafo 41.1",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "41.1 La remisión de información de carácter restringido a otra entidad pública se enmarca en las habilitaciones reguladas en el artículo 15-C de la Ley y en leyes especiales, las mismas que deben establecer qué sujetos están comprendidos en la habilitación, así como la finalidad y los supuestos específicos para el acceso."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-41-inc-2",
+      "label": "Párrafo 41.2",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "41.2 La remisión de información secreta y reservada a otra entidad pública exige que, previamente, se haya realizado el procedimiento de clasificación dispuesto en la Ley. Se acompaña a esta entrega la resolución por la cual se clasifica la información. Las entidades que reciben esta información están obligadas a guardar reserva de la misma."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-41-inc-3",
+      "label": "Párrafo 41.3",
+      "versions": [
+        {
+          "from": "2024-05-17",
+          "norm": "original",
+          "text": [
+            "41.3 La remisión de información confidencial a otra entidad pública debe sustentarse en los supuestos regulados en el artículo 15-B de la Ley. La calificación realizada por la entidad remitente no es vinculante para la entidad receptora, pero sí exige que esta última cuente con protocolos internos que permitan preservar la confidencialidad presunta de la información remitida, por lo menos hasta que la misma sea rebatida por interpretación propia y fundamentada, en tanto nueva poseedora de la misma, o hasta que una autoridad normativa con competencias para ello haya definido su naturaleza pública; lo que ocurra primero."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

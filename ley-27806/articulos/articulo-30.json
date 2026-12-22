@@ -1,0 +1,23 @@
+{
+  "id": "art-30",
+  "label": "Artículo 30",
+  "heading": {
+    "text": "Información sobre Impacto Fiscal",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "numbers": {
+    "ley-27806": "27"
+  },
+  "versions": [
+    {
+      "from": "2002-08-04",
+      "norm": "original",
+      "text": [
+        "1. Conjuntamente con la Ley de Presupuesto, la Ley de Equilibrio Financiero y la Ley de Endeudamiento Interno y Externo, el Poder Ejecutivo remitirá al Congreso un estimado del efecto que tendrá el destino del Gasto Tributario, por regiones, sectores económicos y sociales, según su naturaleza.",
+        "2. Asimismo, todo proyecto de Ley que modifique el Gasto Tributario, deberá estar acompañado de una estimación anual del impacto que dicha medida tendría sobre el presupuesto público y su efecto por regiones, sectores económicos y sociales, según su naturaleza."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}
