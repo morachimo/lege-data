@@ -1,6 +1,6 @@
 # Lege · datos
 
-Los textos legales que publica [Lege](https://lege.morachimo.workers.dev): las leyes principales del Perú, con el historial de versiones de cada artículo. El piloto es la Constitución Política del Perú de 1993.
+Los textos legales que publica [Lege](https://lege.pe): las leyes principales del Perú, con el historial de versiones de cada artículo. El piloto es la Constitución Política del Perú de 1993.
 
 Este repositorio solo tiene datos. El sitio web se genera a partir de ellos en un repositorio aparte; cada cambio aquí vuelve a publicar el sitio automáticamente.
 
