@@ -1,0 +1,43 @@
+{
+  "id": "art-132",
+  "label": "Artículo 132",
+  "heading": {
+    "text": "Expatriación o expulsión del país",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "118"
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "Cumplida la condena privativa de libertad, el sentenciado a expatriación o expulsión del país es puesto, por el Director del Establecimiento Penitenciario, a disposición de la autoridad competente, para el cumplimiento de la sentencia."
+      ],
+      "approx": true
+    },
+    {
+      "from": "2009-11-28",
+      "norm": "ley-29460",
+      "text": [
+        "Cumplida la condena privativa de libertad, el extranjero sentenciado a la pena de expulsión del país es puesto por el Director del establecimiento penitenciario a disposición de la autoridad competente, para el cumplimiento de la sentencia."
+      ],
+      "heading": "Expulsión del país"
+    },
+    {
+      "from": "2014-07-09",
+      "norm": "ley-30219",
+      "text": [
+        "Cumplida la pena privativa de libertad o concedido un beneficio penitenciario, el extranjero sentenciado a la pena de expulsión del país es puesto por el Director del establecimiento penitenciario a disposición de la autoridad competente, para el cumplimiento de la sentencia."
+      ]
+    },
+    {
+      "from": "2025-06-08",
+      "norm": "ley-32372",
+      "text": [
+        "La expulsión del país se ejecutará una vez cumplida la pena privativa de libertad, por concesión de un beneficio penitenciario o por conversión de la pena privativa de libertad. El extranjero sentenciado es puesto a disposición de la autoridad competente por el Director del establecimiento penitenciario para efectuar su expulsión."
+      ]
+    }
+  ]
+}

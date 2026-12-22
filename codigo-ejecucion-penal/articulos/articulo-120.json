@@ -1,0 +1,93 @@
+{
+  "id": "art-120",
+  "label": "Artículo 120",
+  "heading": {
+    "text": "Funciones del Consejo Técnico Penitenciario",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "110"
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "Son funciones del Consejo Técnico Penitenciario:"
+      ],
+      "approx": true
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-120-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1991-08-18",
+          "norm": "original",
+          "text": [
+            "1.- Asesorar al Director del Establecimiento en las acciones de administración, tratamiento y seguridad."
+          ],
+          "approx": true
+        }
+      ]
+    },
+    {
+      "id": "art-120-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1991-08-18",
+          "norm": "original",
+          "text": [
+            "2.- Investigar y sancionar las faltas disciplinarias y resolver las peticiones de reconsideración."
+          ],
+          "approx": true
+        }
+      ]
+    },
+    {
+      "id": "art-120-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1991-08-18",
+          "norm": "original",
+          "text": [
+            "3.- Evaluar los informes de los profesionales de tratamiento y proponer al interno para los beneficios penitenciarios."
+          ],
+          "approx": true
+        }
+      ]
+    },
+    {
+      "id": "art-120-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "1991-08-18",
+          "norm": "original",
+          "text": [
+            "4.- En los casos de progresión o regresión en el tratamiento del interno puede proponer el cambio de régimen o el traslado a otro Establecimiento Penitenciario."
+          ],
+          "approx": true
+        }
+      ]
+    },
+    {
+      "id": "art-120-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "1991-08-18",
+          "norm": "original",
+          "text": [
+            "5.- Las demás que establece este Código y su Reglamento."
+          ],
+          "approx": true
+        }
+      ]
+    }
+  ]
+}

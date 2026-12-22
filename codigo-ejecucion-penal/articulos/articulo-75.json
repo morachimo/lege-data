@@ -1,0 +1,42 @@
+{
+  "id": "art-75",
+  "label": "Artículo 75",
+  "heading": {
+    "text": "Remuneración del trabajo",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "67"
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "El trabajo del interno es remunerado. La remuneración se distribuye en la forma que establece el Reglamento."
+      ],
+      "approx": true
+    },
+    {
+      "from": "2002-12-15",
+      "norm": "ley-27875",
+      "text": [
+        "El trabajo del interno es remunerado. De esta remuneración un 10% servirá obligatoriamente para costear los gastos que genera la actividad laboral del interno, debiendo el resto ser distribuido en la forma que establece el reglamento.",
+        "El pago efectuado por este concepto será abonado mensualmente a favor del Instituto Nacional Penitenciario. Si se produjere un atraso en el pago correspondiente, no se cobrarán intereses, moras u otros derechos. En este último caso el INPE y el interno suscribirán un acuerdo para cancelar la deuda de manera fraccionada en un plazo de seis meses. La cancelación de la deuda habilita al interno a obtener el certificado de cómputo laboral y el goce del beneficio penitenciario, para el caso que tenga derecho a la redención de la pena por el trabajo.",
+        "Los Directores de los establecimientos o quienes ellos designen realizarán, a solicitud de parte, las liquidaciones de adeudos derivados del trabajo del interno solicitante."
+      ],
+      "heading": "Remuneración"
+    },
+    {
+      "from": "2021-02-28",
+      "norm": "ds-003-2021-jus",
+      "text": [
+        "75.1 El trabajo del interno es remunerado. De esta remuneración un 10% servirá obligatoriamente para costear los gastos que genera la actividad laboral del interno, debiendo el resto ser distribuido en la forma que establece el reglamento.",
+        "75.2 El pago efectuado por este concepto será abonado mensualmente a favor del Instituto Nacional Penitenciario. Si se produjere un atraso en el pago correspondiente, no se cobrarán intereses, moras u otros derechos. En este último caso el INPE y el interno suscribirán un acuerdo para cancelar la deuda de manera fraccionada en un plazo de seis meses. La cancelación de la deuda habilita al interno a obtener el certificado de cómputo laboral y el goce del beneficio penitenciario, para el caso que tenga derecho a la redención de la pena por el trabajo.",
+        "75.3 Los Directores de los establecimientos o quienes ellos designen realizarán, a solicitud de parte, las liquidaciones de adeudos derivados del trabajo del interno solicitante."
+      ],
+      "status": "renumbered",
+      "note": "El texto único ordenado de 2021 cambió la numeración de este artículo, no su contenido."
+    }
+  ]
+}

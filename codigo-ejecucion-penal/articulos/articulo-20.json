@@ -1,0 +1,21 @@
+{
+  "id": "art-20",
+  "label": "Artículo 20",
+  "heading": {
+    "text": "Alimentación",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "17"
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "La Administración Penitenciaria proporciona al interno la alimentación preparada que cumpla con las normas dietéticas y de higiene establecidas por la autoridad de salud."
+      ],
+      "approx": true
+    }
+  ]
+}

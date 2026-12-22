@@ -1,0 +1,58 @@
+{
+  "id": "art-72",
+  "label": "Artículo 72",
+  "heading": {
+    "text": "Categorías de Clasificación del interno",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "64"
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "La clasificación del interno es contínua, de acuerdo a su conducta y en las siguientes categorías:"
+      ],
+      "approx": true
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-72-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1991-08-18",
+          "norm": "original",
+          "text": [
+            "1.- Fácilmente readaptable; y,"
+          ],
+          "approx": true
+        }
+      ]
+    },
+    {
+      "id": "art-72-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1991-08-18",
+          "norm": "original",
+          "text": [
+            "2.- Difícilmente readaptable."
+          ],
+          "approx": true
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "dleg-1761",
+      "text": "Todavía no rige un cambio que hizo este decreto: las categorías se fijarán según las necesidades de intervención y la intensidad del tratamiento que requiera cada persona. Se aplicará desde el día siguiente a la publicación del decreto supremo que adecúe el Reglamento del Código. Mientras tanto rige el texto de arriba."
+    }
+  ]
+}

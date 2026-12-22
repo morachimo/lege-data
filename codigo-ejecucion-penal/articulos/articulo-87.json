@@ -1,0 +1,28 @@
+{
+  "id": "art-87",
+  "label": "Artículo 87",
+  "heading": {
+    "text": "Servicios médicos especializados",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "78"
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "En los Establecimientos Penitenciarios donde se justifique la necesidad de servicios especializados, se cuenta con un equipo de profesionales en cirugía, endocrinología, psiquiatría, psicología, oftalmología, pediatría, ginecología, odontología y el personal técnico auxiliar adecuado."
+      ],
+      "approx": true
+    },
+    {
+      "from": "2015-09-27",
+      "norm": "dleg-1239",
+      "text": [
+        "En los establecimientos penitenciarios donde se justifique la necesidad de servicios especializados, podrá contar con profesionales médicos especialistas y otros profesionales de la salud así como el personal técnico y auxiliar sanitario."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "art-145",
+  "label": "Artículo 145",
+  "heading": {
+    "text": "Derechos y obligaciones del personal penitenciario",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "131"
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "El personal penitenciario está sujeto, en cuanto a sus derechos y obligaciones, a lo que establece el presente Código y el Reglamento de Organización y Funciones."
+      ],
+      "approx": true
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "dleg-826",
+      "text": "El Decreto Legislativo 826 dejó en suspenso este título en 1996, y la Ley 26814 amplió la suspensión hasta el 31 de diciembre de 1998. Terminado ese plazo, volvió a regir."
+    }
+  ]
+}

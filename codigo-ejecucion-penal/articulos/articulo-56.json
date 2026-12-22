@@ -1,0 +1,46 @@
+{
+  "id": "art-56",
+  "label": "Artículo 56",
+  "heading": {
+    "text": "Obligaciones del beneficiado",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "51"
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "La semi-libertad obliga al beneficiado a pernoctar en su domicilio, sujeto a control e inspección de la autoridad penitenciaria y del representante del Ministerio Público."
+      ],
+      "approx": true
+    },
+    {
+      "from": "2012-06-08",
+      "norm": "ley-29881",
+      "text": [
+        "El beneficio de semilibertad obliga al beneficiado a pernoctar en su domicilio, sujeto a control o vigilancia electrónica personal e inspección de la autoridad penitenciaria."
+      ],
+      "heading": "Obligaciones del beneficiado con la semilibertad"
+    },
+    {
+      "from": "2016-12-31",
+      "norm": "dleg-1296",
+      "text": [
+        "El Consejo Técnico Penitenciario, a pedido del interesado, en un plazo de quince días hábiles, bajo responsabilidad, organiza el expediente de semi-libertad o liberación condicional, que debe contar con los siguientes documentos:",
+        "1. Copia certificada de la sentencia consentida y/o ejecutoriada.",
+        "2. Certificado de conducta, el cual debe hacer referencia expresa a los actos de indisciplina en que hubiera incurrido el interno y las medidas disciplinarias que se le hayan impuesto mientras dure el registro de la sanción disciplinaria.",
+        "3. Certificado de antecedentes judiciales a nivel nacional, especificándose que el interno no registra proceso pendiente con mandato de detención.",
+        "4. Certificado de cómputo laboral o estudio efectivo en el que se acredite que el interno ha realizado labores al interior del establecimiento penitenciario, o ha obtenido nota aprobatoria. Deberá incluirse una descripción de las labores y/o estudios realizados para lo cual se adjuntará las planillas de control.",
+        "5. Constancia de régimen de vida otorgado por el Jefe del Órgano Técnico de Tratamiento del establecimiento penitenciario, indicando el régimen y la etapa en los que se encuentra ubicado el solicitante del beneficio penitenciario, así como el resultado de todas las evaluaciones semestrales de tratamiento realizadas al interno.",
+        "6. Informe del Consejo Técnico Penitenciario sobre el grado de readaptación del interno, considerando los informes de las distintas áreas de tratamiento. Asimismo, se deberá informar cualquier otra circunstancia personal útil para el pronóstico de conducta.",
+        "7. Certificado notarial, municipal o judicial que acredite domicilio o lugar de alojamiento."
+      ],
+      "status": "replaced",
+      "note": "La nueva redacción es distinta de principio a fin, por eso no se compara palabra por palabra con la anterior. El decreto fijó a quién se aplica este cambio: a quienes tengan sentencia firme desde el día siguiente de su entrada en vigencia.",
+      "heading": "Tramitación, plazo y requisitos de los expedientes de semi-libertad o liberación condicional"
+    }
+  ]
+}

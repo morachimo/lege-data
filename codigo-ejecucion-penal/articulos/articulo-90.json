@@ -1,0 +1,32 @@
+{
+  "id": "art-90",
+  "label": "Artículo 90",
+  "heading": {
+    "text": "Servicio médico para mujeres y niños",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "81"
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "En los Establecimientos Penitenciarios para mujeres o en los sectores destinados a ellas, existe un ambiente dotado de material de obstetricia y ginecología.",
+        "En los Establecimientos Especiales para madres con hijos, existe un ambiente y materiales necesarios para la atención infantil."
+      ],
+      "approx": true
+    },
+    {
+      "from": "2021-02-28",
+      "norm": "ds-003-2021-jus",
+      "text": [
+        "90.1 En los Establecimientos Penitenciarios para mujeres o en los sectores destinados a ellas, existe un ambiente dotado de material de obstetricia y ginecología.",
+        "90.2 En los Establecimientos Especiales para madres con hijos, existe un ambiente y materiales necesarios para la atención infantil."
+      ],
+      "status": "renumbered",
+      "note": "El texto único ordenado de 2021 cambió la numeración de este artículo, no su contenido."
+    }
+  ]
+}

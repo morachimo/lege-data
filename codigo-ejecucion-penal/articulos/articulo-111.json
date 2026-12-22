@@ -1,0 +1,21 @@
+{
+  "id": "art-111",
+  "label": "Artículo 111",
+  "heading": {
+    "text": "Colonias agrícolas, agropecuarias e industriales",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "101"
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "La Administración Penitenciaria promueve la creación de colonias o pueblos agrícolas, agropecuarios e industriales en donde el interno y su familia desarrollan actividades laborales y de convivencia social."
+      ],
+      "approx": true
+    }
+  ]
+}

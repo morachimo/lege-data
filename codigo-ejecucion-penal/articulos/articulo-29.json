@@ -1,0 +1,128 @@
+{
+  "id": "art-29",
+  "label": "Artículo 29",
+  "heading": {
+    "text": "Faltas disciplinarias leves",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "26"
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "Son faltas disciplinarias leves:"
+      ],
+      "approx": true
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-29-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1991-08-18",
+          "norm": "original",
+          "text": [
+            "1.- Negarse a trabajar o a asistir a las actividades educativas, sin justificación."
+          ],
+          "approx": true
+        }
+      ]
+    },
+    {
+      "id": "art-29-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1991-08-18",
+          "norm": "original",
+          "text": [
+            "2.- Transitar o permanecer en zonas prohibidas del Establecimiento Penitenciario, sin autorización."
+          ],
+          "approx": true
+        }
+      ]
+    },
+    {
+      "id": "art-29-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1991-08-18",
+          "norm": "original",
+          "text": [
+            "3.- Emplear palabras soeces o injuriosas en el trato con las demás personas."
+          ],
+          "approx": true
+        }
+      ]
+    },
+    {
+      "id": "art-29-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "1991-08-18",
+          "norm": "original",
+          "text": [
+            "4.- Dañar o dar mal uso a las instalaciones del Establecimiento Penitenciario."
+          ],
+          "approx": true
+        }
+      ]
+    },
+    {
+      "id": "art-29-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "1991-08-18",
+          "norm": "original",
+          "text": [
+            "5.- Incumplir las disposiciones sobre alojamiento, higiene, aseo, horario, visitas, comunicaciones, traslados y registros."
+          ],
+          "approx": true
+        },
+        {
+          "from": "2026-02-13",
+          "norm": "dleg-1737",
+          "text": [
+            "5.- Incumplir las disposiciones sobre alojamiento, higiene, vestimenta, aseo, horario, visitas, comunicaciones, traslados y registros."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-29-inc-6",
+      "label": "Numeral 6",
+      "versions": [
+        {
+          "from": "1991-08-18",
+          "norm": "original",
+          "text": [
+            "6.- No presentarse cuando sea requerido por las autoridades del Establecimiento Penitenciario."
+          ],
+          "approx": true
+        }
+      ]
+    },
+    {
+      "id": "art-29-inc-7",
+      "label": "Numeral 7",
+      "versions": [
+        {
+          "from": "1991-08-18",
+          "norm": "original",
+          "text": [
+            "7.- Incumplir las demás disposiciones sobre el Régimen Penitenciario que establece el Reglamento."
+          ],
+          "approx": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "art-x",
+  "label": "Artículo X",
+  "heading": {
+    "text": "Recomendaciones de las NN.UU.",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "El Sistema Penitenciario acoge las disposiciones, conclusiones y recomendaciones de las Naciones Unidas para la prevención del delito y tratamiento del delincuente."
+      ],
+      "approx": true
+    },
+    {
+      "from": "2021-02-28",
+      "norm": "ds-003-2021-jus",
+      "text": [
+        "El Sistema Penitenciario acoge las disposiciones, conclusiones y recomendaciones de la Organización de las Naciones Unidas para la prevención del delito y tratamiento del delincuente."
+      ],
+      "status": "renumbered",
+      "note": "El texto único ordenado de 2021 completó el nombre de la organización: «Organización de las Naciones Unidas».",
+      "heading": "Recomendaciones de la Organización de las Naciones Unidas"
+    }
+  ]
+}

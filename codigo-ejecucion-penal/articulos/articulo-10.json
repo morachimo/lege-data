@@ -1,0 +1,18 @@
+{
+  "id": "art-10",
+  "label": "Artículo 10",
+  "heading": {
+    "text": "Ficha y expediente personal",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "Cada interno tiene una ficha de identificación penológica y un expediente personal respecto a su situación jurídica y tratamiento penitenciario. Tiene derecho a conocer y ser informado de dicho expediente."
+      ],
+      "approx": true
+    }
+  ]
+}

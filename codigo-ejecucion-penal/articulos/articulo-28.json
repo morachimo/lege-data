@@ -1,0 +1,91 @@
+{
+  "id": "art-28",
+  "label": "Artículo 28",
+  "heading": {
+    "text": "Faltas disciplinarias graves",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "25"
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "Son faltas disciplinarias graves:",
+        "1.- Impedir o entorpecer el tratamiento de los demás internos.",
+        "2.- Poner en peligro su propia seguridad, la de los otros internos o la del Establecimiento Penitenciario.",
+        "3.- Interferir o desobedecer las disposiciones de seguridad.",
+        "4.- Poseer o consumir drogas tóxicas, estupefacientes, sustancias psicotrópicas o bebidas alcohólicas.",
+        "5.- Poseer armas, explosivos o cualquier objeto de uso prohibido en el Establecimiento Penitenciario.",
+        "6.- Realizar actos contrarios a la moral.",
+        "7.- Instigar o participar en motines, huelgas o desórdenes colectivos.",
+        "8.- Intentar evadirse del Establecimiento Penitenciario.",
+        "9.- Agredir a cualquier persona que se encuentre en el Establecimiento Penitenciario.",
+        "10.- Negarse a ingerir alimentos como acto de protesta o rebeldía.",
+        "11.- Negarse a asistir a diligencias judiciales en forma injustificada.",
+        "12.- Cometer cualquier otro acto similar previsto en el Reglamento."
+      ],
+      "approx": true
+    },
+    {
+      "from": "2012-07-21",
+      "norm": "ley-29867",
+      "text": [
+        "Son faltas disciplinarias graves:",
+        "1.- Impedir o entorpecer el tratamiento de los demás internos.",
+        "2.- Poner en peligro su propia seguridad, la de los otros internos o la del Establecimiento Penitenciario.",
+        "3.- Interferir o desobedecer las disposiciones de seguridad.",
+        "4.- Poseer o consumir drogas tóxicas, estupefacientes, sustancias psicotrópicas o bebidas alcohólicas.",
+        "6.- Realizar actos contrarios a la moral.",
+        "7.- Instigar o participar en motines, huelgas o desórdenes colectivos.",
+        "8.- Intentar evadirse del Establecimiento Penitenciario.",
+        "9.- Agredir a cualquier persona que se encuentre en el Establecimiento Penitenciario.",
+        "10.- Negarse a ingerir alimentos como acto de protesta o rebeldía.",
+        "11.- Negarse a asistir a diligencias judiciales en forma injustificada.",
+        "12.- Cometer cualquier otro acto similar previsto en el Reglamento."
+      ],
+      "note": "La ley derogó el numeral 5, sobre tener o fabricar armas; por eso la lista salta del 4 al 6."
+    },
+    {
+      "from": "2021-02-28",
+      "norm": "ds-003-2021-jus",
+      "text": [
+        "Son faltas disciplinarias graves:",
+        "1.- Impedir o entorpecer el tratamiento de los demás internos.",
+        "2.- Poner en peligro su propia seguridad, la de los otros internos o la del Establecimiento Penitenciario.",
+        "3.- Interferir o desobedecer las disposiciones de seguridad.",
+        "4.- Poseer o consumir drogas tóxicas, estupefacientes, sustancias psicotrópicas o bebidas alcohólicas.",
+        "5.- Realizar actos contrarios a la moral.",
+        "6.- Instigar o participar en motines, huelgas o desórdenes colectivos.",
+        "7.- Intentar evadirse del Establecimiento Penitenciario.",
+        "8.- Agredir a cualquier persona que se encuentre en el Establecimiento Penitenciario.",
+        "9.- Negarse a ingerir alimentos como acto de protesta o rebeldía.",
+        "10.- Negarse a asistir a diligencias judiciales en forma injustificada.",
+        "11.- Cometer cualquier otro acto similar previsto en el Reglamento."
+      ],
+      "status": "renumbered",
+      "note": "El texto único ordenado de 2021 cambió la numeración de este artículo, no su contenido."
+    },
+    {
+      "from": "2024-10-03",
+      "norm": "dleg-1688",
+      "text": [
+        "Son faltas disciplinarias graves:",
+        "1.- Impedir o entorpecer el tratamiento de los demás internos.",
+        "2.- Poner en peligro su propia seguridad, la de los otros internos o la del Establecimiento Penitenciario.",
+        "3.- Interferir o desobedecer las disposiciones de seguridad.",
+        "4.- Poseer o consumir drogas tóxicas, estupefacientes, sustancias psicotrópicas o bebidas alcohólicas.",
+        "5. Realizar comunicaciones con fines delictivos a través de los servicios de telecomunicación autorizados por el establecimiento penitenciario.",
+        "6.- Realizar actos contrarios a la moral.",
+        "7.- Instigar o participar en motines, huelgas o desórdenes colectivos.",
+        "8.- Intentar evadirse del Establecimiento Penitenciario.",
+        "9.- Agredir a cualquier persona que se encuentre en el Establecimiento Penitenciario.",
+        "10.- Negarse a ingerir alimentos como acto de protesta o rebeldía.",
+        "11.- Negarse a asistir a diligencias judiciales en forma injustificada.",
+        "12.- Cometer cualquier otro acto similar previsto en el Reglamento."
+      ]
+    }
+  ]
+}

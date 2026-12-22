@@ -1,0 +1,28 @@
+{
+  "id": "art-15",
+  "label": "Artículo 15",
+  "heading": {
+    "text": "Alojamiento del interno",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "12"
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "El interno es alojado en un ambiente, individual o colectivo, de acuerdo al tratamiento que le corresponda."
+      ],
+      "approx": true
+    },
+    {
+      "from": "2015-09-27",
+      "norm": "dleg-1239",
+      "text": [
+        "El interno es alojado en un ambiente individual o colectivo, de acuerdo a la clasificación que determine la Junta Técnica de Clasificación, donde recibirá el tratamiento penitenciario correspondiente."
+      ]
+    }
+  ]
+}

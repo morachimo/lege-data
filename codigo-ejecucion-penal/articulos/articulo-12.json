@@ -1,0 +1,20 @@
+{
+  "id": "art-12",
+  "label": "Artículo 12",
+  "heading": {
+    "text": "Ubicación de internos en un establecimiento penitenciario",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "11-A"
+  },
+  "versions": [
+    {
+      "from": "2007-07-23",
+      "norm": "dleg-984",
+      "text": [
+        "En los establecimientos transitorios y otros que hagan sus veces, la Junta Técnica de Clasificación encargada de determinar el establecimiento penitenciario que corresponde a un interno, incorporará como criterio de evaluación, si el interno se encuentra o no vinculado a una organización criminal, en cuyo caso optará por un establecimiento que ofrezca razonables condiciones de seguridad."
+      ]
+    }
+  ]
+}

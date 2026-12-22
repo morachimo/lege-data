@@ -1,0 +1,28 @@
+{
+  "id": "art-143",
+  "label": "Artículo 143",
+  "heading": {
+    "text": "Personal de la Administración Penitenciaria",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "129"
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "La Administración Penitenciaria cuenta con el personal necesario y debidamente calificado para el cumplimiento de las disposiciones del presente Código y su Reglamento. Las plazas son cubiertas por estricta línea de carrera, conforme al escalafón."
+      ],
+      "approx": true
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "dleg-826",
+      "text": "El Decreto Legislativo 826 dejó en suspenso este título en 1996, y la Ley 26814 amplió la suspensión hasta el 31 de diciembre de 1998. Terminado ese plazo, volvió a regir."
+    }
+  ]
+}

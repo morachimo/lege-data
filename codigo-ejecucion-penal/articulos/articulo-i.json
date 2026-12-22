@@ -1,0 +1,22 @@
+{
+  "id": "art-i",
+  "label": "Artículo I",
+  "heading": {
+    "text": "Objeto de regulación",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "Este Código, de acuerdo con el artículo 234 de la Constitución Política del Perú, regula la ejecución de las siguientes penas dictadas por los órganos jurisdiccionales competentes:",
+        "1.- Pena privativa de libertad.",
+        "2.- Penas restrictivas de libertad.",
+        "3.- Penas limitativas de derechos.",
+        "Comprende, también, las medidas de seguridad."
+      ],
+      "approx": true
+    }
+  ]
+}

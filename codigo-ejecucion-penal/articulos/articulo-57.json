@@ -1,0 +1,46 @@
+{
+  "id": "art-57",
+  "label": "Artículo 57",
+  "heading": {
+    "text": "Revocación de la semi-libertad",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "52"
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "La semi-libertad se revoca si el beneficiado comete un nuevo delito doloso o incumple las reglas de conducta establecidas en el artículo 58 del Código Penal, en cuanto sean aplicables."
+      ],
+      "approx": true
+    },
+    {
+      "from": "2010-01-20",
+      "norm": "ley-29499",
+      "text": [
+        "La semilibertad se revoca si el beneficiado comete un nuevo delito doloso o incumple las reglas de conducta establecidas en el artículo 58 del Código Penal en cuanto sean aplicables o infringe la adecuada utilización y custodia del mecanismo de vigilancia electrónica personal."
+      ],
+      "approx": true,
+      "note": "La ley entró en vigencia por distritos judiciales, según un calendario oficial; Lima, Lima Norte, Lima Sur y Callao quedaron fuera del calendario, a la espera del concurso público y de los mecanismos de vigilancia electrónica. La fecha es la del día siguiente a su publicación."
+    },
+    {
+      "from": "2016-12-31",
+      "norm": "dleg-1296",
+      "text": [
+        "El juez concederá el beneficio penitenciario de semi - libertad o liberación condicional, cuando durante la audiencia se haya podido establecer que el interno ha alcanzado un grado de readaptación que permita pronosticar que no volvería a cometer nuevo delito al incorporarse al medio libre; en este sentido, las actuaciones de las audiencias de beneficios penitenciarios se orientarán a debatir las condiciones de readaptación alcanzadas por el interno; así como:",
+        "1. Los esfuerzos realizados por reparar el daño causado con el delito cometido.",
+        "2. Los antecedentes penales y judiciales.",
+        "3. Las medidas disciplinarias que se le haya impuesto durante su permanencia en el establecimiento penitenciario.",
+        "4. Las actividades que realizan los internos durante su tiempo de reclusión distintas a aquellas registradas por la administración penitenciaria.",
+        "5. El arraigo del interno nacional, en cualquier lugar del territorio nacional debidamente acreditado. Para el caso de extranjeros, el arraigo se considerará acreditado con un certificado de lugar de alojamiento.",
+        "6. Cualquier otra circunstancia personal útil para la formulación del pronóstico de conducta."
+      ],
+      "status": "replaced",
+      "note": "La nueva redacción es distinta de principio a fin, por eso no se compara palabra por palabra con la anterior. El decreto fijó a quién se aplica este cambio: a quienes tengan sentencia firme desde el día siguiente de su entrada en vigencia.",
+      "heading": "Criterios para evaluar su procedencia"
+    }
+  ]
+}

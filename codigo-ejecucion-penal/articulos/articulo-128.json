@@ -1,0 +1,29 @@
+{
+  "id": "art-128",
+  "label": "Artículo 128",
+  "heading": {
+    "text": "Control de visitas y comunicaciones",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "115"
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "El personal de seguridad del Establecimiento Penitenciario es el encargado del control de las visitas y comunicaciones de los internos."
+      ],
+      "approx": true
+    },
+    {
+      "from": "2024-10-03",
+      "norm": "dleg-1688",
+      "text": [
+        "El personal de seguridad del Establecimiento Penitenciario es responsable del control de las visitas y comunicaciones de los internos.",
+        "Los establecimientos penitenciarios que cuenten con internos clasificados en Régimen Cerrado Especial o ubicados en la Etapa de Máxima Seguridad del Régimen Cerrado Ordinario implementan un sistema de monitoreo de audio y vídeo, en los locutorios y áreas comunes, con el fin de preservar la seguridad nacional, la seguridad de las instalaciones del establecimiento penitenciario o el cumplimiento de las normas de tratamiento. Se prohíbe el uso de dicho sistema en celdas y ambientes destinados para la asistencia legal, salvo que exista autorización judicial."
+      ]
+    }
+  ]
+}

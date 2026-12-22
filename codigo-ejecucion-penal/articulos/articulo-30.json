@@ -1,0 +1,102 @@
+{
+  "id": "art-30",
+  "label": "Artículo 30",
+  "heading": {
+    "text": "Sanciones disciplinarias",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "27"
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "Sólo pueden imponerse las siguiente sanciones disciplinarias:"
+      ],
+      "approx": true
+    },
+    {
+      "from": "2021-02-28",
+      "norm": "ds-003-2021-jus",
+      "text": [
+        "Sólo pueden imponerse las siguientes sanciones disciplinarias:"
+      ],
+      "status": "renumbered",
+      "note": "El texto único ordenado de 2021 corrigió una errata: «las siguientes sanciones»."
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-30-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1991-08-18",
+          "norm": "original",
+          "text": [
+            "1.- Amonestación."
+          ],
+          "approx": true
+        }
+      ]
+    },
+    {
+      "id": "art-30-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1991-08-18",
+          "norm": "original",
+          "text": [
+            "2.- Privación de paseos o actos recreativos comunes, cuando corresponda hasta un máximo de treinta días."
+          ],
+          "approx": true
+        }
+      ]
+    },
+    {
+      "id": "art-30-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1991-08-18",
+          "norm": "original",
+          "text": [
+            "3.- Limitación de las comunicaciones con el exterior hasta un máximo de treinta días."
+          ],
+          "approx": true
+        }
+      ]
+    },
+    {
+      "id": "art-30-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "1991-08-18",
+          "norm": "original",
+          "text": [
+            "4.- Privación de permisos de salida hasta un máximo de sesenta días."
+          ],
+          "approx": true
+        }
+      ]
+    },
+    {
+      "id": "art-30-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "1991-08-18",
+          "norm": "original",
+          "text": [
+            "5.- Aislamiento hasta un máximo de treinta días, salvo lo dispuesto en el artículo 33."
+          ],
+          "approx": true
+        }
+      ]
+    }
+  ]
+}

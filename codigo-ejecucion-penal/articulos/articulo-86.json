@@ -1,0 +1,29 @@
+{
+  "id": "art-86",
+  "label": "Artículo 86",
+  "heading": {
+    "text": "Servicio médico básico",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "77"
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "Todo Establecimiento Penitenciario tiene un servicio médico básico a cargo de un facultativo, encargado de atender el bienestar del interno y de vigilar las condiciones del medio ambiente del Establecimiento, con la colaboración del personal profesional necesario."
+      ],
+      "approx": true
+    },
+    {
+      "from": "2015-09-27",
+      "norm": "dleg-1239",
+      "text": [
+        "Todo establecimiento penitenciario tiene un servicio médico básico a cargo de un profesional de la salud, encargado de atender el bienestar del interno y de vigilar las condiciones del medio ambiente del establecimiento, con la colaboración del personal profesional necesario."
+      ],
+      "heading": "Servicio médico"
+    }
+  ]
+}

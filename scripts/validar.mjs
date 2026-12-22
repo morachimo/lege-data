@@ -37,7 +37,7 @@ for (const work of works) {
   // otras numeraciones de los mismos artículos (un texto único ordenado que los renumeró)
   const numberings = norma.numbering || {};
   for (const [k, n] of Object.entries(numberings)) {
-    only(n, ['label', 'title'], `${work}/norma.json numbering ${k}`);
+    only(n, ['label', 'title', 'present'], `${work}/norma.json numbering ${k}`);
     if (!n.label || !n.title) fail(`${work}/norma.json`, `numbering ${k}: faltan label o title`);
   }
 
@@ -65,7 +65,7 @@ for (const work of works) {
       if (!modif[v.norm]) fail(wv, `la norma "${v.norm}" no está en modificatorias.json`);
       usedNorms.add(v.norm);
       if (!Array.isArray(v.text) || v.text.some(t => typeof t !== 'string' || t !== t.trim() || !t)) fail(wv, 'text debe ser una lista de párrafos sin espacios sobrantes');
-      if (v.status && !['void', 'restored', 'replaced'].includes(v.status)) fail(wv, `status "${v.status}" no es válido`);
+      if (v.status && !['void', 'restored', 'replaced', 'renumbered'].includes(v.status)) fail(wv, `status "${v.status}" no es válido`);
       if (v.checked && !isDate(v.checked)) fail(wv, 'checked no es una fecha');
       if (i === 0 && v.status) fail(wv, 'la primera versión no puede tener status');
     });
@@ -122,7 +122,10 @@ for (const work of works) {
     found.push(num);
     checkProvision(a, w);
     if (a.id !== `art-${num}`) fail(w, `el id debería ser "art-${num}"`);
-    if (a.label !== `Artículo ${num.toUpperCase()}`) fail(w, `el label debería ser "Artículo ${num.toUpperCase()}"`);
+    // un artículo que un texto único ordenado no recogió lleva el número de la norma original: 37-a-dl-654 es «Artículo 37-A (DL 654)»
+    const [, base, dl] = num.match(/^(.*?)(?:-dl-(\d+))?$/);
+    const label = `Artículo ${base.toUpperCase()}${dl ? ` (DL ${dl})` : ''}`;
+    if (a.label !== label) fail(w, `el label debería ser "${label}"`);
     if (!listed.includes(num)) fail(w, 'no está listado en ningún capítulo de norma.json');
   }
   listed.filter(n => !found.includes(n)).forEach(n => fail(`${work}/norma.json`, `lista el artículo ${n}, pero falta articulos/articulo-${n}.json`));

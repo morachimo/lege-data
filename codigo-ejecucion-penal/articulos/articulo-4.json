@@ -1,0 +1,18 @@
+{
+  "id": "art-4",
+  "label": "Artículo 4",
+  "heading": {
+    "text": "Nombre del interno",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "El interno debe ser llamado por su nombre."
+      ],
+      "approx": true
+    }
+  ]
+}

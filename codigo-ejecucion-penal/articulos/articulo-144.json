@@ -1,0 +1,28 @@
+{
+  "id": "art-144",
+  "label": "Artículo 144",
+  "heading": {
+    "text": "La Carrera Penitenciaria",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "130"
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "El personal penitenciario es seleccionado, formado y capacitado permanentemente en el Centro Nacional de Estudios Criminológicos y Penitenciarios del Instituto Nacional Penitenciario. La carrera penitenciaria comprende al personal de tratamiento, de administración y de seguridad."
+      ],
+      "approx": true
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "dleg-826",
+      "text": "El Decreto Legislativo 826 dejó en suspenso este título en 1996, y la Ley 26814 amplió la suspensión hasta el 31 de diciembre de 1998. Terminado ese plazo, volvió a regir."
+    }
+  ]
+}

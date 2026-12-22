@@ -1,0 +1,32 @@
+{
+  "id": "art-83",
+  "label": "Artículo 83",
+  "heading": {
+    "text": "Derecho a la información",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "74"
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "El interno tiene derecho a disponer de libros, periódicos y revistas. También puede ser informado a través de audiciones radiofónicas, televisivas y otras análogas.",
+        "El Consejo Técnico Penitenciario puede, mediante resolución motivada y por exigencias del tratamiento, establecer limitaciones a este derecho."
+      ],
+      "approx": true
+    },
+    {
+      "from": "2021-02-28",
+      "norm": "ds-003-2021-jus",
+      "text": [
+        "83.1 El interno tiene derecho a disponer de libros, periódicos y revistas. También puede ser informado a través de audiciones radiofónicas, televisivas y otras análogas.",
+        "83.2 El Consejo Técnico Penitenciario puede, mediante resolución motivada y por exigencias del tratamiento, establecer limitaciones a este derecho."
+      ],
+      "status": "renumbered",
+      "note": "El texto único ordenado de 2021 cambió la numeración de este artículo, no su contenido."
+    }
+  ]
+}

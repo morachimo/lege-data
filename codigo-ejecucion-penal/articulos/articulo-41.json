@@ -1,0 +1,33 @@
+{
+  "id": "art-41",
+  "label": "Artículo 41",
+  "heading": {
+    "text": "Promoción de comunicaciones y visitas",
+    "official": true
+  },
+  "numbers": {
+    "dleg-654": "38"
+  },
+  "versions": [
+    {
+      "from": "1991-08-18",
+      "norm": "original",
+      "text": [
+        "La Administración Penitenciaria estimula e intensifica las comunicaciones y visitas en cuanto sean beneficiosas para el interno y evita aquellos contactos con el exterior que le resulten perjudiciales."
+      ],
+      "approx": true
+    },
+    {
+      "from": "2026-12-20",
+      "norm": "dleg-1761",
+      "text": [
+        "38.1 La Administración Penitenciaria estimula e intensifica las comunicaciones y visitas en cuanto sean beneficiosas para el interno y evita aquellos contactos con el exterior que le resulten perjudiciales.",
+        "38.2 Dichas comunicaciones y visitas se realizan para promover el mantenimiento de los vínculos familiares del interno con sus parientes directos, conforme lo establecido en el Reglamento, con sujeción a las medidas de seguridad y control correspondientes, conforme a cada régimen penitenciario.",
+        "38.3 Las visitas a los establecimientos penitenciarios pueden ser familiares, institucionales, consulares, u otras que establezca el Reglamento del presente Código, el cual regula las condiciones para su realización, respetando las atribuciones y limitaciones legales y reglamentarias.",
+        "38.4 El director del establecimiento penitenciario puede disponer la restricción excepcional de visitas presenciales, precisando posteriormente la necesidad, el alcance y la duración de la medida, a través de informe técnico.",
+        "38.5 Asimismo, el Titular del Instituto Nacional Penitenciario y los directores regionales también pueden disponer limitaciones en sus respectivos ámbitos de competencia. El Reglamento establece los criterios y procedimientos para su aplicación, revisión y levantamiento."
+      ],
+      "heading": "Promoción y restricción de comunicaciones y visitas"
+    }
+  ]
+}
