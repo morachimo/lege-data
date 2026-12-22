@@ -1,0 +1,20 @@
+{
+  "id": "art-23",
+  "label": "Artículo 23",
+  "heading": {
+    "text": "Definición de servicios públicos",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "Son servicios públicos aquellos cuyo uso está a disposición del público en general a cambio de una contraprestación tarifaria, sin discriminación alguna, dentro de las posibilidades de oferta técnica que ofrecen los operadores.",
+        "Los servicios portadores son necesariamente públicos. Los teleservicios, los servicios de difusión y los de valor añadido pueden ser públicos."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

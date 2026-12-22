@@ -1,0 +1,23 @@
+{
+  "id": "art-48",
+  "label": "Artículo 48",
+  "heading": {
+    "text": "Clasificación del servicio móvil",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "El servicio móvil se clasifica en:",
+        "1. Móvil terrestre.",
+        "2. Móvil aeronáutico.",
+        "3. Móvil marítimo.",
+        "4. Móvil por satélite."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

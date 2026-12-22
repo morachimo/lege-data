@@ -1,0 +1,74 @@
+{
+  "original": {
+    "kind": "decreto-supremo",
+    "label": "Texto original",
+    "title": "Texto único ordenado de 1993",
+    "published": "1993-05-06"
+  },
+  "ds-021-93-tcc": {
+    "kind": "decreto-supremo",
+    "label": "Decreto Supremo 021-93-TCC",
+    "title": "Los servicios portadores son servicios públicos",
+    "published": "1993-08-07"
+  },
+  "ley-27010": {
+    "kind": "ley-reforma",
+    "label": "Ley 27010",
+    "title": "Nueva conformación del Consejo Directivo de Osiptel",
+    "published": "1998-12-08"
+  },
+  "ley-28278": {
+    "kind": "ley-reforma",
+    "label": "Ley 28278",
+    "title": "Ley de Radio y Televisión",
+    "published": "2004-07-16"
+  },
+  "ley-28737": {
+    "kind": "ley-reforma",
+    "label": "Ley 28737",
+    "title": "Concesión única para los servicios públicos",
+    "published": "2006-05-18"
+  },
+  "ley-29904": {
+    "kind": "ley-reforma",
+    "label": "Ley 29904",
+    "title": "Banda ancha y aporte al fondo de inversión",
+    "published": "2012-07-20"
+  },
+  "ley-30114": {
+    "kind": "ley-reforma",
+    "label": "Ley 30114",
+    "title": "Precios de los servicios de valor añadido",
+    "published": "2013-12-02"
+  },
+  "dleg-1277": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1277",
+    "title": "Comunicaciones malintencionadas a centrales de emergencia",
+    "published": "2016-12-23"
+  },
+  "dleg-1478": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1478",
+    "title": "Espectro temporal en la emergencia sanitaria",
+    "published": "2020-05-08"
+  },
+  "dleg-1479": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1479",
+    "title": "Centrales de emergencia: nuevas infracciones",
+    "published": "2020-05-08"
+  },
+  "ley-31761": {
+    "kind": "ley-reforma",
+    "label": "Ley 31761",
+    "title": "Compensación por interrupción del servicio",
+    "published": "2023-06-04"
+  },
+  "dleg-1627": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1627",
+    "title": "Otras formas de retribución por el espectro",
+    "published": "2024-08-17"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "art-87",
+  "label": "Artículo 87",
+  "heading": {
+    "text": "Servicio de emisiones de frecuencia patrón y de señales horarias",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "El servicio de emisiones de frecuencia patrón y de señales horarias se emplea para la transmisión de frecuencias específicas o de señales horarias o de ambas, cuando éstas son de reconocida y elevada precisión. Los fines a los que están destinados son científicos, técnicos y actividades similares relacionadas con la operación de estaciones radioeléctricas."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

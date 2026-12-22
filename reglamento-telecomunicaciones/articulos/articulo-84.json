@@ -1,0 +1,19 @@
+{
+  "id": "art-84",
+  "label": "Artículo 84",
+  "heading": {
+    "text": "Servicio de operaciones espaciales",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "El servicio de operaciones espaciales es el servicio de radiocomunicación que concierne exclusivamente al funcionamiento de los vehículos espaciales, en particular el seguimiento espacial, la telemedida espacial y el telemando espacial. Estas funciones son normalmente realizadas dentro del servicio en el que funcione la estación espacial."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

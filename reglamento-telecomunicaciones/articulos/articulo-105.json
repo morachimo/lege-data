@@ -1,0 +1,20 @@
+{
+  "id": "art-105",
+  "label": "Artículo 105",
+  "heading": {
+    "text": "Principio de igualdad de acceso",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "La interconexión de las redes de los servicios públicos de telecomunicaciones debe realizarse de acuerdo con el principio de igualdad de acceso, en virtud del cual los operadores de servicios públicos de telecomunicaciones están obligados a interconectarse, acordando aspectos técnicos, económicos, tarifarios, de mercado de servicios y otros, en condiciones de igualdad para todo operador de servicios de la misma naturaleza que lo solicite.",
+        "La red de los servicios públicos de telecomunicaciones no necesariamente debe estar interconectada a las redes privadas de telecomunicaciones. Está prohibida la interconexión de servicios privados entre sí."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

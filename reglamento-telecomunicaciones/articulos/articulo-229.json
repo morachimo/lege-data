@@ -1,0 +1,32 @@
+{
+  "id": "art-229",
+  "label": "Artículo 229",
+  "heading": {
+    "text": "Tasa por explotación comercial del servicio",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "Los titulares de concesiones pagarán por concepto de la explotación comercial de los servicios de telecomunicaciones, una tasa anual equivalente a medio por ciento (0,5%) de sus ingresos brutos facturados y percibidos anualmente.",
+        "En el caso de servicios públicos de telecomunicaciones y para los fines de esta tasa, forma parte de la base de cálculo, los ingresos provenientes de las liquidaciones entre empresas por el tráfico internacional de entrada y salida del país.",
+        "Los operadores independientes, pagarán por concepto de la explotación comercial de los servicios de telecomunicaciones, una tasa anual equivalente a 0.2% de sus ingresos brutos facturados y percibidos anualmente en las áreas rurales y lugares considerados de preferente interés social."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2025-04-03",
+      "norm": "ds-005-2025-mtc",
+      "text": [
+        "Los titulares de concesiones pagarán por concepto de la explotación comercial de los servicios de telecomunicaciones, una tasa anual equivalente a medio por ciento (0,5%) de sus ingresos brutos facturados y percibidos anualmente.",
+        "En el caso de servicios públicos de telecomunicaciones y para los fines de esta tasa, forma parte de la base de cálculo, los ingresos provenientes de las liquidaciones entre empresas por el tráfico internacional de entrada y salida del país.",
+        "Los operadores independientes, pagarán por concepto de la explotación comercial de los servicios de telecomunicaciones, una tasa anual equivalente a 0.2% de sus ingresos brutos facturados y percibidos anualmente en las áreas rurales y lugares considerados de preferente interés social.",
+        "El Coeficiente de Pago de Expansión de Infraestructura y Mejora Tecnológica (CPEIMT) equivale al porcentaje de la tasa por explotación comercial del servicio de telecomunicaciones que puede ser utilizado para las medidas del régimen especial de acuerdo a lo establecido en el Reglamento del Decreto Legislativo Nº 1599, Decreto Legislativo para promover la innovación tecnológica, la reducción de brecha de infraestructura y de acceso a los servicios de telecomunicaciones o normas modificatorias, así como en la normativa sectorial que aprueba el Ministerio de Transportes y Comunicaciones en el marco de sus competencias."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

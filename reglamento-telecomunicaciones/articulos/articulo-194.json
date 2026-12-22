@@ -1,0 +1,29 @@
+{
+  "id": "art-194",
+  "label": "Artículo 194",
+  "heading": {
+    "text": "Plazo para solicitar la renovación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "El titular de una concesión presentará solicitud de renovación con una anticipación de un (1) año en relación al plazo de vencimiento; y para el caso de autorizaciones, el titular solicitará la renovación hasta el último día de vencimiento del plazo de la autorización otorgada.",
+        "El contrato de concesión podrá contemplar plazos especiales para solicitar la renovación. En tales casos se aplicarán dichos plazos."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2026-11-26",
+      "norm": "ds-020-2026-mtc",
+      "text": [
+        "El titular de una autorización presenta la solicitud de renovación hasta el último día de vencimiento del plazo de la autorización otorgada.",
+        "En el caso de concesiones, se aplican los plazos establecidos en el respectivo contrato de concesión para solicitar la renovación."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

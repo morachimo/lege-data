@@ -1,0 +1,28 @@
+{
+  "id": "art-33",
+  "label": "Artículo 33",
+  "heading": {
+    "text": "Redes propias para el valor añadido",
+    "official": false,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1993-05-07",
+      "norm": "original",
+      "text": [
+        "Los servicios de valor añadido que requieren de redes propias de telecomunicaciones, distintas a los de los servicios portadores o teleservicios requerirán expresa autorización del Ministerio de Transportes, Comunicaciones, Vivienda y Construcción."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2007-07-05",
+      "norm": "ley-28737",
+      "text": [
+        "La instalación y operación de redes propias que se requieran para brindar los servicios de valor añadido, distintas a los de los servicios portadores o teleservicios o de difusión, requerirá expresa autorización del titular del Sector o de la dependencia que éste delegue. El procedimiento para obtener dicha autorización se sujeta al silencio administrativo positivo si las redes únicamente utilizan medio físico, y se sujeta al silencio administrativo negativo motivado, si las redes utilizan medio radioeléctrico."
+      ],
+      "checked": "2026-12-22",
+      "note": "Los cambios de la Ley 28737 rigen desde el día siguiente a la publicación del texto único ordenado del reglamento, el 4 de julio de 2007."
+    }
+  ]
+}

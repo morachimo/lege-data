@@ -1,0 +1,19 @@
+{
+  "id": "art-50",
+  "label": "Artículo 50",
+  "heading": {
+    "text": "Definición del servicio móvil aeronáutico",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "El servicio móvil aeronáutico, es el servicio prestado entre estaciones fijas aeronáuticas con estaciones móviles y portátiles en aeronaves en vuelo o que realizan maniobras en aeropuertos, así como entre éstas y las estaciones portátiles del personal de los aeropuertos a cargo del control del tráfico aéreo."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

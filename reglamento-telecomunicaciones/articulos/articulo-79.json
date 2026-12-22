@@ -1,0 +1,22 @@
+{
+  "id": "art-79",
+  "label": "Artículo 79",
+  "heading": {
+    "text": "Categorías",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "Los operadores del servicio de radioaficionados están categorizados en la forma siguiente:",
+        "1. Categoría novicio: Aquellos que están autorizados para operar estaciones de Clase “C”, en las siguientes bandas de servicios de radioaficionados: banda de 160, 80, 6 y 2 metros, y el segmento de la banda de 40 metros, comprendido entre 7100 y 7300 kHz y con las limitaciones que señale su Reglamento Específico.",
+        "2. Categoría intermedia: Aquellos que están autorizados para operar estaciones de Clase “B”, en las siguientes bandas del servicio de radioaficionados: banda de 160, 80, 40, 10, 6 y 2 metros, y los segmentos de las bandas de 20 metros, comprendidos entre 14000 y 14200 kHz, y de 15 metros comprendidos entre 21000 y 21250 kHz, y con las limitaciones que señale su Reglamento Específico.",
+        "3. Categoría superior: Aquellos que están autorizados para operar estaciones de Clase “A” en todas las bandas asignadas al servicio de radioaficionados y con las limitaciones que señale su Reglamento Específico."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

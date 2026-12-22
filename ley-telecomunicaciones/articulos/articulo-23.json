@@ -1,0 +1,27 @@
+{
+  "id": "art-23",
+  "label": "Artículo 23",
+  "heading": {
+    "text": "Una sola radiodifusora por banda y localidad",
+    "official": false,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1993-05-07",
+      "norm": "original",
+      "text": [
+        "Una misma persona natural o jurídica no podrá ser titular de autorizaciones y licencias de más de una estación de radiodifusión en la misma banda de frecuencia por localidad. Esta misma restricción opera en relación a los accionistas de una empresa concesionaria.",
+        "Se considera como una sola persona jurídica, a dos o más personas jurídicas que tengan como accionista, asociado, director o gerente común a una misma persona natural, pariente de ésta dentro del cuarto grado de consanguinidad o segundo de afinidad."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2004-11-13",
+      "norm": "ley-28278",
+      "text": [],
+      "checked": "2026-12-22",
+      "note": "Rige desde los 120 días de publicada la Ley 28278, de Radio y Televisión."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "art-128",
+  "label": "Artículo 128",
+  "heading": {
+    "text": "Permisos para estaciones radioeléctricas utilizadas en forma no exclusiva para aplicaciones punto a punto",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "Las estaciones radioeléctricas de redes portadoras locales, de larga distancia nacional y las estaciones radioeléctricas destinadas a enlazar las estaciones base de un servicio público final que son utilizadas en forma no exclusiva para aplicaciones punto a punto, deberán contar con permiso de instalación y operación emitido mediante resolución del órgano competente del Ministerio. En todos los casos, el Ministerio realizará la asignación de las frecuencias teniendo en cuenta mecanismos de reutilización, mientras sea técnicamente factible.",
+        "Las licencias de operación no son aplicables para la prestación de los servicios públicos de telecomunicaciones."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

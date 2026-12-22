@@ -1,0 +1,30 @@
+{
+  "id": "art-63",
+  "label": "Artículo 63",
+  "heading": {
+    "text": "Homologación de equipos conectados a la red",
+    "official": false,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1993-05-07",
+      "norm": "original",
+      "text": [
+        "Todo equipo o aparato que haya de conectarse a una red para prestar cualquier tipo de servicio deberá contar con el correspondiente certificado de homologación, otorgado por el Ministerio de Transportes, Comunicaciones, Vivienda y Construcción, con el objeto de garantizar el correcto funcionamiento de la red y la seguridad del usuario."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2007-07-05",
+      "norm": "ley-28737",
+      "text": [
+        "Todo equipo o aparato que haya de conectarse a una red pública para prestar cualquier tipo de servicio o se utilice para realizar emisiones radioeléctricas, deberá contar con el correspondiente certificado de homologación, de acuerdo con las condiciones y plazos establecidos en el Reglamento, otorgado por el Ministerio de Transportes y Comunicaciones, con el objeto de garantizar el correcto funcionamiento de la red y la seguridad del usuario, así como evitar interferencias a otros servicios de telecomunicaciones. El Ministerio podrá exceptuar los casos en que no se requiere la homologación, previo informe favorable de la dirección general correspondiente.",
+        "El procedimiento para obtener el certificado de homologación, permisos de internamiento y/o el registro de casa comercializadora de equipos de telecomunicaciones se sujeta al silencio administrativo positivo, salvo que los equipos y/o aparatos realicen emisiones radioeléctricas. En cualquiera de estos supuestos, el plazo del procedimiento, es de treinta (30) días hábiles.",
+        "El Ministerio se encuentra facultado al cobro por derecho de trámite para el otorgamiento del certificado de homologación cuyo monto será determinado en el Reglamento."
+      ],
+      "checked": "2026-12-22",
+      "note": "Los cambios de la Ley 28737 rigen desde el día siguiente a la publicación del texto único ordenado del reglamento, el 4 de julio de 2007."
+    }
+  ]
+}

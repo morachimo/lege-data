@@ -1,0 +1,19 @@
+{
+  "id": "art-42",
+  "label": "Artículo 42",
+  "heading": {
+    "text": "Definición del servicio fijo",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "El servicio fijo, es aquel servicio prestado por redes o sistemas instalados en puntos fijos."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

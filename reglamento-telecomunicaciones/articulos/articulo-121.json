@@ -1,0 +1,27 @@
+{
+  "id": "art-121",
+  "label": "Artículo 121",
+  "heading": {
+    "text": "Régimen de concesión",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "Los servicios portadores, finales y de difusión de carácter público, se prestan bajo el régimen de concesión, la cual se otorga previo cumplimiento de los requisitos y trámites que establecen la Ley y el Reglamento y se perfecciona por contrato escrito aprobado por el Titular del Ministerio."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2025-03-28",
+      "norm": "ds-004-2025-mtc",
+      "text": [
+        "Los servicios portadores, finales y de difusión de carácter público, se prestan bajo el régimen de concesión, la cual se otorga previo cumplimiento de los requisitos y trámites que establecen la Ley y el Reglamento y se perfecciona por contrato escrito aprobado por el Titular del Ministerio. Por normativa especial del sector, pueden contemplarse requisitos y trámites diferenciados para el otorgamiento de concesiones para la prestación de servicios públicos de telecomunicaciones, en atención a los objetivos específicos de la normativa especial."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

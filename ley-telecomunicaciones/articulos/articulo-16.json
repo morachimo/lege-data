@@ -1,0 +1,19 @@
+{
+  "id": "art-16",
+  "label": "Artículo 16",
+  "heading": {
+    "text": "Libre compra de los equipos terminales",
+    "official": false,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1993-05-07",
+      "norm": "original",
+      "text": [
+        "Los equipos terminales a utilizarse podrán ser adquiridos libremente por los usuarios a la entidad explotadora del servicio o a otra entidad, siempre que reúnan las condiciones de conexión óptima a la red."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

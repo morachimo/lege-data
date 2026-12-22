@@ -1,0 +1,19 @@
+{
+  "id": "art-32",
+  "label": "Artículo 32",
+  "heading": {
+    "text": "Señales transportadas por el sistema portador",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "Las señales transportadas por el sistema portador deberán cumplir con las normas técnicas nacionales aprobadas por el Ministerio, según el servicio de que se trate."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

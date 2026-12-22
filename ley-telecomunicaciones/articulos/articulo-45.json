@@ -1,0 +1,31 @@
+{
+  "id": "art-45",
+  "label": "Artículo 45",
+  "heading": {
+    "text": "Servicios excluidos de la clasificación",
+    "official": false,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1993-05-07",
+      "norm": "original",
+      "text": [
+        "Quedan exceptuados de la clasificación, de servicios de la presente Ley, las telecomunicaciones instaladas dentro de un mismo inmueble que no utilizan el espectro radioeléctrico y no tienen conexión con redes exteriores.",
+        "Quedan también excluidos de la clasificación, aquellos servicios cuyos equipos que, utilizando el espectro radioeléctrico, no transmiten en una potencia superior a la señalada en el Reglamento."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2007-07-05",
+      "norm": "ley-28737",
+      "text": [
+        "Quedan exceptuadas de la clasificación de servicios de la presente Ley, las telecomunicaciones instaladas dentro de un mismo inmueble que no utilizan el espectro radioeléctrico.",
+        "Quedan también excluidos de la clasificación, aquellos servicios cuyos equipos, utilizando el espectro radioeléctrico, transmiten con una potencia no superior a la establecida por resolución ministerial debidamente motivada.",
+        "Excepcionalmente, el Ministerio mediante resolución ministerial podrá determinar, los servicios que encontrándose dentro de la clasificación, no requieren de concesión, autorización, permiso o licencia, así como de la correspondiente asignación de espectro. En tales casos, el titular del Sector o la dependencia a la que éste delegue podrá establecer las características técnicas de operación."
+      ],
+      "checked": "2026-12-22",
+      "note": "Los cambios de la Ley 28737 rigen desde el día siguiente a la publicación del texto único ordenado del reglamento, el 4 de julio de 2007."
+    }
+  ]
+}

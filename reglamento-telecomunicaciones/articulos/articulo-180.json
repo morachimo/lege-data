@@ -1,0 +1,26 @@
+{
+  "id": "art-180",
+  "label": "Artículo 180",
+  "heading": {
+    "text": "Requisitos",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "Para obtener autorización para establecer teleservicios privados, se requiere presentar solicitud al Ministerio, acompañando la siguiente información y documentación:",
+        "1. En el caso de personas jurídicas, copia del testimonio de constitución inscrito conforme a ley o del instrumento que corresponda tratándose de empresas extranjeras, certificado de vigencia de poder de su representante legal con una antigüedad no mayor de tres (3) meses, y copia de su documento de identidad. Tratándose de personas naturales, copia del documento de identidad.",
+        "2. Datos del solicitante, según formulario que le será proporcionado por el órgano competente del Ministerio.",
+        "3. Perfil del proyecto técnico del servicio a instalar, de acuerdo al formato que proporcione el órgano competente del Ministerio. Dicho perfil estará autorizado por un ingeniero colegiado hábil de la especialidad.",
+        "4. Copia simple de las tarjetas de propiedad de vehículos terrestres y matrículas de embarcaciones y aeronaves, cuando se trate de servicios de radiocomunicación móviles terrestre, marítimo y aeronáutico, respectivamente.",
+        "5. Pago por derecho de trámite.",
+        "6. Otros requisitos que se establezcan en el Reglamento Específico y normas que expida el Ministerio.",
+        "Para el caso del servicio de radioaficionados los requisitos serán los previstos en su Reglamento Específico."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

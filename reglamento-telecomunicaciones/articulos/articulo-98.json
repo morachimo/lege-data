@@ -1,0 +1,19 @@
+{
+  "id": "art-98",
+  "label": "Artículo 98",
+  "heading": {
+    "text": "Servicio de circuito cerrado de televisión",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "El servicio de circuito cerrado de televisión es un servicio privado de difusión, que consiste en la transmisión de señales en banda base de televisión a través de medios físicos u ondas radioeléctricas, cuando el caso lo requiera, utilizando bandas exclusivas para el transporte de la señal. Si para este servicio se requiere utilizar potencias superiores a diez milivatios (10mW) en antena (potencia efectiva irradiada), es preciso obtener autorización para el uso del espectro radioeléctrico."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

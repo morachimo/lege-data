@@ -1,0 +1,702 @@
+{
+  "id": "reglamento-telecomunicaciones",
+  "title": "Reglamento General de la Ley de Telecomunicaciones",
+  "subtitle": "Decreto Supremo 020-2007-MTC",
+  "published": "2007-07-04",
+  "inForce": "2007-07-05",
+  "checked": "2026-12-22",
+  "regulates": "ley-telecomunicaciones",
+  "about": "Este es el texto único ordenado de 2007. No incluye el decreto que lo aprobó, el glosario ni los anexos con los coeficientes del canon.",
+  "structure": [
+    {
+      "id": "titulo-preliminar",
+      "kind": "titulo",
+      "label": "Título preliminar",
+      "heading": "Normas preliminares",
+      "articles": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    {
+      "id": "seccion-1",
+      "kind": "seccion",
+      "label": "Sección primera",
+      "heading": "De las normas generales",
+      "articles": [
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20"
+      ]
+    },
+    {
+      "id": "seccion-2",
+      "kind": "seccion",
+      "label": "Sección segunda",
+      "heading": "De los servicios de telecomunicaciones",
+      "children": [
+        {
+          "id": "seccion-2-titulo-1",
+          "kind": "titulo",
+          "label": "Título I",
+          "heading": "De la clasificación general",
+          "articles": [
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26",
+            "27",
+            "28",
+            "29"
+          ]
+        },
+        {
+          "id": "seccion-2-titulo-2",
+          "kind": "titulo",
+          "label": "Título II",
+          "heading": "De los servicios portadores",
+          "articles": [
+            "30",
+            "31",
+            "32",
+            "33",
+            "34",
+            "35",
+            "36",
+            "37",
+            "38",
+            "39",
+            "40"
+          ]
+        },
+        {
+          "id": "seccion-2-titulo-3",
+          "kind": "titulo",
+          "label": "Título III",
+          "heading": "De los teleservicios o servicios finales",
+          "children": [
+            {
+              "id": "seccion-2-titulo-3-cap-1",
+              "kind": "capitulo",
+              "label": "Subtítulo I",
+              "heading": "De la clasificación",
+              "articles": [
+                "41",
+                "42",
+                "43",
+                "44",
+                "45",
+                "46",
+                "47",
+                "48",
+                "49",
+                "50",
+                "51",
+                "52"
+              ]
+            },
+            {
+              "id": "seccion-2-titulo-3-cap-2",
+              "kind": "capitulo",
+              "label": "Subtítulo II",
+              "heading": "De los teleservicios públicos",
+              "articles": [
+                "53",
+                "54",
+                "55",
+                "56",
+                "57",
+                "58",
+                "59",
+                "60",
+                "61",
+                "62",
+                "63",
+                "64",
+                "65",
+                "66",
+                "67",
+                "68",
+                "69"
+              ]
+            },
+            {
+              "id": "seccion-2-titulo-3-cap-3",
+              "kind": "capitulo",
+              "label": "Subtítulo III",
+              "heading": "De los teleservicios privados",
+              "children": [
+                {
+                  "id": "seccion-2-titulo-3-cap-3-subcap-1",
+                  "kind": "subcapitulo",
+                  "label": "Capítulo I",
+                  "heading": "De los teleservicios privados que utilizan medios alámbricos u ópticos",
+                  "articles": [
+                    "71",
+                    "72"
+                  ]
+                },
+                {
+                  "id": "seccion-2-titulo-3-cap-3-subcap-2",
+                  "kind": "subcapitulo",
+                  "label": "Capítulo II",
+                  "heading": "De los teleservicios privados que no utilizan medios alámbricos u ópticos",
+                  "articles": [
+                    "73",
+                    "74",
+                    "75",
+                    "76",
+                    "77",
+                    "78",
+                    "79",
+                    "80",
+                    "81",
+                    "82",
+                    "83",
+                    "84",
+                    "85",
+                    "86",
+                    "87",
+                    "88",
+                    "89",
+                    "90",
+                    "91"
+                  ]
+                }
+              ],
+              "articles": [
+                "70"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "seccion-2-titulo-4",
+          "kind": "titulo",
+          "label": "Título IV",
+          "heading": "De los servicios de difusión",
+          "children": [
+            {
+              "id": "seccion-2-titulo-4-cap-1",
+              "kind": "capitulo",
+              "label": "Subtítulo I",
+              "heading": "De los servicios públicos de difusión",
+              "articles": [
+                "94",
+                "95",
+                "96"
+              ]
+            },
+            {
+              "id": "seccion-2-titulo-4-cap-2",
+              "kind": "capitulo",
+              "label": "Subtítulo II",
+              "heading": "De los servicios privados de difusión",
+              "articles": [
+                "97",
+                "98"
+              ]
+            }
+          ],
+          "articles": [
+            "92",
+            "93"
+          ]
+        },
+        {
+          "id": "seccion-2-titulo-5",
+          "kind": "titulo",
+          "label": "Título V",
+          "heading": "De los servicios de valor añadido",
+          "articles": [
+            "99",
+            "100",
+            "101",
+            "102"
+          ]
+        },
+        {
+          "id": "seccion-2-titulo-6",
+          "kind": "titulo",
+          "label": "Título VI",
+          "heading": "De las normas generales de interconexión de las redes de servicios públicos de telecomunicaciones",
+          "articles": [
+            "103",
+            "104",
+            "105",
+            "106",
+            "107",
+            "108",
+            "109"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seccion-3",
+      "kind": "seccion",
+      "label": "Sección tercera",
+      "heading": "De las concesiones, autorizaciones, permisos y licencias y del espectro radioeléctrico",
+      "children": [
+        {
+          "id": "seccion-3-titulo-1",
+          "kind": "titulo",
+          "label": "Título I",
+          "heading": "De las disposiciones comunes",
+          "articles": [
+            "110",
+            "111",
+            "112",
+            "113",
+            "114",
+            "115",
+            "116",
+            "117",
+            "118",
+            "119",
+            "120",
+            "120-a"
+          ]
+        },
+        {
+          "id": "seccion-3-titulo-2",
+          "kind": "titulo",
+          "label": "Título II",
+          "heading": "De las concesiones",
+          "children": [
+            {
+              "id": "seccion-3-titulo-2-cap-1",
+              "kind": "capitulo",
+              "label": "Subtítulo I",
+              "heading": "Del Otorgamiento de Concesión Única",
+              "children": [
+                {
+                  "id": "seccion-3-titulo-2-cap-1-subcap-1",
+                  "kind": "subcapitulo",
+                  "label": "Capítulo I",
+                  "heading": "Procedimiento para el otorgamiento de concesión única",
+                  "articles": [
+                    "144",
+                    "145",
+                    "146",
+                    "147",
+                    "148",
+                    "149",
+                    "150",
+                    "151",
+                    "152"
+                  ]
+                },
+                {
+                  "id": "seccion-3-titulo-2-cap-1-subcap-2",
+                  "kind": "subcapitulo",
+                  "label": "Capítulo II",
+                  "heading": "Del contrato de concesión única",
+                  "articles": [
+                    "153",
+                    "154"
+                  ]
+                },
+                {
+                  "id": "seccion-3-titulo-2-cap-1-subcap-3",
+                  "kind": "subcapitulo",
+                  "label": "Capítulo III",
+                  "heading": "Del registro de servicios públicos de telecomunicaciones",
+                  "articles": [
+                    "155",
+                    "156",
+                    "157",
+                    "158"
+                  ]
+                }
+              ],
+              "articles": [
+                "143"
+              ]
+            },
+            {
+              "id": "seccion-3-titulo-2-cap-2",
+              "kind": "capitulo",
+              "label": "Subtítulo II",
+              "heading": "Del otorgamiento de la concesión mediante concurso público de ofertas",
+              "articles": [
+                "159",
+                "159-a",
+                "159-b",
+                "160",
+                "161",
+                "162",
+                "163"
+              ]
+            },
+            {
+              "id": "seccion-3-titulo-2-cap-3",
+              "kind": "capitulo",
+              "label": "Subtítulo III",
+              "heading": "Del Otorgamiento de Concesión para operador independiente",
+              "articles": [
+                "164",
+                "165",
+                "166"
+              ]
+            }
+          ],
+          "articles": [
+            "121",
+            "122",
+            "123",
+            "124",
+            "125",
+            "126",
+            "127",
+            "128",
+            "129",
+            "130",
+            "131",
+            "132",
+            "133",
+            "134",
+            "135",
+            "136",
+            "137",
+            "138",
+            "139",
+            "139-a",
+            "139-b",
+            "139-c",
+            "140",
+            "140-a",
+            "141",
+            "142",
+            "142-a"
+          ]
+        },
+        {
+          "id": "seccion-3-titulo-3",
+          "kind": "titulo",
+          "label": "Título III",
+          "heading": "De las autorizaciones",
+          "children": [
+            {
+              "id": "seccion-3-titulo-3-cap-1",
+              "kind": "capitulo",
+              "label": "Subtítulo I",
+              "heading": "De las autorizaciones para servicios de difusión privados",
+              "articles": [
+                "179"
+              ]
+            },
+            {
+              "id": "seccion-3-titulo-3-cap-2",
+              "kind": "capitulo",
+              "label": "Subtítulo II",
+              "heading": "De las autorizaciones para teleservicios privados",
+              "articles": [
+                "180"
+              ]
+            },
+            {
+              "id": "seccion-3-titulo-3-cap-3",
+              "kind": "capitulo",
+              "label": "Subtítulo III",
+              "heading": "De las autorizaciones para servicios de radioaficionados",
+              "articles": [
+                "181"
+              ]
+            }
+          ],
+          "articles": [
+            "167",
+            "168",
+            "169",
+            "170",
+            "171",
+            "172",
+            "173",
+            "173-a",
+            "174",
+            "175",
+            "176",
+            "177",
+            "178"
+          ]
+        },
+        {
+          "id": "seccion-3-titulo-4",
+          "kind": "titulo",
+          "label": "Título IV",
+          "heading": "De los permisos",
+          "articles": [
+            "182",
+            "183",
+            "184"
+          ]
+        },
+        {
+          "id": "seccion-3-titulo-5",
+          "kind": "titulo",
+          "label": "Título V",
+          "heading": "De las licencias",
+          "articles": [
+            "185",
+            "186",
+            "187",
+            "188"
+          ]
+        },
+        {
+          "id": "seccion-3-titulo-6",
+          "kind": "titulo",
+          "label": "Título VI",
+          "heading": "Del registro para servicio de valor añadido",
+          "articles": [
+            "189",
+            "190",
+            "191",
+            "192"
+          ]
+        },
+        {
+          "id": "seccion-3-titulo-7",
+          "kind": "titulo",
+          "label": "Título VII",
+          "heading": "De las renovaciones",
+          "articles": [
+            "193",
+            "194",
+            "195",
+            "196",
+            "197",
+            "198"
+          ]
+        },
+        {
+          "id": "seccion-3-titulo-8",
+          "kind": "titulo",
+          "label": "Título VIII",
+          "heading": "Del espectro radioeléctrico",
+          "children": [
+            {
+              "id": "seccion-3-titulo-8-cap-1",
+              "kind": "capitulo",
+              "label": "Subtítulo I",
+              "heading": "Del uso del espectro radioeléctrico",
+              "articles": [
+                "199",
+                "200",
+                "201",
+                "202",
+                "203",
+                "204",
+                "205",
+                "206",
+                "207",
+                "207-a",
+                "208",
+                "209",
+                "210",
+                "211",
+                "212",
+                "213",
+                "214",
+                "215",
+                "216",
+                "217",
+                "218",
+                "219",
+                "220",
+                "221"
+              ]
+            },
+            {
+              "id": "seccion-3-titulo-8-cap-2",
+              "kind": "capitulo",
+              "label": "Subtítulo II",
+              "heading": "Del control del espectro radioeléctrico",
+              "articles": [
+                "222",
+                "223",
+                "224",
+                "225",
+                "226"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "seccion-3-titulo-9",
+          "kind": "titulo",
+          "label": "Título IX",
+          "heading": "De los derechos tasas y canon",
+          "children": [
+            {
+              "id": "seccion-3-titulo-9-cap-1",
+              "kind": "capitulo",
+              "label": "Subtítulo I",
+              "heading": "De los derechos de concesión y autorización",
+              "articles": [
+                "227",
+                "228"
+              ]
+            },
+            {
+              "id": "seccion-3-titulo-9-cap-2",
+              "kind": "capitulo",
+              "label": "Subtítulo II",
+              "heading": "De la tasa por explotación comercial del servicio",
+              "articles": [
+                "229",
+                "230"
+              ]
+            },
+            {
+              "id": "seccion-3-titulo-9-cap-3",
+              "kind": "capitulo",
+              "label": "Subtítulo III",
+              "heading": "Del canon por la utilización del espectro radioeléctrico",
+              "articles": [
+                "231",
+                "232",
+                "233",
+                "234",
+                "235",
+                "236",
+                "237"
+              ]
+            },
+            {
+              "id": "seccion-3-titulo-9-cap-4",
+              "kind": "capitulo",
+              "label": "Subtítulo IV",
+              "heading": "Del derecho especial destinado al fondo de inversión en telecomunicaciones",
+              "articles": [
+                "238",
+                "239",
+                "240"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "seccion-3-titulo-10",
+          "kind": "titulo",
+          "label": "Título X",
+          "heading": "De la normalización y homologación de equipos y aparatos de telecomunicaciones",
+          "articles": [
+            "241",
+            "242",
+            "243",
+            "244",
+            "244-a",
+            "244-b",
+            "244-c",
+            "244-d",
+            "244-e",
+            "245",
+            "245-a",
+            "246"
+          ]
+        },
+        {
+          "id": "seccion-3-titulo-11",
+          "kind": "titulo",
+          "label": "Título XI",
+          "heading": "Del mercado de servicios",
+          "articles": [
+            "247",
+            "248",
+            "249",
+            "250",
+            "251",
+            "252",
+            "253",
+            "254",
+            "255",
+            "256"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seccion-4",
+      "kind": "seccion",
+      "label": "Sección cuarta",
+      "heading": "De las infracciones y sanciones",
+      "articles": [
+        "257",
+        "258",
+        "259",
+        "260",
+        "261",
+        "262",
+        "263",
+        "264",
+        "265",
+        "266",
+        "267",
+        "268",
+        "269",
+        "270"
+      ]
+    },
+    {
+      "id": "seccion-5",
+      "kind": "seccion",
+      "label": "Sección quinta",
+      "heading": "De las tasas contables",
+      "articles": [
+        "271"
+      ]
+    },
+    {
+      "id": "disposicion-complementaria-finales",
+      "kind": "disposiciones",
+      "heading": "Disposiciones complementarias finales",
+      "disposiciones": [
+        "disposicion-complementaria-final-1",
+        "disposicion-complementaria-final-2",
+        "disposicion-complementaria-final-3",
+        "disposicion-complementaria-final-4",
+        "disposicion-complementaria-final-5",
+        "disposicion-complementaria-final-6",
+        "disposicion-complementaria-final-7",
+        "disposicion-complementaria-final-8",
+        "disposicion-complementaria-final-9",
+        "disposicion-complementaria-final-10",
+        "disposicion-complementaria-final-11",
+        "disposicion-complementaria-final-12",
+        "disposicion-complementaria-final-13",
+        "disposicion-complementaria-final-14",
+        "disposicion-complementaria-final-15",
+        "disposicion-complementaria-final-16",
+        "disposicion-complementaria-final-17",
+        "disposicion-complementaria-final-18"
+      ]
+    },
+    {
+      "id": "disposicion-complementaria-transitoriaes",
+      "kind": "disposiciones",
+      "heading": "Disposición complementaria transitoria",
+      "disposiciones": [
+        "disposicion-complementaria-transitoria-1"
+      ]
+    }
+  ]
+}

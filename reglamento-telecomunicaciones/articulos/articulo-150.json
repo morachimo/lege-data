@@ -1,0 +1,37 @@
+{
+  "id": "art-150",
+  "label": "Artículo 150",
+  "heading": {
+    "text": "Plazo para el otorgamiento de la concesión",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "El plazo para el otorgamiento de concesiones es de cincuenta (50) días hábiles, computados a partir de que la solicitud es admitida conforme a lo dispuesto en el artículo 145.",
+        "El cómputo de los plazos precitados, se suspenderá cuando:",
+        "1. Esté pendiente de cumplimiento algún requerimiento efectuado al solicitante.",
+        "2. Se efectúen observaciones a la solicitud de concesión a que se refiere el artículo 146.",
+        "Las suspensiones que se produzcan en aplicación de este artículo no sobrepasarán los plazos máximos fijados para el otorgamiento de la concesión."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2008-08-17",
+      "norm": "ds-024-2008-mtc",
+      "text": [
+        "El plazo para el otorgamiento de concesiones es de cincuenta (50) días hábiles, computados a partir de que la solicitud es admitida conforme a lo dispuesto en el artículo 145.",
+        "El cómputo de los plazos precitados, se suspenderá cuando:",
+        "1. Esté pendiente de cumplimiento algún requerimiento efectuado al solicitante.",
+        "2. Se efectúen observaciones a la solicitud de concesión a que se refiere el artículo 146.",
+        "Tratándose de solicitudes de concesión cuyo plan de cobertura comprenda el ochenta por ciento (80%) del total de sus líneas fijas o móviles en servicio en áreas rurales y/o lugares de preferente interés social, el plazo para el otorgamiento de la concesión es de treinta (30) días hábiles, contados a partir de la admisión de la solicitud correspondiente. La evaluación del porcentaje antes señalado, estará a cargo de la Dirección General de Concesiones en Comunicaciones.",
+        "Las suspensiones que se produzcan en aplicación de este artículo no sobrepasarán los plazos máximos fijados para el otorgamiento de la concesión."
+      ],
+      "checked": "2026-12-22",
+      "note": "El Decreto Supremo 024-2008-MTC dio este texto al segundo párrafo del artículo. SPIJ no muestra la redacción anterior y lo coloca después del numeral 2."
+    }
+  ]
+}

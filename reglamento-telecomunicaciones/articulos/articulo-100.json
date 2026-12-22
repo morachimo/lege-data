@@ -1,0 +1,19 @@
+{
+  "id": "art-100",
+  "label": "Artículo 100",
+  "heading": {
+    "text": "Tráfico internacional",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "Los servicios de valor añadido sólo podrán cursar tráfico internacional a través de las redes de los concesionarios de los servicios portadores."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

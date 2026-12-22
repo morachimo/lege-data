@@ -1,0 +1,20 @@
+{
+  "id": "art-31",
+  "label": "Artículo 31",
+  "heading": {
+    "text": "Definición del sistema portador",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "El sistema portador es el conjunto de medios de transmisión y conmutación que constituyen una red abierta a nivel nacional o internacional que tienen la facultad de proporcionar la capacidad y calidad suficiente para el transporte de señales de telecomunicaciones y para la interconexión de los servicios públicos de telecomunicaciones.",
+        "La interconexión entre redes operadas por diferentes concesionarios de distintos servicios públicos de telecomunicaciones, dentro del ámbito de una misma área urbana, será materia de acuerdo entre las empresas prestadoras de las redes que se interconectan."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

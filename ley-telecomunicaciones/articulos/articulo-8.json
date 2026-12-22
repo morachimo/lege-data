@@ -1,0 +1,23 @@
+{
+  "id": "art-8",
+  "label": "Artículo 8",
+  "heading": {
+    "text": "Clases técnicas de servicios",
+    "official": false,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1993-05-07",
+      "norm": "original",
+      "text": [
+        "Las telecomunicaciones en el Perú técnicamente se orientan hacia el establecimiento de una Red Digital Integrada de Servicios y Sistemas. A este efecto los servicios de telecomunicaciones se clasifican en:",
+        "a) Servicios Portadores",
+        "b) Teleservicios o Servicios Finales",
+        "c) Servicios de Difusión",
+        "d) Servicios de Valor Añadido"
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

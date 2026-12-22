@@ -1,0 +1,19 @@
+{
+  "id": "art-234",
+  "label": "Artículo 234",
+  "heading": {
+    "text": "Publicación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "El Ministerio publicará oportunamente en el Diario Oficial El Peruano, los montos correspondientes al canon anual calculados en función del valor de la UIT vigente al uno (1) de enero de cada año."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

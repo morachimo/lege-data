@@ -1,0 +1,19 @@
+{
+  "id": "art-46",
+  "label": "Artículo 46",
+  "heading": {
+    "text": "Definición del servicio fijo por satélite",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "El servicio fijo por satélite es el servicio de radiocomunicación entre estaciones terrenas situadas en puntos fijos determinados, utilizando uno o más sistemas satelitales; en algunos casos este servicio incluye enlaces entre satélites."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

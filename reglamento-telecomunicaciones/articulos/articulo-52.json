@@ -1,0 +1,19 @@
+{
+  "id": "art-52",
+  "label": "Artículo 52",
+  "heading": {
+    "text": "Definición del servicio móvil por satélite",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "El servicio móvil por satélite es el servicio entre estaciones terrenas móviles con una o varias estaciones espaciales, o entre estaciones espaciales utilizadas por este servicio, o entre estaciones terrenas móviles por intermedio de una o varias estaciones espaciales."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

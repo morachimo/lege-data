@@ -1,0 +1,29 @@
+{
+  "id": "art-60",
+  "label": "Artículo 60",
+  "heading": {
+    "text": "Canon por el uso del espectro",
+    "official": false,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1993-05-07",
+      "norm": "original",
+      "text": [
+        "La utilización del espectro radioeléctrico dará lugar al pago de un canon que deberán satisfacer los titulares de estaciones radioeléctricas, emisoras y de las meramente receptoras que precisen de reserva radioeléctrica. El reglamento respectivo señalará los montos y formas de pago a propuesta del Ministerio de Transportes, Comunicaciones Vivienda y Construcción, los que serán aprobados mediante Decreto Supremo."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2020-05-09",
+      "norm": "dleg-1478",
+      "text": [
+        "La utilización del espectro radioeléctrico dará lugar al pago de un canon que deberán satisfacer los titulares de estaciones radioeléctricas, emisoras y de las meramente receptoras que precisen de reserva radioeléctrica. El reglamento respectivo señalará los montos y formas de pago a propuesta del Ministerio de Transportes y Comunicaciones, los que serán aprobados mediante Decreto Supremo.",
+        "Se exceptúa del pago del canon en los casos de asignación temporal de espectro radioeléctrico por casos de necesidad pública producto de la declaración de un estado de emergencia."
+      ],
+      "checked": "2026-12-22",
+      "note": "El texto único ordenado de 1993 no recoge este cambio. La norma modificó el Decreto Legislativo 702, la ley de origen, en el artículo que corresponde a este."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "art-212",
+  "label": "Artículo 212",
+  "heading": {
+    "text": "Operación de estaciones radioeléctricas sin afectar la calidad ni interferir otros servicios",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "Toda estación radioeléctrica operará sin afectar la calidad ni interferir otros servicios de radiocomunicaciones autorizados. En caso de interferencia perjudicial, el causante está obligado a suspender de inmediato sus operaciones hasta corregir la interferencia a satisfacción del Ministerio."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

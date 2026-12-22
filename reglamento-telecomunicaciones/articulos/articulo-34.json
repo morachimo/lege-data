@@ -1,0 +1,20 @@
+{
+  "id": "art-34",
+  "label": "Artículo 34",
+  "heading": {
+    "text": "Arrendamiento de circuitos",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "El arrendamiento de circuitos para comunicaciones de larga distancia nacional o internacional, para los demás servicios portadores, teleservicios, servicios de difusión y servicios de valor añadido, se efectuarán necesariamente a través de los servicios portadores otorgados en concesión.",
+        "Los teleservicios privados prestados por el Estado, pueden acceder directamente a los circuitos a través de satélites, mediante la utilización de segmentos espaciales debiendo solicitar la autorización de la Dirección de Gestión para el uso del segmento terrestre."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

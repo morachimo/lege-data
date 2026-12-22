@@ -1,0 +1,34 @@
+{
+  "id": "art-40",
+  "label": "Artículo 40",
+  "heading": {
+    "text": "Qué son los servicios públicos",
+    "official": false,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1993-05-07",
+      "norm": "original",
+      "text": [
+        "Serán considerados servicios públicos de telecomunicaciones aquellos servicios declarados como tales en el reglamento de este Ley, que estén a disposición del público en general y cuya utilización se efectúe a cambio del pago de una contraprestación. Su prestación será normada por la presente Ley y podrá ser reglamentada cuando por las características del servicio ello fuere necesario."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "1993-08-08",
+      "norm": "ds-021-93-tcc",
+      "text": [
+        "Serán considerados servicios públicos de telecomunicaciones aquellos servicios declarados como tales en el reglamento de este Ley, que estén a disposición del público en general y cuya utilización se efectúe a cambio del pago de una contraprestación. Su prestación será normada por la presente Ley y podrá ser reglamentada cuando por las características del servicio ello fuere necesario.",
+        "Los servicios portadores serán considerados necesariamente servicios públicos."
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "El párrafo que agregó el Decreto Supremo 021-93-TCC ya estaba en el artículo 43 del Decreto Legislativo 702, por la Ley 26206."
+    }
+  ]
+}

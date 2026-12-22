@@ -1,0 +1,31 @@
+{
+  "id": "art-12",
+  "label": "Artículo 12",
+  "heading": {
+    "text": "Aporte al fondo de inversión en telecomunicaciones",
+    "official": false,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1993-05-07",
+      "norm": "original",
+      "text": [
+        "Los operadores de servicios portadores en general y de servicios finales públicos, destinarán un porcentaje del monto total de su facturación anual, a un Fondo de Inversión de Telecomunicaciones que servirá exclusivamente para el financiamiento de servicios de telecomunicaciones en áreas rurales o en lugares considerados de preferente interés social.",
+        "El porcentaje sobre la facturación a que se hace referencia, será específicamente señalado por el reglamento de esta Ley.",
+        "El Organismo Supervisor de Inversión Privada en Telecomunicaciones administrará el fondo de inversión de telecomunicaciones, con autonomía frente a las otras actividades que a él competen.",
+        "Los proyectos para la aplicación de estos fondos serán seleccionados por el Organismo Supervisor de Inversión Privada en Telecomunicaciones y aprobados por el Ministerio de Transportes, Comunicaciones, Vivienda y Construcción, teniendo en cuenta los servicios previstos y priorizados por el Plan Nacional de Telecomunicaciones."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2012-07-21",
+      "norm": "ley-29904",
+      "text": [
+        "Los operadores de servicios portadores en general, de servicios finales públicos, del servicio público de distribución de radiodifusión por cable y del servicio público de valor añadido de conmutación de datos por paquetes (acceso a Internet), destinarán un porcentaje del monto total de su facturación anual, a un Fondo de Inversión de Telecomunicaciones que servirá exclusivamente para el financiamiento de servicios de telecomunicaciones en áreas rurales o en lugares de preferente interés social. El referido Fondo podrá financiar también redes de transporte de telecomunicaciones.",
+        "El porcentaje sobre la facturación a que se hace referencia, será específicamente señalado por el reglamento de esta Ley."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "art-52",
+  "label": "Artículo 52",
+  "heading": {
+    "text": "Contenido del contrato de concesión",
+    "official": false,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1993-05-07",
+      "norm": "original",
+      "text": [
+        "En todos los casos la concesión para prestar servicios públicos, deben indicar fundamentalmente:",
+        "a) El plazo de duración de la concesión.",
+        "b) Plan mínimo de expansión del servicio.",
+        "c) Los casos específicos en que puede permitirse la subcontratación.",
+        "d) Area de cobertura del servicio.",
+        "e) Compatibilidad de las distintas generaciones de equipos terminales que, una vez homologados, pueden conectarse.",
+        "f) Garantía que debe ofrecer para asegurar el secreto de las comunicaciones.",
+        "g) Tarifas.",
+        "h) Plazos para la instalación del servicio.",
+        "i) Características y procedimientos que ha de seguirse para conectar al servicio los terminales homologados a través de los puntos de conexión o de los puntos de terminación de la red correspondiente.",
+        "j) Obligación en su caso, de prestar servicio integrados en su área de influencia.",
+        "k) Condiciones de calidad del servicio.",
+        "l) Reglas de interconexión de servicio.",
+        "m) Causas de término de la concesión."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2007-07-05",
+      "norm": "ley-28737",
+      "text": [
+        "El contrato de concesión única contendrá los derechos y obligaciones de los concesionarios, causales de terminación, el plazo de la concesión, entre otros aspectos que establezca el Reglamento."
+      ],
+      "checked": "2026-12-22",
+      "note": "Los cambios de la Ley 28737 rigen desde el día siguiente a la publicación del texto único ordenado del reglamento, el 4 de julio de 2007."
+    }
+  ]
+}

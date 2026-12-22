@@ -1,0 +1,19 @@
+{
+  "id": "art-209",
+  "label": "Artículo 209",
+  "heading": {
+    "text": "Bandas para servicios públicos",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "Los servicios públicos de telecomunicaciones que emplean estaciones radioeléctricas, tienen bandas de frecuencias específicas atribuidas en el PNAF."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}
