@@ -1,0 +1,217 @@
+{
+  "id": "norma-iv",
+  "label": "Norma IV",
+  "heading": {
+    "text": "Principio de legalidad - reserva de la ley",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1996-04-22",
+      "norm": "original",
+      "text": [
+        "Sólo por Ley o por Decreto Legislativo, en caso de delegación, se puede:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "norma-iv-inc-a",
+      "label": "Inciso a",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "a) Crear, modificar y suprimir tributos; señalar el hecho generador de la obligación tributaria, la base para su cálculo y la alícuota; el acreedor tributario; el deudor tributario y el agente de retención o percepción, sin perjuicio de lo establecido en el Artículo 10;"
+          ]
+        },
+        {
+          "from": "2000-08-01",
+          "norm": "ley-27335",
+          "text": [
+            "a) Crear, modificar y suprimir tributos; señalar el hecho generador de la obligación tributaria, la base para su cálculo y la alícuota; el acreedor tributario; el deudor tributario y el agente de retención o percepción, sin perjuicio de lo establecido en el Artículo 10;"
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "a) Crear, modificar y suprimir tributos; señalar el hecho generador de la obligación tributaria, la base para su cálculo y la alícuota; el acreedor tributario; el deudor tributario y el agente de retención o percepción, sin perjuicio de lo establecido en el Artículo 10;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "norma-iv-inc-b",
+      "label": "Inciso b",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "b) Conceder exoneraciones y otros beneficios tributarios;"
+          ]
+        },
+        {
+          "from": "2000-08-01",
+          "norm": "ley-27335",
+          "text": [
+            "b) Conceder exoneraciones y otros beneficios tributarios;"
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "b) Conceder exoneraciones y otros beneficios tributarios;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "norma-iv-inc-c",
+      "label": "Inciso c",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "c) Normar los procedimientos jurisdiccionales, así como los administrativos en cuanto a derechos o garantías del deudor tributario;"
+          ]
+        },
+        {
+          "from": "2000-08-01",
+          "norm": "ley-27335",
+          "text": [
+            "c) Normar los procedimientos jurisdiccionales, así como los administrativos en cuanto a derechos o garantías del deudor tributario;"
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "c) Normar los procedimientos jurisdiccionales, así como los administrativos en cuanto a derechos o garantías del deudor tributario;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "norma-iv-inc-d",
+      "label": "Inciso d",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "d) Definir las infracciones y establecer sanciones;"
+          ]
+        },
+        {
+          "from": "2000-08-01",
+          "norm": "ley-27335",
+          "text": [
+            "d) Definir las infracciones y establecer sanciones;"
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "d) Definir las infracciones y establecer sanciones;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "norma-iv-inc-e",
+      "label": "Inciso e",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "e) Establecer privilegios, preferencias y garantías para la deuda tributaria; y,"
+          ]
+        },
+        {
+          "from": "2000-08-01",
+          "norm": "ley-27335",
+          "text": [
+            "e) Establecer privilegios, preferencias y garantías para la deuda tributaria; y,"
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "e) Establecer privilegios, preferencias y garantías para la deuda tributaria; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "norma-iv-inc-f",
+      "label": "Inciso f",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "f) Normar formas de extinción de la obligación tributaria distintas a las establecidas en este Código."
+          ]
+        },
+        {
+          "from": "2000-08-01",
+          "norm": "ley-27335",
+          "text": [
+            "f) Normar formas de extinción de la obligación tributaria distintas a las establecidas en este Código."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "f) Normar formas de extinción de la obligación tributaria distintas a las establecidas en este Código."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "norma-iv-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1996-04-22",
+        "norm": "original",
+        "text": [
+          "Los Gobiernos Locales, mediante Ordenanza, pueden crear, modificar y suprimir sus contribuciones, arbitrios, derechos y licencias o exonerar de ellos, dentro de su jurisdicción y con los límites que señala la Ley.",
+          "Mediante Decreto Supremo refrendado por el Ministro de Economía y Finanzas se regula las tarifas arancelarias.",
+          "Por Decreto Supremo expedido con el voto aprobatorio del Consejo de Ministros, se fija la cuantía de las tasas."
+        ]
+      },
+      {
+        "from": "2000-08-01",
+        "norm": "ley-27335",
+        "text": [
+          "Los Gobiernos Locales, mediante Ordenanza, pueden crear, modificar y suprimir sus contribuciones, arbitrios, derechos y licencias o exonerar de ellos, dentro de su jurisdicción y con los límites que señala la Ley.",
+          "Mediante Decreto Supremo refrendado por el Ministro de Economía y Finanzas se regula las tarifas arancelarias.",
+          "Por Decreto Supremo expedido con el voto aprobatorio del Consejo de Ministros, se fija la cuantía de las tasas.",
+          "En los casos en que la Administración Tributaria se encuentra facultada para actuar discrecionalmente optará por la decisión administrativa que considere más conveniente para el interés público, dentro del marco que establece la ley."
+        ]
+      },
+      {
+        "from": "2004-02-06",
+        "norm": "dleg-953",
+        "text": [
+          "Los Gobiernos Locales, mediante Ordenanza, pueden crear, modificar y suprimir sus contribuciones, arbitrios, derechos y licencias o exonerar de ellos, dentro de su jurisdicción y con los límites que señala la Ley.",
+          "Mediante Decreto Supremo refrendado por el Ministro de Economía y Finanzas se regula las tarifas arancelarias.",
+          "Por Decreto Supremo refrendado por el Ministro del Sector competente y el Ministro de Economía y Finanzas, se fija la cuantía de las tasas.",
+          "En los casos en que la Administración Tributaria se encuentra facultada para actuar discrecionalmente optará por la decisión administrativa que considere más conveniente para el interés público, dentro del marco que establece la ley."
+        ]
+      }
+    ]
+  }
+}

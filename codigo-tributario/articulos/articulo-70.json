@@ -1,0 +1,31 @@
+{
+  "id": "art-70",
+  "label": "Artículo 70",
+  "heading": {
+    "text": "Presunción de ingresos gravados omitidos por patrimonio no declarado o no registrado",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1996-04-22",
+      "norm": "original",
+      "text": [
+        "Salvo prueba en contrario, cuando el patrimonio real del deudor tributario fuera superior al declarado o registrado, se presumirá que este incremento constituye ingreso gravado del ejercicio, derivado de ingresos omitidos no declarados.",
+        "La Administración imputará el nivel de ingresos presuntos proporcionalmente al nivel de ingresos mensuales declarados.",
+        "En el caso de personas que perciban rentas de tercera categoría, el monto de las ventas o ingresos omitidos resultará de aplicar sobre el monto del patrimonio omitido el coeficiente que resultará de dividir el monto de las ventas declaradas entre el valor de los bienes en existencia al final del ejercicio en que se detecte la omisión.",
+        "Para fines del Impuesto a la Renta el monto del patrimonio no declarado se considerará renta neta gravada del último ejercicio."
+      ]
+    },
+    {
+      "from": "2004-01-01",
+      "norm": "dleg-941",
+      "text": [
+        "Cuando el patrimonio real del deudor tributario generador de rentas de tercera categoría fuera superior al declarado o registrado, se presumirá que la diferencia patrimonial hallada proviene de ventas o ingresos gravados del ejercicio, derivados de ventas o ingresos omitidos no declarados.",
+        "El monto de las ventas o ingresos omitidos resultará de aplicar sobre la diferencia patrimonial hallada, el coeficiente que resultará de dividir el monto de las ventas declaradas o registradas entre el valor de las existencias declaradas o registradas al final del ejercicio en que se detecte la omisión. Las ventas o ingresos omitidos determinados se imputarán al ejercicio gravable en el que se encuentre la diferencia patrimonial. El monto de las ventas o ingresos omitidos no podrán ser inferiores al monto del patrimonio no declarado o registrado determinado conforme lo señalado en la presente presunción.",
+        "De tratarse de deudores tributarios que, por la naturaleza de sus operaciones, no contaran con existencias, el coeficiente a que se refiere el párrafo anterior se determinará considerando el valor del patrimonio neto de la Declaración Jurada Anual del Impuesto a la Renta que corresponda al ejercicio fiscal materia de revisión, o en su defecto, el obtenido de las Declaraciones Juradas Anuales del Impuesto a la Renta de otros negocios de giro y/o actividad similar."
+      ],
+      "heading": "Presunción de ventas o ingresos omitidos por patrimonio no declarado o no registrado"
+    }
+  ]
+}

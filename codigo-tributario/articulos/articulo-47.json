@@ -1,0 +1,26 @@
+{
+  "id": "art-47",
+  "label": "Artículo 47",
+  "heading": {
+    "text": "Declaración de la prescripción",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1996-04-22",
+      "norm": "original",
+      "text": [
+        "La prescripción sólo puede ser declarada a pedido del deudor tributario."
+      ]
+    },
+    {
+      "from": "2022-03-04",
+      "norm": "dleg-1528",
+      "text": [
+        "La prescripción solo puede ser declarada a pedido del deudor tributario. Para tal efecto el escrito mediante el cual se solicita la prescripción debe señalar el tributo y/o infracción y período de forma específica.",
+        "Cuando en una solicitud no contenciosa el deudor tributario no señale expresamente el tributo y/o infracción y período materia de su pedido de forma específica, el órgano encargado de resolver requiere la subsanación de dicha omisión dentro del plazo de diez (10) días hábiles. Vencido dicho plazo sin la subsanación requerida, se declara la improcedencia."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,330 @@
+{
+  "id": "art-78",
+  "label": "Artículo 78",
+  "heading": {
+    "text": "Orden de pago",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1996-04-22",
+      "norm": "original",
+      "text": [
+        "La Orden de Pago es el acto en virtud del cual la Administración exige al deudor tributario la cancelación de la deuda tributaria, sin necesidad de emitirse previamente la Resolución de Determinación, en los casos siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-78-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "1. Por tributos autoliquidados por el deudor tributario."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "1. Por tributos autoliquidados por el deudor tributario."
+          ]
+        },
+        {
+          "from": "2018-09-14",
+          "norm": "dleg-1421",
+          "text": [
+            "1. Por tributos autoliquidados por el deudor tributario."
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2022-03-27",
+          "norm": "dleg-1540",
+          "text": [
+            "1. Por tributos autoliquidados por el deudor tributario."
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2024-07-01",
+          "norm": "dleg-1540",
+          "text": [
+            "1. Por tributos autoliquidados por el deudor tributario."
+          ],
+          "note": "El decreto fijó esta fecha para este cambio.",
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-78-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "2. Por anticipos o pagos a cuenta, exigidos de acuerdo a ley."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "2. Por anticipos o pagos a cuenta, exigidos de acuerdo a ley."
+          ]
+        },
+        {
+          "from": "2018-09-14",
+          "norm": "dleg-1421",
+          "text": [
+            "2. Por anticipos o pagos a cuenta, exigidos de acuerdo a ley."
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2022-03-27",
+          "norm": "dleg-1540",
+          "text": [
+            "2. Por anticipos o pagos a cuenta, exigidos de acuerdo a ley."
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2024-07-01",
+          "norm": "dleg-1540",
+          "text": [
+            "2. Por anticipos o pagos a cuenta, exigidos de acuerdo a ley."
+          ],
+          "note": "El decreto fijó esta fecha para este cambio.",
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-78-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "3. Por tributos derivados de errores materiales de redacción o de cálculo en las declaraciones, comunicaciones o documentos de pago. Para determinar el monto de la Orden de Pago, la Administración considerará la base imponible."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "3. Por tributos derivados de errores materiales de redacción o de cálculo en las declaraciones, comunicaciones o documentos de pago. Para determinar el monto de la Orden de Pago, la Administración Tributaria considerará la base imponible del período, los saldos a favor o créditos declarados en períodos anteriores y los pagos a cuenta realizados en estos últimos.",
+            "Para efectos de este numeral, también se considera el error originado por el deudor tributario al consignar una tasa inexistente."
+          ]
+        },
+        {
+          "from": "2018-09-14",
+          "norm": "dleg-1421",
+          "text": [
+            "3. Por tributos derivados de errores materiales de redacción o de cálculo en las declaraciones, comunicaciones o documentos de pago. Para determinar el monto de la orden de pago, la Administración Tributaria considera la base imponible del período, las pérdidas, los saldos a favor o créditos declarados en períodos anteriores y los pagos a cuenta realizados en estos últimos.",
+            "Para efectos de este numeral, también se considera error:",
+            "a) Al originado por el deudor tributario al consignar una tasa inexistente.",
+            "b) Tratándose del arrastre de pérdidas, al monto de la pérdida:",
+            "i. Que no corresponda con el determinado por el deudor tributario en la declaración jurada anual del impuesto a la renta correspondiente al ejercicio en que se generó la pérdida.",
+            "ii. Cuyo arrastre se realice incorrectamente en las declaraciones posteriores a la declaración a que se refiere el acápite anterior."
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2022-03-27",
+          "norm": "dleg-1540",
+          "text": [
+            "3. Por tributos derivados de errores materiales de redacción o de cálculo en las declaraciones, comunicaciones o documentos de pago. Para determinar el monto de la orden de pago, la Administración Tributaria considera la base imponible del período, las pérdidas, los saldos a favor o créditos declarados en períodos anteriores y los pagos a cuenta realizados en estos últimos.",
+            "Para efectos de este numeral, también se considera error:",
+            "a) Al originado por el deudor tributario al consignar una tasa inexistente.",
+            "b) Tratándose del arrastre de pérdidas, al monto de la pérdida:",
+            "i. Que no corresponda con el determinado por el deudor tributario en la declaración jurada anual del impuesto a la renta correspondiente al ejercicio en que se generó la pérdida.",
+            "ii. Cuyo arrastre se realice incorrectamente en las declaraciones posteriores a la declaración a que se refiere el acápite anterior."
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2024-07-01",
+          "norm": "dleg-1540",
+          "text": [
+            "3. Por tributos derivados de errores materiales de redacción o de cálculo en las declaraciones, comunicaciones o documentos de pago. Para determinar el monto de la orden de pago, la Administración Tributaria considera la base imponible del período, las pérdidas, los saldos a favor o créditos declarados en períodos anteriores y los pagos a cuenta realizados en estos últimos.",
+            "Para efectos de este numeral, también se considera error:",
+            "a) Al originado por el deudor tributario al consignar una tasa inexistente.",
+            "b) Tratándose del arrastre de pérdidas, al monto de la pérdida:",
+            "i. Que no corresponda con el determinado por el deudor tributario en la declaración jurada anual del impuesto a la renta correspondiente al ejercicio en que se generó la pérdida.",
+            "ii. Cuyo arrastre se realice incorrectamente en las declaraciones posteriores a la declaración a que se refiere el acápite anterior."
+          ],
+          "note": "El decreto fijó esta fecha para este cambio.",
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-78-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "4. Tratándose de deudores tributarios que no declararon ni determinaron su obligación o que habiendo declarado no efectuaron la determinación de la misma, por uno o más períodos tributarios, previo requerimiento para que realicen la declaración y determinación omitidas y abonen los tributos correspondientes, dentro de un término de tres (3) días hábiles, de acuerdo al procedimiento establecido en el artículo siguiente, sin perjuicio que la Administración Tributaria pueda optar por practicarles una determinación de oficio."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "4. Tratándose de deudores tributarios que no declararon ni determinaron su obligación o que habiendo declarado no efectuaron la determinación de la misma, por uno o más períodos tributarios, previo requerimiento para que realicen la declaración y determinación omitidas y abonen los tributos correspondientes, dentro de un término de tres (3) días hábiles, de acuerdo al procedimiento establecido en el artículo siguiente, sin perjuicio que la Administración Tributaria pueda optar por practicarles una determinación de oficio."
+          ]
+        },
+        {
+          "from": "2018-09-14",
+          "norm": "dleg-1421",
+          "text": [
+            "4. Tratándose de deudores tributarios que no declararon ni determinaron su obligación o que habiendo declarado no efectuaron la determinación de la misma, por uno o más períodos tributarios, previo requerimiento para que realicen la declaración y determinación omitidas y abonen los tributos correspondientes, dentro de un término de tres (3) días hábiles, de acuerdo al procedimiento establecido en el artículo siguiente, sin perjuicio que la Administración Tributaria pueda optar por practicarles una determinación de oficio."
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2022-03-27",
+          "norm": "dleg-1540",
+          "text": [
+            "4. Tratándose de deudores tributarios que no declararon ni determinaron su obligación o que habiendo declarado no efectuaron la determinación de la misma, por uno o más períodos tributarios, previo requerimiento para que realicen la declaración y determinación omitidas y abonen los tributos correspondientes, dentro de un término de tres (3) días hábiles, de acuerdo al procedimiento establecido en el artículo siguiente, sin perjuicio que la Administración Tributaria pueda optar por practicarles una determinación de oficio."
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2024-07-01",
+          "norm": "dleg-1540",
+          "text": [
+            "4. Tratándose de deudores tributarios que no declararon ni determinaron su obligación o que habiendo declarado no efectuaron la determinación de la misma, por uno o más períodos tributarios, previo requerimiento para que realicen la declaración y determinación omitidas y abonen los tributos correspondientes, dentro de un término de tres (3) días hábiles, de acuerdo al procedimiento establecido en el artículo siguiente, sin perjuicio que la Administración Tributaria pueda optar por practicarles una determinación de oficio."
+          ],
+          "note": "El decreto fijó esta fecha para este cambio.",
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-78-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "5. Cuando la Administración Tributaria realice una verificación de los libros y registros contables del deudor tributario y encuentre tributos no pagados."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "5. Cuando la Administración Tributaria realice una verificación de los libros y registros contables del deudor tributario y encuentre tributos no pagados."
+          ]
+        },
+        {
+          "from": "2018-09-14",
+          "norm": "dleg-1421",
+          "text": [
+            "5. Cuando la Administración Tributaria realice una verificación de los libros y registros contables del deudor tributario y encuentre tributos no pagados."
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2022-03-27",
+          "norm": "dleg-1540",
+          "text": [
+            "5. Cuando la Administración Tributaria realice una verificación de los libros y registros contables del deudor tributario y encuentre tributos no pagados."
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2024-07-01",
+          "norm": "dleg-1540",
+          "text": [
+            "5. Cuando la Administración Tributaria encuentre un tributo no pagado producto de la verificación de los libros de contabilidad u otros libros y registros del deudor tributario, exigidos por las leyes, reglamentos o resolución de superintendencia.",
+            "La verificación a que se refiere el presente numeral incluye aquella que se realice respecto de los registros llevados de forma electrónica que la SUNAT pueda, conforme a la normativa vigente, generar por el deudor tributario y/o en los que pueda anotar por este."
+          ],
+          "note": "El decreto fijó esta fecha para este cambio.",
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-78-inc-6",
+      "label": "Numeral 6",
+      "versions": [
+        {
+          "from": "2022-03-27",
+          "norm": "dleg-1540",
+          "text": [
+            "6. Cuando la administración tributaria encuentre un pago a cuenta no pagado producto de la verificación de los comprobantes de pago, las notas de débito y de crédito emitidos y de la información brindada por el deudor tributario perceptor de rentas de cuarta categoría respecto de dichos documentos, siempre que este haya informado la fecha de percepción del ingreso respectivo."
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2024-07-01",
+          "norm": "dleg-1540",
+          "text": [
+            "6. Cuando la administración tributaria encuentre un pago a cuenta no pagado producto de la verificación de los comprobantes de pago, las notas de débito y de crédito emitidos y de la información brindada por el deudor tributario perceptor de rentas de cuarta categoría respecto de dichos documentos, siempre que este haya informado la fecha de percepción del ingreso respectivo."
+          ],
+          "note": "El decreto fijó esta fecha para este cambio.",
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-78-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1996-04-22",
+        "norm": "original",
+        "text": [
+          "Las Ordenes de Pago que emita la Administración, en lo pertinente, tendrán los mismos requisitos formales que la Resolución de Determinación, a excepción de los motivos determinantes del reparo u observación."
+        ]
+      },
+      {
+        "from": "2004-02-06",
+        "norm": "dleg-953",
+        "text": [
+          "Las Ordenes de Pago que emita la Administración, en lo pertinente, tendrán los mismos requisitos formales que la Resolución de Determinación, a excepción de los motivos determinantes del reparo u observación."
+        ]
+      },
+      {
+        "from": "2018-09-14",
+        "norm": "dleg-1421",
+        "text": [
+          "Las Ordenes de Pago que emita la Administración, en lo pertinente, tendrán los mismos requisitos formales que la Resolución de Determinación, a excepción de los motivos determinantes del reparo u observación."
+        ],
+        "checked": "2026-12-22"
+      },
+      {
+        "from": "2022-03-27",
+        "norm": "dleg-1540",
+        "text": [
+          "Las Ordenes de Pago que emita la Administración, en lo pertinente, tendrán los mismos requisitos formales que la Resolución de Determinación, a excepción de los motivos determinantes del reparo u observación."
+        ],
+        "checked": "2026-12-22"
+      },
+      {
+        "from": "2024-07-01",
+        "norm": "dleg-1540",
+        "text": [
+          "Las Ordenes de Pago que emita la Administración, en lo pertinente, tendrán los mismos requisitos formales que la Resolución de Determinación, a excepción de los motivos determinantes del reparo u observación."
+        ],
+        "note": "El decreto fijó esta fecha para este cambio.",
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

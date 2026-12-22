@@ -1,0 +1,825 @@
+{
+  "id": "art-174",
+  "label": "Artículo 174",
+  "heading": {
+    "text": "Infracciones relacionadas con la obligación de emitir y exigir comprobantes de pago",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1996-04-22",
+      "norm": "original",
+      "text": [
+        "Constituyen infracciones relacionadas con la obligación de emitir y exigir comprobantes de pago:"
+      ]
+    },
+    {
+      "from": "2004-02-06",
+      "norm": "dleg-953",
+      "text": [
+        "Constituyen infracciones relacionadas con la obligación de emitir, otorgar y exigir comprobantes de pago:"
+      ],
+      "heading": "Infracciones relacionadas con la obligación de emitir, otorgar y exigir comprobantes de pago y/u otros documentos"
+    },
+    {
+      "from": "2015-01-01",
+      "norm": "ley-30296",
+      "text": [
+        "Constituyen infracciones relacionadas con la obligación de emitir, otorgar y exigir comprobantes de pago y/u otros documentos, así como facilitar, a través de cualquier medio, que señale la SUNAT, la información que permita identificar los documentos que sustentan el traslado:"
+      ],
+      "heading": "Infracciones relacionadas con la obligación de emitir, otorgar y exigir comprobantes de pago y/u otros documentos, así como de facilitar, a través de cualquier medio, que señale la SUNAT, la información que permita identificar los documentos que sustentan el traslado"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-174-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "1. No otorgar los comprobantes de pago u otorgar documentos que no reúnen los requisitos y características para ser considerados como tales."
+          ]
+        },
+        {
+          "from": "2002-12-15",
+          "norm": "ley-27877",
+          "text": [
+            "1. No otorgar los comprobantes de pago u otorgar documentos que no reúnen los requisitos y características para ser considerados como tales."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "1. No emitir y/o no otorgar comprobantes de pago o documentos complementarios a éstos, distintos a la guía de remisión."
+          ]
+        },
+        {
+          "from": "2012-07-24",
+          "norm": "dleg-1123",
+          "text": [
+            "1. No emitir y/o no otorgar comprobantes de pago o documentos complementarios a éstos, distintos a la guía de remisión."
+          ]
+        },
+        {
+          "from": "2015-01-01",
+          "norm": "ley-30296",
+          "text": [
+            "1. No emitir y/o no otorgar comprobantes de pago o documentos complementarios a éstos, distintos a la guía de remisión."
+          ]
+        },
+        {
+          "from": "2016-12-11",
+          "norm": "dleg-1263",
+          "text": [
+            "1. No emitir y/o no otorgar comprobantes de pago o documentos complementarios a éstos, distintos a la guía de remisión."
+          ]
+        },
+        {
+          "from": "2020-01-03",
+          "norm": "dleg-1420",
+          "text": [
+            "1. No emitir y/o no otorgar comprobantes de pago o documentos complementarios a estos, distintos a la guía de remisión, o emitir y/u otorgar documentos no previstos como comprobantes de pago por la legislación vigente, o emitir y/u otorgar documentos cuya impresión y/o importación se hubiera realizado sin cumplir con lo dispuesto en las normas vigentes, o emitir y/u otorgar documentos que no cumplen con las condiciones de emisión para ser considerados documentos electrónicos que soportan los comprobantes de pago electrónicos y documentos complementarios a estos."
+          ],
+          "note": "Este cambio esperó a que la Sunat aprobara la nueva tabla de sanciones por comprobantes de pago, vigente desde el 2 de enero de 2020.",
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-174-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "2. Otorgar comprobantes de pago que no correspondan al régimen del deudor tributario o al tipo de operación realizada, de conformidad con las leyes y reglamentos."
+          ]
+        },
+        {
+          "from": "2002-12-15",
+          "norm": "ley-27877",
+          "text": [
+            "2. Otorgar comprobantes de pago que no correspondan al régimen del deudor tributario o al tipo de operación realizada, de conformidad con las leyes y reglamentos."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "2. Emitir y/u otorgar documentos que no reúnen los requisitos y características para ser considerados como comprobantes de pago o como documentos complementarios a éstos, distintos a la guía de remisión."
+          ],
+          "status": "replaced"
+        },
+        {
+          "from": "2012-07-24",
+          "norm": "dleg-1123",
+          "text": [
+            "2. Emitir y/u otorgar documentos que no reúnen los requisitos y características para ser considerados como comprobantes de pago o como documentos complementarios a éstos, distintos a la guía de remisión."
+          ]
+        },
+        {
+          "from": "2015-01-01",
+          "norm": "ley-30296",
+          "text": [
+            "2. Emitir y/u otorgar documentos que no reúnen los requisitos y características para ser considerados como comprobantes de pago o como documentos complementarios a éstos, distintos a la guía de remisión."
+          ]
+        },
+        {
+          "from": "2016-12-11",
+          "norm": "dleg-1263",
+          "text": [
+            "2. Emitir y/u otorgar documentos que no reúnen los requisitos y características para ser considerados como comprobantes de pago o como documentos complementarios a éstos, distintos a la guía de remisión."
+          ]
+        },
+        {
+          "from": "2020-01-03",
+          "norm": "dleg-1420",
+          "text": [
+            "2. Emitir y/u otorgar documentos cuya impresión y/o importación se hubiera realizado cumpliendo lo dispuesto en las normas legales o cumpliendo las condiciones de emisión, pero que no reúnen los requisitos y características para ser considerados como comprobantes de pago o como documentos complementarios a éstos, distintos a la guía de remisión."
+          ],
+          "note": "Este cambio esperó a que la Sunat aprobara la nueva tabla de sanciones por comprobantes de pago, vigente desde el 2 de enero de 2020.",
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-174-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "3. Transportar bienes sin el correspondiente comprobante de pago o guía de remisión a que se refieren las normas sobre la materia."
+          ]
+        },
+        {
+          "from": "2002-12-15",
+          "norm": "ley-27877",
+          "text": [
+            "3. Transportar bienes sin el comprobante de pago, guía de remisión y/u otro documento previsto por las normas para sustentar el traslado, o con documentos que no reúnen los requisitos y características para ser considerados como comprobantes de pago o guías de remisión, u otro documento que carezca de validez."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "3. Emitir y/u otorgar comprobantes de pago o documentos complementarios a éstos, distintos a la guía de remisión, que no correspondan al régimen del deudor tributario o al tipo de operación realizada de conformidad con las leyes, reglamentos o Resolución de Superintendencia de la SUNAT."
+          ],
+          "status": "replaced"
+        },
+        {
+          "from": "2012-07-24",
+          "norm": "dleg-1123",
+          "text": [
+            "3. Emitir y/u otorgar comprobantes de pago o documentos complementarios a éstos, distintos a la guía de remisión, que no correspondan al régimen del deudor tributario, al tipo de operación realizada o a la modalidad de emisión autorizada o a la que se hubiera acogido el deudor tributario de conformidad con las leyes, reglamentos o Resolución de Superintendencia de la SUNAT.",
+            "No constituyen infracción los incumplimientos relacionados a la modalidad de emisión que deriven de caso fortuito o fuerza mayor, situaciones que serán especificadas mediante Resolución de Superintendencia de la SUNAT."
+          ]
+        },
+        {
+          "from": "2015-01-01",
+          "norm": "ley-30296",
+          "text": [
+            "3. Emitir y/u otorgar comprobantes de pago o documentos complementarios a éstos, distintos a la guía de remisión, que no correspondan al régimen del deudor tributario, al tipo de operación realizada o a la modalidad de emisión autorizada o a la que se hubiera acogido el deudor tributario de conformidad con las leyes, reglamentos o Resolución de Superintendencia de la SUNAT.",
+            "No constituyen infracción los incumplimientos relacionados a la modalidad de emisión que deriven de caso fortuito o fuerza mayor, situaciones que serán especificadas mediante Resolución de Superintendencia de la SUNAT."
+          ]
+        },
+        {
+          "from": "2016-12-11",
+          "norm": "dleg-1263",
+          "text": [
+            "3. Emitir y/u otorgar comprobantes de pago o documentos complementarios a éstos, distintos a la guía de remisión, que no correspondan al régimen del deudor tributario, al tipo de operación realizada o a la modalidad de emisión autorizada o a la que se hubiera acogido el deudor tributario de conformidad con las leyes, reglamentos o Resolución de Superintendencia de la SUNAT.",
+            "No constituyen infracción los incumplimientos relacionados a la modalidad de emisión que deriven de caso fortuito o fuerza mayor, situaciones que serán especificadas mediante Resolución de Superintendencia de la SUNAT."
+          ]
+        },
+        {
+          "from": "2020-01-03",
+          "norm": "dleg-1420",
+          "text": [
+            "3. Emitir y/u otorgar comprobantes de pago o documentos complementarios a éstos, distintos a la guía de remisión, que no correspondan al régimen del deudor tributario, al tipo de operación realizada o sin respetar límites establecidos, de conformidad con las leyes, reglamentos o Resolución de Superintendencia de la SUNAT."
+          ],
+          "note": "Este cambio esperó a que la Sunat aprobara la nueva tabla de sanciones por comprobantes de pago, vigente desde el 2 de enero de 2020.",
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-174-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "4. No obtener el comprador los comprobantes de pago por las compras efectuadas."
+          ]
+        },
+        {
+          "from": "2002-12-15",
+          "norm": "ley-27877",
+          "text": [
+            "4. No obtener el comprador los comprobantes de pago por las compras efectuadas."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "4. Transportar bienes y/o pasajeros sin el correspondiente comprobante de pago, guía de remisión, manifiesto de pasajeros y/u otro documento previsto por las normas para sustentar el traslado."
+          ],
+          "status": "replaced"
+        },
+        {
+          "from": "2012-07-24",
+          "norm": "dleg-1123",
+          "text": [
+            "4. Transportar bienes y/o pasajeros sin el correspondiente comprobante de pago, guía de remisión, manifiesto de pasajeros y/u otro documento previsto por las normas para sustentar el traslado."
+          ]
+        },
+        {
+          "from": "2015-01-01",
+          "norm": "ley-30296",
+          "text": [
+            "4. Transportar bienes y/o pasajeros sin portar el correspondiente comprobante de pago, guía de remisión, manifiesto de pasajeros y/u otro documento previsto por las normas para sustentar el traslado o no facilitar a través de los medios señalados por la SUNAT, la información que permita identificar la guía de remisión electrónica, el comprobante de pago electrónico y/u otro documento emitido electrónicamente que sustente el traslado de bienes, durante dicho traslado."
+          ]
+        },
+        {
+          "from": "2016-12-11",
+          "norm": "dleg-1263",
+          "text": [
+            "4. Transportar bienes y/o pasajeros sin portar el correspondiente comprobante de pago, guía de remisión, manifiesto de pasajeros y/u otro documento previsto por las normas para sustentar el traslado o no facilitar a través de los medios señalados por la SUNAT, la información que permita identificar la guía de remisión electrónica, el comprobante de pago electrónico y/u otro documento emitido electrónicamente que sustente el traslado de bienes, durante dicho traslado."
+          ]
+        },
+        {
+          "from": "2020-01-03",
+          "norm": "dleg-1420",
+          "text": [
+            "4. Transportar bienes y/o pasajeros sin portar el correspondiente comprobante de pago, guía de remisión, manifiesto de pasajeros y/u otro documento previsto por las normas para sustentar el traslado o no facilitar a través de los medios señalados por la SUNAT, la información que permita identificar la guía de remisión electrónica, el comprobante de pago electrónico y/u otro documento emitido electrónicamente que sustente el traslado de bienes, durante dicho traslado."
+          ],
+          "note": "Este cambio esperó a que la Sunat aprobara la nueva tabla de sanciones por comprobantes de pago, vigente desde el 2 de enero de 2020.",
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-174-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "5. No obtener el usuario los comprobantes de pago por los servicios que le fueran prestados."
+          ]
+        },
+        {
+          "from": "2002-12-15",
+          "norm": "ley-27877",
+          "text": [
+            "5. No obtener el usuario los comprobantes de pago por los servicios que le fueran prestados."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "5. Transportar bienes y/o pasajeros con documentos que no reúnan los requisitos y características para ser considerados como comprobantes de pago o guías de remisión, manifiesto de pasajeros y/u otro documento que carezca de validez."
+          ],
+          "status": "replaced"
+        },
+        {
+          "from": "2012-07-24",
+          "norm": "dleg-1123",
+          "text": [
+            "5. Transportar bienes y/o pasajeros con documentos que no reúnan los requisitos y características para ser considerados como comprobantes de pago o guías de remisión, manifiesto de pasajeros y/u otro documento que carezca de validez."
+          ]
+        },
+        {
+          "from": "2015-01-01",
+          "norm": "ley-30296",
+          "text": [
+            "5. Transportar bienes y/o pasajeros portando documentos que no reúnen los requisitos y características para ser considerados como comprobantes de pago o guías de remisión, manifiesto de pasajeros y/u otro documento que carezca de validez o transportar bienes habiéndose emitido documentos que no reúnen los requisitos y características para ser considerados como comprobantes de pago electrónicos, guías de remisión electrónicas y/u otro documento emitido electrónicamente que carezca de validez."
+          ]
+        },
+        {
+          "from": "2016-12-11",
+          "norm": "dleg-1263",
+          "text": [
+            "5. Transportar bienes y/o pasajeros portando documentos que no reúnen los requisitos y características para ser considerados como comprobantes de pago o guías de remisión, manifiesto de pasajeros y/u otro documento que carezca de validez o transportar bienes habiéndose emitido documentos que no reúnen los requisitos y características para ser considerados como comprobantes de pago electrónicos, guías de remisión electrónicas y/u otro documento emitido electrónicamente que carezca de validez."
+          ]
+        },
+        {
+          "from": "2020-01-03",
+          "norm": "dleg-1420",
+          "text": [
+            "5. Transportar bienes y/o pasajeros portando documentos que no reúnen los requisitos y características para ser considerados como comprobantes de pago o guías de remisión, manifiesto de pasajeros y/u otro documento que carezca de validez o transportar bienes habiéndose emitido documentos que no reúnen los requisitos y características para ser considerados como comprobantes de pago electrónicos, guías de remisión electrónicas y/u otro documento emitido electrónicamente que carezca de validez."
+          ],
+          "note": "Este cambio esperó a que la Sunat aprobara la nueva tabla de sanciones por comprobantes de pago, vigente desde el 2 de enero de 2020.",
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-174-inc-6",
+      "label": "Numeral 6",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "6. Remitir bienes sin el correspondiente comprobante de pago o guía de remisión a que se refieren las normas sobre la materia."
+          ]
+        },
+        {
+          "from": "2002-12-15",
+          "norm": "ley-27877",
+          "text": [
+            "6. Remitir bienes sin el comprobante de pago, guía de remisión y/u otro documento previsto por las normas para sustentar la remisión, o con documentos que no reúnen los requisitos y características para ser considerados como comprobantes de pago o guías de remisión, u otro documento que carezca de validez."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "6. No obtener el comprador los comprobantes de pago u otros documentos complementarios a éstos, distintos a la guía de remisión, por las compras efectuadas, según las normas sobre la materia."
+          ],
+          "status": "replaced"
+        },
+        {
+          "from": "2012-07-24",
+          "norm": "dleg-1123",
+          "text": [
+            "6. No obtener el comprador los comprobantes de pago u otros documentos complementarios a éstos, distintos a la guía de remisión, por las compras efectuadas, según las normas sobre la materia."
+          ]
+        },
+        {
+          "from": "2015-01-01",
+          "norm": "ley-30296",
+          "text": [
+            "6. No obtener el comprador los comprobantes de pago u otros documentos complementarios a éstos, distintos a la guía de remisión, por las compras efectuadas, según las normas sobre la materia."
+          ]
+        },
+        {
+          "from": "2016-12-11",
+          "norm": "dleg-1263",
+          "text": [],
+          "note": "El Decreto Legislativo 1263 eliminó este numeral."
+        },
+        {
+          "from": "2020-01-03",
+          "norm": "dleg-1420",
+          "text": [],
+          "note": "Este cambio esperó a que la Sunat aprobara la nueva tabla de sanciones por comprobantes de pago, vigente desde el 2 de enero de 2020.",
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-174-inc-7",
+      "label": "Numeral 7",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "7. No sustentar la posesión de productos o bienes gravados mediante los comprobantes de pago que acrediten su adquisición."
+          ]
+        },
+        {
+          "from": "2002-12-15",
+          "norm": "ley-27877",
+          "text": [
+            "7. No sustentar la posesión de productos o bienes gravados, o la prestación del servicio, mediante los comprobantes de pago que acrediten su adquisición o prestación y/u otro documento previsto por las normas para sustentar la posesión."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "7. No obtener el usuario los comprobantes de pago u otros documentos complementarios a éstos, distintos a la guía de remisión, por los servicios que le fueran prestados, según las normas sobre la materia."
+          ],
+          "status": "replaced"
+        },
+        {
+          "from": "2012-07-24",
+          "norm": "dleg-1123",
+          "text": [
+            "7. No obtener el usuario los comprobantes de pago u otros documentos complementarios a éstos, distintos a la guía de remisión, por los servicios que le fueran prestados, según las normas sobre la materia."
+          ]
+        },
+        {
+          "from": "2015-01-01",
+          "norm": "ley-30296",
+          "text": [
+            "7. No obtener el usuario los comprobantes de pago u otros documentos complementarios a éstos, distintos a la guía de remisión, por los servicios que le fueran prestados, según las normas sobre la materia."
+          ]
+        },
+        {
+          "from": "2016-12-11",
+          "norm": "dleg-1263",
+          "text": [],
+          "note": "El Decreto Legislativo 1263 eliminó este numeral."
+        },
+        {
+          "from": "2020-01-03",
+          "norm": "dleg-1420",
+          "text": [],
+          "note": "Este cambio esperó a que la Sunat aprobara la nueva tabla de sanciones por comprobantes de pago, vigente desde el 2 de enero de 2020.",
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-174-inc-8",
+      "label": "Numeral 8",
+      "versions": [
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "8. Remitir bienes sin el comprobante de pago, guía de remisión y/u otro documento previsto por las normas para sustentar la remisión."
+          ]
+        },
+        {
+          "from": "2012-07-24",
+          "norm": "dleg-1123",
+          "text": [
+            "8. Remitir bienes sin el comprobante de pago, guía de remisión y/u otro documento previsto por las normas para sustentar la remisión."
+          ]
+        },
+        {
+          "from": "2015-01-01",
+          "norm": "ley-30296",
+          "text": [
+            "8. Remitir bienes sin portar el comprobante de pago, la guía de remisión y/u otro documento previsto por las normas para sustentar la remisión; remitir bienes sin haberse emitido el comprobante de pago electrónico, la guía de remisión electrónica y/u otro documento emitido electrónicamente previsto por las normas para sustentar la remisión, cuando el traslado lo realiza un sujeto distinto al remitente o no facilitar, a través de los medios señalados por la SUNAT, la información que permita identificar esos documentos emitidos electrónicamente, durante el traslado, cuando este es realizado por el remitente."
+          ]
+        },
+        {
+          "from": "2016-12-11",
+          "norm": "dleg-1263",
+          "text": [
+            "8. Remitir bienes sin portar el comprobante de pago, la guía de remisión y/u otro documento previsto por las normas para sustentar la remisión; remitir bienes sin haberse emitido el comprobante de pago electrónico, la guía de remisión electrónica y/u otro documento emitido electrónicamente previsto por las normas para sustentar la remisión, cuando el traslado lo realiza un sujeto distinto al remitente o no facilitar, a través de los medios señalados por la SUNAT, la información que permita identificar esos documentos emitidos electrónicamente, durante el traslado, cuando este es realizado por el remitente."
+          ]
+        },
+        {
+          "from": "2020-01-03",
+          "norm": "dleg-1420",
+          "text": [
+            "8. Remitir bienes sin portar el comprobante de pago, la guía de remisión y/u otro documento previsto por las normas para sustentar la remisión; remitir bienes sin haberse emitido el comprobante de pago electrónico, la guía de remisión electrónica y/u otro documento emitido electrónicamente previsto por las normas para sustentar la remisión, cuando el traslado lo realiza un sujeto distinto al remitente o no facilitar, a través de los medios señalados por la SUNAT, la información que permita identificar esos documentos emitidos electrónicamente, durante el traslado, cuando este es realizado por el remitente."
+          ],
+          "note": "Este cambio esperó a que la Sunat aprobara la nueva tabla de sanciones por comprobantes de pago, vigente desde el 2 de enero de 2020.",
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-174-inc-9",
+      "label": "Numeral 9",
+      "versions": [
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "9. Remitir bienes con documentos que no reúnan los requisitos y características para ser considerados como comprobantes de pago, guías de remisión y/u otro documento que carezca de validez."
+          ]
+        },
+        {
+          "from": "2012-07-24",
+          "norm": "dleg-1123",
+          "text": [
+            "9. Remitir bienes con documentos que no reúnan los requisitos y características para ser considerados como comprobantes de pago, guías de remisión y/u otro documento que carezca de validez."
+          ]
+        },
+        {
+          "from": "2015-01-01",
+          "norm": "ley-30296",
+          "text": [
+            "9. Remitir bienes portando documentos que no reúnan los requisitos y características para ser considerados como comprobantes de pago, guías de remisión y/u otro documento que carezca de validez o remitir bienes habiéndose emitido documentos que no reúnen los requisitos y características para ser considerados como comprobantes de pago electrónicos, guías de remisión electrónicas y/u otro documento emitido electrónicamente que carezca de validez."
+          ]
+        },
+        {
+          "from": "2016-12-11",
+          "norm": "dleg-1263",
+          "text": [
+            "9. Remitir bienes portando documentos que no reúnan los requisitos y características para ser considerados como comprobantes de pago, guías de remisión y/u otro documento que carezca de validez o remitir bienes habiéndose emitido documentos que no reúnen los requisitos y características para ser considerados como comprobantes de pago electrónicos, guías de remisión electrónicas y/u otro documento emitido electrónicamente que carezca de validez."
+          ]
+        },
+        {
+          "from": "2020-01-03",
+          "norm": "dleg-1420",
+          "text": [
+            "9. Remitir bienes portando documentos que no reúnan los requisitos y características para ser considerados como comprobantes de pago, guías de remisión y/u otro documento que carezca de validez o remitir bienes habiéndose emitido documentos que no reúnen los requisitos y características para ser considerados como comprobantes de pago electrónicos, guías de remisión electrónicas y/u otro documento emitido electrónicamente que carezca de validez."
+          ],
+          "note": "Este cambio esperó a que la Sunat aprobara la nueva tabla de sanciones por comprobantes de pago, vigente desde el 2 de enero de 2020.",
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-174-inc-10",
+      "label": "Numeral 10",
+      "versions": [
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "10. Remitir bienes con comprobantes de pago, guía de remisión u otros documentos complementarios que no correspondan al régimen del deudor tributario o al tipo de operación realizada de conformidad con las normas sobre la materia."
+          ]
+        },
+        {
+          "from": "2012-07-24",
+          "norm": "dleg-1123",
+          "text": [
+            "10. Remitir bienes con comprobantes de pago, guía de remisión u otros documentos complementarios que no correspondan al régimen del deudor tributario o al tipo de operación realizada de conformidad con las normas sobre la materia."
+          ]
+        },
+        {
+          "from": "2015-01-01",
+          "norm": "ley-30296",
+          "text": [
+            "10. Remitir bienes con comprobantes de pago, guía de remisión u otros documentos complementarios que no correspondan al régimen del deudor tributario o al tipo de operación realizada de conformidad con las normas sobre la materia."
+          ]
+        },
+        {
+          "from": "2016-12-11",
+          "norm": "dleg-1263",
+          "text": [
+            "10. Remitir bienes con comprobantes de pago, guía de remisión u otros documentos complementarios que no correspondan al régimen del deudor tributario o al tipo de operación realizada de conformidad con las normas sobre la materia."
+          ]
+        },
+        {
+          "from": "2020-01-03",
+          "norm": "dleg-1420",
+          "text": [
+            "10. Remitir bienes con comprobantes de pago, guía de remisión u otros documentos complementarios que no correspondan al régimen del deudor tributario o al tipo de operación realizada de conformidad con las normas sobre la materia."
+          ],
+          "note": "Este cambio esperó a que la Sunat aprobara la nueva tabla de sanciones por comprobantes de pago, vigente desde el 2 de enero de 2020.",
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-174-inc-11",
+      "label": "Numeral 11",
+      "versions": [
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "11. Utilizar máquinas registradoras u otros sistemas de emisión no declarados o sin la autorización de la Administración Tributaria para emitir comprobantes de pago o documentos complementarios a éstos."
+          ]
+        },
+        {
+          "from": "2012-07-24",
+          "norm": "dleg-1123",
+          "text": [
+            "11. Utilizar máquinas registradoras u otros sistemas de emisión no declarados o sin la autorización de la Administración Tributaria para emitir comprobantes de pago o documentos complementarios a éstos."
+          ]
+        },
+        {
+          "from": "2015-01-01",
+          "norm": "ley-30296",
+          "text": [
+            "11. Utilizar máquinas registradoras u otros sistemas de emisión no declarados o sin la autorización de la Administración Tributaria para emitir comprobantes de pago o documentos complementarios a éstos."
+          ]
+        },
+        {
+          "from": "2016-12-11",
+          "norm": "dleg-1263",
+          "text": [
+            "11. Utilizar máquinas registradoras u otros sistemas de emisión no declarados o sin la autorización de la Administración Tributaria para emitir comprobantes de pago o documentos complementarios a éstos."
+          ]
+        },
+        {
+          "from": "2020-01-03",
+          "norm": "dleg-1420",
+          "text": [
+            "11. Utilizar máquinas registradoras u otros sistemas de emisión no declarados o sin la autorización de la Administración Tributaria para emitir comprobantes de pago o documentos complementarios a éstos."
+          ],
+          "note": "Este cambio esperó a que la Sunat aprobara la nueva tabla de sanciones por comprobantes de pago, vigente desde el 2 de enero de 2020.",
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-174-inc-12",
+      "label": "Numeral 12",
+      "versions": [
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "12. Utilizar máquinas registradoras u otros sistemas de emisión, en establecimientos distintos del declarado ante la SUNAT para su utilización."
+          ]
+        },
+        {
+          "from": "2012-07-24",
+          "norm": "dleg-1123",
+          "text": [
+            "12. Utilizar máquinas registradoras u otros sistemas de emisión, en establecimientos distintos del declarado ante la SUNAT para su utilización."
+          ]
+        },
+        {
+          "from": "2015-01-01",
+          "norm": "ley-30296",
+          "text": [
+            "12. Utilizar máquinas registradoras u otros sistemas de emisión, en establecimientos distintos del declarado ante la SUNAT para su utilización."
+          ]
+        },
+        {
+          "from": "2016-12-11",
+          "norm": "dleg-1263",
+          "text": [
+            "12. Utilizar máquinas registradoras u otros sistemas de emisión, en establecimientos distintos del declarado ante la SUNAT para su utilización."
+          ]
+        },
+        {
+          "from": "2020-01-03",
+          "norm": "dleg-1420",
+          "text": [
+            "12. Utilizar máquinas registradoras u otros sistemas de emisión, en establecimientos distintos del declarado ante la SUNAT para su utilización."
+          ],
+          "note": "Este cambio esperó a que la Sunat aprobara la nueva tabla de sanciones por comprobantes de pago, vigente desde el 2 de enero de 2020.",
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-174-inc-13",
+      "label": "Numeral 13",
+      "versions": [
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "13. Usar máquinas automáticas para la transferencia de bienes o prestación de servicios que no cumplan con las disposiciones establecidas en el Reglamento de Comprobantes de Pago, excepto las referidas a la obligación de emitir y/u otorgar dichos documentos."
+          ]
+        },
+        {
+          "from": "2012-07-24",
+          "norm": "dleg-1123",
+          "text": [
+            "13. Usar máquinas automáticas para la transferencia de bienes o prestación de servicios que no cumplan con las disposiciones establecidas en el Reglamento de Comprobantes de Pago, excepto las referidas a la obligación de emitir y/u otorgar dichos documentos."
+          ]
+        },
+        {
+          "from": "2015-01-01",
+          "norm": "ley-30296",
+          "text": [
+            "13. Usar máquinas automáticas para la transferencia de bienes o prestación de servicios que no cumplan con las disposiciones establecidas en el Reglamento de Comprobantes de Pago, excepto las referidas a la obligación de emitir y/u otorgar dichos documentos."
+          ]
+        },
+        {
+          "from": "2016-12-11",
+          "norm": "dleg-1263",
+          "text": [
+            "13. Usar máquinas automáticas para la transferencia de bienes o prestación de servicios que no cumplan con las disposiciones establecidas en el Reglamento de Comprobantes de Pago, excepto las referidas a la obligación de emitir y/u otorgar dichos documentos."
+          ]
+        },
+        {
+          "from": "2020-01-03",
+          "norm": "dleg-1420",
+          "text": [
+            "13. Usar máquinas automáticas para la transferencia de bienes o prestación de servicios que no cumplan con las disposiciones establecidas en el Reglamento de Comprobantes de Pago, excepto las referidas a la obligación de emitir y/u otorgar dichos documentos."
+          ],
+          "note": "Este cambio esperó a que la Sunat aprobara la nueva tabla de sanciones por comprobantes de pago, vigente desde el 2 de enero de 2020.",
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-174-inc-14",
+      "label": "Numeral 14",
+      "versions": [
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "14. Remitir o poseer bienes sin los precintos adheridos a los productos o signos de control visibles, según lo establecido en las normas tributarias."
+          ]
+        },
+        {
+          "from": "2012-07-24",
+          "norm": "dleg-1123",
+          "text": [
+            "14. Remitir o poseer bienes sin los precintos adheridos a los productos o signos de control visibles, según lo establecido en las normas tributarias."
+          ]
+        },
+        {
+          "from": "2015-01-01",
+          "norm": "ley-30296",
+          "text": [
+            "14. Remitir o poseer bienes sin los precintos adheridos a los productos o signos de control visibles, según lo establecido en las normas tributarias."
+          ]
+        },
+        {
+          "from": "2016-12-11",
+          "norm": "dleg-1263",
+          "text": [
+            "14. Remitir o poseer bienes sin los precintos adheridos a los productos o signos de control visibles, según lo establecido en las normas tributarias."
+          ]
+        },
+        {
+          "from": "2020-01-03",
+          "norm": "dleg-1420",
+          "text": [
+            "14. Remitir o poseer bienes sin los precintos adheridos a los productos o signos de control visibles, según lo establecido en las normas tributarias."
+          ],
+          "note": "Este cambio esperó a que la Sunat aprobara la nueva tabla de sanciones por comprobantes de pago, vigente desde el 2 de enero de 2020.",
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-174-inc-15",
+      "label": "Numeral 15",
+      "versions": [
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "15. No sustentar la posesión de bienes, mediante los comprobantes de pago u otro documento previsto por las normas sobre la materia que permitan sustentar costo o gasto, que acrediten su adquisición."
+          ]
+        },
+        {
+          "from": "2012-07-24",
+          "norm": "dleg-1123",
+          "text": [
+            "15. No sustentar la posesión de bienes, mediante los comprobantes de pago u otro documento previsto por las normas sobre la materia que permitan sustentar costo o gasto, que acrediten su adquisición."
+          ]
+        },
+        {
+          "from": "2015-01-01",
+          "norm": "ley-30296",
+          "text": [
+            "15. No sustentar la posesión de bienes, mediante los comprobantes de pago u otro documento previsto por las normas sobre la materia que permitan sustentar costo o gasto, que acrediten su adquisición."
+          ]
+        },
+        {
+          "from": "2016-12-11",
+          "norm": "dleg-1263",
+          "text": [
+            "15. No sustentar la posesión de bienes, mediante los comprobantes de pago u otro documento previsto por las normas sobre la materia que permitan sustentar costo o gasto, que acrediten su adquisición."
+          ]
+        },
+        {
+          "from": "2020-01-03",
+          "norm": "dleg-1420",
+          "text": [
+            "15. No sustentar la posesión de bienes, mediante los comprobantes de pago u otro documento previsto por las normas sobre la materia que permitan sustentar costo o gasto, que acrediten su adquisición."
+          ],
+          "note": "Este cambio esperó a que la Sunat aprobara la nueva tabla de sanciones por comprobantes de pago, vigente desde el 2 de enero de 2020.",
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-174-inc-16",
+      "label": "Numeral 16",
+      "versions": [
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "16. Sustentar la posesión de bienes con documentos que no reúnen los requisitos y características para ser considerados comprobantes de pago según las normas sobre la materia y/u otro documento que carezca de validez."
+          ]
+        },
+        {
+          "from": "2012-07-24",
+          "norm": "dleg-1123",
+          "text": [
+            "16. Sustentar la posesión de bienes con documentos que no reúnen los requisitos y características para ser considerados comprobantes de pago según las normas sobre la materia y/u otro documento que carezca de validez."
+          ]
+        },
+        {
+          "from": "2015-01-01",
+          "norm": "ley-30296",
+          "text": [
+            "16. Sustentar la posesión de bienes con documentos que no reúnen los requisitos y características para ser considerados comprobantes de pago según las normas sobre la materia y/u otro documento que carezca de validez."
+          ]
+        },
+        {
+          "from": "2016-12-11",
+          "norm": "dleg-1263",
+          "text": [
+            "16. Sustentar la posesión de bienes con documentos que no reúnen los requisitos y características para ser considerados comprobantes de pago según las normas sobre la materia y/u otro documento que carezca de validez."
+          ]
+        },
+        {
+          "from": "2020-01-03",
+          "norm": "dleg-1420",
+          "text": [
+            "16. Sustentar la posesión de bienes con documentos que no reúnen los requisitos y características para ser considerados comprobantes de pago según las normas sobre la materia y/u otro documento que carezca de validez."
+          ],
+          "note": "Este cambio esperó a que la Sunat aprobara la nueva tabla de sanciones por comprobantes de pago, vigente desde el 2 de enero de 2020.",
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

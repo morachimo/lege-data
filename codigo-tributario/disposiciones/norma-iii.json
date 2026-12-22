@@ -1,0 +1,137 @@
+{
+  "id": "norma-iii",
+  "label": "Norma III",
+  "heading": {
+    "text": "Fuentes del derecho tributario",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1996-04-22",
+      "norm": "original",
+      "text": [
+        "Son fuentes del Derecho Tributario:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "norma-iii-inc-a",
+      "label": "Inciso a",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "a) Las disposiciones constitucionales;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "norma-iii-inc-b",
+      "label": "Inciso b",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "b) Los tratados internacionales aprobados por el Congreso y ratificados por el Presidente de la República;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "norma-iii-inc-c",
+      "label": "Inciso c",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "c) Las leyes tributarias y las normas de rango equivalente;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "norma-iii-inc-d",
+      "label": "Inciso d",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "d) Las leyes orgánicas o especiales que norman la creación de tributos regionales o municipales;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "norma-iii-inc-e",
+      "label": "Inciso e",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "e) Los decretos supremos y las normas reglamentarias;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "norma-iii-inc-f",
+      "label": "Inciso f",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "f) La jurisprudencia;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "norma-iii-inc-g",
+      "label": "Inciso g",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "g) Las resoluciones de carácter general emitidas por la Administración Tributaria; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "norma-iii-inc-h",
+      "label": "Inciso h",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "h) La doctrina jurídica."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "norma-iii-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1996-04-22",
+        "norm": "original",
+        "text": [
+          "Son normas de rango equivalente a la ley, aquéllas por las que conforme a la Constitución se puede crear, modificar, suspender o suprimir tributos y conceder beneficios tributarios. Toda referencia a la ley se entenderá referida también a las normas de rango equivalente."
+        ]
+      }
+    ]
+  }
+}

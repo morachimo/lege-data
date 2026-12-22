@@ -1,0 +1,33 @@
+{
+  "id": "art-185",
+  "label": "Artículo 185",
+  "heading": {
+    "text": "Sanción por desestimación de la apelación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1996-04-22",
+      "norm": "original",
+      "text": [
+        "Cuando el Tribunal Fiscal desestime la apelación sobre cierre temporal de establecimiento u oficina de profesionales independientes, la sanción será el doble de la prevista en la resolución apelada.",
+        "En el caso de apelación sobre comiso de bienes, la sanción se incrementará con una multa equivalente al precio del bien."
+      ]
+    },
+    {
+      "from": "1999-01-01",
+      "norm": "ley-27038",
+      "text": [
+        "Cuando el Tribunal Fiscal desestime la apelación sobre cierre temporal de establecimiento u oficina de profesionales independientes, la sanción será el doble de la prevista en la resolución apelada.",
+        "En el caso de apelación sobre comiso de bienes, la sanción se incrementará con una multa equivalente a quince por ciento (15%) del precio del bien."
+      ]
+    },
+    {
+      "from": "2007-04-01",
+      "norm": "dleg-981",
+      "text": [],
+      "note": "El Decreto Legislativo 981 derogó este artículo."
+    }
+  ]
+}

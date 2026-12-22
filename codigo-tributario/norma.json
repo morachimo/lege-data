@@ -1,0 +1,642 @@
+{
+  "id": "codigo-tributario",
+  "title": "Código Tributario",
+  "subtitle": "Decreto Legislativo 816",
+  "published": "1996-04-21",
+  "inForce": "1996-04-22",
+  "checked": "2026-12-22",
+  "about": "El texto vigente se cotejó con el texto único ordenado (TUO) de 2013, aprobado por el Decreto Supremo 133-2013-EF, y sus modificatorias. La historia de cada artículo empieza en 1996, con el Decreto Legislativo 816. No se incluyen las tablas de infracciones y sanciones, que son un anexo del código.",
+  "structure": [
+    {
+      "id": "titulo-preliminar",
+      "kind": "disposiciones",
+      "heading": "Título Preliminar",
+      "disposiciones": [
+        "norma-i",
+        "norma-ii",
+        "norma-iii",
+        "norma-iv",
+        "norma-v",
+        "norma-vi",
+        "norma-vii",
+        "norma-viii",
+        "norma-ix",
+        "norma-x",
+        "norma-xi",
+        "norma-xii",
+        "norma-xiii",
+        "norma-xiv",
+        "norma-xv",
+        "norma-xvi"
+      ]
+    },
+    {
+      "id": "libro-1",
+      "kind": "libro",
+      "label": "Libro Primero",
+      "heading": "La obligación tributaria",
+      "children": [
+        {
+          "id": "libro-1-titulo-1",
+          "kind": "titulo",
+          "label": "Título I",
+          "heading": "Disposiciones generales",
+          "articles": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10"
+          ]
+        },
+        {
+          "id": "libro-1-titulo-2",
+          "kind": "titulo",
+          "label": "Título II",
+          "heading": "Deudor tributario",
+          "children": [
+            {
+              "id": "libro-1-titulo-2-cap-1",
+              "kind": "capitulo",
+              "label": "Capítulo I",
+              "heading": "Domicilio fiscal",
+              "articles": [
+                "11",
+                "12",
+                "13",
+                "14",
+                "15"
+              ]
+            },
+            {
+              "id": "libro-1-titulo-2-cap-2",
+              "kind": "capitulo",
+              "label": "Capítulo II",
+              "heading": "Responsables y representantes",
+              "articles": [
+                "16",
+                "16-a",
+                "17",
+                "18",
+                "19",
+                "20",
+                "20-a",
+                "21",
+                "22",
+                "23",
+                "24"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "libro-1-titulo-3",
+          "kind": "titulo",
+          "label": "Título III",
+          "heading": "Transmisión y extinción de la obligación tributaria",
+          "children": [
+            {
+              "id": "libro-1-titulo-3-cap-1",
+              "kind": "capitulo",
+              "label": "Capítulo I",
+              "heading": "Disposiciones generales",
+              "articles": [
+                "25",
+                "26",
+                "27"
+              ]
+            },
+            {
+              "id": "libro-1-titulo-3-cap-2",
+              "kind": "capitulo",
+              "label": "Capítulo II",
+              "heading": "La deuda tributaria y el pago",
+              "articles": [
+                "28",
+                "29",
+                "30",
+                "31",
+                "32",
+                "33",
+                "34",
+                "35",
+                "36",
+                "37",
+                "38",
+                "39"
+              ]
+            },
+            {
+              "id": "libro-1-titulo-3-cap-3",
+              "kind": "capitulo",
+              "label": "Capítulo III",
+              "heading": "Compensación, condonación y consolidación",
+              "articles": [
+                "40",
+                "41",
+                "42"
+              ]
+            },
+            {
+              "id": "libro-1-titulo-3-cap-4",
+              "kind": "capitulo",
+              "label": "Capítulo IV",
+              "heading": "Prescripción",
+              "articles": [
+                "43",
+                "44",
+                "45",
+                "46",
+                "47",
+                "48",
+                "49"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "libro-2",
+      "kind": "libro",
+      "label": "Libro Segundo",
+      "heading": "La Administración Tributaria y los administrados",
+      "children": [
+        {
+          "id": "libro-2-titulo-1",
+          "kind": "titulo",
+          "label": "Título I",
+          "heading": "Órganos de la administración",
+          "articles": [
+            "50",
+            "51",
+            "52",
+            "53",
+            "54"
+          ]
+        },
+        {
+          "id": "libro-2-titulo-2",
+          "kind": "titulo",
+          "label": "Título II",
+          "heading": "Facultades de la Administración Tributaria",
+          "children": [
+            {
+              "id": "libro-2-titulo-2-cap-1",
+              "kind": "capitulo",
+              "label": "Capítulo I",
+              "heading": "Facultad de recaudación",
+              "articles": [
+                "55",
+                "56",
+                "57",
+                "58"
+              ]
+            },
+            {
+              "id": "libro-2-titulo-2-cap-2",
+              "kind": "capitulo",
+              "label": "Capítulo II",
+              "heading": "Facultades de determinación y fiscalización",
+              "articles": [
+                "59",
+                "60",
+                "61",
+                "62",
+                "62-a",
+                "62-b",
+                "62-c",
+                "63",
+                "64",
+                "65",
+                "65-a",
+                "66",
+                "67",
+                "67-a",
+                "68",
+                "69",
+                "70",
+                "71",
+                "72",
+                "72-a",
+                "72-b",
+                "72-c",
+                "72-d",
+                "73",
+                "74",
+                "75",
+                "76",
+                "77",
+                "78",
+                "79",
+                "80",
+                "81"
+              ]
+            },
+            {
+              "id": "libro-2-titulo-2-cap-3",
+              "kind": "capitulo",
+              "label": "Capítulo III",
+              "heading": "Facultad sancionadora",
+              "articles": [
+                "82"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "libro-2-titulo-3",
+          "kind": "titulo",
+          "label": "Título III",
+          "heading": "Obligaciones de la Administración Tributaria",
+          "articles": [
+            "83",
+            "84",
+            "85",
+            "86",
+            "86-a"
+          ]
+        },
+        {
+          "id": "libro-2-titulo-4",
+          "kind": "titulo",
+          "label": "Título IV",
+          "heading": "Obligaciones de los administrados",
+          "articles": [
+            "87",
+            "88",
+            "89",
+            "90",
+            "91"
+          ]
+        },
+        {
+          "id": "libro-2-titulo-5",
+          "kind": "titulo",
+          "label": "Título V",
+          "heading": "Derechos de los administrados",
+          "articles": [
+            "92",
+            "93",
+            "94",
+            "95",
+            "95-a"
+          ]
+        },
+        {
+          "id": "libro-2-titulo-6",
+          "kind": "titulo",
+          "label": "Título VI",
+          "heading": "Obligaciones de terceros",
+          "articles": [
+            "96",
+            "97"
+          ]
+        },
+        {
+          "id": "libro-2-titulo-7",
+          "kind": "titulo",
+          "label": "Título VII",
+          "heading": "Tribunal Fiscal",
+          "articles": [
+            "98",
+            "99",
+            "100",
+            "101",
+            "102"
+          ]
+        },
+        {
+          "id": "libro-2-titulo-8",
+          "kind": "titulo",
+          "label": "Título VIII",
+          "heading": "Asistencia administrativa mutua en materia tributaria",
+          "note": "Título incorporado por el Decreto Legislativo 1315 (2016).",
+          "articles": [
+            "102-a",
+            "102-b",
+            "102-c",
+            "102-d",
+            "102-e",
+            "102-f",
+            "102-g",
+            "102-h"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "libro-3",
+      "kind": "libro",
+      "label": "Libro Tercero",
+      "heading": "Procedimientos tributarios",
+      "children": [
+        {
+          "id": "libro-3-titulo-1",
+          "kind": "titulo",
+          "label": "Título I",
+          "heading": "Disposiciones generales",
+          "articles": [
+            "103",
+            "104",
+            "105",
+            "106",
+            "107",
+            "108",
+            "109",
+            "110",
+            "111",
+            "112",
+            "112-a",
+            "112-b",
+            "113"
+          ]
+        },
+        {
+          "id": "libro-3-titulo-2",
+          "kind": "titulo",
+          "label": "Título II",
+          "heading": "Procedimiento de cobranza coactiva",
+          "articles": [
+            "114",
+            "115",
+            "116",
+            "117",
+            "118",
+            "119",
+            "120",
+            "121",
+            "121-a",
+            "122",
+            "123"
+          ]
+        },
+        {
+          "id": "libro-3-titulo-3",
+          "kind": "titulo",
+          "label": "Título III",
+          "heading": "Procedimiento contencioso - tributario",
+          "children": [
+            {
+              "id": "libro-3-titulo-3-cap-1",
+              "kind": "capitulo",
+              "label": "Capítulo I",
+              "heading": "Disposiciones generales",
+              "articles": [
+                "124",
+                "125",
+                "126",
+                "127",
+                "128",
+                "129",
+                "130",
+                "131"
+              ]
+            },
+            {
+              "id": "libro-3-titulo-3-cap-2",
+              "kind": "capitulo",
+              "label": "Capítulo II",
+              "heading": "Reclamación",
+              "articles": [
+                "132",
+                "133",
+                "134",
+                "135",
+                "136",
+                "137",
+                "138",
+                "139",
+                "140",
+                "141",
+                "142"
+              ]
+            },
+            {
+              "id": "libro-3-titulo-3-cap-3",
+              "kind": "capitulo",
+              "label": "Capítulo III",
+              "heading": "Apelación y queja",
+              "articles": [
+                "143",
+                "144",
+                "145",
+                "146",
+                "147",
+                "148",
+                "149",
+                "150",
+                "151",
+                "152",
+                "153",
+                "154",
+                "155",
+                "156"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "libro-3-titulo-4",
+          "kind": "titulo",
+          "label": "Título IV",
+          "heading": "Procesos ante el Poder Judicial",
+          "note": "El Decreto Legislativo 1121 (2012) cambió el nombre de este título. Antes: «Demanda contencioso-administrativa ante el Poder Judicial».",
+          "articles": [
+            "157",
+            "158",
+            "159",
+            "160",
+            "161"
+          ]
+        },
+        {
+          "id": "libro-3-titulo-5",
+          "kind": "titulo",
+          "label": "Título V",
+          "heading": "Procedimiento no contencioso",
+          "articles": [
+            "162",
+            "163"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "libro-4",
+      "kind": "libro",
+      "label": "Libro Cuarto",
+      "heading": "Infracciones, sanciones y delitos",
+      "children": [
+        {
+          "id": "libro-4-titulo-1",
+          "kind": "titulo",
+          "label": "Título I",
+          "heading": "Infracciones y sanciones administrativas",
+          "articles": [
+            "164",
+            "165",
+            "166",
+            "167",
+            "168",
+            "169",
+            "170",
+            "171",
+            "172",
+            "173",
+            "174",
+            "175",
+            "176",
+            "177",
+            "178",
+            "179",
+            "179-a",
+            "180",
+            "181",
+            "182",
+            "183",
+            "184",
+            "185",
+            "186",
+            "187",
+            "188"
+          ]
+        },
+        {
+          "id": "libro-4-titulo-2",
+          "kind": "titulo",
+          "label": "Título II",
+          "heading": "Delitos",
+          "articles": [
+            "189",
+            "190",
+            "191",
+            "192",
+            "193",
+            "194"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "disposiciones-finales",
+      "kind": "disposiciones",
+      "heading": "Disposiciones finales",
+      "disposiciones": [
+        "disposicion-final-1",
+        "disposicion-final-2",
+        "disposicion-final-3",
+        "disposicion-final-4",
+        "disposicion-final-5",
+        "disposicion-final-6",
+        "disposicion-final-7",
+        "disposicion-final-8",
+        "disposicion-final-9",
+        "disposicion-final-10",
+        "disposicion-final-11",
+        "disposicion-final-12",
+        "disposicion-final-13",
+        "disposicion-final-14",
+        "disposicion-final-15",
+        "disposicion-final-16",
+        "disposicion-final-17",
+        "disposicion-final-18",
+        "disposicion-final-19",
+        "disposicion-final-20",
+        "disposicion-final-21",
+        "disposicion-final-22",
+        "disposicion-final-23",
+        "disposicion-final-24",
+        "disposicion-final-25",
+        "disposicion-final-26",
+        "disposicion-final-27",
+        "disposicion-final-28",
+        "disposicion-final-29",
+        "disposicion-final-30",
+        "disposicion-final-31",
+        "disposicion-final-32",
+        "disposicion-final-33",
+        "disposicion-final-34",
+        "disposicion-final-35",
+        "disposicion-final-36",
+        "disposicion-final-37",
+        "disposicion-final-38",
+        "disposicion-final-39",
+        "disposicion-final-40",
+        "disposicion-final-41",
+        "disposicion-final-42",
+        "disposicion-final-43",
+        "disposicion-final-44",
+        "disposicion-final-45",
+        "disposicion-final-46",
+        "disposicion-final-47",
+        "disposicion-final-48",
+        "disposicion-final-49",
+        "disposicion-final-50",
+        "disposicion-final-51",
+        "disposicion-final-52",
+        "disposicion-final-53",
+        "disposicion-final-54",
+        "disposicion-final-55",
+        "disposicion-final-56",
+        "disposicion-final-57",
+        "disposicion-final-58",
+        "disposicion-final-59",
+        "disposicion-final-60",
+        "disposicion-final-61",
+        "disposicion-final-62",
+        "disposicion-final-63",
+        "disposicion-final-64",
+        "disposicion-final-65",
+        "disposicion-final-66",
+        "disposicion-final-67",
+        "disposicion-final-68",
+        "disposicion-final-69",
+        "disposicion-final-70",
+        "disposicion-final-71",
+        "disposicion-final-72",
+        "disposicion-final-73",
+        "disposicion-final-74"
+      ]
+    },
+    {
+      "id": "disposiciones-transitorias",
+      "kind": "disposiciones",
+      "heading": "Disposiciones transitorias",
+      "disposiciones": [
+        "disposicion-transitoria-1",
+        "disposicion-transitoria-2",
+        "disposicion-transitoria-3",
+        "disposicion-transitoria-4",
+        "disposicion-transitoria-5",
+        "disposicion-transitoria-6",
+        "disposicion-transitoria-7",
+        "disposicion-transitoria-8",
+        "disposicion-transitoria-9",
+        "disposicion-transitoria-10",
+        "disposicion-transitoria-11",
+        "disposicion-transitoria-12",
+        "disposicion-transitoria-13",
+        "disposicion-transitoria-14",
+        "disposicion-transitoria-15",
+        "disposicion-transitoria-16",
+        "disposicion-transitoria-17",
+        "disposicion-transitoria-18",
+        "disposicion-transitoria-19",
+        "disposicion-transitoria-20",
+        "disposicion-transitoria-21",
+        "disposicion-transitoria-22",
+        "disposicion-transitoria-23",
+        "disposicion-transitoria-24",
+        "disposicion-transitoria-25",
+        "disposicion-transitoria-26",
+        "disposicion-transitoria-27"
+      ]
+    }
+  ]
+}

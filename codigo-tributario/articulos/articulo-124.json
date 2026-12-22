@@ -1,0 +1,60 @@
+{
+  "id": "art-124",
+  "label": "Artículo 124",
+  "heading": {
+    "text": "Etapas del procedimiento contencioso-tributario",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1996-04-22",
+      "norm": "original",
+      "text": [
+        "Son etapas del Procedimiento Contencioso-Tributario:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-124-inc-a",
+      "label": "Inciso a",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "a) La reclamación ante la Administración Tributaria."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-124-inc-b",
+      "label": "Inciso b",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "b) La apelación ante el Tribunal Fiscal."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-124-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1996-04-22",
+        "norm": "original",
+        "text": [
+          "Cuando la resolución sobre las reclamaciones haya sido emitida por órgano sometido a jerarquía, los reclamantes deberán apelar ante el superior jerárquico antes de recurrir al Tribunal Fiscal.",
+          "En ningún caso podrá haber más de dos instancias antes de recurrir al Tribunal Fiscal."
+        ]
+      }
+    ]
+  }
+}

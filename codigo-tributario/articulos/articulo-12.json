@@ -1,0 +1,181 @@
+{
+  "id": "art-12",
+  "label": "Artículo 12",
+  "heading": {
+    "text": "Presunción de domicilio fiscal de personas naturales",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1996-04-22",
+      "norm": "original",
+      "text": [
+        "Cuando las personas naturales no fijen un domicilio fiscal, se presume como tal, sin admitir prueba en contrario, cualquiera de los siguientes lugares:"
+      ]
+    },
+    {
+      "from": "2007-04-01",
+      "norm": "dleg-981",
+      "text": [
+        "Cuando las personas naturales no fijen un domicilio fiscal se presume como tal, sin admitir prueba en contrario, cualquiera de los siguientes lugares:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-12-inc-a",
+      "label": "Inciso a",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "a) El de su residencia habitual, presumiéndose ésta cuando exista permanencia en un lugar mayor a seis (6) meses."
+          ]
+        },
+        {
+          "from": "2007-04-01",
+          "norm": "dleg-981",
+          "text": [
+            "a) El de su residencia habitual, presumiéndose ésta cuando exista permanencia en un lugar mayor a seis (6) meses."
+          ]
+        },
+        {
+          "from": "2023-07-01",
+          "norm": "dleg-1524",
+          "text": [
+            "a) El de su residencia habitual, presumiéndose esta cuando exista permanencia en un lugar mayor a seis (6) meses."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-12-inc-b",
+      "label": "Inciso b",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "b) Aquél donde desarrolla sus actividades civiles o comerciales."
+          ]
+        },
+        {
+          "from": "2007-04-01",
+          "norm": "dleg-981",
+          "text": [
+            "b) Aquél donde desarrolla sus actividades civiles o comerciales."
+          ]
+        },
+        {
+          "from": "2023-07-01",
+          "norm": "dleg-1524",
+          "text": [
+            "b) Aquel donde desarrolla sus actividades civiles o comerciales o aquel informado ante las entidades de la administración pública en procedimientos vinculados a autorizaciones, licencias, permisos o similares o en contratos con entidades privadas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-12-inc-c",
+      "label": "Inciso c",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "c) Aquél donde se encuentran los bienes relacionados con los hechos que generan las obligaciones tributarias."
+          ]
+        },
+        {
+          "from": "2007-04-01",
+          "norm": "dleg-981",
+          "text": [
+            "c) Aquél donde se encuentran los bienes relacionados con los hechos que generan las obligaciones tributarias."
+          ]
+        },
+        {
+          "from": "2023-07-01",
+          "norm": "dleg-1524",
+          "text": [
+            "c) Aquel donde se encuentran los bienes relacionados con los hechos que generan las obligaciones tributarias."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-12-inc-d",
+      "label": "Inciso d",
+      "versions": [
+        {
+          "from": "2007-04-01",
+          "norm": "dleg-981",
+          "text": [
+            "d) El declarado ante el Registro Nacional de Identificación y Estado Civil (RENIEC)."
+          ]
+        },
+        {
+          "from": "2023-07-01",
+          "norm": "dleg-1524",
+          "text": [
+            "d) El declarado ante el Registro Nacional de Identificación y Estado Civil (RENIEC)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-12-inc-e",
+      "label": "Inciso e",
+      "versions": [
+        {
+          "from": "2023-07-01",
+          "norm": "dleg-1524",
+          "text": [
+            "e) El declarado ante la Superintendencia Nacional de Migraciones."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-12-inc-f",
+      "label": "Inciso f",
+      "versions": [
+        {
+          "from": "2023-07-01",
+          "norm": "dleg-1524",
+          "text": [
+            "f) El declarado ante el Ministerio de Relaciones Exteriores."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-12-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1996-04-22",
+        "norm": "original",
+        "text": [
+          "En caso de existir más de un domicilio fiscal en el sentido de este artículo, el que elija la Administración Tributaria."
+        ]
+      },
+      {
+        "from": "2007-04-01",
+        "norm": "dleg-981",
+        "text": [
+          "En caso de existir más de un domicilio fiscal en el sentido de este artículo, el que elija la Administración Tributaria."
+        ]
+      },
+      {
+        "from": "2023-07-01",
+        "norm": "dleg-1524",
+        "text": [
+          "En caso de existir más de un domicilio fiscal en el sentido de este artículo, el que elija la Administración Tributaria."
+        ]
+      }
+    ]
+  }
+}

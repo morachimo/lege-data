@@ -1,0 +1,20 @@
+{
+  "id": "norma-xv",
+  "label": "Norma XV",
+  "heading": {
+    "text": "Unidad Impositiva Tributaria",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1996-04-22",
+      "norm": "original",
+      "text": [
+        "La Unidad Impositiva Tributaria (UIT) es un valor de referencia que puede ser utilizado en las normas tributarias para determinar las bases imponibles, deducciones, límites de afectación y demás aspectos de los tributos que considere conveniente el legislador.",
+        "También podrá ser utilizada para aplicar sanciones, determinar obligaciones contables, inscribirse en el registro de contribuyentes y otras obligaciones formales.",
+        "El valor de la UIT será determinado mediante Decreto Supremo, considerando los supuestos macroeconómicos."
+      ]
+    }
+  ]
+}

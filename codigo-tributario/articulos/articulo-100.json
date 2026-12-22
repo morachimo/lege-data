@@ -1,0 +1,36 @@
+{
+  "id": "art-100",
+  "label": "Artículo 100",
+  "heading": {
+    "text": "Deber de abstención de los vocales del Tribunal Fiscal",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1996-04-22",
+      "norm": "original",
+      "text": [
+        "Los Vocales del Tribunal, bajo responsabilidad, se abstendrán de resolver en los casos de recusación previstos por la ley para los miembros del Poder Judicial, en lo que sea aplicable."
+      ]
+    },
+    {
+      "from": "2004-02-06",
+      "norm": "dleg-953",
+      "text": [
+        "Los Vocales del Tribunal Fiscal, bajo responsabilidad, se abstendrán de resolver en los casos previstos en el Artículo 88 de la Ley del Procedimiento Administrativo General."
+      ]
+    },
+    {
+      "from": "2018-09-14",
+      "norm": "dleg-1421",
+      "text": [
+        "Los Vocales y Resolutores - Secretarios de Atención de Quejas del Tribunal Fiscal, bajo responsabilidad, se abstendrán de resolver en los casos previstos en el artículo 97 del Texto Único Ordenado de la Ley del Procedimiento Administrativo General.",
+        "La causal prevista por el numeral 1) del mencionado artículo 97 también es aplicable cuando el Vocal o Resolutor - Secretario de Atención de Quejas es cónyuge, conviviente, pariente dentro del cuarto grado de consanguinidad o segundo de afinidad con miembros de la Administración Tributaria que tengan o hayan tenido, según corresponda, participación directa y activa en los procedimientos que dieron origen a los actos que son materia de apelación o queja en el Tribunal Fiscal, lo que debe acreditarse documentariamente.",
+        "Asimismo, la causal prevista por el numeral 5) del mismo artículo 97 también es aplicable cuando el Vocal o Resolutor - Secretario de Atención de Quejas haya tenido en los últimos doce (12) meses relación de servicio o de subordinación con la Administración Tributaria de la que proviene el expediente, siempre que el Vocal o Resolutor - Secretario de Atención de Quejas haya tenido participación directa y activa en los procedimientos que dieron origen a los actos que son materia de apelación o queja en el Tribunal Fiscal, lo que debe acreditarse documentariamente."
+      ],
+      "heading": "Deber de abstención de los vocales y Resolutores - Secretarios de Atención de Quejas del Tribunal Fiscal",
+      "checked": "2026-12-22"
+    }
+  ]
+}

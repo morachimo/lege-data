@@ -1,0 +1,133 @@
+{
+  "id": "art-13",
+  "label": "Artículo 13",
+  "heading": {
+    "text": "Presunción de domicilio fiscal de personas jurídicas",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1996-04-22",
+      "norm": "original",
+      "text": [
+        "Cuando las personas jurídicas no fijen un domicilio fiscal, se presume como tal, sin admitir prueba en contrario, cualquiera de los siguientes lugares:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-13-inc-a",
+      "label": "Inciso a",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "a) Aquél donde se encuentra su dirección o administración efectiva."
+          ]
+        },
+        {
+          "from": "2023-07-01",
+          "norm": "dleg-1524",
+          "text": [
+            "a) Aquél donde se encuentra su dirección o administración efectiva."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-13-inc-b",
+      "label": "Inciso b",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "b) Aquél donde se encuentra el centro principal de su actividad."
+          ]
+        },
+        {
+          "from": "2023-07-01",
+          "norm": "dleg-1524",
+          "text": [
+            "b) Aquél donde se encuentra el centro principal de su actividad."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-13-inc-c",
+      "label": "Inciso c",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "c) Aquél donde se encuentran los bienes relacionados con los hechos que generan las obligaciones tributarias."
+          ]
+        },
+        {
+          "from": "2023-07-01",
+          "norm": "dleg-1524",
+          "text": [
+            "c) Aquél donde se encuentran los bienes relacionados con los hechos que generan las obligaciones tributarias."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-13-inc-d",
+      "label": "Inciso d",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "d) El domicilio de su representante legal; entendiéndose como tal, su domicilio fiscal, o en su defecto cualquiera de los señalados en el Artículo 12."
+          ]
+        },
+        {
+          "from": "2023-07-01",
+          "norm": "dleg-1524",
+          "text": [
+            "d) El domicilio de su representante legal; entendiéndose como tal, su domicilio fiscal, o en su defecto cualquiera de los señalados en el Artículo 12."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-13-inc-e",
+      "label": "Inciso e",
+      "versions": [
+        {
+          "from": "2023-07-01",
+          "norm": "dleg-1524",
+          "text": [
+            "e) Aquel informado ante las entidades de la administración pública en procedimientos vinculados a autorizaciones, licencias, permisos o similares o en contratos con entidades privadas."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-13-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1996-04-22",
+        "norm": "original",
+        "text": [
+          "En caso de existir más de un domicilio fiscal en el sentido de este artículo, el que elija la Administración Tributaria."
+        ]
+      },
+      {
+        "from": "2023-07-01",
+        "norm": "dleg-1524",
+        "text": [
+          "En caso de existir más de un domicilio fiscal en el sentido de este artículo, el que elija la Administración Tributaria."
+        ]
+      }
+    ]
+  }
+}

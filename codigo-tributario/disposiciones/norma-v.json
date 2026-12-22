@@ -1,0 +1,18 @@
+{
+  "id": "norma-v",
+  "label": "Norma V",
+  "heading": {
+    "text": "Ley de presupuesto y créditos suplementarios",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1996-04-22",
+      "norm": "original",
+      "text": [
+        "La Ley Anual de Presupuesto del Sector Público y las leyes que aprueban créditos suplementarios no podrán contener normas sobre materia tributaria."
+      ]
+    }
+  ]
+}

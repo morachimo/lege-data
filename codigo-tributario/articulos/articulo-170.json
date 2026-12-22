@@ -1,0 +1,95 @@
+{
+  "id": "art-170",
+  "label": "Artículo 170",
+  "heading": {
+    "text": "Improcedencia de la aplicación de intereses y sanciones",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1996-04-22",
+      "norm": "original",
+      "text": [
+        "No procede la aplicación de intereses ni sanciones cuando:"
+      ]
+    },
+    {
+      "from": "2004-02-06",
+      "norm": "dleg-953",
+      "text": [
+        "No procede la aplicación de intereses ni sanciones si:"
+      ]
+    },
+    {
+      "from": "2016-12-11",
+      "norm": "dleg-1263",
+      "text": [
+        "No procede la aplicación de intereses, la actualización en función al Índice de Precios al Consumidor de corresponder, ni la aplicación de sanciones si:"
+      ],
+      "heading": "Improcedencia de la aplicación de intereses, del Índice de Precios al Consumidor y de sanciones"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-170-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "1. Como producto de la interpretación equivocada de una norma, no se hubiese pagado monto alguno por concepto de la deuda tributaria relacionada con dicha interpretación hasta la aclaración de la misma, y siempre que la norma aclaratoria señale expresamente que es de aplicación el presente numeral.",
+            "Los intereses y sanciones que no procede aplicar son aquéllos devengados desde el día siguiente del vencimiento o de la comisión de la infracción hasta los cinco días hábiles siguientes a la publicación de la aclaración en el Diario Oficial\"El Peruano\".",
+            "A tal efecto, la aclaración podrá realizarse mediante Ley o norma de rango similar, Decreto Supremo refrendado por el Ministro de Economía y Finanzas, Resolución de Superintendencia o norma de rango similar o Resolución del Tribunal Fiscal a que se refiere el Artículo 154."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "1. Como producto de la interpretación equivocada de una norma, no se hubiese pagado monto alguno de la deuda tributaria relacionada con dicha interpretación hasta la aclaración de la misma, y siempre que la norma aclaratoria señale expresamente que es de aplicación el presente numeral.",
+            "A tal efecto, la aclaración podrá realizarse mediante Ley o norma de rango similar, Decreto Supremo refrendado por el Ministro de Economía y Finanzas, Resolución de Superintendencia o norma de rango similar o Resolución del Tribunal Fiscal a que se refiere el Artículo 154.",
+            "Los intereses que no procede aplicar son aquéllos devengados desde el día siguiente del vencimiento de la obligación tributaria hasta los diez (10) días hábiles siguientes a la publicación de la aclaración en el Diario Oficial El Peruano. Respecto a las sanciones, no se aplicarán las correspondientes a infracciones originadas por la interpretación equivocada de la norma hasta el plazo antes indicado."
+          ]
+        },
+        {
+          "from": "2016-12-11",
+          "norm": "dleg-1263",
+          "text": [
+            "1. Como producto de la interpretación equivocada de una norma, no se hubiese pagado monto alguno de la deuda tributaria relacionada con dicha interpretación hasta la aclaración de la misma, y siempre que la norma aclaratoria señale expresamente que es de aplicación el presente numeral.",
+            "A tal efecto, la aclaración podrá realizarse mediante Ley o norma de rango similar, Decreto Supremo refrendado por el Ministro de Economía y Finanzas, resolución de superintendencia o norma de rango similar o resolución del Tribunal Fiscal a que se refiere el Artículo 154.",
+            "Los intereses que no procede aplicar son aquéllos devengados desde el día siguiente del vencimiento de la obligación tributaria hasta los diez (10) días hábiles siguientes a la publicación de la aclaración en el Diario Oficial El Peruano. Respecto a las sanciones, no se aplicarán las correspondientes a infracciones originadas por la interpretación equivocada de la norma hasta el plazo antes indicado. La actualización en función al Índice de Precios al Consumidor que no procede aplicar es aquella a que se refiere el artículo 33 del presente código o el artículo 151 de la Ley General de Aduanas que corresponda hasta los diez (10) días hábiles siguientes a la publicación de la aclaración en el Diario Oficial El Peruano."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-170-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "2. La Administración Tributaria haya tenido duplicidad de criterio en la aplicación de la norma y sólo respecto de los hechos producidos, mientras el criterio anterior estuvo vigente."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "2. La Administración Tributaria haya tenido duplicidad de criterio en la aplicación de la norma y sólo respecto de los hechos producidos, mientras el criterio anterior estuvo vigente."
+          ]
+        },
+        {
+          "from": "2016-12-11",
+          "norm": "dleg-1263",
+          "text": [
+            "2. La Administración Tributaria haya tenido duplicidad de criterio en la aplicación de la norma y sólo respecto de los hechos producidos, mientras el criterio anterior estuvo vigente."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "id": "art-36",
+  "label": "Artículo 36",
+  "heading": {
+    "text": "Aplazamiento y/o fraccionamiento de deudas tributarias",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1996-04-22",
+      "norm": "original",
+      "text": [
+        "Se puede conceder aplazamiento y/o fraccionamiento para el pago de la deuda tributaria con carácter general de la manera que establezca el Poder Ejecutivo.",
+        "En casos particulares, la Administración Tributaria está facultada a conceder aplazamiento y/o fraccionamiento para el pago de la deuda tributaria al deudor tributario que lo solicite, siempre que éste cumpla con los requerimientos o garantías que aquélla establezca mediante Resolución de Superintendencia o norma de rango similar y con los siguientes requisitos:"
+      ]
+    },
+    {
+      "from": "2000-12-31",
+      "norm": "ley-27393",
+      "text": [
+        "Se puede conceder aplazamiento y/o fraccionamiento para el pago de la deuda tributaria con carácter general, excepto en los casos de tributos retenidos o percibidos, de la manera que establezca el Poder Ejecutivo.",
+        "En casos particulares, la Administración Tributaria está facultada a conceder aplazamiento y/o fraccionamiento para el pago de la deuda tributaria al deudor tributario que lo solicite, con excepción de tributos retenidos o percibidos, siempre que dicho deudor cumpla con los requerimientos o garantías que aquélla establezca mediante Resolución de Superintendencia o norma de rango similar, y con los siguientes requisitos:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-36-inc-a",
+      "label": "Inciso a",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "a) Que las deudas tributarias estén suficientemente garantizadas por carta fianza bancaria, hipoteca u otra garantía a juicio de la Administración Tributaria. De ser el caso la Administración podrá conceder aplazamiento y/o fraccionamiento sin exigir garantías; y"
+          ]
+        },
+        {
+          "from": "1999-01-01",
+          "norm": "ley-27038",
+          "text": [
+            "a) Que las deudas tributarias estén suficientemente garantizadas por carta fianza bancaria, hipoteca u otra garantía a juicio de la Administración Tributaria. De ser el caso la Administración podrá conceder aplazamiento y/o fraccionamiento sin exigir garantías; y"
+          ]
+        },
+        {
+          "from": "2000-12-31",
+          "norm": "ley-27393",
+          "text": [
+            "a) Que las deudas tributarias estén suficientemente garantizadas por carta fianza bancaria, hipoteca u otra garantía a juicio de la Administración Tributaria. De ser el caso, la Administración podrá conceder aplazamiento y/o fraccionamiento sin exigir garantías; y"
+          ]
+        },
+        {
+          "from": "2006-12-25",
+          "norm": "dleg-969",
+          "text": [
+            "a) Que las deudas tributarias estén suficientemente garantizadas por carta fianza bancaria, hipoteca u otra garantía a juicio de la Administración Tributaria. De ser el caso, la Administración podrá conceder aplazamiento y/o fraccionamiento sin exigir garantías; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-36-inc-b",
+      "label": "Inciso b",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "b) Que las deudas tributarias no hayan sido materia de aplazamiento y/o fraccionamiento."
+          ]
+        },
+        {
+          "from": "1999-01-01",
+          "norm": "ley-27038",
+          "text": [
+            "b) Que las deudas tributarias no hayan sido materia de aplazamiento y/o fraccionamiento."
+          ]
+        },
+        {
+          "from": "2000-12-31",
+          "norm": "ley-27393",
+          "text": [
+            "b) Que las deudas tributarias no hayan sido materia de aplazamiento y/o fraccionamiento."
+          ]
+        },
+        {
+          "from": "2006-12-25",
+          "norm": "dleg-969",
+          "text": [
+            "b) Que las deudas tributarias no hayan sido materia de aplazamiento y/o fraccionamiento. Excepcionalmente, mediante Decreto Supremo se podrá establecer los casos en los cuales no se aplique este requisito."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-36-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1996-04-22",
+        "norm": "original",
+        "text": [
+          "La Administración Tributaria deberá aplicar a la deuda materia de aplazamiento y/o fraccionamiento un interés que no será inferior al ochenta por ciento (80%) ni mayor a la tasa de interés moratorio a que se refiere el Artículo 33.",
+          "El incumplimiento de las condiciones bajo las cuales se otorgó el aplazamiento y/o fraccionamiento, conforme a lo establecido en las normas reglamentarias, dará lugar automáticamente a la ejecución de las medidas de cobranza coactiva por la totalidad de las cuotas de amortización pendientes de pago."
+        ]
+      },
+      {
+        "from": "1999-01-01",
+        "norm": "ley-27038",
+        "text": [
+          "La Administración Tributaria deberá aplicar a la deuda materia de aplazamiento y/o fraccionamiento un interés que no será inferior al ochenta por ciento (80%) ni mayor a la tasa de interés moratorio a que se refiere el Artículo 33.",
+          "El incumplimiento de las condiciones bajo las cuales se otorgó el aplazamiento y/o fraccionamiento, conforme a lo establecido en las normas reglamentarias, dará lugar automáticamente a la ejecución de las medidas de cobranza coactiva por la totalidad de la amortización e intereses correspondientes que estuvieran pendientes de pago."
+        ]
+      },
+      {
+        "from": "2000-12-31",
+        "norm": "ley-27393",
+        "text": [
+          "La Administración Tributaria deberá aplicar a la deuda materia de aplazamiento y/o fraccionamiento un interés que no será inferior al ochenta por ciento (80%) ni mayor a la tasa de interés moratorio a que se refiere el Artículo 33.",
+          "El incumplimiento de las condiciones bajo las cuales se otorgó el aplazamiento y/o fraccionamiento, conforme a lo establecido en las normas reglamentarias, dará lugar automáticamente a la ejecución de las medidas de cobranza coactiva por la totalidad de la amortización e intereses correspondientes que estuvieran pendientes de pago."
+        ]
+      },
+      {
+        "from": "2006-12-25",
+        "norm": "dleg-969",
+        "text": [
+          "La Administración Tributaria deberá aplicar a la deuda materia de aplazamiento y/o fraccionamiento un interés que no será inferior al ochenta por ciento (80%) ni mayor a la tasa de interés moratorio a que se refiere el Artículo 33.",
+          "El incumplimiento de lo establecido en las normas reglamentarias, dará lugar a la ejecución de las medidas de cobranza coactiva, por la totalidad de la amortización e intereses correspondientes que estuvieran pendientes de pago. Para dicho efecto se considerará las causales de pérdida previstas en la Resolución de Superintendencia vigente al momento de la determinación del incumplimiento."
+        ]
+      }
+    ]
+  }
+}

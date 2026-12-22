@@ -1,0 +1,251 @@
+{
+  "id": "art-44",
+  "label": "Artículo 44",
+  "heading": {
+    "text": "Cómputo de los plazos de prescripción",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1996-04-22",
+      "norm": "original",
+      "text": [
+        "El término prescriptorio se computará:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-44-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "1. Desde el uno (1) de enero del año siguiente a la fecha en que vence el plazo para la presentación de la declaración anual respectiva."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "1. Desde el uno (1) de enero del año siguiente a la fecha en que vence el plazo para la presentación de la declaración anual respectiva."
+          ]
+        },
+        {
+          "from": "2012-09-28",
+          "norm": "dleg-1113",
+          "text": [
+            "1. Desde el uno (1) de enero del año siguiente a la fecha en que vence el plazo para la presentación de la declaración anual respectiva."
+          ],
+          "approx": true,
+          "note": "Este cambio entró en vigencia a los sesenta días hábiles de su publicación."
+        },
+        {
+          "from": "2016-12-11",
+          "norm": "dleg-1263",
+          "text": [
+            "1. Desde el uno (1) de enero del año siguiente a la fecha en que vence el plazo para la presentación de la declaración anual respectiva."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-44-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "2. Desde el uno (1) de enero siguiente a la fecha en que la obligación sea exigible, respecto de tributos que deban ser determinados por el deudor tributario no comprendidos en el inciso anterior."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "2. Desde el uno (1) de enero siguiente a la fecha en que la obligación sea exigible, respecto de tributos que deban ser determinados por el deudor tributario no comprendidos en el inciso anterior."
+          ]
+        },
+        {
+          "from": "2012-09-28",
+          "norm": "dleg-1113",
+          "text": [
+            "2. Desde el uno (1) de enero siguiente a la fecha en que la obligación sea exigible, respecto de tributos que deban ser determinados por el deudor tributario no comprendidos en el inciso anterior."
+          ],
+          "approx": true,
+          "note": "Este cambio entró en vigencia a los sesenta días hábiles de su publicación."
+        },
+        {
+          "from": "2016-12-11",
+          "norm": "dleg-1263",
+          "text": [
+            "2. Desde el uno (1) de enero siguiente a la fecha en que la obligación sea exigible, respecto de tributos que deban ser determinados por el deudor tributario no comprendidos en el inciso anterior y de los pagos a cuenta del Impuesto a la Renta."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-44-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "3. Desde el uno (1) de enero siguiente a la fecha de nacimiento de la obligación tributaria, en los casos de tributos no comprendidos en los incisos anteriores."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "3. Desde el uno (1) de enero siguiente a la fecha de nacimiento de la obligación tributaria, en los casos de tributos no comprendidos en los incisos anteriores."
+          ]
+        },
+        {
+          "from": "2012-09-28",
+          "norm": "dleg-1113",
+          "text": [
+            "3. Desde el uno (1) de enero siguiente a la fecha de nacimiento de la obligación tributaria, en los casos de tributos no comprendidos en los incisos anteriores."
+          ],
+          "approx": true,
+          "note": "Este cambio entró en vigencia a los sesenta días hábiles de su publicación."
+        },
+        {
+          "from": "2016-12-11",
+          "norm": "dleg-1263",
+          "text": [
+            "3. Desde el uno (1) de enero siguiente a la fecha de nacimiento de la obligación tributaria, en los casos de tributos no comprendidos en los incisos anteriores."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-44-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "4. Desde el uno (1) de enero siguiente a la fecha en que se cometió la infracción o, cuando no sea posible establecerla, a la fecha en que la Administración Tributaria detectó la infracción."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "4. Desde el uno (1) de enero siguiente a la fecha en que se cometió la infracción o, cuando no sea posible establecerla, a la fecha en que la Administración Tributaria detectó la infracción."
+          ]
+        },
+        {
+          "from": "2012-09-28",
+          "norm": "dleg-1113",
+          "text": [
+            "4. Desde el uno (1) de enero siguiente a la fecha en que se cometió la infracción o, cuando no sea posible establecerla, a la fecha en que la Administración Tributaria detectó la infracción."
+          ],
+          "approx": true,
+          "note": "Este cambio entró en vigencia a los sesenta días hábiles de su publicación."
+        },
+        {
+          "from": "2016-12-11",
+          "norm": "dleg-1263",
+          "text": [
+            "4. Desde el uno (1) de enero siguiente a la fecha en que se cometió la infracción o, cuando no sea posible establecerla, a la fecha en que la Administración Tributaria detectó la infracción."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-44-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "5. Desde el uno (1) de enero siguiente a la fecha en que se efectuó el pago indebido o en exceso o en que devino en tal, tratándose de la acción a que se refiere el último párrafo del artículo anterior."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "5. Desde el uno (1) de enero siguiente a la fecha en que se efectuó el pago indebido o en exceso o en que devino en tal, tratándose de la acción a que se refiere el último párrafo del artículo anterior."
+          ]
+        },
+        {
+          "from": "2012-09-28",
+          "norm": "dleg-1113",
+          "text": [
+            "5. Desde el uno (1) de enero siguiente a la fecha en que se efectuó el pago indebido o en exceso o en que devino en tal, tratándose de la acción a que se refiere el último párrafo del artículo anterior."
+          ],
+          "approx": true,
+          "note": "Este cambio entró en vigencia a los sesenta días hábiles de su publicación."
+        },
+        {
+          "from": "2016-12-11",
+          "norm": "dleg-1263",
+          "text": [
+            "5. Desde el uno (1) de enero siguiente a la fecha en que se efectuó el pago indebido o en exceso o en que devino en tal, tratándose de la acción a que se refiere el último párrafo del artículo anterior."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-44-inc-6",
+      "label": "Numeral 6",
+      "versions": [
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "6. Desde el uno (1) de enero siguiente a la fecha en que nace el crédito por tributos cuya devolución se tiene derecho a solicitar, tratándose de las originadas por conceptos distintos a los pagos en exceso o indebidos."
+          ]
+        },
+        {
+          "from": "2012-09-28",
+          "norm": "dleg-1113",
+          "text": [
+            "6. Desde el uno (1) de enero siguiente a la fecha en que nace el crédito por tributos cuya devolución se tiene derecho a solicitar, tratándose de las originadas por conceptos distintos a los pagos en exceso o indebidos."
+          ],
+          "approx": true,
+          "note": "Este cambio entró en vigencia a los sesenta días hábiles de su publicación."
+        },
+        {
+          "from": "2016-12-11",
+          "norm": "dleg-1263",
+          "text": [
+            "6. Desde el uno (1) de enero siguiente a la fecha en que nace el crédito por tributos cuya devolución se tiene derecho a solicitar, tratándose de las originadas por conceptos distintos a los pagos en exceso o indebidos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-44-inc-7",
+      "label": "Numeral 7",
+      "versions": [
+        {
+          "from": "2012-09-28",
+          "norm": "dleg-1113",
+          "text": [
+            "7. Desde el día siguiente de realizada la notificación de las Resoluciones de Determinación o de Multa, tratándose de la acción de la Administración Tributaria para exigir el pago de la deuda contenida en ellas."
+          ],
+          "approx": true,
+          "note": "Este cambio entró en vigencia a los sesenta días hábiles de su publicación."
+        },
+        {
+          "from": "2016-12-11",
+          "norm": "dleg-1263",
+          "text": [
+            "7. Desde el día siguiente de realizada la notificación de las Resoluciones de Determinación o de Multa, tratándose de la acción de la Administración Tributaria para exigir el pago de la deuda contenida en ellas."
+          ]
+        }
+      ]
+    }
+  ]
+}

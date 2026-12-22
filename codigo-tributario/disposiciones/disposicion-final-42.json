@@ -1,0 +1,18 @@
+{
+  "id": "disposicion-final-42",
+  "label": "Cuadragésimo segunda disposición final",
+  "heading": {
+    "text": "Error en la determinación de los pagos a cuenta del impuesto a la renta bajo el sistema de coeficiente",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2004-02-06",
+      "norm": "dleg-953",
+      "text": [
+        "Precísase que en virtud del numeral 3 del artículo 78 del Código Tributario, se considera error si para efecto de los pagos a cuenta del Impuesto a la Renta se usa un coeficiente o porcentaje que no ha sido determinado en virtud a la información declarada por el deudor tributario en períodos anteriores."
+      ]
+    }
+  ]
+}

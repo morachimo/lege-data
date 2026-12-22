@@ -1,0 +1,217 @@
+{
+  "id": "norma-ii",
+  "label": "Norma II",
+  "heading": {
+    "text": "Ámbito de aplicación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1996-04-22",
+      "norm": "original",
+      "text": [
+        "Este Código rige las relaciones jurídicas originadas por los tributos. Para estos efectos, el término genérico tributo comprende:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "norma-ii-inc-a",
+      "label": "Inciso a",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "a) Impuesto: Es el tributo cuyo cumplimiento no origina una contraprestación directa en favor del contribuyente por parte del Estado."
+          ]
+        },
+        {
+          "from": "1999-01-01",
+          "norm": "ley-27038",
+          "text": [
+            "a) Impuesto: Es el tributo cuyo cumplimiento no origina una contraprestación directa en favor del contribuyente por parte del Estado."
+          ]
+        },
+        {
+          "from": "1999-08-20",
+          "norm": "ds-135-99-ef",
+          "text": [
+            "a) Impuesto: Es el tributo cuyo cumplimiento no origina una contraprestación directa en favor del contribuyente por parte del Estado."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "a) Impuesto: Es el tributo cuyo cumplimiento no origina una contraprestación directa en favor del contribuyente por parte del Estado."
+          ]
+        },
+        {
+          "from": "2017-01-01",
+          "norm": "dleg-1315",
+          "text": [
+            "a) Impuesto: Es el tributo cuyo cumplimiento no origina una contraprestación directa en favor del contribuyente por parte del Estado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "norma-ii-inc-b",
+      "label": "Inciso b",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "b) Contribución: Es el tributo cuya obligación tiene como hecho generador beneficios derivados de la realización de obras públicas o de actividades estatales."
+          ]
+        },
+        {
+          "from": "1999-01-01",
+          "norm": "ley-27038",
+          "text": [
+            "b) Contribución: Es el tributo cuya obligación tiene como hecho generador beneficios derivados de la realización de obras públicas o de actividades estatales."
+          ]
+        },
+        {
+          "from": "1999-08-20",
+          "norm": "ds-135-99-ef",
+          "text": [
+            "b) Contribución: Es el tributo cuya obligación tiene como hecho generador beneficios derivados de la realización de obras públicas o de actividades estatales."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "b) Contribución: Es el tributo cuya obligación tiene como hecho generador beneficios derivados de la realización de obras públicas o de actividades estatales."
+          ]
+        },
+        {
+          "from": "2017-01-01",
+          "norm": "dleg-1315",
+          "text": [
+            "b) Contribución: Es el tributo cuya obligación tiene como hecho generador beneficios derivados de la realización de obras públicas o de actividades estatales."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "norma-ii-inc-c",
+      "label": "Inciso c",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "c) Tasa: Es el tributo cuya obligación tiene como hecho generador la prestación efectiva por el Estado de un servicio público individualizado en el contribuyente.",
+            "No es tasa el pago que se recibe por un servicio de origen contractual.",
+            "Las Tasas, entre otras, pueden ser:",
+            "1. Arbitrios: son tasas que se pagan por la prestación o mantenimiento de un servicio público.",
+            "2. Derechos: son tasas que se pagan por la prestación de un servicio administrativo público o el uso o aprovechamiento de bienes públicos.",
+            "3. Licencias: son tasas que gravan la obtención de autorizaciones específicas para la realización de actividades de provecho particular sujetas a control o fiscalización."
+          ]
+        },
+        {
+          "from": "1999-01-01",
+          "norm": "ley-27038",
+          "text": [
+            "c) Tasa: Es el tributo cuya obligación tiene como hecho generador la prestación efectiva por el Estado de un servicio público individualizado en el contribuyente.",
+            "No es tasa el pago que se recibe por un servicio de origen contractual.",
+            "Las Tasas, entre otras, pueden ser:",
+            "1. Arbitrios: son tasas que se pagan por la prestación o mantenimiento de un servicio público.",
+            "2. Derechos: son tasas que se pagan por la prestación de un servicio administrativo público o el uso o aprovechamiento de bienes públicos.",
+            "3. Licencias: son tasas que gravan la obtención de autorizaciones específicas para la realización de actividades de provecho particular sujetas a control o fiscalización."
+          ]
+        },
+        {
+          "from": "1999-08-20",
+          "norm": "ds-135-99-ef",
+          "text": [
+            "c) Tasa: Es el tributo cuya obligación tiene como hecho generador la prestación efectiva por el Estado de un servicio público individualizado en el contribuyente.",
+            "No es tasa el pago que se recibe por un servicio de origen contractual.",
+            "Las Tasas, entre otras, pueden ser:",
+            "1. Arbitrios: son tasas que se pagan por la prestación o mantenimiento de un servicio público.",
+            "2. Derechos: son tasas que se pagan por la prestación de un servicio administrativo público o el uso o aprovechamiento de bienes públicos.",
+            "3. Licencias: son tasas que gravan la obtención de autorizaciones específicas para la realización de actividades de provecho particular sujetas a control o fiscalización."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "c) Tasa: Es el tributo cuya obligación tiene como hecho generador la prestación efectiva por el Estado de un servicio público individualizado en el contribuyente.",
+            "No es tasa el pago que se recibe por un servicio de origen contractual.",
+            "Las Tasas, entre otras, pueden ser:",
+            "1. Arbitrios: son tasas que se pagan por la prestación o mantenimiento de un servicio público.",
+            "2. Derechos: son tasas que se pagan por la prestación de un servicio administrativo público o el uso o aprovechamiento de bienes públicos.",
+            "3. Licencias: son tasas que gravan la obtención de autorizaciones específicas para la realización de actividades de provecho particular sujetas a control o fiscalización."
+          ]
+        },
+        {
+          "from": "2017-01-01",
+          "norm": "dleg-1315",
+          "text": [
+            "c) Tasa: Es el tributo cuya obligación tiene como hecho generador la prestación efectiva por el Estado de un servicio público individualizado en el contribuyente.",
+            "No es tasa el pago que se recibe por un servicio de origen contractual.",
+            "Las Tasas, entre otras, pueden ser:",
+            "1. Arbitrios: son tasas que se pagan por la prestación o mantenimiento de un servicio público.",
+            "2. Derechos: son tasas que se pagan por la prestación de un servicio administrativo público o el uso o aprovechamiento de bienes públicos.",
+            "3. Licencias: son tasas que gravan la obtención de autorizaciones específicas para la realización de actividades de provecho particular sujetas a control o fiscalización."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "norma-ii-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1996-04-22",
+        "norm": "original",
+        "text": [
+          "El rendimiento de los tributos distintos a los impuestos no debe tener un destino ajeno al de cubrir el costo de las obras o servicios que constituyen los supuestos de la obligación.",
+          "Las aportaciones que administran el Instituto Peruano de Seguridad Social y la Oficina de Normalización Previsional se rigen por las normas privativas de estas instituciones y supletoriamente por las normas de este Código en cuanto les resulten aplicables."
+        ]
+      },
+      {
+        "from": "1999-01-01",
+        "norm": "ley-27038",
+        "text": [
+          "El rendimiento de los tributos distintos a los impuestos no debe tener un destino ajeno al de cubrir el costo de las obras o servicios que constituyen los supuestos de la obligación.",
+          "Las aportaciones que administran el Instituto Peruano de Seguridad Social - IPSS y la Oficina de Normalización Previsional - ONP se rigen por las normas de este Código, salvo aquellos aspectos que por su naturaleza requieran normas especiales, los mismos que serán señalados por Decreto Supremo."
+        ]
+      },
+      {
+        "from": "1999-08-20",
+        "norm": "ds-135-99-ef",
+        "text": [
+          "El rendimiento de los tributos distintos a los impuestos no debe tener un destino ajeno al de cubrir el costo de las obras o servicios que constituyen los supuestos de la obligación.",
+          "Las aportaciones que administran el Instituto Peruano de Seguridad Social - IPSS y la Oficina de Normalización Previsional - ONP se rigen por las normas de este Código, salvo aquellos aspectos que por su naturaleza requieran normas especiales, los mismos que serán señalados por Decreto Supremo.",
+          "Toda mención al Instituto Peruano de Seguridad Social - IPSS, se entenderá referida al Seguro Social de Salud - ESSALUD, de acuerdo a lo dispuesto por la Primera Disposición Final y Derogatoria de la Ley Nº 27056, publicada el 30 de enero de 1999."
+        ]
+      },
+      {
+        "from": "2004-02-06",
+        "norm": "dleg-953",
+        "text": [
+          "El rendimiento de los tributos distintos a los impuestos no debe tener un destino ajeno al de cubrir el costo de las obras o servicios que constituyen los supuestos de la obligación.",
+          "Las aportaciones al Seguro Social de Salud - ESSALUD y a la Oficina de Normalización Previsional - ONP se rigen por las normas de este Código, salvo en aquellos aspectos que por su naturaleza requieran normas especiales, los mismos que serán señalados por Decreto Supremo."
+        ]
+      },
+      {
+        "from": "2017-01-01",
+        "norm": "dleg-1315",
+        "text": [
+          "El rendimiento de los tributos distintos a los impuestos no debe tener un destino ajeno al de cubrir el costo de las obras o servicios que constituyen los supuestos de la obligación.",
+          "Las aportaciones al Seguro Social de Salud - ESSALUD y a la Oficina de Normalización Previsional - ONP se rigen por las normas de este Código, salvo en aquellos aspectos que por su naturaleza requieran normas especiales, los mismos que serán señalados por Decreto Supremo.",
+          "El presente Código también es de aplicación para las actuaciones y procedimientos que deba llevar a cabo la SUNAT o que deban cumplir los administrados, conforme a la normativa sobre asistencia administrativa mutua en materia tributaria, la cual incluye sus recomendaciones y estándares internacionales.",
+          "Para dicho efecto se entiende por asistencia administrativa mutua en materia tributaria a aquella establecida en los convenios internacionales."
+        ]
+      }
+    ]
+  }
+}

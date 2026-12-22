@@ -1,0 +1,25 @@
+{
+  "id": "art-194",
+  "label": "Artículo 194",
+  "heading": {
+    "text": "Informes de peritos",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1996-04-22",
+      "norm": "original",
+      "text": [
+        "Los informes técnicos o contables emitidos por los funcionarios de la Superintendencia Nacional de Administración Tributaria - SUNAT, que realizaron la investigación administrativa del presunto delito tributario, tendrán, para todo efecto legal, el valor de informe de peritos de parte."
+      ]
+    },
+    {
+      "from": "2012-07-24",
+      "norm": "dleg-1123",
+      "text": [
+        "Los informes técnicos o contables emitidos por los funcionarios de la SUNAT, que realizaron la investigación administrativa del presunto delito tributario, tendrán, para todo efecto legal, el valor de pericia institucional."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "norma-x",
+  "label": "Norma X",
+  "heading": {
+    "text": "Vigencia de las normas tributarias",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1996-04-22",
+      "norm": "original",
+      "text": [
+        "Las leyes tributarias rigen desde el día siguiente de su publicación en el Diario Oficial, salvo disposición contraria de la misma ley que posterga su vigencia en todo o en parte.",
+        "Tratándose de elementos contemplados en el inciso a) de la Norma IV de este Título, las leyes referidas a tributos de periodicidad anual rigen desde el primer día del siguiente año calendario, a excepción de la designación de los agentes de retención o percepción, la cual rige desde la vigencia de la Ley, Decreto Supremo o la Resolución de Superintendencia, de ser el caso.",
+        "Los reglamentos rigen desde la entrada en vigencia de la ley reglamentada. Cuando se promulguen con posterioridad a la entrada en vigencia de la ley, rigen desde el día siguiente al de su publicación, salvo disposición contraria del propio reglamento.",
+        "Las resoluciones que contengan directivas o instrucciones de carácter tributario que sean de aplicación general, deberán ser publicadas en el Diario Oficial."
+      ]
+    },
+    {
+      "from": "1997-05-04",
+      "norm": "ley-26777",
+      "text": [
+        "Las leyes tributarias rigen desde el día siguiente de su publicación en el Diario Oficial, salvo disposición contraria de la misma ley que posterga su vigencia en todo o en parte.",
+        "Tratándose de elementos contemplados en el inciso a) de la Norma IV de este Título, las leyes referidas a tributos de periodicidad anual rigen desde el primer día del siguiente año calendario, a excepción de la supresión de tributos y de la designación de los agentes de retención o percepción, las cuales rigen desde la vigencia de la Ley, Decreto Supremo o la Resolución de Superintendencia, de ser el caso.",
+        "Los reglamentos rigen desde la entrada en vigencia de la ley reglamentada. Cuando se promulguen con posterioridad a la entrada en vigencia de la ley, rigen desde el día siguiente al de su publicación, salvo disposición contraria del propio reglamento.",
+        "Las resoluciones que contengan directivas o instrucciones de carácter tributario que sean de aplicación general, deberán ser publicadas en el Diario Oficial."
+      ]
+    }
+  ]
+}

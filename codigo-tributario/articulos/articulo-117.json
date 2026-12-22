@@ -1,0 +1,165 @@
+{
+  "id": "art-117",
+  "label": "Artículo 117",
+  "heading": {
+    "text": "Procedimiento",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1996-04-22",
+      "norm": "original",
+      "text": [
+        "El Procedimiento de Cobranza Coactiva es iniciado por el Ejecutor Coactivo mediante la notificación al deudor tributario de la Resolución de Ejecución Coactiva, que contiene un mandato de cancelación de las Ordenes de Pago o Resoluciones en cobranza, dentro de siete (7) días hábiles, bajo apercibimiento de dictarse medidas cautelares o de iniciarse la ejecución forzada de las mismas, en caso que éstas ya se hubieran dictado.",
+        "La Resolución de Ejecución Coactiva deberá contener, bajo sanción de nulidad:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-117-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "1. El nombre del deudor tributario."
+          ]
+        },
+        {
+          "from": "1999-01-01",
+          "norm": "ley-27038",
+          "text": [
+            "1. El nombre del deudor tributario."
+          ]
+        },
+        {
+          "from": "2014-11-17",
+          "norm": "ley-30264",
+          "text": [
+            "1. El nombre del deudor tributario."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-117-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "2. El número de la Orden de Pago o Resolución objeto de la cobranza."
+          ]
+        },
+        {
+          "from": "1999-01-01",
+          "norm": "ley-27038",
+          "text": [
+            "2. El número de la Orden de Pago o Resolución objeto de la cobranza."
+          ]
+        },
+        {
+          "from": "2014-11-17",
+          "norm": "ley-30264",
+          "text": [
+            "2. El número de la Orden de Pago o Resolución objeto de la cobranza."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-117-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "3. La cuantía del tributo o multa, según corresponda, así como de los intereses y el monto total de la deuda."
+          ]
+        },
+        {
+          "from": "1999-01-01",
+          "norm": "ley-27038",
+          "text": [
+            "3. La cuantía del tributo o multa, según corresponda, así como de los intereses y el monto total de la deuda."
+          ]
+        },
+        {
+          "from": "2014-11-17",
+          "norm": "ley-30264",
+          "text": [
+            "3. La cuantía del tributo o multa, según corresponda, así como de los intereses y el monto total de la deuda."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-117-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "4. El tributo o multa y período a que corresponde."
+          ]
+        },
+        {
+          "from": "1999-01-01",
+          "norm": "ley-27038",
+          "text": [
+            "4. El tributo o multa y período a que corresponde."
+          ]
+        },
+        {
+          "from": "2014-11-17",
+          "norm": "ley-30264",
+          "text": [
+            "4. El tributo o multa y período a que corresponde."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-117-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1996-04-22",
+        "norm": "original",
+        "text": [
+          "La nulidad únicamente estará referida a la Orden de Pago o Resolución objeto de cobranza respecto de la cual se omitió alguno de los requisitos antes señalados.",
+          "En el procedimiento, el Ejecutor Coactivo no admitirá escritos que entorpezcan o dilaten su trámite, bajo responsabilidad.",
+          "El ejecutado está obligado a pagar a la Administración las costas y gastos originados en el Procedimiento de Cobranza Coactiva desde el momento de la notificación de la Resolución de Ejecución Coactiva, salvo que la cobranza se hubiese iniciado indebidamente. Los pagos que se realicen durante el citado procedimiento deberán imputarse en primer lugar a las costas y gastos antes mencionados, siempre que éstos hayan sido liquidados por el Ejecutor Coactivo.",
+          "Teniendo como base el costo del proceso de cobranza que establezca la Administración y por economía procesal, no se iniciarán acciones coactivas respecto de aquellas deudas que por su monto así lo considere, quedando expedito el derecho de la Administración a iniciar el Procedimiento de Cobranza Coactiva, por acumulación de dichas deudas, cuando lo estime pertinente."
+        ]
+      },
+      {
+        "from": "1999-01-01",
+        "norm": "ley-27038",
+        "text": [
+          "La nulidad únicamente estará referida a la Orden de Pago o Resolución objeto de cobranza respecto de la cual se omitió alguno de los requisitos antes señalados.",
+          "En el procedimiento, el Ejecutor Coactivo no admitirá escritos que entorpezcan o dilaten su trámite, bajo responsabilidad.",
+          "El ejecutado está obligado a pagar a la Administración las costas y gastos originados en el Procedimiento de Cobranza Coactiva desde el momento de la notificación de la Resolución de Ejecución Coactiva, salvo que la cobranza se hubiese iniciado indebidamente. Los pagos que se realicen durante el citado procedimiento deberán imputarse en primer lugar a las costas y gastos antes mencionados, de acuerdo a lo establecido en el Arancel aprobado y siempre que los gastos hayan sido liquidados por la Administración Tributaria, la que podrá ser representada por un funcionario designado para dicha finalidad.",
+          "Teniendo como base el costo del proceso de cobranza que establezca la Administración y por economía procesal, no se iniciarán acciones coactivas respecto de aquellas deudas que por su monto así lo considere, quedando expedito el derecho de la Administración a iniciar el Procedimiento de Cobranza Coactiva, por acumulación de dichas deudas, cuando lo estime pertinente."
+        ]
+      },
+      {
+        "from": "2014-11-17",
+        "norm": "ley-30264",
+        "text": [
+          "La nulidad únicamente estará referida a la Orden de Pago o Resolución objeto de cobranza respecto de la cual se omitió alguno de los requisitos antes señalados.",
+          "En el procedimiento, el Ejecutor Coactivo no admitirá escritos que entorpezcan o dilaten su trámite, bajo responsabilidad.",
+          "Excepto en el caso de la SUNAT, el ejecutado está obligado a pagar, las costas y gastos en que la Administración Tributaria hubiera incurrido en el procedimiento de cobranza coactiva desde el momento de la notificación de la Resolución de Ejecución Coactiva, salvo que la cobranza se hubiese iniciado indebidamente. Los pagos que se realicen durante el citado procedimiento deberán imputarse en primer lugar a las costas y gastos antes mencionados de acuerdo a lo establecido en el arancel aprobado y siempre que los gastos hayan sido liquidados por la Administración Tributaria, la que podrá ser representada por un funcionario designado para dicha finalidad.",
+          "Teniendo como base el costo del proceso de cobranza que establezca la Administración y por economía procesal, no se iniciarán acciones coactivas respecto de aquellas deudas que por su monto así lo considere, quedando expedito el derecho de la Administración a iniciar el Procedimiento de Cobranza Coactiva, por acumulación de dichas deudas, cuando lo estime pertinente."
+        ]
+      }
+    ]
+  }
+}

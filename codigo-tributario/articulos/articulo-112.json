@@ -1,0 +1,93 @@
+{
+  "id": "art-112",
+  "label": "Artículo 112",
+  "heading": {
+    "text": "Procedimientos tributarios",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1996-04-22",
+      "norm": "original",
+      "text": [
+        "Los procedimientos tributarios, además de los que se establezcan por ley, son:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-112-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "1. Procedimiento de Cobranza Coactiva."
+          ]
+        },
+        {
+          "from": "2015-01-01",
+          "norm": "ley-30296",
+          "text": [
+            "1. Procedimiento de Fiscalización."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-112-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "2. Procedimiento Contencioso-Tributario"
+          ]
+        },
+        {
+          "from": "2015-01-01",
+          "norm": "ley-30296",
+          "text": [
+            "2. Procedimiento de Cobranza Coactiva."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-112-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "3. Procedimiento No Contencioso."
+          ]
+        },
+        {
+          "from": "2015-01-01",
+          "norm": "ley-30296",
+          "text": [
+            "3. Procedimiento Contencioso-Tributario."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-112-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "2015-01-01",
+          "norm": "ley-30296",
+          "text": [
+            "4. Procedimiento No Contencioso."
+          ]
+        }
+      ]
+    }
+  ]
+}
