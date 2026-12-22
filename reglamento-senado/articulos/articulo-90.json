@@ -1,0 +1,68 @@
+{
+  "id": "art-90",
+  "label": "Artículo 90",
+  "heading": {
+    "text": "Clases de votaciones",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "Las votaciones pueden realizarse de las siguientes formas:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-90-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) Por tablero. Cada senador acciona el Sistema de Votación Electrónica implementado en la sala de sesiones o mediante la aplicación tecnológica correspondiente cuando vote remotamente, registrándose en el acta su nombre y el sentido de su voto.",
+            "Si por algún motivo no pudiera utilizarse el Sistema de Votación Electrónica, el presidente, tratándose de leyes y de resoluciones legislativas, dispone votación nominal. Para ello, se requiere que los senadores se encuentren presentes en la sala de sesiones. En este caso, el relator llama a cada uno de los senadores por su nombre y estos responden “Sí”, “No” o “Abstención”. La votación nominal no es aplicable para los senadores que votan remotamente."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-90-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) A mano alzada. Siempre que no se trate de leyes ni resoluciones legislativas."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-90-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "c) Por cédulas. En las votaciones secretas, cada senador recibe una cédula en la que expresa su voto y la deposita en el ánfora."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

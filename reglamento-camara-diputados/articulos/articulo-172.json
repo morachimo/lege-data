@@ -1,0 +1,21 @@
+{
+  "id": "art-172",
+  "label": "Artículo 172",
+  "heading": {
+    "text": "Debate y votación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "Presentado el informe de la comisión de investigación, el Pleno de la Cámara de Diputados lo debate y vota en sesión pública, salvo que la Junta de Portavoces acuerde tratarlo en sesión reservada, a solicitud del presidente de la comisión de investigación.",
+        "Si del debate aparecen hechos o pruebas nuevas, el Pleno puede optar por devolver el informe a la comisión y acordar nuevo plazo o nombrar una nueva comisión."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

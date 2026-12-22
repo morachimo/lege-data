@@ -1,0 +1,92 @@
+{
+  "id": "art-29",
+  "label": "Artículo 29",
+  "heading": {
+    "text": "Reemplazo por el accesitario",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-07-27",
+      "norm": "original",
+      "text": [
+        "El senador o diputado es reemplazado por su accesitario en los siguientes casos:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-29-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "a) Fallecimiento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-29-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "b) Enfermedad o accidente que lo inhabilite de manera permanente para el ejercicio de sus funciones."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-29-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "c) Inhabilitación o destitución en juicio político por infracción a la Constitución Política del Perú."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-29-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "d) Condena mediante sentencia firme de pena privativa de libertad efectiva por la comisión de delito doloso."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-29-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2026-07-27",
+        "norm": "original",
+        "text": [
+          "Si el senador o el diputado hubiera sido suspendido en antejuicio político, o se le hubiera impuesto, en el marco de un proceso penal, detención por más de ciento veinte días calendario, o hubiera sido declarado reo contumaz, mientras duren dichas situaciones es reemplazado por el accesitario. En tales supuestos, sus haberes son retenidos por el Congreso en calidad de depósito. Si es absuelto, se le entrega la suma acumulada y recobra todos sus derechos. En caso de sentencia condenatoria por delito doloso, el monto depositado revierte al presupuesto del Congreso de la República.",
+          "Para el caso de inhabilitación por enfermedad, el senador o el diputado afectado no deja de percibir sus haberes durante el periodo parlamentario correspondiente."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

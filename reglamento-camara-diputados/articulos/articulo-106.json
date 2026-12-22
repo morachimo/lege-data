@@ -1,0 +1,127 @@
+{
+  "id": "art-106",
+  "label": "Artículo 106",
+  "heading": {
+    "text": "Requisitos de las proposiciones legislativas",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "Los requisitos de las proposiciones legislativas son los siguientes:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-106-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) Sumilla o título de la propuesta."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-106-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) Planteamiento del problema público que se pretenda resolver, la evidencia que lo sustenta, los objetivos generales y específicos buscados y la exposición de motivos fundamentada de la iniciativa legislativa."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-106-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "c) Antecedentes legislativos."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-106-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "d) Identificación de los distintos sectores comprendidos en la propuesta."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-106-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "e) Identificación de las normas que podrían ser modificadas o derogadas, precisando los artículos o partes de artículos que se propone modificar o derogar."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-106-inc-f",
+      "label": "Literal f",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "f) El impacto de la futura norma legal realizado conforme al análisis costo-beneficio que incluya la identificación de los actores y grupos de interés que se verían afectados con el proyecto de ley, los efectos monetarios y no monetarios de la propuesta, el impacto económico y, cuando corresponda, el impacto presupuestal. Cuando corresponda, la evaluación de impactos considera también los impactos ambientales."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-106-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2026-06-25",
+        "approx": true,
+        "norm": "original",
+        "text": [
+          "Las proposiciones de ley y de resolución legislativa deben considerar los criterios de calidad y técnica legislativa que adopte la Cámara."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

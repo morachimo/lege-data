@@ -1,0 +1,23 @@
+{
+  "id": "art-141",
+  "label": "Artículo 141",
+  "heading": {
+    "text": "Dictamen en mayoría, en minoría y por unanimidad",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "Los dictámenes pueden ser en mayoría, en minoría y por unanimidad. Los dictámenes deben estar rubricados por el secretario de la comisión.",
+        "Son dictámenes por unanimidad aquellos que cuenten con el voto a favor de todos los senadores presentes al momento de la votación, quienes deben firmarlo.",
+        "Los dictámenes aprobados en mayoría requieren estar firmados por, al menos, la mayoría de los senadores presentes al momento de su aprobación.",
+        "Los dictámenes en minoría pueden estar firmados por cualquier número de senadores miembros de la comisión y son presentados hasta antes de la sustentación en el Pleno por el presidente de la comisión dictaminadora."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

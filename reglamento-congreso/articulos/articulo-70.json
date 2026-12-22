@@ -1,0 +1,106 @@
+{
+  "id": "art-70",
+  "label": "Artículo 70",
+  "heading": {
+    "text": "Procedimiento en la Comisión Bicameral",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-07-27",
+      "norm": "original",
+      "text": [
+        "El procedimiento de estudio y dictamen de los proyectos de Ley de Presupuesto, de Endeudamiento y de Equilibrio Financiero se realiza conforme a las reglas de estudio y dictamen establecidas en el Reglamento de la Cámara de Diputados.",
+        "Necesariamente debe observar lo siguiente:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-70-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "a) Las sesiones son públicas."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-70-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "b) Es obligatoria la participación de las autoridades o funcionarios públicos cuya asistencia ha sido requerida por la comisión."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-70-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "c) El ministro de Economía y Finanzas debe estar presente en las sesiones de la comisión en las que se debate y vota el predictamen correspondiente, con el fin de absolver las interrogantes o dudas de los senadores y diputados que surjan en el debate. Asimismo, debe asistir a las sesiones las veces que sea convocado por la comisión."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-70-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "d) Los acuerdos se adoptan con la mayoría simple de los senadores y diputados presentes al momento de la votación."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-70-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "e) Los dictámenes no pueden contener disposiciones distintas a las de orden estrictamente presupuestal."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-70-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2026-07-27",
+        "norm": "original",
+        "text": [
+          "Una vez aprobados los dictámenes, se presentan en la mesa de partes del Congreso de la República y se publican en su portal web institucional por un periodo de siete días calendario. Cumplido el plazo de publicación, los dictámenes se encuentran expeditos para su debate en el Pleno del Congreso."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

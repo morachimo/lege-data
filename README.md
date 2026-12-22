@@ -24,6 +24,9 @@ Este repositorio solo tiene datos. El sitio web se genera a partir de ellos en u
 | `ley-27444/` | Ley del Procedimiento Administrativo General (2001): 275 artículos y sus disposiciones, con los números del texto único ordenado de 2026. |
 | `codigo-tributario/` | Código Tributario (Decreto Legislativo 816, de 1996; texto único ordenado de 2013): 219 artículos, las 16 normas de su título preliminar y sus disposiciones finales y transitorias. |
 | `ley-general-sociedades/` | Ley General de Sociedades (Ley 26887, de 1997): 461 artículos y sus disposiciones finales y transitorias. |
+| `reglamento-congreso/` | Reglamento del Congreso de la República (2025), común a las dos cámaras: 166 artículos y sus disposiciones. |
+| `reglamento-senado/` | Reglamento del Senado (2025): 204 artículos y sus disposiciones. |
+| `reglamento-camara-diputados/` | Reglamento de la Cámara de Diputados (2025): 197 artículos y sus disposiciones. |
 
 El formato está descrito en [FORMATO.md](FORMATO.md). Todavía puede cambiar mientras se termina el piloto.
 

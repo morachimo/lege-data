@@ -1,0 +1,97 @@
+{
+  "id": "art-122",
+  "label": "Artículo 122",
+  "heading": {
+    "text": "Procedimiento en el Pleno",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "El procedimiento de debate de la reforma constitucional en el Pleno de la Cámara de Diputados se realiza conforme a las siguientes reglas:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-122-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) La Junta de Portavoces acuerda el tiempo asignado para cada grupo parlamentario."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-122-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) El debate se inicia con la sustentación del dictamen, a cargo del presidente de la comisión dictaminadora, por el tiempo determinado por la Junta de Portavoces."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-122-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "c) Posteriormente se abre el rol de oradores, conforme a las reglas establecidas por la Junta de Portavoces."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-122-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "d) Culminado el debate y en caso de que no se hubieran presentado modificaciones a la fórmula legal del dictamen, se procede a votar."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-122-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "e) En caso de que se presenten modificaciones a la fórmula legal del dictamen, se aplica lo dispuesto en los artículos 77 y 78. Durante el cuarto intermedio se realiza conferencia entre las comisiones competentes en materia constitucional de la Cámara de Diputados y del Senado."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

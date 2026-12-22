@@ -1,0 +1,91 @@
+{
+  "id": "art-24",
+  "label": "Artículo 24",
+  "heading": {
+    "text": "Prohibiciones",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-07-27",
+      "norm": "original",
+      "text": [
+        "Durante el ejercicio del mandato parlamentario, los senadores y diputados están prohibidos de:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-24-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "a) Desempeñar otro cargo o ejercer cualquier profesión u oficio durante las horas de funcionamiento del Congreso o de la cámara a la que pertenecen."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-24-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "b) Adquirir acciones o aceptar cargos o representaciones en las empresas señaladas en los literales b) y c) del artículo 23."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-24-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "c) Intervenir en favor de terceros en causas pendientes de resolución ante el Poder Judicial."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-24-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "d) Integrar, como miembro titular o suplente, la Comisión de Acusaciones Constitucionales, la Comisión de Ética Parlamentaria u otras comisiones que actúen con facultad de comisión investigadora cuando se encuentren comprendidos en procesos penales en etapa de juzgamiento. En caso de que se incurra en cualquiera de estas causales, se procede conforme a lo previsto en los reglamentos de cada cámara."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-24-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "e) Integrar, como miembro titular o suplente, la Comisión de Defensa Nacional y Orden Interno, o la competente en dichas materias, cuando se encuentren investigados, procesados o tengan una sentencia condenatoria por alguno de los delitos previstos en los artículos 296, 297, 298, 299, 300, 301, 302, 316 y 317 del Código Penal, así como en el Decreto Ley 25475 o en la Ley 30077. Si alguno de los integrantes de cualquiera de estas comisiones, en forma posterior a su conformación, resulta ser investigado o procesado por alguno de los delitos referidos, inmediatamente deja de ser miembro de la comisión y su grupo parlamentario procede a elegir a su reemplazo. En caso de que se incurra en cualquiera de estas causales, se procede conforme a lo previsto en los reglamentos de cada cámara."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

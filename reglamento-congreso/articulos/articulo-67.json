@@ -1,0 +1,133 @@
+{
+  "id": "art-67",
+  "label": "Artículo 67",
+  "heading": {
+    "text": "Disciplina parlamentaria",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-07-27",
+      "norm": "original",
+      "text": [
+        "El presidente del Congreso tiene a su cargo la dirección de los debates y la prerrogativa de exigir a los diputados y senadores que se conduzcan con respeto y buenas maneras durante las sesiones. Está facultado para:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-67-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "a) Conceder el uso de la palabra en los términos reglamentarios o según lo que acuerde la Junta de Portavoces Conjunta. También puede conceder un tiempo adicional cuando considere que ello contribuye a ilustrar, aclarar o concordar conceptos y posiciones."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-67-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "b) Imponer el orden en las sesiones. Si cualquier senador o diputado impide con su conducta el normal desarrollo de la sesión y no acata el llamado de atención y las decisiones del presidente en materia de orden, este lo reconviene. Si el parlamentario persiste en su actitud, el presidente ordena su salida de la sala. Si no obedece, el presidente suspende la sesión por quince minutos. Reabierta esta, el presidente reitera su pedido. Si el senador o diputado se allana, el presidente da por concluido el incidente; de lo contrario, la Mesa Directiva propone al Pleno, según la gravedad de la falta, la sanción de suspensión a que se refiere el literal c) del artículo 28."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-67-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "c) Exigir a los oradores que no se desvíen de la cuestión materia de debate ni vuelvan a tratar sobre un debate que hubiese concluido. Puede suspender el uso de la palabra al senador o diputado que persista en su actitud, luego de llamarle dos veces la atención."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-67-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "d) Exigir el retiro de frases ofensivas proferidas contra las autoridades, los miembros del Congreso o las personas, y aplicar, de ser necesario, las sanciones reglamentarias."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-67-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "e) Ordenar el desalojo de la sala de sesiones de personas extrañas a la sesión, cuya presencia perturbe el normal desarrollo de esta."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-67-inc-f",
+      "label": "Literal f",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "f) Ordenar el desalojo de las galerías de la sala de sesiones cuando se produzcan desórdenes, sin perjuicio de la responsabilidad de los infractores."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-67-inc-g",
+      "label": "Literal g",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "g) Suspender la sesión hasta que se restablezca el orden en la sala y convocar a los voceros de los grupos parlamentarios de ambas cámaras para armonizar criterios sobre el normal desarrollo de las sesiones."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-67-inc-h",
+      "label": "Literal h",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "h) Disponer la publicación de los nombres de los senadores y diputados que no asisten puntualmente a las sesiones."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

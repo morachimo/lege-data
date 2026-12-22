@@ -1,0 +1,67 @@
+{
+  "id": "art-123",
+  "label": "Artículo 123",
+  "heading": {
+    "text": "Aprobación de la reforma constitucional",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "Las iniciativas de reforma de la Constitución, de acuerdo con lo establecido en el artículo 206 de la Constitución Política del Perú, se aprueban conforme a una de las siguientes formas:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-123-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) Por mayoría absoluta del número legal de miembros de la Cámara de Diputados."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-123-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) Por votación favorable superior a los dos tercios del número legal de miembros de la Cámara de Diputados."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-123-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2026-06-25",
+        "approx": true,
+        "norm": "original",
+        "text": [
+          "De no alcanzar el número de votos mínimo requeridos para su aprobación, la iniciativa de reforma constitucional se archiva. De aprobarse, pasa al Senado para proseguir con el trámite correspondiente."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "id": "art-156",
+  "label": "Artículo 156",
+  "heading": {
+    "text": "Estación de preguntas y respuestas",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "El Pleno de la Cámara de Diputados se reúne para la sesión de estación de preguntas y respuestas acordada en la Junta de Portavoces.",
+        "La sesión debe realizarse de acuerdo con las siguientes reglas:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-156-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) Cada uno de los diputados puede formular una pregunta al presidente del Consejo de Ministros o a cualquiera de los ministros de Estado."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-156-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) La pregunta debe referirse a un solo hecho de carácter público y formularse de forma precisa, de modo que pueda ser leída en no más de un minuto."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-156-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "c) No pueden formularse preguntas de interés personal. Tampoco pueden formularse preguntas que supongan consultas de índole estrictamente jurídica o que exijan la elaboración de datos estadísticos complejos. La Junta de Portavoces desestima las preguntas que no cumplan con los requisitos establecidos en el presente reglamento y las devuelve a su autor."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-156-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "d) Las preguntas se entregan por escrito a la Oficialía Mayor cinco días antes de la sesión y son incluidas en la lista respectiva, en orden de ingreso."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-156-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "e) El presidente de la Cámara de Diputados envía la lista de preguntas a la Presidencia del Consejo de Ministros con una anticipación de tres días a la sesión donde se realiza la estación de preguntas."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-156-inc-f",
+      "label": "Literal f",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "f) El ministro responde en un tiempo no mayor de tres minutos, tras lo cual puede producirse la repregunta del diputado. La repregunta debe versar sobre el mismo tema y desprenderse de la respuesta previamente emitida por el ministro. Se formula en un minuto y la respuesta no puede exceder de dos minutos. Con esta respuesta concluye el debate y se pasa a la siguiente pregunta."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-156-inc-g",
+      "label": "Literal g",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "g) Las preguntas no respondidas o las repreguntas sin tramitar por falta de tiempo son contestadas por escrito. El ministro debe hacer llegar la respuesta a la Mesa Directiva de la Cámara de Diputados en un lapso no mayor de cuatro días hábiles."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-156-inc-h",
+      "label": "Literal h",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "h) No son respondidas las preguntas de los diputados que no estén presentes en el hemiciclo al momento de su turno."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

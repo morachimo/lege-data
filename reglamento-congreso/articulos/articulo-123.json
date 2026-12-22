@@ -1,0 +1,19 @@
+{
+  "id": "art-123",
+  "label": "Artículo 123",
+  "heading": {
+    "text": "Viajes oficiales",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-07-27",
+      "norm": "original",
+      "text": [
+        "Los senadores y diputados que realicen viajes oficiales al exterior en representación del Congreso de la República o de la cámara que integran deben presentar, dentro de los quince días calendario siguientes a su retorno, un informe detallado de los asuntos tratados y de la labor realizada en el viaje."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

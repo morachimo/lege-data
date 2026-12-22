@@ -1,0 +1,21 @@
+{
+  "id": "art-63",
+  "label": "Artículo 63",
+  "heading": {
+    "text": "Sesiones",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "Las sesiones son públicas, salvo las excepciones establecidas en el Reglamento del Congreso de la República.",
+        "La deliberación en el Pleno se realiza en el hemiciclo o sala de sesiones. Excepcionalmente, la Cámara de Diputados puede sesionar en cualquier otro lugar del territorio nacional, previo acuerdo de la Junta de Portavoces."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

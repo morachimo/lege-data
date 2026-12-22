@@ -1,0 +1,83 @@
+{
+  "id": "art-87",
+  "label": "Artículo 87",
+  "heading": {
+    "text": "Medidas disciplinarias",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "Las medidas disciplinarias que proponga la Mesa Directiva por los supuestos previstos en el artículo 96 se procesan en el Pleno conforme a las siguientes reglas:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-87-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) El presidente del Senado, o quien lo reemplace, dispone la lectura de la propuesta de sanción disciplinaria."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-87-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) Se procede a votar sin debate, salvo que la Junta de Portavoces haya acordado conceder el uso de la palabra a un senador por grupo parlamentario. En este supuesto, se otorga previamente el uso de la palabra al senador cuya sanción haya sido propuesta."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-87-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "c) La aprobación de la sanción propuesta requiere el voto favorable de más de la mitad de los senadores presentes."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-87-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2026-06-25",
+        "approx": true,
+        "norm": "original",
+        "text": [
+          "En los casos en los que la propuesta de sanción provenga de un informe de la Comisión de Ética Parlamentaria, se aplican las reglas previstas para los informes. Su aprobación requiere una votación favorable de más de la mitad de los senadores presentes.",
+          "No es admisible en el Pleno que un senador proponga una sanción distinta a la propuesta por la Mesa Directiva o por la Comisión de Ética Parlamentaria. Solamente estos órganos pueden acordar, antes de la votación en el Pleno, la variación de la sanción propuesta."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

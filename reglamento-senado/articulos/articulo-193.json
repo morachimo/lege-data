@@ -1,0 +1,82 @@
+{
+  "id": "art-193",
+  "label": "Artículo 193",
+  "heading": {
+    "text": "Procedimiento de vacancia de la Presidencia de la República",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "La vacancia por muerte, permanente incapacidad moral o física, renuncia, o por salir del territorio nacional sin permiso del Congreso o no regresar a él dentro del plazo fijado, sigue en el Senado el siguiente procedimiento:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-193-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) Recibida la propuesta de resolución de vacancia de la Presidencia de la República remitida por la Cámara de Diputados junto con todo su expediente, el presidente del Senado, previo acuerdo de la Junta de Portavoces, fija el día y la hora, así como las reglas para el debate y la votación del pedido de vacancia. Asimismo, cita a sesión a los diputados designados por la Cámara de Diputados y, según corresponda, al presidente de la República."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-193-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) En la sesión convocada, el presidente del Senado otorga, hasta por sesenta minutos, el uso de la palabra a los diputados designados por la Cámara de Diputados para que sustenten la propuesta de resolución de vacancia. Luego, según corresponda, otorga el uso de la palabra al presidente de la República para que exponga sus descargos, quien puede ejercer personalmente su derecho de defensa o ser asistido por letrado, hasta por sesenta minutos, tiempo que puede compartir con su abogado. La inasistencia del presidente de la República o de su abogado no interrumpe el procedimiento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-193-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "c) Luego, el presidente del Senado abre el rol de oradores, conforme a las reglas establecidas por la Junta de Portavoces."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-193-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "d) Culminado el debate, se procede a votar."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "art-85",
+  "label": "Artículo 85",
+  "heading": {
+    "text": "Oportunidad de las votaciones",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "Terminado el debate de un asunto, o el tiempo prefijado por la Junta de Portavoces o cuando así lo establezca este reglamento, el presidente anuncia que se procede a votar.",
+        "Hecho el anuncio, se verifica el quórum. Desde ese instante, ningún diputado debe abandonar la sala y permanece en su escaño hasta que concluya el acto de votación. Anunciado el cierre de la votación por el presidente, este proclama el resultado. Luego de ello, no proceden los votos orales ni la modificación, adición o retiro de votos. El diputado que se abstenga puede fundamentar su posición por escrito hasta la sesión siguiente."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "art-142",
+  "label": "Artículo 142",
+  "heading": {
+    "text": "Pronunciamiento en los dictámenes",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "Los dictámenes pueden concluir en cualquiera de las siguientes recomendaciones:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-142-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) Tratándose de las propuestas legislativas remitidas por la Cámara de Diputados:",
+            "1. La aprobación en sus términos.",
+            "2. La aprobación con modificaciones.",
+            "Las modificaciones no pueden desnaturalizar la propuesta legislativa remitida por la Cámara de Diputados.",
+            "3. El rechazo de la propuesta legislativa.",
+            "En todos los casos, el dictamen se remite al Pleno del Senado para su debate y votación correspondientes."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-142-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) Tratándose de las propuestas legislativas de competencia exclusiva del Senado:",
+            "1. La aprobación en sus términos.",
+            "2. La aprobación con modificaciones.",
+            "3. El rechazo de la propuesta legislativa.",
+            "En los supuestos de los numerales 1 y 2, el dictamen se remite al Pleno del Senado para su debate y votación correspondientes; y, en el caso del numeral 3, se archiva."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

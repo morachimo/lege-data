@@ -1,0 +1,131 @@
+{
+  "id": "art-17",
+  "label": "Artículo 17",
+  "heading": {
+    "text": "Elección de la Mesa Directiva",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "Los grupos parlamentarios debidamente constituidos pueden presentar a la Oficialía Mayor las listas de candidatos para ocupar los cargos de la Mesa Directiva del Senado, hasta veinticuatro horas antes de la fecha prevista para la elección. Las listas son completas. Debe proponerse un candidato para cada cargo que corresponda, acompañadas de la firma del vocero autorizado de cada grupo parlamentario debidamente constituido que participa.",
+        "La Oficialía Mayor da cuenta al presidente de la Junta Preparatoria o al presidente del Senado, según sea el caso, de las listas inscritas. El presidente ordena la publicación de las listas válidamente inscritas en tablas y en el portal web institucional del Senado.",
+        "Si el presidente de la Junta Preparatoria fuera candidato a uno de los cargos por elegirse, preside el acto electoral el senador de mayor edad, y si se trata del presidente del Senado, preside el primer vicepresidente o, en su defecto, el segundo vicepresidente.",
+        "El acto electoral se lleva a cabo el mismo día de la instalación o a más tardar hasta el 26 de julio.",
+        "La elección de la Mesa Directiva del Senado se realiza de acuerdo con las siguientes reglas:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-17-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) Leídas las listas de candidatos propuestas, la Mesa Directiva invita a dos senadores para actuar como escrutadores y vigilar el normal desarrollo del acto electoral. Los escrutadores firman las cédulas de votación y de inmediato estas son distribuidas entre los senadores. Acto seguido, el presidente suspende la sesión por breves minutos para que los senadores llenen las cédulas."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-17-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) Reiniciada la sesión, el presidente deposita su voto en el ánfora, luego lo hacen los demás miembros de la Mesa y los senadores escrutadores. De inmediato se invita a los demás senadores a depositar sus cédulas de votación y se ordena que se les llame por su apellido en orden alfabético."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-17-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "c) Terminado el llamado a votar, el presidente realiza el escrutinio, voto por voto, asistido por los senadores escrutadores, dando lectura a cada cédula sufragada."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-17-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "d) Terminado el escrutinio, el presidente proclama como miembros electos de la Mesa Directiva del Senado a los candidatos de la lista que obtuvo un número de votos igual o superior a la mayoría simple de los senadores concurrentes. Si ninguna lista obtiene esta mayoría, se efectúa, siguiendo el mismo procedimiento, una segunda votación entre las dos listas con mayor número de votos, y se proclama a los candidatos de la lista que obtenga mayor votación."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-17-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "e) A continuación, los candidatos elegidos prestan juramento y asumen sus funciones de inmediato. El presidente electo del Senado jura el cargo ante el presidente de la Junta Preparatoria, y, luego, el nuevo presidente del Senado procede a incorporar y tomar juramento a los demás miembros electos de la Mesa Directiva. La fórmula de juramentación es la de uso común, “Por Dios, por la patria y por la Constitución Política del Perú”, salvo que algún senador exprese su deseo de que se prescinda de la invocación a Dios en su juramento, a lo cual la Mesa Directiva accede de inmediato. Ningún miembro de la Mesa Directiva puede asumir sus funciones o cargos si no ha prestado juramento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-17-inc-f",
+      "label": "Literal f",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "f) El resultado de la elección se publica en el portal web institucional del Senado y se comunica en forma oficial al presidente de la República, al presidente de la Cámara de Diputados, al presidente de la Corte Suprema de Justicia y a los titulares de los órganos constitucionales autónomos, a los gobiernos regionales y a las municipalidades provinciales del país."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-17-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2026-06-25",
+        "approx": true,
+        "norm": "original",
+        "text": [
+          "En caso de vacancia de cualquiera de los cargos de la Mesa Directiva, el presidente o quien lo reemplace convoca a elecciones dentro de los cinco días posteriores de oficializarse la vacancia. En tal caso, de ser necesario, puede citar a sesión especial."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

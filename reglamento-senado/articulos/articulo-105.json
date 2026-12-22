@@ -1,0 +1,83 @@
+{
+  "id": "art-105",
+  "label": "Artículo 105",
+  "heading": {
+    "text": "Mociones de orden del día",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "Las mociones de orden del día son propuestas mediante las cuales los senadores ejercen su derecho de pedir al Pleno que adopte acuerdos sobre asuntos importantes para los intereses del país y las relaciones con el Gobierno. Se presentan en la mesa de partes y proceden en los siguientes casos:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-105-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) Solicitud de invitación al Consejo de Ministros o a los ministros en forma individual para informar."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-105-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) Pedidos de censura a los miembros de la Mesa Directiva."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-105-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "c) Pedidos para que el Pleno del Senado se pronuncie sobre cualquier asunto de interés nacional."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-105-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2026-06-25",
+        "approx": true,
+        "norm": "original",
+        "text": [
+          "Las mociones de saludo se tramitan directamente ante la Junta de Portavoces, salvo casos excepcionales, a criterio del presidente.",
+          "Los pedidos de censura a la Mesa Directiva a los que hace referencia el literal b) requieren de no menos del 10 % del número legal de senadores para ser presentados. Su admisión a debate se consulta de manera inmediata durante la sesión del Pleno, salvo que sean presentados en un momento distinto, en cuyo caso se realiza indefectiblemente en la siguiente sesión."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

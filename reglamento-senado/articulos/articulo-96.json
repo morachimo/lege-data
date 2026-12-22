@@ -1,0 +1,127 @@
+{
+  "id": "art-96",
+  "label": "Artículo 96",
+  "heading": {
+    "text": "Disciplina parlamentaria",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "El presidente y los vicepresidentes del Senado tienen, en su orden, la dirección de los debates y la prerrogativa de exigir a los senadores que se conduzcan con respeto y buenas maneras durante las sesiones. Están facultados para lo siguiente:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-96-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) Conceder el uso de la palabra en los términos reglamentarios o según lo que acuerde la Junta de Portavoces. Excepcionalmente, pueden conceder, por única vez, un tiempo adicional cuando consideren que ello contribuye a ilustrar, aclarar o concordar conceptos y posiciones. La ampliación no puede exceder del tiempo inicialmente otorgado."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-96-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) Imponer el orden en las sesiones. Si cualquier senador impide con su conducta el normal desarrollo de la sesión y no acata el llamado de atención y las decisiones del presidente en materia de orden, este lo reconviene. Si el senador persiste en su actitud, el presidente ordena su salida de la sala. Si no obedece, el presidente suspende la sesión por quince minutos. Reanudada esta, el presidente reitera su pedido. Si el senador se allana, el presidente da por concluido el incidente; de lo contrario, la Mesa Directiva propone al Pleno, según la gravedad de la falta, la sanción de suspensión prevista en el Reglamento del Congreso de la República."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-96-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "c) Exigir a los oradores que no se desvíen de la cuestión materia de debate ni vuelvan a tratar sobre un debate que hubiese concluido. Pueden suspender el uso de la palabra al senador que persista en su actitud, luego de llamarle dos veces la atención."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-96-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "d) Exigir el retiro de frases ofensivas proferidas contra las autoridades, los miembros del Senado o de la Cámara de Diputados y las personas en general. Aplican, de ser necesario, las sanciones reglamentarias."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-96-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "e) Ordenar el desalojo de la sala de sesiones de personas extrañas a la sesión, cuya presencia perturbe el normal desarrollo de esta."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-96-inc-f",
+      "label": "Literal f",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "f) Ordenar el desalojo de las galerías de la sala de sesiones cuando se produzcan desórdenes, sin perjuicio de la responsabilidad de los infractores."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-96-inc-g",
+      "label": "Literal g",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "g) Suspender la sesión hasta que se restablezca el orden en la sala y convocar a los voceros de los grupos parlamentarios para armonizar criterios sobre el normal desarrollo de las sesiones."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "art-109",
+  "label": "Artículo 109",
+  "heading": {
+    "text": "Requisitos comunes de las proposiciones legislativas que se tramitan ante el Senado",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "Los requisitos indispensables de las proposiciones legislativas que se presentan ante el Senado son los siguientes:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-109-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) Sumilla o título de la propuesta."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-109-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) Planteamiento del problema que se pretende resolver y exposición de motivos fundamentada de la iniciativa legislativa."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-109-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "c) Texto normativo propuesto."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-109-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2026-06-25",
+        "approx": true,
+        "norm": "original",
+        "text": [
+          "Las proposiciones legislativas sobre aprobación, modificación y derogación de normas del Reglamento del Senado y del Reglamento del Congreso de la República son presentadas por los senadores, a través de sus correspondientes grupos parlamentarios, lo cual se materializa con el acta de la sesión del grupo parlamentario en la que conste dicho acuerdo.",
+          "Las proposiciones legislativas sobre la aprobación de tratados, la autorización al presidente de la República para salir del país y la de consentimiento para ingreso de tropas extranjeras son presentadas exclusivamente por el presidente de la República, de conformidad con el procedimiento y requisitos específicos establecidos en el presente reglamento.",
+          "Las proposiciones de resolución legislativa que presenten los senadores cuando corresponda, deben considerar los criterios de calidad y técnica legislativa que adopte el Senado."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

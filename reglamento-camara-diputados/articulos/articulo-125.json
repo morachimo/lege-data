@@ -1,0 +1,68 @@
+{
+  "id": "art-125",
+  "label": "Artículo 125",
+  "heading": {
+    "text": "Procedimiento según el resultado de la votación en la Cámara de Diputados en la segunda legislatura ordinaria sucesiva",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "En el supuesto señalado en el literal b) del artículo 124, luego de su aprobación en el Senado, regresa a la Cámara de Diputados para debate y votación en la siguiente legislatura ordinaria sucesiva, donde se requiere el voto favorable superior a los dos tercios del número legal de sus miembros, a fin de que se configure su aprobación en la segunda legislatura ordinaria sucesiva de la Cámara de Diputados.",
+        "Según el resultado de la votación, se procede conforme a lo siguiente:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-125-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) De no alcanzar el número de votos mínimo requerido para su aprobación, la iniciativa de reforma constitucional se archiva."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-125-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) De aprobarse, pasa al Senado en la misma legislatura ordinaria para proseguir con el trámite en la segunda legislatura ordinaria sucesiva."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-125-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "c) Si la Cámara de Diputados modifica la fórmula legal remitida por el Senado se tramita como nueva iniciativa de reforma constitucional."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

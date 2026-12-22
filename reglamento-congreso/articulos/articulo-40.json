@@ -1,0 +1,152 @@
+{
+  "id": "art-40",
+  "label": "Artículo 40",
+  "heading": {
+    "text": "Reglas comunes a los grupos parlamentarios",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-07-27",
+      "norm": "original",
+      "text": [
+        "En ningún caso pueden constituir grupo parlamentario por separado los representantes que pertenezcan a un mismo partido político o alianza electoral.",
+        "No pueden formarse nuevos grupos parlamentarios durante el período legislativo. Los representantes que renuncien o sean expulsados de sus grupos forman parte del grupo mixto o pueden incorporarse, por una sola vez en el periodo parlamentario, a otro grupo parlamentario existente según el resultado electoral.",
+        "Los representantes que se incorporen a un grupo parlamentario previamente constituido no pueden postular ni integrar la mesa directiva de las cámaras o de las comisiones hasta la culminación del siguiente periodo anual de sesiones posterior a la fecha de su incorporación.",
+        "Cada grupo parlamentario aprueba o modifica su reglamento interno, el que debe contener como mínimo lo siguiente:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-40-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "a) Nombre del grupo parlamentario."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-40-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "b) Organización interna y normas de funcionamiento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-40-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "c) Derechos, obligaciones, impedimentos y prohibiciones de sus integrantes."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-40-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "d) Reglas sobre sus sesiones, quórum, votaciones y acuerdos."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-40-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "e) Procedimiento para la designación de la vocería titular y suplente del grupo parlamentario."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-40-inc-f",
+      "label": "Literal f",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "f) Procedimiento para la elección de candidatos a cargos en la Mesa Directiva de la cámara o de las comisiones."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-40-inc-g",
+      "label": "Literal g",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "g) Procedimiento para la designación de los integrantes del grupo en las comisiones."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-40-inc-h",
+      "label": "Literal h",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "h) Procedimiento sancionador por infracciones al reglamento interno, cautelando el derecho de defensa, la pluralidad de instancias y demás garantías del debido proceso dentro del grupo parlamentario."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-40-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2026-07-27",
+        "norm": "original",
+        "text": [
+          "El reglamento interno se publica en el portal web institucional del Congreso y en el de su respectiva cámara. El cumplimiento de este requisito es esencial para participar en los cargos de la Mesa Directiva y en el funcionamiento de su sede administrativa.",
+          "Los representantes acreditan, ante la Oficialía Mayor de cada cámara, según corresponda, a los grupos parlamentarios durante el proceso de constitución del Congreso y designan a su portavoz.",
+          "Las respectivas mesas directivas de las cámaras aprueban la asignación del personal de asesoría y del espacio físico para el adecuado funcionamiento de los grupos parlamentarios."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "art-21",
+  "label": "Artículo 21",
+  "heading": {
+    "text": "Pérdida de escaño parlamentario",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "En caso de que un senador haya sido condenado mediante sentencia judicial firme por la comisión de un delito contra la salud pública en la modalidad de tráfico ilícito de drogas, terrorismo, trata de personas o lavado de activos proveniente de estos ilícitos, no es reemplazado por el accesitario."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "art-176",
+  "label": "Artículo 176",
+  "heading": {
+    "text": "Procedimiento de control sobre los decretos supremos que declaran régimen de excepción",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "El control parlamentario sobre los decretos supremos que declaran régimen de excepción se realiza de acuerdo con las siguientes reglas:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-176-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) Dentro de las veinticuatro horas posteriores a la publicación del decreto supremo, el presidente de la República da cuenta por escrito al presidente del Senado, adjuntando copia del referido decreto, así como una exposición de motivos en la que consten los fundamentos que justifican la medida. El incumplimiento de este plazo por parte del presidente de la República no impide el control parlamentario con arreglo a la presente norma."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-176-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) Recibido el oficio y el expediente mediante los cuales el presidente de la República da cuenta de la expedición del decreto supremo que declara régimen de excepción, el presidente del Senado, a más tardar el día hábil siguiente, lo remite a la Comisión de Control Político sobre los Actos Normativos del Poder Ejecutivo y Regímenes de Excepción para su estudio y dictamen correspondiente."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-176-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "c) El dictamen se publica en el portal web institucional del Senado."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-176-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "d) Los dictámenes que concluyen que no se cumplieron los requisitos señalados en el artículo 137 de la Constitución Política del Perú se incorporan a la agenda del Pleno."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-176-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "e) Los dictámenes que concluyen que los decretos supremos cumplen con los parámetros de control establecidos en el artículo 175 son puestos en conocimiento de la Junta de Portavoces, con lo cual concluye el procedimiento de control."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

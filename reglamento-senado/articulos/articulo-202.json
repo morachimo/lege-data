@@ -1,0 +1,173 @@
+{
+  "id": "art-202",
+  "label": "Artículo 202",
+  "heading": {
+    "text": "Designación del contralor general de la República",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "El contralor general de la República es designado por el Senado, a propuesta del Poder Ejecutivo, por siete años.",
+        "El procedimiento parlamentario para su designación se desarrolla conforme a las siguientes reglas:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-202-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) El procedimiento de designación del contralor general de la República se inicia con la comunicación remitida por la Presidencia de la República a la Presidencia del Senado, con la propuesta de designación. Mientras se desarrolla este procedimiento, continúa en funciones el contralor general en ejercicio, aunque hubiera expirado el plazo de su mandato."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-202-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) El presidente del Senado, en un plazo máximo de dos días hábiles, deriva la comunicación de la Presidencia de la República a la Comisión de Procedimientos Especiales."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-202-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "c) La comisión tiene un plazo máximo de diez días hábiles para evaluar la propuesta formulada por el Poder Ejecutivo, verificando que la persona propuesta cumpla con los requisitos establecidos en las normas generales de este capítulo y los que señale la respectiva ley orgánica."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-202-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "d) Al término del plazo establecido, la comisión presenta un informe para su deliberación en el Pleno del Senado. Se publica en el portal web institucional del Senado."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-202-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "e) La comisión puede convocar a la persona propuesta a efectos de que absuelva las interrogantes o aclaraciones que los miembros de la comisión le formulen en sesión."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-202-inc-f",
+      "label": "Literal f",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "f) Si el informe concluye que el candidato cumple con los requisitos establecidos para el cargo propuesto, será considerado por la Junta de Portavoces en la agenda del Pleno del Senado para su inmediata deliberación y votación."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-202-inc-g",
+      "label": "Literal g",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "g) El debate en el Pleno del Senado se sujeta a las reglas que determine la Junta de Portavoces."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-202-inc-h",
+      "label": "Literal h",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "h) La designación del contralor general de la República requiere una votación favorable de los dos tercios del número legal de miembros del Senado. La designación consta en resolución legislativa del Senado. Se publica en el portal web institucional del Senado o en el diario oficial El Peruano."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-202-inc-i",
+      "label": "Literal i",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "i) Si la comisión emite un informe negativo sobre la persona propuesta por el Poder Ejecutivo para el cargo de contralor general de la República, con conocimiento del Pleno del Senado, se oficia al Poder Ejecutivo para que proceda conforme a su competencia."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-202-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2026-06-25",
+        "approx": true,
+        "norm": "original",
+        "text": [
+          "Corresponde a la Presidencia del Senado declarar, cuando corresponda, la vacancia del cargo de contralor general de la República."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

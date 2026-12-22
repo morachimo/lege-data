@@ -1,0 +1,67 @@
+{
+  "id": "art-182",
+  "label": "Artículo 182",
+  "heading": {
+    "text": "Delegación de la instrucción",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "Recibidos los descargos correspondientes, la comisión delega en uno de sus miembros la realización, en un plazo no mayor de cinco días hábiles posteriores al acto de delegación, los siguientes actos procesales:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-182-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) La determinación de los hechos materia de la investigación."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-182-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) La evaluación sobre la pertinencia de las pruebas o indicios y la recomendación para la actuación de otros medios probatorios que sean necesarios."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-182-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2026-06-25",
+        "approx": true,
+        "norm": "original",
+        "text": [
+          "Una vez determinados los hechos que son materia de la investigación y las pruebas e indicios que se han de actuar, el diputado delegado da cuenta por escrito a la Presidencia de la Comisión sobre estos actos, en mérito de lo cual se convoca a sesión, en un plazo no mayor de cinco días hábiles, para realizar la respectiva audiencia y notificar al denunciante, al denunciado, a los testigos y a los peritos."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "art-184",
+  "label": "Artículo 184",
+  "heading": {
+    "text": "Estructura de la audiencia",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "El presidente de la comisión inicia la audiencia y deja constancia de la presencia de los demás miembros de la comisión y de las inasistencias por licencias.",
+        "Seguidamente, concede el uso de la palabra a los denunciantes, a fin de que expongan su denuncia. A continuación, otorga el uso de la palabra a los denunciados para que expongan sus correspondientes descargos.",
+        "Luego, se procede a recibir las declaraciones testimoniales que hayan sido determinadas por el diputado al que se le delegó esta función. El presidente concede primero el uso de la palabra a los miembros de la comisión para que formulen sus preguntas a los testigos y posteriormente hace las propias.",
+        "A continuación, se procede a escuchar a los peritos que hubieran presentado informe y se formulan las preguntas pertinentes.",
+        "El denunciante o el denunciado puede solicitar una réplica al presidente de la comisión, en cuyo caso el contrario tiene derecho a una dúplica.",
+        "En todo momento las partes se dirigen al presidente de la comisión, no estando permitido el debate directo entre ellas.",
+        "La audiencia finaliza con las preguntas que formulen los miembros de la comisión al denunciado y al denunciante."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}
