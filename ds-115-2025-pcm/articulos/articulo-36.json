@@ -1,0 +1,39 @@
+{
+  "id": "art-36",
+  "label": "Artículo 36",
+  "heading": {
+    "text": "Mecanismos de alertas y denuncias por parte de la ciudadanía",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-36-inc-1",
+      "label": "Párrafo 36.1",
+      "versions": [
+        {
+          "from": "2026-01-22",
+          "norm": "original",
+          "text": [
+            "36.1 Toda persona, incluyendo niñas, niños y adolescentes a través de quienes ejercen la patria potestad o tutela, puede alertar sobre el uso indebido de los sistemas basados en IA o el incumplimiento de las obligaciones del desarrollador o implementador establecidas en el presente Reglamento y normas complementarias, a través del canal digital sobre Inteligencia Artificial, en la sede digital de la PCM de la Plataforma Digital Única del Estado Peruano para Orientación al Ciudadano (www.gob.pe/iaperu). La SGTD, establece el protocolo de alertas, y cuando se advierta una afectación a derechos fundamentales, traslada la información a las autoridades competentes para las acciones correspondientes."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-36-inc-2",
+      "label": "Párrafo 36.2",
+      "versions": [
+        {
+          "from": "2026-01-22",
+          "norm": "original",
+          "text": [
+            "36.2 Las personas que se consideren afectadas negativamente por sistemas basados en IA pueden comunicar los hechos o denunciar, según sea el caso, a las siguientes entidades de la Administración Pública: Instituto Nacional de Defensa de la Competencia y de la Protección de la Propiedad Intelectual (INDECOPI), División de Investigación de Ciberdelincuencia, Autoridad Nacional de Protección de Datos Personales (ANPDP) del Ministerio de Justicia y Derechos Humanos u otras entidades en el ámbito de sus competencias."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "art-18",
+  "label": "Artículo 18",
+  "heading": {
+    "text": "Impulso a las Micros, Pequeñas y Medianas Empresas (MIPYME) y Emprendimientos Innovadores en proyectos de IA",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-18-inc-1",
+      "label": "Párrafo 18.1",
+      "versions": [
+        {
+          "from": "2026-01-22",
+          "norm": "original",
+          "text": [
+            "18.1 La SGTD, cuando corresponda, en articulación con PRODUCE, promueve e impulsa ferias, eventos, desafíos de innovación u otras acciones estratégicas que fomenten la visibilidad de soluciones innovadoras en IA, desarrolladas por las MIPYME y Emprendimientos Innovadores."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-18-inc-2",
+      "label": "Párrafo 18.2",
+      "versions": [
+        {
+          "from": "2026-01-22",
+          "norm": "original",
+          "text": [
+            "18.2 Se promueve que las MIPYME, Emprendimientos Innovadores y entidades de investigación, participen del entorno de experimentación y prueba controlado (Sandbox), a fin de evaluar y validar soluciones basadas en IA, en condiciones controladas antes de su implementación en entornos reales."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-18-inc-3",
+      "label": "Párrafo 18.3",
+      "versions": [
+        {
+          "from": "2026-01-22",
+          "norm": "original",
+          "text": [
+            "18.3 La SGTD, articula con PRODUCE y el CONCYTEC, a fin de que promuevan mecanismos de financiamiento y apoyo a las MIPYME y Emprendimientos Innovadores en el uso y adopción (en el caso de MIPYMEs) y desarrollo y adaptación (en el caso de Emprendimientos Innovadores) de sistemas basados en IA, tales como el diseño y creación de instrumentos e intervenciones o la adopción y fortalecimientos de los ya existentes para priorizar el financiamiento de iniciativas de uso, desarrollo o adaptación de sistemas basados en IA con impacto estratégico."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

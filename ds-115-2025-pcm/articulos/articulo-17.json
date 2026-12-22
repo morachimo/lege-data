@@ -1,0 +1,85 @@
+{
+  "id": "art-17",
+  "label": "Artículo 17",
+  "heading": {
+    "text": "Entorno de experimentación y prueba controlada para los sistemas basados en IA",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-17-inc-1",
+      "label": "Párrafo 17.1",
+      "versions": [
+        {
+          "from": "2026-01-22",
+          "norm": "original",
+          "text": [
+            "17.1 El entorno de experimentación y prueba controlada para sistemas basados en IA es el conjunto organizado de reglas, tecnología y capacidades que buscan proveer un entorno digital controlado para desarrollar, probar, validar o mejorar sistemas basados en IA de manera segura y aislada, así como flexibilizar y/o eximir regulaciones para dichos sistemas en un determinado espacio geográfico, sector o área para cerrar brechas digitales, promover el desarrollo económico y social."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-17-inc-2",
+      "label": "Párrafo 17.2",
+      "versions": [
+        {
+          "from": "2026-01-22",
+          "norm": "original",
+          "text": [
+            "17.2 Dicho entorno de experimentación y prueba controlada constituye un instrumento para incentivar el desarrollo tecnológico de productos y servicios digitales, permitiendo probar su desarrollo y uso en un entorno flexible, que garantice criterios adecuados de seguridad y evalúe sus efectos antes de su implementación a gran escala."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-17-inc-3",
+      "label": "Párrafo 17.3",
+      "versions": [
+        {
+          "from": "2026-01-22",
+          "norm": "original",
+          "text": [
+            "17.3 La SGTD, articula con las entidades de la Administración Pública, para la implementación y emisión de normas sobre los entornos de experimentación y prueba controlados que pudieran ser competentes, que incluya el proceso de postulación, evaluación y selección de propuestas, temáticas a ser elegibles, flexibilizaciones o exenciones regulatorias en el entorno de experimentación y prueba para los sistemas basados en IA."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-17-inc-4",
+      "label": "Párrafo 17.4",
+      "versions": [
+        {
+          "from": "2026-01-22",
+          "norm": "original",
+          "text": [
+            "17.4 Se consideran temáticas a ser elegibles, de manera no limitativa, los que contemplen:",
+            "a) El desarrollo o adaptación de algoritmos y modelos de IA con aplicación en sectores estratégicos.",
+            "b) La creación de herramientas basadas en IA, para optimización de procesos en todo el sector empresarial, independientemente del sector.",
+            "c) La implementación de soluciones basadas en IA, con impacto en la productividad y competitividad.",
+            "d) La implementación de soluciones que coadyuven con la seguridad y defensa nacional."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-17-inc-5",
+      "label": "Párrafo 17.5",
+      "versions": [
+        {
+          "from": "2026-01-22",
+          "norm": "original",
+          "text": [
+            "17.5 Todo desarrollador de IA puede solicitar su participación en el entorno de experimentación y prueba controlada (sandbox) gestionado por la SGTD. La solicitud de participación se enmarca en las temáticas listadas en el artículo 17.4."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

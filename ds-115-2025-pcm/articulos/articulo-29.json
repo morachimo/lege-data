@@ -1,0 +1,29 @@
+{
+  "id": "art-29",
+  "label": "Artículo 29",
+  "heading": {
+    "text": "Medidas de seguridad digital con relación al desarrollo, implementación y uso de la IA",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-01-22",
+      "norm": "original",
+      "text": [
+        "Las entidades de la Administración Pública, que desarrollen, implementen y usen un sistema basado en IA, deben adoptar las siguientes medidas:",
+        "a) Gestión de riesgos: Comprende la evaluación y adopción de medidas para el tratamiento de los riesgos de los sistemas basados en IA. Entre dichas medidas, se encuentran cifrado de datos, detección de anomalías, robustez de los modelos, entre otros.",
+        "b) Privacidad desde el diseño: Integrar la privacidad desde el diseño del sistema basado en IA, minimizando la cantidad de datos personales recopilados y utilizando técnicas de anonimización.",
+        "c) Auditorías de seguridad: Realizar auditorías de seguridad digital periódicas para identificar y corregir vulnerabilidades y sesgos en el sistema basado en IA; dichas auditorías se realizan de forma obligatoria antes de la implementación del sistema y durante toda su operación.",
+        "d) Gestión de Incidentes: Gestionar los incidentes derivados del diseño, desarrollo, uso y funcionamiento de un sistema basado en IA como parte de su Sistema de Gestión de Seguridad de la Información."
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Se aplica por etapas a las entidades públicas, con plazos de uno a tres años según la entidad. Para los gobiernos locales de tipo D a G es facultativo. Ver la Primera disposición complementaria final."
+    }
+  ]
+}

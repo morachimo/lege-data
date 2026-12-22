@@ -1,0 +1,30 @@
+{
+  "id": "art-6",
+  "label": "Artículo 6",
+  "heading": {
+    "text": "Definiciones",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-01-22",
+      "norm": "original",
+      "text": [
+        "Para efectos de la aplicación del presente Reglamento, sin perjuicio de las definiciones establecidas en la Ley, complementariamente, se establecen las siguientes:",
+        "a. Alfabetización Digital: Es el proceso de adquisición y desarrollo de competencias digitales esenciales para interactuar en entornos digitales permanentemente, necesarias para estudiar, trabajar, tramitar bienes y servicios, socializar y en general, desenvolverse en la vida diaria, que permite ejercer la ciudadanía de manera plena y aprovechar las oportunidades que brinda el entorno.",
+        "b. Desarrollador: Toda persona natural, persona jurídica o entidad pública que diseñe, programe o entrene un sistema basado en IA.",
+        "c. Emprendimiento innovador: Micro o pequeña empresa en desarrollo, constituida por una persona natural con negocio o una persona jurídica, cuya propuesta de valor se basa en la innovación en producto, entiéndase por producto al bien o servicio que ofrece el emprendimiento.",
+        "d. Implementador: Toda persona natural, persona jurídica o entidad pública que integra o despliega un sistema basado en IA dentro de un proceso productivo u operativo.",
+        "e. Sesgo Algorítmico: Error sistemático que ocurre cuando un sistema basado en IA, toma decisiones injustas, parciales o discriminatorias, debido a datos de entrenamiento, diseño del algoritmo o interacciones humanas sesgadas.",
+        "f. Software: La totalidad o parte de los programas, procedimientos, reglas y documentación asociada de un sistema de procesamiento de información.",
+        "g. Usuario: Persona natural que utiliza un sistema basado en IA, una vez que ha sido implementado o distribuido, y es diferente del desarrollador y del implementador, e interactúa de forma activa o pasiva con el sistema para obtener un resultado, beneficiarse de sus funcionalidades o resolver problemas específicos.",
+        "Asimismo, respecto a las siguientes definiciones establecidas en la Ley, se debe tener cuenta lo siguiente:",
+        "h. Algoritmo: Al aplicarse a una representación de datos o información, permite su transformación sistemática para resolver un problema o tomar una decisión.",
+        "i. IA: Disciplina científica orientada a la investigación y desarrollo de sistemas basados en IA.",
+        "j. Sistema basado en IA: Sistema basado en máquina que, para objetivos de forma explícita o implícita, infiere, a partir de la entrada que recibe, cómo generar salidas tales como predicciones, contenido, recomendaciones o toma de decisiones que puedan influir en la o los entornos físicos o digitales. Los diferentes sistemas basados en IA varían en sus niveles de autonomía y la capacidad de entendimiento y adaptación después del despliegue."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}
