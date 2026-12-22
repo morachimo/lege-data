@@ -1,0 +1,36 @@
+{
+  "id": "art-91",
+  "label": "Artículo 91",
+  "heading": {
+    "text": "Oportunidad y trámite",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-91-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. El requerimiento del Fiscal se producirá una vez cumplido el trámite estipulado en el artículo 3. La solicitud deberá ser formulada al Juez de la Investigación Preparatoria hasta antes de darse por concluida la Investigación Preparatoria. Será necesario que se indique la identificación y el domicilio de la persona jurídica, la relación suscinta de los hechos en que se funda el petitorio y la fundamentación legal correspondiente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-91-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. El trámite que seguirá el Juez Penal para resolver el pedido será el estipulado en el artículo 8, con la activa intervención de la persona jurídica emplazada."
+          ]
+        }
+      ]
+    }
+  ]
+}

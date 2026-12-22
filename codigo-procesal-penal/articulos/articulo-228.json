@@ -1,0 +1,36 @@
+{
+  "id": "art-228",
+  "label": "Artículo 228",
+  "heading": {
+    "text": "Diligencia de reexamen judicial",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-228-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Cumplida la diligencia y realizadas las investigaciones inmediatas en relación al resultado de aquélla, se pondrá en conocimiento del afectado todo lo actuado, quien puede instar el reexamen judicial, dentro del plazo de tres días de notificado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-228-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. La audiencia se realizará con asistencia del afectado, de su defensor y de las demás partes. El Juez decidirá si la diligencia se realizó correctamente y si la interceptación e incautación han comprendido comunicaciones relacionadas con la investigación."
+          ]
+        }
+      ]
+    }
+  ]
+}

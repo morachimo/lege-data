@@ -1,0 +1,42 @@
+{
+  "id": "art-515",
+  "label": "Artículo 515",
+  "heading": {
+    "text": "Carácter de la resolución consultiva de la Corte Suprema",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-515-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Cuando la Sala Penal de la Corte Suprema emita resolución consultiva negativa a la extradición, el Gobierno queda vinculado a esa decisión."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-515-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Si la resolución consultiva es favorable a la entrega o considera procedente solicitar la extradición a un país extranjero, el Gobierno puede decidir lo que considere conveniente."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Este artículo rige en todo el país desde el 1 de febrero de 2006 (Ley 28460). El resto del Código entró en vigencia por etapas."
+    }
+  ]
+}

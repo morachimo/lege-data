@@ -1,0 +1,36 @@
+{
+  "id": "art-369",
+  "label": "Artículo 369",
+  "heading": {
+    "text": "Instalación de la audiencia",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-369-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. La audiencia sólo podrá instalarse con la presencia obligatoria del Juez Penal o, en su caso, de los Jueces que integran el Juzgado Penal Colegiado, del Fiscal y, con las prevenciones fijadas en el artículo 366, del acusado y su defensor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-369-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. El Juez Penal verificará la correcta citación a las partes, así como la efectiva concurrencia de los testigos y peritos emplazados. La inasistencia de las demás partes y de los órganos de prueba citados no impide la instalación de la audiencia. El Auxiliar Jurisdiccional realizará las acciones conducentes a la efectiva concurrencia de estos últimos en la oportunidad que acuerde el Juez Penal."
+          ]
+        }
+      ]
+    }
+  ]
+}

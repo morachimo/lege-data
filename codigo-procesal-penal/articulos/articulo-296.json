@@ -1,0 +1,124 @@
+{
+  "id": "art-296",
+  "label": "Artículo 296",
+  "heading": {
+    "text": "Resolución y audiencia",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-296-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. La resolución judicial también contendrá los requisitos previstos en el artículo anterior. Rige lo dispuesto en los numerales 2) y 3) del artículo 279."
+          ]
+        },
+        {
+          "from": "2017-03-30",
+          "norm": "dleg-1307",
+          "text": [
+            "1. La resolución judicial también contendrá los requisitos previstos en el artículo anterior. Rige lo dispuesto en los numerales 2 y 3 del artículo 279."
+          ],
+          "note": "El decreto entró en vigencia a los 90 días de su publicación."
+        }
+      ]
+    },
+    {
+      "id": "art-296-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. La medida no puede durar más de cuatro meses. La prolongación de la medida sólo procede tratándose de imputados y hasta por un plazo igual, procederá en los supuestos y bajo trámite previsto en el artículo 274."
+          ]
+        },
+        {
+          "from": "2017-03-30",
+          "norm": "dleg-1307",
+          "text": [
+            "2. La medida no puede durar más de cuatro (4) meses en el caso de testigos importantes."
+          ],
+          "note": "El decreto entró en vigencia a los 90 días de su publicación."
+        }
+      ]
+    },
+    {
+      "id": "art-296-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. En el caso de testigos importantes, la medida se levantará luego de realizada la declaración o actuación procesal que la determinó. En todo caso, no puede durar más de treinta días."
+          ]
+        },
+        {
+          "from": "2017-03-30",
+          "norm": "dleg-1307",
+          "text": [
+            "3. Para el caso de imputados, los plazos de duración son los fijados en el artículo 272."
+          ],
+          "status": "replaced",
+          "note": "La nueva redacción trata otra materia o es distinta de principio a fin, por eso no se compara con la anterior. El decreto entró en vigencia a los 90 días de su publicación."
+        }
+      ]
+    },
+    {
+      "id": "art-296-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "4. El Juez resolverá de conformidad con lo dispuesto en los numerales 2) y 3) del artículo 279. Para lo dispuesto en el recurso de apelación rige lo dispuesto en el numeral 2) del artículo 278."
+          ]
+        },
+        {
+          "from": "2017-03-30",
+          "norm": "dleg-1307",
+          "text": [
+            "4. La prolongación de la medida sólo procede tratándose de imputados, en los supuestos y bajo el trámite previsto en el artículo 274. Los plazos de prolongación son los previstos en el numeral 1 del artículo 274."
+          ],
+          "status": "replaced",
+          "note": "El contenido anterior de este inciso pasó al inciso 6. El decreto entró en vigencia a los 90 días de su publicación."
+        }
+      ]
+    },
+    {
+      "id": "art-296-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2017-03-30",
+          "norm": "dleg-1307",
+          "text": [
+            "5. En el caso de testigos importantes, la medida se levantará luego de realizada la declaración o actuación procesal que la determinó."
+          ],
+          "note": "El decreto entró en vigencia a los 90 días de su publicación."
+        }
+      ]
+    },
+    {
+      "id": "art-296-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "2017-03-30",
+          "norm": "dleg-1307",
+          "text": [
+            "6. El Juez resolverá de conformidad con lo dispuesto en los numerales 2 y 3 del artículo 279. Para lo dispuesto en el recurso de apelación rige lo dispuesto en el numeral 2 del artículo 278."
+          ],
+          "note": "El decreto entró en vigencia a los 90 días de su publicación."
+        }
+      ]
+    }
+  ]
+}

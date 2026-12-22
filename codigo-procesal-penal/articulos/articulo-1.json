@@ -1,0 +1,71 @@
+{
+  "id": "art-1",
+  "label": "Artículo 1",
+  "heading": {
+    "text": "Acción penal",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "2004-07-29",
+      "norm": "original",
+      "text": [
+        "La acción penal es pública."
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-1-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Su ejercicio en los delitos de persecución pública, corresponde al Ministerio Público. La ejercerá de oficio, a instancia del agraviado por el delito o por cualquier persona, natural o jurídica, mediante acción popular."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. En los delitos de persecución privada corresponde ejercerla al directamente ofendido por el delito ante el órgano jurisdiccional competente. Se necesita la presentación de querella."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. En los delitos que requieren la previa instancia del directamente ofendido por el delito, el ejercicio de la acción penal por el Ministerio Público está condicionado a la denuncia de la persona autorizada para hacerlo. No obstante ello, el Ministerio Público puede solicitar al titular de la instancia la autorización correspondiente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-1-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "4. Cuando corresponde la previa autorización del Congreso o de otro órgano público para el ejercicio de la acción penal, se observará el procedimiento previsto por la Ley para dejar expedita la promoción de la acción penal."
+          ]
+        }
+      ]
+    }
+  ]
+}

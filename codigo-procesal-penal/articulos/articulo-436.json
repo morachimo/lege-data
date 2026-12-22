@@ -1,0 +1,36 @@
+{
+  "id": "art-436",
+  "label": "Artículo 436",
+  "heading": {
+    "text": "Improcedencia de recursos",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-436-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. La sentencia casatoria no será susceptible de recurso alguno, sin perjuicio de la acción de revisión de la sentencia condenatoria prevista en este Código."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-436-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Tampoco será susceptible de impugnación la sentencia que se dictare en el juicio de reenvío por la causal acogida en la sentencia casatoria. Sí lo será, en cambio, si se refiere a otras causales distintas de las resueltas por la sentencia casatoria."
+          ]
+        }
+      ]
+    }
+  ]
+}

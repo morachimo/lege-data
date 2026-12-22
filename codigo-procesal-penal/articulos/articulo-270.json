@@ -1,0 +1,64 @@
+{
+  "id": "art-270",
+  "label": "Artículo 270",
+  "heading": {
+    "text": "Peligro de obstaculización",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "2004-07-29",
+      "norm": "original",
+      "text": [
+        "Para calificar el peligro de obstaculización se tendrá en cuenta el riesgo razonable de que el imputado:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-270-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Destruirá, modificará, ocultará, suprimirá o falsificará elementos de prueba."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-270-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Influirá para que coimputados, testigos o peritos informen falsamente o se comporten de manera desleal o reticente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-270-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. Inducirá a otros a realizar tales comportamientos."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Este artículo rige en todo el país desde el 20 de agosto de 2013 (Ley 30076). El resto del Código entró en vigencia por etapas."
+    }
+  ]
+}

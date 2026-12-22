@@ -1,0 +1,49 @@
+{
+  "id": "art-505",
+  "label": "Artículo 505",
+  "heading": {
+    "text": "Resolución sobre las costas",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-505-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. La condena en costas se establece por cada instancia, pero si la resolución de segunda instancia revoca la de primera instancia, la parte vencida pagará las costas de ambas. Este criterio se aplica también para lo que resuelva la Corte Suprema en el recurso de casación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-505-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Cuando corresponde distribuir el pago de costas entre varios, el órgano judicial fijará con precisión el porcentaje que debe sufragar cada uno de los responsables, sin perjuicio de la solidaridad."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-505-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. Para fijar los porcentajes se atenderá especialmente a los gastos que cada uno de ellos hubiere provocado, a su conducta procesal, y al resultado del proceso o incidente en proporción a su participación procesal y a las razones para litigar."
+          ]
+        }
+      ]
+    }
+  ]
+}

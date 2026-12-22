@@ -1,0 +1,33 @@
+{
+  "id": "art-222-a",
+  "label": "Artículo 222-A",
+  "heading": {
+    "text": "PENALIZACIÓN DE LA CLONACIÓN O ADULTERACIÓN DE TERMINALES DE TELEFONÍA CELULAR",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "2006-07-08",
+      "norm": "ley-28774",
+      "text": [
+        "Será reprimido con pena privativa de libertad no menor de dos (2) ni mayor de cinco (5) años, con sesenta (60) a trescientos sesenta y cinco (365) días multa, el que altere, reemplace, duplique o de cualquier modo modifique un número de línea, o de serie electrónico, o de serie mecánico de un terminal celular, de modo tal que pueda ocasionar perjuicio al titular o usuario del mismo así como a terceros."
+      ]
+    },
+    {
+      "from": "2015-07-28",
+      "norm": "dleg-1182",
+      "text": [
+        "Será reprimido con pena privativa de libertad no menor de cuatro (4) ni mayor de seis (6) años, con sesenta (60) a trescientos sesenta y cinco (365) días multa, el que altere, reemplace, duplique o de cualquier modo modifique un número de línea, o de serie electrónico, o de serie mecánico de un terminal celular, o de IMEI electrónico o físico de modo tal que pueda ocasionar perjuicio al titular, al usuario del mismo, a terceros o para ocultar la identidad de los que realizan actos ilícitos."
+      ],
+      "heading": "Penalización de la clonación o adulteración de terminales de telecomunicaciones"
+    },
+    {
+      "from": "2023-10-19",
+      "norm": "dleg-1578",
+      "text": [
+        "Será reprimido con pena privativa de libertad no menor de cuatro ni mayor de seis años, con sesenta (60) a trescientos sesenta y cinco (365) días multa, el que altere, reemplace, duplique, clone, o de cualquier modo modifique un número de línea, o identificador de la tarjeta SIM, o identificador de la Identidad Internacional del Abonado Móvil o del IMEI o MAC lógico o físico o de cualquier otro dispositivo similar."
+      ],
+      "heading": "Penalización de la clonación o adulteración de equipos terminales de telecomunicaciones"
+    }
+  ]
+}

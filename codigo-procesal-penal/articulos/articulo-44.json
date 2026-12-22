@@ -1,0 +1,62 @@
+{
+  "id": "art-44",
+  "label": "Artículo 44",
+  "heading": {
+    "text": "Consulta del Juez",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-44-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Cuando el Juez tome conocimiento que su superior jerárquico conoce el mismo hecho punible o uno conexo consultará mediante oficio si debe remitir lo actuado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-44-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Cuando el superior tenga conocimiento de que ante un Juez inferior en grado se sigue un proceso que le corresponde, ya sea por razón del delito o por delitos conexos, pedirá de oficio o a petición de las partes la remisión de los actuados."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-44-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. Las personas que no tienen la condición exigida por el artículo 99 de la Constitución, a quienes se les imputa haber intervenido en los delitos cometidos en el ejercicio de sus funciones por los Altos Funcionarios Públicos, serán procesados ante la Corte Suprema de Justicia conjuntamente con aquellos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-44-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "4. La misma disposición se aplicará a los casos que deben ser de conocimiento de la Corte Superior de Justicia."
+          ]
+        }
+      ]
+    }
+  ]
+}

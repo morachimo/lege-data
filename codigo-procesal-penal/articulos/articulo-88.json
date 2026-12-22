@@ -1,0 +1,112 @@
+{
+  "id": "art-88",
+  "label": "Artículo 88",
+  "heading": {
+    "text": "Desarrollo de la declaración",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-88-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. La diligencia se inicia requiriendo al imputado declarar respecto a:",
+            "a) Nombre, apellidos, sobrenombre o apodo, si lo tuviere, lugar y fecha de nacimiento, edad, estado civil, profesión u ocupación, domicilio real y procesal, principales sitios de residencia anterior, así como nombres y apellidos de sus padres, cónyuge e hijos y de las personas con quienes vive.",
+            "b) Si ha sido encausado anteriormente por el mismo hecho o por otros, proporcionando los datos que permitan identificar el proceso o procesos seguidos en su contra.",
+            "c) Si tiene bienes, dónde están ubicados, quien los posee y a qué título, y si se encuentran libres de gravamen.",
+            "d) Sus relaciones con los otros imputados y con el agraviado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-88-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. A continuación se invitará al imputado a que declare cuanto tenga por conveniente sobre el hecho que se le atribuye y para indicar, de ser posible o considerarlo oportuno, los actos de investigación o de prueba cuya práctica demande."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-88-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. Luego se interrogará al imputado. En la Etapa Preparatoria lo harán directamente el Fiscal y el Abogado Defensor. En el Juicio participarán en el interrogatorio todas las partes mediante un interrogatorio directo. El Juez podrá hacerlo, excepcionalmente, para cubrir algún vacío en el interrogatorio."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-88-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "4. En el interrogatorio las preguntas serán claras y precisas, no podrán formularse preguntas ambiguas, capciosas o sugestivas. Durante la diligencia no podrá coactarse en modo alguno al imputado, ni inducirlo o determinarlo a declarar contra su voluntad, ni se le hará cargos o reconvenciones tendientes a obtener su confesión."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-88-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "5. Podrá realizarse en dicho acto las diligencias de reconocimiento de documentos, de personas, de voces o sonidos, y de cosas, sin perjuicio de cumplir con las formalidades establecidas para dichos actos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-88-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "6. Si por la duración del acto se noten signos de fatiga o falta de serenidad en el imputado, la declaración será suspendida, hasta que ellos desaparezcan."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-88-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "7. Durante la Investigación Preparatoria el acta que contenga la declaración del imputado reproducirá, del modo más fiel posible lo que suceda en la diligencia. El imputado está autorizado a dictar sus respuestas. La diligencia en dicha etapa finalizará con la lectura y firma o, en su caso, la impresión digital, del acta por todos los intervinientes. Si el imputado se niega a declarar, total o parcialmente, se hará constar en el acta. Si rehusare suscribirla se consignará el motivo."
+          ]
+        },
+        {
+          "from": "2025-06-08",
+          "norm": "ley-32374",
+          "text": [
+            "7. Durante la Investigación Preparatoria el acta que contenga la declaración del imputado reproducirá, del modo más fiel posible lo que suceda en la diligencia. El imputado está autorizado a dictar sus respuestas. La diligencia en dicha etapa finalizará con la lectura y firma o, en su caso, la impresión digital, del acta por todos los intervinientes. Si la declaración se realiza mediante videoconferencia, se almacenará en soporte magnético y se anexará al acta fiscal. Si el imputado se niega a declarar, total o parcialmente, se hará constar en el acta. En la declaración presencial del imputado, si se rehusare a suscribirla se consignará el motivo. Los sistemas informáticos utilizados para la declaración del imputado deben cumplir con estándares que garanticen la accesibilidad de las personas con discapacidad."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "art-331",
+  "label": "Artículo 331",
+  "heading": {
+    "text": "Actuación Policial",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-331-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Tan pronto la Policía tenga noticia de la comisión de un delito, lo pondrá en conocimiento del Ministerio Público por la vía más rápida y también por escrito, indicando los elementos esenciales del hecho y demás elementos inicialmente recogidos, así como la actividad cumplida, sin perjuicio de dar cuenta de toda la documentación que pudiera existir."
+          ]
+        },
+        {
+          "from": "2023-12-22",
+          "norm": "dleg-1605",
+          "text": [
+            "1. Tan pronto la Policía tenga noticia de la comisión de un delito, comunica al Ministerio Público por la vía más rápida y también por escrito, indicando los elementos esenciales del hecho y demás elementos inicialmente recogidos, así como la actividad cumplida, sin perjuicio de dar cuenta de toda la documentación que pudiera existir."
+          ]
+        },
+        {
+          "from": "2024-10-11",
+          "norm": "ley-32130",
+          "text": [
+            "1. Tan pronto la Policía tenga noticia de la comisión de un delito, comunica de forma inmediata al Ministerio Público por la vía más rápida y también por escrito, indicando los elementos esenciales del hecho y demás elementos inicialmente recogidos, así como la actividad cumplida, sin perjuicio de dar cuenta de toda la documentación que pudiera existir. Al término de la investigación preliminar, se pone a disposición del Fiscal todo lo actuado, mediante el informe policial respectivo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-331-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Aun después de comunicada la noticia del delito, la Policía continuará las investigaciones que haya iniciado y después de la intervención del Fiscal practicará las demás investigaciones que les sean delegadas con arreglo al artículo 68."
+          ]
+        },
+        {
+          "from": "2023-12-22",
+          "norm": "dleg-1605",
+          "text": [
+            "2. Aun después de comunicada la noticia del delito, la Policía continuará las investigaciones que haya iniciado y después de la intervención del Fiscal practicará las demás investigaciones que les sean delegadas con arreglo al artículo 68. Para optimizar la labor de investigación del delito, la Policía puede solicitar y luego de la anuencia del Fiscal, coordinar la programación de actos de investigación adicionales que pueden ser incorporados a la disposición fiscal."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-331-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. Las citaciones que en el curso de las investigaciones realice la policía a las personas pueden efectuarse hasta por tres veces."
+          ]
+        }
+      ]
+    }
+  ]
+}

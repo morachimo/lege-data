@@ -1,0 +1,36 @@
+{
+  "id": "art-89",
+  "label": "Artículo 89",
+  "heading": {
+    "text": "Tratamiento y pluralidad de imputados",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-89-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. El imputado declarará siempre libre en su persona, sin el uso de esposas u otros medios de seguridad y sin la presencia de otras personas que las autorizadas para asistir. Cuando estuviere privado de su libertad, la diligencia se podrá llevar a cabo en recintos cerrados apropiados para impedir su fuga o que atente contra la seguridad de las personas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-89-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Cuando hubiere varios imputados, se recibirá las declaraciones, evitando que se comuniquen entre sí antes de la recepción de todas ellas."
+          ]
+        }
+      ]
+    }
+  ]
+}

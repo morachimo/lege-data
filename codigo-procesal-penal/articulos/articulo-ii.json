@@ -1,0 +1,37 @@
+{
+  "id": "art-ii",
+  "label": "Artículo II",
+  "heading": {
+    "text": "Presunción de inocencia",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-ii-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Toda persona imputada de la comisión de un hecho punible es considerada inocente, y debe ser tratada como tal, mientras no se demuestre lo contrario y se haya declarado su responsabilidad mediante sentencia firme debidamente motivada. Para estos efectos, se requiere de una suficiente actividad probatoria de cargo, obtenida y actuada con las debidas garantías procesales.",
+            "En caso de duda sobre la responsabilidad penal debe resolverse a favor del imputado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-ii-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Hasta antes de la sentencia firme, ningún funcionario o autoridad pública puede presentar a una persona como culpable o brindar información en tal sentido."
+          ]
+        }
+      ]
+    }
+  ]
+}

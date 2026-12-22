@@ -1,0 +1,24 @@
+{
+  "id": "art-50",
+  "label": "Artículo 50",
+  "heading": {
+    "text": "Concurso real de delitos",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-04-09",
+      "norm": "original",
+      "text": [
+        "Cuando concurran varios hechos punibles que deben considerarse como otros tantos delitos independientes, se impondrá la pena del delito más grave, debiendo el Juez tener en cuenta los otros, de conformidad con el artículo 48."
+      ]
+    },
+    {
+      "from": "2006-05-14",
+      "norm": "ley-28730",
+      "text": [
+        "Cuando concurran varios hechos punibles que deban considerarse como otros tantos delitos independientes, se sumarán las penas privativas de libertad que fije el juez para cada uno de ellos hasta un máximo del doble de la pena del delito más grave, no pudiendo exceder de 35 años. Si alguno de estos delitos se encuentra reprimido con cadena perpetua se aplicará únicamente ésta."
+      ]
+    }
+  ]
+}

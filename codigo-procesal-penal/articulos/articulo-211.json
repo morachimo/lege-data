@@ -1,0 +1,75 @@
+{
+  "id": "art-211",
+  "label": "Artículo 211",
+  "heading": {
+    "text": "Examen corporal del imputado",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-211-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. El Juez de la Investigación Preparatoria, a solicitud del Ministerio Público, puede ordenar un examen corporal del imputado para establecer hechos significativos de la investigación, siempre que el delito esté sancionado con pena privativa de libertad mayor de cuatro años. Con esta finalidad, aún sin el consentimiento del imputado, pueden realizarse pruebas de análisis sanguíneos, pruebas genético-moleculares u otras intervenciones corporales, así como exploraciones radiológicas, siempre efectuadas por un médico u otro profesional especializado. La diligencia está condicionada a que no se tema fundadamente un daño grave para la salud del imputado, para lo cual si resulta necesario se contará con un previo dictamen pericial."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-211-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Si el examen corporal de una mujer puede ofender el pudor, sin perjuicio que el examen lo realice un médico u otro profesional especializado, a petición suya debe ser admitida otra mujer o un familiar."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-211-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. El Fiscal podrá ordenar la realización de ese examen si el mismo debe realizarse con urgencia o hay peligro por la demora, y no puede esperar la orden judicial. En ese caso, el Fiscal instará inmediatamente la confirmación judicial."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-211-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "4. La diligencia se asentará en acta. En esta diligencia estará presente el Abogado Defensor del imputado, salvo que no concurra pese a la citación correspondiente o que exista fundado peligro de que la prueba se perjudique si no se realiza inmediatamente, en cuyo caso podrá estar presente una persona de la confianza del intervenido siempre que pueda ser ubicada en ese acto. En el acta se dejará constancia de la causal invocada para prescindir de la intervención del Abogado Defensor y de la intervención de la persona de confianza del intervenido."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-211-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "5. El Ministerio Público, o la Policía Nacional con conocimiento del Fiscal, sin orden judicial, podrán disponer mínimas intervenciones para observación, como pequeñas extracciones de sangre, piel o cabello que no provoquen ningún perjuicio para su salud, siempre que el experto que lleve a cabo la intervención no la considere riesgosa. En caso contrario, se pedirá la orden judicial, para lo cual se contará con un previo dictamen pericial que establezca la ausencia de peligro de realizarse la intervención."
+          ]
+        }
+      ]
+    }
+  ]
+}

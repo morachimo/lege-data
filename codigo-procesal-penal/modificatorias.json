@@ -1,0 +1,446 @@
+{
+  "original": {
+    "kind": "codigo",
+    "label": "Texto original",
+    "title": "Nuevo Código Procesal Penal, de 2004",
+    "published": "2004-07-29"
+  },
+  "ley-28395": {
+    "kind": "ley-reforma",
+    "label": "Ley 28395",
+    "title": "Deroga la norma que modificaba el Código Penal desde el Código Procesal Penal",
+    "published": "2004-11-23"
+  },
+  "ley-28460": {
+    "kind": "ley-reforma",
+    "label": "Ley 28460",
+    "title": "Aplaza la entrada en vigencia del Código Procesal Penal",
+    "published": "2005-01-11"
+  },
+  "ley-28671": {
+    "kind": "ley-reforma",
+    "label": "Ley 28671",
+    "title": "Nuevo calendario del Código Procesal Penal",
+    "published": "2006-01-31"
+  },
+  "ley-28697": {
+    "kind": "ley-reforma",
+    "label": "Ley 28697",
+    "title": "Peritajes de la Dirección de Policía Contra la Corrupción",
+    "published": "2006-03-22"
+  },
+  "ley-28924": {
+    "kind": "ley-reforma",
+    "label": "Ley 28924",
+    "title": "Notificaciones especiales al imputado",
+    "published": "2006-12-08"
+  },
+  "ley-28950": {
+    "kind": "ley-reforma",
+    "label": "Ley 28950",
+    "title": "Ley contra la Trata de Personas y el Tráfico Ilícito de Migrantes",
+    "published": "2007-01-16"
+  },
+  "dleg-983": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 983",
+    "title": "Reforma del Código Procesal Penal contra el crimen organizado",
+    "published": "2007-07-22"
+  },
+  "ley-29305": {
+    "kind": "ley-reforma",
+    "label": "Ley 29305",
+    "title": "Traslado de condenados a su país",
+    "published": "2008-12-22"
+  },
+  "ley-29372": {
+    "kind": "ley-reforma",
+    "label": "Ley 29372",
+    "title": "Detención policial y arresto ciudadano",
+    "published": "2009-06-09"
+  },
+  "ley-29439": {
+    "kind": "ley-reforma",
+    "label": "Ley 29439",
+    "title": "Conducción en estado de ebriedad y accidentes de tránsito",
+    "published": "2009-11-19"
+  },
+  "ley-29472": {
+    "kind": "ley-reforma",
+    "label": "Ley 29472",
+    "title": "Levantamiento de cadáveres en zonas de emergencia",
+    "published": "2009-12-14"
+  },
+  "ley-29569": {
+    "kind": "ley-reforma",
+    "label": "Ley 29569",
+    "title": "Flagrancia y detención policial",
+    "published": "2010-08-25"
+  },
+  "ley-29574": {
+    "kind": "ley-reforma",
+    "label": "Ley 29574",
+    "title": "Adelanta el Código Procesal Penal para los delitos de corrupción",
+    "published": "2010-09-17"
+  },
+  "ley-29648": {
+    "kind": "ley-reforma",
+    "label": "Ley 29648",
+    "title": "Calendario del Código Procesal Penal para los delitos de corrupción",
+    "published": "2011-01-01"
+  },
+  "ley-29824": {
+    "kind": "ley-reforma",
+    "label": "Ley 29824",
+    "title": "Ley de Justicia de Paz",
+    "published": "2012-01-03"
+  },
+  "dleg-1102": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1102",
+    "title": "Delitos de minería ilegal",
+    "published": "2012-02-29"
+  },
+  "dleg-1104": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1104",
+    "title": "Remate de bienes en la ley de pérdida de dominio",
+    "published": "2012-04-19"
+  },
+  "dleg-1152": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1152",
+    "title": "Peritajes de la Dirección Ejecutiva de Criminalística",
+    "published": "2012-12-11"
+  },
+  "ley-29986": {
+    "kind": "ley-reforma",
+    "label": "Ley 29986",
+    "title": "Levantamiento de cadáveres en zonas alejadas",
+    "published": "2013-01-18"
+  },
+  "ley-30076": {
+    "kind": "ley-reforma",
+    "label": "Ley 30076",
+    "title": "Reforma penal y procesal contra la inseguridad ciudadana",
+    "published": "2013-08-19"
+  },
+  "ley-30077": {
+    "kind": "ley-reforma",
+    "label": "Ley 30077",
+    "title": "Ley contra el Crimen Organizado",
+    "published": "2013-08-20"
+  },
+  "ley-30096": {
+    "kind": "ley-reforma",
+    "label": "Ley 30096",
+    "title": "Ley de Delitos Informáticos",
+    "published": "2013-10-22"
+  },
+  "ley-30171": {
+    "kind": "ley-reforma",
+    "label": "Ley 30171",
+    "title": "Corrige la Ley de Delitos Informáticos",
+    "published": "2014-03-10"
+  },
+  "ley-30214": {
+    "kind": "ley-reforma",
+    "label": "Ley 30214",
+    "title": "Informes de la Contraloría como prueba",
+    "published": "2014-06-29"
+  },
+  "dleg-1190": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1190",
+    "title": "Secuestro conservativo de vehículos",
+    "published": "2015-08-22"
+  },
+  "dleg-1194": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1194",
+    "title": "Proceso inmediato en casos de flagrancia",
+    "published": "2015-08-30"
+  },
+  "dleg-1229": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1229",
+    "title": "Vigilancia electrónica en el proceso penal",
+    "published": "2015-09-25"
+  },
+  "ley-30364": {
+    "kind": "ley-reforma",
+    "label": "Ley 30364",
+    "title": "Ley contra la violencia hacia las mujeres y la familia",
+    "published": "2015-11-23"
+  },
+  "ley-30424": {
+    "kind": "ley-reforma",
+    "label": "Ley 30424",
+    "title": "Responsabilidad de las empresas por corrupción",
+    "published": "2016-04-21"
+  },
+  "dleg-1281": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1281",
+    "title": "Reforma de la extradición",
+    "published": "2016-12-29"
+  },
+  "dleg-1298": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1298",
+    "title": "Detención preliminar y detención judicial en flagrancia",
+    "published": "2016-12-30"
+  },
+  "dleg-1300": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1300",
+    "title": "Conversión de penas para condenados en prisión",
+    "published": "2016-12-30"
+  },
+  "dleg-1301": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1301",
+    "title": "Reforma de la colaboración eficaz",
+    "published": "2016-12-30"
+  },
+  "dleg-1307": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1307",
+    "title": "Reforma del proceso penal contra la corrupción",
+    "published": "2016-12-30"
+  },
+  "ley-30737": {
+    "kind": "ley-reforma",
+    "label": "Ley 30737",
+    "title": "Colaboración eficaz de las empresas",
+    "published": "2018-03-12"
+  },
+  "dleg-1373": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1373",
+    "title": "Ley de extinción de dominio",
+    "published": "2018-08-04"
+  },
+  "dleg-1382": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1382",
+    "title": "Sin rebaja de pena por confesión en feminicidio y violación",
+    "published": "2018-08-28"
+  },
+  "ley-30963": {
+    "kind": "ley-reforma",
+    "label": "Ley 30963",
+    "title": "Explotación sexual y prostitución de menores",
+    "published": "2019-06-18"
+  },
+  "du-008-2020": {
+    "kind": "decreto-urgencia",
+    "label": "Decreto de Urgencia 008-2020",
+    "title": "Acuerdo para no ir a juicio en omisión de alimentos",
+    "published": "2020-01-09"
+  },
+  "du-018-2020": {
+    "kind": "decreto-urgencia",
+    "label": "Decreto de Urgencia 018-2020",
+    "title": "Traslado de condenados sin pago previo de la reparación",
+    "published": "2020-01-24"
+  },
+  "ley-31012": {
+    "kind": "ley-reforma",
+    "label": "Ley 31012",
+    "title": "Uso de la fuerza por la policía",
+    "published": "2020-03-28"
+  },
+  "dleg-1514": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1514",
+    "title": "Vigilancia electrónica como alternativa a la prisión",
+    "published": "2020-06-04"
+  },
+  "ley-31146": {
+    "kind": "ley-reforma",
+    "label": "Ley 31146",
+    "title": "Traslada la trata y la explotación a un título propio",
+    "published": "2021-03-30"
+  },
+  "ley-31166": {
+    "kind": "ley-reforma",
+    "label": "Ley 31166",
+    "title": "Procesos contra jueces y fiscales",
+    "published": "2021-04-14"
+  },
+  "ley-31212": {
+    "kind": "ley-reforma",
+    "label": "Ley 31212",
+    "title": "Necropsias durante una emergencia sanitaria",
+    "published": "2021-06-10"
+  },
+  "ley-31308": {
+    "kind": "ley-reforma",
+    "label": "Ley 31308",
+    "title": "Procesos contra congresistas y altos funcionarios",
+    "published": "2021-07-24"
+  },
+  "ley-31592": {
+    "kind": "ley-reforma",
+    "label": "Ley 31592",
+    "title": "Revisión de la condena dictada en segunda instancia",
+    "published": "2022-10-26"
+  },
+  "ley-31751": {
+    "kind": "ley-reforma",
+    "label": "Ley 31751",
+    "title": "La prescripción se suspende un año como máximo",
+    "published": "2023-05-25"
+  },
+  "dleg-1574": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1574",
+    "title": "Control de identidad policial",
+    "published": "2023-10-05"
+  },
+  "dleg-1575": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1575",
+    "title": "Detención preliminar judicial",
+    "published": "2023-10-11"
+  },
+  "dleg-1585": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1585",
+    "title": "Medidas para reducir el hacinamiento en las cárceles",
+    "published": "2023-11-22"
+  },
+  "ley-31960": {
+    "kind": "ley-reforma",
+    "label": "Ley 31960",
+    "title": "Omisión de pago de alimentos: proceso inmediato",
+    "published": "2023-12-18"
+  },
+  "dleg-1605": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1605",
+    "title": "Investigación del delito por la policía y la fiscalía",
+    "published": "2023-12-21"
+  },
+  "dleg-1611": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1611",
+    "title": "Extorsión y agentes encubiertos",
+    "published": "2023-12-21"
+  },
+  "ley-31990": {
+    "kind": "ley-reforma",
+    "label": "Ley 31990",
+    "title": "Colaboración eficaz: plazos y corroboración",
+    "published": "2024-03-21"
+  },
+  "ley-32026": {
+    "kind": "ley-reforma",
+    "label": "Ley 32026",
+    "title": "Legítima defensa sin prisión preventiva",
+    "published": "2024-05-16"
+  },
+  "ley-32068": {
+    "kind": "ley-reforma",
+    "label": "Ley 32068",
+    "title": "Notificaciones electrónicas y copias",
+    "published": "2024-06-21"
+  },
+  "ley-32130": {
+    "kind": "ley-reforma",
+    "label": "Ley 32130",
+    "title": "La policía asume la investigación preliminar",
+    "published": "2024-10-10"
+  },
+  "ley-32138": {
+    "kind": "ley-reforma",
+    "label": "Ley 32138",
+    "title": "Corrige la definición de organización criminal y los allanamientos",
+    "published": "2024-10-19"
+  },
+  "ley-32181": {
+    "kind": "ley-reforma",
+    "label": "Ley 32181",
+    "title": "Policías que usan sus armas y detención preliminar",
+    "published": "2024-12-11"
+  },
+  "ley-32182": {
+    "kind": "ley-reforma",
+    "label": "Ley 32182",
+    "title": "Jueces y fiscales que liberan a detenidos en flagrancia",
+    "published": "2024-12-11"
+  },
+  "ley-32255": {
+    "kind": "ley-reforma",
+    "label": "Ley 32255",
+    "title": "Restituye la detención preliminar sin flagrancia",
+    "published": "2025-03-10"
+  },
+  "ley-32332": {
+    "kind": "ley-reforma",
+    "label": "Ley 32332",
+    "title": "Denuncia digital",
+    "published": "2025-05-13"
+  },
+  "ley-32348": {
+    "kind": "ley-reforma",
+    "label": "Ley 32348",
+    "title": "Sistema de justicia en flagrancia",
+    "published": "2025-05-23"
+  },
+  "ley-32374": {
+    "kind": "ley-reforma",
+    "label": "Ley 32374",
+    "title": "Derecho de defensa y declaración del imputado",
+    "published": "2025-06-07"
+  },
+  "dleg-1695": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1695",
+    "title": "Minería ilegal",
+    "published": "2026-01-20"
+  },
+  "dleg-1698": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1698",
+    "title": "Revisión de equipos informáticos",
+    "published": "2026-01-20"
+  },
+  "dleg-1708": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1708",
+    "title": "Intervención de comunicaciones en casos de extorsión",
+    "published": "2026-01-30"
+  },
+  "dleg-1735": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1735",
+    "title": "Devolución de bienes y flagrancia",
+    "published": "2026-02-12"
+  },
+  "ley-32735": {
+    "kind": "ley-reforma",
+    "label": "Ley 32735",
+    "title": "No se puede juzgar un mismo hecho en el fuero común y en el militar",
+    "published": "2026-07-21"
+  },
+  "dleg-1743": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1743",
+    "title": "Legítima defensa",
+    "published": "2026-11-08"
+  },
+  "dleg-1744": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1744",
+    "title": "Armas de fuego y bandas criminales",
+    "published": "2026-11-08"
+  },
+  "dleg-1757": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1757",
+    "title": "Investigación y colaboración eficaz contra el crimen organizado",
+    "published": "2026-12-15"
+  }
+}

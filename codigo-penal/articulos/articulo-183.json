@@ -1,0 +1,214 @@
+{
+  "id": "art-183",
+  "label": "Artículo 183",
+  "heading": {
+    "text": "Exhibiciones y publicaciones obscenas",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-04-09",
+      "norm": "original",
+      "text": [
+        "Será reprimido con pena privativa de libertad no mayor de dos años:"
+      ]
+    },
+    {
+      "from": "2001-05-27",
+      "norm": "ley-27459",
+      "text": [
+        "Será reprimido con pena privativa de libertad no menor de dos años el que, en lugar público, realiza exhibiciones, gestos, tocamientos u otra conducta de índole obscena.",
+        "Será reprimido con pena privativa de libertad no menor de tres ni mayor de seis años:"
+      ]
+    },
+    {
+      "from": "2004-06-09",
+      "norm": "ley-28251",
+      "text": [
+        "Será reprimido con pena privativa de libertad no menor de dos ni mayor de cuatro años el que, en lugar público, realiza exhibiciones, gestos, tocamientos u otra conducta de índole obscena.",
+        "Será reprimido con pena privativa de libertad no menor de tres ni mayor de seis años:"
+      ]
+    },
+    {
+      "from": "2019-06-19",
+      "norm": "ley-30963",
+      "text": [
+        "Será reprimido con pena privativa de libertad no menor de dos ni mayor de cuatro años el que, en lugar público, realiza exhibiciones, gestos, tocamientos u otra conducta de índole obscena.",
+        "Será reprimido con pena privativa de libertad no menor de cuatro ni mayor de seis años:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-183-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "1. El que expone, vende o entrega a un menor de catorce años, objetos, libros, escritos, imágenes visuales o auditivas que, por su carácter obsceno, pueden afectar gravemente el pudor del agraviado o excitar prematuramente o pervertir su instinto sexual."
+          ]
+        },
+        {
+          "from": "2001-05-27",
+          "norm": "ley-27459",
+          "text": [
+            "1. El que muestra, vende o entrega a un menor de catorce años, objetos, libros, escritos, imágenes sonoras o auditivas que, por su carácter obsceno, pueden afectar gravemente el pudor, excitar prematuramente o pervertir su instinto sexual."
+          ]
+        },
+        {
+          "from": "2004-06-09",
+          "norm": "ley-28251",
+          "text": [
+            "1. El que muestra, vende o entrega a un menor de dieciocho años, por cualquier medio, objetos, libros, escritos, imágenes, visuales o auditivas, que por su carácter obsceno, pueden afectar gravemente el pudor, excitar prematuramente o pervertir su instinto sexual."
+          ]
+        },
+        {
+          "from": "2019-06-19",
+          "norm": "ley-30963",
+          "text": [
+            "1. El que muestra, vende o entrega a un menor de dieciocho años, por cualquier medio, objetos, libros, escritos, imágenes, visuales o auditivas, que por su carácter pueden afectar su desarrollo sexual."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-183-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "2. El que, en lugar público, realiza exhibiciones, gestos, tocamientos u observa cualquier otra conducta de índole obscena."
+          ]
+        },
+        {
+          "from": "2001-05-27",
+          "norm": "ley-27459",
+          "text": [
+            "2. El que incita a un menor de catorce años a la ebriedad o a la práctica de un acto obsceno o le facilita la entrada a los prostíbulos u otros lugares de corrupción."
+          ],
+          "status": "replaced",
+          "note": "La nueva redacción trata otra materia o es distinta de principio a fin, por eso no se compara con la anterior."
+        },
+        {
+          "from": "2004-06-09",
+          "norm": "ley-28251",
+          "text": [
+            "2. El que incita a un menor de dieciocho años a la práctica de un acto obsceno o le facilita la entrada a los prostíbulos u otros lugares de corrupción."
+          ]
+        },
+        {
+          "from": "2019-06-19",
+          "norm": "ley-30963",
+          "text": [
+            "2. El que incita a un menor de dieciocho años a la práctica de un acto de índole sexual o le facilita la entrada a lugares con dicho propósito."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-183-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "3. El que incita a un menor de catorce años a la ebriedad o a la práctica de un acto obsceno o le facilita la entrada a los prostíbulos u otros lugares de corrupción."
+          ]
+        },
+        {
+          "from": "2001-05-27",
+          "norm": "ley-27459",
+          "text": [
+            "3. El administrador, vigilante o persona autorizada para controlar un cine u otro espectáculo donde se exhiban representaciones obscenas, que permita ingresar a un menor de catorce años."
+          ],
+          "status": "replaced",
+          "note": "El contenido anterior de este inciso pasó al inciso 2."
+        },
+        {
+          "from": "2004-06-09",
+          "norm": "ley-28251",
+          "text": [
+            "3. El administrador, vigilante o persona autorizada para controlar un cine u otro espectáculo donde se exhiban representaciones obscenas, que permita ingresar a un menor de dieciocho años."
+          ]
+        },
+        {
+          "from": "2019-06-19",
+          "norm": "ley-30963",
+          "text": [
+            "3. El administrador, vigilante o persona autorizada para controlar un cine u otro espectáculo donde se exhiban representaciones de índole sexual que permita ingresar a un menor de dieciocho años."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-183-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "4. El administrador, vigilante o persona autorizada para el control de un cine u otro espectáculo de índole obsceno, que permite ingresar a un menor de catorce años."
+          ]
+        },
+        {
+          "from": "2001-05-27",
+          "norm": "ley-27459",
+          "text": [],
+          "note": "La Ley 27459 suprimió este inciso."
+        },
+        {
+          "from": "2025-05-13",
+          "norm": "ley-32331",
+          "text": [
+            "4. El que comete la conducta en presencia de un menor de edad o de una persona con discapacidad intelectual."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-183-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2025-05-13",
+          "norm": "ley-32331",
+          "text": [
+            "5. Cuando la conducta es realizada por quien tiene una posición de garante y el deber de custodia, protección o cuidado sobre un menor de edad o una persona en situación de especial vulnerabilidad."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-183-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "2025-05-13",
+          "norm": "ley-32331",
+          "text": [
+            "6. Cuando la conducta es realizada por un servidor o funcionario público, docente o personal administrativo de una institución educativa."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-183-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2019-06-19",
+        "norm": "ley-30963",
+        "text": [
+          "En todos los casos se impone, además, la pena de inhabilitación conforme al artículo 36, incisos 1, 2, 3, 4, 6, 8, 9, 10 y 11."
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "art-503",
+  "label": "Artículo 503",
+  "heading": {
+    "text": "Costas en proceso por acción privada y la acción civil",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-503-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. En un proceso por acción privada, si se da el supuesto del artículo 136 del Código Penal, el imputado pagará las costas. En este proceso no habrá lugar al pago de costas si las partes transigen."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-503-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Si en la sentencia se declara la responsabilidad civil y se impone la reparación civil, el imputado y el tercero civil pagarán solidariamente las costas. Si no se impone la responsabilidad civil, pagará las costas el actor civil. Si la acción civil no puede proseguir, cada parte soportará sus propias costas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-503-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. El abandono de la instancia determina la condena en costas del querellante particular."
+          ]
+        }
+      ]
+    }
+  ]
+}

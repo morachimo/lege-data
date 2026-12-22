@@ -1,0 +1,36 @@
+{
+  "id": "art-66",
+  "label": "Artículo 66",
+  "heading": {
+    "text": "Poder coercitivo",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-66-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. En caso de inconcurrencia a una citación debidamente notificada bajo apercibimiento, el Ministerio Público dispondrá la conducción compulsiva del omiso por la Policía Nacional."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-66-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Realizada la diligencia cuya frustración motivó la medida, o en todo caso, antes de que transcurran veinticuatro horas de ejecutada la orden de fuerza, el Fiscal dispondrá su levantamiento, bajo responsabilidad."
+          ]
+        }
+      ]
+    }
+  ]
+}

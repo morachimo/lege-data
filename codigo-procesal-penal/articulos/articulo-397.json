@@ -1,0 +1,49 @@
+{
+  "id": "art-397",
+  "label": "Artículo 397",
+  "heading": {
+    "text": "Correlación entre acusación y sentencia",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-397-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. La sentencia no podrá tener por acreditados hechos u otras circunstancias que los descritos en la acusación y, en su caso, en la acusación ampliatoria, salvo cuando favorezcan al imputado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-397-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. En la condena, no se podrá modificar la calificación jurídica del hecho objeto de la acusación o su ampliatoria, salvo que el Juez Penal haya dado cumplimiento al numeral 1) del artículo 374."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-397-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. El Juez Penal no podrá aplicar pena más grave que la requerida por el Fiscal, salvo que se solicite una por debajo del mínimo legal sin causa justificada de atenuación."
+          ]
+        }
+      ]
+    }
+  ]
+}

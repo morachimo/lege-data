@@ -1,0 +1,62 @@
+{
+  "id": "art-444",
+  "label": "Artículo 444",
+  "heading": {
+    "text": "Sentencia",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-444-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Si la Sala encuentra fundada la causal invocada, declarará sin valor la sentencia motivo de la impugnación y la remitirá a nuevo juicio cuando el caso lo requiere, o pronunciará directamente la sentencia absolutoria."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-444-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Si la sentencia dispone un nuevo juicio, éste será tramitado conforme a las reglas respectivas. El ofrecimiento de prueba y la sentencia no podrán fundarse en una nueva apreciación de los mismos hechos del proceso, con independencia de las causales que tornaron admisible la revisión."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-444-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. Si la sentencia es absolutoria, se ordenará la restitución de los pagos efectuados por concepto de reparación y de multa, así como -de haberse solicitado- la indemnización que corresponda por error judicial."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-444-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "4. La sentencia se notificará a todas las partes del proceso originario."
+          ]
+        }
+      ]
+    }
+  ]
+}

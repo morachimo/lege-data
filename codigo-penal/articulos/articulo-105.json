@@ -1,0 +1,155 @@
+{
+  "id": "art-105",
+  "label": "Artículo 105",
+  "heading": {
+    "text": "Medidas aplicables a las personas jurídicas",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-04-09",
+      "norm": "original",
+      "text": [
+        "Si el hecho punible fuere cometido en ejercicio de la actividad de cualquier persona jurídica o utilizando su organización para favorecerlo o encubrirlo, el Juez podrá aplicar todas o algunas de las medidas siguientes:"
+      ]
+    },
+    {
+      "from": "2007-07-23",
+      "norm": "dleg-982",
+      "text": [
+        "Si el hecho punible fuere cometido en ejercicio de la actividad de cualquier persona jurídica o utilizando su organización para favorecerlo o encubrirlo, el Juez deberá aplicar todas o algunas de las medidas siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-105-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "1. Clausura de sus locales o establecimientos, con carácter temporal o definitivo.",
+            "La clausura temporal no excederá de cinco años."
+          ]
+        },
+        {
+          "from": "2007-07-23",
+          "norm": "dleg-982",
+          "text": [
+            "1. Clausura de sus locales o establecimientos, con carácter temporal o definitivo. La clausura temporal no excederá de cinco años."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-105-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "2. Disolución de la sociedad, asociación, fundación, cooperativa o comité."
+          ]
+        },
+        {
+          "from": "2007-07-23",
+          "norm": "dleg-982",
+          "text": [
+            "2. Disolución y liquidación de la sociedad, asociación, fundación, cooperativa o comité."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-105-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "3. Suspensión de las actividades de la sociedad, asociación, fundación, cooperativa o comité por un plazo no mayor de dos años."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-105-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "4. Prohibición a la sociedad, fundación, asociación, cooperativa o comité de realizar en el futuro actividades, de la clase de aquellas en cuyo ejercicio se haya cometido, favorecido o encubierto el delito."
+          ]
+        },
+        {
+          "from": "2017-01-08",
+          "norm": "dleg-1351",
+          "text": [
+            "4. Prohibición a la sociedad, fundación, asociación, cooperativa o comité de realizar en el futuro actividades, de la clase de aquellas en cuyo ejercicio se haya cometido, favorecido o encubierto el delito.",
+            "La prohibición podrá tener carácter temporal o definitivo. La prohibición temporal no será mayor de cinco años."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-105-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2017-01-08",
+          "norm": "dleg-1351",
+          "text": [
+            "5. Multa no menor de cinco ni mayor de quinientas unidades impositivas tributarias."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-105-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1991-04-09",
+        "norm": "original",
+        "text": [
+          "La prohibición podrá tener carácter temporal o definitiva. La prohibición temporal no será mayor de cinco años.",
+          "Cuando alguna de estas medidas fuera aplicada, el Juez ordenará a la autoridad competente que disponga la intervención de la persona jurídica para salvaguardar los derechos de los trabajadores."
+        ]
+      },
+      {
+        "from": "2007-07-23",
+        "norm": "dleg-982",
+        "text": [
+          "La prohibición podrá tener carácter temporal o definitivo. La prohibición temporal no será mayor de cinco años.",
+          "Cuando alguna de estas medidas fuera aplicada, el Juez ordenará a la autoridad competente que disponga la intervención de la persona jurídica para salvaguardar los derechos de los trabajadores y de los acreedores de la persona jurídica hasta por un período de dos años.",
+          "El cambio de la razón social, la personería jurídica o la reorganización societaria, no impedirá la aplicación de estas medidas."
+        ]
+      },
+      {
+        "from": "2017-01-08",
+        "norm": "dleg-1351",
+        "text": [
+          "Cuando alguna de estas medidas fuera aplicada, el Juez ordenará a la autoridad competente que disponga la intervención de la persona jurídica para salvaguardar los derechos de los trabajadores y de los acreedores de la persona jurídica hasta por un período de dos años.",
+          "El cambio de la razón social, la personería jurídica o la reorganización societaria, no impedirá la aplicación de estas medidas."
+        ]
+      },
+      {
+        "from": "2024-06-11",
+        "norm": "ley-32054",
+        "text": [
+          "Cuando alguna de estas medidas fuera aplicada, el Juez ordenará a la autoridad competente que disponga la intervención de la persona jurídica para salvaguardar los derechos de los trabajadores y de los acreedores de la persona jurídica hasta por un período de dos años.",
+          "El cambio de la razón social, la personería jurídica o la reorganización societaria, no impedirá la aplicación de estas medidas.",
+          "Respecto de los partidos políticos no se aplica lo dispuesto en los numerales 1, 2 y 3 del primer párrafo. A dichas organizaciones solo se aplica el régimen sancionador en los supuestos previstos en la Ley 28094, Ley de Organizaciones Políticas.",
+          "La responsabilidad penal se aplica de manera individual a los sujetos implicados en el ilícito."
+        ]
+      }
+    ]
+  }
+}

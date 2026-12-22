@@ -1,0 +1,49 @@
+{
+  "id": "art-408",
+  "label": "Artículo 408",
+  "heading": {
+    "text": "Extensión del recurso",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-408-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Cuando en un procedimiento hay coimputados, la impugnación de uno de ellos favorecerá a los demás, siempre que los motivos en que se funde no sean exclusivamente personales."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-408-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. La impugnación presentada por el imputado favorece al tercero civil."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-408-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. La impugnación presentada por el tercero civil favorece al imputado, en cuanto no se haya fundamentado en motivos exclusivamente personales."
+          ]
+        }
+      ]
+    }
+  ]
+}

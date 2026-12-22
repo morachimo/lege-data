@@ -1,0 +1,55 @@
+{
+  "id": "art-482",
+  "label": "Artículo 482",
+  "heading": {
+    "text": "Competencia",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-482-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Los Jueces de Paz Letrados conocerán de los procesos por faltas."
+          ]
+        },
+        {
+          "from": "2012-04-03",
+          "norm": "ley-29824",
+          "text": [],
+          "note": "La Ley 29824 suprimió este inciso. La ley entró en vigencia a los tres meses de su publicación."
+        }
+      ]
+    },
+    {
+      "id": "art-482-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Excepcionalmente, en los lugares donde no exista Juez de Paz Letrado, conocerán de este proceso los Jueces de Paz. Las respectivas Cortes Superiores fijarán anualmente los Juzgados de Paz que pueden conocer de los procesos por faltas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-482-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. El recurso de apelación contra las sentencias es de conocimiento del Juez Penal."
+          ]
+        }
+      ]
+    }
+  ]
+}

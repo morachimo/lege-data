@@ -1,0 +1,36 @@
+{
+  "id": "art-57",
+  "label": "Artículo 57",
+  "heading": {
+    "text": "Trámites especiales",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-57-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Cuando se trata de miembros de órganos jurisdiccionales colegiados, se seguirá el mismo procedimiento prescrito en los artículos anteriores, pero corresponderá decidir al mismo órgano colegiado integrándose por otro magistrado. Contra lo decidido no procede ningún recurso."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-57-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Si la recusación es contra todos los integrantes del órgano judicial colegiado, conocerá de la misma el órgano jurisdiccional llamado por la Ley."
+          ]
+        }
+      ]
+    }
+  ]
+}

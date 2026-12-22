@@ -1,0 +1,25 @@
+{
+  "id": "art-207-c",
+  "label": "Artículo 207-C",
+  "heading": {
+    "text": "Delito informático agravado",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "2000-07-18",
+      "norm": "ley-27309",
+      "text": [
+        "En los casos de los Artículos 207-A y 207-B, la pena será privativa de libertad no menor de cinco ni mayor de siete años, cuando:",
+        "1. El agente accede a una base de datos, sistema o red de computadora, haciendo uso de información privilegiada, obtenida en función a su cargo.",
+        "2. El agente pone en peligro la seguridad nacional."
+      ]
+    },
+    {
+      "from": "2013-10-23",
+      "norm": "ley-30096",
+      "text": [],
+      "note": "La Ley 30096 derogó este artículo."
+    }
+  ]
+}

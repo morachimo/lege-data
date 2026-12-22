@@ -1,0 +1,111 @@
+{
+  "id": "art-269",
+  "label": "Artículo 269",
+  "heading": {
+    "text": "Peligro de fuga",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "2004-07-29",
+      "norm": "original",
+      "text": [
+        "Para calificar el peligro de fuga, el Juez tendrá en cuenta:"
+      ]
+    },
+    {
+      "from": "2013-08-20",
+      "norm": "ley-30076",
+      "text": [
+        "Para calificar el peligro de fuga, el juez tendrá en cuenta:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-269-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. El arraigo en el país del imputado, determinado por el domicilio, residencia habitual, asiento de la familia y de sus negocios o trabajo y las facilidades para abandonar definitivamente el país o permanecer oculto;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-269-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. La gravedad de la pena que se espera como resultado del procedimiento;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-269-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. La importancia del daño resarcible y la actitud que el imputado adopta, voluntariamente, frente a él;"
+          ]
+        },
+        {
+          "from": "2013-08-20",
+          "norm": "ley-30076",
+          "text": [
+            "3. La magnitud del daño causado y la ausencia de una actitud voluntaria del imputado para repararlo;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-269-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "4. El comportamiento del imputado durante el procedimiento o en otro procedimiento anterior, en la medida que indique su voluntad de someterse a la persecución penal."
+          ]
+        },
+        {
+          "from": "2013-08-20",
+          "norm": "ley-30076",
+          "text": [
+            "4. El comportamiento del imputado durante el procedimiento o en otro procedimiento anterior, en la medida que indique su voluntad de someterse a la persecución penal; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-269-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2013-08-20",
+          "norm": "ley-30076",
+          "text": [
+            "5. La pertenencia del imputado a una organización criminal o su reintegración a las mismas."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Este artículo rige en todo el país desde el 20 de agosto de 2013 (Ley 30076). El resto del Código entró en vigencia por etapas."
+    }
+  ]
+}

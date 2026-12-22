@@ -1,0 +1,36 @@
+{
+  "id": "art-v",
+  "label": "Artículo V",
+  "heading": {
+    "text": "Competencia judicial",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-v-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Corresponde al órgano jurisdiccional la dirección de la etapa intermedia y, especialmente, del juzgamiento, así como expedir las sentencias y demás resoluciones previstas en la Ley."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-v-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Nadie puede ser sometido a pena o medida de seguridad sino por resolución del órgano jurisdiccional determinado por la Ley."
+          ]
+        }
+      ]
+    }
+  ]
+}

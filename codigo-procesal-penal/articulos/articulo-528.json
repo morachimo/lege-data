@@ -1,0 +1,42 @@
+{
+  "id": "art-528",
+  "label": "Artículo 528",
+  "heading": {
+    "text": "Ámbito y procedencia",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-528-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Esta sección rige los actos de cooperación judicial internacional previstos en los incisos b) a j) del numeral 1) del artículo 511."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-528-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. En estos casos, la solicitud de asistencia judicial internacional o carta rogatoria sólo procederá cuando la pena privativa de libertad para el delito investigado o juzgado no sea menor de un año y siempre que no se trate de delito sujeto exclusivamente a la legislación militar."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Este artículo rige en todo el país desde el 1 de febrero de 2006 (Ley 28460). El resto del Código entró en vigencia por etapas."
+    }
+  ]
+}

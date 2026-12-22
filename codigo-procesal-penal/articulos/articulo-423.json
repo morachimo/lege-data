@@ -1,0 +1,118 @@
+{
+  "id": "art-423",
+  "label": "Artículo 423",
+  "heading": {
+    "text": "Emplazamiento para la audiencia de apelación",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-423-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Decidida la admisibilidad de la prueba ofrecida, en ese mismo auto se convocará a las partes, incluso a los imputados no recurrentes, para la audiencia de apelación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-423-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Es obligatoria la asistencia del Fiscal y del imputado recurrente, así como de todos los imputados recurridos en caso la impugnación fuere interpuesta por el Fiscal."
+          ]
+        },
+        {
+          "from": "2022-10-27",
+          "norm": "ley-31592",
+          "text": [
+            "2. Para la instalación de la audiencia es obligatoria la presencia del Fiscal y del imputado recurrente, así como de todos los imputados recurridos en caso la impugnación fuere interpuesta por el Fiscal."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-423-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. Si el acusado recurrente no concurre injustificadamente a la audiencia, se declarará la inadmisibilidad del recurso que interpuso. De igual manera se procederá si no concurre el Fiscal cuando es parte recurrente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-423-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "4. Si los imputados son partes recurridas, su inasistencia no impedirá la realización de la audiencia, sin perjuicio de disponer su conducción coactiva y declararlos reos contumaces."
+          ]
+        },
+        {
+          "from": "2022-10-27",
+          "norm": "ley-31592",
+          "text": [
+            "4. Ante la inconcurrencia de los imputados recurridos, estos son declarados reos contumaces y se dispone su conducción compulsiva."
+          ],
+          "status": "replaced",
+          "note": "La nueva redacción trata otra materia o es distinta de principio a fin, por eso no se compara con la anterior."
+        }
+      ]
+    },
+    {
+      "id": "art-423-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "5. Es, asimismo, obligatoria la concurrencia de las partes privadas si ellas únicamente han interpuesto el recurso, bajo sanción de declaración de inadmisibilidad de la apelación; y,"
+          ]
+        },
+        {
+          "from": "2022-10-27",
+          "norm": "ley-31592",
+          "text": [
+            "5. Es, asimismo, obligatoria la concurrencia de las partes privadas si ellas únicamente han interpuesto el recurso, bajo sanción de declaración de inadmisibilidad de la apelación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-423-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "6. Si la apelación en su conjunto sólo se refiere al objeto civil del proceso, no es obligatoria la concurrencia del imputado ni del tercero civil."
+          ]
+        },
+        {
+          "from": "2022-10-27",
+          "norm": "ley-31592",
+          "text": [
+            "6. Si la apelación en su conjunto solo se refiere al objeto civil del proceso, no es obligatoria la concurrencia del imputado ni del tercero civil."
+          ]
+        }
+      ]
+    }
+  ]
+}

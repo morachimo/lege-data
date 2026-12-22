@@ -1,0 +1,52 @@
+{
+  "id": "art-354",
+  "label": "Artículo 354",
+  "heading": {
+    "text": "Notificación del auto de enjuiciamiento",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-354-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. El auto de enjuiciamiento se notificará al Ministerio Público y a los demás sujetos procesales."
+          ]
+        },
+        {
+          "from": "2017-03-30",
+          "norm": "dleg-1307",
+          "text": [
+            "1. El auto de enjuiciamiento se notificará al Ministerio Público y a los demás sujetos procesales, se tendrá como válido el último domicilio señalado por las partes en la audiencia preliminar, empleándose para ello el medio más célere."
+          ],
+          "note": "El decreto entró en vigencia a los 90 días de su publicación."
+        }
+      ]
+    },
+    {
+      "id": "art-354-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Dentro de las cuarenta y ocho horas de la notificación, el Juez de la Investigación Preparatoria hará llegar al Juez Penal que corresponda dicha resolución y los actuados correspondientes, así como los documentos y los objetos incautados, y se pondrá a su orden a los presos preventivos."
+          ]
+        },
+        {
+          "from": "2017-03-30",
+          "norm": "dleg-1307",
+          "text": [
+            "2. Dentro de las cuarenta y ocho (48) horas de la notificación, el Juez de la Investigación Preparatoria hará llegar al Juez Penal que corresponda dicha resolución y los actuados correspondientes, así como los documentos y los objetos incautados, y se pondrá a su orden a los presos preventivos."
+          ],
+          "note": "El decreto entró en vigencia a los 90 días de su publicación."
+        }
+      ]
+    }
+  ]
+}

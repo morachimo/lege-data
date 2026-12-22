@@ -1,0 +1,63 @@
+{
+  "id": "art-328",
+  "label": "Artículo 328",
+  "heading": {
+    "text": "Contenido y forma de la denuncia",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-328-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Toda denuncia debe contener la identidad del denunciante, una narración detallada y veraz de los hechos, y -de ser posible- la individualización del presunto responsable."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-328-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. La denuncia podrá formularse por cualquier medio. Si es escrita, el denunciante firmará y colocará su impresión digital. Si es verbal se sentará el acta respectiva."
+          ]
+        },
+        {
+          "from": "2025-05-14",
+          "norm": "ley-32332",
+          "text": [
+            "2. La denuncia podrá formularse por cualquier medio. Si es escrita, el denunciante firmará y colocará su impresión digital. Si es verbal se sentará el acta respectiva. Si es digital se realizará a través de la plataforma Denuncia Digital."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-328-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. En ambos casos, si el denunciante no puede firmar se limitará a colocar su impresión digital, dejándose constancia en el acta del impedimento."
+          ]
+        },
+        {
+          "from": "2025-05-14",
+          "norm": "ley-32332",
+          "text": [
+            "3. En la denuncia escrita y verbal, si el denunciante no puede firmar se limitará a colocar su impresión digital, dejándose constancia en el acta del impedimento. En la denuncia digital, la identificación de la parte denunciante se realizará a través de la Plataforma Nacional de Identificación y Autenticación de la Identidad Digital (ID Perú)."
+          ]
+        }
+      ]
+    }
+  ]
+}

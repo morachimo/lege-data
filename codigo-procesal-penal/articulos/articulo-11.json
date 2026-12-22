@@ -1,0 +1,36 @@
+{
+  "id": "art-11",
+  "label": "Artículo 11",
+  "heading": {
+    "text": "Ejercicio y contenido",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-11-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. El ejercicio de la acción civil derivada del hecho punible corresponde al Ministerio Público y, especialmente, al perjudicado por el delito. Si el perjudicado se constituye en actor civil, cesa la legitimación del Ministerio Público para intervenir en el objeto civil del proceso."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-11-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Su ámbito comprende las acciones establecidas en el artículo 93 del Código Penal e incluye, para garantizar la restitución del bien y, siempre que sea posible, la declaración de nulidad de los actos jurídicos que correspondan, con citación de los afectados."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "art-102",
+  "label": "Artículo 102",
+  "heading": {
+    "text": "Trámite de la constitución en actor civil",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-102-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. El Juez de la Investigación Preparatoria, una vez que ha recabado información del Fiscal acerca de los sujetos procesales apersonados en la causa y luego de notificarles la solicitud de constitución en actor civil resolverá dentro del tercer día."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-102-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Rige en lo pertinente, y a los solos efectos del trámite, el artículo 8."
+          ]
+        },
+        {
+          "from": "2017-03-30",
+          "norm": "dleg-1307",
+          "text": [
+            "2. Rige en lo pertinente, y a los solos efectos del trámite, el artículo 8, siempre que alguna de las partes haya manifestado dentro del tercer día hábil su oposición mediante escrito fundamentado."
+          ],
+          "note": "El decreto entró en vigencia a los 90 días de su publicación."
+        }
+      ]
+    }
+  ]
+}

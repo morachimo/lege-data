@@ -1,0 +1,36 @@
+{
+  "id": "art-363",
+  "label": "Artículo 363",
+  "heading": {
+    "text": "Dirección del juicio",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-363-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. El Juez Penal o el Juez Presidente del Juzgado Colegiado dirigirán el juicio y ordenará los actos necesarios para su desarrollo. Le corresponde garantizar el ejercicio pleno de la acusación y de la defensa de las partes. Está facultado para impedir que las alegaciones se desvíen hacia aspectos impertinentes o inadmisibles, sin coartar el razonable ejercicio de la acusación y de la defensa. También lo está para limitar el uso de la palabra a las partes y a sus abogados, fijando límites igualitarios para todos ellos, de acuerdo a la naturaleza y complejidad del caso, o para interrumpir a quien hace uso manifiestamente abusivo de su facultad."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-363-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. En los casos de Juzgados Colegiados, la dirección del juicio se turnará entre sus demás integrantes."
+          ]
+        }
+      ]
+    }
+  ]
+}

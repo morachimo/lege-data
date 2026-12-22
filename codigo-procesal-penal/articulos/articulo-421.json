@@ -1,0 +1,36 @@
+{
+  "id": "art-421",
+  "label": "Artículo 421",
+  "heading": {
+    "text": "Trámite inicial",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-421-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Recibidos los autos, la Sala conferirá traslado del escrito de fundamentación del recurso de apelación por el plazo de cinco días."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-421-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Cumplida la absolución de agravios o vencido el plazo para hacerlo, si la Sala Penal Superior estima inadmisible el recurso podrá rechazarlo de plano. En caso contrario, comunicará a las partes que pueden ofrecer medios probatorios en el plazo de cinco días. El auto que declara inadmisible el recurso podrá ser objeto de recurso de reposición, que se tramitará conforme al artículo 415."
+          ]
+        }
+      ]
+    }
+  ]
+}

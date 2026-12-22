@@ -1,0 +1,37 @@
+{
+  "id": "art-308",
+  "label": "Artículo 308",
+  "heading": {
+    "text": "Depredación de flora y fauna legalmente protegidas",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-04-09",
+      "norm": "original",
+      "text": [
+        "El que caza, captura, recolecta, extrae o comercializa especies de flora o fauna que están legalmente protegidas, será reprimido con pena privativa de libertad no menor de uno ni mayor de tres años.",
+        "La pena será no menor de dos ni mayor de cuatro años y de ciento ochenta a trescientos sesenticinco días-multa cuando:",
+        "1. El hecho se comete en período de producción de semillas o de reproducción o crecimiento de las especies.",
+        "2. El hecho se comete contra especies raras o en peligro de extinción.",
+        "3. El hecho se comete mediante el uso de explosivos o sustancias tóxicas."
+      ]
+    },
+    {
+      "from": "2008-10-03",
+      "norm": "ley-29263",
+      "text": [
+        "El que adquiere, vende, transporta, almacena, importa, exporta o reexporta productos o especímenes de especies de flora silvestre no maderable y/o fauna silvestre protegidas por la legislación nacional, sin un permiso o certificado válido, cuyo origen no autorizado conoce o puede presumir, será reprimido con pena privativa de libertad no menor de tres años ni mayor de cinco años y con ciento ochenta a cuatrocientos días-multa."
+      ],
+      "heading": "Tráfico ilegal de especies de flora y fauna silvestre protegida"
+    },
+    {
+      "from": "2015-09-27",
+      "norm": "dleg-1237",
+      "text": [
+        "El que adquiere, vende, transporta, almacena, importa, exporta o reexporta productos o especímenes de especies de flora silvestre no maderable y/o fauna silvestre, sin un permiso o certificado válido, cuyo origen no autorizado conoce o puede presumir, será reprimido con pena privativa de libertad no menor de tres años ni mayor de cinco años y con ciento ochenta a cuatrocientos días-multa."
+      ],
+      "heading": "Tráfico ilegal de especies de flora y fauna silvestre"
+    }
+  ]
+}

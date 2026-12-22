@@ -1,0 +1,118 @@
+{
+  "id": "art-386",
+  "label": "Artículo 386",
+  "heading": {
+    "text": "Desarrollo de la discusión final",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-386-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Concluido el examen del acusado, la discusión final se desarrollará en el siguiente orden:",
+            "a) Exposición oral del Fiscal;",
+            "b) Alegatos de los abogados del actor civil y del tercero civil;",
+            "c) Alegatos del abogado defensor del acusado;",
+            "d) Autodefensa del acusado."
+          ]
+        },
+        {
+          "from": "2013-08-20",
+          "norm": "ley-30076",
+          "text": [
+            "1. Concluido el debate probatorio, la discusión final se desarrollará en el siguiente orden:",
+            "a) Exposición oral del fiscal;",
+            "b) Alegatos de los abogados del actor civil y del tercero civil;",
+            "c) Alegatos del abogado defensor del acusado;",
+            "d) Autodefensa del acusado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-386-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. No podrán leerse escritos, sin perjuicio de la lectura parcial de notas para ayudar a la memoria o el empleo de medios gráficos o audio visuales para una mejor ilustración al Juez."
+          ]
+        },
+        {
+          "from": "2013-08-20",
+          "norm": "ley-30076",
+          "text": [
+            "2. No podrán leerse escritos, sin perjuicio de la lectura parcial de notas para ayudar a la memoria o el empleo de medios gráficos o audio-visuales para una mejor ilustración al juez."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-386-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. Si está presente el agraviado y desea exponer, se le concederá la palabra, aunque no haya intervenido en el proceso. En todo caso, corresponderá la última palabra el acusado."
+          ]
+        },
+        {
+          "from": "2013-08-20",
+          "norm": "ley-30076",
+          "text": [
+            "3. Si está presente el agraviado y desea exponer, se le concederá la palabra, aunque no haya intervenido en el proceso. En todo caso, corresponderá la última palabra al acusado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-386-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "4. El Juez Penal concederá la palabra por un tiempo prudencial en atención a la naturaleza y complejidad de la causa. Al finalizar el alegato, el orador expresará sus conclusiones de un modo concreto. En caso de manifiesto abuso de la palabra, el Juez Penal llamará la atención al orador y, si éste persistiere, podrá fijarle un tiempo límite, en el que indefectiblemente dará por concluido el alegato."
+          ]
+        },
+        {
+          "from": "2013-08-20",
+          "norm": "ley-30076",
+          "text": [
+            "4. El juez penal concederá la palabra por un tiempo prudencial en atención a la naturaleza y complejidad de la causa. Al finalizar el alegato, el orador expresará sus conclusiones de un modo concreto. En caso de manifiesto abuso de la palabra, el juez penal llamará la atención al orador y, si este persistiere, podrá fijarle un tiempo límite en el que indefectiblemente dará por concluido el alegato."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-386-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "5. Culminada la autodefensa del acusado, el Juez Penal declarará cerrado el debate."
+          ]
+        },
+        {
+          "from": "2013-08-20",
+          "norm": "ley-30076",
+          "text": [
+            "5. Culminada la autodefensa del acusado, el juez penal declarará cerrado el debate."
+          ]
+        }
+      ]
+    }
+  ]
+}

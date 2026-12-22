@@ -1,0 +1,42 @@
+{
+  "id": "art-265",
+  "label": "Artículo 265",
+  "heading": {
+    "text": "Detención preliminar incomunicada",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-265-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Detenida una persona por los delitos de terrorismo, espionaje y tráfico ilícito de drogas, o por un delito sancionado con pena superior a los seis años, el Fiscal podrá solicitar al Juez de la Investigación Preparatoria que decrete su incomunicación, siempre que resulte indispensable para el esclarecimiento de los hechos investigados y por un plazo no mayor de diez días, siempre que no exceda el de la duración de la detención. El Juez deberá pronunciarse inmediatamente y sin trámite alguno sobre la misma, mediante resolución motivada."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-265-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. La incomunicación no impide las conferencias en privado entre el abogado defensor y el detenido, las que no requieren autorización previa ni podrán ser prohibidas."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Este artículo rige en todo el país desde el 29 de enero de 2017 (Decreto Legislativo 1298). El resto del Código entró en vigencia por etapas."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "art-64",
+  "label": "Artículo 64",
+  "heading": {
+    "text": "Disposiciones y requerimientos",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-64-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. El Ministerio Público formulará sus Disposiciones, Requerimientos y Conclusiones en forma motivada y específica, de manera que se basten a sí mismos, sin remitirse a las decisiones del Juez, ni a Disposiciones o Requerimientos anteriores."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-64-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Procederá oralmente en la audiencia y en los debates, y por escrito en los demás casos."
+          ]
+        }
+      ]
+    }
+  ]
+}

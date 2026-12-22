@@ -1,0 +1,53 @@
+{
+  "id": "art-95",
+  "label": "Artículo 95",
+  "heading": {
+    "text": "Derechos del agraviado",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-95-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. El agraviado tendrá los siguientes derechos:",
+            "a) A ser informado de los resultados de la actuación en que haya intervenido, así como del resultado del procedimiento, aun cuando no haya intervenido en él, siempre que lo solicite;",
+            "b) A ser escuchado antes de cada decisión que implique la extinción o suspensión de la acción penal, siempre que lo solicite;",
+            "c) A recibir un trato digno y respetuoso por parte de las autoridades competentes, y a la protección de su integridad, incluyendo la de su familia. En los procesos por delitos contra la libertad sexual se preservará su identidad, bajo responsabilidad de quien conduzca la investigación o el proceso.",
+            "d) A impugnar el sobreseimiento y la sentencia absolutoria."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-95-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. El agraviado será informado sobre sus derechos cuando interponga la denuncia, al declarar preventivamente o en su primera intervención en la causa."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-95-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. Si el agraviado fuera menor o incapaz tendrá derecho a que durante las actuaciones en las que intervenga, sea acompañado por persona de su confianza."
+          ]
+        }
+      ]
+    }
+  ]
+}

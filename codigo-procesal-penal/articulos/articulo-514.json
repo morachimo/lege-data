@@ -1,0 +1,42 @@
+{
+  "id": "art-514",
+  "label": "Artículo 514",
+  "heading": {
+    "text": "Autoridades que intervienen",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-514-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Corresponde decidir la extradición, pasiva o activa, al Gobierno mediante Resolución Suprema expedida con acuerdo del Consejo de Ministros, previo informe de una Comisión Oficial presidida por el Ministerio de Justicia e integrada por el Ministerio de Relaciones Exteriores."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-514-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. La decisión del Gobierno requiere la necesaria intervención de la Sala Penal de la Corte Suprema, que emitirá una resolución consultiva, que la remitirá juntamente con las actuaciones formadas al efecto al Ministerio de Justicia, con conocimiento de la Fiscalía de la Nación."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Este artículo rige en todo el país desde el 1 de febrero de 2006 (Ley 28460). El resto del Código entró en vigencia por etapas."
+    }
+  ]
+}

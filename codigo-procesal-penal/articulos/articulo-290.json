@@ -1,0 +1,158 @@
+{
+  "id": "art-290",
+  "label": "Artículo 290",
+  "heading": {
+    "text": "Detención domiciliaria",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-290-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Se impondrá detención domiciliaria cuando, pese a corresponder prisión preventiva, el imputado:",
+            "a) Es mayor de 65 años de edad;",
+            "b) Adolece de una enfermedad grave o incurable;",
+            "c) Sufre grave incapacidad física permanente que afecte sensiblemente su capacidad de desplazamiento;",
+            "d) Es una madre gestante."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-290-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. En todos los motivos previstos en el numeral anterior, la medida de detención domiciliaria está condicionada a que el peligro de fuga o de obstaculización pueda evitarse razonablemente con su imposición."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-290-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. La detención domiciliaria debe cumplirse en el domicilio del imputado o en otro que el Juez designe y sea adecuado a esos efectos, bajo custodia de la autoridad policial o de una institución -pública o privada- o de tercera persona designada para tal efecto.",
+            "Cuando sea necesario, se impondrá límites o prohibiciones a la facultad del imputado de comunicarse con personas diversas de aquellas que habitan con él o que lo asisten.",
+            "El control de la observancia de las obligaciones impuestas corresponde al Ministerio Público y a la autoridad policial. Se podrá acumular a la detención domiciliaria una caución."
+          ]
+        },
+        {
+          "from": "2015-09-26",
+          "norm": "dleg-1229",
+          "text": [
+            "3. La detención domiciliaria debe cumplirse en el domicilio del imputado o en otro que el Juez designe y sea adecuado a esos efectos, bajo custodia de la autoridad policial o de una institución -pública o privada- o de tercera persona designada para tal efecto."
+          ]
+        },
+        {
+          "from": "2020-06-05",
+          "norm": "dleg-1514",
+          "text": [
+            "3. La detención domiciliaria debe cumplirse en el domicilio del imputado o en otro que el Juez designe y sea adecuado a esos efectos, bajo custodia de la autoridad policial o de una institución -pública o privada- o de tercera persona designada para tal efecto. En este supuesto, el Juez puede reemplazar la custodia de la autoridad policial o de una institución o de tercera persona, por la medida de vigilancia electrónica personal, de conformidad a la ley de la materia y su reglamento."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-290-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "4. El plazo de duración de detención domiciliaria es el mismo que el fijado para la prisión preventiva. Rige, en lo pertinente, lo dispuesto en los artículos 273 al 277."
+          ]
+        },
+        {
+          "from": "2015-09-26",
+          "norm": "dleg-1229",
+          "text": [
+            "4. También podrá disponerse la detención domiciliaria del imputado bajo la utilización de la vigilancia electrónica personal, de conformidad a la ley de la materia y su reglamento."
+          ],
+          "status": "replaced",
+          "note": "El contenido anterior de este inciso pasó al inciso 7."
+        },
+        {
+          "from": "2020-06-05",
+          "norm": "dleg-1514",
+          "text": [],
+          "note": "El Decreto Legislativo 1514 suprimió este inciso."
+        }
+      ]
+    },
+    {
+      "id": "art-290-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "5. Si desaparecen los motivos de detención domiciliaria establecidos en los literales b) al d) del numeral 1), el Juez -previo informe pericial- dispondrá la inmediata prisión preventiva del imputado."
+          ]
+        },
+        {
+          "from": "2015-09-26",
+          "norm": "dleg-1229",
+          "text": [
+            "5. Cuando sea necesario, se impondrá límites o prohibiciones a la facultad del imputado de comunicarse con personas diversas de aquellas que habitan con él o que lo asisten."
+          ],
+          "status": "replaced",
+          "note": "El contenido anterior de este inciso pasó al inciso 8."
+        }
+      ]
+    },
+    {
+      "id": "art-290-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "2015-09-26",
+          "norm": "dleg-1229",
+          "text": [
+            "6. El control de la observancia de las obligaciones impuestas corresponde al Ministerio Público y a la autoridad policial. Se podrá acumular a la detención domiciliaria una caución."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-290-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "2015-09-26",
+          "norm": "dleg-1229",
+          "text": [
+            "7. El plazo de duración de detención domiciliaria es el mismo que el fijado para la prisión preventiva. Rige, en lo pertinente, lo dispuesto en los artículos 273 al 277."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-290-inc-8",
+      "label": "Inciso 8",
+      "versions": [
+        {
+          "from": "2015-09-26",
+          "norm": "dleg-1229",
+          "text": [
+            "8. Si desaparecen los motivos de detención domiciliaria establecidos en los literales b) al d) del numeral 1), el Juez -previo informe pericial- dispondrá la inmediata prisión preventiva del imputado."
+          ]
+        }
+      ]
+    }
+  ]
+}

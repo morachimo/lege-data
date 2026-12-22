@@ -1,0 +1,45 @@
+{
+  "id": "art-534",
+  "label": "Artículo 534",
+  "heading": {
+    "text": "Salvoconducto",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-534-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. La comparecencia de toda persona ante la autoridad extranjera, autorizada por la justicia peruana, está condicionada a que se le conceda un salvoconducto, bajo el cual, mientras se encuentre en el Estado requirente, no podrá:",
+            "a) Ser detenida o enjuiciada por delitos anteriores a su salida del territorio nacional;",
+            "b) Ser requerida para declarar o dar testimonio en procedimientos no especificados en la solicitud;",
+            "c) Ser detenida o enjuiciada con base en la declaración que preste, salvo el caso de desacato o falso testimonio."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-534-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. El salvoconducto cesará cuando la persona prolongue voluntariamente su estadía por más de quince días a partir del momento en que su presencia ya no fuere necesaria."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Este artículo rige en todo el país desde el 1 de febrero de 2006 (Ley 28460). El resto del Código entró en vigencia por etapas."
+    }
+  ]
+}

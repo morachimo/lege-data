@@ -1,0 +1,45 @@
+{
+  "id": "art-445",
+  "label": "Artículo 445",
+  "heading": {
+    "text": "Hurto famélico",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-04-09",
+      "norm": "original",
+      "text": [
+        "Será reprimido con prestación de servicio comunitario de diez a veinte jornadas:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-445-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "1. El que se apodera, para su consumo inmediato, de comestibles o bebidas de escaso valor o en pequeña cantidad."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-445-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "2. El que se hace servir alimentos o bebidas en un restaurante, con el designio de no pagar o sabiendo que no podía hacerlo."
+          ]
+        }
+      ]
+    }
+  ]
+}

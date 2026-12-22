@@ -1,0 +1,36 @@
+{
+  "id": "art-73",
+  "label": "Artículo 73",
+  "heading": {
+    "text": "Alteración del orden",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-73-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Al procesado que altere el orden en un acto procesal, se le apercibirá con la suspensión de la diligencia y de continuarla con la sola intervención de su Abogado Defensor y demás sujetos procesales; o con su exclusión de participar en la diligencia y de continuar ésta con su Abogado Defensor y los demás sujetos procesales."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-73-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Si el Defensor se solidariza y abandona la diligencia será sustituido por uno nombrado de oficio."
+          ]
+        }
+      ]
+    }
+  ]
+}

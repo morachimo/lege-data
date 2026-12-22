@@ -1,0 +1,49 @@
+{
+  "id": "art-164",
+  "label": "Artículo 164",
+  "heading": {
+    "text": "Citación y conducción compulsiva",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-164-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. La citación del testigo se efectuará de conformidad con el artículo 129. Cuando se trata de funcionarios públicos o de dependientes, el superior jerárquico o el empleador, según el caso, están en la obligación de facilitar, bajo responsabilidad, la concurrencia del testigo en el día y hora en que es citado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-164-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. El testigo también podrá presentarse espontáneamente, lo que se hará constar."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-164-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. Si el testigo no se presenta a la primera citación se le hará comparecer compulsivamente por la fuerza pública."
+          ]
+        }
+      ]
+    }
+  ]
+}

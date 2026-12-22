@@ -1,0 +1,36 @@
+{
+  "id": "art-198",
+  "label": "Artículo 198",
+  "heading": {
+    "text": "Examen de vísceras y materias sospechosas",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-198-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Si existen indicios de envenenamiento, el perito examinará las vísceras y las materias sospechosas que se encuentran en el cadáver o en otra parte y las remitirán en envases aparentes, cerrados y lacrados, al laboratorio especializado correspondiente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-198-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Las materias objeto de las pericias se conservarán si fuese posible, para ser presentadas en el debate oral."
+          ]
+        }
+      ]
+    }
+  ]
+}

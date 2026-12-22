@@ -1,0 +1,36 @@
+{
+  "id": "art-48",
+  "label": "Artículo 48",
+  "heading": {
+    "text": "Acumulación de oficio o a pedido de parte",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-48-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. La acumulación puede ser decidida de oficio o a pedido de las partes, o como consecuencia de una contienda de competencia que conduzca hacia ella."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-48-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Contra la resolución que ordena la acumulación durante la Investigación Preparatoria procede recurso de apelación ante la Sala Penal Superior, que resolverá en el término de cinco días hábiles."
+          ]
+        }
+      ]
+    }
+  ]
+}

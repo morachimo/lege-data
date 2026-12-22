@@ -1,0 +1,36 @@
+{
+  "id": "art-9",
+  "label": "Artículo 9",
+  "heading": {
+    "text": "Recurso de Apelación",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-9-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Contra el auto expedido por el Juez de la Investigación Preparatoria procede recurso de apelación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-9-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Concedido el recurso de apelación, el Juez de la Investigación Preparatoria dispondrá, antes de la elevación del recurso a la Sala Penal Superior, que dentro del quinto día se agreguen a los actuados formados en sede judicial las copias certificadas pertinentes del expediente fiscal. Si transcurre el plazo sin que se haya agregado las copias correspondientes, el Juez inmediatamente elevará los actuados a la Sala Penal Superior, la que sin perjuicio de poner este hecho en conocimiento del Fiscal Superior instará al Fiscal Provincial para que complete el cuaderno de apelación."
+          ]
+        }
+      ]
+    }
+  ]
+}

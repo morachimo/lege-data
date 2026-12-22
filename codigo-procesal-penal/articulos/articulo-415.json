@@ -1,0 +1,51 @@
+{
+  "id": "art-415",
+  "label": "Artículo 415",
+  "heading": {
+    "text": "Ámbito",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-415-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. El recurso de reposición procede contra los decretos, a fin de que el Juez que los dictó examine nuevamente la cuestión y dicte la resolución que corresponda. Durante las audiencias sólo será admisible el recurso de reposición contra todo tipo de resolución, salvo las finales, debiendo el Juez en este caso resolver el recurso en ese mismo acto sin suspender la audiencia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-415-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. El trámite que se observará será el siguiente:",
+            "a) Si interpuesto el recurso el Juez advierte que el vicio o error es evidente o que el recurso es manifiestamente inadmisible, lo declarará así sin más trámite.",
+            "b) Si no se trata de una decisión dictada en una audiencia, el recurso se interpondrá por escrito con las formalidades ya establecidas. Si el Juez lo considera necesario, conferirá traslado por el plazo de dos días. Vencido el plazo, resolverá con su contestación o sin ella."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-415-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. El auto que resuelve la reposición es inimpugnable."
+          ]
+        }
+      ]
+    }
+  ]
+}

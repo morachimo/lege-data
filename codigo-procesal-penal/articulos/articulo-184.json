@@ -1,0 +1,49 @@
+{
+  "id": "art-184",
+  "label": "Artículo 184",
+  "heading": {
+    "text": "Incorporación",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-184-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Se podrá incorporar al proceso todo documento que pueda servir como medio de prueba. Quien lo tenga en su poder está obligado a presentarlo, exhibirlo o permitir su conocimiento, salvo dispensa, prohibición legal o necesidad de previa orden judicial."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-184-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. El Fiscal, durante la etapa de Investigación Preparatoria, podrá solicitar directamente al tenedor del documento su presentación, exhibición voluntaria y, en caso de negativa, solicitar al Juez la orden de incautación correspondiente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-184-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. Los documentos que contengan declaraciones anónimas no podrán ser llevados al proceso ni utilizados en modo alguno, salvo que constituyan el cuerpo del delito o provengan del imputado."
+          ]
+        }
+      ]
+    }
+  ]
+}

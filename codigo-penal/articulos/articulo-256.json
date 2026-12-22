@@ -1,0 +1,29 @@
+{
+  "id": "art-256",
+  "label": "Artículo 256",
+  "heading": {
+    "text": "Alteración de billetes o monedas",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-04-09",
+      "norm": "original",
+      "text": [
+        "El director, gerente o funcionario del Banco Central de Reserva que, facultado para emitir moneda de curso legal, lo haga con características distintas a las determinadas por ley o emita en cantidad superior a la autorizada y haga o deje circular el excedente, será reprimido con pena privativa de libertad no menor de dos ni mayor de seis años e inhabilitación de uno a cuatro años conforme al artículo 36, incisos 1 y 2.",
+        "Los funcionarios que autoricen la emisión de los documentos a que se refiere el artículo 261, en cantidad superior a la autorizada, serán reprimidos con la misma pena."
+      ]
+    },
+    {
+      "from": "1996-12-28",
+      "norm": "ley-26714",
+      "text": [
+        "Será reprimido con pena de multa no menor de treinta ni mayor de ciento veinte días-multa:",
+        "1.- El que escribe sobre billetes, imprime sellos en ellos o de cualquier manera daña intencionalmente billetes o monedas.",
+        "2.- El que, con fines publicitarios o análogos, reproduce o distribuye billetes o monedas, o el anverso o reverso de ellos, de modo que pueda generar confusión o propiciar que las reproducciones sean utilizadas por terceros como si se tratase de billetes auténticos."
+      ],
+      "status": "replaced",
+      "note": "La nueva redacción es distinta de principio a fin, por eso no se compara palabra por palabra con la anterior."
+    }
+  ]
+}

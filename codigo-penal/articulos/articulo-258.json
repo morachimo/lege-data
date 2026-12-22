@@ -1,0 +1,26 @@
+{
+  "id": "art-258",
+  "label": "Artículo 258",
+  "heading": {
+    "text": "Emisión ilegal de billetes y otros",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-04-09",
+      "norm": "original",
+      "text": [
+        "Las disposiciones de los artículos 252 a 257 son aplicables a la moneda de procedencia extranjera."
+      ]
+    },
+    {
+      "from": "1996-12-28",
+      "norm": "ley-26714",
+      "text": [
+        "El funcionario del Banco Central de Reserva del Perú que emita numerario en exceso de las cantidades autorizadas, será reprimido con pena privativa de libertad no menor de dos ni mayor de seis años e inhabilitación de uno a cuatro años conforme al Artículo 36, incisos 1) y 2)."
+      ],
+      "status": "replaced",
+      "note": "La nueva redacción es distinta de principio a fin, por eso no se compara palabra por palabra con la anterior."
+    }
+  ]
+}

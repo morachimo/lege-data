@@ -1,0 +1,42 @@
+{
+  "id": "art-548",
+  "label": "Artículo 548",
+  "heading": {
+    "text": "Pena de Inhabilitación",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-548-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Las penas de inhabilitación impuestas por un órgano jurisdiccional extranjero serán ejecutadas en el Perú, a solicitud de su autoridad central, siempre que se cumplan las condiciones establecidas en el numeral 1) del artículo 532."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-548-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. El procedimiento de admisión y el de ejecución, con la intervención necesaria del Fiscal Provincial, será el previsto en los artículos 530 y 532, así como las normas sobre ejecución de sentencia establecidas en el Código."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Este artículo rige en todo el país desde el 1 de febrero de 2006 (Ley 28460). El resto del Código entró en vigencia por etapas."
+    }
+  ]
+}

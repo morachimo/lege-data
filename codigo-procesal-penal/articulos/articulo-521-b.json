@@ -1,0 +1,49 @@
+{
+  "id": "art-521-b",
+  "label": "Artículo 521-B",
+  "heading": {
+    "text": "Recepción y calificación de la demanda",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-521-b-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2016-12-30",
+          "norm": "dleg-1281",
+          "text": [
+            "1. En el supuesto de los numerales 2) y 3) del artículo 521, el Estado requirente debe presentar la demanda de extradición en un plazo no mayor a sesenta (60) días. Con la presentación de la demanda al Ministerio de Relaciones Exteriores se suspende el plazo antes señalado. De no presentarse la demanda de extradición dentro del plazo establecido, se dispone la inmediata libertad del reclamado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-521-b-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2016-12-30",
+          "norm": "dleg-1281",
+          "text": [
+            "2. La Fiscalía de la Nación remite la demanda de extradición al juez que conoce del procedimiento para que califique la demanda. Si advierte que ésta adolece de algún requisito coordina con la Fiscalía de la Nación para que en un plazo no mayor de treinta (30) días de notificado el Estado requirente corrija o complete la demanda y preste las garantías necesarias de ser el caso."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-521-b-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2016-12-30",
+          "norm": "dleg-1281",
+          "text": [
+            "3. Subsanada la demanda, el juez competente remite el cuaderno a la Sala Penal de la Corte Suprema adjuntando un informe ilustrativo en un plazo no mayor de veinticuatro (24) horas."
+          ]
+        }
+      ]
+    }
+  ]
+}

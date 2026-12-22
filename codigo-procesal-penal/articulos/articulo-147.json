@@ -1,0 +1,36 @@
+{
+  "id": "art-147",
+  "label": "Artículo 147",
+  "heading": {
+    "text": "Renuncia de plazos",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-147-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Los sujetos procesales podrán renunciar, total o parcialmente, a los plazos establecidos en su favor, por manifestación expresa."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-147-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Si el plazo fuere común, la abreviación o la renuncia requerirán el consentimiento de todas las partes y la aprobación del Juez."
+          ]
+        }
+      ]
+    }
+  ]
+}

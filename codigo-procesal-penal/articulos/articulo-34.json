@@ -1,0 +1,36 @@
+{
+  "id": "art-34",
+  "label": "Artículo 34",
+  "heading": {
+    "text": "Declinatoria de competencia",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-34-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Durante la Investigación Preparatoria el imputado, el actor civil o el tercero civil podrán pedir declinatoria de competencia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-34-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. La petición procede cuando el Juez se avoca al conocimiento de un delito que no le corresponde por razón de la materia, de jerarquía o de territorio. El Juez la resolverá, de conformidad con el trámite previsto -en lo pertinente- en el artículo 8in fine, mediante resolución fundamentada."
+          ]
+        }
+      ]
+    }
+  ]
+}

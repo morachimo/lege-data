@@ -1,0 +1,49 @@
+{
+  "id": "art-348",
+  "label": "Artículo 348",
+  "heading": {
+    "text": "Sobreseimiento total y parcial",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-348-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. El sobreseimiento será total cuando comprende todos los delitos y a todos los imputados; y parcial cuando sólo se circunscribe a algún delito o algún imputado, de los varios que son materia de la Disposición de Formalización de la Investigación Preparatoria."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-348-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Si el sobreseimiento fuere parcial, continuará la causa respecto de los demás delitos o imputados que no los comprende."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-348-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. El Juez, frente a un requerimiento Fiscal mixto, acusatorio y no acusatorio, primero se pronunciará acerca del requerimiento de sobreseimiento. Culminado el trámite según lo dispuesto en los artículos anteriores, abrirá las actuaciones relativas a la acusación fiscal."
+          ]
+        }
+      ]
+    }
+  ]
+}

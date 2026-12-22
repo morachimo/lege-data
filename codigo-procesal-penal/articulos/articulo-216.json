@@ -1,0 +1,84 @@
+{
+  "id": "art-216",
+  "label": "Artículo 216",
+  "heading": {
+    "text": "Desarrollo de la diligencia",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-216-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Al iniciarse la diligencia se entregará una copia de la autorización al imputado siempre que se encuentre presente o a quien tenga la disponibilidad actual del lugar, comunicándole la facultad que tiene de hacerse representar o asistir por una persona de su confianza."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-216-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Si no se encuentran las personas arriba indicadas, la copia se entregará y el aviso se dirigirá a un vecino, a una persona que conviva con él, y a falta de ellos, sólo de ser posible, al portero o a quien haga sus veces."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-216-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. La diligencia se circunscribirá a lo autorizado, redactándose acta. Durante su desarrollo se adoptarán las precauciones necesarias para preservar la reputación y el pudor de las personas que se encuentren en el local allanado."
+          ]
+        },
+        {
+          "from": "2024-10-11",
+          "norm": "ley-32130",
+          "text": [
+            "3. La diligencia se circunscribirá a lo autorizado, redactándose acta. Durante su desarrollo se adoptarán las precauciones necesarias para preservar la reputación y el pudor de las personas que se encuentren en el local allanado. Asimismo, para no generar indefensión en el imputado, el registro se inicia con participación de un abogado defensor de su elección, o de no llegar este en un tiempo razonable, con la presencia del defensor público que se haya consignado."
+          ]
+        },
+        {
+          "from": "2024-10-20",
+          "norm": "ley-32138",
+          "text": [
+            "3. La diligencia se circunscribirá a lo autorizado, redactándose acta. Durante su desarrollo se adoptarán las precauciones necesarias para preservar la reputación y el pudor de las personas que se encuentren en el local allanado."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-216-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2024-10-11",
+        "norm": "ley-32130",
+        "text": [
+          "El Fiscal en la solicitud de allanamiento consigna la asistencia de un defensor público para el desarrollo de la diligencia. El Juez en su resolución autoritativa dispone la presencia de este."
+        ]
+      },
+      {
+        "from": "2024-10-20",
+        "norm": "ley-32138",
+        "text": [
+          "El registro e incautación se llevará a cabo con o sin la presencia del investigado y con la presencia obligatoria de un abogado de la defensa pública, el mismo que deberá estar presente desde el inicio de la ejecución de la medida bajo responsabilidad funcional. Si el investigado está presente y manifiesta su deseo de contar con su abogado defensor particular, ello no suspenderá la ejecución de la orden judicial, la misma que continuará ejecutándose con la presencia del abogado de la defensa pública hasta que se haga presente en el lugar el abogado defensor particular del investigado."
+        ],
+        "status": "replaced"
+      }
+    ]
+  }
+}

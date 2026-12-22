@@ -1,0 +1,71 @@
+{
+  "id": "art-208",
+  "label": "Artículo 208",
+  "heading": {
+    "text": "Excusa absolutoria. Exención de Pena",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "2000-07-18",
+      "norm": "ley-27309",
+      "text": [
+        "No son reprimibles, sin perjuicio de la reparación civil, los hurtos, apropiaciones, defraudaciones o daños que se causen:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-208-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2000-07-18",
+          "norm": "ley-27309",
+          "text": [
+            "1. Los cónyuges, concubinos, ascendientes, descendientes y afines en línea recta."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-208-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2000-07-18",
+          "norm": "ley-27309",
+          "text": [
+            "2. El consorte viudo, respecto de los bienes de su difunto cónyuge, mientras no hayan pasado a poder de tercero."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-208-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2000-07-18",
+          "norm": "ley-27309",
+          "text": [
+            "3. Los hermanos y cuñados, si viviesen juntos."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-208-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2017-01-07",
+        "norm": "dleg-1323",
+        "text": [
+          "La excusa absolutoria no se aplica cuando el delito se comete en contextos de violencia contra las mujeres o integrantes del grupo familiar."
+        ]
+      }
+    ]
+  }
+}

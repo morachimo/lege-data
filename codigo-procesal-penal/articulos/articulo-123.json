@@ -1,0 +1,36 @@
+{
+  "id": "art-123",
+  "label": "Artículo 123",
+  "heading": {
+    "text": "Resoluciones judiciales",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-123-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Las Resoluciones judiciales, según su objeto son decretos, autos y sentencias. Salvo los decretos, deben contener la exposición de los hechos debatidos, el análisis de la prueba actuada, la determinación de la Ley aplicable y lo que se decide, de modo claro y expreso."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-123-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Los decretos se dictan sin trámite alguno. Los autos se expiden, siempre que lo disponga este Código, previa audiencia con intervención de las partes. Las sentencias se emiten según las reglas previstas en este Código."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "art-508",
+  "label": "Artículo 508",
+  "heading": {
+    "text": "Normatividad aplicable",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-508-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Las relaciones de las autoridades peruanas con las extranjeras y con la Corte Penal Internacional en materia de cooperación judicial internacional se rigen por los Tratados Internacionales celebrados por el Perú y, en su defecto, por el principio de reciprocidad en un marco de respeto de los derechos humanos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-508-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Si existiere tratado, sus normas regirán el trámite de cooperación judicial internacional. Sin perjuicio de ello, las normas de derecho interno, y en especial este Código, servirán para interpretarlas y se aplicarán en todo lo que no disponga en especial el Tratado."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Este artículo rige en todo el país desde el 1 de febrero de 2006 (Ley 28460). El resto del Código entró en vigencia por etapas."
+    }
+  ]
+}

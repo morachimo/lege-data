@@ -1,0 +1,52 @@
+{
+  "id": "art-158",
+  "label": "Artículo 158",
+  "heading": {
+    "text": "Valoración",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-158-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. En la valoración de la prueba el Juez deberá observar las reglas de la lógica, la ciencia y las máximas de la experiencia, y expondrá los resultados obtenidos y los criterios adoptados."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-158-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. En los supuestos de testigos de referencia, declaración de arrepentidos o colaboradores y situaciones análogas, sólo con otras pruebas que corroboren sus testimonios se podrá imponer al imputado una medida coercitiva o dictar en su contra sentencia condenatoria."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-158-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. La prueba por indicios requiere:",
+            "a) Que el indicio esté probado;",
+            "b) Que la inferencia esté basada en las reglas de la lógica, la ciencia o la experiencia;",
+            "c) Que cuando se trate de indicios contingentes, éstos sean plurales, concordantes y convergentes, así como que no se presenten contraindicios consistentes."
+          ]
+        }
+      ]
+    }
+  ]
+}

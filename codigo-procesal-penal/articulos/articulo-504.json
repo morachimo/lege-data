@@ -1,0 +1,36 @@
+{
+  "id": "art-504",
+  "label": "Artículo 504",
+  "heading": {
+    "text": "Incidentes de ejecución y recursos",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-504-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Las costas serán pagadas por quien promovió un incidente de ejecución que le resultó desfavorable. Si la decisión en el incidente le es favorable, las costas se impondrán a quien se opuso a su pretensión, en la proporción que fije el órgano jurisdiccional. Si nadie se opuso al requerimiento del que promovió el incidente y obtuvo decisión favorable, no se impondrán costas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-504-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Las costas serán pagadas por quien interpuso un recurso sin éxito o se desistió de su prosecución. Si gana el recurso, las costas se impondrán a quien se opuso a su pretensión impugnatoria, en la proporción que fije el órgano jurisdiccional. Si no medió oposición al recurso que ganó el recurrente, no se impondrán costas."
+          ]
+        }
+      ]
+    }
+  ]
+}

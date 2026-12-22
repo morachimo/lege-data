@@ -1,0 +1,33 @@
+{
+  "id": "art-363",
+  "label": "Artículo 363",
+  "heading": {
+    "text": "Ejercicio ilegal de profesión",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-04-09",
+      "norm": "original",
+      "text": [
+        "El que, con falso título o el titulado que sin reunir los requisitos legales, ejerce profesión que los requiera, será reprimido con pena privativa de libertad no menor de uno ni mayor de cuatro años."
+      ]
+    },
+    {
+      "from": "2002-06-15",
+      "norm": "ley-27754",
+      "text": [
+        "El que, con falso título o el que sin reunir los requisitos legales, ejerce profesión que los requiera, será reprimido con pena privativa de libertad no menor de dos ni mayor de cuatro años."
+      ]
+    },
+    {
+      "from": "2005-06-08",
+      "norm": "ley-28538",
+      "text": [
+        "El que ejerce profesión sin reunir los requisitos legales requeridos, será reprimido con pena privativa de libertad no menor de dos ni mayor de cuatro años.",
+        "El que ejerce profesión con falso título, será reprimido con pena privativa de libertad no menor de cuatro ni mayor de seis años.",
+        "La pena será no menor de cuatro ni mayor de ocho años, si el ejercicio de la profesión se da en el ámbito de la función pública o prestando servicios al Estado bajo cualquier modalidad contractual."
+      ]
+    }
+  ]
+}

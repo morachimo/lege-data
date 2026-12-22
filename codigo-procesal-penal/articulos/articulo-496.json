@@ -1,0 +1,36 @@
+{
+  "id": "art-496",
+  "label": "Artículo 496",
+  "heading": {
+    "text": "Otras competencias",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-496-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Si en sede de ejecución un tercero alega propiedad sobre bienes decomisados o, en su caso, embargados definitivamente, el Juez de la Investigación Preparatoria remitirá la decisión al Juez Especializado en lo Civil competente por el lugar, manteniendo mientras tanto la retención del bien."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-496-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. En estos procesos intervendrá como parte el Fiscal Provincial en lo Civil."
+          ]
+        }
+      ]
+    }
+  ]
+}

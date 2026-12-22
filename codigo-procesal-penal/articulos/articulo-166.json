@@ -1,0 +1,49 @@
+{
+  "id": "art-166",
+  "label": "Artículo 166",
+  "heading": {
+    "text": "Contenido de la declaración",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-166-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. La declaración del testigo versa sobre lo percibido en relación con los hechos objeto de prueba."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-166-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Si el conocimiento del testigo es indirecto o se trata de un testigo de referencia, debe señalar el momento, lugar, las personas y medios por los cuales lo obtuvo. Se insistirá, aun de oficio, en lograr la declaración de las personas indicadas por el testigo de referencia como fuente de conocimiento. Si dicho testigo se niega a proporcionar la identidad de esa persona, su testimonio no podrá ser utilizado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-166-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. No se admite al testigo expresar los conceptos u opiniones que personalmente tenga sobre los hechos y responsabilidades, salvo cuando se trata de un testigo técnico."
+          ]
+        }
+      ]
+    }
+  ]
+}

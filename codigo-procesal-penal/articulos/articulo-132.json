@@ -1,0 +1,88 @@
+{
+  "id": "art-132",
+  "label": "Artículo 132",
+  "heading": {
+    "text": "Forma",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-132-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Cuando un acto procesal, una diligencia o una información relacionadas con la causa deban ejecutarse por intermedio de otra autoridad, el Juez o el Fiscal podrán encomendarle su cumplimiento."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-132-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. La comunicación de ejecución precisará la autoridad judicial que lo requiere, su competencia para el caso, el acto concreto, diligencia o información solicitada, con todos los datos necesarios para cumplirla, las normas legales que la posibilitan y el plazo de su cumplimiento. La comunicación podrá realizarse con aplicación de cualquier medio que garantice su autenticidad."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-132-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. En caso de urgencia se utilizará fax, telegrama o correo electrónico y, eventualmente, podrá adelantarse telefónicamente el contenido del requerimiento para que se comience a tramitar la diligencia, sin perjuicio de la remisión posterior del mandamiento escrito."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-132-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "4. Cuando la delegación del acto tenga por destinataria a otro Juez o Fiscal, se cursará el exhorto correspondiente para su tramitación inmediata."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-132-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "5. La autoridad requerida, colaborará con los jueces, el Ministerio Público y la Policía y tramitará, sin demora, los requerimientos que reciban de ellos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-132-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "6. El órgano de gobierno del Poder Judicial y el Fiscal de la Nación dictarán los reglamentos correspondientes y podrán celebrar convenios con otras instituciones públicas para requerir y compartir información así como establecer sistemas de comunicación por internet entre jueces y fiscales."
+          ]
+        }
+      ]
+    }
+  ]
+}

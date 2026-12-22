@@ -1,0 +1,33 @@
+{
+  "id": "art-257",
+  "label": "Artículo 257",
+  "heading": {
+    "text": "Aplicación extensiva",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-04-09",
+      "norm": "original",
+      "text": [
+        "El que, a sabiendas, fabrica o introduce en el territorio de la República, o conserva en su poder máquinas, cuños o cualquier otra clase de útiles o instrumentos, destinados a la falsificación de moneda, será reprimido con pena privativa de libertad no menor de tres ni mayor de seis años y con ciento ochenta a trescientos sesenticinco días-multa."
+      ]
+    },
+    {
+      "from": "1996-12-28",
+      "norm": "ley-26714",
+      "text": [
+        "Las disposiciones de los artículos precedentes son extensivas a los billetes, monedas, valores y títulos valores de otros países."
+      ],
+      "status": "replaced",
+      "note": "La nueva redacción es distinta de principio a fin, por eso no se compara palabra por palabra con la anterior."
+    },
+    {
+      "from": "2001-12-14",
+      "norm": "ley-27593",
+      "text": [
+        "Las disposiciones de los artículos de este Capítulo se hacen extensivas a los billetes, monedas, valores y títulos valores de otros países."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "art-14",
+  "label": "Artículo 14",
+  "heading": {
+    "text": "Transacción",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-14-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. La acción civil derivada del hecho punible podrá ser objeto de transacción."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-14-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Una vez que la transacción se formalice ante el Juez de la Investigación Preparatoria, respecto de la cual no se permite oposición del Ministerio Público, el Fiscal se abstendrá de solicitar reparación civil en su acusación."
+          ]
+        }
+      ]
+    }
+  ]
+}

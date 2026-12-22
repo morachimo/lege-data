@@ -1,0 +1,36 @@
+{
+  "id": "art-502",
+  "label": "Artículo 502",
+  "heading": {
+    "text": "Costas en sobreseimientos y cuando exista un impedimento para la prosecución de la causa",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-502-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Rige lo dispuesto en el artículo anterior cuando se dicte el sobreseimiento de la causa."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-502-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Cuando la persecución penal no pueda proseguir al ampararse una cuestión previa o una cuestión prejudicial, pagará las costas el actor civil si hubiere instado la iniciación o la continuación del proceso."
+          ]
+        }
+      ]
+    }
+  ]
+}

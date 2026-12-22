@@ -1,0 +1,93 @@
+{
+  "id": "art-314-d",
+  "label": "Artículo 314-D",
+  "heading": {
+    "text": "Exclusión o reducción de penas",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "2008-10-03",
+      "norm": "ley-29263",
+      "text": [
+        "El que, encontrándose en una investigación fiscal a cargo del Ministerio Público o en el desarrollo de un proceso penal, proporcione información veraz, oportuna y significativa sobre la realización de un delito ambiental, podrá ser beneficiado en la sentencia con reducción de pena, tratándose de autores, y con exclusión de la misma para los partícipes, siempre y cuando la información proporcionada haga posible alguna de las siguientes situaciones:"
+      ]
+    },
+    {
+      "from": "2012-03-15",
+      "norm": "dleg-1102",
+      "text": [
+        "El que, encontrándose en una investigación fiscal o en el desarrollo de un proceso penal, proporcione información veraz, oportuna y significativa sobre la realización de un delito ambiental, podrá ser beneficiado en la sentencia con reducción de pena, tratándose de autores, y con exclusión de la misma para los partícipes, siempre y cuando la información proporcionada haga posible alguna de las siguientes situaciones:"
+      ],
+      "note": "El decreto entró en vigencia a los 15 días de su publicación."
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-314-d-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2008-10-03",
+          "norm": "ley-29263",
+          "text": [
+            "1. Evitar la comisión del delito ambiental en el que interviene."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-314-d-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2008-10-03",
+          "norm": "ley-29263",
+          "text": [
+            "2. Promover el esclarecimiento del delito ambiental en el que intervino."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-314-d-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2008-10-03",
+          "norm": "ley-29263",
+          "text": [
+            "3. La captura del autor o autores del delito ambiental, así como de los partícipes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-314-d-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2012-03-15",
+          "norm": "dleg-1102",
+          "text": [
+            "4. La desarticulación de organizaciones criminales vinculadas a la minería ilegal."
+          ],
+          "note": "El decreto entró en vigencia a los 15 días de su publicación."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-314-d-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2008-10-03",
+        "norm": "ley-29263",
+        "text": [
+          "El beneficio establecido en el presente artículo deberá ser concedido por los Jueces con criterio de objetividad y previa opinión del Ministerio Público."
+        ]
+      }
+    ]
+  }
+}

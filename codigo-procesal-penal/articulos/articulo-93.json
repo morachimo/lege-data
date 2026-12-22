@@ -1,0 +1,36 @@
+{
+  "id": "art-93",
+  "label": "Artículo 93",
+  "heading": {
+    "text": "Derechos y garantías",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-93-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. La persona jurídica incorporada en el proceso penal, en lo concerniente a la defensa de sus derechos e intereses legítimos, goza de todos los derechos y garantías que este Código concede al imputado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-93-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Su rebeldía o falta de apersonamiento, luego de haber sido formalmente incorporada en el proceso, no obstaculiza el trámite de la causa, quedando sujeta a las medidas que en su oportunidad pueda señalar la sentencia."
+          ]
+        }
+      ]
+    }
+  ]
+}

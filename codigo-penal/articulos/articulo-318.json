@@ -1,0 +1,71 @@
+{
+  "id": "art-318",
+  "label": "Artículo 318",
+  "heading": {
+    "text": "Ofensas a la memoria de los muertos",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-04-09",
+      "norm": "original",
+      "text": [
+        "Será reprimido con pena privativa de libertad no mayor de dos años:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-318-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "1. El que profana el lugar en que reposa un muerto o públicamente lo ultraja."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-318-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "2. El que turba un cortejo fúnebre."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-318-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "3. El que sustrae un cadáver o una parte del mismo o sus cenizas o lo exhuma sin la correspondiente autorización."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-318-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2004-03-19",
+        "norm": "ley-28189",
+        "text": [
+          "En el supuesto previsto en el inciso 3 del presente artículo, cuando el acto se comete con fines de lucro, la pena será privativa de libertad no menor de dos años ni mayor de cuatro años e inhabilitación conforme a los incisos 1, 2 y 4 del artículo 36 del Código Penal."
+        ]
+      }
+    ]
+  }
+}

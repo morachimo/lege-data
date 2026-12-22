@@ -1,0 +1,86 @@
+{
+  "id": "art-281",
+  "label": "Artículo 281",
+  "heading": {
+    "text": "Atentado contra la seguridad común",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-04-09",
+      "norm": "original",
+      "text": [
+        "Será reprimido con pena privativa de libertad no menor de tres ni mayor de ocho años, el que crea un peligro para la seguridad común, realizando cualquiera de las conductas siguientes:"
+      ]
+    },
+    {
+      "from": "2006-07-23",
+      "norm": "ley-28820",
+      "text": [
+        "Será reprimido con pena privativa de libertad no menor de seis ni mayor de diez años, el que crea un peligro para la seguridad común, realizando cualquiera de las conductas siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-281-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "1. Atenta contra fábricas, obras o instalaciones destinadas a la producción, transmisión, almacenamiento o provisión de electricidad o de sustancias energéticas, o contra instalaciones destinadas al servicio público de aguas corrientes."
+          ]
+        },
+        {
+          "from": "2010-09-19",
+          "norm": "ley-29583",
+          "text": [
+            "1. Atenta contra fábricas, obras, infraestructura, instalaciones o equipos destinados a la producción, transmisión, distribución, almacenamiento o provisión de saneamiento, electricidad, gas o telecomunicaciones."
+          ]
+        },
+        {
+          "from": "2016-11-07",
+          "norm": "dleg-1245",
+          "text": [
+            "1. Atenta contra fábricas, obras, infraestructura, instalaciones destinadas a la producción, transmisión, transporte, almacenamiento o provisión de saneamiento, electricidad, gas, hidrocarburos o sus productos derivados o telecomunicaciones."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-281-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "2. Atenta contra la seguridad de los medios de telecomunicación pública o puestos al servicio de la seguridad de transportes destinados al uso público."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-281-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "3. Dificulta la reparación de los desperfectos en las fábricas, obras o instalaciones a que se refieren los incisos anteriores."
+          ]
+        },
+        {
+          "from": "2010-09-19",
+          "norm": "ley-29583",
+          "text": [
+            "3. Dificulta la reparación de los desperfectos en las fábricas, obras, infraestructura, instalaciones o equipos a que se refieren los incisos 1 y 2."
+          ]
+        }
+      ]
+    }
+  ]
+}

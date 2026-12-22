@@ -1,0 +1,72 @@
+{
+  "id": "art-290",
+  "label": "Artículo 290",
+  "heading": {
+    "text": "Ejercicio ilegal de la medicina",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-04-09",
+      "norm": "original",
+      "text": [
+        "Será reprimido con pena privativa de libertad no mayor de dos años o con prestación de servicio comunitario de veinte a cincuentidós jornadas, el que, careciendo de título, realiza cualquiera de las acciones siguientes:"
+      ]
+    },
+    {
+      "from": "2002-06-15",
+      "norm": "ley-27754",
+      "text": [
+        "Será reprimido con pena privativa de libertad no menor de un año ni mayor de cuatro años o con prestación de servicio comunitario de veinte a cien jornadas, el que simulando calidad de médico u otra profesión de las ciencias médicas, que sin tener título profesional, realiza cualquiera de las acciones siguientes:"
+      ]
+    },
+    {
+      "from": "2005-06-08",
+      "norm": "ley-28538",
+      "text": [
+        "Será reprimido con pena privativa de libertad no menor de un año ni mayor de cuatro años, el que simulando calidad de médico u otra profesión de las ciencias médicas, que sin tener título profesional, realiza cualquiera de las acciones siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-290-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "1. Anuncia, emite diagnósticos, prescribe, administra o aplica cualquier medio supuestamente destinado al cuidado de la salud, aunque obre de modo gratuito."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-290-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "2. Expide dictámenes o informes destinados a sustentar el diagnóstico, la prescripción o la administración a que se refiere el inciso 1."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-290-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2005-06-08",
+        "norm": "ley-28538",
+        "text": [
+          "La pena será no menor de dos ni mayor de cuatro años, si como consecuencia de las conductas referidas en los incisos 1 y 2 se produjera alguna lesión leve; y no menor de cuatro ni mayor de ocho años, si la lesión fuera grave en la víctima. En caso de muerte de la víctima, la pena privativa de la libertad será no menor de seis ni mayor de diez años."
+        ]
+      }
+    ]
+  }
+}

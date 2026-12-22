@@ -1,0 +1,42 @@
+{
+  "id": "art-47",
+  "label": "Artículo 47",
+  "heading": {
+    "text": "Cómputo de la detención sufrida",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-04-09",
+      "norm": "original",
+      "text": [
+        "El tiempo de detención que haya sufrido el procesado se abonará para el cómputo de la pena impuesta a razón de un día de pena privativa de libertad por cada día de detención.",
+        "Si la pena correspondiente al hecho punible es la de multa o limitativa de derechos, la detención se computará a razón de dos días de dichas penas por cada día de detención."
+      ]
+    },
+    {
+      "from": "2005-07-04",
+      "norm": "ley-28568",
+      "text": [
+        "El tiempo de detención preliminar, preventiva y domiciliaria, que haya sufrido el imputado, se abonará para el cómputo de la pena impuesta a razón de un día de pena privativa de libertad por cada día de detención.",
+        "Si la pena correspondiente al hecho punible es la de multa o limitativa de derechos, la detención preliminar, preventiva y domiciliaria, se computará a razón de dos días de dichas penas por cada día de detención."
+      ]
+    },
+    {
+      "from": "2005-07-10",
+      "norm": "ley-28577",
+      "text": [
+        "El tiempo de detención que haya sufrido el procesado se abonará para el cómputo de la pena impuesta a razón de un día de pena privativa de libertad por cada día de detención.",
+        "Si la pena correspondiente al hecho punible es la de multa o limitativa de derechos, la detención se computará a razón de dos días de dichas penas por cada día de detención."
+      ],
+      "status": "restored",
+      "note": "La Ley 28577 derogó la Ley 28568 y restituyó el texto anterior."
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "El Tribunal Constitucional también declaró inconstitucional en 2005 que el arresto domiciliario se contara como si fuera prisión, regla de la Ley 28568 que ya se había derogado (expediente 0019-2005-PI/TC)."
+    }
+  ]
+}

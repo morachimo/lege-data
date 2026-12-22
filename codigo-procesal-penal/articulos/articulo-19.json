@@ -1,0 +1,36 @@
+{
+  "id": "art-19",
+  "label": "Artículo 19",
+  "heading": {
+    "text": "Determinación de la competencia",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-19-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. La competencia es objetiva, funcional, territorial y por conexión."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-19-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Por la competencia se precisa e identifica a los órganos jurisdiccionales que deben conocer un proceso."
+          ]
+        }
+      ]
+    }
+  ]
+}

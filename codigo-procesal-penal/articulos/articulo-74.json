@@ -1,0 +1,49 @@
+{
+  "id": "art-74",
+  "label": "Artículo 74",
+  "heading": {
+    "text": "Minoría de edad",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-74-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Cuando en el curso de una Investigación Preparatoria se establezca la minoría de edad del imputado, el Fiscal o cualquiera de las partes solicitará al Juez de la Investigación Preparatoria corte la secuela del proceso y ponga al adolescente a disposición del Fiscal de Familia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-74-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Si la minoría de edad se acredita en la Etapa Intermedia o en el Juicio Oral, el Juez, previa audiencia y con intervención de las partes, dictará la resolución correspondiente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-74-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. En todos estos casos se dejará a salvo el derecho del actor civil para que lo haga valer en la vía pertinente."
+          ]
+        }
+      ]
+    }
+  ]
+}

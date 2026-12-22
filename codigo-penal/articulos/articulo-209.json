@@ -1,0 +1,175 @@
+{
+  "id": "art-209",
+  "label": "Artículo 209",
+  "heading": {
+    "text": "Actos Ilícitos",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-04-09",
+      "norm": "original",
+      "text": [
+        "Será reprimido con pena privativa de libertad no menor de tres ni mayor de seis años e inhabilitación de uno a tres años conforme al artículo 36, incisos 2 y 4, el comerciante declarado en quiebra que, en fraude de sus acreedores, incurre en alguno de los hechos siguientes:"
+      ]
+    },
+    {
+      "from": "1996-10-23",
+      "norm": "dleg-861",
+      "text": [
+        "Será reprimido con pena privativa de libertad no menor de tres (3) ni mayor de seis (6) años e inhabilitación de uno a tres años conforme al artículo 36, incisos 2 y 4, el comerciante declarado en quiebra que, en fraude a sus acreedores:"
+      ],
+      "approx": true
+    },
+    {
+      "from": "1999-06-25",
+      "norm": "ley-27146",
+      "text": [
+        "Será reprimido con pena privativa de libertad no menor de tres ni mayor de seis años e inhabilitación de tres a cinco años conforme al Artículo 36 incisos 2) y 4), el deudor, la persona que actúa en su nombre, el administrador o el liquidador, que en un procedimiento de insolvencia, procedimiento simplificado o concurso preventivo, realizara, en perjuicio de los acreedores, alguna de las siguientes conductas:"
+      ]
+    },
+    {
+      "from": "2000-06-30",
+      "norm": "ley-27295",
+      "text": [
+        "Será reprimido con pena privativa de libertad no menor de tres ni mayor de seis años e inhabilitación de tres a cinco años conforme al Artículo 36 incisos 2) y 4), el deudor, la persona que actúa en su nombre, el administrador o el liquidador, que en un procedimiento de insolvencia, procedimiento simplificado, concurso preventivo, procedimiento transitorio u otro procedimiento de reprogramación de obligaciones cualesquiera fuera su denominación, realizara, en perjuicio de los acreedores, alguna de las siguientes conductas:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-209-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "1. Simula o supone deudas, enajenaciones, gastos o pérdidas."
+          ]
+        },
+        {
+          "from": "1996-10-23",
+          "norm": "dleg-861",
+          "text": [
+            "1. Simule, suponga o contraiga efectivamente deudas, enajenaciones, gastos o pérdidas."
+          ],
+          "approx": true
+        },
+        {
+          "from": "1999-06-25",
+          "norm": "ley-27146",
+          "text": [
+            "1. Ocultamiento de bienes."
+          ],
+          "status": "replaced",
+          "note": "La nueva redacción trata otra materia o es distinta de principio a fin, por eso no se compara con la anterior."
+        },
+        {
+          "from": "2000-06-30",
+          "norm": "ley-27295",
+          "text": [
+            "1. Ocultamiento de bienes;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-209-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "2. Sustrae u oculta bienes que correspondan a la masa o no justifica su salida o existencia."
+          ]
+        },
+        {
+          "from": "1996-10-23",
+          "norm": "dleg-861",
+          "text": [
+            "2. Sustraiga u oculte bienes que correspondan a la masa o no justifique su salida o existencia."
+          ],
+          "approx": true
+        },
+        {
+          "from": "1999-06-25",
+          "norm": "ley-27146",
+          "text": [
+            "2. Simulación, adquisición o realización de deudas, enajenaciones, gastos o pérdidas."
+          ],
+          "status": "replaced",
+          "note": "La nueva redacción trata otra materia o es distinta de principio a fin, por eso no se compara con la anterior."
+        },
+        {
+          "from": "2000-06-30",
+          "norm": "ley-27295",
+          "text": [
+            "2. Simulación, adquisición o realización de deudas, enajenaciones, gastos o pérdidas; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-209-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "3. Concede ventajas indebidas a cualquier acreedor."
+          ]
+        },
+        {
+          "from": "1996-10-23",
+          "norm": "dleg-861",
+          "text": [
+            "3. Conceda ventajas indebidas a cualquier acreedor."
+          ],
+          "approx": true
+        },
+        {
+          "from": "1999-06-25",
+          "norm": "ley-27146",
+          "text": [
+            "3. Realización de actos de disposición patrimonial o generador de obligaciones, destinados a pagar a uno o varios acreedores, preferentes o no, posponiendo el pago del resto de acreedores. Si ha existido connivencia con el acreedor beneficiado, éste o la persona que haya actuado en su nombre, será reprimido con la misma pena."
+          ],
+          "status": "replaced",
+          "note": "La nueva redacción trata otra materia o es distinta de principio a fin, por eso no se compara con la anterior."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-209-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1996-10-23",
+        "norm": "dleg-861",
+        "text": [
+          "Si el acto hubiese sido cometido dentro de un proceso de titulización la pena será privativa de la libertad no menor de cinco (5) ni mayor de ocho (8) años e inhabilitación de tres (3) a cinco (5) años conforme al artículo 36, incisos 2 y 4."
+        ],
+        "approx": true
+      },
+      {
+        "from": "1999-06-25",
+        "norm": "ley-27146",
+        "text": [
+          "Si la Junta de Acreedores hubiere aprobado la reprogramación de obligaciones en un proceso de insolvencia, concurso preventivo o procedimiento simplificado, según el caso o, el convenio de liquidación o convenio concursal, las conductas tipificadas en el inciso 3) sólo serán sancionadas si contravienen dicha reprogramación o convenio. Asimismo, si fuera el caso de una liquidación declarada por la Comisión, conforme a lo señalado en la ley de la materia, las conductas tipificadas en el inciso 3) sólo serán sancionadas si contravienen el desarrollo de dicha liquidación.",
+          "Si el agente realiza alguna de las conductas descritas en los incisos 1), 2) y 3), cuando se encontrare suspendida la exigibilidad le las obligaciones del deudor, como consecuencia de una declaración de insolvencia, procedimiento simplificado o concurso preventivo, será reprimido con pena privativa de libertad no menor de cuatro ni mayor de ocho años e inhabilitación de cuatro a cinco años conforme al Artículo 36 incisos 2) y 4)."
+        ]
+      },
+      {
+        "from": "2000-06-30",
+        "norm": "ley-27295",
+        "text": [
+          "Si la Junta de Acreedores hubiere aprobado la reprogramación de obligaciones en un procedimiento de insolvencia, procedimiento simplificado, concurso preventivo, procedimiento transitorio u otro procedimiento de reprogramación de obligaciones cualesquiera fuera su denominación, según el caso o, el convenio de liquidación o convenio concursal, las conductas tipificadas en el inciso 3) sólo serán sancionadas si contravienen dicha reprogramación o convenio. Asimismo, si fuera el caos de una liquidación declarada por la Comisión, conforme a lo señalado en la ley de la materia, las conductas tipificadas en el inciso 3) sólo serán sancionadas si contravienen el desarrollo de dicha liquidación.",
+          "Si el agente realiza alguna de las conductas descritas en los incisos 1), 2) ó 3) cuando se encontrare suspendida la exigibilidad de obligaciones del deudor, como consecuencia de un procedimiento de insolvencia, procedimiento simplificado, concurso preventivo, procedimiento transitorio u otro procedimiento de reprogramación de obligaciones cualesquiera fuera su denominación, será reprimido con pena privativa de libertad no menor de cuatro ni mayor de ocho años e inhabilitación de cuatro a cinco años, conforme al Artículo 36 incisos 2) y 4)."
+        ]
+      }
+    ]
+  }
+}

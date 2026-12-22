@@ -1,0 +1,37 @@
+{
+  "id": "art-310",
+  "label": "Artículo 310",
+  "heading": {
+    "text": "Depredación de bosques protegidos",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-04-09",
+      "norm": "original",
+      "text": [
+        "El que destruye, quema, daña o tala, en todo o en parte, bosques u otras formaciones vegetales naturales o cultivadas que están legalmente protegidas, será reprimido con pena privativa de libertad no menor de uno ni mayor de tres años.",
+        "La pena será no menor de dos ni mayor de cuatro años y de noventa a ciento veinte días-multa, cuando:",
+        "1. Del delito resulta la disminución de aguas naturales, la erosión del suelo o la modificación del régimen climático.",
+        "2. El delito se realiza en lugares donde existen vertientes que abastecen de agua a un centro poblado o sistema de irrigación."
+      ]
+    },
+    {
+      "from": "2009-01-01",
+      "norm": "ley-29263",
+      "text": [
+        "Será reprimido con pena privativa de libertad no menor de tres años ni mayor de seis años y con prestación de servicios comunitarios de cuarenta a ochenta jornadas el que, sin contar con permiso, licencia, autorización o concesión otorgada por autoridad competente, destruye, quema, daña o tala, en todo o en parte, bosques u otras formaciones boscosas, sean naturales o plantaciones."
+      ],
+      "status": "replaced",
+      "note": "La nueva redacción es distinta de principio a fin, por eso no se compara palabra por palabra con la anterior. Este cambio entró en vigencia el 1 de enero de 2009.",
+      "heading": "Delitos contra los bosques o formaciones boscosas"
+    },
+    {
+      "from": "2015-09-27",
+      "norm": "dleg-1237",
+      "text": [
+        "Será reprimido con pena privativa de libertad no menor de cuatro años ni mayor de seis años y con prestación de servicios comunitarios de cuarenta a ochenta jornadas el que, sin contar con permiso, licencia, autorización o concesión otorgada por autoridad competente, destruye, quema, daña o tala, en todo o en parte, bosques u otras formaciones boscosas, sean naturales o plantaciones."
+      ]
+    }
+  ]
+}

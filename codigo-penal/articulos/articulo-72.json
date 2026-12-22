@@ -1,0 +1,45 @@
+{
+  "id": "art-72",
+  "label": "Artículo 72",
+  "heading": {
+    "text": "Requisitos para la aplicación",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-04-09",
+      "norm": "original",
+      "text": [
+        "Las medidas de seguridad se aplicarán en concurrencia con las circunstancias siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-72-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "1. Que el agente haya realizado un hecho previsto como delito; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-72-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "2. Que del hecho y de la personalidad del agente pueda deducirse un pronóstico de comportamiento futuro que revele una elevada probabilidad de comisión de nuevos delitos."
+          ]
+        }
+      ]
+    }
+  ]
+}

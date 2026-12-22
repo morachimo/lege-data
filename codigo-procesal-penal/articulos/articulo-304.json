@@ -1,0 +1,49 @@
+{
+  "id": "art-304",
+  "label": "Artículo 304",
+  "heading": {
+    "text": "Ejecución e Impugnación del auto de embargo",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-304-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Cualquier pedido destinado a impedir o dilatar la concreción de la medida es inadmisible."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-304-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Ejecutada la medida se notificará a las partes con el mandato de embargo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-304-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. Se puede apelar dentro del tercer día de notificado. El recurso procede sin efecto suspensivo."
+          ]
+        }
+      ]
+    }
+  ]
+}

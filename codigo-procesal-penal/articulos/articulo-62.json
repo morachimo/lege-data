@@ -1,0 +1,36 @@
+{
+  "id": "art-62",
+  "label": "Artículo 62",
+  "heading": {
+    "text": "Exclusión del Fiscal",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-62-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Sin perjuicio de lo dispuesto en la Ley Orgánica del Ministerio Público, el superior jerárquico de un Fiscal, de oficio o a instancia del afectado, podrá reemplazarlo cuando no cumple adecuadamente con sus funciones o incurre en irregularidades. También podrá hacerlo, previa las indagaciones que considere convenientes, cuando esté incurso en las causales de recusación establecidas respecto de los jueces."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-62-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. El Juez está obligado a admitir la intervención del nuevo Fiscal designado por el superior."
+          ]
+        }
+      ]
+    }
+  ]
+}

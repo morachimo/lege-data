@@ -1,0 +1,36 @@
+{
+  "id": "art-22",
+  "label": "Artículo 22",
+  "heading": {
+    "text": "Delitos cometidos en un medio de transporte",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-22-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Si el delito es cometido en un medio de transporte sin que sea posible determinar con precisión la competencia territorial, corresponde conocer al Juez del lugar de llegada más próximo. En este caso el conductor del medio de transporte pondrá el hecho en conocimiento de la autoridad policial del lugar indicado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-22-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. La autoridad policial informará de inmediato al Fiscal Provincial para que proceda con arreglo a sus atribuciones."
+          ]
+        }
+      ]
+    }
+  ]
+}
