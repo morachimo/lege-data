@@ -1,0 +1,97 @@
+{
+  "id": "art-86",
+  "label": "Artículo 86",
+  "heading": {
+    "text": "Concurrencia del presidente del Consejo de Ministros o de los ministros para informar",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "Cuando el presidente del Consejo de Ministros o alguno de los ministros concurra al Pleno del Senado para informar, conforme al artículo 129 de la Constitución Política del Perú, se aplican las siguientes reglas:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-86-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) El presidente concede el uso de la palabra al ministro invitado por un tiempo no mayor de sesenta minutos para que informe."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-86-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) Si son varios los ministros invitados, la Junta de Portavoces fija el tiempo que deba corresponder a cada uno."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-86-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "c) Después de las intervenciones de los ministros, los voceros de los grupos parlamentarios hacen uso de la palabra por el tiempo determinado proporcionalmente por la Junta de Portavoces."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-86-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "d) Concluido el rol de oradores, el presidente concede el uso de la palabra al presidente del Consejo de Ministros o al ministro para que se refiera a las intervenciones de los senadores o para aclarar o precisar alguna duda."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-86-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "e) Luego de su intervención final, y siempre que el presidente así lo indique, el presidente del Consejo de Ministros o el ministro puede retirarse de la sala de sesiones."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

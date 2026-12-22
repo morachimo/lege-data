@@ -1,0 +1,60 @@
+{
+  "id": "art-218",
+  "label": "Artículo 218",
+  "heading": {
+    "text": "Medidas aplicables en los procedimientos por infracción al derecho de autor y derechos conexos respecto de los proveedores de acceso a Internet y proveedores de servicios en el entorno digital exonerados de responsabilidad",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-218-inc-1",
+      "label": "Numeral 218.1",
+      "versions": [
+        {
+          "from": "2026-02-08",
+          "norm": "dleg-1724",
+          "text": [
+            "218.1. En los procedimientos y procesos por infracción al derecho de autor y/o los derechos conexos donde el proveedor del servicio de acceso a Internet o el proveedor de servicios en el entorno digital sea exonerado de responsabilidad por haber cumplido con todas las condiciones previstas en la presente Ley, la autoridad competente sólo puede adoptar las siguientes medidas:",
+            "a) En los casos de proveedores de acceso a Internet, determinar:",
+            "La adopción de mecanismos razonables para bloquear el acceso a un sitio específico en línea en el cual se encuentra el material supuestamente infractor.",
+            "b) En los casos de proveedores de servicios en el entorno digital, determinar:",
+            "1). El retiro o inhabilitación del acceso al material infractor.",
+            "2). Otras acciones o medidas que la autoridad competente pudiera encontrar necesarias, siempre que cumplan con los siguientes criterios:",
+            "i. Sean aquellas de mayor eficacia, para lo cual la autoridad competente debe considerar la carga relativa para el proveedor de servicios en el entorno digital y el daño al titular del derecho de autor o derecho conexo.",
+            "ii. La factibilidad técnica y la efectividad de la acción o medida a dictarse para asegurar el cese de la infracción.",
+            "iii. El restablecimiento del derecho en cuestión.",
+            "iv. La disponibilidad de métodos de observancia menos onerosos y comparativamente efectivos.",
+            "c) La suspensión o cancelación de cuentas de infractores procede en aquellos casos que hayan sido debidamente calificados como graves por la autoridad competente, conforme a lo previsto en el artículo 186.",
+            "d) Las medidas cautelares previstas en el literal a) del artículo 177 pueden ser aplicadas en los procedimientos indicados."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-218-inc-2",
+      "label": "Numeral 218.2",
+      "versions": [
+        {
+          "from": "2026-02-08",
+          "norm": "dleg-1724",
+          "text": [
+            "218.2. Las medidas dispuestas en el presente artículo, con excepción de las órdenes que aseguran la preservación de la evidencia u otras que no tengan un efecto material significativamente adverso en las operaciones de los prestadores de servicios, son aplicadas siempre y cuando las mismas hayan sido previamente notificadas al prestador de servicios, conforme a las normas de la materia."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "dleg-1724",
+      "text": "Los proveedores de internet tuvieron noventa días calendario, contados desde el día siguiente a la publicación, para adecuarse a este título."
+    },
+    {
+      "kind": "nota",
+      "norm": "dleg-1724",
+      "text": "El decreto encargó al Poder Ejecutivo un reglamento con los criterios para calcular las multas en los casos de este título."
+    }
+  ]
+}

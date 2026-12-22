@@ -1,0 +1,66 @@
+{
+  "id": "art-182",
+  "label": "Artículo 182",
+  "heading": {
+    "text": "Audiencia pública",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-182-inc-1",
+      "label": "Numeral 182.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "182.1 Las normas administrativas prevén la convocatoria a una audiencia pública, como formalidad esencial para la participación efectiva de terceros, cuando el acto al que conduzca el procedimiento administrativo sea susceptible de afectar derechos o intereses cuya titularidad corresponda a personas indeterminadas, tales como en materia medio ambiental, ahorro público, valores culturales, históricos, derechos del consumidor, planeamiento urbano y zonificación; o cuando el pronunciamiento sobre autorizaciones, licencias o permisos que el acto habilite incida directamente sobre servicios públicos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-182-inc-2",
+      "label": "Numeral 182.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "182.2 En la audiencia pública cualquier tercero, sin necesidad de acreditar legitimación especial está habilitado para presentar información verificada, para requerir el análisis de nuevas pruebas, así como expresar su opinión sobre las cuestiones que constituyan el objeto del procedimiento o sobre la evidencia actuada. No procede formular interpelaciones a la autoridad en la audiencia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-182-inc-3",
+      "label": "Numeral 182.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "182.3 La omisión de realización de la audiencia pública acarrea la nulidad del acto administrativo final que se dicte."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-182-inc-4",
+      "label": "Numeral 182.4",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "182.4 El vencimiento del plazo previsto en el Artículo 142 de esta Ley, sin que se haya llevado a cabo la audiencia pública, determina la operatividad del silencio administrativo negativo, sin perjuicio de la responsabilidad de las autoridades obligadas a su convocatoria."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "193"
+  }
+}

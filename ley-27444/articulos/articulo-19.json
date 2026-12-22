@@ -1,0 +1,37 @@
+{
+  "id": "art-19",
+  "label": "Artículo 19",
+  "heading": {
+    "text": "Dispensa de notificación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-19-inc-1",
+      "label": "Numeral 19.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "19.1 La autoridad queda dispensada de notificar formalmente a los administrados cualquier acto que haya sido emitido en su presencia, siempre que exista acta de esta actuación procedimental donde conste la asistencia del administrado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-19-inc-2",
+      "label": "Numeral 19.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "19.2 También queda dispensada de notificar si el administrado tomara conocimiento del acto respectivo mediante su acceso directo y espontáneo al expediente, recabando su copia, dejando constancia de esta situación en el expediente."
+          ]
+        }
+      ]
+    }
+  ]
+}

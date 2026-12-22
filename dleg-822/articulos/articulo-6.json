@@ -1,0 +1,84 @@
+{
+  "id": "art-6",
+  "label": "Artículo 6",
+  "heading": {
+    "text": "Traducciones, arreglos y otras obras derivadas",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1996-05-24",
+      "norm": "original",
+      "text": [
+        "Sin perjuicio de los derechos que subsistan sobre la obra originaria y de la correspondiente autorización, son también objeto de protección como obras derivadas siempre que revistan características de originalidad:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-6-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "a. Las traducciones, adaptaciones."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-6-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "b. Las revisiones, actualizaciones y anotaciones."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-6-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "c. Los resúmenes y extractos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-6-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "d. Los arreglos musicales."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-6-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "e. Las demás transformaciones de una obra literaria o artística o de expresiones del folklore."
+          ]
+        }
+      ]
+    }
+  ]
+}

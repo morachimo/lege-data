@@ -1,0 +1,112 @@
+{
+  "id": "art-167",
+  "label": "Artículo 167",
+  "heading": {
+    "text": "Objeto del control sobre los decretos de urgencia",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "El control sobre los decretos de urgencia debe verificar lo siguiente:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-167-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) Su carácter extraordinario, y si versa sobre las materias señaladas en el numeral 19 del artículo 118 de la Constitución Política del Perú."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-167-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) Si contiene o no materia tributaria."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-167-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "c) Si se justifica en la urgencia de normar situaciones extraordinarias e imprevisibles cuyo riesgo inminente de que se extiendan constituya un peligro para la economía nacional o las finanzas públicas."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-167-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "d) La medida extraordinaria debe ser transitoria, debe estar vigente por el tiempo necesario para revertir la coyuntura adversa."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-167-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "e) Si se encuentra comprometido el interés nacional."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-167-inc-f",
+      "label": "Literal f",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "f) Si existe conexión entre el supuesto de hecho y la medida dictada."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

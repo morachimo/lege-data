@@ -1,0 +1,22 @@
+{
+  "id": "art-70",
+  "label": "Artículo 70",
+  "heading": {
+    "text": "Aprobación del acta",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "El Pleno puede aprobar el acta de la sesión anterior siempre que esta se encuentre previamente publicada en el portal web institucional del Senado. Si no hay objeción, el acta se somete de inmediato a votación.",
+        "Si hubiera objeción de algún senador, este puede exponer oralmente las precisiones que considere pertinentes, y, si estas son aceptadas por el Pleno, deben incorporarse al acta para su aprobación.",
+        "Una vez aprobada el acta, el oficial mayor la suscribe y luego la firman el presidente y los vicepresidentes que actúen como secretarios."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

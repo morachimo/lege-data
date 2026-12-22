@@ -1,0 +1,23 @@
+{
+  "id": "art-187",
+  "label": "Artículo 187",
+  "heading": {
+    "text": "Procesamiento del informe final",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "Recibido el informe final, el presidente de la Cámara ordena su distribución a los diputados y convoca a sesión del Pleno, la que no se realiza antes de los dos días hábiles siguientes.",
+        "El informe final que propone el archivamiento o la improcedencia de la denuncia constitucional se vota previo debate. De aprobarse en ambos casos, el expediente se remite al archivo.",
+        "El informe final que propone la acusación ante el Senado se debate y vota en el Pleno de la Cámara de Diputados. Su aprobación requiere el voto favorable de más de la mitad del número legal de miembros.",
+        "Cuando son varias las personas comprendidas en la investigación, la votación se efectúa en forma separada por cada uno de los denunciados."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

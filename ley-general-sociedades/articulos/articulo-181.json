@@ -1,0 +1,62 @@
+{
+  "id": "art-181",
+  "label": "Artículo 181",
+  "heading": {
+    "text": "Pretensión social de responsabilidad",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1998-01-01",
+      "norm": "original",
+      "text": [
+        "La pretensión social de responsabilidad contra cualquier director se promueve en virtud de acuerdo de la junta general, aun cuando la sociedad esté en liquidación. El acuerdo puede ser adoptado aunque no haya sido materia de la convocatoria.",
+        "Los accionistas que representan por lo menos un tercio del capital social pueden ejercer directamente la pretensión social de responsabilidad contra los directores, siempre que se satisfaga los requisitos siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-181-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "1. Que la demanda comprenda las responsabilidades a favor de la sociedad y no el interés particular de los demandantes;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-181-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "2. Que, en su caso, los actores no hayan aprobado la resolución tomada por la junta general sobre no haber lugar a proceder contra los directores."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-181-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1998-01-01",
+        "norm": "original",
+        "text": [
+          "Cualquier accionista puede entablar directamente pretensión social de responsabilidad contra los directores, si transcurrido tres meses desde que la junta general resolvió la iniciación de la pretensión no se hubiese interpuesto la demanda. Es aplicable a este caso lo dispuesto en los apartados 1 y 2 de este artículo.",
+          "Los bienes que se obtengan en virtud de la demanda entablada por los accionistas son percibidos por la sociedad, y los accionistas tienen derecho a que se les reembolse los gastos del proceso.",
+          "Los acreedores de la sociedad sólo pueden dirigirse contra los directores cuando su pretensión tienda a reconstituir el patrimonio neto, no haya sido ejercitada por la sociedad o sus accionistas y, además, se trate de acto que amenace gravemente la garantía de los créditos."
+        ]
+      }
+    ]
+  }
+}

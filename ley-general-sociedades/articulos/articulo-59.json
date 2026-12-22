@@ -1,0 +1,98 @@
+{
+  "id": "art-59",
+  "label": "Artículo 59",
+  "heading": {
+    "text": "Suscripción y desembolso del capital",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1998-01-01",
+      "norm": "original",
+      "text": [
+        "La suscripción de acciones no puede modificar las condiciones del programa y se realiza en el plazo establecido en éste y debe constar en un certificado extendido por duplicado con la firma del representante de la empresa bancaria o financiera receptora de la suscripción, en el que se exprese cuando menos:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-59-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "1. La denominación de la sociedad;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-59-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "2. La identificación y el domicilio del suscriptor;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-59-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "3. El número de acciones que suscribe y la clase de ellas, en su caso;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-59-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "4. El monto pagado por el suscriptor conforme establezca el programa de constitución; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-59-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "5. La fecha y la firma del suscriptor o su representante."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-59-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1998-01-01",
+        "norm": "original",
+        "text": [
+          "Un ejemplar del certificado se entregará al suscriptor."
+        ]
+      }
+    ]
+  }
+}

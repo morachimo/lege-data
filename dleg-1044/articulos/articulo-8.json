@@ -1,0 +1,63 @@
+{
+  "id": "art-8",
+  "label": "Artículo 8",
+  "heading": {
+    "text": "Actos de engaño",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-8-inc-1",
+      "label": "Numeral 8.1",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "8.1.- Consisten en la realización de actos que tengan como efecto, real o potencial, inducir a error a otros agentes en el mercado sobre la naturaleza, modo de fabricación o distribución, características, aptitud para el uso, calidad, cantidad, precio, condiciones de venta o adquisición y, en general, sobre los atributos, beneficios o condiciones que corresponden a los bienes, servicios, establecimientos o transacciones que el agente económico que desarrolla tales actos pone a disposición en el mercado; o, inducir a error sobre los atributos que posee dicho agente, incluido todo aquello que representa su actividad empresarial."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-8-inc-2",
+      "label": "Numeral 8.2",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "8.2.- Configuran actos de engaño la difusión de publicidad testimonial no sustentada en experiencias auténticas y recientes de un testigo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-8-inc-3",
+      "label": "Numeral 8.3",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "8.3.- La carga de acreditar la veracidad y exactitud de las afirmaciones objetivas sobre los bienes o servicios anunciados corresponde a quien las haya comunicado en su calidad de anunciante."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-8-inc-4",
+      "label": "Numeral 8.4",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "8.4.- En particular, para la difusión de cualquier mensaje referido a características comprobables de un bien o un servicio anunciado, el anunciante debe contar previamente con las pruebas que sustenten la veracidad de dicho mensaje."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "art-93",
+  "label": "Artículo 93",
+  "heading": {
+    "text": "Casos en que cabe una remuneración fija",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1996-05-24",
+      "norm": "original",
+      "text": [
+        "No será de aplicación lo dispuesto en el artículo anterior y por tanto la remuneración puede ser a tanto alzado:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-93-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "a. Cuando, atendida la modalidad de la explotación, exista dificultad grave en la determinación de los ingresos o su comprobación sea imposible o de un costo desproporcionado con la eventual retribución."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-93-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "b. Cuando la utilización de la obra tenga carácter accesorio respecto de la actividad o del objeto material a los que se destine."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-93-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "c. Cuando la obra, utilizada con otras, no constituya un elemento esencial de la creación intelectual en la que se integre."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-93-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "d. En el caso de la primera o única edición de las siguientes obras no divulgadas previamente: diccionarios, antologías y enciclopedias; prólogos, anotaciones, introducciones y presentaciones; obras científicas; trabajos de ilustración de una obra; traducciones; o ediciones populares a precios reducidos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-93-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "e. Cuando las partes expresamente lo pacten."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-93-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1996-05-24",
+        "norm": "original",
+        "text": [
+          "Las disposiciones del presente artículo son igualmente aplicables a las tarifas de las entidades de gestión colectiva."
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "id": "art-17",
+  "label": "Artículo 17",
+  "heading": {
+    "text": "Responsables solidarios en calidad de adquirentes",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1996-04-22",
+      "norm": "original",
+      "text": [
+        "Son responsables solidarios en calidad de adquirentes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-17-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "1. Los herederos y legatarios, hasta el límite del valor de los bienes que reciban;"
+          ]
+        },
+        {
+          "from": "1999-01-01",
+          "norm": "ley-27038",
+          "text": [
+            "1. Los herederos y legatarios, hasta el límite del valor de los bienes que reciban;"
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "1. Los herederos y legatarios, hasta el límite del valor de los bienes que reciban.",
+            "Los herederos también son responsables solidarios por los bienes que reciban en anticipo de legítima, hasta el valor de dichos bienes y desde la adquisición de éstos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-17-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "2. Los socios que reciban bienes por liquidación de sociedades u otros entes colectivos de los que han formado parte, hasta el límite del valor de los bienes que reciban;"
+          ]
+        },
+        {
+          "from": "1999-01-01",
+          "norm": "ley-27038",
+          "text": [
+            "2. Los socios que reciban bienes por liquidación de sociedades u otros entes colectivos de los que han formado parte, hasta el límite del valor de los bienes que reciban;"
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "2. Los socios que reciban bienes por liquidación de sociedades u otros entes colectivos de los que han formado parte, hasta el límite del valor de los bienes que reciban;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-17-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "3. Los adquirentes del activo y pasivo de empresas o entes colectivos, con o sin personalidad jurídica."
+          ]
+        },
+        {
+          "from": "1999-01-01",
+          "norm": "ley-27038",
+          "text": [
+            "3. Los adquirentes del activo y pasivo de empresas o entes colectivos con o sin personalidad jurídica. En los casos de fusión y escisión de sociedades a que se refiere la Ley General de Sociedades surgirá responsabilidad solidaria cuando se adquiere el activo y/o el pasivo."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "3. Los adquirentes del activo y/o pasivo de empresas o entes colectivos con o sin personalidad jurídica."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-17-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1996-04-22",
+        "norm": "original",
+        "text": [
+          "La responsabilidad de los herederos y demás adquirentes a título universal, cesará al vencimiento del plazo de prescripción. La de los otros adquirentes cesará a los dos (2) años de efectuada la transferencia, si fue comunicada a la Administración Tributaria dentro del plazo que señale ésta."
+        ]
+      },
+      {
+        "from": "1999-01-01",
+        "norm": "ley-27038",
+        "text": [
+          "La responsabilidad cesará:",
+          "a) Tratándose de herederos y demás adquirentes a título universal, al vencimiento del plazo de prescripción.",
+          "Se entienden comprendidos dentro del párrafo anterior quienes adquieran activos o pasivos como consecuencia de la fusión o escisión de sociedades de acuerdo a la Ley General de Sociedades.",
+          "b) Tratándose de los otros adquirentes cesará a los 2 (dos) años de efectuada la transferencia, si fue comunicada a la Administración Tributaria dentro del plazo que señale ésta."
+        ]
+      },
+      {
+        "from": "2004-02-06",
+        "norm": "dleg-953",
+        "text": [
+          "En los casos de reorganización de sociedades o empresas a que se refieren las normas sobre la materia, surgirá responsabilidad solidaria cuando se adquiere el activo y/o el pasivo.",
+          "La responsabilidad cesará:",
+          "a) Tratándose de herederos y demás adquirentes a título universal, al vencimiento del plazo de prescripción.",
+          "Se entienden comprendidos dentro del párrafo anterior a quienes adquieran activos y/o pasivos como consecuencia de la reorganización de sociedades o empresas a que se refieren las normas sobre la materia.",
+          "b) Tratándose de los otros adquirentes cesará a los 2 (dos) años de efectuada la transferencia, si fue comunicada a la Administración Tributaria dentro del plazo que señale ésta. En caso se comunique la transferencia fuera de dicho plazo o no se comunique, cesará cuando prescriba la deuda tributaria respectiva."
+        ]
+      }
+    ]
+  }
+}

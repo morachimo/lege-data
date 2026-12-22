@@ -1,0 +1,88 @@
+{
+  "id": "art-31",
+  "label": "Artículo 31",
+  "heading": {
+    "text": "Régimen del procedimiento de aprobación automática",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-31-inc-1",
+      "label": "Numeral 31.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "31.1 En el procedimiento de aprobación automática, la solicitud es considerada aprobada desde el mismo momento de su presentación ante la entidad competente para conocerla, siempre que cumpla con los requisitos y entregue la documentación completa, exigidos en el TUPA de la entidad."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-31-inc-2",
+      "label": "Numeral 31.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "31.2 En este procedimiento, las entidades no emiten ningún pronunciamiento expreso confirmatorio de la aprobación automática, debiendo sólo realizar la fiscalización posterior. Sin embargo, cuando en los procedimientos de aprobación automática se requiera necesariamente de la expedición de un documento sin el cual el usuario no puede hacer efectivo su derecho, el plazo máximo para su expedición es de cinco días hábiles, sin perjuicio de aquellos plazos mayores fijados por leyes especiales anteriores a la vigencia de la presente Ley."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-31-inc-3",
+      "label": "Numeral 31.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "31.3 Como constancia de la aprobación automática de la solicitud del administrado, basta la copia del escrito o del formato presentado conteniendo el sello oficial de recepción, sin observaciones e indicando el número de registro de la solicitud, fecha, hora y firma del agente receptor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-31-inc-4",
+      "label": "Numeral 31.4",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "31.4 Son procedimientos de aprobación automática, sujetos a la presunción de veracidad, aquellos conducentes a la obtención de licencias, autorizaciones, constancias y copias certificadas o similares que habiliten para el ejercicio continuado de actividades profesionales, sociales, económicas o laborales en el ámbito privado, siempre que no afecten derechos de terceros y sin perjuicio de la fiscalización posterior que realice la administración."
+          ]
+        },
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "31.4 Son procedimientos de aprobación automática, sujetos a la presunción de veracidad, aquellos que habiliten el ejercicio de derechos preexistentes del administrado, la inscripción en registros administrativos, la obtención de licencias, autorizaciones, constancias y copias certificadas o similares que habiliten para el ejercicio continuado de actividades profesionales, sociales, económicas o laborales en el ámbito privado, siempre que no afecten derechos de terceros y sin perjuicio de la fiscalización posterior que realice la administración."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-31-inc-5",
+      "label": "Numeral 31.5",
+      "versions": [
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "31.5 La Presidencia del Consejo de Ministros se encuentra facultada para determinar los procedimientos sujetos a aprobación automática. Dicha calificación es de obligatoria adopción, a partir del día siguiente de su publicación en el diario oficial, sin necesidad de actualización previa del Texto Único de Procedimientos Administrativos por las entidades, sin perjuicio de lo establecido en el numeral 38.7 del artículo 38."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "33"
+  }
+}

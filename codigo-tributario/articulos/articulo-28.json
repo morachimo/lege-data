@@ -1,0 +1,93 @@
+{
+  "id": "art-28",
+  "label": "Artículo 28",
+  "heading": {
+    "text": "Componentes de la deuda tributaria",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1996-04-22",
+      "norm": "original",
+      "text": [
+        "La Administración Tributaria exigirá el pago de la deuda tributaria que está constituida por el tributo, las multas y los intereses.",
+        "Los intereses comprenden:"
+      ]
+    },
+    {
+      "from": "2024-01-01",
+      "norm": "ley-31962",
+      "text": [
+        "La Administración Tributaria exige el pago de la deuda tributaria que está constituida por el tributo, las multas y los intereses.",
+        "Los intereses comprenden:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-28-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "1. El interés moratorio por el pago extemporáneo del tributo a que se refiere el Artículo 33;"
+          ]
+        },
+        {
+          "from": "2024-01-01",
+          "norm": "ley-31962",
+          "text": [
+            "1. El interés moratorio por el pago extemporáneo del tributo a que se refiere el artículo 33;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-28-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "2. El interés moratorio aplicable a las multas a que se refiere el Artículo 181; y,"
+          ]
+        },
+        {
+          "from": "2024-01-01",
+          "norm": "ley-31962",
+          "text": [
+            "2. El interés aplicable a las multas a que se refiere el artículo 181; y,"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-28-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "3. El interés por aplazamiento y/o fraccionamiento de pago previsto en el Artículo 36."
+          ]
+        },
+        {
+          "from": "2024-01-01",
+          "norm": "ley-31962",
+          "text": [
+            "3. El interés por aplazamiento o fraccionamiento de pago previsto en el artículo 36."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

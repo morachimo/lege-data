@@ -1,0 +1,19 @@
+{
+  "id": "art-233",
+  "label": "Artículo 233",
+  "heading": {
+    "text": "Primas de capital",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1998-01-01",
+      "norm": "original",
+      "text": [
+        "Las primas de capital sólo pueden ser distribuidas cuando la reserva legal haya alcanzado su límite máximo. Pueden capitalizarse en cualquier momento.",
+        "Si se completa el límite máximo de la reserva legal con parte de las primas de capital, puede distribuirse el saldo de éstas."
+      ]
+    }
+  ]
+}

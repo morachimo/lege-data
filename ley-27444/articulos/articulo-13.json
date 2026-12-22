@@ -1,0 +1,50 @@
+{
+  "id": "art-13",
+  "label": "Artículo 13",
+  "heading": {
+    "text": "Alcances de la nulidad",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-13-inc-1",
+      "label": "Numeral 13.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "13.1 La nulidad de un acto sólo implica la de los sucesivos en el procedimiento, cuando estén vinculados a él."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-13-inc-2",
+      "label": "Numeral 13.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "13.2 La nulidad parcial del acto administrativo no alcanza a las otras partes del acto que resulten independientes de la parte nula, salvo que sea su consecuencia, ni impide la producción de efectos para los cuales no obstante el acto pueda ser idóneo, salvo disposición legal en contrario."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-13-inc-3",
+      "label": "Numeral 13.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "13.3 Quien declara la nulidad, dispone la conservación de aquellas actuaciones o trámites cuyo contenido hubiere permanecido igual de no haberse incurrido en el vicio."
+          ]
+        }
+      ]
+    }
+  ]
+}

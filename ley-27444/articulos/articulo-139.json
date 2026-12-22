@@ -1,0 +1,40 @@
+{
+  "id": "art-139",
+  "label": "Artículo 139",
+  "heading": {
+    "text": "Cómputo de días calendario",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-139-inc-1",
+      "label": "Numeral 139.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "139.1 Tratándose del plazo para el cumplimiento de actos procedimentales internos a cargo de las entidades, la norma legal puede establecer que su cómputo sea en días calendario, o que el término expire con la conclusión del último día aun cuando fuera inhábil."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-139-inc-2",
+      "label": "Numeral 139.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "139.2 Cuando una ley señale que el cómputo del plazo para un acto procedimental a cargo del administrado sea en días calendario, esta circunstancia le es advertida expresamente en la notificación."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "150"
+  }
+}

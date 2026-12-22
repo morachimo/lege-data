@@ -1,0 +1,98 @@
+{
+  "id": "art-118",
+  "label": "Artículo 118",
+  "heading": {
+    "text": "Procedimiento de autorización al presidente de la República para salir del país",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "El procedimiento parlamentario para autorizar al presidente de la República para salir del país se sujeta a las siguientes reglas:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-118-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) La solicitud de autorización de salida del país presentada por el presidente de la República debe estar acompañada del acuerdo aprobatorio del Consejo de Ministros y debe especificar el destino, el objeto del viaje y los días en los que estará ausente el presidente de la República."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-118-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) La solicitud pasa al Pleno del Senado para su debate y aprobación."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-118-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "c) La autorización del Senado se expresa mediante resolución legislativa. No puede otorgarse autorización por periodos indeterminados ni para la realización o participación en eventos que no se encuentren especificados en la solicitud."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-118-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "d) Su aprobación es por mayoría simple."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-118-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2026-06-25",
+        "approx": true,
+        "norm": "original",
+        "text": [
+          "Cuando el presidente de la República se encuentre de viaje en el exterior y requiera ampliar el plazo concedido, el Senado puede prorrogar por única vez su permanencia en el exterior por un plazo no mayor que el aprobado inicialmente, previa comunicación fundamentada del presidente de la República. La solicitud de prórroga se rige por este mismo procedimiento.",
+          "Dentro de los treinta días calendario posteriores a la conclusión de un viaje, el presidente del Consejo de Ministros presenta al Senado el informe sobre el cumplimiento de los objetivos del viaje y la relación de actividades oficiales realizadas."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

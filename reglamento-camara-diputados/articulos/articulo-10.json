@@ -1,0 +1,20 @@
+{
+  "id": "art-10",
+  "label": "Artículo 10",
+  "heading": {
+    "text": "Función de representación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "Los diputados representan a la nación. Este mandato comprende las acciones de interacción con la población para conocer sus inquietudes y expectativas sobre cualquier asunto de interés público y, de ser el caso, procesarlas para su atención, de acuerdo con la Constitución Política del Perú, el Reglamento del Congreso de la República y el presente reglamento."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

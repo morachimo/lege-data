@@ -1,0 +1,70 @@
+{
+  "id": "art-208",
+  "label": "Artículo 208",
+  "heading": {
+    "text": "Calificación de un proveedor de acceso a Internet y proveedor de servicios en el entorno digital para eximirse de responsabilidad",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-208-inc-1",
+      "label": "Numeral 208.1",
+      "versions": [
+        {
+          "from": "2026-02-08",
+          "norm": "dleg-1724",
+          "text": [
+            "208.1. El cumplimiento de las condiciones establecidas en los artículos 209 y 210, para la aplicación de la eximente de responsabilidad a los proveedores de acceso a Internet y a los proveedores de servicios en el entorno digital, se evalúa, de forma separada, para cada uno de los servicios previstos en el numeral 55 del artículo 2."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-208-inc-2",
+      "label": "Numeral 208.2",
+      "versions": [
+        {
+          "from": "2026-02-08",
+          "norm": "dleg-1724",
+          "text": [
+            "208.2. La calificación de un proveedor de acceso a Internet y proveedor de servicios en el entorno digital para acogerse a la eximente de responsabilidad contenida en la presente ley, no está condicionada a que el proveedor monitoree, controle, vigile o inspeccione sus servicios o a que realice búsquedas activas de hechos o situaciones que indiquen una actividad infractora."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-208-inc-3",
+      "label": "Numeral 208.3",
+      "versions": [
+        {
+          "from": "2026-02-08",
+          "norm": "dleg-1724",
+          "text": [
+            "208.3. Lo dispuesto en el numeral anterior, no impide que la autoridad administrativa o judicial, en el ejercicio de sus funciones, pueda requerir al proveedor de acceso a Internet o al proveedor de servicios en el entorno digital la ejecución de actividades específicas de vigilancia y/o búsquedas activas, de corresponder, y por un periodo determinado de tiempo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-208-inc-4",
+      "label": "Numeral 208.4",
+      "versions": [
+        {
+          "from": "2026-02-08",
+          "norm": "dleg-1724",
+          "text": [
+            "208.4. El incumplimiento de un proveedor de acceso a Internet o un proveedor de servicios en el entorno digital de las condiciones establecidas en los artículos 209 y 210, no implica en sí mismo o automáticamente su responsabilidad."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "dleg-1724",
+      "text": "Los proveedores de internet tuvieron noventa días calendario, contados desde el día siguiente a la publicación, para adecuarse a este título."
+    }
+  ]
+}

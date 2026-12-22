@@ -1,0 +1,301 @@
+{
+  "id": "dleg-1044",
+  "title": "Ley de Represión de la Competencia Desleal",
+  "subtitle": "Decreto Legislativo 1044",
+  "published": "2008-06-26",
+  "inForce": "2008-07-26",
+  "checked": "2026-12-22",
+  "structure": [
+    {
+      "id": "titulo-1",
+      "kind": "titulo",
+      "label": "Título I",
+      "heading": "Disposiciones generales",
+      "articles": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    {
+      "id": "titulo-2",
+      "kind": "titulo",
+      "label": "Título II",
+      "heading": "De los actos de competencia desleal",
+      "children": [
+        {
+          "id": "titulo-2-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Prohibición general de los actos de competencia desleal",
+          "articles": [
+            "6",
+            "7"
+          ]
+        },
+        {
+          "id": "titulo-2-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Listado enunciativo de actos de competencia desleal",
+          "children": [
+            {
+              "id": "titulo-2-cap-2-sub-1",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo I",
+              "heading": "Actos que afectan la transparencia del mercado",
+              "articles": [
+                "8",
+                "9"
+              ]
+            },
+            {
+              "id": "titulo-2-cap-2-sub-2",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo II",
+              "heading": "Actos indebidos vinculados con la reputación de otro agente económico",
+              "articles": [
+                "10",
+                "11",
+                "12"
+              ]
+            },
+            {
+              "id": "titulo-2-cap-2-sub-3",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo III",
+              "heading": "Actos que alteran indebidamente la posición competitiva propia o ajena",
+              "articles": [
+                "13",
+                "14",
+                "15"
+              ]
+            },
+            {
+              "id": "titulo-2-cap-2-sub-4",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo IV",
+              "heading": "Actos de competencia desleal desarrollados mediante la actividad publicitaria",
+              "articles": [
+                "16",
+                "17",
+                "18"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-3",
+      "kind": "titulo",
+      "label": "Título III",
+      "heading": "Disposiciones que orientan la evaluación de los actos de competencia desleal desarrollados mediante la actividad publicitaria",
+      "children": [
+        {
+          "id": "titulo-3-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Libertad de expresión empresarial",
+          "articles": [
+            "19",
+            "20"
+          ]
+        },
+        {
+          "id": "titulo-3-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Criterios para la determinación de responsabilidad",
+          "articles": [
+            "21",
+            "22",
+            "23"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-4",
+      "kind": "titulo",
+      "label": "Título IV",
+      "heading": "De las autoridades de fiscalización de la competencia desleal",
+      "articles": [
+        "24",
+        "25",
+        "26",
+        "27"
+      ]
+    },
+    {
+      "id": "titulo-5",
+      "kind": "titulo",
+      "label": "Título V",
+      "heading": "Del procedimiento administrativo sancionador",
+      "children": [
+        {
+          "id": "titulo-5-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "De la postulación",
+          "articles": [
+            "28",
+            "29",
+            "30",
+            "31",
+            "32"
+          ]
+        },
+        {
+          "id": "titulo-5-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "De las medidas cautelares",
+          "articles": [
+            "33",
+            "34"
+          ]
+        },
+        {
+          "id": "titulo-5-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "De la instrucción",
+          "articles": [
+            "35",
+            "36",
+            "37",
+            "38"
+          ]
+        },
+        {
+          "id": "titulo-5-cap-4",
+          "kind": "capitulo",
+          "label": "Capítulo IV",
+          "heading": "De la información pública y confidencial",
+          "articles": [
+            "39",
+            "40"
+          ]
+        },
+        {
+          "id": "titulo-5-cap-5",
+          "kind": "capitulo",
+          "label": "Capítulo V",
+          "heading": "De la conclusión del procedimiento en primera instancia",
+          "articles": [
+            "41",
+            "42",
+            "43",
+            "44",
+            "45"
+          ]
+        },
+        {
+          "id": "titulo-5-cap-6",
+          "kind": "capitulo",
+          "label": "Capítulo VI",
+          "heading": "Del procedimiento en segunda instancia",
+          "articles": [
+            "46",
+            "47",
+            "48",
+            "49",
+            "50"
+          ]
+        },
+        {
+          "id": "titulo-5-cap-7",
+          "kind": "capitulo",
+          "label": "Capítulo VII",
+          "heading": "Prescripción de la infracción",
+          "articles": [
+            "51"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-6",
+      "kind": "titulo",
+      "label": "Título VI",
+      "heading": "Sanción y eliminación de actos de competencia desleal",
+      "children": [
+        {
+          "id": "titulo-6-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "De la sanciones por la infracción administrativa",
+          "articles": [
+            "52",
+            "53",
+            "54"
+          ]
+        },
+        {
+          "id": "titulo-6-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Medidas correctivas",
+          "articles": [
+            "55"
+          ]
+        },
+        {
+          "id": "titulo-6-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "Multas coercitivas",
+          "articles": [
+            "56",
+            "57"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-7",
+      "kind": "titulo",
+      "label": "Título VII",
+      "heading": "Pretensión de indemnización",
+      "articles": [
+        "58"
+      ]
+    },
+    {
+      "id": "titulo-8",
+      "kind": "titulo",
+      "label": "Título VIII",
+      "heading": "Glosario",
+      "articles": [
+        "59"
+      ]
+    },
+    {
+      "id": "disposiciones-complementarias-finales",
+      "kind": "disposiciones",
+      "heading": "Disposiciones complementarias finales",
+      "disposiciones": [
+        "disposicion-complementaria-final-1",
+        "disposicion-complementaria-final-2",
+        "disposicion-complementaria-final-3",
+        "disposicion-complementaria-final-4",
+        "disposicion-complementaria-final-5",
+        "disposicion-complementaria-final-6",
+        "disposicion-complementaria-final-7",
+        "disposicion-complementaria-final-8"
+      ]
+    },
+    {
+      "id": "disposiciones-derogatorias",
+      "kind": "disposiciones",
+      "heading": "Disposiciones derogatorias",
+      "disposiciones": [
+        "disposicion-derogatoria-1",
+        "disposicion-derogatoria-2"
+      ]
+    }
+  ]
+}

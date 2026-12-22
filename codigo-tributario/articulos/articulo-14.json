@@ -1,0 +1,46 @@
+{
+  "id": "art-14",
+  "label": "Artículo 14",
+  "heading": {
+    "text": "Presunción de domicilio fiscal de domiciliados en el extranjero",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1996-04-22",
+      "norm": "original",
+      "text": [
+        "Cuando las personas domiciliadas en el extranjero no fijen un domicilio fiscal, regirán las siguientes normas:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-14-inc-a",
+      "label": "Inciso a",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "a) Si tienen establecimiento permanente en el país, se aplicarán a éste las disposiciones de los Artículos 12 y 13."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-14-inc-b",
+      "label": "Inciso b",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "b) En los demás casos, se presume como su domicilio, sin admitir prueba en contrario, el de su representante."
+          ]
+        }
+      ]
+    }
+  ]
+}

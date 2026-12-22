@@ -1,0 +1,87 @@
+{
+  "id": "art-95",
+  "label": "Artículo 95",
+  "heading": {
+    "text": "Acciones con derecho a voto",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1998-01-01",
+      "norm": "original",
+      "text": [
+        "La acción con derecho a voto confiere a su titular la calidad de accionista y le atribuye, cuando menos, los siguientes derechos:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-95-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "1. Participar en el reparto de utilidades y en el del patrimonio neto resultante de la liquidación;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-95-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "2. Intervenir y votar en las juntas generales o especiales, según corresponda;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-95-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "3. Fiscalizar en la forma establecida en la ley y el estatuto, la gestión de los negocios sociales;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-95-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "4. Ser preferido, con las excepciones y en la forma prevista en esta ley, para:",
+            "a) La suscripción de acciones en caso de aumento del capital social y en los demás casos de colocación de acciones; y",
+            "b) La suscripción de obligaciones u otros títulos convertibles o con derecho a ser convertidos en acciones; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-95-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "5. Separarse de la sociedad en los casos previstos en la ley y en el estatuto."
+          ]
+        }
+      ]
+    }
+  ]
+}

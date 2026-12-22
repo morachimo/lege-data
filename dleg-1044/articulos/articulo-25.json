@@ -1,0 +1,45 @@
+{
+  "id": "art-25",
+  "label": "Artículo 25",
+  "heading": {
+    "text": "La Comisión",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-25-inc-1",
+      "label": "Numeral 25.1",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "25.1.- La Comisión es el órgano con autonomía técnica y funcional encargado de la aplicación de la presente Ley con competencia exclusiva a nivel nacional, salvo que dicha competencia haya sido asignada o se asigne por norma expresa con rango legal a otro organismo público."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-25-inc-2",
+      "label": "Numeral 25.2",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "25.2.- Son atribuciones de la Comisión:",
+            "a) Ordenar a la Secretaría Técnica el inicio de un procedimiento sancionador de investigación y sanción de actos de competencia desleal;",
+            "b) Declarar la existencia de un acto de competencia desleal e imponer la sanción correspondiente;",
+            "c) Decidir la continuación de oficio del procedimiento, en caso de acuerdo conciliatorio entre las partes, si del análisis de los hechos denunciados se advierte la posible afectación del interés público;",
+            "d) Dictar medidas cautelares;",
+            "e) Dictar medidas correctivas sobre actos de competencia desleal;",
+            "f) Expedir lineamientos que orienten a los agentes del mercado sobre la correcta interpretación de las normas de la presente Ley;",
+            "g) En sus procedimientos, emitir opinión, exhortar o recomendar a las autoridades legislativas, políticas o administrativas sobre la implementación de medidas que aseguren la leal competencia; y,",
+            "h) Las demás que le asignen las disposiciones legales vigentes."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "art-vii",
+  "label": "Artículo VII",
+  "heading": {
+    "text": "Función de las disposiciones generales",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-vii-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "1. Las autoridades superiores pueden dirigir u orientar con carácter general la actividad de los subordinados a ellas mediante circulares, instrucciones y otros análogos, los que sin embargo, no pueden crear obligaciones nuevas a los administrados."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-vii-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "2. Dichas disposiciones deben ser suficientemente difundidas, colocadas en lugar visible de la entidad si su alcance fuera meramente institucional, o publicarse si fuera de índole externa."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-vii-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "3. Los administrados pueden invocar a su favor estas disposiciones, en cuanto establezcan obligaciones a los órganos administrativos en su relación con los administrados."
+          ]
+        }
+      ]
+    }
+  ]
+}

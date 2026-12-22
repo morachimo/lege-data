@@ -1,0 +1,82 @@
+{
+  "id": "art-161",
+  "label": "Artículo 161",
+  "heading": {
+    "text": "Objeto del control sobre la legislación delegada",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "El control debe verificar que el decreto legislativo:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-161-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) No contravenga la Constitución Política del Perú ni verse sobre materias indelegables establecidas en el numeral 2 del artículo 101 y en el segundo párrafo del artículo 104 de la Constitución Política del Perú."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-161-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) Cumpla con el límite material objeto de la delegación."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-161-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "c) Cumpla con el límite temporal y verifique si se publicó dentro del plazo de la delegación."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-161-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "d) Cumpla con otros parámetros establecidos en la ley autoritativa."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

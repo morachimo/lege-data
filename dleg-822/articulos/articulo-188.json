@@ -1,0 +1,166 @@
+{
+  "id": "art-188",
+  "label": "Artículo 188",
+  "heading": {
+    "text": "Sanciones",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1996-05-24",
+      "norm": "original",
+      "text": [
+        "La Oficina de Derechos de Autor podrá imponer conjunta o indistintamente, las siguientes sanciones:"
+      ]
+    },
+    {
+      "from": "2005-07-07",
+      "norm": "ley-28571",
+      "text": [
+        "La Oficina de Derechos de Autor podrá imponer, conjunta o indistintamente, las siguientes sanciones:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-188-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "a. Amonestación."
+          ]
+        },
+        {
+          "from": "2005-07-07",
+          "norm": "ley-28571",
+          "text": [
+            "a) Amonestación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-188-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "b. Multa de hasta 150 Unidades Impositivas Tributarias."
+          ]
+        },
+        {
+          "from": "2005-07-07",
+          "norm": "ley-28571",
+          "text": [
+            "b) Multa de hasta 180 Unidades Impositivas Tributarias."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-188-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "c. Reparación de las omisiones."
+          ]
+        },
+        {
+          "from": "2005-07-07",
+          "norm": "ley-28571",
+          "text": [
+            "c) Reparación de las omisiones."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-188-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "d. Cierre temporal hasta por treinta días del establecimiento."
+          ]
+        },
+        {
+          "from": "2005-07-07",
+          "norm": "ley-28571",
+          "text": [
+            "d) Cierre temporal hasta por noventa días del establecimiento."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-188-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "e. Cierre definitivo del establecimiento."
+          ]
+        },
+        {
+          "from": "2005-07-07",
+          "norm": "ley-28571",
+          "text": [
+            "e) Cierre definitivo del establecimiento."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-188-inc-f",
+      "label": "Literal f",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "f. Incautación o comiso definitivo."
+          ]
+        },
+        {
+          "from": "2005-07-07",
+          "norm": "ley-28571",
+          "text": [
+            "f) Incautación o comiso definitivo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-188-inc-g",
+      "label": "Literal g",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "g. Publicación de la resolución a costa del infractor."
+          ]
+        },
+        {
+          "from": "2005-07-07",
+          "norm": "ley-28571",
+          "text": [
+            "g) Publicación de la resolución a costa del infractor."
+          ]
+        }
+      ]
+    }
+  ]
+}

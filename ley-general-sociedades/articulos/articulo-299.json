@@ -1,0 +1,72 @@
+{
+  "id": "art-299",
+  "label": "Artículo 299",
+  "heading": {
+    "text": "Administración",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1998-01-01",
+      "norm": "original",
+      "text": [
+        "La administración de la sociedad se rige, salvo disposición diferente del pacto social, por las siguientes normas:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-299-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "1. La administración encargada a uno o varios socios como condición del pacto social sólo puede ser revocada por causa justificada;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-299-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "2. La administración conferida a uno o más socios sin tal condición puede ser revocada en cualquier momento;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-299-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "3. El socio administrador debe ceñirse a los términos en que le ha sido conferida la administración. Se entiende que no le es permitido contraer a nombre de la sociedad obligaciones distintas o ajenas a las conducentes al objeto social. Debe rendir cuenta de su administración en los períodos señalados, y a falta de estipulación, trimestralmente; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-299-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "4. Las reglas de los incisos 1 y 2 anteriores son aplicables a los gerentes o administradores, aun cuando no tuviesen la calidad de socios."
+          ]
+        }
+      ]
+    }
+  ]
+}

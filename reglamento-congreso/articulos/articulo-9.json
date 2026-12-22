@@ -1,0 +1,217 @@
+{
+  "id": "art-9",
+  "label": "Artículo 9",
+  "heading": {
+    "text": "Fuentes del derecho parlamentario",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-07-27",
+      "norm": "original",
+      "text": [
+        "Las fuentes del derecho parlamentario son las siguientes:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-9-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "a) La Constitución Política del Perú."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-9-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "b) El Reglamento del Congreso de la República."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-9-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "c) El Reglamento del Senado."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-9-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "d) El Reglamento de la Cámara de Diputados."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-9-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "e) Las resoluciones legislativas del Senado."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-9-inc-f",
+      "label": "Literal f",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "f) Las resoluciones legislativas de la Cámara de Diputados."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-9-inc-g",
+      "label": "Literal g",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "g) Las resoluciones legislativas del Congreso de la República."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-9-inc-h",
+      "label": "Literal h",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "h) La ley."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-9-inc-i",
+      "label": "Literal i",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "i) Las sentencias del Tribunal Constitucional relacionadas con el derecho parlamentario."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-9-inc-j",
+      "label": "Literal j",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "j) Las decisiones o acuerdos de cada cámara o del Congreso, o de otros órganos parlamentarios."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-9-inc-k",
+      "label": "Literal k",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "k) Las opiniones consultivas aprobadas por las comisiones especializadas en materia constitucional y de reglamento del Senado y de la Cámara de Diputados, y que son ratificadas por sus respectivos plenos."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-9-inc-l",
+      "label": "Literal l",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "l) Las prácticas, costumbres o usos parlamentarios, los cuales se desarrollan conforme a sus atribuciones constitucionales."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-9-inc-m",
+      "label": "Literal m",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "m) La doctrina parlamentaria."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-9-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2026-07-27",
+        "norm": "original",
+        "text": [
+          "En caso de vacíos o lagunas legales se aplican los principios y las fuentes del derecho parlamentario que establece el presente reglamento."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

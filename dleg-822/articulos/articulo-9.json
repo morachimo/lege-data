@@ -1,0 +1,71 @@
+{
+  "id": "art-9",
+  "label": "Artículo 9",
+  "heading": {
+    "text": "Lo que el derecho de autor no protege",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1996-05-24",
+      "norm": "original",
+      "text": [
+        "No son objeto de protección por el derecho de autor:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-9-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "a. Las ideas contenidas en las obras literarias o artísticas, los procedimientos, métodos de operación o conceptos matemáticos en sí, los sistemas o el contenido ideológico o técnico de las obras científicas, ni su aprovechamiento industrial o comercial."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-9-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "b. Los textos oficiales de carácter legislativo, administrativo o judicial, ni las traducciones oficiales de los mismos, sin perjuicio de la obligación de respetar los textos y citar la fuente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-9-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "c. Las noticias del día, pero, en caso de reproducción textual, deberá citarse la fuente de donde han sido tomadas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-9-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "d. Los simples hechos o datos."
+          ]
+        }
+      ]
+    }
+  ]
+}

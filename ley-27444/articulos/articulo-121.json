@@ -1,0 +1,53 @@
+{
+  "id": "art-121",
+  "label": "Artículo 121",
+  "heading": {
+    "text": "Recepción por medios alternativos",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-121-inc-1",
+      "label": "Numeral 121.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "121.1 Los administrados que residan fuera de la provincia donde se ubica la unidad de recepción de la entidad competente pueden presentar los escritos dirigidos a otras dependencias de la entidad por intermedio del órgano desconcentrado ubicado en su lugar de domicilio."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-121-inc-2",
+      "label": "Numeral 121.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "121.2 Cuando las entidades no dispongan de servicios desconcentrados en el área de residencia del administrado, los escritos pueden ser presentados en las oficinas de las autoridades políticas del Ministerio del Interior del lugar de su domicilio."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-121-inc-3",
+      "label": "Numeral 121.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "121.3 Dentro de las veinticuatro horas inmediatas siguientes, dichas unidades remiten lo recibido a la autoridad destinataria mediante cualquier medio expeditivo a su alcance, indicando la fecha de su presentación."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "132"
+  }
+}

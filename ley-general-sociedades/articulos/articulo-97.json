@@ -1,0 +1,30 @@
+{
+  "id": "art-97",
+  "label": "Artículo 97",
+  "heading": {
+    "text": "Preferencia de las acciones sin derecho a voto",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1998-01-01",
+      "norm": "original",
+      "text": [
+        "Las acciones sin derecho a voto dan a sus titulares el derecho a percibir el dividendo preferencial que establezca el estatuto.",
+        "Existiendo utilidades distribuibles, la sociedad está obligada al reparto del dividendo preferencial a que se refiere el párrafo anterior.",
+        "En caso de liquidación de la sociedad, las acciones sin derecho a voto confieren a su titular el derecho a obtener el reembolso del valor nominal de sus acciones, descontando los correspondientes dividendos pasivos, antes de que se pague el valor nominal de las demás acciones."
+      ]
+    },
+    {
+      "from": "2009-01-01",
+      "norm": "dleg-1061",
+      "text": [
+        "Las acciones sin derecho a voto dan a sus titulares el derecho a percibir el dividendo preferencial que establezca el estatuto.",
+        "Existiendo utilidades distribuibles, la sociedad está obligada al reparto del dividendo preferencial a que se refiere el párrafo anterior, sin necesidad de un acuerdo adicional de la Junta.",
+        "En caso de liquidación de la sociedad, las acciones sin derecho a voto confieren a su titular el derecho a obtener el reembolso del valor nominal de sus acciones, descontando los correspondientes dividendos pasivos, antes de que se pague el valor nominal de las demás acciones."
+      ],
+      "note": "El decreto entró en vigencia el 1 de enero de 2009."
+    }
+  ]
+}

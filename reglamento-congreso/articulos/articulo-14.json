@@ -1,0 +1,19 @@
+{
+  "id": "art-14",
+  "label": "Artículo 14",
+  "heading": {
+    "text": "Instalación del Congreso de la República",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-07-27",
+      "norm": "original",
+      "text": [
+        "La instalación del Congreso de la República se realiza el 27 de julio, una vez concluidas las instalaciones del Senado y de la Cámara de Diputados."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

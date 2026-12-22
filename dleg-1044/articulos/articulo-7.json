@@ -1,0 +1,37 @@
+{
+  "id": "art-7",
+  "label": "Artículo 7",
+  "heading": {
+    "text": "Condición de ilicitud",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-7-inc-1",
+      "label": "Numeral 7.1",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "7.1.- La determinación de la existencia de un acto de competencia desleal no requiere acreditar conciencia o voluntad sobre su realización."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-7-inc-2",
+      "label": "Numeral 7.2",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "7.2.- Tampoco será necesario acreditar que dicho acto genere un daño efectivo en perjuicio de otro concurrente, los consumidores o el orden público económico, bastando constatar que la generación de dicho daño sea potencial."
+          ]
+        }
+      ]
+    }
+  ]
+}

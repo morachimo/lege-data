@@ -1,0 +1,37 @@
+{
+  "id": "art-6",
+  "label": "Artículo 6",
+  "heading": {
+    "text": "Cláusula general",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-6-inc-1",
+      "label": "Numeral 6.1",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "6.1.- Están prohibidos y serán sancionados los actos de competencia desleal, cualquiera sea la forma que adopten y cualquiera sea el medio que permita su realización, incluida la actividad publicitaria, sin importar el sector de la actividad económica en la que se manifiesten."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-6-inc-2",
+      "label": "Numeral 6.2",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "6.2.- Un acto de competencia desleal es aquél que resulte objetivamente contrario a las exigencias de la buena fe empresarial que deben orientar la concurrencia en una economía social de mercado."
+          ]
+        }
+      ]
+    }
+  ]
+}

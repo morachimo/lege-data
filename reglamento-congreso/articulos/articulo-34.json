@@ -1,0 +1,119 @@
+{
+  "id": "art-34",
+  "label": "Artículo 34",
+  "heading": {
+    "text": "Funciones y atribuciones del presidente del Congreso de la República",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-07-27",
+      "norm": "original",
+      "text": [
+        "El presidente del Congreso de la República tiene las siguientes funciones y atribuciones:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-34-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "a) Representar al Congreso y recibir los honores que correspondan a su investidura."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-34-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "b) Presidir las sesiones del Pleno del Congreso, de la Comisión Permanente, de la Mesa Directiva del Congreso y de la Comisión Directiva del Congreso, concediendo el uso de la palabra, haciendo guardar el orden y dirigiendo el curso de los debates, conforme a las normas procesales constitucionales, legales y reglamentarias."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-34-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "c) Cumplir el ordenamiento jurídico de la nación y este reglamento, así como proteger los derechos y atribuciones de los senadores y diputados."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-34-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "d) Ejercer la facultad de promulgar las leyes en los casos dispuestos en los párrafos primero, tercero y cuarto del artículo 108 de la Constitución Política del Perú."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-34-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "e) Firmar las autógrafas de las resoluciones legislativas del Congreso, los acuerdos del Congreso y las normas reglamentarias para su publicación, así como las resoluciones administrativas que le correspondan en su calidad de titular del pliego presupuestal y los documentos oficiales a que haya lugar."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-34-inc-f",
+      "label": "Literal f",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "f) Las demás que le encargue el Pleno del Congreso o que se deriven del presente reglamento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-34-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2026-07-27",
+        "norm": "original",
+        "text": [
+          "Los vicepresidentes del Congreso reemplazan al presidente en su orden y asumen las funciones que él les delegue. Suscriben los documentos oficiales del Congreso en su reemplazo."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

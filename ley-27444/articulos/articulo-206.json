@@ -1,0 +1,75 @@
+{
+  "id": "art-206",
+  "label": "Artículo 206",
+  "heading": {
+    "text": "Facultad de contradicción",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-206-inc-1",
+      "label": "Numeral 206.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "206.1 Conforme a lo señalado en el Artículo 108, frente a un acto administrativo que se supone viola, desconoce o lesiona un derecho o interés legítimo, procede su contradicción en la vía administrativa mediante los recursos administrativos señalados en el artículo siguiente."
+          ]
+        },
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "206.1 Conforme a lo señalado en el artículo 109, frente a un acto administrativo que se supone viola, desconoce o lesiona un derecho o interés legítimo, procede su contradicción en la vía administrativa mediante los recursos administrativos señalados en el artículo siguiente, iniciándose el correspondiente procedimiento recursivo."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-206-inc-2",
+      "label": "Numeral 206.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "206.2 Sólo son impugnables los actos definitivos que ponen fin a la instancia y los actos de trámite que determinen la imposibilidad de continuar el procedimiento o produzcan indefensión. La contradicción a los restantes actos de trámite deberá alegarse por los interesados para su consideración en el acto que ponga fin al procedimiento y podrán impugnarse con el recurso administrativo que, en su caso, se interponga contra el acto definitivo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-206-inc-3",
+      "label": "Numeral 206.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "206.3 No cabe la impugnación de actos que sean reproducción de otros anteriores que hayan quedado firmes, ni la de los confirmatorios de actos consentidos por no haber sido recurridos en tiempo y forma."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-206-inc-4",
+      "label": "Numeral 206.4",
+      "versions": [
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "206.4 Cabe la acumulación de pretensiones impugnatorias en forma subsidiaria, cuando en las instancias anteriores se haya analizado los hechos y/o fundamentos en que se sustenta la referida pretensión subsidiaria."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "217"
+  }
+}

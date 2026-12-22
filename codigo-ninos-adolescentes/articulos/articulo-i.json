@@ -1,0 +1,19 @@
+{
+  "id": "art-i",
+  "label": "Artículo I",
+  "heading": {
+    "text": "Definición",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2000-08-08",
+      "norm": "original",
+      "text": [
+        "Se considera niño a todo ser humano desde su concepción hasta cumplir los doce años de edad y adolescente desde los doce hasta cumplir los dieciocho años de edad.",
+        "El Estado protege al concebido para todo lo que le favorece. Si existiera duda acerca de la edad de una persona, se le considerará niño o adolescente mientras no se pruebe lo contrario."
+      ]
+    }
+  ]
+}

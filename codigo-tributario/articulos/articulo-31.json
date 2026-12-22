@@ -1,0 +1,29 @@
+{
+  "id": "art-31",
+  "label": "Artículo 31",
+  "heading": {
+    "text": "Imputación del pago",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1996-04-22",
+      "norm": "original",
+      "text": [
+        "Los pagos se imputarán en primer lugar, si lo hubiere, al interés moratorio y luego al tributo o multa, de ser el caso; salvo lo dispuesto en los Artículos 117 y 184, respecto a las costas y gastos.",
+        "El deudor tributario podrá indicar el tributo o multa y el período por el cual realiza el pago.",
+        "Cuando el deudor tributario no realice dicha indicación, el pago parcial que corresponda a varios tributos o multas del mismo período se imputará, en primer lugar, a la deuda tributaria de menor monto y así sucesivamente a las deudas mayores. Si existiesen deudas de diferente vencimiento, el pago se atribuirá en orden a la antigüedad del vencimiento de la deuda tributaria."
+      ]
+    },
+    {
+      "from": "2014-11-17",
+      "norm": "ley-30264",
+      "text": [
+        "Los pagos se imputarán en primer lugar, si lo hubiere, al interés moratorio y luego al tributo o multa, de ser el caso, salvo cuando deban pagarse las costas y gastos a que se refiere el Artículo 117, en cuyo caso estos se imputarán según lo dispuesto en dicho Artículo.",
+        "El deudor tributario podrá indicar el tributo o multa y el período por el cual realiza el pago.",
+        "Cuando el deudor tributario no realice dicha indicación, el pago parcial que corresponda a varios tributos o multas del mismo período se imputará, en primer lugar, a la deuda tributaria de menor monto y así sucesivamente a las deudas mayores. Si existiesen deudas de diferente vencimiento, el pago se atribuirá en orden a la antigüedad del vencimiento de la deuda tributaria."
+      ]
+    }
+  ]
+}

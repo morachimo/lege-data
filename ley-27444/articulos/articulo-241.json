@@ -1,0 +1,43 @@
+{
+  "id": "art-241",
+  "label": "Artículo 241",
+  "heading": {
+    "text": "Restricciones a ex autoridades de las entidades",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-241-inc-1",
+      "label": "Numeral 241.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "241.1 Ninguna ex autoridad de las entidades podrá realizar durante el año siguiente a su cese alguna de las siguientes acciones con respecto a la entidad a la cual perteneció:",
+            "241.1.1 Representar o asistir a un administrado en algún procedimiento respecto del cual tuvo algún grado de participación durante su actividad en la entidad.",
+            "241.1.2 Asesorar a cualquier administrado en algún asunto que estaba pendiente de decisión durante su relación con la entidad.",
+            "241.1.3 Realizar cualquier contrato, de modo directo o indirecto, con algún administrado apersonado a un procedimiento resuelto con su participación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-241-inc-2",
+      "label": "Numeral 241.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "241.2 La transgresión a estas restricciones será objeto de procedimiento investigatorio y, de comprobarse, el responsable será sancionado con la prohibición de ingresar a cualquier entidad por cinco años, e inscrita en el Registro respectivo."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "262"
+  }
+}

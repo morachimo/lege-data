@@ -1,0 +1,75 @@
+{
+  "id": "art-63",
+  "label": "Artículo 63",
+  "heading": {
+    "text": "Carácter inalienable de la competencia administrativa",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-63-inc-1",
+      "label": "Numeral 63.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "63.1 Es nulo todo acto administrativo o contrato que contemple la renuncia a la titularidad, o la abstención del ejercicio de las atribuciones conferidas a algún órgano administrativo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-63-inc-2",
+      "label": "Numeral 63.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "63.2 Sólo por ley mediante mandato judicial expreso, en un caso concreto, puede ser exigible a una autoridad no ejercer alguna atribución administrativa."
+          ]
+        },
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "63.2 Solo por ley o mediante mandato judicial expreso, en un caso concreto, puede ser exigible a una autoridad no ejercer alguna atribución administrativa de su competencia."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-63-inc-3",
+      "label": "Numeral 63.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "63.3 La demora o negligencia en el ejercicio de la competencia o su no ejercicio cuando ello corresponda, constituye falta disciplinaria imputable a la autoridad respectiva."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-63-inc-4",
+      "label": "Numeral 63.4",
+      "versions": [
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "63.4 Las entidades o sus funcionarios no pueden dejar de cumplir con la tramitación de procedimientos administrativos, conforme a lo normado en la presente Ley. Todo acto en contra es nulo de pleno derecho."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "74"
+  }
+}

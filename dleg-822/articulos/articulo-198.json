@@ -1,0 +1,78 @@
+{
+  "id": "art-198",
+  "label": "Artículo 198",
+  "heading": {
+    "text": "Medidas cautelares que ordena el juez",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1996-05-24",
+      "norm": "original",
+      "text": [
+        "El Juez, a instancia del titular del respectivo derecho, de su representante o de la sociedad de gestión correspondiente, ordenará la práctica inmediata de las medidas cautelares necesarias para evitar que se cometa la infracción o que se continúe o repita una violación ya realizada, y en particular las siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-198-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "a. El embargo de los ingresos obtenidos por la actividad ilícita o, en su caso, de las cantidades debidas por concepto de remuneración."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-198-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "b. La suspensión inmediata de la actividad de fabricación, reproducción, distribución, comunicación o importación ilícita, según proceda."
+          ]
+        },
+        {
+          "from": "2008-06-29",
+          "norm": "dleg-1076",
+          "text": [
+            "b. La suspensión inmediata de la actividad de fabricación, reproducción, distribución, comunicación, exportación o importación ilícita, según proceda."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-198-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "c. El secuestro de los ejemplares producidos o utilizados y el del material o equipos empleados para la actividad infractora."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-198-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1996-05-24",
+        "norm": "original",
+        "text": [
+          "Las medidas precautorias previstas en esta disposición no impedirán la adopción de otras contempladas en la legislación ordinaria."
+        ]
+      }
+    ]
+  }
+}

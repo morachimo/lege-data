@@ -1,0 +1,147 @@
+{
+  "id": "art-2",
+  "label": "Artículo 2",
+  "heading": {
+    "text": "Atribuciones del Congreso de la República",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-07-27",
+      "norm": "original",
+      "text": [
+        "Son atribuciones del Congreso de la República como Poder Legislativo:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-2-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "a) Dar leyes, resoluciones legislativas y resoluciones legislativas del Congreso, así como interpretar, modificar o derogar las existentes, de acuerdo con el Reglamento del Congreso de la República y el de cada cámara."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "b) Velar por el respeto de la Constitución Política del Perú y de las leyes, y disponer lo conveniente para hacer efectiva la responsabilidad de los infractores."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "c) Aprobar el Presupuesto y la Cuenta General de la República."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "d) Autorizar empréstitos, conforme a la Constitución Política del Perú."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "e) Ejercer el derecho de amnistía."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-f",
+      "label": "Literal f",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "f) Aprobar las leyes de demarcación territorial que proponga el Poder Ejecutivo conforme al proceso legislativo ordinario."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-g",
+      "label": "Literal g",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "g) Aprobar o modificar su reglamento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-h",
+      "label": "Literal h",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "h) Ejercer las demás atribuciones que le señala la Constitución Política del Perú y las que son propias de la función parlamentaria."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-2-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2026-07-27",
+        "norm": "original",
+        "text": [
+          "Las atribuciones específicas de cada cámara se regulan en sus respectivos reglamentos."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

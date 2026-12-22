@@ -1,0 +1,937 @@
+{
+  "id": "ley-general-sociedades",
+  "title": "Ley General de Sociedades",
+  "subtitle": "Ley 26887",
+  "published": "1997-12-09",
+  "inForce": "1998-01-01",
+  "checked": "2026-12-22",
+  "structure": [
+    {
+      "id": "libro-1",
+      "kind": "libro",
+      "label": "Libro Primero",
+      "heading": "Reglas aplicables a todas las sociedades",
+      "articles": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "21-a",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45",
+        "46",
+        "47",
+        "48",
+        "49"
+      ]
+    },
+    {
+      "id": "libro-2",
+      "kind": "libro",
+      "label": "Libro Segundo",
+      "heading": "Sociedad anónima",
+      "children": [
+        {
+          "id": "libro-2-seccion-1",
+          "kind": "seccion",
+          "label": "Sección Primera",
+          "heading": "Disposiciones generales",
+          "articles": [
+            "50",
+            "51",
+            "52",
+            "52-a"
+          ]
+        },
+        {
+          "id": "libro-2-seccion-2",
+          "kind": "seccion",
+          "label": "Sección Segunda",
+          "heading": "Constitución de la sociedad",
+          "children": [
+            {
+              "id": "libro-2-seccion-2-titulo-1",
+              "kind": "titulo",
+              "label": "Título I",
+              "heading": "Constitución simultánea",
+              "articles": [
+                "53",
+                "54",
+                "55"
+              ]
+            },
+            {
+              "id": "libro-2-seccion-2-titulo-2",
+              "kind": "titulo",
+              "label": "Título II",
+              "heading": "Constitución por oferta a terceros",
+              "articles": [
+                "56",
+                "57",
+                "58",
+                "59",
+                "60",
+                "61",
+                "62",
+                "63",
+                "64",
+                "65",
+                "66",
+                "67",
+                "68",
+                "69"
+              ]
+            },
+            {
+              "id": "libro-2-seccion-2-titulo-3",
+              "kind": "titulo",
+              "label": "Título III",
+              "heading": "Fundadores",
+              "articles": [
+                "70",
+                "71",
+                "72",
+                "73"
+              ]
+            },
+            {
+              "id": "libro-2-seccion-2-titulo-4",
+              "kind": "titulo",
+              "label": "Título IV",
+              "heading": "Aportes y adquisiciones onerosas",
+              "articles": [
+                "74",
+                "75",
+                "76",
+                "77",
+                "78",
+                "79",
+                "80",
+                "81"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "libro-2-seccion-3",
+          "kind": "seccion",
+          "label": "Sección Tercera",
+          "heading": "Acciones",
+          "children": [
+            {
+              "id": "libro-2-seccion-3-titulo-1",
+              "kind": "titulo",
+              "label": "Título I",
+              "heading": "Disposiciones generales",
+              "articles": [
+                "82",
+                "83",
+                "84",
+                "85",
+                "86",
+                "87",
+                "88",
+                "89",
+                "90",
+                "91",
+                "92",
+                "93",
+                "94",
+                "95",
+                "96",
+                "97",
+                "98",
+                "99",
+                "100",
+                "101",
+                "102",
+                "103",
+                "104",
+                "105",
+                "106"
+              ]
+            },
+            {
+              "id": "libro-2-seccion-3-titulo-2",
+              "kind": "titulo",
+              "label": "Título II",
+              "heading": "Derechos y gravámenes sobre acciones",
+              "articles": [
+                "107",
+                "108",
+                "109",
+                "110"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "libro-2-seccion-4",
+          "kind": "seccion",
+          "label": "Sección Cuarta",
+          "heading": "Órganos de la sociedad",
+          "children": [
+            {
+              "id": "libro-2-seccion-4-titulo-1",
+              "kind": "titulo",
+              "label": "Título Primero",
+              "heading": "Junta general de accionistas",
+              "articles": [
+                "111",
+                "112",
+                "113",
+                "114",
+                "115",
+                "116",
+                "117",
+                "118",
+                "119",
+                "120",
+                "121",
+                "122",
+                "123",
+                "124",
+                "125",
+                "126",
+                "127",
+                "128",
+                "129",
+                "130",
+                "131",
+                "132",
+                "133",
+                "134",
+                "135",
+                "136",
+                "137",
+                "138",
+                "139",
+                "140",
+                "141",
+                "142",
+                "143",
+                "144",
+                "145",
+                "146",
+                "147",
+                "148",
+                "149",
+                "150",
+                "151"
+              ]
+            },
+            {
+              "id": "libro-2-seccion-4-titulo-2",
+              "kind": "titulo",
+              "label": "Título Segundo",
+              "heading": "Administración de la sociedad",
+              "children": [
+                {
+                  "id": "libro-2-seccion-4-titulo-2-cap-1",
+                  "kind": "capitulo",
+                  "label": "Capítulo I",
+                  "heading": "Disposición general",
+                  "articles": [
+                    "152",
+                    "152-a"
+                  ]
+                },
+                {
+                  "id": "libro-2-seccion-4-titulo-2-cap-2",
+                  "kind": "capitulo",
+                  "label": "Capítulo II",
+                  "heading": "Directorio",
+                  "articles": [
+                    "153",
+                    "154",
+                    "155",
+                    "156",
+                    "157",
+                    "158",
+                    "159",
+                    "160",
+                    "161",
+                    "162",
+                    "163",
+                    "164",
+                    "165",
+                    "166",
+                    "167",
+                    "168",
+                    "169",
+                    "170",
+                    "171",
+                    "172",
+                    "173",
+                    "174",
+                    "175",
+                    "176",
+                    "177",
+                    "178",
+                    "179",
+                    "180",
+                    "181",
+                    "182",
+                    "183",
+                    "184"
+                  ]
+                },
+                {
+                  "id": "libro-2-seccion-4-titulo-2-cap-3",
+                  "kind": "capitulo",
+                  "label": "Capítulo III",
+                  "heading": "Gerencia",
+                  "articles": [
+                    "185",
+                    "186",
+                    "187",
+                    "188",
+                    "189",
+                    "190",
+                    "191",
+                    "192",
+                    "193",
+                    "194",
+                    "195",
+                    "196",
+                    "197"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "libro-2-seccion-5",
+          "kind": "seccion",
+          "label": "Sección Quinta",
+          "heading": "Modificación del estatuto, aumento y reducción del capital",
+          "children": [
+            {
+              "id": "libro-2-seccion-5-titulo-1",
+              "kind": "titulo",
+              "label": "Título I",
+              "heading": "Modificación del estatuto",
+              "articles": [
+                "198",
+                "199",
+                "200"
+              ]
+            },
+            {
+              "id": "libro-2-seccion-5-titulo-2",
+              "kind": "titulo",
+              "label": "Título II",
+              "heading": "Aumento del capital",
+              "articles": [
+                "201",
+                "202",
+                "203",
+                "204",
+                "205",
+                "206",
+                "207",
+                "208",
+                "209",
+                "210",
+                "211",
+                "212",
+                "213",
+                "214"
+              ]
+            },
+            {
+              "id": "libro-2-seccion-5-titulo-3",
+              "kind": "titulo",
+              "label": "Título III",
+              "heading": "Reducción del capital",
+              "articles": [
+                "215",
+                "216",
+                "217",
+                "218",
+                "219",
+                "220"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "libro-2-seccion-6",
+          "kind": "seccion",
+          "label": "Sección Sexta",
+          "heading": "Estados financieros y aplicación de utilidades",
+          "articles": [
+            "221",
+            "222",
+            "223",
+            "224",
+            "225",
+            "226",
+            "227",
+            "228",
+            "229",
+            "230",
+            "231",
+            "232",
+            "233"
+          ]
+        },
+        {
+          "id": "libro-2-seccion-7",
+          "kind": "seccion",
+          "label": "Sección Sétima",
+          "heading": "Formas especiales de la sociedad anónima",
+          "children": [
+            {
+              "id": "libro-2-seccion-7-titulo-1",
+              "kind": "titulo",
+              "label": "Título I",
+              "heading": "Sociedad anónima cerrada",
+              "articles": [
+                "234",
+                "235",
+                "236",
+                "237",
+                "238",
+                "239",
+                "240",
+                "241",
+                "242",
+                "243",
+                "244",
+                "245",
+                "246",
+                "247",
+                "248"
+              ]
+            },
+            {
+              "id": "libro-2-seccion-7-titulo-2",
+              "kind": "titulo",
+              "label": "Título II",
+              "heading": "Sociedad anónima abierta",
+              "articles": [
+                "249",
+                "250",
+                "251",
+                "252",
+                "253",
+                "254",
+                "255",
+                "256",
+                "257",
+                "258",
+                "259",
+                "260",
+                "261",
+                "262",
+                "262-a",
+                "262-b",
+                "262-c",
+                "262-d",
+                "262-e",
+                "262-f",
+                "262-g",
+                "262-h",
+                "262-i",
+                "262-j"
+              ]
+            },
+            {
+              "id": "libro-2-seccion-7-titulo-3",
+              "kind": "titulo",
+              "label": "Título III",
+              "heading": "Adaptación a las formas de sociedad anónima que regula la ley",
+              "articles": [
+                "263",
+                "264"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "libro-3",
+      "kind": "libro",
+      "label": "Libro Tercero",
+      "heading": "Otras formas societarias",
+      "children": [
+        {
+          "id": "libro-3-seccion-1",
+          "kind": "seccion",
+          "label": "Sección Primera",
+          "heading": "Sociedad colectiva",
+          "articles": [
+            "265",
+            "266",
+            "267",
+            "268",
+            "269",
+            "270",
+            "271",
+            "272",
+            "273",
+            "274",
+            "275",
+            "276",
+            "277"
+          ]
+        },
+        {
+          "id": "libro-3-seccion-2",
+          "kind": "seccion",
+          "label": "Sección Segunda",
+          "heading": "Sociedades en comandita",
+          "children": [
+            {
+              "id": "libro-3-seccion-2-titulo-1",
+              "kind": "titulo",
+              "label": "Título I",
+              "heading": "Disposiciones generales",
+              "articles": [
+                "278",
+                "279",
+                "280"
+              ]
+            },
+            {
+              "id": "libro-3-seccion-2-titulo-2",
+              "kind": "titulo",
+              "label": "Título II",
+              "heading": "Reglas propias de la sociedad en comandita simple",
+              "articles": [
+                "281"
+              ]
+            },
+            {
+              "id": "libro-3-seccion-2-titulo-3",
+              "kind": "titulo",
+              "label": "Título III",
+              "heading": "Reglas propias de la sociedad en comandita por acciones",
+              "articles": [
+                "282"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "libro-3-seccion-3",
+          "kind": "seccion",
+          "label": "Sección Tercera",
+          "heading": "Sociedad comercial de responsabilidad limitada",
+          "articles": [
+            "283",
+            "284",
+            "285",
+            "286",
+            "287",
+            "288",
+            "289",
+            "290",
+            "291",
+            "292",
+            "293",
+            "294"
+          ]
+        },
+        {
+          "id": "libro-3-seccion-4",
+          "kind": "seccion",
+          "label": "Sección Cuarta",
+          "heading": "Sociedades civiles",
+          "articles": [
+            "295",
+            "296",
+            "297",
+            "298",
+            "299",
+            "300",
+            "301",
+            "302",
+            "303"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "libro-4",
+      "kind": "libro",
+      "label": "Libro Cuarto",
+      "heading": "Normas complementarias",
+      "children": [
+        {
+          "id": "libro-4-seccion-1",
+          "kind": "seccion",
+          "label": "Sección Primera",
+          "heading": "Emisión de obligaciones",
+          "children": [
+            {
+              "id": "libro-4-seccion-1-titulo-1",
+              "kind": "titulo",
+              "label": "Título I",
+              "heading": "Disposiciones generales",
+              "articles": [
+                "304",
+                "305",
+                "306",
+                "307",
+                "308",
+                "309",
+                "310",
+                "311",
+                "312"
+              ]
+            },
+            {
+              "id": "libro-4-seccion-1-titulo-2",
+              "kind": "titulo",
+              "label": "Título II",
+              "heading": "Representación de las obligaciones",
+              "articles": [
+                "313",
+                "314"
+              ]
+            },
+            {
+              "id": "libro-4-seccion-1-titulo-3",
+              "kind": "titulo",
+              "label": "Título III",
+              "heading": "Obligaciones convertibles",
+              "articles": [
+                "315",
+                "316",
+                "317"
+              ]
+            },
+            {
+              "id": "libro-4-seccion-1-titulo-4",
+              "kind": "titulo",
+              "label": "Título IV",
+              "heading": "Sindicato de obligacionistas y representante de los obligacionistas",
+              "articles": [
+                "318",
+                "319",
+                "320",
+                "321",
+                "322",
+                "323",
+                "324",
+                "325",
+                "326",
+                "327",
+                "328"
+              ]
+            },
+            {
+              "id": "libro-4-seccion-1-titulo-5",
+              "kind": "titulo",
+              "label": "Título V",
+              "heading": "Reembolso, rescate, cancelación de garantías y régimen especial",
+              "articles": [
+                "329",
+                "330",
+                "331",
+                "332"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "libro-4-seccion-2",
+          "kind": "seccion",
+          "label": "Sección Segunda",
+          "heading": "Reorganización de sociedades",
+          "children": [
+            {
+              "id": "libro-4-seccion-2-titulo-1",
+              "kind": "titulo",
+              "label": "Título I",
+              "heading": "Transformación",
+              "articles": [
+                "333",
+                "334",
+                "335",
+                "336",
+                "337",
+                "338",
+                "339",
+                "340",
+                "341",
+                "342",
+                "343"
+              ]
+            },
+            {
+              "id": "libro-4-seccion-2-titulo-2",
+              "kind": "titulo",
+              "label": "Título II",
+              "heading": "Fusión",
+              "articles": [
+                "344",
+                "345",
+                "346",
+                "347",
+                "348",
+                "349",
+                "350",
+                "351",
+                "352",
+                "353",
+                "354",
+                "355",
+                "356",
+                "357",
+                "358",
+                "359",
+                "360",
+                "361",
+                "362",
+                "363",
+                "364",
+                "365",
+                "366"
+              ]
+            },
+            {
+              "id": "libro-4-seccion-2-titulo-3",
+              "kind": "titulo",
+              "label": "Título III",
+              "heading": "Escisión",
+              "articles": [
+                "367",
+                "368",
+                "369",
+                "370",
+                "371",
+                "372",
+                "373",
+                "374",
+                "375",
+                "376",
+                "377",
+                "378",
+                "379",
+                "380",
+                "381",
+                "382",
+                "383",
+                "384",
+                "385",
+                "386",
+                "387",
+                "388",
+                "389",
+                "390"
+              ]
+            },
+            {
+              "id": "libro-4-seccion-2-titulo-4",
+              "kind": "titulo",
+              "label": "Título IV",
+              "heading": "Otras formas de reorganización",
+              "articles": [
+                "391",
+                "392",
+                "393",
+                "394",
+                "395"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "libro-4-seccion-3",
+          "kind": "seccion",
+          "label": "Sección Tercera",
+          "heading": "Sucursales",
+          "articles": [
+            "396",
+            "397",
+            "398",
+            "399",
+            "400",
+            "401",
+            "402",
+            "403",
+            "404",
+            "405",
+            "406"
+          ]
+        },
+        {
+          "id": "libro-4-seccion-4",
+          "kind": "seccion",
+          "label": "Sección Cuarta",
+          "heading": "Disolución, liquidación y extinción de sociedades",
+          "children": [
+            {
+              "id": "libro-4-seccion-4-titulo-1",
+              "kind": "titulo",
+              "label": "Título I",
+              "heading": "Disolución",
+              "articles": [
+                "407",
+                "408",
+                "409",
+                "410",
+                "411",
+                "412"
+              ]
+            },
+            {
+              "id": "libro-4-seccion-4-titulo-2",
+              "kind": "titulo",
+              "label": "Título II",
+              "heading": "Liquidación",
+              "articles": [
+                "413",
+                "414",
+                "415",
+                "416",
+                "417",
+                "418",
+                "419",
+                "420"
+              ]
+            },
+            {
+              "id": "libro-4-seccion-4-titulo-3",
+              "kind": "titulo",
+              "label": "Título III",
+              "heading": "Extinción",
+              "articles": [
+                "421",
+                "422"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "libro-4-seccion-5",
+          "kind": "seccion",
+          "label": "Sección Quinta",
+          "heading": "Sociedades irregulares",
+          "articles": [
+            "423",
+            "424",
+            "425",
+            "426",
+            "427",
+            "428",
+            "429",
+            "430",
+            "431",
+            "432"
+          ]
+        },
+        {
+          "id": "libro-4-seccion-6",
+          "kind": "seccion",
+          "label": "Sección Sexta",
+          "heading": "Registro",
+          "articles": [
+            "433",
+            "434",
+            "435",
+            "436",
+            "437"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "libro-5",
+      "kind": "libro",
+      "label": "Libro Quinto",
+      "heading": "Contratos asociativos",
+      "articles": [
+        "438",
+        "439",
+        "440",
+        "441",
+        "442",
+        "443",
+        "444",
+        "445",
+        "446",
+        "447",
+        "448"
+      ]
+    },
+    {
+      "id": "disposiciones-finales",
+      "kind": "disposiciones",
+      "heading": "Disposiciones finales",
+      "disposiciones": [
+        "disposicion-final-1",
+        "disposicion-final-2",
+        "disposicion-final-3",
+        "disposicion-final-4",
+        "disposicion-final-5",
+        "disposicion-final-6",
+        "disposicion-final-7",
+        "disposicion-final-8",
+        "disposicion-final-9"
+      ]
+    },
+    {
+      "id": "disposiciones-transitorias",
+      "kind": "disposiciones",
+      "heading": "Disposiciones transitorias",
+      "disposiciones": [
+        "disposicion-transitoria-1",
+        "disposicion-transitoria-2",
+        "disposicion-transitoria-3",
+        "disposicion-transitoria-4",
+        "disposicion-transitoria-5",
+        "disposicion-transitoria-6",
+        "disposicion-transitoria-7",
+        "disposicion-transitoria-8",
+        "disposicion-transitoria-9",
+        "disposicion-transitoria-10",
+        "disposicion-transitoria-11"
+      ]
+    }
+  ]
+}

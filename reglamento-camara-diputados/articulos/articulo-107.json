@@ -1,0 +1,84 @@
+{
+  "id": "art-107",
+  "label": "Artículo 107",
+  "heading": {
+    "text": "Derecho de iniciativa de los diputados",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "El derecho de iniciativa de los diputados se ejerce a través de los grupos parlamentarios. Las proposiciones de ley o de resolución legislativa se presentan con el respaldo de no menos de cinco de sus miembros. En caso de que, por renuncias o expulsiones, el grupo parlamentario reduzca a menos de cinco el número de sus integrantes, se presentan con la firma de no menos de la mitad de sus miembros. En ambos casos, el vocero o quien lo reemplace debe certificar dicho respaldo.",
+        "Las proposiciones legislativas que se presenten deben observar lo siguiente:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-107-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) No pueden contener propuestas de creación ni de aumento de gasto público. Esta regla no afecta el derecho de los diputados de hacer proposiciones en ese sentido durante el debate del Presupuesto General de la República."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-107-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) Deben contener la lista de los beneficiarios. En caso de proposiciones legislativas de amnistía, cuentan con las características del régimen penitenciario de las personas que beneficia."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-107-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "c) No pueden incurrir en copia de otros proyectos u omitir referencias a investigaciones o propuestas normativas realizadas por terceros. Los diputados que incurran en este supuesto son investigados por la Comisión de Ética Parlamentaria."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-107-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2026-06-25",
+        "approx": true,
+        "norm": "original",
+        "text": [
+          "Las proposiciones legislativas que se presenten sin observar estos requisitos son rechazadas de plano por la Mesa Directiva de la Cámara de Diputados o, de ser el caso, por la respectiva comisión ordinaria.",
+          "Similar regla se aplica para las proposiciones legislativas que, por mandato de ley expresa del Congreso de la República, requieran para su presentación de un determinado requisito no señalado en el presente reglamento."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

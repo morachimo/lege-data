@@ -1,0 +1,29 @@
+{
+  "id": "art-122",
+  "label": "Artículo 122",
+  "heading": {
+    "text": "Presunción común a los medios de recepción alternativa",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2001-10-11",
+      "norm": "original",
+      "text": [
+        "Para los efectos de vencimiento de plazos, se presume que los escritos y comunicaciones presentados a través del correo certificado, de los órganos desconcentrados y de las autoridades del Ministerio del Interior, han ingresado en la entidad destinataria en la fecha y hora en que fueron entregados a cualquiera de las dependencias señaladas."
+      ]
+    },
+    {
+      "from": "2008-06-25",
+      "norm": "dleg-1029",
+      "text": [
+        "Para los efectos de vencimiento de plazos, se presume que los escritos y comunicaciones presentados a través del correo certificado, de los órganos desconcentrados y de las autoridades del Ministerio del Interior, han ingresado en la entidad destinataria en la fecha y hora en que fueron entregados a cualquiera de las dependencias señaladas. Cuando se trate de solicitudes sujetas a silencio administrativo positivo, el plazo que dispone la entidad destinataria para resolver se computará desde la fecha de recepción por ésta.",
+        "En el caso que la entidad que reciba no sea la competente para resolver, remitirá los escritos y comunicaciones a la entidad de destino en el término de la distancia, la que informará al administrado de la fecha en que los recibe."
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "133"
+  }
+}

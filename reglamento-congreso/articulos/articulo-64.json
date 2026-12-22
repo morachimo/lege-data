@@ -1,0 +1,23 @@
+{
+  "id": "art-64",
+  "label": "Artículo 64",
+  "heading": {
+    "text": "Rectificación de las votaciones, reconsideraciones y quórum",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-07-27",
+      "norm": "original",
+      "text": [
+        "Cualquier parlamentario puede solicitar que se rectifique la votación solo cuando esta se haya realizado alzando la mano y exista duda sobre su resultado. Para tal efecto, el presidente solicita que los senadores o diputados expresen su voto poniéndose y permaneciendo en pie. Cuando la votación se efectúe mediante el Sistema de Votación Electrónica, no procede la rectificación. En este caso, y por excepción, el presidente puede ordenar que se repita la votación utilizando el procedimiento antes mencionado.",
+        "Las reconsideraciones se presentan por escrito luego de las votaciones y su aprobación requiere el voto de más de la mitad del número legal de miembros de cada cámara.",
+        "No proceden los pedidos de reconsideración sobre una reconsideración previamente votada. No se pueden presentar reconsideraciones después de la aprobación de la dispensa del acta o de la aprobación del acta por el respectivo órgano parlamentario.",
+        "Al inicio de cada sesión y después de pasar lista, el presidente informa al Pleno el quórum legal de la sesión.",
+        "Cuando el resultado de una votación sea inferior al quórum establecido, el presidente queda autorizado para volver a someter el tema a votación el mismo día, sin necesidad de que sea tramitado con reconsideración y continúa la sesión con el debate de otros asuntos."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

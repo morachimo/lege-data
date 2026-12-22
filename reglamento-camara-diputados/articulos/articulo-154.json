@@ -1,0 +1,67 @@
+{
+  "id": "art-154",
+  "label": "Artículo 154",
+  "heading": {
+    "text": "Interpelación de los miembros del Consejo de Ministros",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "El procedimiento de interpelación al Consejo de Ministros en pleno o a cualquiera de los ministros se desarrolla de acuerdo con las siguientes reglas:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-154-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) El pedido de interpelación se formula mediante moción de orden del día, firmada por no menos del 15 % del número legal de diputados, y es acompañada del respectivo pliego interpelatorio. Tiene preferencia en el orden del día y es vista antes que cualquier otra moción pendiente en la agenda."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-154-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) Para la admisión de la moción de interpelación se requiere el voto de por lo menos un tercio de los diputados hábiles. La votación se efectúa indefectiblemente en la siguiente sesión a aquella en que se dio cuenta de la moción."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-154-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "c) El Pleno de la Cámara de Diputados acuerda el día y la hora para que los ministros contesten la interpelación, lo que se les comunica con anticipación, acompañando el pliego respectivo. La interpelación no puede realizarse, en ningún caso, antes del tercer día siguiente a la votación ni después del décimo. Si fuera necesario, se cita para este efecto a una sesión especial."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

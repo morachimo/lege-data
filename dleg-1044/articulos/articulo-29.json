@@ -1,0 +1,72 @@
+{
+  "id": "art-29",
+  "label": "Artículo 29",
+  "heading": {
+    "text": "Requisitos de la denuncia de parte",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2008-07-26",
+      "norm": "original",
+      "text": [
+        "La denuncia de parte que imputa la realización de actos de competencia desleal, deberá contener:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-29-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "a) Nombre, denominación o razón social del denunciante, su domicilio y los poderes correspondientes, de ser el caso;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-29-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "b) Indicios razonables de la presunta existencia de uno o más actos de competencia desleal;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-29-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "c) Identificación de los presuntos responsables, siempre que sea posible; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-29-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "d) El comprobante de pago de la tasa por derecho de tramitación del procedimiento sancionador."
+          ]
+        }
+      ]
+    }
+  ]
+}

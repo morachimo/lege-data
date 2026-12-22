@@ -1,0 +1,45 @@
+{
+  "id": "art-33",
+  "label": "Artículo 33",
+  "heading": {
+    "text": "Procedimiento de evaluación previa con silencio positivo",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2001-10-11",
+      "norm": "original",
+      "text": [
+        "Los procedimientos de evaluación previa están sujetos a silencio positivo, cuando se trate de algunos de los siguientes supuestos:",
+        "1. Solicitudes cuya estimación habilite para el ejercicio de derechos preexistentes, salvo que mediante ella se transfiera facultades de la administración pública o que habilite para realizar actividades que se agoten instantáneamente en su ejercicio.",
+        "2. Recursos destinados a cuestionar la desestimación de una solicitud cuando el particular haya optado por la aplicación del silencio administrativo negativo.",
+        "3. Procedimientos en los cuales la trascendencia de la decisión final no pueda repercutir directamente en administrados distintos del peticionario, mediante la limitación, perjuicio o afectación a sus intereses o derechos legítimos.",
+        "4. Todos los otros procedimientos a instancia de parte no sujetos al silencio negativo taxativo contemplado en el artículo siguiente, salvo los procedimientos de petición graciable y de consulta que se rigen por su regulación específica."
+      ]
+    },
+    {
+      "from": "2008-01-04",
+      "norm": "ley-29060",
+      "text": [],
+      "note": "La Ley del Silencio Administrativo (Ley 29060) derogó este artículo y reguló la materia hasta el 21 de diciembre de 2016."
+    },
+    {
+      "from": "2016-12-22",
+      "norm": "dleg-1272",
+      "text": [
+        "33.1 Los procedimientos de evaluación previa están sujetos a silencio positivo, cuando se trate de algunos de los siguientes supuestos:",
+        "1.- Todos los procedimientos a instancia de parte no sujetos al silencio administrativo negativo taxativo contemplado en el artículo 34.",
+        "2.- Recursos destinados a cuestionar la desestimación de una solicitud cuando el particular haya optado por la aplicación del silencio administrativo negativo.",
+        "33.2 Como constancia de la aplicación del silencio positivo de la solicitud del administrado, basta la copia del escrito o del formato presentado conteniendo el sello oficial de recepción, sin observaciones e indicando el número de registro de la solicitud, fecha, hora y firma del agente receptor. En el caso de procedimientos administrativos electrónicos, basta el correo electrónico que deja constancia del envío de la solicitud.",
+        "33.3 La Presidencia del Consejo de Ministros se encuentra facultada para determinar los procedimientos sujetos a silencio positivo. Dicha calificación será de obligatoria adopción, a partir del día siguiente de su publicación en el diario oficial, sin necesidad de actualización previa del Texto Único de Procedimientos Administrativos por las entidades, sin perjuicio de lo establecido en el numeral 38.7 del artículo 38.",
+        "33.4 Los procedimientos de petición graciable y de consulta se rigen por su regulación específica."
+      ],
+      "note": "El Decreto Legislativo 1272 derogó la Ley 29060 y devolvió el silencio administrativo positivo a esta ley.",
+      "checked": "2026-12-22"
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "35"
+  }
+}

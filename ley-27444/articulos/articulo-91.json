@@ -1,0 +1,40 @@
+{
+  "id": "art-91",
+  "label": "Artículo 91",
+  "heading": {
+    "text": "Consecuencias de la no abstención",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-91-inc-1",
+      "label": "Numeral 91.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "91.1 La participación de la autoridad en el que concurra cualquiera de las causales de abstención, no implica necesariamente la invalidez de los actos administrativos en que haya intervenido, salvo en el caso en que resulte evidente la imparcialidad o arbitrariedad manifiesta o que hubiera ocasionado indefensión al administrado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-91-inc-2",
+      "label": "Numeral 91.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "91.2 Sin perjuicio de ello, el superior jerárquico dispone el inicio de las acciones de responsabilidad administrativa, civil o penal contra la autoridad que no se hubiese abstenido de intervenir, conociendo la existencia de la causal."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "102"
+  }
+}

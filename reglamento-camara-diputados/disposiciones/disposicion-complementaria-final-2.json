@@ -1,0 +1,20 @@
+{
+  "id": "disposicion-complementaria-final-2",
+  "label": "Segunda disposición complementaria final",
+  "heading": {
+    "text": "Referencias al Congreso de la República unicameral",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "En toda disposición legal en la que se haga mención al Congreso de la República unicameral, debe entenderse que dicha referencia corresponde a la Cámara de Diputados cuando se trate de materias de su competencia constitucional."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

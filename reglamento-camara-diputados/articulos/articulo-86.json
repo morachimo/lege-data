@@ -1,0 +1,20 @@
+{
+  "id": "art-86",
+  "label": "Artículo 86",
+  "heading": {
+    "text": "Empate y voto dirimente",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "Cuando haya empate en las votaciones, el presidente puede disponer una nueva votación, la cual se realiza necesariamente en la misma sesión. Excepcionalmente, o si persiste el empate en la segunda votación, el presidente dirime."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

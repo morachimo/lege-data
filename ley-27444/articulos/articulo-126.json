@@ -1,0 +1,100 @@
+{
+  "id": "art-126",
+  "label": "Artículo 126",
+  "heading": {
+    "text": "Subsanación documental",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-126-inc-1",
+      "label": "Numeral 126.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "126.1 Ingresado el escrito o formulada la subsanación debidamente, se considera recibido a partir del documento inicial, salvo que el procedimiento confiera prioridad registral o se trate de un procedimiento trilateral, en cuyo caso la presentación opera a partir de la subsanación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-126-inc-2",
+      "label": "Numeral 126.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "126.2 Si el administrado subsanara oportunamente las omisiones o defectos indicados por la entidad, y el escrito o formulario fuera objetado nuevamente debido a presuntos nuevos defectos, o a omisiones existentes desde el escrito inicial, el solicitante puede, alternativa o complementariamente, presentar queja ante el superior, o corregir sus documentos conforme a las nuevas indicaciones del funcionario."
+          ]
+        },
+        {
+          "from": "2014-07-13",
+          "norm": "ley-30230",
+          "text": [
+            "126.2 Las entidades de la Administración Pública se encuentran obligadas a realizar una revisión integral del cumplimiento de todos los requisitos de las solicitudes que presentan los administrados y, en una sola oportunidad, formular todas las observaciones que correspondan.",
+            "Sin perjuicio de lo señalado en el párrafo precedente, la entidad mantiene la facultad de requerir única y exclusivamente la subsanación de aquellos requisitos que no hayan sido subsanados por el administrado o cuya subsanación no resulte satisfactoria, de conformidad con lo dispuesto por la norma correspondiente. En ningún caso la entidad podrá realizar nuevas observaciones invocando la facultad señalada en el presente párrafo."
+          ],
+          "status": "replaced"
+        },
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "126.2 Las entidades de la Administración Pública se encuentran obligadas a realizar una revisión integral del cumplimiento de todos los requisitos de las solicitudes que presentan los administrados y, en una sola oportunidad y en un solo documento, formular todas las observaciones y los requerimientos que correspondan.",
+            "Sin perjuicio de lo señalado en el párrafo precedente, la entidad mantiene la facultad de requerir única y exclusivamente la subsanación de aquellos requisitos que no hayan sido subsanados por el administrado o cuya subsanación no resulte satisfactoria, de conformidad con lo dispuesto por la norma correspondiente. En ningún caso la entidad podrá realizar nuevas observaciones invocando la facultad señalada en el presente párrafo."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-126-inc-3",
+      "label": "Numeral 126.3",
+      "versions": [
+        {
+          "from": "2014-07-13",
+          "norm": "ley-30230",
+          "text": [
+            "126.3 El incumplimiento de esta obligación constituye una falta administrativa sancionable de conformidad con lo dispuesto por el artículo 239 de la Ley 27444, Ley del Procedimiento Administrativo General."
+          ]
+        },
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "126.3 El incumplimiento de esta obligación constituye una falta administrativa sancionable de conformidad con lo dispuesto por el artículo 239."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-126-inc-4",
+      "label": "Numeral 126.4",
+      "versions": [
+        {
+          "from": "2014-07-13",
+          "norm": "ley-30230",
+          "text": [
+            "126.4 Sin perjuicio de lo anterior, el incumplimiento de esta obligación también constituye una barrera burocrática ilegal, siendo aplicables las sanciones establecidas en el artículo 26 BIS del Decreto Ley 25868, Ley de Organización y Funciones del Instituto Nacional de Defensa de la Competencia y de la Protección de la Propiedad Intelectual - INDECOPI. Ello, sin perjuicio de la obligación del administrado de subsanar las observaciones formuladas."
+          ]
+        },
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "126.4 Sin perjuicio de lo anterior, el incumplimiento de esta obligación también constituye una barrera burocrática ilegal, siendo aplicables las sanciones establecidas en la normativa sobre prevención y eliminación de barreras burocráticas. Ello, sin perjuicio de la obligación del administrado de subsanar las observaciones formuladas."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "137"
+  }
+}

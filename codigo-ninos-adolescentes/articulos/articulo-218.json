@@ -1,0 +1,52 @@
+{
+  "id": "art-218",
+  "label": "Artículo 218",
+  "heading": {
+    "text": "Absolución",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2000-08-08",
+      "norm": "original",
+      "text": [
+        "El Juez dictará sentencia absolutoria cuando:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-218-inc-a",
+      "label": "Inciso a",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "a) No esté plenamente probada la participación del adolescente en el acto infractor; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-218-inc-b",
+      "label": "Inciso b",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "b) Los hechos no constituyan una infracción a la ley penal. Si el adolescente estuviera interno, ordenará su libertad inmediata y será entregado a sus padres o responsables o, a falta de éstos, a una Institución de Defensa."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "El Decreto Legislativo 1348 derogó este artículo, pero se sigue aplicando hasta que el Código de Responsabilidad Penal de Adolescentes llegue a cada distrito judicial, entre junio de 2027 y agosto de 2032."
+    }
+  ]
+}

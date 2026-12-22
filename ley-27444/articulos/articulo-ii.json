@@ -1,0 +1,81 @@
+{
+  "id": "art-ii",
+  "label": "Artículo II",
+  "heading": {
+    "text": "Contenido",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-ii-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "1. La presente Ley regula las actuaciones de la función administrativa del Estado y el procedimiento administrativo común desarrollados en las entidades."
+          ]
+        },
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "1. La presente Ley contiene normas comunes para las actuaciones de la función administrativa del Estado y, regula todos los procedimientos administrativos desarrollados en las entidades, incluyendo los procedimientos especiales."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-ii-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "2. Los procedimientos especiales creados y regulados como tales por ley expresa, atendiendo a la singularidad de la materia, se rigen supletoriamente por la presente Ley en aquellos aspectos no previstos y en los que no son tratados expresamente de modo distinto."
+          ]
+        },
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "2. Las leyes que crean y regulan los procedimientos especiales no podrán imponer condiciones menos favorables a los administrados que las previstas en la presente Ley."
+          ],
+          "status": "replaced",
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-ii-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "3. Las autoridades administrativas al reglamentar los procedimientos especiales, cumplirán con seguir los principios administrativos, así como los derechos y deberes de los sujetos del procedimiento, establecidos en la presente Ley."
+          ]
+        },
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "3. Las autoridades administrativas, al reglamentar los procedimientos especiales, cumplirán con seguir los principios administrativos, así como los derechos y deberes de los sujetos del procedimiento, establecidos en la presente Ley."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "En los procedimientos ante la Sunat, el Tribunal Fiscal y otras administraciones tributarias, esta ley solo se aplica de manera supletoria, y los numerales 1 y 2 de este artículo no se aplican (Decreto Legislativo 1311, quinta disposición complementaria final)."
+    }
+  ]
+}

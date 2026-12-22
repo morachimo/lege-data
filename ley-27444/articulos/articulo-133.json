@@ -1,0 +1,40 @@
+{
+  "id": "art-133",
+  "label": "Artículo 133",
+  "heading": {
+    "text": "Inicio de cómputo",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-133-inc-1",
+      "label": "Numeral 133.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "133.1 El plazo expresado en días es contado a partir del día hábil siguiente de aquel en que se practique la notificación o la publicación del acto, salvo que éste señale una fecha posterior, o que sea necesario efectuar publicaciones sucesivas, en cuyo caso el cómputo es iniciado a partir de la última."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-133-inc-2",
+      "label": "Numeral 133.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "133.2 El plazo expresado en meses o años es contado a partir de la notificación o de la publicación del respectivo acto, salvo que éste disponga fecha posterior."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "144"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "art-155",
+  "label": "Artículo 155",
+  "heading": {
+    "text": "Modelos de escritos recurrentes",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-155-inc-1",
+      "label": "Numeral 155.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "155.1 A título informativo, las entidades ponen a disposición de los administrados modelos de los escritos de empleo más recurrente en sus servicios."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-155-inc-2",
+      "label": "Numeral 155.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "155.2 En ningún caso se considera obligatoria la sujeción a estos modelos, ni su empleo puede ocasionar consecuencias adversas para quien los utilice."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "166"
+  }
+}

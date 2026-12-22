@@ -1,0 +1,119 @@
+{
+  "id": "art-41",
+  "label": "Artículo 41",
+  "heading": {
+    "text": "Comunicación pública permitida sin autorización ni pago",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1996-05-24",
+      "norm": "original",
+      "text": [
+        "Las obras del ingenio protegidas por la presente ley podrán ser comunicadas lícitamente, sin necesidad de la autorización del autor ni el pago de remuneración alguna, en los casos siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-41-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "a. Cuando se realicen en un ámbito exclusivamente doméstico, siempre que no exista un interés económico, directo o indirecto y que la comunicación no fuere deliberadamente propalada al exterior, en todo o en parte, por cualquier medio."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-41-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "b. Las efectuadas en el curso de actos oficiales o ceremonias religiosas, de pequeños fragmentos musicales o de partes de obras de música, siempre que el público pueda asistir a ellos gratuitamente y ninguno de los participantes en el acto perciba una remuneración específica por su interpretación o ejecución en dicho acto."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-41-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "c. Las verificadas con fines exclusivamente didácticos, en el curso de las actividades de una institución de enseñanza por el personal y los estudiantes de tal institución, siempre que la comunicación no persiga fines lucrativos, directos o indirectos, y el público esté compuesto exclusivamente por el personal y estudiantes de la institución o padres o tutores de alumnos y otras personas directamente vinculadas con las actividades de la institución."
+          ]
+        },
+        {
+          "from": "2014-12-04",
+          "norm": "ley-30276",
+          "text": [
+            "c. Las verificadas con fines exclusivamente didácticos, en el curso de las actividades de una institución de enseñanza por el personal y los estudiantes de tal institución, siempre que la comunicación no persiga fines lucrativos, directos o indirectos, y el público esté compuesto exclusivamente por el personal y estudiantes de la institución o padres o tutores de alumnos y otras personas directamente vinculadas con las actividades de la institución. En caso de que la comunicación, comprendida la puesta a disposición, verse sobre obras reproducidas en virtud de lo establecido en el inciso a del artículo 43 de la presente ley, el público deberá estar limitado al personal y estudiantes de la institución de enseñanza."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-41-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "d. Las que se realicen dentro de establecimientos de comercio, para los fines demostrativos de la clientela, de equipos receptores, reproductores u otros similares o para la venta de los soportes sonoros o audiovisuales que contienen las obras, siempre y cuando la comunicación no fuere deliberadamente propalada al exterior, en todo o en parte."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-41-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "e. Las realizadas como indispensables para llevar a cabo una prueba judicial o administrativa."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-41-inc-f",
+      "label": "Literal f",
+      "versions": [
+        {
+          "from": "2021-01-31",
+          "norm": "ley-31117",
+          "text": [
+            "f) La comunicación pública electrónica por medios alámbricos o inalámbricos de las obras del ingenio publicadas o puestas a disposición del público por cualquier medio, así como su puesta a disposición de manera tal que los beneficiarios puedan acceder a dichas obras desde el lugar y en el momento que cada uno de ellos elija, por parte de una entidad autorizada, con la finalidad de facilitar la disponibilidad de ejemplares en formato accesible de dichas obras en favor exclusivo de los beneficiarios; siempre que las obras cuya disponibilidad se facilita estén expresadas en forma de texto, notación o ilustración, o en forma de audiolibros; que estas hayan sido convertidas a formatos accesibles; se haya accedido a dichas obras en forma legal; y que la comunicación pública electrónica o la puesta a disposición no persigan fines lucrativos directos ni indirectos."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-41-inc-g",
+      "label": "Literal g",
+      "versions": [
+        {
+          "from": "2021-01-31",
+          "norm": "ley-31117",
+          "text": [
+            "g) La representación o ejecución pública de las obras del ingenio publicadas o puestas a disposición del público por cualquier medio, para facilitar el acceso a dichas obras por los beneficiarios; siempre que las obras cuyo acceso se facilita estén expresadas en forma de texto, notación o ilustración, o en forma de audiolibros; se haya accedido a estas en forma legal; que el acto de representación o ejecución pública no persiga fines lucrativos, directos ni indirectos y que el público esté compuesto exclusivamente por los beneficiarios, personal a cargo de su cuidado o atención y personal perteneciente a entidades a cargo de su cuidado o atención."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

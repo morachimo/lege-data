@@ -1,0 +1,105 @@
+{
+  "id": "art-161",
+  "label": "Artículo 161",
+  "heading": {
+    "text": "Impedimentos",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1998-01-01",
+      "norm": "original",
+      "text": [
+        "No pueden ser directores:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-161-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "1. Los incapaces;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-161-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "2. Los quebrados;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-161-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "3. Los que por razón de su cargo o funciones estén impedidos de ejercer el comercio;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-161-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "4. Los funcionarios y empleados de la administración pública y de las entidades del sector empresarial en que el Estado tenga el control y cuyas funciones tengan relación con las actividades de la sociedad, salvo que ésta sea una Empresa del Estado de Derecho Público o Privado, o la participación del Estado en la empresa sea mayoritaria;"
+          ]
+        },
+        {
+          "from": "1998-03-12",
+          "norm": "ley-26931",
+          "text": [
+            "4. Los Funcionarios y Servidores Públicos, que presten servicios en entidades públicas cuyas funciones estuvieran directamente vinculadas al sector económico en el que la sociedad desarrolla su actividad empresarial, salvo que representen la participación del Estado en dichas sociedades."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-161-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "5. Los que tengan pleito pendiente con la sociedad en calidad de demandantes o estén sujetos a acción social de responsabilidad iniciada por la sociedad y los que estén impedidos por mandato de una medida cautelar dictada por la autoridad judicial o arbitral; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-161-inc-6",
+      "label": "Numeral 6",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "6. Los que sean directores, administradores, representantes legales o apoderados de sociedades o socios de sociedades de personas que tuvieran en forma permanente intereses opuestos a los de la sociedad o que personalmente tengan con ella oposición permanente."
+          ]
+        }
+      ]
+    }
+  ]
+}

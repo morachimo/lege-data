@@ -1,0 +1,29 @@
+{
+  "id": "art-43",
+  "label": "Artículo 43",
+  "heading": {
+    "text": "Plazos de prescripción",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1996-04-22",
+      "norm": "original",
+      "text": [
+        "La acción de la Administración Tributaria para determinar la deuda tributaria, así como la acción para exigir su pago y aplicar sanciones prescribe a los cuatro (4) años, y a los seis (6) años para quienes no hayan presentado la declaración respectiva.",
+        "Dichas acciones prescriben a los diez (10) años cuando el Agente de retención o percepción no ha pagado el tributo retenido o percibido.",
+        "La acción para efectuar la compensación o para solicitar la devolución prescribe a los cuatro (4) años."
+      ]
+    },
+    {
+      "from": "2004-02-06",
+      "norm": "dleg-953",
+      "text": [
+        "La acción de la Administración Tributaria para determinar la obligación tributaria, así como la acción para exigir su pago y aplicar sanciones prescribe a los cuatro (4) años, y a los seis (6) años para quienes no hayan presentado la declaración respectiva.",
+        "Dichas acciones prescriben a los diez (10) años cuando el Agente de retención o percepción no ha pagado el tributo retenido o percibido.",
+        "La acción para solicitar o efectuar la compensación, así como para solicitar la devolución prescribe a los cuatro (4) años."
+      ]
+    }
+  ]
+}

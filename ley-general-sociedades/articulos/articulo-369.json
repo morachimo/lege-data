@@ -1,0 +1,59 @@
+{
+  "id": "art-369",
+  "label": "Artículo 369",
+  "heading": {
+    "text": "Definición de bloques patrimoniales",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1998-01-01",
+      "norm": "original",
+      "text": [
+        "Para los efectos de este Título, se entiende por bloque patrimonial:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-369-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "1. Un activo o un conjunto de activos de la sociedad escindida;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-369-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "2. El conjunto de uno o más activos y uno o más pasivos de la sociedad escindida; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-369-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "3. Un fondo empresarial"
+          ]
+        }
+      ]
+    }
+  ]
+}

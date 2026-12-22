@@ -1,0 +1,58 @@
+{
+  "id": "art-102",
+  "label": "Artículo 102",
+  "heading": {
+    "text": "Cuándo puede el autor resolver el contrato",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1996-05-24",
+      "norm": "original",
+      "text": [
+        "El autor tiene el derecho irrenunciable de dar por resuelto el contrato de edición:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-102-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "a. Si el editor no cumple con editar y publicar la obra dentro del plazo pactado y si éste no se fijó, dentro de un máximo de seis meses, a partir de la entrega del ejemplar original al editor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-102-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "b. Si estando facultado el editor para publicar más de una edición y, habiéndose agotado los ejemplares para la venta, no procede a publicar una nueva, dentro de los dos meses, salvo pacto en contrario. Se considera agotada una edición, cuando se ha vendido el noventicinco por ciento (95%) de los ejemplares de ella."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-102-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1996-05-24",
+        "norm": "original",
+        "text": [
+          "En todos los casos de resolución por incumplimiento del editor, el autor quedará liberado de devolver los anticipos que hubiese recibido de aquél, sin perjuicio del derecho de iniciarle las acciones a que hubiere lugar."
+        ]
+      }
+    ]
+  }
+}

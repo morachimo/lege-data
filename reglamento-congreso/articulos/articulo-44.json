@@ -1,0 +1,63 @@
+{
+  "id": "art-44",
+  "label": "Artículo 44",
+  "heading": {
+    "text": "Periodo ordinario de sesiones",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-07-27",
+      "norm": "original",
+      "text": [
+        "El periodo anual de sesiones está conformado por dos periodos ordinarios de sesiones o legislaturas, los cuales tienen los siguientes plazos:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-44-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "a) Primer periodo ordinario de sesiones (primera legislatura): inicia el 27 de julio y termina el 15 de diciembre."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-44-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "b) Segundo periodo ordinario de sesiones (segunda legislatura): inicia el 1 de marzo y termina el 15 de junio."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-44-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2026-07-27",
+        "norm": "original",
+        "text": [
+          "El presidente del Congreso está facultado para ampliar cualquiera de las legislaturas, siempre que la convocatoria sea con agenda fija. La ampliación de la legislatura también debe ser convocada si lo solicita por lo menos la mitad más uno de los miembros del número legal de cada cámara."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

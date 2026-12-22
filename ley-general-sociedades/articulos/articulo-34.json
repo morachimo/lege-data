@@ -1,0 +1,46 @@
+{
+  "id": "art-34",
+  "label": "Artículo 34",
+  "heading": {
+    "text": "Improcedencia de la nulidad",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1998-01-01",
+      "norm": "original",
+      "text": [
+        "No obstante lo indicado en el artículo anterior, la nulidad del pacto social no puede ser declarada:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-34-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "1. Cuando la causa de ella ha sido eliminada por efecto de una modificación del pacto social o del estatuto realizada con las formalidades exigidas por la ley, o,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-34-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "2. Cuando las estipulaciones omitidas pueden ser suplidas por normas legales vigentes y aquéllas no han sido condición esencial para la celebración del pacto social o del estatuto, de modo que éstos pueden subsistir sin ellas."
+          ]
+        }
+      ]
+    }
+  ]
+}

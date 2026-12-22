@@ -1,0 +1,135 @@
+{
+  "id": "art-238",
+  "label": "Artículo 238",
+  "heading": {
+    "text": "Disposiciones Generales",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-238-inc-1",
+      "label": "Numeral 238.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "238.1 Los administrados tendrán derecho a ser indemnizados por las entidades de toda lesión que sufran en cualquiera de sus bienes y derechos, salvo en casos de fuerza mayor, siempre que el perjuicio sea consecuencia del funcionamiento de la administración."
+          ]
+        },
+        {
+          "from": "2008-06-25",
+          "norm": "dleg-1029",
+          "text": [
+            "238.1 Sin perjuicio de las responsabilidades previstas en el derecho común y en las leyes especiales, las entidades son patrimonialmente responsables frente a los administrados por los daños directos e inmediatos causados por los actos de la administración o los servicios públicos directamente prestados por aquéllas."
+          ],
+          "status": "replaced"
+        }
+      ]
+    },
+    {
+      "id": "art-238-inc-2",
+      "label": "Numeral 238.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "238.2 La declaratoria de nulidad de un acto administrativo en sede administrativa o por resolución judicial no presupone necesariamente derecho a la indemnización."
+          ]
+        },
+        {
+          "from": "2008-06-25",
+          "norm": "dleg-1029",
+          "text": [
+            "238.2 En los casos del numeral anterior, no hay lugar a la reparación por parte de la Administración, cuando el daño fuera consecuencia de caso fortuito o fuerza mayor, de hecho determinante del administrado damnificado o de tercero.",
+            "Tampoco hay lugar a reparación cuando la entidad hubiere actuado razonable y proporcionalmente en defensa de la vida, integridad o los bienes de las personas o en salvaguarda de los bienes públicos o cuando se trate de daños que el administrado tiene el deber jurídico de soportar de acuerdo con el ordenamiento jurídico y las circunstancias."
+          ],
+          "status": "replaced",
+          "note": "El contenido anterior de este numeral pasó al numeral 238.3."
+        }
+      ]
+    },
+    {
+      "id": "art-238-inc-3",
+      "label": "Numeral 238.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "238.3 El daño alegado debe ser efectivo, valuable económicamente e individualizado con relación a un administrado o grupo de ellos."
+          ]
+        },
+        {
+          "from": "2008-06-25",
+          "norm": "dleg-1029",
+          "text": [
+            "238.3 La declaratoria de nulidad de un acto administrativo en sede administrativa o por resolución judicial no presupone necesariamente derecho a la indemnización."
+          ],
+          "status": "replaced",
+          "note": "El contenido anterior de este numeral pasó al numeral 238.4."
+        }
+      ]
+    },
+    {
+      "id": "art-238-inc-4",
+      "label": "Numeral 238.4",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "238.4 Sólo será indemnizable el perjuicio producido al administrado proveniente de daños que éste no tenga el deber jurídico de soportar de acuerdo con la ley."
+          ]
+        },
+        {
+          "from": "2008-06-25",
+          "norm": "dleg-1029",
+          "text": [
+            "238.4 El daño alegado debe ser efectivo, valuable económicamente e individualizado con relación a un administrado o grupo de ellos."
+          ],
+          "status": "replaced"
+        }
+      ]
+    },
+    {
+      "id": "art-238-inc-5",
+      "label": "Numeral 238.5",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "238.5 La cuantía de la indemnización incluirá los intereses legales y se calculará con referencia al día en que el perjuicio se produjo."
+          ]
+        },
+        {
+          "from": "2008-06-25",
+          "norm": "dleg-1029",
+          "text": [
+            "238.5 La indemnización comprende el daño directo e inmediato y las demás consecuencias que se deriven de la acción u comisión generadora del daño, incluyendo el lucro cesante, el daño a la persona y el daño moral."
+          ],
+          "status": "replaced"
+        }
+      ]
+    },
+    {
+      "id": "art-238-inc-6",
+      "label": "Numeral 238.6",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "238.6 Cuando la entidad indemnice a los administrados, podrá repetir judicialmente de autoridades y demás personal a su servicio la responsabilidad en que hubieran incurrido, tomando en cuenta la existencia o no de intencionalidad, la responsabilidad profesional del personal involucrado y su relación con la producción del perjuicio. Sin embargo, la entidad podrá acordar con el responsable el reembolso de lo indemnizado, aprobando dicho acuerdo mediante resolución."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "260"
+  }
+}

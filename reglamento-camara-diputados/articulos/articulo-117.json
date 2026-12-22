@@ -1,0 +1,127 @@
+{
+  "id": "art-117",
+  "label": "Artículo 117",
+  "heading": {
+    "text": "Proposiciones sobre beneficios, exoneraciones tributarias y tratamiento tributario especial en determinada zona del país",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "El procedimiento para la aprobación de proposiciones legislativas sobre beneficios, exoneraciones tributarias y tratamiento tributario especial en determinada zona del país se rige por las siguientes reglas:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-117-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) Las proposiciones legislativas deben cumplir con los requisitos especiales establecidos en el Código Tributario."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-117-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) La proposición legislativa debe señalar de manera clara y detallada el objetivo; el ámbito geográfico, cuando se refiera al tratamiento tributario especial en determinada zona del país; los beneficiarios; los indicadores y cualquier otra información que permita evaluar el impacto de la exoneración, incentivo o beneficio tributario, así como el plazo de vigencia, el cual no puede exceder de aquel señalado por el Código Tributario."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-117-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "c) Para la aprobación de la propuesta legislativa en la comisión dictaminadora se requiere informe previo del Ministerio de Economía y Finanzas, aun cuando la iniciativa haya sido presentada por el Poder Ejecutivo, conforme a las reglas establecidas en el presente reglamento sobre asistencia de los órganos competentes especializados a las comisiones."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-117-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "d) Es necesaria la participación del ministro de Economía y Finanzas en el debate del Pleno de la Cámara para aclarar cualquier aspecto de la propuesta legislativa contenida en el dictamen."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-117-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "e) La aprobación en el Pleno de las proposiciones legislativas de índole tributaria referidas a beneficios o exoneraciones requieren la votación favorable de más de la mitad del número legal de miembros de la Cámara de Diputados."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-117-inc-f",
+      "label": "Literal f",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "f) La aprobación en el Pleno de las proposiciones legislativas de índole tributaria referidas a establecer selectiva y temporalmente un tratamiento tributario especial en determinada zona del país requiere de una votación favorable de los dos tercios del número legal de miembros de la Cámara de Diputados."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-117-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2026-06-25",
+        "approx": true,
+        "norm": "original",
+        "text": [
+          "Estas reglas se aplican también para las propuestas legislativas de modificación o derogación de leyes referidas a beneficios o exoneraciones tributarias y tratamiento tributario especial en determinada zona del país."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

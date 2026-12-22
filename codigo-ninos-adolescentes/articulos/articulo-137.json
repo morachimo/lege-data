@@ -1,0 +1,111 @@
+{
+  "id": "art-137",
+  "label": "Artículo 137",
+  "heading": {
+    "text": "Atribuciones del Juez",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2000-08-08",
+      "norm": "original",
+      "text": [
+        "Corresponde al Juez de Familia:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-137-inc-a",
+      "label": "Inciso a",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "a) Resolver los procesos en materias de contenido civil, tutelar y de infracciones, en los que interviene según su competencia;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-137-inc-b",
+      "label": "Inciso b",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "b) Hacer uso de las medidas cautelares y coercitivas durante el proceso y en su etapa de ejecución, requiriendo el apoyo policial si fuere el caso;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-137-inc-c",
+      "label": "Inciso c",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "c) Disponer las medidas socio - educativas y de protección en favor del niño o adolescente, según sea el caso;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-137-inc-d",
+      "label": "Inciso d",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "d) Remitir al Registro del Adolescente Infractor de la Corte Superior, sede del Juzgado, copia de la resolución que dispone la medida socio- educativa;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-137-inc-e",
+      "label": "Inciso e",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "e) Aplicar sanciones sobre las contravenciones a los derechos del niño y del adolescente. La sanción podrá ser hasta de diez Unidades de Referencia Procesal; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-137-inc-f",
+      "label": "Inciso f",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "f) Cumplir las demás funciones señaladas en este Código y otras leyes."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-137-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2000-08-08",
+        "norm": "original",
+        "text": [
+          "El Juez está facultado para fijar la pensión de alimentos, dentro del mismo proceso, en los casos de litigios por Patria Potestad, Tenencia y Régimen de Visitas."
+        ]
+      }
+    ]
+  }
+}

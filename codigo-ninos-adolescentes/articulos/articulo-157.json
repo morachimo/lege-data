@@ -1,0 +1,72 @@
+{
+  "id": "art-157",
+  "label": "Artículo 157",
+  "heading": {
+    "text": "Funciones",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2000-08-08",
+      "norm": "original",
+      "text": [
+        "Las funciones son:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-157-inc-a",
+      "label": "Inciso a",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "a) Investigar los casos de incumplimiento de los deberes de asistencia familiar;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-157-inc-b",
+      "label": "Inciso b",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "b) Realizar por mandato judicial las investigaciones que le sean solicitadas;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-157-inc-c",
+      "label": "Inciso c",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "c) Ejecutar las órdenes de comparecencia, conducción y detención de adultos dictadas por el Juez y las Salas de Familia, así como efectuar notificaciones judiciales; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-157-inc-d",
+      "label": "Inciso d",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "d) Colaborar con el Juez en la ejecución de sus resoluciones."
+          ]
+        }
+      ]
+    }
+  ]
+}

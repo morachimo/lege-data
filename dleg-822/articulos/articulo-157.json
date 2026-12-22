@@ -1,0 +1,71 @@
+{
+  "id": "art-157",
+  "label": "Artículo 157",
+  "heading": {
+    "text": "Incompatibilidades del Director General",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1996-05-24",
+      "norm": "original",
+      "text": [
+        "El Director General tendrá las siguientes incompatibilidades:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-157-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "a. Ser Director General, o pertenecer al Consejo Directivo o Comité de Vigilancia de otra sociedad de gestión colectiva."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-157-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "b. Ser pariente dentro del cuarto grado de consanguinidad y segundo de afinidad, cónyuge o concubino de los miembros del Consejo Directivo o Comité de Vigilancia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-157-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "c. Ser director artístico, empresario, propietario, socio, representante, funcionario o abogado al servicio de entidades deudoras de la Sociedad o que se hallen en litigio con ellas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-157-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "d. Ser pariente dentro del cuarto grado de consanguinidad, segundo de afinidad, cónyuge o concubino, de los funcionarios de la Oficina de Derechos de Autor o Tribunal del Indecopi."
+          ]
+        }
+      ]
+    }
+  ]
+}

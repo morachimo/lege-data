@@ -1,0 +1,59 @@
+{
+  "id": "art-403",
+  "label": "Artículo 403",
+  "heading": {
+    "text": "Sucursal en el Perú de una sociedad extranjera",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1998-01-01",
+      "norm": "original",
+      "text": [
+        "La sucursal de una sociedad constituida y con domicilio en el extranjero, se establece en el Perú por escritura pública inscrita en el Registro que debe contener cuando menos:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-403-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "1. El certificado de vigencia de la sociedad principal en su país de origen con la constancia de que su pacto social ni su estatuto le impiden establecer sucursales en el extranjero;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-403-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "2. Copia del pacto social y del estatuto o de los instrumentos equivalentes en el país de origen; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-403-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "3. El acuerdo de establecer la sucursal en el Perú, adoptado por el órgano social competente de la sociedad, que indique: el capital que se le asigna para el giro de sus actividades en el país; la declaración de que tales actividades están comprendidas dentro de su objeto social; el lugar del domicilio de la sucursal; la designación de por lo menos un representante legal permanente en el país; los poderes que le confiere; y su sometimiento a las leyes del Perú para responder por las obligaciones que contraiga la sucursal en el país."
+          ]
+        }
+      ]
+    }
+  ]
+}

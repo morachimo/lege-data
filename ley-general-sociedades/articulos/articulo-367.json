@@ -1,0 +1,59 @@
+{
+  "id": "art-367",
+  "label": "Artículo 367",
+  "heading": {
+    "text": "Concepto y formas de escisión",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1998-01-01",
+      "norm": "original",
+      "text": [
+        "Por la escisión una sociedad fracciona su patrimonio en dos o más bloques para transferirlos íntegramente a otras sociedades o para conservar uno de ellos, cumpliendo los requisitos y las formalidades prescritas por esta ley. Puede adoptar alguna de las siguientes formas:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-367-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "1. La división de la totalidad del patrimonio de una sociedad en dos o más bloques patrimoniales, que son transferidos a nuevas sociedades o absorbidos por sociedades ya existentes o ambas cosas a la vez. Esta forma de escisión produce la extinción de la sociedad escindida; o,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-367-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "2. La segregación de uno o más bloques patrimoniales de una sociedad que no se extingue y que los transfiere a una o más sociedades nuevas, o son absorbidos por sociedades existentes o ambas cosas a la vez. La sociedad escindida ajusta su capital en el monto correspondiente."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-367-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1998-01-01",
+        "norm": "original",
+        "text": [
+          "En ambos casos los socios o accionistas de las sociedades escindidas reciben acciones o participaciones como accionistas o socios de las nuevas sociedades o sociedades absorbentes, en su caso."
+        ]
+      }
+    ]
+  }
+}

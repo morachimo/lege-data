@@ -1,0 +1,80 @@
+{
+  "id": "art-28",
+  "label": "Artículo 28",
+  "heading": {
+    "text": "Sistema de sanciones disciplinarias",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-07-27",
+      "norm": "original",
+      "text": [
+        "Las sanciones disciplinarias que impone el Pleno del Congreso o el de las respectivas cámaras a los senadores y a los diputados son las siguientes:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-28-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "a) Amonestación escrita y reservada."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-28-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "b) Amonestación pública, mediante resolución del Congreso o de la cámara correspondiente, la cual es publicada en el diario oficial El Peruano."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-28-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "c) Suspensión en el ejercicio del cargo y descuento de sus haberes desde tres hasta ciento veinte días de legislatura."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-28-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2026-07-27",
+        "norm": "original",
+        "text": [
+          "Las sanciones previstas en este artículo se aplican al senador o diputado que, mediante cualquier acto o conducta, perturbe o afecte el normal desarrollo de cualquiera de las sesiones previstas en el artículo 47. Tratándose de sesiones solemnes a que se refiere el artículo 54, si la perturbación o afectación ocurre durante el acto protocolar, el procedimiento disciplinario se inicia y resuelve inmediatamente después de concluido dicho acto.",
+          "En la determinación precisa de la sanción, quienes la proponen actúan con criterio de razonabilidad y conciencia, constituyendo precedente para ser aplicable en casos similares.",
+          "La aprobación de la sanción propuesta por falta disciplinaria cometida en el Pleno del Congreso requiere del voto favorable de la mayoría simple de cada cámara, contabilizando por separado los votos de los diputados y de los senadores.",
+          "El procedimiento disciplinario aplicable en las sesiones del Pleno del Senado o de la Cámara de Diputados se rige por el reglamento de la respectiva cámara."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

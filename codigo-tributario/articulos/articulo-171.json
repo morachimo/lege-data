@@ -1,0 +1,27 @@
+{
+  "id": "art-171",
+  "label": "Artículo 171",
+  "heading": {
+    "text": "Concurso de infracciones",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1996-04-22",
+      "norm": "original",
+      "text": [
+        "Cuando por un mismo hecho se incurra en más de una infracción, se aplicará la sanción más grave."
+      ]
+    },
+    {
+      "from": "2007-04-01",
+      "norm": "dleg-981",
+      "text": [
+        "La Administración Tributaria ejercerá su facultad de imponer sanciones de acuerdo con los principios de legalidad, tipicidad, non bis in idem, proporcionalidad, no concurrencia de infracciones, y otros principios aplicables."
+      ],
+      "status": "replaced",
+      "heading": "Principios de la potestad sancionadora"
+    }
+  ]
+}

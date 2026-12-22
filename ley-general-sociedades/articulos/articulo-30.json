@@ -1,0 +1,59 @@
+{
+  "id": "art-30",
+  "label": "Artículo 30",
+  "heading": {
+    "text": "Pérdida del aporte antes de su entrega",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1998-01-01",
+      "norm": "original",
+      "text": [
+        "La pérdida del aporte ocurrida antes de su entrega a la sociedad produce los siguientes efectos:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-30-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "1. Si se trata de un bien cierto o individualizado, la obligación del socio aportante se resuelve y la sociedad queda liberada de la contraprestación. El socio aportante queda obligado a indemnizar a la sociedad en el caso que la pérdida del bien le fuese imputable;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-30-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "2. Si se trata de un bien incierto, el aportante no queda liberado de su obligación; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-30-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "3. Si se trata de un bien a ser aportado en uso o usufructo, el aportante puede optar por sustituirlo con otro que preste a la sociedad el mismo beneficio. La sociedad queda obligada a aceptar el bien sustituto salvo que el bien perdido fuese el objeto que se había propuesto explotar. En este último caso, el socio aportante queda obligado a indemnizar a la sociedad si la pérdida del bien le fuese imputable."
+          ]
+        }
+      ]
+    }
+  ]
+}

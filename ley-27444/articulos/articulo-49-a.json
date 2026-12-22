@@ -1,0 +1,30 @@
+{
+  "id": "art-49-a",
+  "label": "Artículo 49-A",
+  "heading": {
+    "text": "Tercerización de actividades",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2016-12-22",
+      "norm": "dleg-1272",
+      "text": [
+        "Todas las actividades vinculadas a los procedimientos administrativos y servicios prestados en exclusividad distintas a la emisión de los actos administrativos o cualquier resolución pueden tercerizarce salvo disposición distinta de la ley."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2018-09-17",
+      "norm": "dleg-1452",
+      "text": [
+        "Todas las actividades vinculadas a las funciones de fiscalización, los procedimientos administrativos y servicios prestados en exclusividad distintas a la emisión de los actos administrativos o cualquier resolución pueden tercerizarse salvo disposición distinta de la ley. Mediante Decreto Supremo refrendado por la Presidencia del Consejo de Ministros se establecen las disposiciones necesarias para la aplicación de esta modalidad."
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "59"
+  }
+}

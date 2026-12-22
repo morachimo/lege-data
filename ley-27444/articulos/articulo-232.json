@@ -1,0 +1,48 @@
+{
+  "id": "art-232",
+  "label": "Artículo 232",
+  "heading": {
+    "text": "Determinación de la responsabilidad",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-232-inc-1",
+      "label": "Numeral 232.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "232.1 Las sanciones administrativas que se impongan al administrado son compatibles con la exigencia de la reposición de la situación alterada por el mismo a su estado anterior, así como con la indemnización por los daños y perjuicios ocasionados, los que serán determinados en el proceso judicial correspondiente."
+          ]
+        },
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "232.1 Las sanciones administrativas que se impongan al administrado son compatibles con el dictado de medidas correctivas conducentes a ordenar la reposición o la reparación de la situación alterada por la infracción a su estado anterior, incluyendo la de los bienes afectados, así como con la indemnización por los daños y perjuicios ocasionados, las que son determinadas en el proceso judicial correspondiente. Las medidas correctivas deben estar previamente tipificadas, ser razonables y ajustarse a la intensidad, proporcionalidad y necesidades de los bienes jurídicos tutelados que se pretenden garantizar en cada supuesto concreto."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-232-inc-2",
+      "label": "Numeral 232.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "232.2 Cuando el cumplimiento de las obligaciones previstas en una disposición legal corresponda a varias personas conjuntamente, responderán en forma solidaria de las infracciones que, en su caso, se cometan, y de las sanciones que se impongan."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "251"
+  }
+}

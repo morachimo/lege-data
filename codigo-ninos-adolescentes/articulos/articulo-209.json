@@ -1,0 +1,109 @@
+{
+  "id": "art-209",
+  "label": "Artículo 209",
+  "heading": {
+    "text": "Internamiento preventivo",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2000-08-08",
+      "norm": "original",
+      "text": [
+        "El internamiento preventivo, debidamente motivado, sólo puede decretarse cuando existan:"
+      ]
+    },
+    {
+      "from": "2015-09-24",
+      "norm": "dleg-1204",
+      "text": [
+        "La internación preventiva, debidamente motivada, sólo puede decretarse, a partir de los primeros recaudos, siempre que sea posible determinar la concurrencia de los siguientes presupuestos:"
+      ],
+      "heading": "Internación preventiva"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-209-inc-a",
+      "label": "Inciso a",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "a) Suficientes elementos probatorios que vinculen al adolescente como autor o partícipe de la comisión del acto infractor;"
+          ]
+        },
+        {
+          "from": "2015-09-24",
+          "norm": "dleg-1204",
+          "text": [
+            "a) Suficientes elementos de convicción para estimar razonablemente la comisión de un hecho tipificado como delito en el Código Penal o leyes especiales, que vinculen al adolescente como autor o partícipe del mismo;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-209-inc-b",
+      "label": "Inciso b",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "b) Riesgo razonable de que el adolescente eludirá el proceso; y"
+          ]
+        },
+        {
+          "from": "2015-09-24",
+          "norm": "dleg-1204",
+          "text": [
+            "b) Que el hecho punible cometido sea sancionado en la legislación penal con pena privativa de libertad no menor de cuatro años;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-209-inc-c",
+      "label": "Inciso c",
+      "versions": [
+        {
+          "from": "2000-08-08",
+          "norm": "original",
+          "text": [
+            "c) Temor fundado de destrucción u obstaculización de pruebas."
+          ]
+        },
+        {
+          "from": "2015-09-24",
+          "norm": "dleg-1204",
+          "text": [
+            "c) Riesgo razonable de que el adolescente eluda la acción de la justicia u obstaculizará la averiguación de la verdad."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-209-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2015-09-24",
+        "norm": "dleg-1204",
+        "text": [
+          "El Juez, además, tiene en cuenta la gravedad del hecho cometido, si el adolescente infractor se encuentra incurso en alguno de los supuestos de los literales b), c), d) y e) del artículo 235 o si hubiere mediado violencia o grave amenaza contra la víctima. La internación preventiva tiene carácter excepcional, especialmente para los adolescentes entre catorce y menos de dieciséis años, y sólo se aplica cuando no sea posible aplicar otra medida menos gravosa.",
+          "La internación preventiva tiene una duración máxima de cuatro meses, prorrogables, a solicitud del Ministerio Público, hasta por dos meses, cuando el proceso sea complejo o concurran circunstancias que importen una especial dificultad. Vencido dicho plazo, el Juez puede imponer comparecencia con restricciones.",
+          "Durante el internamiento preventivo, el adolescente es evaluado por el equipo multidisciplinario, el cual informa al juez del tratamiento que recibirá, siendo además de aplicación, en lo pertinente, el artículo 241 -D."
+        ]
+      }
+    ]
+  },
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "El Decreto Legislativo 1348 derogó este artículo, pero se sigue aplicando hasta que el Código de Responsabilidad Penal de Adolescentes llegue a cada distrito judicial, entre junio de 2027 y agosto de 2032."
+    }
+  ]
+}

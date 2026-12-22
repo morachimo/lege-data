@@ -1,0 +1,125 @@
+{
+  "id": "art-196-b",
+  "label": "Artículo 196-B",
+  "heading": {
+    "text": "Actos de elusión permitidos",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "2008-06-29",
+      "norm": "dleg-1076",
+      "text": [
+        "No están comprendidos en los alcances del artículo 196A los siguientes actos de elusión:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-196-b-inc-i",
+      "label": "Numeral I",
+      "versions": [
+        {
+          "from": "2008-06-29",
+          "norm": "dleg-1076",
+          "text": [
+            "I. las actividades no infractoras de ingeniería inversa respecto a la copia de un programa de computación obtenida legalmente, realizadas de buena fe con respecto a los elementos particulares de dicho programa de computación que no han estado a la disposición inmediata de la persona involucrada en dichas actividades, con el único propósito de lograr la interoperabilidad de un programa de computación creado independientemente con otros programas;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-196-b-inc-ii",
+      "label": "Numeral II",
+      "versions": [
+        {
+          "from": "2008-06-29",
+          "norm": "dleg-1076",
+          "text": [
+            "II. la inclusión de un componente o parte con el único fin de prevenir el acceso de menores al contenido inapropiado en línea en una tecnología, producto, servicio o dispositivo que por sí mismo no está prohibido bajo las medidas de implementación del subpárrafo b del artículo anterior;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-196-b-inc-iii",
+      "label": "Numeral III",
+      "versions": [
+        {
+          "from": "2008-06-29",
+          "norm": "dleg-1076",
+          "text": [
+            "III. actividades de buena fe no infractoras autorizadas por el titular de una computadora, sistema de cómputo o red de cómputo con el único fin de probar, investigar o corregir la seguridad de dicha computadora, sistema de cómputo o red de cómputo;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-196-b-inc-iv",
+      "label": "Numeral IV",
+      "versions": [
+        {
+          "from": "2008-06-29",
+          "norm": "dleg-1076",
+          "text": [
+            "IV. acceso por parte de bibliotecas, archivos o instituciones educativas sin fines de lucro a una obra, interpretación o ejecución o fonograma a la cual no tendrían acceso de otro modo, con el único fin de tomar decisiones sobre adquisiciones; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-196-b-inc-v",
+      "label": "Numeral V",
+      "versions": [
+        {
+          "from": "2008-06-29",
+          "norm": "dleg-1076",
+          "text": [
+            "V. actividades no infractoras con el único fin de identificar y deshabilitar la capacidad de realizar de manera no divulgada la recolección o difusión de datos de identificación personal que reflejen las actividades en línea de una persona natural de manera que no tenga otro efecto en la capacidad de cualquier persona de obtener acceso a cualquier obra."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-196-b-inc-vi",
+      "label": "Numeral VI",
+      "versions": [
+        {
+          "from": "2008-06-29",
+          "norm": "dleg-1076",
+          "text": [
+            "VI. Usos no infractores de una obra, interpretación o ejecución o fonograma, en una clase particular de obras, interpretaciones o ejecuciones o fonogramas, señalados por la Dirección de Derecho de Autor del INDECOPI, u órgano equivalente, en informes de hasta cuatro años de validez que demuestren la existencia de evidencia sustancial de un impacto adverso real o potencial en aquellos usos no infractores"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-196-b-inc-vii",
+      "label": "Numeral VII",
+      "versions": [
+        {
+          "from": "2021-01-31",
+          "norm": "ley-31117",
+          "text": [
+            "VII) Los realizados por beneficiarios, personas que actúan en nombre de ellos, o una entidad autorizada, con la finalidad de hacer uso de las excepciones establecidas en el artículo 41 literales f) y g), artículo 43 literales g) y h), artículo 43-A y artículo 43-B."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-196-b-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2008-06-29",
+        "norm": "dleg-1076",
+        "text": [
+          "A las conductas señaladas en el artículo 196A, literal b) sólo aplicarán las excepciones y limitaciones previstas en los numerales i), ii), iii) y iv). en cuanto apliquen a las medidas tecnológicas efectivas que controlan el acceso a una obra, interpretación o ejecución o fonograma. En cuanto apliquen a las medidas tecnológicas efectivas que protegen cualquier derecho de autor o cualquier derecho conexo al derecho de autor podrán estar sujetas a las excepciones y limitaciones con respecto a las actividades establecidas en el numeral (i).",
+          "Las excepciones y las limitaciones enumeradas se aplicarán siempre y cuando no menoscaben la adecuada protección legal o la efectividad de los recursos legales contra la elusión de medidas tecnológicas efectivas:"
+        ]
+      }
+    ]
+  }
+}

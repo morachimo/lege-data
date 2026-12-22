@@ -1,0 +1,19 @@
+{
+  "id": "art-x",
+  "label": "Artículo X",
+  "heading": {
+    "text": "Principio de pluralismo y proporcionalidad",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-07-27",
+      "norm": "original",
+      "text": [
+        "En la conformación de los órganos parlamentarios se debe procurar la participación proporcional y plural de los grupos parlamentarios representados en el Congreso de la República o en sus cámaras, según corresponda."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

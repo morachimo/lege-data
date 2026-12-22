@@ -1,0 +1,67 @@
+{
+  "id": "art-11",
+  "label": "Artículo 11",
+  "heading": {
+    "text": "Instancia competente para declarar la nulidad",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-11-inc-1",
+      "label": "Numeral 11.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "11.1 Los administrados plantean la nulidad de los actos administrativos que les conciernan por medio de los recursos administrativos previstos en el Título III Capítulo II de la presente Ley."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-11-inc-2",
+      "label": "Numeral 11.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "11.2 La nulidad será conocida y declarada por la autoridad superior de quien dictó el acto. Si se tratara de un acto dictado por una autoridad que no está sometida a subordinación jerárquica, la nulidad se declarará por resolución de la misma autoridad."
+          ]
+        },
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "11.2 La nulidad de oficio será conocida y declarada por la autoridad superior de quien dictó el acto. Si se tratara de un acto dictado por una autoridad que no está sometida a subordinación jerárquica, la nulidad se declarará por resolución de la misma autoridad.",
+            "La nulidad planteada por medio de un recurso de reconsideración o de apelación será conocida y declarada por la autoridad competente para resolverlo."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-11-inc-3",
+      "label": "Numeral 11.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "11.3 La resolución que declara la nulidad, además dispondrá lo conveniente para hacer efectiva la responsabilidad del emisor del acto inválido."
+          ]
+        },
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "11.3 La resolución que declara la nulidad dispone, además, lo conveniente para hacer efectiva la responsabilidad del emisor del acto inválido, en los casos en que se advierta ilegalidad manifiesta, cuando sea conocida por el superior jerárquico."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

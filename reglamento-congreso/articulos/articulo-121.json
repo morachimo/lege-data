@@ -1,0 +1,63 @@
+{
+  "id": "art-121",
+  "label": "Artículo 121",
+  "heading": {
+    "text": "Informe anual de gestión parlamentaria",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-07-27",
+      "norm": "original",
+      "text": [
+        "El senador o diputado, en virtud del principio de transparencia, presenta ante la Mesa Directiva de su respectiva cámara, dentro de los siguientes quince días hábiles de concluido cada periodo anual de sesiones, un informe sobre su gestión y labor parlamentaria realizada en dicho periodo, que incluye los siguientes aspectos:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-121-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "a) El trabajo efectuado en los órganos parlamentarios que haya integrado en entidades o en organismos gubernamentales."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-121-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "b) La participación en viajes al exterior realizados en representación del Congreso de la República, de su cámara, de una comisión ordinaria o en el ejercicio de sus funciones parlamentarias."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-121-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "c) Cualquier otra información que considere relevante."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

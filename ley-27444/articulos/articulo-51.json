@@ -1,0 +1,49 @@
+{
+  "id": "art-51",
+  "label": "Artículo 51",
+  "heading": {
+    "text": "Contenido del concepto administrado",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2001-10-11",
+      "norm": "original",
+      "text": [
+        "Se consideran administrados respecto de algún procedimiento administrativo concreto:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-51-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "1. Quienes lo promuevan como titulares de derechos o intereses legítimos individuales o colectivos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-51-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "2. Aquellos que, sin haber iniciado el procedimiento, posean derechos o intereses legítimos que pueden resultar afectados por la decisión a adoptarse."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "62"
+  }
+}

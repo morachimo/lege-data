@@ -1,0 +1,56 @@
+{
+  "id": "art-33-b",
+  "label": "Artículo 33-B",
+  "heading": {
+    "text": "Aprobación del procedimiento",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-33-b-inc-1",
+      "label": "Numeral 33-B.1",
+      "versions": [
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "33-B.1 No obstante lo señalado en el artículo 33-A, vencido el plazo para que opere el silencio positivo en los procedimientos de evaluación previa, regulados en el artículo 33, sin que la entidad hubiera emitido pronunciamiento sobre lo solicitado, los administrados, si lo consideran pertinente y de manera complementaria, pueden presentar una Declaración Jurada ante la propia entidad que configuró dicha aprobación ficta, con la finalidad de hacer valer el derecho conferido ante la misma o terceras entidades de la administración, constituyendo el cargo de recepción de dicho documento, prueba suficiente de la resolución aprobatoria ficta de la solicitud o trámite iniciado."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-33-b-inc-2",
+      "label": "Numeral 33-B.2",
+      "versions": [
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "33-B.2 Lo dispuesto en el párrafo anterior es aplicable también al procedimiento de aprobación automática, reemplazando la aprobación ficta, contenida en la Declaración Jurada, al documento a que hace referencia el numeral 31.2 del artículo 31."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-33-b-inc-3",
+      "label": "Numeral 33-B.3",
+      "versions": [
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "33-B.3 En el caso que la autoridad administrativa se niegue a recibir la Declaración Jurada a que se refiere el párrafo anterior, el administrado puede remitirla por conducto notarial, surtiendo los mismos efectos."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "37"
+  }
+}

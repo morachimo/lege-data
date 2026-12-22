@@ -1,0 +1,43 @@
+{
+  "id": "art-39",
+  "label": "Artículo 39",
+  "heading": {
+    "text": "Consideraciones para estructurar el procedimiento",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-39-inc-1",
+      "label": "Numeral 39.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "39.1 Solamente serán incluidos como requisitos exigidos para la realización de cada procedimiento administrativo aquellos que razonablemente sean indispensables para obtener el pronunciamiento correspondiente, atendiendo además a sus costos y beneficios."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-39-inc-2",
+      "label": "Numeral 39.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "39.2 Para tal efecto, cada entidad considera como criterios:",
+            "39.2.1 La documentación que conforme a esta ley pueda ser solicitada, la impedida de requerir y aquellos sucedáneos establecidos en reemplazo de documentación original.",
+            "39.2.2 Su necesidad y relevancia en relación al objeto del procedimiento administrativo y para obtener el pronunciamiento requerido.",
+            "39.2.3 La capacidad real de la entidad para procesar la información exigida, en vía de evaluación previa o fiscalización posterior."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "45"
+  }
+}

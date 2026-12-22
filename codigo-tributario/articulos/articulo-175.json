@@ -1,0 +1,665 @@
+{
+  "id": "art-175",
+  "label": "Artículo 175",
+  "heading": {
+    "text": "Infracciones relacionadas con la obligación de llevar libros y registros contables",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1996-04-22",
+      "norm": "original",
+      "text": [
+        "Constituyen infracciones relacionadas con la obligación de llevar libros y registros contables:"
+      ]
+    },
+    {
+      "from": "1999-01-01",
+      "norm": "ley-27038",
+      "text": [
+        "Constituyen infracciones relacionadas con la obligación de llevar libros y registros:"
+      ],
+      "heading": "Infracciones relacionadas con la obligación de llevar libros y registros"
+    },
+    {
+      "from": "2004-02-06",
+      "norm": "dleg-953",
+      "text": [
+        "Constituyen infracciones relacionadas con la obligación de llevar libros y/o registros, o contar con informes u otros documentos:"
+      ],
+      "heading": "Infracciones relacionadas con la obligación de llevar libros y/o registros o contar con informes u otros documentos"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-175-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "1. Omitir llevar los libros o registros contables exigidos por las leyes y reglamentos, en la forma y condiciones establecidas por las normas correspondientes."
+          ]
+        },
+        {
+          "from": "1999-01-01",
+          "norm": "ley-27038",
+          "text": [
+            "1. Omitir llevar los libros de contabilidad, otros libros o registros exigidos por las leyes, reglamentos o por Resolución de Superintendencia de la SUNAT que se vinculen con la tributación u otros medios de control exigidos por las leyes y reglamentos que también se vinculen con la tributación en la forma y condiciones establecidas en las normas correspondientes."
+          ]
+        },
+        {
+          "from": "2000-08-01",
+          "norm": "ley-27335",
+          "text": [
+            "1. Omitir llevar los libros de contabilidad, u otros libros o registros exigidos por las leyes, reglamentos o por Resolución de Superintendencia u otros medios de control exigidos por las leyes y reglamentos; o llevarlos sin observar la forma y condiciones establecidas en las normas correspondientes."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "1. Omitir llevar los libros de contabilidad, u otros libros y/o registros exigidos por las leyes, reglamentos o por Resolución de Superintendencia de la SUNAT u otros medios de control exigidos por las leyes y reglamentos."
+          ]
+        },
+        {
+          "from": "2007-04-01",
+          "norm": "dleg-981",
+          "text": [
+            "1. Omitir llevar los libros de contabilidad, u otros libros y/o registros exigidos por las leyes, reglamentos o por Resolución de Superintendencia de la SUNAT u otros medios de control exigidos por las leyes y reglamentos."
+          ]
+        },
+        {
+          "from": "2017-01-01",
+          "norm": "dleg-1315",
+          "text": [
+            "1. Omitir llevar los libros de contabilidad, u otros libros y/o registros exigidos por las leyes, reglamentos o por Resolución de Superintendencia de la SUNAT u otros medios de control exigidos por las leyes y reglamentos."
+          ]
+        },
+        {
+          "from": "2018-08-03",
+          "norm": "dleg-1372",
+          "text": [
+            "1. Omitir llevar los libros de contabilidad, u otros libros y/o registros exigidos por las leyes, reglamentos o por Resolución de Superintendencia de la SUNAT u otros medios de control exigidos por las leyes y reglamentos."
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2018-09-14",
+          "norm": "dleg-1420",
+          "text": [
+            "1. Omitir llevar los libros de contabilidad, u otros libros y/o registros exigidos por las leyes, reglamentos o por Resolución de Superintendencia de la SUNAT u otros medios de control exigidos por las leyes y reglamentos."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-175-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "2. Omitir registrar ingresos, rentas, patrimonio, bienes, ventas o actos gravados, o registrarlos por montos inferiores."
+          ]
+        },
+        {
+          "from": "1999-01-01",
+          "norm": "ley-27038",
+          "text": [
+            "2. Omitir registrar ingresos, rentas, patrimonio, bienes, ventas o actos gravados, o registrarlos por montos inferiores."
+          ]
+        },
+        {
+          "from": "2000-08-01",
+          "norm": "ley-27335",
+          "text": [
+            "2. Omitir registrar ingresos, rentas, patrimonio, bienes, ventas o actos gravados, o registrarlos por montos inferiores."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "2. Llevar los libros de contabilidad, u otros libros y/o registros exigidos por las leyes, reglamentos o por Resolución de Superintendencia de la SUNAT, el registro almacenable de información básica u otros medios de control exigidos por las leyes y reglamentos; sin observar la forma y condiciones establecidas en las normas correspondientes."
+          ],
+          "status": "replaced"
+        },
+        {
+          "from": "2007-04-01",
+          "norm": "dleg-981",
+          "text": [
+            "2. Llevar los libros de contabilidad, u otros libros y/o registros exigidos por las leyes, reglamentos o por Resolución de Superintendencia de la SUNAT, el registro almacenable de información básica u otros medios de control exigidos por las leyes y reglamentos; sin observar la forma y condiciones establecidas en las normas correspondientes."
+          ]
+        },
+        {
+          "from": "2017-01-01",
+          "norm": "dleg-1315",
+          "text": [
+            "2. Llevar los libros de contabilidad, u otros libros y/o registros exigidos por las leyes, reglamentos o por Resolución de Superintendencia de la SUNAT, el registro almacenable de información básica u otros medios de control exigidos por las leyes y reglamentos; sin observar la forma y condiciones establecidas en las normas correspondientes."
+          ]
+        },
+        {
+          "from": "2018-08-03",
+          "norm": "dleg-1372",
+          "text": [
+            "2. Llevar los libros de contabilidad, u otros libros y/o registros exigidos por las leyes, reglamentos o por Resolución de Superintendencia de la SUNAT, el registro almacenable de información básica u otros medios de control exigidos por las leyes y reglamentos; sin observar la forma y condiciones establecidas en las normas correspondientes."
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2018-09-14",
+          "norm": "dleg-1420",
+          "text": [
+            "2. Llevar los libros de contabilidad, u otros libros y/o registros exigidos por las leyes, reglamentos o por Resolución de Superintendencia de la SUNAT, el registro almacenable de información básica u otros medios de control exigidos por las leyes y reglamentos; sin observar la forma y condiciones establecidas en las normas correspondientes."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-175-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "3. Usar comprobantes o documentos falsos, simulados o adulterados, para respaldar las anotaciones en los libros de contabilidad u otros libros o registros."
+          ]
+        },
+        {
+          "from": "1999-01-01",
+          "norm": "ley-27038",
+          "text": [
+            "3. Usar comprobantes o documentos falsos, simulados o adulterados, para respaldar las anotaciones en los libros de contabilidad u otros libros o registros exigidos por las leyes, reglamentos o por Resolución de Superintendencia de la SUNAT."
+          ]
+        },
+        {
+          "from": "2000-08-01",
+          "norm": "ley-27335",
+          "text": [
+            "3. Usar comprobantes o documentos falsos, simulados o adulterados, para respaldar las anotaciones en los libros de contabilidad u otros libros o registros exigidos por las leyes, reglamentos o por Resolución de Superintendencia de la SUNAT."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "3. Omitir registrar ingresos, rentas, patrimonio, bienes, ventas, remuneraciones o actos gravados, o registrarlos por montos inferiores."
+          ],
+          "status": "replaced"
+        },
+        {
+          "from": "2007-04-01",
+          "norm": "dleg-981",
+          "text": [
+            "3. Omitir registrar ingresos, rentas, patrimonio, bienes, ventas, remuneraciones o actos gravados, o registrarlos por montos inferiores."
+          ]
+        },
+        {
+          "from": "2017-01-01",
+          "norm": "dleg-1315",
+          "text": [
+            "3. Omitir registrar ingresos, rentas, patrimonio, bienes, ventas, remuneraciones o actos gravados, o registrarlos por montos inferiores."
+          ]
+        },
+        {
+          "from": "2018-08-03",
+          "norm": "dleg-1372",
+          "text": [
+            "3. Omitir registrar ingresos, rentas, patrimonio, bienes, ventas, remuneraciones o actos gravados, o registrarlos por montos inferiores."
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2018-09-14",
+          "norm": "dleg-1420",
+          "text": [
+            "3. Omitir registrar ingresos, rentas, patrimonio, bienes, ventas, remuneraciones o actos gravados, o registrarlos por montos inferiores."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-175-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "4. Llevar con atraso mayor al permitido por las normas vigentes los libros de contabilidad y otros registros contables."
+          ]
+        },
+        {
+          "from": "1999-01-01",
+          "norm": "ley-27038",
+          "text": [
+            "4. Llevar con atraso mayor al permitido por las normas vigentes, los libros de contabilidad u otros libros o registros exigidos por las leyes, reglamentos o por Resolución de Superintendencia de la SUNAT que se vinculen con la tributación."
+          ]
+        },
+        {
+          "from": "2000-08-01",
+          "norm": "ley-27335",
+          "text": [
+            "4. Llevar con atraso mayor al permitido por las normas vigentes, los libros de contabilidad u otros libros o registros exigidos por las leyes, reglamentos o por Resolución de Superintendencia de la SUNAT que se vinculen con la tributación."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "4. Usar comprobantes o documentos falsos, simulados o adulterados, para respaldar las anotaciones en los libros de contabilidad u otros libros o registros exigidos por las leyes, reglamentos o por Resolución de Superintendencia de la SUNAT."
+          ]
+        },
+        {
+          "from": "2007-04-01",
+          "norm": "dleg-981",
+          "text": [
+            "4. Usar comprobantes o documentos falsos, simulados o adulterados, para respaldar las anotaciones en los libros de contabilidad u otros libros o registros exigidos por las leyes, reglamentos o por Resolución de Superintendencia de la SUNAT."
+          ]
+        },
+        {
+          "from": "2017-01-01",
+          "norm": "dleg-1315",
+          "text": [
+            "4. Usar comprobantes o documentos falsos, simulados o adulterados, para respaldar las anotaciones en los libros de contabilidad u otros libros o registros exigidos por las leyes, reglamentos o por Resolución de Superintendencia de la SUNAT."
+          ]
+        },
+        {
+          "from": "2018-08-03",
+          "norm": "dleg-1372",
+          "text": [
+            "4. Usar comprobantes o documentos falsos, simulados o adulterados, para respaldar las anotaciones en los libros de contabilidad u otros libros o registros exigidos por las leyes, reglamentos o por Resolución de Superintendencia de la SUNAT."
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2018-09-14",
+          "norm": "dleg-1420",
+          "text": [
+            "4. Usar comprobantes o documentos falsos, simulados o adulterados, para respaldar las anotaciones en los libros de contabilidad u otros libros o registros exigidos por las leyes, reglamentos o por Resolución de Superintendencia de la SUNAT."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-175-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "5. No llevar en castellano o en moneda nacional los libros de contabilidad y otros registros contables, excepto para los contribuyentes autorizados a llevar contabilidad en moneda extranjera."
+          ]
+        },
+        {
+          "from": "1999-01-01",
+          "norm": "ley-27038",
+          "text": [
+            "5. No llevar en castellano o en moneda nacional los libros y registros contables u otros libros o registros exigidos por las leyes, reglamentos o por Resolución de Superintendencia de la SUNAT, excepto para los contribuyentes autorizados a llevar contabilidad en moneda extranjera."
+          ]
+        },
+        {
+          "from": "2000-08-01",
+          "norm": "ley-27335",
+          "text": [
+            "5. No llevar en castellano o en moneda nacional los libros y registros contables u otros libros o registros exigidos por las leyes, reglamentos o por Resolución de Superintendencia de la SUNAT, excepto para los contribuyentes autorizados a llevar contabilidad en moneda extranjera."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "5. Llevar con atraso mayor al permitido por las normas vigentes, los libros de contabilidad u otros libros o registros exigidos por las leyes, reglamentos o por Resolución de Superintendencia de la SUNAT, que se vinculen con la tributación."
+          ]
+        },
+        {
+          "from": "2007-04-01",
+          "norm": "dleg-981",
+          "text": [
+            "5. Llevar con atraso mayor al permitido por las normas vigentes, los libros de contabilidad u otros libros o registros exigidos por las leyes, reglamentos o por Resolución de Superintendencia de la SUNAT, que se vinculen con la tributación."
+          ]
+        },
+        {
+          "from": "2017-01-01",
+          "norm": "dleg-1315",
+          "text": [
+            "5. Llevar con atraso mayor al permitido por las normas vigentes, los libros de contabilidad u otros libros o registros exigidos por las leyes, reglamentos o por Resolución de Superintendencia de la SUNAT, que se vinculen con la tributación."
+          ]
+        },
+        {
+          "from": "2018-08-03",
+          "norm": "dleg-1372",
+          "text": [
+            "5. Llevar con atraso mayor al permitido por las normas vigentes, los libros de contabilidad u otros libros o registros exigidos por las leyes, reglamentos o por Resolución de Superintendencia de la SUNAT, que se vinculen con la tributación."
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2018-09-14",
+          "norm": "dleg-1420",
+          "text": [
+            "5. Llevar con atraso mayor al permitido por las normas vigentes, los libros de contabilidad u otros libros o registros exigidos por las leyes, reglamentos o por Resolución de Superintendencia de la SUNAT, que se vinculen con la tributación."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-175-inc-6",
+      "label": "Numeral 6",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "6. No conservar durante el plazo establecido por las leyes y reglamentos los libros, registros, copias de comprobantes de pago u otros documentos; así como, los sistemas o programas computarizados de contabilidad, los soportes magnéticos o los microarchivos."
+          ]
+        },
+        {
+          "from": "1999-01-01",
+          "norm": "ley-27038",
+          "text": [
+            "6. No conservar durante el plazo establecido por las leyes y reglamentos los libros, registros, copias de comprobantes de pago u otros documentos; así como, los sistemas o programas computarizados de contabilidad, los soportes magnéticos o los microarchivos."
+          ]
+        },
+        {
+          "from": "2000-08-01",
+          "norm": "ley-27335",
+          "text": [
+            "6. No conservar durante el plazo establecido por las leyes y reglamentos los libros, registros, copias de comprobantes de pago u otros documentos; así como, los sistemas o programas computarizados de contabilidad, los soportes magnéticos o los microarchivos."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "6. No llevar en castellano o en moneda nacional los libros de contabilidad u otros libros o registros exigidos por las leyes, reglamentos o por Resolución de Superintendencia de la SUNAT, excepto para los contribuyentes autorizados a llevar contabilidad en moneda extranjera."
+          ],
+          "status": "replaced"
+        },
+        {
+          "from": "2007-04-01",
+          "norm": "dleg-981",
+          "text": [
+            "6. No llevar en castellano o en moneda nacional los libros de contabilidad u otros libros o registros exigidos por las leyes, reglamentos o por Resolución de Superintendencia de la SUNAT, excepto para los contribuyentes autorizados a llevar contabilidad en moneda extranjera."
+          ]
+        },
+        {
+          "from": "2017-01-01",
+          "norm": "dleg-1315",
+          "text": [
+            "6. No llevar en castellano o en moneda nacional los libros de contabilidad u otros libros o registros exigidos por las leyes, reglamentos o por Resolución de Superintendencia de la SUNAT, excepto para los contribuyentes autorizados a llevar contabilidad en moneda extranjera."
+          ]
+        },
+        {
+          "from": "2018-08-03",
+          "norm": "dleg-1372",
+          "text": [
+            "6. No llevar en castellano o en moneda nacional los libros de contabilidad u otros libros o registros exigidos por las leyes, reglamentos o por Resolución de Superintendencia de la SUNAT, excepto para los contribuyentes autorizados a llevar contabilidad en moneda extranjera."
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2018-09-14",
+          "norm": "dleg-1420",
+          "text": [
+            "6. No llevar en castellano o en moneda nacional los libros de contabilidad u otros libros o registros exigidos por las leyes, reglamentos o por Resolución de Superintendencia de la SUNAT, excepto para los contribuyentes autorizados a llevar contabilidad en moneda extranjera."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-175-inc-7",
+      "label": "Numeral 7",
+      "versions": [
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "7. No contar con la documentación e información que respalde el cálculo de precios de transferencia, traducida en idioma castellano, y que sea exigida por las leyes, reglamentos o por Resolución de Superintendencia de la SUNAT."
+          ]
+        },
+        {
+          "from": "2007-04-01",
+          "norm": "dleg-981",
+          "text": [
+            "7. No conservar los libros y registros, llevados en sistema manual, mecanizado o electrónico, documentación sustentatoria, informes, análisis y antecedentes de las operaciones o situaciones que constituyan hechos susceptibles de generar obligaciones tributarias, o que estén relacionadas con éstas, durante el plazo de prescripción de los tributos."
+          ],
+          "status": "replaced"
+        },
+        {
+          "from": "2017-01-01",
+          "norm": "dleg-1315",
+          "text": [
+            "7. No conservar los libros y registros, llevados en sistema manual, mecanizado o electrónico, documentación sustentatoria, informes, análisis y antecedentes de las operaciones o situaciones que constituyan hechos susceptibles de generar obligaciones tributarias o que estén relacionadas con éstas, cinco (5) años o durante el plazo de prescripción del tributo, el que fuera mayor."
+          ]
+        },
+        {
+          "from": "2018-08-03",
+          "norm": "dleg-1372",
+          "text": [
+            "7. No conservar los libros y registros, llevados en sistema manual, mecanizado o electrónico, documentación sustentatoria, informes, análisis y antecedentes de las operaciones o situaciones que constituyan hechos susceptibles de generar obligaciones tributarias o que estén relacionadas con éstas, o que sustenten el cumplimiento de los procedimientos de debida diligencia que respalden las declaraciones juradas informativas para la asistencia administrativa mutua en materia tributaria o aquellos que contengan la información del beneficiario final, cinco (5) años o durante el plazo de prescripción del tributo, el que fuera mayor."
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2018-09-14",
+          "norm": "dleg-1420",
+          "text": [
+            "7. No conservar los libros y registros, llevados en sistema manual, mecanizado o electrónico, documentación sustentatoria, informes, análisis y antecedentes de las operaciones o situaciones que constituyan hechos susceptibles de generar obligaciones tributarias o que estén relacionadas con éstas, o que sustenten el cumplimiento de los procedimientos de debida diligencia que respalden las declaraciones juradas informativas para la asistencia administrativa mutua en materia tributaria o aquellos que contengan la información del beneficiario final, cinco (5) años o durante el plazo de prescripción del tributo, el que fuera mayor."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-175-inc-8",
+      "label": "Numeral 8",
+      "versions": [
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "8. No contar con el Estudio Técnico de precios de transferencia exigido por las leyes, reglamentos o por Resolución de Superintendencia de la SUNAT."
+          ]
+        },
+        {
+          "from": "2007-04-01",
+          "norm": "dleg-981",
+          "text": [
+            "8. No conservar los sistemas o programas electrónicos de contabilidad, los soportes magnéticos, los microarchivos u otros medios de almacenamiento de información utilizados en sus aplicaciones que incluyan datos vinculados con la materia imponible en el plazo de prescripción de los tributos."
+          ],
+          "status": "replaced"
+        },
+        {
+          "from": "2017-01-01",
+          "norm": "dleg-1315",
+          "text": [
+            "8. No conservar los sistemas o programas electrónicos de contabilidad, los soportes magnéticos, los microarchivos u otros medios de almacenamiento de información utilizados en sus aplicaciones que incluyan datos vinculados con la materia imponible cinco (5) años o durante el plazo de prescripción del tributo, el que fuera mayor."
+          ]
+        },
+        {
+          "from": "2018-08-03",
+          "norm": "dleg-1372",
+          "text": [
+            "8. No conservar los sistemas o programas electrónicos de contabilidad, los soportes magnéticos, los microarchivos u otros medios de almacenamiento de información utilizados en sus aplicaciones que incluyan datos vinculados con la materia imponible o que sustenten el cumplimiento de los procedimientos de debida diligencia que respalden las declaraciones juradas informativas para la asistencia administrativa mutua en materia tributaria o aquellos que contengan la información del beneficiario final, cinco (5) años o durante el plazo de prescripción del tributo, el que fuera mayor."
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2018-09-14",
+          "norm": "dleg-1420",
+          "text": [
+            "8. No conservar los sistemas o programas electrónicos de contabilidad, los soportes magnéticos, los microarchivos u otros medios de almacenamiento de información utilizados en sus aplicaciones que incluyan datos vinculados con la materia imponible o que sustenten el cumplimiento de los procedimientos de debida diligencia que respalden las declaraciones juradas informativas para la asistencia administrativa mutua en materia tributaria o aquellos que contengan la información del beneficiario final, cinco (5) años o durante el plazo de prescripción del tributo, el que fuera mayor."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-175-inc-9",
+      "label": "Numeral 9",
+      "versions": [
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "9. No conservar la documentación e información que respalde el cálculo de precios de transferencia."
+          ]
+        },
+        {
+          "from": "2007-04-01",
+          "norm": "dleg-981",
+          "text": [
+            "9. No comunicar el lugar donde se lleven los libros, registros, sistemas, programas, soportes portadores de microformas gravadas, soportes magnéticos u otros medios de almacenamiento de información y demás antecedentes electrónicos que sustenten la contabilidad."
+          ],
+          "status": "replaced"
+        },
+        {
+          "from": "2017-01-01",
+          "norm": "dleg-1315",
+          "text": [
+            "9. No comunicar el lugar donde se lleven los libros, registros, sistemas, programas, soportes portadores de microformas gravadas, soportes magnéticos u otros medios de almacenamiento de información y demás antecedentes electrónicos que sustenten la contabilidad."
+          ]
+        },
+        {
+          "from": "2018-08-03",
+          "norm": "dleg-1372",
+          "text": [
+            "9. No comunicar el lugar donde se lleven los libros, registros, sistemas, programas, soportes portadores de microformas gravadas, soportes magnéticos u otros medios de almacenamiento de información y demás antecedentes electrónicos que sustenten la contabilidad."
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2018-09-14",
+          "norm": "dleg-1420",
+          "text": [
+            "9. No comunicar el lugar donde se lleven los libros, registros, sistemas, programas, soportes portadores de microformas gravadas, soportes magnéticos u otros medios de almacenamiento de información y demás antecedentes electrónicos que sustenten la contabilidad."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-175-inc-10",
+      "label": "Numeral 10",
+      "versions": [
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "10. No conservar los libros y registros, llevados en sistema manual, mecanizado o electrónico, documentación sustentatoria, informes, análisis y antecedentes de las operaciones o situaciones que constituyan hechos susceptibles de generar obligaciones tributarias, o que estén relacionadas con éstas, durante el plazo de prescripción de los tributos."
+          ]
+        },
+        {
+          "from": "2007-04-01",
+          "norm": "dleg-981",
+          "text": [],
+          "note": "El Decreto Legislativo 981 eliminó este numeral."
+        },
+        {
+          "from": "2017-01-01",
+          "norm": "dleg-1315",
+          "text": []
+        },
+        {
+          "from": "2018-08-03",
+          "norm": "dleg-1372",
+          "text": [],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2018-09-14",
+          "norm": "dleg-1420",
+          "text": [
+            "10. No registrar o anotar dentro de los plazos máximos de atraso, ingresos, rentas, patrimonio, bienes, ventas, remuneraciones o actos gravados, o registrarlos o anotarlos por montos inferiores en el libro y/o registro electrónico que se encuentra obligado a llevar de dicha manera de conformidad con las leyes, reglamentos o Resolución de Superintendencia de la SUNAT."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-175-inc-11",
+      "label": "Numeral 11",
+      "versions": [
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "11. No conservar los sistemas o programas electrónicos de contabilidad, los soportes magnéticos, los microarchivos u otros medios de almacenamiento de información utilizados en sus aplicaciones que incluyan datos vinculados con la materia imponible en el plazo de prescripción de los tributos."
+          ]
+        },
+        {
+          "from": "2007-04-01",
+          "norm": "dleg-981",
+          "text": [],
+          "note": "El Decreto Legislativo 981 eliminó este numeral."
+        },
+        {
+          "from": "2017-01-01",
+          "norm": "dleg-1315",
+          "text": []
+        },
+        {
+          "from": "2018-08-03",
+          "norm": "dleg-1372",
+          "text": [],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2018-09-14",
+          "norm": "dleg-1420",
+          "text": [],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-175-inc-12",
+      "label": "Numeral 12",
+      "versions": [
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "12. No comunicar el lugar donde se lleven los libros, registros, sistemas, programas, soportes portadores de microformas gravadas, soportes magnéticos u otros medios de almacenamiento de información y demás antecedentes electrónicos que sustenten la contabilidad."
+          ]
+        },
+        {
+          "from": "2007-04-01",
+          "norm": "dleg-981",
+          "text": [],
+          "note": "El Decreto Legislativo 981 eliminó este numeral."
+        },
+        {
+          "from": "2017-01-01",
+          "norm": "dleg-1315",
+          "text": []
+        },
+        {
+          "from": "2018-08-03",
+          "norm": "dleg-1372",
+          "text": [],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2018-09-14",
+          "norm": "dleg-1420",
+          "text": [],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

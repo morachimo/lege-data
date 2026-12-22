@@ -1,0 +1,20 @@
+{
+  "id": "art-20",
+  "label": "Artículo 20",
+  "heading": {
+    "text": "Domicilio",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1998-01-01",
+      "norm": "original",
+      "text": [
+        "El domicilio de la sociedad es el lugar, señalado en el estatuto, donde desarrolla alguna de sus actividades principales o donde instala su administración.",
+        "En caso de discordancia entre el domicilio de la sociedad que aparece en el Registro y el que efectivamente ha fijado, se puede considerar cualquiera de ellos.",
+        "La sociedad constituida en el Perú tiene su domicilio en territorio peruano, salvo cuando su objeto social se desarrolle en el extranjero y fije su domicilio fuera del país."
+      ]
+    }
+  ]
+}

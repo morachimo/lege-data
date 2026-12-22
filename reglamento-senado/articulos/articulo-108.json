@@ -1,0 +1,145 @@
+{
+  "id": "art-108",
+  "label": "Artículo 108",
+  "heading": {
+    "text": "Procedimiento legislativo ordinario",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "Mediante el procedimiento legislativo ordinario, en el Senado se revisan, aprueban, modifican o rechazan las propuestas legislativas remitidas por la Cámara de Diputados, de acuerdo con lo establecido en el artículo 105 de la Constitución Política del Perú, en el Reglamento del Congreso de la República y en el presente reglamento.",
+        "Las propuestas legislativas pueden ser las siguientes:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-108-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) Leyes de reforma constitucional"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-108-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) Leyes orgánicas"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-108-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "c) Leyes presupuestales y de la cuenta general"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-108-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "d) Leyes tributarias"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-108-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "e) Leyes ordinarias"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-108-inc-f",
+      "label": "Literal f",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "f) Leyes demarcatorias"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-108-inc-g",
+      "label": "Literal g",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "g) Resoluciones legislativas."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-108-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2026-06-25",
+        "approx": true,
+        "norm": "original",
+        "text": [
+          "Las proposiciones legislativas sobre leyes presupuestales y sobre la cuenta general de la República se tramitan conforme a las normas especiales establecidas en el Reglamento del Congreso de la República.",
+          "Las proposiciones legislativas relativas a la reforma constitucional y a las normas del Reglamento del Senado se aprueban conforme al procedimiento establecido en el presente reglamento.",
+          "Las demás proposiciones legislativas se tramitan conforme al Reglamento de la Cámara de Diputados y el presente reglamento."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

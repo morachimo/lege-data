@@ -1,0 +1,59 @@
+{
+  "id": "art-210",
+  "label": "Artículo 210",
+  "heading": {
+    "text": "Condiciones para eximir de responsabilidad a los proveedores de servicios en el entorno digital",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-210-inc-1",
+      "label": "Numeral 210.1",
+      "versions": [
+        {
+          "from": "2026-02-08",
+          "norm": "dleg-1724",
+          "text": [
+            "210.1. Los proveedores de servicios en el entorno digital que presten los servicios establecidos en el literal a) del numeral 55.2 del artículo 2, no son considerados como responsables por las infracciones al derecho de autor y a los derechos conexos cuando estas se deriven de la utilización de sus servicios por parte de un usuario, si cumplen las siguientes condiciones:",
+            "a) Permitan el acceso a los datos o contenidos almacenados temporalmente (caching) en una parte significativa, únicamente a los usuarios de su sistema o red que hayan cumplido con las condiciones de acceso de usuarios a esos datos o contenido.",
+            "b) Implementen medidas de actualización, recarga u otra actualización de los datos o contenido almacenado temporalmente (caching) que sean técnicamente viables, no discriminatorias, conformes a los protocolos de comunicación estándar generalmente aceptados por la industria, y no impongan cargas significativas al proveedor de servicios.",
+            "c) No interfieran con la tecnología compatible con estándares de la industria utilizada en el sitio de origen para obtener información sobre el uso del material, siempre que dicha tecnología no afecte la seguridad del sistema del proveedor de servicios, sea compatible con los protocolos de comunicación aceptados internacionalmente, y no modifiquen su contenido en la transmisión a otros usuarios subsecuentes.",
+            "d) Retiren o inhabiliten de forma expeditiva el acceso, tras recibir una notificación efectiva de reclamo por infracción, al material almacenado temporalmente (caching) que ha sido removido o al que se le ha inhabilitado su acceso en el sitio de origen.",
+            "e) No inicien la cadena de transmisión del contenido.",
+            "f) No seleccionen el contenido o sus destinatarios.",
+            "g) Adapten y no interfieran, alteren o eludan, las medidas tecnológicas de protección y de gestión de derechos de obras y/o creaciones protegidas, siempre que las mismas se hayan desarrollado mediante un proceso abierto y voluntario y en consenso entre los titulares de derechos de autor y/o derechos conexos y proveedores de servicios, que estén disponibles en términos razonables y no discriminatorios, y que no impliquen costos sustanciales ni cargas significativas a los sistemas o redes de los proveedores de servicios en el entorno digital que prestan servicios de almacenamiento automático o memoria temporal de datos o contenidos (caching).",
+            "h) Adopten e implementen políticas que establezcan causales apropiadas para la terminación de la cuenta de los infractores reincidentes. Estas políticas y/o causales deben de indicarse expresamente en todo contrato que se suscriba entre los proveedores de servicios en el entorno digital que prestan servicios de almacenamiento temporal de datos o contenidos mediante un proceso automático (caching) y sus usuarios. Un infractor es calificado como reincidente cuando incurra reiteradamente en acciones que motiven el retiro o inhabilitación de acceso a contenidos, siempre que dichas acciones se consoliden por la inacción del infractor al no presentar la contra notificación efectiva descrita en el artículo 212.1, literal c), o cuando, habiéndola presentado, exista una decisión judicial o administrativa firme que determine la existencia de la infracción."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-210-inc-2",
+      "label": "Numeral 210.2",
+      "versions": [
+        {
+          "from": "2026-02-08",
+          "norm": "dleg-1724",
+          "text": [
+            "210.2. Los proveedores de servicios en el entorno digital que prestan los servicios establecidos en los literales b) y c) del numeral 55.2 del artículo 2, no son considerados como responsables por las infracciones al derecho de autor y a los derechos conexos cuando estas se deriven de la utilización de sus servicios por parte de un usuario, si cumplen las siguientes condiciones:",
+            "a) No reciban beneficio económico directamente atribuible a la actividad infractora, en circunstancias en que tenga el derecho y la capacidad de controlar la actividad, entendiendo que no se considera beneficio económico para estos efectos: el pago general por los servicios prestados; la publicidad o promoción general en el sitio web o plataforma; o, las tarifas estándar por almacenamiento o transmisión de datos.",
+            "b) Retiren o inhabiliten en forma expedita el acceso al material que reside en su sistema o red al momento de obtener conocimiento real de la infracción o al darse cuenta de los hechos o circunstancias a partir de los cuales se hizo evidente la infracción, como por ejemplo mediante la notificación efectiva de la infracción reclamada, en cuyo caso debe seguir el mecanismo establecido en el artículo 212.",
+            "c) Designen públicamente y de manera fácilmente accesible en su página web o aplicación una vía adecuada para recibir dichas notificaciones que contenga el nombre, dirección electrónica, número telefónico y domicilio del representante públicamente designado para estos efectos.",
+            "d) No inicien la cadena de transmisión del contenido.",
+            "e) No seleccionen el contenido o sus destinatarios, salvo en los casos que, la prestación del servicio descrito en el literal c) del numeral 55.2 del artículo 2 involucre, en sí mismo, alguna forma de selección del contenido en cuestión.",
+            "f) Adapten y no interfieran, alteren o eludan, las medidas tecnológicas de protección y de gestión de derechos de obras y/o creaciones protegidas, siempre que las mismas se hayan desarrollado mediante un proceso abierto y voluntario y en consenso entre los titulares de derechos de autor y/o derechos conexos y proveedores de servicios, que estén disponibles en términos razonables y no discriminatorios, y que no impliquen costos sustanciales ni cargas significativas a los sistemas o redes de los proveedores de servicios.",
+            "g) Adopten e implementen políticas que establezcan causales apropiadas para la terminación de las cuentas de los infractores reincidentes. Estas políticas y/o causales deben de indicarse expresamente en todo contrato que se suscriba entre los proveedores de servicios en el entorno digital que prestan los servicios establecidos en los literales b) y c) del numeral 55.2 del artículo 2, y sus usuarios. Un infractor es calificado como reincidente cuando incurra reiteradamente en acciones que motiven el retiro o inhabilitación de acceso a contenidos, siempre que dichas acciones se consoliden por la inacción del infractor al no presentar la contra notificación efectiva descrita en el artículo 212.1, literal c), o cuando, habiéndola presentado, exista una decisión judicial o administrativa firme que determine la existencia de la infracción."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "dleg-1724",
+      "text": "Los proveedores de internet tuvieron noventa días calendario, contados desde el día siguiente a la publicación, para adecuarse a este título."
+    }
+  ]
+}

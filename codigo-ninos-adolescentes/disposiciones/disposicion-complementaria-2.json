@@ -1,0 +1,27 @@
+{
+  "id": "disposicion-complementaria-2",
+  "label": "Segunda disposición complementaria",
+  "versions": [
+    {
+      "from": "2000-08-08",
+      "norm": "original",
+      "text": [
+        "El Ministerio de Promoción de la Mujer y del Desarrollo Humano asume competencia en materia tutelar a partir de los ciento ochenta días de vigencia del presente Código, en tanto los Jueces de Familia siguen conociendo de esta materia."
+      ]
+    },
+    {
+      "from": "2004-08-15",
+      "norm": "ley-28330",
+      "text": [
+        "Para efectos de las notificaciones remitidas desde provincias se tomará en cuenta el cuadro de términos de la distancia, conforme a Ley."
+      ],
+      "status": "replaced"
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "El texto original daba ciento ochenta días para que el ministerio asumiera los casos de abandono. La Ley 27432 (2001) amplió ese plazo hasta el 3 de febrero de 2002 y la Ley 27676 (2002) dio noventa días más."
+    }
+  ]
+}

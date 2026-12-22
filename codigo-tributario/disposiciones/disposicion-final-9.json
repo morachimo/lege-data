@@ -1,0 +1,19 @@
+{
+  "id": "disposicion-final-9",
+  "label": "Novena disposición final",
+  "heading": {
+    "text": "Redondeo",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1999-01-01",
+      "norm": "ley-27038",
+      "text": [
+        "La deuda tributaria se expresará en números enteros. Asimismo para fijar porcentajes, factores de actualización, actualización de coeficientes, tasas de intereses moratorios u otros conceptos, se podrá utilizar decimales.",
+        "Mediante Resolución de Superintendencia o norma de rango similar se establecerá, para todo efecto tributario, el número de decimales a utilizar para fijar porcentajes, factores de actualización, actualización de coeficientes, tasas de intereses moratorios u otros conceptos, así como el procedimiento de redondeo."
+      ]
+    }
+  ]
+}

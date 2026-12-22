@@ -1,0 +1,139 @@
+{
+  "id": "art-237-a",
+  "label": "Artículo 237-A",
+  "heading": {
+    "text": "Caducidad del procedimiento sancionador",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-237-a-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "1. El plazo para resolver los procedimientos sancionadores iniciados de oficio es de nueve (9) meses contado desde la fecha de notificación de la imputación de cargos. Este plazo puede ser ampliado de manera excepcional, como máximo por tres (3) meses, debiendo el órgano competente emitir una resolución debidamente sustentada, justificando la ampliación del plazo, previo a su vencimiento. La caducidad no aplica al procedimiento recursivo.",
+            "Cuando conforme a ley las entidades cuenten con un plazo mayor para resolver la caducidad operará al vencimiento de este."
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2018-09-17",
+          "norm": "dleg-1452",
+          "text": [
+            "1. El plazo para resolver los procedimientos sancionadores iniciados de oficio es de nueve (9) meses contado desde la fecha de notificación de la imputación de cargos. Este plazo puede ser ampliado de manera excepcional, como máximo por tres (3) meses, debiendo el órgano competente emitir una resolución debidamente sustentada, justificando la ampliación del plazo, previo a su vencimiento. La caducidad administrativa no aplica al procedimiento recursivo.",
+            "Cuando conforme a ley las entidades cuenten con un plazo mayor para resolver la caducidad operará al vencimiento de este."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-237-a-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "2. Transcurrido el plazo máximo para resolver, sin que se notifique la resolución respectiva, se entiende automáticamente caducado el procedimiento y se procederá a su archivo."
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2018-09-17",
+          "norm": "dleg-1452",
+          "text": [
+            "2. Transcurrido el plazo máximo para resolver, sin que se notifique la resolución respectiva, se entiende automáticamente caducado administrativamente el procedimiento y se procederá a su archivo."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-237-a-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "3. La caducidad es declarada de oficio por el órgano competente. El administrado se encuentra facultado para solicitar la caducidad del procedimiento en caso el órgano competente no la haya declarado de oficio."
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2018-09-17",
+          "norm": "dleg-1452",
+          "text": [
+            "3. La caducidad administrativa es declarada de oficio por el órgano competente. El administrado se encuentra facultado para solicitar la caducidad administrativa del procedimiento en caso el órgano competente no la haya declarado de oficio."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-237-a-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "2016-12-22",
+          "norm": "dleg-1272",
+          "text": [
+            "4. En el supuesto que la infracción no hubiera prescrito, el órgano competente evaluará el inicio de un nuevo procedimiento sancionador. El procedimiento caducado no interrumpe la prescripción."
+          ],
+          "checked": "2026-12-22"
+        },
+        {
+          "from": "2018-09-17",
+          "norm": "dleg-1452",
+          "text": [
+            "4. En el supuesto que la infracción no hubiera prescrito, el órgano competente evaluará el inicio de un nuevo procedimiento sancionador. El procedimiento caducado administrativamente no interrumpe la prescripción."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-237-a-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "2018-09-17",
+          "norm": "dleg-1452",
+          "text": [
+            "5. La declaración de la caducidad administrativa no deja sin efecto las actuaciones de fiscalización, así como los medios probatorios que no puedan o no resulte necesario ser actuados nuevamente. Asimismo, las medidas preventivas, correctivas y cautelares dictadas se mantienen vigentes durante el plazo de tres (3) meses adicionales en tanto se disponga el inicio del nuevo procedimiento sancionador, luego de lo cual caducan, pudiéndose disponer nuevas medidas de la misma naturaleza en caso se inicie el procedimiento sancionador."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "versions": [
+    {
+      "from": "2001-10-11",
+      "norm": "original",
+      "text": []
+    },
+    {
+      "from": "2018-09-17",
+      "norm": "dleg-1452",
+      "text": [],
+      "heading": "Caducidad administrativa del procedimiento sancionador",
+      "checked": "2026-12-22"
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "259"
+  },
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "dleg-1272",
+      "text": "Para los procedimientos sancionadores que ya estaban en trámite el 22 de diciembre de 2016, el plazo de caducidad fue de un año desde esa fecha (quinta disposición complementaria transitoria)."
+    }
+  ]
+}

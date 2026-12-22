@@ -1,0 +1,107 @@
+{
+  "id": "art-103",
+  "label": "Artículo 103",
+  "heading": {
+    "text": "Estructura orgánica",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-07-27",
+      "norm": "original",
+      "text": [
+        "La estructura orgánica básica del servicio parlamentario es la siguiente:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-103-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "a) La Oficialía Mayor de cada cámara"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-103-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "b) La Dirección General Parlamentaria de cada cámara"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-103-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "c) La Dirección General de Administración"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-103-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "d) La Dirección General de Servicios Especializados"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-103-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "e) La Oficina de Auditoría Interna."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-103-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2026-07-27",
+        "norm": "original",
+        "text": [
+          "La Oficialía Mayor, la Dirección General Parlamentaria, la Dirección General de Administración, la Dirección General de Servicios Especializados y la Oficina de Auditoría Interna conforman la alta dirección del servicio parlamentario.",
+          "La organización y funciones de las dependencias de línea, asesoría y apoyo se encuentran previstas en el Estatuto del Servicio Parlamentario, en el Reglamento de Organización y Funciones del Servicio Parlamentario y en los instrumentos de gestión correspondientes.",
+          "La Procuraduría del Poder Legislativo depende de la Presidencia del Congreso, en concordancia con la legislación de la materia. El procurador es designado por la Mesa Directiva del Congreso, a propuesta del presidente del Congreso."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

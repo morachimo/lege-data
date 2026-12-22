@@ -1,0 +1,23 @@
+{
+  "id": "art-35",
+  "label": "Artículo 35",
+  "heading": {
+    "text": "Mesa Directiva del Congreso de la República",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-07-27",
+      "norm": "original",
+      "text": [
+        "La Mesa Directiva del Congreso de la República es el órgano encargado de dirigir los debates que se realizan en el Pleno del Congreso y en la Comisión Permanente, de acuerdo con sus competencias constitucionales y reglamentarias. Está integrada por un presidente y tres vicepresidentes, conforme a la siguiente composición:",
+        "Presidente: el presidente de la cámara que le corresponda presidir el Congreso.",
+        "Primer vicepresidente: el presidente de la otra cámara.",
+        "Segundo vicepresidente: el primer vicepresidente de la cámara que ejerce la Presidencia del Congreso.",
+        "Tercer vicepresidente: el primer vicepresidente de la otra cámara."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

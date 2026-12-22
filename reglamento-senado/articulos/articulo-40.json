@@ -1,0 +1,82 @@
+{
+  "id": "art-40",
+  "label": "Artículo 40",
+  "heading": {
+    "text": "Comisiones",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "Las comisiones son grupos de trabajo encargados de la revisión y estudio de asuntos de su especialidad, encargados por el Pleno del Senado. Por la naturaleza de sus funciones, se clasifican de la siguiente manera:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-40-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "1. Comisiones ordinarias legislativas."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-40-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "2. Comisiones ordinarias no legislativas."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-40-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "3. Comisión de Control Político sobre los Actos Normativos del Poder Ejecutivo y Regímenes de Excepción."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-40-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "4. Comisiones especiales."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

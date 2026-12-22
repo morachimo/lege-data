@@ -1,0 +1,80 @@
+{
+  "id": "art-52",
+  "label": "Artículo 52",
+  "heading": {
+    "text": "Parámetros de la sanción",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-52-inc-1",
+      "label": "Numeral 52.1",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "52.1.- La realización de actos de competencia desleal constituye una infracción a las disposiciones de la presente Ley y será sancionada por la Comisión bajo los siguientes parámetros:",
+            "a) Si la infracción fuera calificada como leve y no hubiera producido una afectación real en el mercado, con una amonestación;",
+            "b) Si la infracción fuera calificada como leve, con una multa de hasta cincuenta (50) Unidades Impositivas Tributarias (UIT) y que no supere el diez por ciento (10%) de los ingresos brutos percibidos por el infractor, relativos a todas sus actividades económicas, correspondientes al ejercicio inmediato anterior al de la expedición de la resolución de la Comisión;",
+            "c) Si la infracción fuera calificada como grave, una multa de hasta doscientas cincuenta (250) UIT y que no supere el diez por ciento (10%) de los ingresos brutos percibidos por el infractor, relativos a todas sus actividades económicas, correspondientes al ejercicio inmediato anterior al de la expedición de la resolución de la Comisión; y,",
+            "d) Si la infracción fuera calificada como muy grave, una multa de hasta setecientas (700) UIT y que no supere el diez por ciento (10%) de los ingresos brutos percibidos por el infractor, relativos a todas sus actividades económicas, correspondientes al ejercicio inmediato anterior al de la expedición de la resolución de la Comisión."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-52-inc-2",
+      "label": "Numeral 52.2",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "52.2.- Los porcentajes sobre los ingresos brutos percibidos por el infractor, relativos a todas sus actividades económicas, correspondientes al ejercicio inmediato anterior al de la resolución de la Comisión indicados en el numeral precedente no serán considerados como parámetro para determinar el nivel de multa correspondiente en los casos en que el infractor: i) no haya acreditado el monto de ingresos brutos percibidos relativos a todas sus actividades económicas, correspondientes a dicho ejercicio; o, ii) se encuentre en situación de reincidencia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-52-inc-3",
+      "label": "Numeral 52.3",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "52.3.- La reincidencia se considerará circunstancia agravante, por lo que la sanción aplicable no deberá ser menor que la sanción precedente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-52-inc-4",
+      "label": "Numeral 52.4",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "52.4.- Para calcularse el monto de las multas a aplicarse de acuerdo a la presente Ley, se utilizará la UIT vigente a la fecha de pago efectivo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-52-inc-5",
+      "label": "Numeral 52.5",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "52.5.- La multa aplicable será rebajada en un veinticinco por ciento (25%) cuando el infractor cancele el monto de la misma con anterioridad a la culminación del término para impugnar la resolución de la Comisión que puso fin a la instancia y en tanto no interponga recurso impugnativo alguno contra dicha resolución."
+          ]
+        }
+      ]
+    }
+  ]
+}

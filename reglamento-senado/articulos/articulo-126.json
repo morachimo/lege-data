@@ -1,0 +1,68 @@
+{
+  "id": "art-126",
+  "label": "Artículo 126",
+  "heading": {
+    "text": "Aprobación de las reformas constitucionales en la primera legislatura ordinaria",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "La aprobación de la reforma constitucional, según el acuerdo adoptado en la Cámara de Diputados, requiere del voto favorable de los senadores según lo siguiente:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-126-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) Mayoría absoluta del número legal de miembros del Senado; o"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-126-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) Votación favorable superior a los dos tercios del número legal de miembros del Senado."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-126-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2026-06-25",
+        "approx": true,
+        "norm": "original",
+        "text": [
+          "De no alcanzar el número de votos mínimo requeridos para su aprobación, la iniciativa de reforma constitucional se archiva.",
+          "Si el Senado modifica la fórmula legal remitida por la Cámara de Diputados se tramita como nueva iniciativa de reforma constitucional."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

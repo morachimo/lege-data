@@ -1,0 +1,26 @@
+{
+  "id": "art-190",
+  "label": "Artículo 190",
+  "heading": {
+    "text": "Pago de la multa en cinco días",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1996-05-24",
+      "norm": "original",
+      "text": [
+        "Los montos de las multas deberán ser abonados en el Indecopi dentro del término de cinco días, vencido los cuales se ordenará su cobranza coactiva."
+      ]
+    },
+    {
+      "from": "2018-09-06",
+      "norm": "dleg-1391",
+      "text": [
+        "Una vez notificada la Resolución que pone fin a la instancia, la multa debe ser abonada al INDECOPI, dentro del término de quince (15) días hábiles, salvo se haya presentado, dentro del plazo legal, recurso de apelación."
+      ],
+      "heading": "Pago de la multa en quince días hábiles",
+      "checked": "2026-12-22"
+    }
+  ]
+}

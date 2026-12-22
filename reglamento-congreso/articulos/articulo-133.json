@@ -1,0 +1,78 @@
+{
+  "id": "art-133",
+  "label": "Artículo 133",
+  "heading": {
+    "text": "Inicio de la investigación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-07-27",
+      "norm": "original",
+      "text": [
+        "El procedimiento de investigación ante la Comisión de Ética Parlamentaria se inicia de oficio o a pedido de parte.",
+        "Pueden formular denuncia por contravención a los principios y normas de ética parlamentaria regulados en el presente título:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-133-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "a) Uno o varios parlamentarios."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-133-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "b) Cualquier persona natural o jurídica que se considere afectada por la conducta del parlamentario."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-133-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "c) De oficio, la presidencia de la comisión de ética parlamentaria con acuerdo de la mayoría simple de sus miembros."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-133-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2026-07-27",
+        "norm": "original",
+        "text": [
+          "Las denuncias derivadas por el Pleno del Congreso son tratadas con carácter prioritario."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

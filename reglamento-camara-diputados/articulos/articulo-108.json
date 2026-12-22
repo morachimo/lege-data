@@ -1,0 +1,115 @@
+{
+  "id": "art-108",
+  "label": "Artículo 108",
+  "heading": {
+    "text": "Iniciativa legislativa del presidente de la República",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "El presidente de la República ejerce su derecho de iniciativa sobre cualquier materia, con excepción de las relacionadas con la aprobación, reforma o derogación del Reglamento del Congreso de la República, del Reglamento del Senado y del presente reglamento.",
+        "Las proposiciones legislativas presentadas por el presidente de la República que le corresponden de manera exclusiva y que están dentro del ámbito de la Cámara de Diputados son la iniciativa en materia presupuestal, financiera, tributaria, delegación de facultades para legislar y en materia de demarcación territorial.",
+        "Las proposiciones legislativas que presente el presidente de la República se sujetan a los siguientes requisitos:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-108-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) Deben estar refrendadas por el presidente del Consejo de Ministros y, en forma opcional, por el ministro o los ministros cuyas carteras se relacionen en forma directa con la materia cuya regulación se propone."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-108-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) Las proposiciones de ley presentadas en uso de la facultad que le concede el artículo 105 de la Constitución Política del Perú deben ir acompañadas con la solicitud de trámite urgente."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-108-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "c) Las proposiciones de ley en materia presupuestal, financiera y tributaria deben presentarse con los informes del Ministerio de Economía y Finanzas y del ministerio del sector correspondiente."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-108-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "d) Las proposiciones de delegación de facultades para legislar deben precisar la materia específica de la delegación y el plazo de la autorización. No puede proponerse la delegación de facultades en materias relativas a reforma de la Constitución Política del Perú, a aprobación de tratados internacionales, a leyes orgánicas ni a la ley de presupuesto o de la cuenta general de la República."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-108-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "e) Las proposiciones de ley en materia de demarcación territorial deben acompañarse de los informes y antecedentes técnicos que correspondan."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-108-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2026-06-25",
+        "approx": true,
+        "norm": "original",
+        "text": [
+          "Las proposiciones legislativas que se presenten sin observar estos requisitos no son admitidas.",
+          "Tampoco son admitidas aquellas que, teniendo requisitos especiales por mandato constitucional o legal, no cumplan con estos."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "art-23",
+  "label": "Artículo 23",
+  "heading": {
+    "text": "Incompatibilidades",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-07-27",
+      "norm": "original",
+      "text": [
+        "El cargo de senador o diputado es incompatible con:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-23-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "a) El ejercicio de cualquiera otra función pública, excepto la de ministro de Estado, y el desempeño, previa autorización del Congreso, de comisiones extraordinarias de carácter internacional."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-23-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "b) La condición de gerente, apoderado, representante, mandatario, abogado, accionista mayoritario o miembro del directorio de empresas que tengan con el Estado contratos de obras, de suministro o de aprovisionamiento, o que administren rentas o presten servicios públicos."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-23-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "c) La condición de gerente, apoderado, representante, mandatario, abogado, accionista mayoritario o miembro del directorio de empresas o de instituciones privadas que, durante su mandato parlamentario, obtengan concesiones del Estado, así como en empresas del sistema bancario, financiero o de seguros supervisadas por la Superintendencia de Banca, Seguros y Administradoras Privadas de Fondos de Pensiones."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

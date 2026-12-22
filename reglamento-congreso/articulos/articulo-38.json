@@ -1,0 +1,108 @@
+{
+  "id": "art-38",
+  "label": "Artículo 38",
+  "heading": {
+    "text": "Comisión Bicameral de Presupuesto y de la Cuenta General de la República",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-07-27",
+      "norm": "original",
+      "text": [
+        "La Comisión Bicameral de Presupuesto y de la Cuenta General de la República es el órgano especializado del Congreso de la República que se conforma para el estudio y dictamen de los proyectos de ley referidos a:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-38-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "a) Ley de Presupuesto"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-38-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "b) Ley de Endeudamiento"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-38-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "c) Ley de Equilibrio Financiero"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-38-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "d) Créditos suplementarios, habilitaciones y transferencias de partidas"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-38-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "e) Cuenta General de la República."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-38-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2026-07-27",
+        "norm": "original",
+        "text": [
+          "Asimismo, tiene a su cargo el seguimiento de la información y el análisis de los resultados presupuestarios, financieros, económicos, patrimoniales y de cumplimiento de metas e indicadores de gestión financiera en la actuación de las entidades del sector público, así como el seguimiento de la implementación de las observaciones y recomendaciones de los informes de auditoría que realiza la Contraloría General de la República en cada una de las entidades del sector público.",
+          "Está integrada por igual número de senadores y de diputados, designados conforme a lo dispuesto en los reglamentos de las respectivas cámaras, de acuerdo con los principios de pluralidad y proporcionalidad. Su número no excede del 20 % del número total de miembros del Congreso.",
+          "Los integrantes de la Mesa Directiva se alternan entre cámaras por periodo anual de sesiones. Al inicio del periodo parlamentario asume la presidencia un integrante del Senado, la vicepresidencia es ejercida por un integrante de la cámara distinta a la del presidente, y el cargo de secretario recae en un miembro de la misma cámara que preside la comisión.",
+          "La Comisión Bicameral se instala a más tardar dentro de los quince días hábiles posteriores a la instalación del primer periodo ordinario de sesiones y la elección de su Mesa Directiva se realiza en la misma sesión de instalación o dentro de los cinco días hábiles posteriores a ella."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

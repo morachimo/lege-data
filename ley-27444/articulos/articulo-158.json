@@ -1,0 +1,79 @@
+{
+  "id": "art-158",
+  "label": "Artículo 158",
+  "heading": {
+    "text": "Queja por defectos de tramitación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-158-inc-1",
+      "label": "Numeral 158.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "158.1 En cualquier momento, los administrados pueden formular queja contra los defectos de tramitación y, en especial, los que supongan paralización, infracción de los plazos establecidos legalmente, incumplimiento de los deberes funcionales u omisión de trámites que deben ser subsanados antes de la resolución definitiva del asunto en la instancia respectiva."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-158-inc-2",
+      "label": "Numeral 158.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "158.2 La queja se presenta ante el superior jerárquico de la autoridad que tramita el procedimiento, citándose el deber infringido y la norma que lo exige. La autoridad superior resuelve la queja dentro de los tres días siguientes, previo traslado al quejado, a fin de que pueda presentar el informe que estime conveniente al día siguiente de solicitado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-158-inc-3",
+      "label": "Numeral 158.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "158.3 En ningún caso se suspenderá la tramitación del procedimiento en que se haya presentado queja, y la resolución será irrecurrible."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-158-inc-4",
+      "label": "Numeral 158.4",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "158.4 La autoridad que conoce de la queja puede disponer motivadamente que otro funcionario de similar jerarquía al quejado, asuma el conocimiento del asunto."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-158-inc-5",
+      "label": "Numeral 158.5",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "158.5 En caso de declararse fundada la queja, se dictarán las medidas correctivas pertinentes respecto del procedimiento, y en la misma resolución se dispondrá el inicio de las actuaciones necesarias para sancionar al responsable."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "169"
+  }
+}

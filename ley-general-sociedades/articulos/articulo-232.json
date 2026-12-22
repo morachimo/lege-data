@@ -1,0 +1,33 @@
+{
+  "id": "art-232",
+  "label": "Artículo 232",
+  "heading": {
+    "text": "Caducidad del cobro de dividendos",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1998-01-01",
+      "norm": "original",
+      "text": [
+        "El derecho a cobrar el dividendo caduca a los tres años, a partir de la fecha en que su pago era exigible conforme al acuerdo de declaración del dividendo. Los dividendos cuya cobranza haya caducado incrementan la reserva legal."
+      ]
+    },
+    {
+      "from": "1998-10-30",
+      "norm": "ley-26985",
+      "text": [
+        "El derecho a cobrar el dividendo, caduca a los tres años, a partir de la fecha en que su pago era exigible conforme al acuerdo de declaración del dividendo.",
+        "Sólo en el caso de las Sociedades Anónimas Abiertas, el plazo de caducidad a que se refiere el párrafo precedente será de diez años.",
+        "Los dividendos cuya cobranza haya caducado incrementan la reserva legal."
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "La Ley 26948 amplió hasta el 31 de octubre de 1998 el plazo para cobrar algunos dividendos de 1994."
+    }
+  ]
+}

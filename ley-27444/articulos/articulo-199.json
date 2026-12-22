@@ -1,0 +1,43 @@
+{
+  "id": "art-199",
+  "label": "Artículo 199",
+  "heading": {
+    "text": "Multa coercitiva",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-199-inc-1",
+      "label": "Numeral 199.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "199.1 Cuando así lo autoricen las leyes, y en la forma y cuantía que éstas determinen, la entidad puede, para la ejecución de determinados actos, imponer multas coercitivas, reiteradas por períodos suficientes para cumplir lo ordenado, en los siguientes supuestos:",
+            "a) Actos personalísimos en que no proceda la compulsión sobre la persona del obligado.",
+            "b) Actos en que, procediendo la compulsión, la administración no la estimara conveniente.",
+            "c) Actos cuya ejecución pueda el obligado encargar a otra persona."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-199-inc-2",
+      "label": "Numeral 199.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "199.2 La multa coercitiva es independiente de las sanciones que puedan imponerse con tal carácter y compatible con ellas."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "210"
+  }
+}

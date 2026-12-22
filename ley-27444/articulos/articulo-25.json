@@ -1,0 +1,92 @@
+{
+  "id": "art-25",
+  "label": "Artículo 25",
+  "heading": {
+    "text": "Vigencia de las notificaciones",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2001-10-11",
+      "norm": "original",
+      "text": [
+        "Las notificaciones surtirán efectos conforme a las siguientes reglas:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-25-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "1. Las notificaciones personales: el día que hubieren sido realizadas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-25-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "2. Las cursadas mediante correo certificado, oficio, correos electrónicos y análogos: el día que conste haber sido recibidas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-25-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "3. Las notificaciones por publicaciones: a partir del día de la última publicación en el Diario Oficial."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-25-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "4. Cuando por disposición legal expresa, un acto administrativo deba ser a la vez notificado personalmente al administrado y publicado para resguardar derechos o intereses legítimos de terceros no apersonados o indeterminados, el acto producirá efectos a partir de la última notificación."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-25-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2001-10-11",
+        "norm": "original",
+        "text": [
+          "Para efectos de computar el inicio de los plazos se deberán seguir las normas establecidas en el artículo 133 de la presente Ley."
+        ]
+      },
+      {
+        "from": "2008-06-25",
+        "norm": "dleg-1029",
+        "text": [
+          "Para efectos de computar el inicio de los plazos se deberán seguir las normas establecidas en el artículo 133 de la presente Ley, con excepción de la notificación de medidas cautelares o precautorias, en cuyo caso deberá aplicarse lo dispuesto en los numerales del párrafo precedente."
+        ]
+      }
+    ]
+  }
+}

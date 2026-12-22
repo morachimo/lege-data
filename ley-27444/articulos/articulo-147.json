@@ -1,0 +1,66 @@
+{
+  "id": "art-147",
+  "label": "Artículo 147",
+  "heading": {
+    "text": "Cuestiones distintas al asunto principal",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-147-inc-1",
+      "label": "Numeral 147.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "147.1 Las cuestiones que planteen los administrados durante la tramitación del procedimiento sobre extremos distintos al asunto principal, no suspenden su avance, debiendo ser resueltas en la resolución final de la instancia, salvo disposición expresa en contrario de la ley."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-147-inc-2",
+      "label": "Numeral 147.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "147.2 Tales cuestiones, para que se sustancien conjuntamente con el principal, pueden plantearse y argumentarse antes del alegato. Transcurrido este momento, se pueden hacer valer exclusivamente en el recurso."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-147-inc-3",
+      "label": "Numeral 147.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "147.3 Cuando la ley dispone una decisión anticipada sobre las cuestiones, para efectos de su impugnación, la resolución dictada en estas condiciones se considera provisional en relación con el acto final."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-147-inc-4",
+      "label": "Numeral 147.4",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "147.4 Serán rechazados de plano los planteamientos distintos al asunto de fondo que a criterio del instructor no se vinculen a la validez de actos procedimentales, al debido proceso o que no sean conexos a la pretensión, sin perjuicio de que el administrado pueda plantear la cuestión al recurrir contra la resolución que concluya la instancia."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "158"
+  }
+}

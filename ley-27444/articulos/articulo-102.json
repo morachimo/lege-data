@@ -1,0 +1,53 @@
+{
+  "id": "art-102",
+  "label": "Artículo 102",
+  "heading": {
+    "text": "Acta de sesión",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-102-inc-1",
+      "label": "Numeral 102.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "102.1 De cada sesión es levantada un acta, que contiene la indicación de los asistentes, así como del lugar y tiempo en que ha sido efectuada, los puntos de deliberación, cada acuerdo por separado, con indicación de la forma y sentido de los votos de todos los participantes. El acuerdo expresa claramente el sentido de la decisión adoptada y su fundamento."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-102-inc-2",
+      "label": "Numeral 102.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "102.2 El acta es leída y sometida a la aprobación de los miembros del órgano colegiado al final de la misma sesión o al inicio de la siguiente, pudiendo no obstante el Secretario certificar los acuerdos específicos ya aprobados, así como el pleno autorizar la ejecución inmediata de lo acordado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-102-inc-3",
+      "label": "Numeral 102.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "102.3 Cada acta, luego de aprobada, es firmada por el Secretario, el Presidente, por quienes hayan votado singularmente y por quienes así lo soliciten."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "113"
+  }
+}

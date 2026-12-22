@@ -1,0 +1,19 @@
+{
+  "id": "art-104",
+  "label": "Artículo 104",
+  "heading": {
+    "text": "Venta de ejemplares como saldo",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1996-05-24",
+      "norm": "original",
+      "text": [
+        "El editor no podrá, sin consentimiento del autor, vender como saldo la edición antes de los dos años de la inicial puesta en circulación de los ejemplares.",
+        "Transcurrido dicho plazo, si el editor decide vender como saldo los que le resten, lo notificará fehacientemente al autor, quien podrá percibir el precio del saldo ofrecido a los mayoristas.",
+        "La opción deberá ejercerla dentro de los treinta días siguientes al recibo de la notificación."
+      ]
+    }
+  ]
+}

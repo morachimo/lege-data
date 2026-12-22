@@ -1,0 +1,176 @@
+{
+  "id": "art-303",
+  "label": "Artículo 303",
+  "heading": {
+    "text": "Estipulaciones por convenir en el pacto social",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1998-01-01",
+      "norm": "original",
+      "text": [
+        "El pacto social, en adición a las materias que corresponda conforme a lo previsto en la presente Sección, debe incluir reglas relativas a:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-303-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "1. La duración de la sociedad, indicando si ha sido formada para un objeto específico, plazo determinado o si es de plazo indeterminado;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-303-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "2. En las sociedades de duración indeterminada, las reglas para el ejercicio del derecho de separación de los socios mediante aviso anticipado;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-303-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "3. Los otros casos de separación de los socios y aquellos en que procede su exclusión;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-303-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "4. La responsabilidad del socio que sólo pone su profesión u oficio en caso de pérdidas cuando éstas son mayores al patrimonio social o si cuenta con exoneración total;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-303-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "5. La extensión de la obligación del socio que aporta sus servicios de dar a la sociedad las utilidades que haya obtenido en el ejercicio de esas actividades;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-303-inc-6",
+      "label": "Numeral 6",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "6. La administración de la sociedad a establecer a quien corresponde la representación legal de la sociedad y los casos en que el socio administrador requiere poder especial;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-303-inc-7",
+      "label": "Numeral 7",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "7. El ejercicio del derecho de los socios a oponerse a determinadas operaciones antes de que hayan sido concluidas;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-303-inc-8",
+      "label": "Numeral 8",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "8. La forma cómo se ejerce el beneficio de excusión en la sociedad civil ordinaria;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-303-inc-9",
+      "label": "Numeral 9",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "9. La forma y periodicidad con que los administradores deben rendir cuenta a los socios sobre la marcha social;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-303-inc-10",
+      "label": "Numeral 10",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "10. La forma en que los socios pueden ejercer sus derechos de información sobre la marcha de la sociedad, el estado de la administración y los registros y cuentas de la sociedad; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-303-inc-11",
+      "label": "Numeral 11",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "11. Las causales particulares de disolución."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-303-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1998-01-01",
+        "norm": "original",
+        "text": [
+          "El pacto social podrá incluir también las demás reglas y procedimientos que, a juicio de los socios sean necesarios o convenientes para la organización y funcionamiento de la sociedad, así como los demás pactos lícitos que deseen establecer, siempre y cuando no colisionen con los aspectos sustantivos de esta forma societaria."
+        ]
+      }
+    ]
+  }
+}

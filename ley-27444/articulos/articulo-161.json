@@ -1,0 +1,40 @@
+{
+  "id": "art-161",
+  "label": "Artículo 161",
+  "heading": {
+    "text": "Alegaciones",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-161-inc-1",
+      "label": "Numeral 161.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "161.1 Los administrados pueden en cualquier momento del procedimiento, formular alegaciones, aportar los documentos u otros elementos de juicio, los que serán analizados por la autoridad, al resolver."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-161-inc-2",
+      "label": "Numeral 161.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "161.2 En los procedimientos administrativos sancionadores, o en caso de actos de gravamen para el administrado, se dicta resolución sólo habiéndole otorgado un plazo perentorio no menor de cinco días para presentar sus alegatos o las correspondientes pruebas de descargo."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "172"
+  }
+}

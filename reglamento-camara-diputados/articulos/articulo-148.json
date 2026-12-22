@@ -1,0 +1,21 @@
+{
+  "id": "art-148",
+  "label": "Artículo 148",
+  "heading": {
+    "text": "Envío de la propuesta legislativa aprobada al Senado",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "Las propuestas legislativas aprobadas por la Cámara de Diputados son enviadas al Senado para la continuación del procedimiento legislativo conforme al artículo 105 de la Constitución Política del Perú, en un plazo máximo de quince días hábiles contados a partir de la fecha de su aprobación, previa verificación del expediente por parte del órgano especializado de la Oficialía Mayor y siempre que se haya aprobado el acta o la dispensa del trámite de su aprobación. Las propuestas legislativas aprobadas en aplicación del procedimiento de urgencia se remiten, a más tardar, dentro de los cinco días hábiles siguientes a su aprobación.",
+        "Toda propuesta legislativa que haya sido aprobada por la Cámara de Diputados se remite al Senado con los documentos completos que forman parte del expediente respectivo."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

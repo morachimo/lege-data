@@ -1,0 +1,63 @@
+{
+  "id": "art-213",
+  "label": "Artículo 213",
+  "heading": {
+    "text": "Requisitos de la contra notificación efectiva por remoción o inhabilitación como resultado de un error o indebida identificación del material",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-213-inc-1",
+      "label": "Numeral 213.1",
+      "versions": [
+        {
+          "from": "2026-02-08",
+          "norm": "dleg-1724",
+          "text": [
+            "213.1. El presunto usuario infractor puede realizar, por escrito de manera física o electrónica, la contra notificación efectiva referida en el literal c) del artículo 212, al proveedor de servicios en el entorno digital, debiendo cumplir con todos los requisitos que se describen a continuación:",
+            "a) La identificación (nombres y apellidos o denominación o razón social), domicilio, número telefónico y dirección de correo electrónico del supuesto infractor y, en su caso, de la persona o entidad autorizada para actuar en su nombre.",
+            "b) La identificación del contenido cuyo retiro o inhabilitación de acceso haya sido solicitado o que efectivamente ya haya sido removido o cuyo acceso haya sido inhabilitado y, según corresponda, la ubicación del sitio web en donde se encuentra o encontraba el mismo.",
+            "c) Precisar que el suscriptor es quien provee el material en cuestión o que está autorizado por el titular del derecho de autor y/o conexos, su representante autorizado o la legislación para hacer uso del contenido supuestamente infractor, y que exprese que cree de buena fe que el contenido fue removido o inhabilitado como consecuencia de un error o de una indebida identificación del mismo.",
+            "d) Manifestar que se somete a las órdenes impuestas por la autoridad competente que tenga jurisdicción en su domicilio, o si dicho domicilio se encuentra fuera del territorio peruano, cualquier otra autoridad administrativa o judicial en cualquier lugar del territorio donde el suscriptor tenga su domicilio; y, declarar que puede ser notificado válidamente en su domicilio con cualquier acción, administrativa o judicial, por la infracción al derecho de autor y/o derechos conexos alegados.",
+            "e) Remitir una declaración escrita y debidamente firmada, mediante la cual se autoriza de manera expresa, o se deniegue, al proveedor de servicios en el entorno digital a suministrar, de manera voluntaria, la información descrita por el literal a), al titular del derecho de autor o derechos conexos supuestamente afectados.",
+            "f) La contra notificación efectiva debe estar firmada por el presunto usuario infractor. Cuando esta se presente de manera electrónica, debe contar igualmente con la firma electrónica correspondiente, para lo cual el solicitante puede usar cualquiera de las modalidades de firma previstas en la regulación vigente sobre la materia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-213-inc-2",
+      "label": "Numeral 213.2",
+      "versions": [
+        {
+          "from": "2026-02-08",
+          "norm": "dleg-1724",
+          "text": [
+            "213.2 Toda información contenida en la contra notificación tiene carácter de declaración jurada."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-213-inc-3",
+      "label": "Numeral 213.3",
+      "versions": [
+        {
+          "from": "2026-02-08",
+          "norm": "dleg-1724",
+          "text": [
+            "213.3. En el caso que la contra notificación no cuente con la totalidad de los requisitos establecidos en este artículo, el proveedor de servicios no tiene la obligación de procesar tal solicitud y, en consecuencia, no tiene la obligación de restaurar el material conforme a lo dispuesto en el literal c) del artículo 212."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "dleg-1724",
+      "text": "Los proveedores de internet tuvieron noventa días calendario, contados desde el día siguiente a la publicación, para adecuarse a este título."
+    }
+  ]
+}

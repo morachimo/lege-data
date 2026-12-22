@@ -1,0 +1,65 @@
+{
+  "id": "art-46",
+  "label": "Artículo 46",
+  "heading": {
+    "text": "Recurso de apelación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-46-inc-1",
+      "label": "Numeral 46.1",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "46.1.- La resolución final de la Comisión es apelable por el imputado, por quien haya presentado la denuncia de parte y por los terceros con interés legítimo que se hayan apersonado al procedimiento, en el plazo de diez (10) días hábiles."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-46-inc-2",
+      "label": "Numeral 46.2",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "46.2.- Asimismo, son apelables, en el mismo plazo, los siguientes actos de la Secretaría Técnica o la Comisión, según corresponda:",
+            "a) Los que determinen la imposibilidad de continuar un procedimiento; y,",
+            "b) Los que puedan producir indefensión o perjuicio irreparable a derechos o intereses legítimos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-46-inc-3",
+      "label": "Numeral 46.3",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "46.3.- Contra las resoluciones y actos de la Secretaría Técnica o de la Comisión no cabe el recurso de reconsideración."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-46-inc-4",
+      "label": "Numeral 46.4",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "46.4.- El recurso de apelación se tramita en un plazo no mayor de ciento veinte (120) días hábiles. La resolución del Tribunal se notificará a las partes del procedimiento y a los terceros que se hayan apersonado en un plazo máximo de diez (10) días hábiles desde su expedición."
+          ]
+        }
+      ]
+    }
+  ]
+}

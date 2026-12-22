@@ -1,0 +1,82 @@
+{
+  "id": "art-57",
+  "label": "Artículo 57",
+  "heading": {
+    "text": "Quórum y mayorías",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-07-27",
+      "norm": "original",
+      "text": [
+        "A efectos del cómputo del quórum y de la verificación del resultado de las votaciones en los casos en que se exijan mayorías especiales, se tienen en cuenta los siguientes conceptos:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-57-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "a) Número legal de senadores: total de senadores electos."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-57-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "b) Número legal de diputados: total de diputados electos."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-57-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "c) Número hábil de senadores o diputados: el número legal de senadores o de diputados menos el número de senadores o diputados que se encuentren con licencia acordada por la Mesa Directiva de cada cámara, los que se encuentren suspendidos y los no incorporados."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-57-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2026-07-27",
+        "norm": "original",
+        "text": [
+          "El quórum para la realización de las sesiones del Pleno del Congreso es de la mitad más uno del número hábil de senadores y de la mitad más uno del número hábil de diputados que conforman este órgano parlamentario. No se incluye en el número hábil a los senadores o diputados autorizados para asistir a una sesión de comisión. Cuando exista duda sobre el número de senadores o diputados presentes en la sesión, cualquier senador o diputado puede solicitar que antes de la votación se verifique el quórum.",
+          "El quórum para la realización de las sesiones de la Comisión Permanente y de la Comisión Bicameral del Congreso es de la mitad más uno del número hábil de sus miembros. Los acuerdos se toman con el voto de la mayoría simple de todos los miembros presentes al momento de la votación, incluido el voto del presidente. En caso de producirse empate en la votación, el presidente tiene voto dirimente. No aplica esta regla para la Junta de Portavoces.",
+          "Los acuerdos se adoptan con la mayoría simple de los parlamentarios presentes al momento de la votación, salvo que la Constitución Política del Perú, este reglamento o los reglamentos de las respectivas cámaras establezcan mayorías específicas diferentes.",
+          "La aprobación de las modificaciones o del rechazo que formule el Senado respecto de las propuestas legislativas remitidas por la Cámara de Diputados requiere, salvo previsión constitucional diferente, del voto favorable de la mitad más uno del número legal de senadores.",
+          "El quórum y las votaciones en las sesiones del Pleno del Congreso, de la Comisión Permanente y de la Junta de Portavoces Conjunta se verifican y contabilizan por cada cámara.",
+          "En caso de que, en el Pleno, en la Comisión Permanente, en la Comisión Bicameral o en cualquier otro órgano del Congreso, el número de abstenciones sea mayor al de los votos a favor o en contra, el asunto queda sin resolver, para volver a someter el tema a votación, ya sea en la misma o en una siguiente sesión."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

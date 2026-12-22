@@ -1,0 +1,58 @@
+{
+  "id": "art-113",
+  "label": "Artículo 113",
+  "heading": {
+    "text": "Obligaciones del empresario",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1996-05-24",
+      "norm": "original",
+      "text": [
+        "Son obligaciones del empresario:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-113-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "a. Garantizar y facilitar al autor o sus representantes la inspección de la representación o ejecución y la asistencia a las mismas gratuitamente;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-113-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "b. Satisfacer puntualmente la remuneración convenida;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-113-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "c. Presentar al autor o a sus representantes, el programa exacto de la representación o ejecución, anotando al efecto, de ser el caso, en planillas diarias las obras utilizadas y sus respectivos autores, las mismas que deberán contener el nombre, firma y documento de identidad del empresario responsable."
+          ]
+        }
+      ]
+    }
+  ]
+}

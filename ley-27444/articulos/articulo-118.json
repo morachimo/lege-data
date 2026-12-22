@@ -1,0 +1,88 @@
+{
+  "id": "art-118",
+  "label": "Artículo 118",
+  "heading": {
+    "text": "Reglas para celeridad en la recepción",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2001-10-11",
+      "norm": "original",
+      "text": [
+        "Las entidades adoptan las siguientes acciones para facilitar la recepción personal de los escritos de los administrados y evitar su aglomeración:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-118-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "1. La puesta en vigencia de programas de racionalización del tiempo de atención por usuario y la mayor provisión simultánea de servidores dedicados exclusivamente a la atención de los usuarios."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-118-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "2. El servicio de asesoramiento a los usuarios para completar formularios o modelo de documentos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-118-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "3. Adecuar su régimen de horas hábiles para la atención al público, a fin de adaptarlo a las formas previstas en el Artículo 137."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-118-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "4. Estudiar la estacionalidad de la demanda de sus servicios y dictar las medidas preventivas para evitarla."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-118-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "5. Instalar mecanismos de autoservicio que permita a los usuarios suministrar directamente su información, tendiendo al empleo de niveles avanzados de digitalización."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "129"
+  }
+}

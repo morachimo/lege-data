@@ -1,0 +1,53 @@
+{
+  "id": "art-172",
+  "label": "Artículo 172",
+  "heading": {
+    "text": "Petición de informes",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-172-inc-1",
+      "label": "Numeral 172.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "172.1 Las entidades sólo solicitan informes que sean preceptivos en la legislación o aquellos que juzguen absolutamente indispensables para el esclarecimiento de la cuestión a resolver. La solicitud debe indicar con precisión y claridad las cuestiones sobre las que se estime necesario su pronunciamiento."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-172-inc-2",
+      "label": "Numeral 172.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "172.2 La solicitud de informes o dictámenes legales es reservada exclusivamente para asuntos en que el fundamento jurídico de la pretensión sea razonablemente discutible, o los hechos sean controvertidos jurídicamente, y que tal situación no pueda ser dilucidada por el propio instructor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-172-inc-3",
+      "label": "Numeral 172.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "172.3 El informante, dentro de los dos días de recibida, podrá devolver sin informe todo expediente en el que el pedido incumpla los párrafos anteriores, o cuando se aprecie que sólo se requiere confirmación de otros informes o de decisiones ya adoptadas."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "183"
+  }
+}

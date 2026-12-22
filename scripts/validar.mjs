@@ -18,7 +18,7 @@ for (const work of works) {
   const modif = load(join(dir, 'modificatorias.json'));
   if (!norma || !modif) continue;
 
-  const NORM_KINDS = ['constitucion', 'codigo', 'ley', 'ley-reforma', 'decreto-legislativo', 'decreto-ley', 'decreto-supremo', 'decreto-urgencia', 'sentencia-tc', 'ley-interpretativa'];
+  const NORM_KINDS = ['constitucion', 'codigo', 'ley', 'ley-reforma', 'decreto-legislativo', 'decreto-ley', 'decreto-supremo', 'decreto-urgencia', 'resolucion-legislativa', 'sentencia-tc', 'ley-interpretativa'];
   for (const [k, n] of Object.entries(modif)) {
     const w = `${work}/modificatorias.json ${k}`;
     only(n, ['kind', 'label', 'title', 'published', 'approx'], w);
@@ -32,6 +32,14 @@ for (const work of works) {
   if (norma.repealed && (!isDate(norma.repealed.from) || !norma.repealed.by)) fail(`${work}/norma.json`, 'repealed necesita from (una fecha) y by');
 
   if (norma.checked && !isDate(norma.checked)) fail(`${work}/norma.json`, 'checked no es una fecha AAAA-MM-DD');
+
+  if (norma.about !== undefined && (typeof norma.about !== 'string' || !norma.about)) fail(`${work}/norma.json`, 'about debe ser un texto');
+  // otras numeraciones de los mismos artículos (un texto único ordenado que los renumeró)
+  const numberings = norma.numbering || {};
+  for (const [k, n] of Object.entries(numberings)) {
+    only(n, ['label', 'title'], `${work}/norma.json numbering ${k}`);
+    if (!n.label || !n.title) fail(`${work}/norma.json`, `numbering ${k}: faltan label o title`);
+  }
 
   const listed = [], listedDisp = [];
   const walk = (nodes, w) => (nodes || []).forEach(n => {
@@ -73,13 +81,21 @@ for (const work of works) {
 
   // lo que comparten los artículos y las disposiciones
   const checkProvision = (a, w) => {
-    only(a, ['id', 'label', 'heading', 'versions', 'parts', 'closing', 'notes'], w);
+    only(a, ['id', 'label', 'heading', 'numbers', 'versions', 'parts', 'closing', 'notes'], w);
+    for (const [k, n] of Object.entries(a.numbers || {})) {
+      if (!numberings[k]) fail(w, `numbers: "${k}" no está en numbering de norma.json`);
+      if (typeof n !== 'string' || !n) fail(w, `numbers ${k}: el número debe ser un texto`);
+    }
     if (a.heading) {
       only(a.heading, ['text', 'official', 'note', 'checked'], `${w} heading`);
       if (!a.heading.text || typeof a.heading.official !== 'boolean') fail(w, 'heading necesita text y official');
     }
     // un artículo sin texto propio antes de sus incisos (art. 13 de la Ley 29733) no lleva versions
     if (a.versions || !(a.parts || []).length) checkVersions(a.versions, w);
+    // en un artículo con incisos, versions con todos los textos vacíos solo dice cuándo cambió la sumilla
+    if (a.parts?.length && a.versions?.length && a.versions.every(v => v.text && !v.text.length)) {
+      if (a.versions.length < 2 || a.versions.slice(1).some(v => !v.heading)) fail(w, 'si el artículo no tiene texto propio, cada versión después de la primera debe cambiar la sumilla (heading)');
+    }
     checkParts(a.parts, a.id, w);
     if (a.closing) {
       const wc = `${w} closing`;

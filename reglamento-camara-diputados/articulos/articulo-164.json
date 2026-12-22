@@ -1,0 +1,82 @@
+{
+  "id": "art-164",
+  "label": "Artículo 164",
+  "heading": {
+    "text": "Sesiones",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "Las sesiones de las comisiones de investigación son reservadas. El levantamiento de la reserva solo procede:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-164-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) Cuando la materia de su indagación o sus deliberaciones no incluyan aspectos que afectan a la intimidad, honra o dignidad personal de los sujetos pasivos de la investigación o de sus familias."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-164-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) Cuando la materia de la investigación o sus deliberaciones no afecten el derecho de la reserva tributaria ni del secreto bancario de los investigados."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-164-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "c) Cuando la materia de la investigación o sus deliberaciones no comprometan asuntos vinculados a la seguridad nacional."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-164-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2026-06-25",
+        "approx": true,
+        "norm": "original",
+        "text": [
+          "En cualquier caso, el levantamiento de la reserva se hace a solicitud de por lo menos dos miembros de la comisión de investigación y requiere el acuerdo de la mayoría del número legal de sus miembros."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

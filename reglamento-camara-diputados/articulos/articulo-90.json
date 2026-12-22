@@ -1,0 +1,20 @@
+{
+  "id": "art-90",
+  "label": "Artículo 90",
+  "heading": {
+    "text": "Nueva votación por falta de quórum",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "Cuando el resultado de alguna votación sea inferior al quórum establecido, el presidente queda autorizado para volver a someter el tema a votación en la misma sesión o en otra, sin necesidad de que sea tramitado como una reconsideración y la sesión continúa con el debate de otros asuntos."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

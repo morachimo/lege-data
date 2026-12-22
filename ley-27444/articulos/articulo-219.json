@@ -1,0 +1,40 @@
+{
+  "id": "art-219",
+  "label": "Artículo 219",
+  "heading": {
+    "text": "Procedimiento trilateral",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-219-inc-1",
+      "label": "Numeral 219.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "219.1 El procedimiento trilateral es el procedimiento administrativo contencioso seguido entre dos o más administrados ante las entidades de la administración y para los descritos en el inciso 8) del Artículo I del Título Preliminar de la presente Ley."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-219-inc-2",
+      "label": "Numeral 219.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "219.2 La parte que inicia el procedimiento con la presentación de una reclamación será designada como “reclamante” y cualquiera de los emplazados será designado como “reclamado”."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "229"
+  }
+}

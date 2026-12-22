@@ -1,0 +1,25 @@
+{
+  "id": "art-210",
+  "label": "Artículo 210",
+  "heading": {
+    "text": "Recurso de revisión",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2001-10-11",
+      "norm": "original",
+      "text": [
+        "Excepcionalmente hay lugar a recurso de revisión, ante una tercera instancia de competencia nacional, si las dos instancias anteriores fueron resueltas por autoridades que no son de competencia nacional, debiendo dirigirse a la misma autoridad que expidió el acto que se impugna para que eleve lo actuado al superior jerárquico."
+      ]
+    },
+    {
+      "from": "2016-12-22",
+      "norm": "dleg-1272",
+      "text": [],
+      "note": "El Decreto Legislativo 1272 derogó este artículo. El recurso de revisión solo cabe cuando otra ley lo establece (numeral 207.1).",
+      "checked": "2026-12-22"
+    }
+  ]
+}

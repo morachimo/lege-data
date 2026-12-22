@@ -1,0 +1,51 @@
+{
+  "id": "art-131",
+  "label": "Artículo 131",
+  "heading": {
+    "text": "Derechos morales de los artistas",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1996-05-24",
+      "norm": "original",
+      "text": [
+        "Los artistas intérpretes o ejecutantes gozan del derecho moral a:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-131-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "a. El reconocimiento de su nombre sobre sus interpretaciones o ejecuciones."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-131-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "1996-05-24",
+          "norm": "original",
+          "text": [
+            "b. Oponerse a toda deformación, mutilación o a cualquier otro atentado sobre su actuación que lesione su prestigio o reputación."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "El Indecopi opinó en 2022 que la Ley 28131, Ley del Artista Intérprete y Ejecutante, de 2003, habría modificado tácitamente este artículo. El texto no ha cambiado, pero conviene leerlo junto con esa ley."
+    }
+  ]
+}

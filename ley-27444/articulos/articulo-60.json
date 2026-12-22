@@ -1,0 +1,53 @@
+{
+  "id": "art-60",
+  "label": "Artículo 60",
+  "heading": {
+    "text": "Terceros administrados",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-60-inc-1",
+      "label": "Numeral 60.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "60.1 Si durante la tramitación de un procedimiento es advertida la existencia de terceros determinados no comparecientes cuyos derechos o intereses legítimos puedan resultar afectados con la resolución que sea emitida, dicha tramitación y lo actuado les deben ser comunicados mediante citación al domicilio que resulte conocido, sin interrumpir el procedimiento."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-60-inc-2",
+      "label": "Numeral 60.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "60.2 Respecto de terceros administrados no determinados, la citación es realizada mediante publicación o, cuando corresponda, mediante la realización del trámite de información pública o audiencia pública, conforme a esta Ley."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-60-inc-3",
+      "label": "Numeral 60.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "60.3 Los terceros pueden apersonarse en cualquier estado del procedimiento, teniendo los mismos derechos y obligaciones de los participantes en él."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "71"
+  }
+}

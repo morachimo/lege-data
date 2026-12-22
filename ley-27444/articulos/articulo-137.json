@@ -1,0 +1,53 @@
+{
+  "id": "art-137",
+  "label": "Artículo 137",
+  "heading": {
+    "text": "Régimen para días inhábiles",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-137-inc-1",
+      "label": "Numeral 137.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "137.1 El Poder Ejecutivo fija por decreto supremo, dentro del ámbito geográfico nacional u alguno particular, los días inhábiles, a efecto del cómputo de plazos administrativos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-137-inc-2",
+      "label": "Numeral 137.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "137.2 Esta norma debe publicarse previamente y difundirse permanentemente en los ambientes de las entidades, a fin de permitir su conocimiento a los administrados."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-137-inc-3",
+      "label": "Numeral 137.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "137.3 Las entidades no pueden unilateralmente inhabilitar días, y, aun en caso de fuerza mayor que impida el normal funcionamiento de sus servicios, debe garantizar el mantenimiento del servicio de su unidad de recepción documental."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "148"
+  }
+}

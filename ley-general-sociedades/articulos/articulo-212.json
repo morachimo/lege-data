@@ -1,0 +1,125 @@
+{
+  "id": "art-212",
+  "label": "Artículo 212",
+  "heading": {
+    "text": "Oferta a terceros",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1998-01-01",
+      "norm": "original",
+      "text": [
+        "Cuando las nuevas acciones son materia de oferta a terceros, la sociedad redacta y pone a disposición de los interesados el programa de aumento de capital.",
+        "El programa contiene lo siguiente:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-212-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "1. La denominación, objeto, domicilio y capital de la sociedad, así como los datos relativos a su inscripción en el Registro;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-212-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "2. El valor nominal de las acciones, las clases de éstas, si las hubiere, con mención de las prefrencias que les correspondan;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-212-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "3. La forma de ejercitar el derecho de suscripción preferente que corresponde a los accionistas, salvo cuando resulte de aplicación lo dispuesto en el artículo 259, en cuyo caso se hará expresa referencia a esta circunstancia;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-212-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "4. Los estados financieros de los dos últimos ejercicios anuales con el informe de auditores externos independientes, salvo que la sociedad se hubiera constituido dentro de dicho período;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-212-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "5. Importe total de las obligaciones emitidas por la sociedad, individualizando las que pueden ser convertidas en acciones, y las modalidades de cada emisión;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-212-inc-6",
+      "label": "Numeral 6",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "6. El monto del aumento de capital; la clase de las acciones a emitirse; y en caso de acciones preferenciales, las diferencias atribuidas a éstas; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-212-inc-7",
+      "label": "Numeral 7",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "7. Otros asuntos o información que la sociedad considere importantes."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-212-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1998-01-01",
+        "norm": "original",
+        "text": [
+          "Cuando la oferta a terceros tenga la condición legal de oferta pública le es aplicable la legislación especial que regula la materia y, en consecuencia, no se aplicará lo dispuesto en los párrafos anteriores."
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "art-152",
+  "label": "Artículo 152",
+  "heading": {
+    "text": "Dictámenes sobre autógrafas observadas",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "Al emitir el dictamen sobre una autógrafa observada, la comisión tiene las siguientes alternativas:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-152-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) Dictamen de allanamiento. Cuando la comisión acepta todas las observaciones formuladas por el Poder Ejecutivo y modifica el texto originario de la autógrafa según dichas observaciones, sin insistir en aspecto alguno que hubiera sido objeto de observación y, a la vez, sin alterar, ni en forma ni en fondo, la parte no observada del texto de la autógrafa."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-152-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) Dictamen de insistencia. Cuando la comisión rechaza total o parcialmente las observaciones del presidente de la República e insiste en el texto originario de la autógrafa.",
+            "Se configura la insistencia, por lo tanto, cuando, habiéndose aceptado algunas de las observaciones del Poder Ejecutivo, al mismo tiempo se mantiene el texto originario de las otras disposiciones o artículos observados."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-152-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "c) Nuevo proyecto. Cuando, dentro de un proceso de reconsideración frente a las observaciones del Poder Ejecutivo a una ley aprobada por el Congreso, la comisión incorpora en el texto originario de la autógrafa nuevas normas o disposiciones por propia iniciativa, sin considerar las observaciones del Poder Ejecutivo. Asimismo, se configura también este supuesto cuando:",
+            "1. Se aceptan las observaciones del Poder Ejecutivo, pero se incorporan nuevas disposiciones o normas no relacionadas con dichas observaciones, sea respecto del fondo o de la forma.",
+            "2. Se insiste en el texto originario de la autógrafa, pero se incorporan normas o disposiciones, de forma o de fondo, no relacionadas con las observaciones del Poder Ejecutivo."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

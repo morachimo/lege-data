@@ -1,0 +1,46 @@
+{
+  "id": "art-59",
+  "label": "Artículo 59",
+  "heading": {
+    "text": "Determinación de la obligación tributaria",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1996-04-22",
+      "norm": "original",
+      "text": [
+        "Por el acto de la determinación de la obligación tributaria:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-59-inc-a",
+      "label": "Inciso a",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "a) El deudor tributario verifica la realización del hecho generador de la obligación tributaria, señala la base imponible y la cuantía del tributo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-59-inc-b",
+      "label": "Inciso b",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "b) La Administración Tributaria verifica la realización del hecho generador de la obligación tributaria, identifica al deudor tributario, señala la base imponible y la cuantía del tributo."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "art-84",
+  "label": "Artículo 84",
+  "heading": {
+    "text": "Orientación al contribuyente",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1996-04-22",
+      "norm": "original",
+      "text": [
+        "La Administración Tributaria proporcionará orientación, información verbal, educación y asistencia al contribuyente."
+      ]
+    },
+    {
+      "from": "2012-07-19",
+      "norm": "dleg-1121",
+      "text": [
+        "La Administración Tributaria proporcionará orientación, información verbal, educación y asistencia al contribuyente.",
+        "La SUNAT podrá desarrollar medidas administrativas para orientar al contribuyente sobre conductas elusivas perseguibles."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

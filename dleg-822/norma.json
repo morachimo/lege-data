@@ -1,0 +1,637 @@
+{
+  "id": "dleg-822",
+  "title": "Ley sobre el Derecho de Autor",
+  "subtitle": "Decreto Legislativo 822",
+  "published": "1996-04-24",
+  "inForce": "1996-05-24",
+  "checked": "2026-12-22",
+  "headingsNote": "El texto de 1996 no tenía sumillas. Las de los artículos 4, 30, 47, 129, 174-A, 196-A, 199 y 208 a 218 son oficiales: las pusieron leyes posteriores.",
+  "structure": [
+    {
+      "id": "titulo-preliminar",
+      "kind": "titulo",
+      "label": "Título Preliminar",
+      "articles": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "id": "titulo-1",
+      "kind": "titulo",
+      "label": "Título I",
+      "heading": "Del objeto del derecho de autor",
+      "articles": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ]
+    },
+    {
+      "id": "titulo-2",
+      "kind": "titulo",
+      "label": "Título II",
+      "heading": "De los titulares de derechos",
+      "articles": [
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17"
+      ]
+    },
+    {
+      "id": "titulo-3",
+      "kind": "titulo",
+      "label": "Título III",
+      "heading": "Del contenido del derecho de autor",
+      "children": [
+        {
+          "id": "titulo-3-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Disposiciones generales",
+          "articles": [
+            "18",
+            "19",
+            "20"
+          ]
+        },
+        {
+          "id": "titulo-3-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "De los derechos morales",
+          "articles": [
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26",
+            "27",
+            "28",
+            "29"
+          ]
+        },
+        {
+          "id": "titulo-3-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "De los derechos patrimoniales",
+          "articles": [
+            "30",
+            "31",
+            "32",
+            "33",
+            "34",
+            "35",
+            "36",
+            "37",
+            "38",
+            "39",
+            "40"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-4",
+      "kind": "titulo",
+      "label": "Título IV",
+      "heading": "De los límites al derecho de explotación y de su duración",
+      "children": [
+        {
+          "id": "titulo-4-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "De los límites al derecho de explotación",
+          "articles": [
+            "41",
+            "42",
+            "43",
+            "43-a",
+            "43-b",
+            "44",
+            "45",
+            "46",
+            "47",
+            "48",
+            "49",
+            "50",
+            "51"
+          ]
+        },
+        {
+          "id": "titulo-4-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "De la duración",
+          "articles": [
+            "52",
+            "53",
+            "54",
+            "55",
+            "56"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-5",
+      "kind": "titulo",
+      "label": "Título V",
+      "heading": "Del dominio público",
+      "articles": [
+        "57"
+      ]
+    },
+    {
+      "id": "titulo-6",
+      "kind": "titulo",
+      "label": "Título VI",
+      "heading": "Disposiciones especiales para ciertas obras",
+      "children": [
+        {
+          "id": "titulo-6-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "De las obras audiovisuales",
+          "articles": [
+            "58",
+            "59",
+            "60",
+            "61",
+            "62",
+            "63",
+            "64",
+            "65",
+            "66",
+            "67",
+            "68"
+          ]
+        },
+        {
+          "id": "titulo-6-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "De los programas de ordenador",
+          "articles": [
+            "69",
+            "70",
+            "71",
+            "72",
+            "73",
+            "74",
+            "75",
+            "76",
+            "77"
+          ]
+        },
+        {
+          "id": "titulo-6-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "De las bases de datos",
+          "articles": [
+            "78"
+          ]
+        },
+        {
+          "id": "titulo-6-cap-4",
+          "kind": "capitulo",
+          "label": "Capítulo IV",
+          "heading": "De las obras arquitectónicas",
+          "articles": [
+            "79",
+            "80"
+          ]
+        },
+        {
+          "id": "titulo-6-cap-5",
+          "kind": "capitulo",
+          "label": "Capítulo V",
+          "heading": "De las obras de artes plásticas",
+          "articles": [
+            "81",
+            "82",
+            "83",
+            "84",
+            "85"
+          ]
+        },
+        {
+          "id": "titulo-6-cap-6",
+          "kind": "capitulo",
+          "label": "Capítulo VI",
+          "heading": "De los artículos periodísticos",
+          "articles": [
+            "86",
+            "87"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-7",
+      "kind": "titulo",
+      "label": "Título VII",
+      "heading": "De la transmisión de los derechos y de la explotación de las obras por terceros",
+      "children": [
+        {
+          "id": "titulo-7-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Disposiciones generales",
+          "articles": [
+            "88",
+            "89",
+            "90",
+            "91",
+            "92",
+            "93",
+            "94",
+            "95"
+          ]
+        },
+        {
+          "id": "titulo-7-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Del contrato de edición",
+          "articles": [
+            "96",
+            "97",
+            "98",
+            "99",
+            "100",
+            "101",
+            "102",
+            "103",
+            "104",
+            "105",
+            "106",
+            "107"
+          ]
+        },
+        {
+          "id": "titulo-7-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "Del contrato de edición-divulgación de obras musicales",
+          "articles": [
+            "108",
+            "109",
+            "110"
+          ]
+        },
+        {
+          "id": "titulo-7-cap-4",
+          "kind": "capitulo",
+          "label": "Capítulo IV",
+          "heading": "De los contratos de representación teatral y de ejecución musical",
+          "articles": [
+            "111",
+            "112",
+            "113",
+            "114",
+            "115",
+            "116",
+            "117",
+            "118",
+            "119",
+            "120"
+          ]
+        },
+        {
+          "id": "titulo-7-cap-5",
+          "kind": "capitulo",
+          "label": "Capítulo V",
+          "heading": "Del contrato de inclusión fonográfica",
+          "articles": [
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ]
+        },
+        {
+          "id": "titulo-7-cap-6",
+          "kind": "capitulo",
+          "label": "Capítulo VI",
+          "heading": "Del contrato de radiodifusión",
+          "articles": [
+            "126",
+            "127",
+            "128"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-8",
+      "kind": "titulo",
+      "label": "Título VIII",
+      "heading": "De los derechos conexos al derecho de autor y otros derechos intelectuales",
+      "children": [
+        {
+          "id": "titulo-8-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Disposiciones generales",
+          "articles": [
+            "129",
+            "130"
+          ]
+        },
+        {
+          "id": "titulo-8-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "De los artistas intérpretes o ejecutantes",
+          "articles": [
+            "131",
+            "132",
+            "133",
+            "134",
+            "135"
+          ]
+        },
+        {
+          "id": "titulo-8-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "De los productores de fonogramas",
+          "articles": [
+            "136",
+            "137",
+            "138",
+            "139"
+          ]
+        },
+        {
+          "id": "titulo-8-cap-4",
+          "kind": "capitulo",
+          "label": "Capítulo IV",
+          "heading": "De los organismos de radiodifusión",
+          "articles": [
+            "140",
+            "141",
+            "142"
+          ]
+        },
+        {
+          "id": "titulo-8-cap-5",
+          "kind": "capitulo",
+          "label": "Capítulo V",
+          "heading": "Otros derechos conexos",
+          "articles": [
+            "143",
+            "144",
+            "145"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-9",
+      "kind": "titulo",
+      "label": "Título IX",
+      "heading": "De la gestión colectiva",
+      "articles": [
+        "146",
+        "147",
+        "148",
+        "149",
+        "150",
+        "151",
+        "152",
+        "153",
+        "154",
+        "155",
+        "156",
+        "157",
+        "158",
+        "159",
+        "160",
+        "161",
+        "162",
+        "163",
+        "164",
+        "165",
+        "166",
+        "167"
+      ]
+    },
+    {
+      "id": "titulo-10",
+      "kind": "titulo",
+      "label": "Título X",
+      "heading": "De la función administrativa del Estado",
+      "children": [
+        {
+          "id": "titulo-10-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "De la Oficina de Derechos de Autor",
+          "articles": [
+            "168",
+            "169"
+          ]
+        },
+        {
+          "id": "titulo-10-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Del Registro del Derecho de Autor y Derechos Conexos",
+          "articles": [
+            "170",
+            "171",
+            "172"
+          ]
+        },
+        {
+          "id": "titulo-10-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "Del procedimiento administrativo",
+          "articles": [
+            "173",
+            "174",
+            "174-a",
+            "175"
+          ]
+        },
+        {
+          "id": "titulo-10-cap-4",
+          "kind": "capitulo",
+          "label": "Capítulo IV",
+          "heading": "De las medidas preventivas o cautelares",
+          "articles": [
+            "176",
+            "177",
+            "178",
+            "179",
+            "180",
+            "181",
+            "182"
+          ]
+        },
+        {
+          "id": "titulo-10-cap-5",
+          "kind": "capitulo",
+          "label": "Capítulo V",
+          "heading": "De las infracciones",
+          "articles": [
+            "183",
+            "184",
+            "185"
+          ]
+        },
+        {
+          "id": "titulo-10-cap-6",
+          "kind": "capitulo",
+          "label": "Capítulo VI",
+          "heading": "De las sanciones",
+          "articles": [
+            "186",
+            "187",
+            "188",
+            "189",
+            "190",
+            "191",
+            "192",
+            "193",
+            "194"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-11",
+      "kind": "titulo",
+      "label": "Título XI",
+      "heading": "De las acciones y los procedimientos civiles",
+      "articles": [
+        "195",
+        "196",
+        "196-a",
+        "196-b",
+        "196-c",
+        "196-d",
+        "197",
+        "197-a",
+        "197-b",
+        "198",
+        "199",
+        "200",
+        "201",
+        "202"
+      ]
+    },
+    {
+      "id": "titulo-12",
+      "kind": "titulo",
+      "label": "Título XII",
+      "heading": "Ámbito de aplicación de la ley",
+      "articles": [
+        "203"
+      ]
+    },
+    {
+      "id": "titulo-13",
+      "kind": "titulo",
+      "label": "Título XIII",
+      "heading": "Procedimiento ante el Tribunal",
+      "articles": [
+        "204",
+        "204-a",
+        "205",
+        "206",
+        "207"
+      ]
+    },
+    {
+      "id": "titulo-14",
+      "kind": "titulo",
+      "label": "Título XIV",
+      "heading": "Eximentes de responsabilidad de los proveedores de acceso a Internet y proveedores de servicios en el entorno digital",
+      "note": "Título incorporado por el Decreto Legislativo 1724 (2026).",
+      "children": [
+        {
+          "id": "titulo-14-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Sobre la aplicación de los eximentes de responsabilidad",
+          "articles": [
+            "208",
+            "209",
+            "210"
+          ]
+        },
+        {
+          "id": "titulo-14-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Retiro o inhabilitación de acceso a contenidos protegidos por el derecho de autor y derechos conexos",
+          "articles": [
+            "211",
+            "212",
+            "213",
+            "214",
+            "215",
+            "216"
+          ]
+        },
+        {
+          "id": "titulo-14-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "Autoridad competente y medidas aplicables a proveedores del servicio de acceso a Internet y de servicios en el entorno digital exonerados de responsabilidad",
+          "articles": [
+            "217",
+            "218"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "disposicion-complementaria",
+      "kind": "disposiciones",
+      "heading": "Disposición complementaria",
+      "disposiciones": [
+        "disposicion-complementaria-1"
+      ]
+    },
+    {
+      "id": "disposiciones-finales",
+      "kind": "disposiciones",
+      "heading": "Disposiciones finales",
+      "disposiciones": [
+        "disposicion-final-1",
+        "disposicion-final-2",
+        "disposicion-final-3",
+        "disposicion-final-4"
+      ]
+    },
+    {
+      "id": "disposiciones-transitorias",
+      "kind": "disposiciones",
+      "heading": "Disposiciones transitorias",
+      "disposiciones": [
+        "disposicion-transitoria-1",
+        "disposicion-transitoria-2",
+        "disposicion-transitoria-3",
+        "disposicion-transitoria-4"
+      ]
+    }
+  ]
+}

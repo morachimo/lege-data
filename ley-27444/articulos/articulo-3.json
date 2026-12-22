@@ -1,0 +1,85 @@
+{
+  "id": "art-3",
+  "label": "Artículo 3",
+  "heading": {
+    "text": "Requisitos de validez de los actos administrativos",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2001-10-11",
+      "norm": "original",
+      "text": [
+        "Son requisitos de validez de los actos administrativos:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-3-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "1. Competencia.- Ser emitido por el órgano facultado en razón de la materia, territorio, grado, tiempo o cuantía, a través de la autoridad regularmente nominada al momento del dictado y en caso de órganos colegiados, cumpliendo los requisitos de sesión, quórum y deliberación indispensables para su emisión."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "2. Objeto o contenido.- Los actos administrativos deben expresar su respectivo objeto, de tal modo que pueda determinarse inequívocamente sus efectos jurídicos. Su contenido se ajustará a lo dispuesto en el ordenamiento jurídico, debiendo ser lícito, preciso, posible física y jurídicamente, y comprender las cuestiones surgidas de la motivación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "3. Finalidad Pública.- Adecuarse a las finalidades de interés público asumidas por las normas que otorgan las facultades al órgano emisor, sin que pueda habilitársele a perseguir mediante el acto, aun encubiertamente, alguna finalidad sea personal de la propia autoridad, a favor de un tercero, u otra finalidad pública distinta a la prevista en la ley. La ausencia de normas que indique los fines de una facultad no genera discrecionalidad."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "4. Motivación.- El acto administrativo debe estar debidamente motivado en proporción al contenido y conforme al ordenamiento jurídico."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "5. Procedimiento regular.- Antes de su emisión, el acto debe ser conformado mediante el cumplimiento del procedimiento administrativo previsto para su generación."
+          ]
+        }
+      ]
+    }
+  ]
+}

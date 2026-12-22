@@ -1,0 +1,117 @@
+{
+  "id": "art-144",
+  "label": "Artículo 144",
+  "heading": {
+    "text": "Recursos contra la resolución ficta que desestima la reclamación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1996-04-22",
+      "norm": "original",
+      "text": [
+        "Cuando se formule una reclamación ante la Administración y ésta no notifique su decisión en el plazo de seis (6) meses, o de dos (2) meses respecto de la denegatoria tácita de las solicitudes de devolución de saldos a favor de los exportadores y de pagos indebidos o en exceso, el interesado puede considerar desestimada la reclamación, pudiendo hacer uso de los recursos siguientes:"
+      ]
+    },
+    {
+      "from": "2004-02-06",
+      "norm": "dleg-953",
+      "text": [
+        "Cuando se formule una reclamación ante la Administración Tributaria y ésta no notifique su decisión en el plazo de seis (6) meses, de nueve (9) meses tratándose de la reclamación de resoluciones emitidas como consecuencia de la aplicación de las normas de precios de transferencia, de dos (2) meses respecto de la denegatoria tácita de las solicitudes de devolución de saldos a favor de los exportadores y de pagos indebidos o en exceso, o de veinte (20) días hábiles respecto a las resoluciones que establecen sanciones de comiso de bienes, internamiento temporal de vehículos y cierre; el interesado puede considerar desestimada la reclamación, pudiendo hacer uso de los recursos siguientes:"
+      ],
+      "heading": "Recursos contra la resolución ficta denegatoria que desestima la reclamación"
+    },
+    {
+      "from": "2012-07-06",
+      "norm": "dleg-1113",
+      "text": [
+        "Cuando se formule una reclamación ante la Administración Tributaria y ésta no notifique su decisión en los plazos previstos en el primer y segundo párrafos del artículo 142, el interesado puede considerar desestimada la reclamación, pudiendo hacer uso de los recursos siguientes:"
+      ],
+      "heading": "Recursos contra la denegatoria ficta que desestima la reclamación"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-144-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "1. Interponer apelación ante el superior jerárquico, si se trata de una reclamación y la decisión debía ser adoptada por un órgano sometido a jerarquía."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "1. Interponer apelación ante el superior jerárquico, si se trata de una reclamación y la decisión debía ser adoptada por un órgano sometido a jerarquía."
+          ]
+        },
+        {
+          "from": "2012-07-06",
+          "norm": "dleg-1113",
+          "text": [
+            "1. Interponer apelación ante el superior jerárquico, si se trata de una reclamación y la decisión debía ser adoptada por un órgano sometido a jerarquía."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-144-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1996-04-22",
+          "norm": "original",
+          "text": [
+            "2. Interponer apelación ante el Tribunal Fiscal, si se trata de una reclamación y la decisión debía ser adoptada por un órgano respecto del cual puede recurrirse directamente al Tribunal Fiscal."
+          ]
+        },
+        {
+          "from": "2004-02-06",
+          "norm": "dleg-953",
+          "text": [
+            "2. Interponer apelación ante el Tribunal Fiscal, si se trata de una reclamación y la decisión debía ser adoptada por un órgano respecto del cual puede recurrirse directamente al Tribunal Fiscal."
+          ]
+        },
+        {
+          "from": "2012-07-06",
+          "norm": "dleg-1113",
+          "text": [
+            "2. Interponer apelación ante el Tribunal Fiscal, si se trata de una reclamación y la decisión debía ser adoptada por un órgano respecto del cual puede recurrirse directamente al Tribunal Fiscal."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-144-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1996-04-22",
+        "norm": "original",
+        "text": [
+          "También procede el recurso de queja a que se refiere el Artículo 155 cuando el Tribunal Fiscal, sin causa justificada, no resuelva dentro del plazo de seis (6) meses a que se refiere el primer párrafo del Artículo 150."
+        ]
+      },
+      {
+        "from": "2004-02-06",
+        "norm": "dleg-953",
+        "text": [
+          "También procede el recurso de queja a que se refiere el Artículo 155 cuando el Tribunal Fiscal, sin causa justificada, no resuelva dentro del plazo de seis (06) o de nueve (9) meses a que se refiere el primer párrafo del Artículo 150."
+        ]
+      },
+      {
+        "from": "2012-07-06",
+        "norm": "dleg-1113",
+        "text": [
+          "También procede la formulación de la queja a que se refiere el Artículo 155 cuando el Tribunal Fiscal, sin causa justificada, no resuelva dentro del plazo a que se refiere el primer párrafo del Artículo 150."
+        ]
+      }
+    ]
+  }
+}

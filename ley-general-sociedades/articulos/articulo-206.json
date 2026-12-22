@@ -1,0 +1,59 @@
+{
+  "id": "art-206",
+  "label": "Artículo 206",
+  "heading": {
+    "text": "Delegación para aumentar el capital",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1998-01-01",
+      "norm": "original",
+      "text": [
+        "La junta general puede delegar en el directorio la facultad de:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-206-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "1. Señalar la oportunidad en que se debe realizar un aumento de capital acordado por la junta general. El acuerdo debe establecer los términos y condiciones del aumento que pueden ser determinados por el directorio; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-206-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "2. Acordar uno o varios aumentos de capital hasta una determinada suma mediante nuevos aportes o capitalización de créditos contra la sociedad, en un plazo máximo de cinco años, en las oportunidades, los montos, condiciones, según el procedimiento que el directorio decida, sin previa consulta a la junta general. La autorización no podrá exceder del monto del capital social pagado vigente en la oportunidad en que se haya acordado la delegación."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-206-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1998-01-01",
+        "norm": "original",
+        "text": [
+          "La delegación materia de este artículo no puede figurar en forma alguna en el balance mientras el directorio no acuerde el aumento de capital y éste se realice."
+        ]
+      }
+    ]
+  }
+}

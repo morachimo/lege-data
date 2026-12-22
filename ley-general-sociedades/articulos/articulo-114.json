@@ -1,0 +1,86 @@
+{
+  "id": "art-114",
+  "label": "Artículo 114",
+  "heading": {
+    "text": "Junta Obligatoria Anual",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1998-01-01",
+      "norm": "original",
+      "text": [
+        "La junta general se reúne obligatoriamente cuando menos una vez al año dentro de los tres meses siguientes a la terminación del ejecicio económico.",
+        "Tiene por objeto:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-114-inc-1",
+      "label": "Numeral 1",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "1. Pronunciarse sobre la gestión social y los resultados económicos del ejercicio anterior expresados en los estados financieros del ejercicio anterior."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-114-inc-2",
+      "label": "Numeral 2",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "2. Resolver sobre la aplicación de las utilidades, si las hubiere;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-114-inc-3",
+      "label": "Numeral 3",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "3. Elegir cuando corresponda a los miembros del directorio y fijar su retribución;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-114-inc-4",
+      "label": "Numeral 4",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "4. Designar o delegar en el directorio la designación de los auditores externos, cuando corresponda; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-114-inc-5",
+      "label": "Numeral 5",
+      "versions": [
+        {
+          "from": "1998-01-01",
+          "norm": "original",
+          "text": [
+            "5. Resolver sobre los demás asuntos que le sean propios conforme al estatuto y sobre cualquier otro consignado en la convocatoria."
+          ]
+        }
+      ]
+    }
+  ]
+}

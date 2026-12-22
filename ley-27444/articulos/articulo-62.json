@@ -1,0 +1,53 @@
+{
+  "id": "art-62",
+  "label": "Artículo 62",
+  "heading": {
+    "text": "Presunción de competencia desconcentrada",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-62-inc-1",
+      "label": "Numeral 62.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "62.1 Cuando una norma atribuya a una entidad alguna competencia o facultad sin especificar qué órgano a su interior debe ejercerla, debe entenderse que corresponde al órgano de inferior jerarquía de función más similar vinculada a ella en razón de la materia y de territorio, y, en caso de existir varios órganos posibles, al superior jerárquico común."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-62-inc-2",
+      "label": "Numeral 62.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "62.2 Particularmente compete a estos órganos resolver los asuntos que consistan en la simple confrontación de hechos con normas expresas o asuntos tales como: certificaciones, inscripciones, remisiones al archivo, notificaciones, expedición de copias certificadas de documentos, comunicaciones o la devolución de documentos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-62-inc-3",
+      "label": "Numeral 62.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "62.3 Cada entidad es competente para realizar tareas materiales internas necesarias para el eficiente cumplimiento de su misión y objetivos."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "73"
+  }
+}

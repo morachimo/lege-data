@@ -1,0 +1,37 @@
+{
+  "id": "art-22",
+  "label": "Artículo 22",
+  "heading": {
+    "text": "Notificación a pluralidad de interesados",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-22-inc-1",
+      "label": "Numeral 22.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "22.1 Cuando sean varios sus destinatarios, el acto será notificado personalmente a todos, salvo sí actúan unidos bajo una misma representación o si han designado un domicilio común para notificaciones, en cuyo caso éstas se harán en dicha dirección única."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-22-inc-2",
+      "label": "Numeral 22.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "22.2 Si debiera notificarse a más de diez personas que han planteado una sola solicitud con derecho común, la notificación se hará con quien encabeza el escrito inicial, indicándole que trasmita la decisión a sus cointeresados."
+          ]
+        }
+      ]
+    }
+  ]
+}

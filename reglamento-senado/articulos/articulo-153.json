@@ -1,0 +1,128 @@
+{
+  "id": "art-153",
+  "label": "Artículo 153",
+  "heading": {
+    "text": "Pedidos de información",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-06-25",
+      "approx": true,
+      "norm": "original",
+      "text": [
+        "Cualquier senador o presidente de comisión puede pedir los informes que estime necesarios para el ejercicio de su función a los ministros, al Jurado Nacional de Elecciones, a la Contraloría General de la República, al Banco Central de Reserva del Perú, a la Superintendencia de Banca, Seguros y Administradoras Privadas de Fondos de Pensiones, a los gobiernos regionales, a los gobiernos locales y a todos los demás organismos del sector público, incluyendo a las personas jurídicas bajo el régimen privado que prestan servicio público y ejercen función administrativa en virtud de concesión, delegación o autorización del Estado, de acuerdo con las siguientes reglas:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-153-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "a) El pedido se formula por escrito, de manera precisa y fundamentada."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-153-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "b) El pedido debe referirse a asuntos de interés público y de utilidad para el ejercicio de la función parlamentaria."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-153-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "c) No proceden pedidos que contengan ruegos o peticiones de privilegios o favores."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-153-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "d) No proceden pedidos que soliciten información sobre procesos judiciales en trámite."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-153-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "e) El senador o el presidente de comisión debe dirigir a la Mesa Directiva copia del oficio que contiene el pedido."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-153-inc-f",
+      "label": "Literal f",
+      "versions": [
+        {
+          "from": "2026-06-25",
+          "approx": true,
+          "norm": "original",
+          "text": [
+            "f) Si, dentro de los quince días posteriores, los titulares referidos en el primer párrafo se niegan a responder, la Mesa Directiva procede a la reiteración del pedido. Transcurridos siete días después de la reiteración, el titular de la entidad correspondiente está obligado a responder personalmente, según corresponda, ante el Pleno o ante la comisión vinculada con el asunto motivo del pedido, bajo responsabilidad, conforme a ley."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-153-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2026-06-25",
+        "approx": true,
+        "norm": "original",
+        "text": [
+          "Los miembros de la Mesa Directiva del Senado no firman ni tramitan los oficios que contengan pedidos de información que no cumplan con los requisitos señalados en los literales a), b), c) y d).",
+          "Las respuestas a los pedidos de información son suscritas por el titular de la entidad."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

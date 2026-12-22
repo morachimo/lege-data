@@ -1,0 +1,40 @@
+{
+  "id": "art-186",
+  "label": "Artículo 186",
+  "heading": {
+    "text": "Fin del procedimiento",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-186-inc-1",
+      "label": "Numeral 186.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "186.1 Pondrán fin al procedimiento las resoluciones que se pronuncian sobre el fondo del asunto, el silencio administrativo positivo, el silencio administrativo negativo en el caso a que se refiere el inciso 4) del Artículo 188, el desistimiento, la declaración de abandono, los acuerdos adoptados como consecuencia de conciliación o transacción extrajudicial que tengan por objeto poner fin al procedimiento y la prestación efectiva de lo pedido a conformidad del administrado en caso de petición graciable."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-186-inc-2",
+      "label": "Numeral 186.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "186.2 También pondrá fin al procedimiento la resolución que así lo declare por causas sobrevenidas que determinen la imposibilidad de continuarlo."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "197"
+  }
+}

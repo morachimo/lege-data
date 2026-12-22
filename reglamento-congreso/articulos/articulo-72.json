@@ -1,0 +1,79 @@
+{
+  "id": "art-72",
+  "label": "Artículo 72",
+  "heading": {
+    "text": "Sustentación de los pliegos de ingresos y de egresos",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-07-27",
+      "norm": "original",
+      "text": [
+        "En la sesión del Pleno del Congreso destinada a debatir y sustentar el presupuesto, se sigue el procedimiento siguiente:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-72-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "a) El presidente concede la palabra en primer término al presidente del Consejo de Ministros, quien manifiesta sus puntos de vista respecto del dictamen de la Comisión Bicameral."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-72-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "b) Interviene luego el ministro de Economía y Finanzas para sustentar el pliego de ingresos."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-72-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "c) Cada ministro hace uso de la palabra para sustentar los pliegos de egresos de su sector; previamente, sustentan los resultados y metas de la ejecución del presupuesto del año anterior, y los avances en la ejecución del presupuesto del año en curso. El presidente de la Corte Suprema, el fiscal de la nación, el presidente del Tribunal Constitucional, el presidente del Jurado Nacional de Elecciones y el defensor del pueblo sustentan los pliegos correspondientes a cada institución. Las intervenciones no exceden de quince minutos por orador."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-72-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2026-07-27",
+        "norm": "original",
+        "text": [
+          "Concluida la sustentación, intervienen los senadores y diputados conforme a las reglas definidas por la Junta de Portavoces Conjunta.",
+          "Al concluir el debate, el presidente del Consejo de Ministros manifiesta, en representación del Poder Ejecutivo, su aceptación o disconformidad con el proyecto de Ley de Presupuesto.",
+          "Luego de dicha intervención, se procede a votar, en su orden, los proyectos de Ley de Presupuesto, de Endeudamiento y de Equilibrio Financiero."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

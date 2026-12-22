@@ -1,0 +1,37 @@
+{
+  "id": "art-3",
+  "label": "Artículo 3",
+  "heading": {
+    "text": "Ámbito de aplicación subjetivo",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-3-inc-1",
+      "label": "Numeral 3.1",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "3.1.- La presente Ley se aplica a todas las personas naturales o jurídicas, sociedades irregulares, patrimonios autónomos u otras entidades, de derecho público o privado, estatales o no estatales, con o sin fines de lucro, que oferten o demanden bienes o servicios o cuyos asociados, afiliados o agremiados realicen actividad económica en el mercado. En el caso de organizaciones de hecho o sociedades irregulares, se aplica sobre sus gestores."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-2",
+      "label": "Numeral 3.2",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "3.2.- Las personas naturales que actúan en nombre de las personas jurídicas, sociedades irregulares, patrimonios autónomos o entidades mencionadas en el párrafo anterior, por encargo de éstas, les generan con sus actos responsabilidad sin que sea exigible para tal efecto condiciones de representación civil."
+          ]
+        }
+      ]
+    }
+  ]
+}

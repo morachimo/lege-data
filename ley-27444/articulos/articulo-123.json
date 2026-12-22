@@ -1,0 +1,76 @@
+{
+  "id": "art-123",
+  "label": "Artículo 123",
+  "heading": {
+    "text": "Recepción por transmisión de datos a distancia",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-123-inc-1",
+      "label": "Numeral 123.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "123.1 Los administrados pueden solicitar que el envío de información o documentación que le corresponda recibir dentro de un procedimiento sea realizado por medios de transmisión a distancia, tales como correo electrónico o facsímil."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-123-inc-2",
+      "label": "Numeral 123.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "123.2 Siempre que cuenten con sistemas de transmisión de datos a distancia, las entidades facilitan su empleo para la recepción de documentos o solicitudes y remisión de sus decisiones a los administrados."
+          ]
+        },
+        {
+          "from": "2022-05-05",
+          "norm": "ley-31465",
+          "text": [
+            "123.2 Las entidades, en tanto implementan la mesa de partes digital, conforme a los alcances establecidos en la Ley 31170, facilitan el empleo de sistemas de transmisión de datos a distancia para la recepción de documentos o solicitudes y remisión de sus decisiones a los administrados. La Secretaría de Gobierno y Transformación Digital de la Presidencia del Consejo de Ministros o la que haga sus veces supervisa el adecuado funcionamiento de dichos sistemas de transmisión de datos a distancia."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-123-inc-3",
+      "label": "Numeral 123.3",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "123.3 Cuando se emplean medios de transmisión de datos a distancia, debe presentarse físicamente dentro del tercer día el escrito o la resolución respectiva, con cuyo cumplimiento se le entenderá recibido en la fecha de envío del correo electrónico o facsímil."
+          ]
+        },
+        {
+          "from": "2022-05-05",
+          "norm": "ley-31465",
+          "text": [
+            "123.3 Cuando se emplean medios de transmisión de datos a distancia, no es necesaria la posterior presentación física de la documentación remitida."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "134"
+  },
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "dleg-1497",
+      "text": "Hasta el 31 de diciembre de 2020 se suspendió la obligación de presentar después el documento físico (cuarta disposición complementaria transitoria)."
+    }
+  ]
+}

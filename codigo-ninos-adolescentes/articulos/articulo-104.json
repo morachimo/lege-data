@@ -1,0 +1,40 @@
+{
+  "id": "art-104",
+  "label": "Artículo 104",
+  "heading": {
+    "text": "Colocación Familiar",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2000-08-08",
+      "norm": "original",
+      "text": [
+        "Mediante la Colocación Familiar el niño o adolescente es acogido por una persona, familia o institución que se hace responsable de él transitoriamente. Esta medida puede ser dispuesta por la instancia administrativa o judicial y puede ser remunerada o gratuita.",
+        "En el proceso de adopciones se aplica como medida de aclimatamiento y de protección al niño o adolescente cuando el lugar donde vive pone en peligro su integridad física o mental. En este último supuesto, la medida es dispuesta por el PROMUDEH o la institución autorizada."
+      ]
+    },
+    {
+      "from": "2014-01-30",
+      "norm": "ley-30162",
+      "text": [
+        "Mediante el Acogimiento Familiar el niño o adolescente es acogido por una persona, familia o institución que se hace responsable de él transitoriamente con las facultades del tutor establecidas en el Código Civil. Esta medida puede ser dispuesta por la instancia administrativa o judicial y puede ser remunerada o gratuita.",
+        "En el proceso de adopciones se aplica como medida de aclimatamiento y como medida de protección al niño, niña o adolescente cuando los niños, niñas y adolescentes se encuentran en situación de desprotección familiar o riesgo, por la amenaza o violación de sus derechos o está en peligro su integridad física o mental. En este último supuesto, la medida es dispuesta por el Ministerio de la Mujer y Poblaciones Vulnerables o la institución autorizada."
+      ],
+      "heading": "Acogimiento Familiar"
+    },
+    {
+      "from": "2018-02-11",
+      "norm": "dleg-1297",
+      "text": [],
+      "note": "El decreto entró en vigencia al día siguiente de publicarse su reglamento."
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "El acogimiento familiar se regula hoy en el Decreto Legislativo 1297."
+    }
+  ]
+}

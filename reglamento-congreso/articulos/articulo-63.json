@@ -1,0 +1,65 @@
+{
+  "id": "art-63",
+  "label": "Artículo 63",
+  "heading": {
+    "text": "Clases de votaciones",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-07-27",
+      "norm": "original",
+      "text": [
+        "Todas las votaciones son públicas, salvo que dos tercios de los miembros hábiles del Pleno de cada cámara acuerden que sean secretas.",
+        "Las votaciones pueden ser:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-63-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "a) Por tablero. Cuando cada parlamentario acciona el Sistema de Votación Electrónica, registrándose en el acta su nombre y el sentido de su voto.",
+            "Si por algún motivo no pudiera utilizarse el tablero electrónico, el presidente, tratándose de leyes y de resoluciones legislativas, dispone votación nominal, en cuyo caso el relator llama a cada uno de los parlamentarios por su nombre y estos responden “Sí”, “No” o “Abstención”."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-63-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2026-07-27",
+          "norm": "original",
+          "text": [
+            "b) A mano alzada. Cada parlamentario expresa su voto alzando la mano ante el anuncio del presidente del sentido a favor, en contra o en abstención, siempre que no se trate de leyes ni de resoluciones legislativas."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-63-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2026-07-27",
+        "norm": "original",
+        "text": [
+          "Las votaciones secretas se realizan recibiendo cada parlamentario una cédula, expresando su voto en ella y depositándola en el ánfora."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}

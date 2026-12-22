@@ -1,0 +1,40 @@
+{
+  "id": "art-84",
+  "label": "Artículo 84",
+  "heading": {
+    "text": "Conflicto positivo de competencia",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-84-inc-1",
+      "label": "Numeral 84.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "84.1 El órgano que se considere competente requiere de inhibición al que está conociendo del asunto, el cual si está de acuerdo, envía lo actuado a la autoridad requiriente para que continúe el trámite."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-84-inc-2",
+      "label": "Numeral 84.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "84.2 En caso de sostener su competencia la autoridad requerida, remite lo actuado al superior inmediato para que dirima el conflicto."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "95"
+  }
+}

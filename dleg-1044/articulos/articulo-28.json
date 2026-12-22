@@ -1,0 +1,58 @@
+{
+  "id": "art-28",
+  "label": "Artículo 28",
+  "heading": {
+    "text": "Formas de iniciación del procedimiento",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-28-inc-1",
+      "label": "Numeral 28.1",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "28.1.- El procedimiento sancionador de investigación y sanción de actos de competencia desleal se inicia siempre de oficio por iniciativa de la Secretaría Técnica."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-28-inc-2",
+      "label": "Numeral 28.2",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "28.2.- En el procedimiento trilateral sancionador promovido por una denuncia de parte, el denunciante es un colaborador en el procedimiento, conservando la Secretaría Técnica la titularidad de la acción de oficio. Quien presente una denuncia de parte no requerirá acreditar la condición de competidor o consumidor vinculado al denunciado, bastando únicamente que se repute afectado efectiva o potencialmente por el acto de competencia desleal que denuncia."
+          ]
+        },
+        {
+          "from": "2015-09-24",
+          "norm": "dleg-1205",
+          "text": [
+            "28.2. En el procedimiento sancionador promovido por una denuncia de parte, el denunciante es un colaborador en el procedimiento, conservando la Secretaría Técnica la titularidad de la acción de oficio. Quien presente una denuncia de parte no requerirá acreditar la condición de competidor o consumidor vinculado al denunciado, bastando únicamente que se repute afectado efectiva o potencialmente por el acto de competencia desleal que denuncia."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-28-inc-3",
+      "label": "Numeral 28.3",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "28.3.- El procedimiento sancionador podrá ser iniciado cuando el acto denunciado se está ejecutando, cuando exista amenaza de que se produzca e, inclusive, cuando ya hubiera cesado sus efectos."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "disposicion-final-16",
+  "label": "Décimo sexta disposición final",
+  "heading": {
+    "text": "Régimen de Gradualidad",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1999-01-01",
+      "norm": "ley-27038",
+      "text": [
+        "La sanción dispuesta en el último párrafo del Artículo 185 del Código Tributario está sujeta al Régimen de Gradualidad."
+      ]
+    },
+    {
+      "from": "2004-02-06",
+      "norm": "dleg-953",
+      "text": [],
+      "note": "El Decreto Legislativo 953 derogó esta disposición."
+    }
+  ]
+}

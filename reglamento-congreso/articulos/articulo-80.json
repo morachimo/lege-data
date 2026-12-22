@@ -1,0 +1,19 @@
+{
+  "id": "art-80",
+  "label": "Artículo 80",
+  "heading": {
+    "text": "Votaciones de reformas al Reglamento del Congreso de la República",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2026-07-27",
+      "norm": "original",
+      "text": [
+        "La aprobación del Reglamento del Congreso de la República y de sus modificatorias o derogatorias requiere una votación favorable de más de la mitad del número legal de miembros de cada cámara."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

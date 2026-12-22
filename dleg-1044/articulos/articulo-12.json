@@ -1,0 +1,37 @@
+{
+  "id": "art-12",
+  "label": "Artículo 12",
+  "heading": {
+    "text": "Actos de comparación y equiparación indebida",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-12-inc-1",
+      "label": "Numeral 12.1",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "12.1.- Los actos de comparación consisten en la presentación de las ventajas de la oferta propia frente a la oferta competidora; mientras que los actos de equiparación consisten en presentar únicamente una adhesión de la oferta propia sobre los atributos de la oferta ajena. Para verificar la existencia de un acto de comparación o de equiparación se requiere percibir una alusión inequívoca, directa o indirecta, sobre la oferta de otro agente económico, incluso mediante la utilización de signos distintivos ajenos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-12-inc-2",
+      "label": "Numeral 12.2",
+      "versions": [
+        {
+          "from": "2008-07-26",
+          "norm": "original",
+          "text": [
+            "12.2.- Estos actos se reputan lícitos siempre que cumplan con lo indicado en el párrafo 11.2 de la presente Ley, caso contrario configurarán actos de competencia desleal."
+          ]
+        }
+      ]
+    }
+  ]
+}

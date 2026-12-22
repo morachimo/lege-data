@@ -1,0 +1,62 @@
+{
+  "original": {
+    "kind": "ley",
+    "label": "Texto original",
+    "title": "Ley sobre el Derecho de Autor",
+    "published": "1996-04-24"
+  },
+  "ley-27861": {
+    "kind": "ley-reforma",
+    "label": "Ley 27861",
+    "title": "Copias para uso privado de personas invidentes",
+    "published": "2002-11-12"
+  },
+  "ley-28571": {
+    "kind": "ley-reforma",
+    "label": "Ley 28571",
+    "title": "Multas más altas y cierres más largos por infringir el derecho de autor",
+    "published": "2005-07-06"
+  },
+  "dleg-1076": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1076",
+    "title": "Protección de las medidas tecnológicas y de la información sobre derechos",
+    "published": "2008-06-28"
+  },
+  "ley-29316": {
+    "kind": "ley-reforma",
+    "label": "Ley 29316",
+    "title": "Ajustes por el acuerdo comercial con Estados Unidos",
+    "published": "2009-01-14"
+  },
+  "ley-30276": {
+    "kind": "ley-reforma",
+    "label": "Ley 30276",
+    "title": "Uso de obras en la enseñanza y en las bibliotecas",
+    "published": "2014-12-03"
+  },
+  "dleg-1309": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1309",
+    "title": "Simplificación de los procedimientos ante el Indecopi",
+    "published": "2016-12-30"
+  },
+  "dleg-1391": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1391",
+    "title": "Procedimientos del Indecopi y control de las sociedades de gestión colectiva",
+    "published": "2018-09-05"
+  },
+  "ley-31117": {
+    "kind": "ley-reforma",
+    "label": "Ley 31117",
+    "title": "Acceso a las obras para las personas con discapacidad",
+    "published": "2021-01-30"
+  },
+  "dleg-1724": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1724",
+    "title": "Responsabilidad de los proveedores de internet",
+    "published": "2026-02-07"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "art-175",
+  "label": "Artículo 175",
+  "heading": {
+    "text": "Testigos",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-175-inc-1",
+      "label": "Numeral 175.1",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "175.1 El proponente de la prueba de testigos tiene la carga de la comparecencia de los mismos en el lugar, fecha y hora fijados. Si el testigo no concurriera sin justa causa, se prescindirá de su testimonio."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-175-inc-2",
+      "label": "Numeral 175.2",
+      "versions": [
+        {
+          "from": "2001-10-11",
+          "norm": "original",
+          "text": [
+            "175.2 La administración puede interrogar libremente a los testigos y, en caso de declaraciones contradictorias, podrá disponer careos, aun con los administrados."
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": {
+    "ds-004-2019-jus": "186"
+  }
+}
