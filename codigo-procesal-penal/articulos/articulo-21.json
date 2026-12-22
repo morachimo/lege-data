@@ -1,0 +1,84 @@
+{
+  "id": "art-21",
+  "label": "Artículo 21",
+  "heading": {
+    "text": "Competencia territorial",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "2004-07-29",
+      "norm": "original",
+      "text": [
+        "La competencia por razón del territorio se establece en el siguiente orden:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-21-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Por el lugar donde se cometió el hecho delictuoso o se realizó el último acto en caso de tentativa, o cesó la continuidad o la permanencia del delito."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-21-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Por el lugar donde se produjeron los efectos del delito."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-21-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. Por el lugar donde se descubrieron las pruebas materiales del delito."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-21-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "4. Por el lugar donde fue detenido el imputado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-21-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "5. Por el lugar donde domicilia el imputado."
+          ]
+        }
+      ]
+    }
+  ]
+}

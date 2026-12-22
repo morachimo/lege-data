@@ -1,0 +1,49 @@
+{
+  "id": "art-172",
+  "label": "Artículo 172",
+  "heading": {
+    "text": "Procedencia",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-172-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. La pericia procederá siempre que, para la explicación y mejor comprensión de algún hecho, se requiera conocimiento especializado de naturaleza científica, técnica, artística o de experiencia calificada."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-172-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Se podrá ordenar una pericia cuando corresponda aplicar el artículo 15 del Código Penal. Ésta se pronunciará sobre las pautas culturales de referencia del imputado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-172-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. No regirán las reglas de la prueba pericial para quien declare sobre hechos o circunstancias que conoció espontáneamente aunque utilice para informar las aptitudes especiales que posee en una ciencia, arte o técnica. En este caso regirán las reglas de la prueba testimonial."
+          ]
+        }
+      ]
+    }
+  ]
+}

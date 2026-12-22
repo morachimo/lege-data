@@ -1,0 +1,49 @@
+{
+  "id": "art-112",
+  "label": "Artículo 112",
+  "heading": {
+    "text": "Trámite",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-112-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. El trámite en sede judicial para la constitución en parte del tercero civil será el previsto -en lo pertinente- en el artículo 102, con su activa intervención."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-112-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Si el Juez considera procedente el pedido, mandará notificar al tercero civil para que intervenga en el proceso, con copia del requerimiento. También dará inmediato conocimiento al Ministerio Público, acompañando el cuaderno, para que le otorgue la intervención correspondiente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-112-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. Sólo es apelable la resolución que deniega la constitución del tercero civilmente responsable."
+          ]
+        }
+      ]
+    }
+  ]
+}

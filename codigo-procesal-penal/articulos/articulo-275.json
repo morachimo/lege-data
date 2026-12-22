@@ -1,0 +1,55 @@
+{
+  "id": "art-275",
+  "label": "Artículo 275",
+  "heading": {
+    "text": "Cómputo del plazo de la prisión preventiva",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-275-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. No se tendrá en cuenta para el cómputo de los plazos de la prisión preventiva, el tiempo en que la causa sufriere dilaciones maliciosas atribuibles al imputado o a su defensa."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-275-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. El cómputo del plazo, cuando se hubiera declarado la nulidad de todo lo actuado y dispuesto se dicte un nuevo auto de prisión preventiva, no considerará el tiempo transcurrido hasta la fecha de la emisión de dicha resolución."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-275-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. En los casos en que se declare la nulidad de procesos seguidos ante la jurisdicción militar y se ordene el conocimiento de los hechos punibles imputados a la jurisdicción penal ordinaria, el plazo se computará desde la fecha en que se dicte el nuevo auto de prisión preventiva."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Este artículo rige en todo el país desde el 22 de noviembre de 2015 (Decreto Legislativo 1206). El resto del Código entró en vigencia por etapas."
+    }
+  ]
+}

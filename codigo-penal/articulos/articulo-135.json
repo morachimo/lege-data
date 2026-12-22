@@ -1,0 +1,52 @@
+{
+  "id": "art-135",
+  "label": "Artículo 135",
+  "heading": {
+    "text": "Inadmisibilidad de la prueba",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-04-09",
+      "norm": "original",
+      "text": [
+        "No se admite en ningún caso la prueba:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-135-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "1. Sobre imputación de cualquier hecho punible que hubiese sido materia de absolución definitiva en el Perú o en el extranjero."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-135-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "2) Sobre cualquier imputación que se refiera a la intimidad personal y familiar, o a un delito de violación de la libertad sexual que requiere acción privada."
+          ]
+        },
+        {
+          "from": "2001-06-14",
+          "norm": "ley-27480",
+          "text": [
+            "2) Sobre cualquier imputación que se refiera a la intimidad personal y familiar, o a un delito de violación de la libertad sexual o proxenetismo comprendido en los Capítulos IX y X, del Título IV, Libro Segundo."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "art-303-a",
+  "label": "Artículo 303-A",
+  "heading": {
+    "text": "TRAFICO ILICITO DE PERSONAS",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1999-11-16",
+      "norm": "ley-27202",
+      "text": [
+        "El que ilícitamente y con el fin de obtener una ventaja patrimonial, para sí o para otro, ejecuta, promueve, favorece o facilita el ingreso o salida del país de terceras personas, será reprimido con pena privativa de libertad no menor de uno ni mayor de cuatro años, con ciento ochenta a trescientos sesenta y cinco días-multa e inhabilitación de uno a dos años conforme al Artículo 36, incisos 1, 2, 3 y 4.",
+        "La pena será privativa de libertad no menor de cuatro ni mayor de ocho años, con trescientos sesenta y cinco a setecientos treinta días-multa e inhabilitación de dos a cuatro años, conforme al Artículo 36, incisos 1, 2, 4 y 8 cuando:",
+        "1. El agente es funcionario o servidor público encargado de la administración y control migratorio, de la prevención o investigación de cualquier delito, o tiene el deber de aplicar penas o de vigilar su ejecución.",
+        "2. Las condiciones en que se transporte a las personas pongan en grave peligro su integridad física o psíquica."
+      ]
+    },
+    {
+      "from": "2007-01-17",
+      "norm": "ley-28950",
+      "text": [
+        "El que promueve, favorece, financia o facilita la entrada o salida ilegal del país de otra persona, con el fin de obtener directa o indirectamente, lucro o cualquier otro beneficio para sí o para tercero, será reprimido con pena privativa de libertad no menor de cuatro ni mayor de seis años."
+      ],
+      "status": "replaced",
+      "note": "La nueva redacción es distinta de principio a fin, por eso no se compara palabra por palabra con la anterior.",
+      "heading": "Tráfico ilícito de migrantes"
+    },
+    {
+      "from": "2023-10-06",
+      "norm": "dleg-1573",
+      "text": [
+        "El que promueve, favorece, financia o facilita el ingreso o reingreso ilegal o el tránsito irregular en el país de otra persona, con el fin de obtener directa o indirectamente, cualquier beneficio para sí o para tercero; será reprimido con pena privativa de la libertad no menor de 4 ni mayor de 6 años."
+      ]
+    }
+  ]
+}

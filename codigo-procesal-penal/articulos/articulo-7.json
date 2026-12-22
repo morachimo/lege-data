@@ -1,0 +1,49 @@
+{
+  "id": "art-7",
+  "label": "Artículo 7",
+  "heading": {
+    "text": "Oportunidad de los medios de defensa",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-7-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. La cuestión previa, cuestión prejudicial y las excepciones se plantean una vez que el Fiscal haya decidido continuar con las investigaciones preparatorias o al contestar la querella ante el Juez y se resolverán necesariamente antes de culminar la Etapa Intermedia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-7-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. La cuestión previa y las excepciones también se pueden deducir durante la Etapa Intermedia, en la oportunidad fijada por la Ley."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-7-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. Los medios de defensa referidos en este dispositivo, pueden ser declarados de oficio."
+          ]
+        }
+      ]
+    }
+  ]
+}

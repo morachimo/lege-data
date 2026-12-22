@@ -1,0 +1,58 @@
+{
+  "id": "art-133",
+  "label": "Artículo 133",
+  "heading": {
+    "text": "Conductas atípicas",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-04-09",
+      "norm": "original",
+      "text": [
+        "No se comete injuria ni difamación cuando se trata de:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-133-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "1. Ofensas proferidas con ánimo de defensa por los litigantes, apoderados o abogados en sus intervenciones orales o escritas ante el Juez."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-133-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "2. Críticas literarias, artísticas o científicas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-133-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "3. Apreciaciones o informaciones que contengan conceptos desfavorables cuando sean realizadas por un funcionario público en cumplimiento de sus obligaciones."
+          ]
+        }
+      ]
+    }
+  ]
+}

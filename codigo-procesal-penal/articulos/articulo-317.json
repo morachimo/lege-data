@@ -1,0 +1,36 @@
+{
+  "id": "art-317",
+  "label": "Artículo 317",
+  "heading": {
+    "text": "Intervención Judicial",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-317-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Si no existe peligro por la demora, las partes deberán requerir al Juez la expedición de la medida de incautación. Para estos efectos, así como para decidir en el supuesto previsto en el artículo anterior, debe existir peligro de que la libre disponibilidad de los bienes relacionados con el delito pueda agravar o prolongar sus consecuencias o facilitar la comisión de otros delitos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-317-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Rige el numeral 3 del artículo 316."
+          ]
+        }
+      ]
+    }
+  ]
+}

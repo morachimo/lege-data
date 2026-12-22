@@ -1,0 +1,36 @@
+{
+  "id": "art-99",
+  "label": "Artículo 99",
+  "heading": {
+    "text": "Concurrencia de peticiones",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-99-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. La concurrencia de peticiones se resolverá siguiendo el orden sucesorio previsto en el Código Civil. Tratándose de herederos que se encuentren en el mismo orden sucesorio, deberán designar apoderado común, y de no existir acuerdo explícito, el Juez procederá a hacerlo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-99-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. En los supuestos indicados en el numeral 3 del artículo 94 el Juez, luego de escuchar a los que se han constituido en actor civil, designará apoderado común."
+          ]
+        }
+      ]
+    }
+  ]
+}

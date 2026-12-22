@@ -1,0 +1,44 @@
+{
+  "id": "art-297",
+  "label": "Artículo 297",
+  "heading": {
+    "text": "Requisitos",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-297-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. El Juez, a pedido del Fiscal, podrá dictar las medidas de suspensión preventiva de derechos previstas en este Título cuando se trate de delitos sancionados con pena de inhabilitación, sea ésta principal o accesoria o cuando resulte necesario para evitar la reiteración delictiva."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-297-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Para imponer estas medidas se requiere:",
+            "a) Suficientes elementos probatorios de la comisión de un delito que vincule al imputado como autor o partícipe del mismo.",
+            "b) Peligro concreto de que el imputado, en atención a las específicas modalidades y circunstancias del hecho o por sus condiciones personales, obstaculizará la averiguación de la verdad o cometerá delitos de la misma clase de aquél por el que se procede."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Este artículo rige en todo el país desde el 23 de agosto de 2015 (Decreto Legislativo 1190). El resto del Código entró en vigencia por etapas."
+    }
+  ]
+}

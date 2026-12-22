@@ -1,0 +1,36 @@
+{
+  "id": "art-440",
+  "label": "Artículo 440",
+  "heading": {
+    "text": "Legitimación",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-440-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. La acción de revisión podrá ser promovida por el Fiscal Supremo en lo Penal y por el condenado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-440-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Si el condenado fuere incapaz, podrá ser promovida por su representante legal; y, si hubiera fallecido o estuviere imposibilitado de hacerlo, por su cónyuge, sus ascendientes, descendientes o hermanos, en ese orden."
+          ]
+        }
+      ]
+    }
+  ]
+}

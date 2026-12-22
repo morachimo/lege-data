@@ -1,0 +1,49 @@
+{
+  "id": "art-492",
+  "label": "Artículo 492",
+  "heading": {
+    "text": "Medidas de seguridad privativas de la libertad",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-492-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Las reglas establecidas en esta sección regirán para las medidas de seguridad privativas de la libertad en lo que sean aplicables."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-492-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. El Juez Penal examinará, periódicamente, la situación de quien sufre una medida de internación. Fijará un plazo no mayor de seis meses entre cada examen, y decidirá previa audiencia teniendo a la vista el informe médico del establecimiento y del perito. La decisión versará sobre la cesación o continuación de la medida y en este último caso, podrá ordenar la modificación del tratamiento."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-492-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. Cuando el Juez tenga conocimiento, por informe fundado, de que desaparecieron las causas que motivaron la internación, procederá a su sustitución o cancelación."
+          ]
+        }
+      ]
+    }
+  ]
+}

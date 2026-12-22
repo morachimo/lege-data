@@ -1,0 +1,36 @@
+{
+  "id": "art-456",
+  "label": "Artículo 456",
+  "heading": {
+    "text": "Instauración del proceso de seguridad",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-456-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Cuando el Fiscal, luego de haberse dictado la resolución prevista en el artículo 75, o cuando al culminar la Investigación Preparatoria considere que sólo corresponde imponer al imputado una medida de seguridad y que son aplicables las disposiciones del Título IV del Libro I del Código Penal, según el estado de la causa realizará las actuaciones de investigación imprescindibles o, si estima que éstas han cumplido su objeto requerirá la apertura de juicio oral y formulará el correspondiente requerimiento de imposición de medidas de seguridad, aplicando en lo pertinente lo dispuesto para la acusación fiscal con la indicación precisa de la medida de seguridad que solicita."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-456-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Si el imputado está procesado con otros imputados, se desacumulará el extremo de los cargos que se le imputan, incoándose una causa independiente."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "art-75",
+  "label": "Artículo 75",
+  "heading": {
+    "text": "Inimputabilidad del procesado",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-75-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Cuando exista fundada razón para considerar el estado de inimputabilidad del procesado al momento de los hechos, el Juez de la Investigación Preparatoria o el Juez Penal, colegiado o unipersonal, según el estado de la causa, dispondrá, de oficio o a pedido de parte, la práctica de un examen por un perito especializado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-75-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Recibido el informe pericial, previa audiencia, con intervención de las partes y del perito, si el Juez considera que existen indicios suficientes para estimar acreditado el estado de inimputabilidad del procesado, dictará la resolución correspondiente instando la incoación del procedimiento de seguridad según lo dispuesto en el presente Código."
+          ]
+        }
+      ]
+    }
+  ]
+}

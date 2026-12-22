@@ -1,0 +1,36 @@
+{
+  "id": "art-327",
+  "label": "Artículo 327",
+  "heading": {
+    "text": "No obligados a denunciar",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-327-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Nadie está obligado a formular denuncia contra su cónyuge y parientes comprendidos dentro del cuarto grado de consanguinidad o segundo de afinidad."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-327-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Tampoco existe esta obligación cuando el conocimiento de los hechos está amparado por el secreto profesional."
+          ]
+        }
+      ]
+    }
+  ]
+}

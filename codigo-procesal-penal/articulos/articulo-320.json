@@ -1,0 +1,36 @@
+{
+  "id": "art-320",
+  "label": "Artículo 320",
+  "heading": {
+    "text": "Pérdida de eficacia de la incautación",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-320-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Dictada sentencia absolutoria, auto de sobreseimiento o de archivo de las actuaciones, los bienes incautados se restituirán a quien tenga derecho, salvo que se trate de bienes intrínsecamente delictivos. El auto, que se emitirá sin trámite alguno, será de ejecución inmediata."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-320-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. La restitución no será ordenada si, a solicitud de las partes legitimadas, se deben garantizar -cuando corresponda- el pago de las responsabilidades pecuniarias del delito y las costas."
+          ]
+        }
+      ]
+    }
+  ]
+}

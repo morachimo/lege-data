@@ -1,0 +1,46 @@
+{
+  "id": "art-53",
+  "label": "Artículo 53",
+  "heading": {
+    "text": "Revocación de la conversión",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-04-09",
+      "norm": "original",
+      "text": [
+        "Si el condenado no cumple, injustificadamente, con el pago de la multa o la prestación del servicio asignado a la jornada de limitación de días libres, la conversión será revocada, previo apercibimiento judicial, debiendo ejecutarse la pena privativa de libertad fijada en la sentencia.",
+        "Revocada la conversión, la pena cumplida con anterioridad será descontada de acuerdo con las equivalencias siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-53-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "1. Un día de multa por cada día de privación de libertad; o"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-53-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "2. Una jornada de servicio a la comunidad o una de limitación de días libres por cada siete días de pena privativa de libertad."
+          ]
+        }
+      ]
+    }
+  ]
+}

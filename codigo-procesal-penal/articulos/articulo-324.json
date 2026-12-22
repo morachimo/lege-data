@@ -1,0 +1,78 @@
+{
+  "id": "art-324",
+  "label": "Artículo 324",
+  "heading": {
+    "text": "Reserva y secreto de la investigación",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-324-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. La investigación tiene carácter reservado. Sólo podrán enterarse de su contenido las partes de manera directa o a través de sus abogados debidamente acreditados en autos. En cualquier momento pueden obtener copia simple de las actuaciones."
+          ]
+        },
+        {
+          "from": "2023-12-22",
+          "norm": "dleg-1605",
+          "text": [
+            "1. La investigación tiene carácter reservado. Sólo pueden enterarse de su contenido las partes de manera directa o a través de sus abogados debidamente acreditados en autos. De las diligencias dispuestas por el Ministerio Público o derivadas de mandato judicial, toman conocimiento según corresponda, cuando están en curso o al término de las mismas. En cualquier momento pueden obtener copia simple de las actuaciones."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-324-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. El Fiscal puede ordenar que alguna actuación o documento se mantenga en secreto por un tiempo no mayor de veinte días, prorrogables por el Juez de la Investigación Preparatoria por un plazo no mayor de veinte días, cuando su conocimiento pueda dificultar el éxito de la investigación. La Disposición del Fiscal que declara el secreto se notificará a las partes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-324-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. Las copias que se obtengan son para uso de la defensa. El Abogado que las reciba está obligado a mantener la reserva de Ley, bajo responsabilidad disciplinaria. Si reincidiera se notificará al patrocinado para que lo sustituya en el término de dos días de notificado. Si no lo hiciera, se nombrará uno de oficio."
+          ]
+        },
+        {
+          "from": "2026-12-16",
+          "norm": "dleg-1757",
+          "text": [
+            "3. En las investigaciones de los delitos de sicariato, secuestro o extorsión, tipificados en los artículos 108-C, 152 y 200 del Código Penal, respectivamente, o cuando estos delitos se encuentren investigados en el marco de una organización o banda criminal, de conformidad con lo establecido en los artículos 317 y 317-B del Código Penal, o con la Ley N.º 30077, Ley Contra el Crimen Organizado, el Fiscal puede ordenar que alguna actuación o documento se mantenga en secreto por un plazo no mayor de treinta (30) días, prorrogable por el Juez de la Investigación Preparatoria por un plazo no mayor de treinta (30) días. La disposición del Fiscal que declara el secreto de las actuaciones o documentos se notificará a las partes."
+          ],
+          "status": "replaced",
+          "note": "El contenido anterior de este inciso pasó al inciso 4."
+        }
+      ]
+    },
+    {
+      "id": "art-324-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2026-12-16",
+          "norm": "dleg-1757",
+          "text": [
+            "4. Las copias que se obtengan son para uso de la defensa. El Abogado que las reciba está obligado a mantener la reserva de Ley, bajo responsabilidad disciplinaria. Si reincidiera se notificará al patrocinado para que lo sustituya en el término de dos días de notificado. Si no lo hiciera, se nombrará uno de oficio."
+          ]
+        }
+      ]
+    }
+  ]
+}

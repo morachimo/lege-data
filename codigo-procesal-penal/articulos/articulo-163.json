@@ -1,0 +1,49 @@
+{
+  "id": "art-163",
+  "label": "Artículo 163",
+  "heading": {
+    "text": "Obligaciones del testigo",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-163-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Toda persona citada como testigo tiene el deber de concurrir, salvo las excepciones legales correspondientes, y de responder a la verdad a las preguntas que se le hagan. La comparecencia del testigo constituirá siempre suficiente justificación cuando su presencia fuere requerida simultáneamente para dar cumplimiento a obligaciones laborales, educativas o de otra naturaleza y no le ocasionará consecuencias jurídicas adversas bajo circunstancia alguna."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-163-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. El testigo no puede ser obligado a declarar sobre hechos de los cuales podría surgir su responsabilidad penal. El testigo tendrá el mismo derecho cuando, por su declaración, pudiere incriminar a alguna de las personas mencionadas en el numeral 1) del artículo 165."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-163-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. El testigo policía, militar o miembro de los sistemas de inteligencia del Estado no puede ser obligado a revelar los nombres de sus informantes. Si los informantes no son interrogados como testigos, las informaciones dadas por ellos no podrán ser recibidas ni utilizadas."
+          ]
+        }
+      ]
+    }
+  ]
+}

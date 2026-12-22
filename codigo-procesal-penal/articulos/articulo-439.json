@@ -1,0 +1,97 @@
+{
+  "id": "art-439",
+  "label": "Artículo 439",
+  "heading": {
+    "text": "Procedencia",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "2004-07-29",
+      "norm": "original",
+      "text": [
+        "La revisión de las sentencias condenatorias firmes procede, sin limitación temporal y sólo a favor del condenado, en los siguientes casos:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-439-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Cuando después de una sentencia se dictara otra que impone pena o medida de seguridad por el mismo delito a persona distinta de quien fue primero sancionada, y no pudiendo conciliarse ambas sentencias, resulte de su contradicción la prueba de la inocencia de alguno de los condenados."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-439-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Cuando la sentencia se haya pronunciado contra otra precedente que tenga la calidad de cosa juzgada."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-439-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. Si se demuestra que un elemento de prueba, apreciado como decisivo en la sentencia, carece de valor probatorio que se le asignara por falsedad, invalidez, adulteración o falsificación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-439-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "4. Si con posterioridad a la sentencia se descubren hechos o medios de prueba, no conocidos durante el proceso, que solos o en conexión con las pruebas anteriormente apreciadas sean capaces de establecer la inocencia del condenado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-439-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "5. Cuando se demuestre, mediante decisión firme, que la sentencia fue determinada exclusivamente por un delito cometido por el Juez o grave amenaza contra su persona o familiares, siempre que en los hechos no haya intervenido el condenado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-439-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "6. Cuando la norma que sustentó la sentencia hubiera sido declarada inconstitucional por el Tribunal Constitucional o inaplicable en un caso concreto por la Corte Suprema."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "art-379",
+  "label": "Artículo 379",
+  "heading": {
+    "text": "Inconcurrencia del testigo o perito",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-379-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Cuando el testigo o perito, oportunamente citado, no haya comparecido, el Juez ordenará que sea conducido compulsivamente y ordenará a quien lo propuso colabore con la diligencia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-379-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Si el testigo o perito no puede ser localizado para su conducción compulsiva, el juicio continuará con prescindencia de esa prueba."
+          ]
+        }
+      ]
+    }
+  ]
+}

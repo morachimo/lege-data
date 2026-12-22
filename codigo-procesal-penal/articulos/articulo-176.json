@@ -1,0 +1,36 @@
+{
+  "id": "art-176",
+  "label": "Artículo 176",
+  "heading": {
+    "text": "Acceso al proceso y reserva",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-176-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. El perito tiene acceso al expediente y demás evidencias que estén a disposición judicial a fin de recabar las informaciones que estimen convenientes para el cumplimiento de su cometido. Indicarán la fecha en que iniciará las operaciones periciales y su continuación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-176-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. El perito deberá guardar reserva, bajo responsabilidad, de cuanto conozca con motivo de su actuación."
+          ]
+        }
+      ]
+    }
+  ]
+}

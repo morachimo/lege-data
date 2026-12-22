@@ -1,0 +1,36 @@
+{
+  "id": "art-221",
+  "label": "Artículo 221",
+  "heading": {
+    "text": "Conservación y Exhibición",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-221-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Según la naturaleza y estado del bien incautado, se dispondrá su debida conservación o custodia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-221-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. En el caso de la exhibición se describirá fielmente en el acta lo constatado, sin perjuicio de reproducirlo, empleando el medio técnico disponible."
+          ]
+        }
+      ]
+    }
+  ]
+}

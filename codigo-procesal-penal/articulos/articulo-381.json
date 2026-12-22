@@ -1,0 +1,49 @@
+{
+  "id": "art-381",
+  "label": "Artículo 381",
+  "heading": {
+    "text": "Audiencia especial para testigos y peritos",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-381-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Los testigos y peritos que no puedan concurrir a la Sala de Audiencias por un impedimento justificado, serán examinados en el lugar donde se hallen por el juez."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-381-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Si se encuentran en lugar distinto al del juicio, el juez se trasladará hasta el mismo o empleará el sistema de vídeo conferencia, en el primer supuesto los defensores podrán representar a las partes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-381-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. En casos excepcionales, el juez comisionará a otro órgano jurisdiccional para la práctica de la prueba, pudiendo intervenir en la misma los abogados de las partes, el acta deberá reproducir íntegramente la prueba y, si se cuenta con los medios técnicos correspondientes, se reproducirá a través de video, filmación o audio."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "art-513",
+  "label": "Artículo 513",
+  "heading": {
+    "text": "Procedencia",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-513-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. La persona procesada, acusada o condenada como autor o partícipe que se encuentra en otro Estado, puede ser extraditada a fin de ser juzgada o de cumplir la sanción penal que le haya sido impuesta como acusada presente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-513-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Cuando la extradición, en ausencia de Tratado, se sustente en el principio de reciprocidad, la Fiscalía de la Nación y el Ministerio de Relaciones Exteriores informarán al Poder Judicial los casos en que tal principio ha sido invocado por el Perú y en los que ha sido aceptado por el país extranjero involucrado en el procedimiento de extradición, así como los casos en que el país extranjero ha hecho lo propio y el Perú le hubiere dado curso y aceptado."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Este artículo rige en todo el país desde el 1 de febrero de 2006 (Ley 28460). El resto del Código entró en vigencia por etapas."
+    }
+  ]
+}

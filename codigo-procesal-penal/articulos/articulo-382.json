@@ -1,0 +1,43 @@
+{
+  "id": "art-382",
+  "label": "Artículo 382",
+  "heading": {
+    "text": "Prueba material",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-382-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Los instrumentos o efectos del delito, y los objetos o vestigios incautados o recogidos, que obren o hayan sido incorporados con anterioridad al juicio, serán exhibidos en el debate y podrán ser examinados por las partes."
+          ]
+        },
+        {
+          "from": "2007-07-23",
+          "norm": "dleg-983",
+          "text": [
+            "1. Los instrumentos o efectos del delito, y los objetos o vestigios incautados o recogidos, que obren o hayan sido incorporados con anterioridad al juicio, siempre que sea materialmente posible, serán exhibidos en el debate y podrán ser examinados por las partes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-382-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. La prueba material podrá ser presentada a los acusados, testigos y peritos durante sus declaraciones, a fin de que la reconozcan o informen sobre ella."
+          ]
+        }
+      ]
+    }
+  ]
+}

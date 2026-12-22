@@ -1,0 +1,36 @@
+{
+  "id": "art-191",
+  "label": "Artículo 191",
+  "heading": {
+    "text": "Reconocimiento de cosas",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-191-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Las cosas que deben ser objeto del reconocimiento serán exhibidas en la misma forma que los documentos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-191-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Antes de su reconocimiento, se invitará a la persona que deba reconocerlo a que lo describa. En lo demás, regirán análogamente las reglas previstas en el artículo 189."
+          ]
+        }
+      ]
+    }
+  ]
+}

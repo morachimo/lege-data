@@ -18,7 +18,7 @@ for (const work of works) {
   const modif = load(join(dir, 'modificatorias.json'));
   if (!norma || !modif) continue;
 
-  const NORM_KINDS = ['constitucion', 'codigo', 'ley', 'ley-reforma', 'decreto-legislativo', 'decreto-ley', 'decreto-supremo', 'sentencia-tc', 'ley-interpretativa'];
+  const NORM_KINDS = ['constitucion', 'codigo', 'ley', 'ley-reforma', 'decreto-legislativo', 'decreto-ley', 'decreto-supremo', 'decreto-urgencia', 'sentencia-tc', 'ley-interpretativa'];
   for (const [k, n] of Object.entries(modif)) {
     const w = `${work}/modificatorias.json ${k}`;
     only(n, ['kind', 'label', 'title', 'published', 'approx'], w);

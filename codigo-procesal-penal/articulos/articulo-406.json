@@ -1,0 +1,49 @@
+{
+  "id": "art-406",
+  "label": "Artículo 406",
+  "heading": {
+    "text": "Desistimiento",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-406-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Quienes hayan interpuesto un recurso pueden desistirse antes de expedirse resolución sobre el grado, expresando sus fundamentos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-406-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. El defensor no podrá desistirse de los recursos interpuestos por él sin mandato expreso de su patrocinado, posterior a la interposición del recurso:"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-406-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. El desistimiento no perjudicará a los demás recurrentes o adherentes, pero cargarán con las costas."
+          ]
+        }
+      ]
+    }
+  ]
+}

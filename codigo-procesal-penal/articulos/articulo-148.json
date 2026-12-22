@@ -1,0 +1,36 @@
+{
+  "id": "art-148",
+  "label": "Artículo 148",
+  "heading": {
+    "text": "Término de la distancia",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-148-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. El término de la distancia se computa teniendo en cuenta la sede geográfica, y el medio de locomoción utilizable y disponible para el caso concreto."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-148-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. La Corte Suprema de Justicia de la República elaborará el cuadro correspondiente."
+          ]
+        }
+      ]
+    }
+  ]
+}

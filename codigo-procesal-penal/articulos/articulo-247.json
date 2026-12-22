@@ -1,0 +1,58 @@
+{
+  "id": "art-247",
+  "label": "Artículo 247",
+  "heading": {
+    "text": "Personas destinatarias de las medidas de protección",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-247-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Las medidas de protección previstas en este Título son aplicables a quienes en calidad de testigos, peritos, agraviados o colaboradores intervengan en los procesos penales."
+          ]
+        },
+        {
+          "from": "2017-03-30",
+          "norm": "dleg-1307",
+          "text": [
+            "1. Las medidas de protección previstas en este Título son aplicables a quienes en calidad de testigos, peritos, agraviados, agentes especiales o colaboradores intervengan en los procesos penales."
+          ],
+          "note": "El decreto entró en vigencia a los 90 días de su publicación."
+        }
+      ]
+    },
+    {
+      "id": "art-247-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Para que sean de aplicación las medidas de protección será necesario que el Fiscal durante la investigación preparatoria o el Juez aprecie racionalmente un peligro grave para la persona, libertad o bienes de quien pretenda ampararse en ellas, su cónyuge o su conviviente, o sus ascendientes, descendientes o hermanos."
+          ]
+        },
+        {
+          "from": "2017-03-30",
+          "norm": "dleg-1307",
+          "text": [
+            "2. Para que sean de aplicación las medidas de protección será necesario que el Fiscal, durante la investigación preparatoria, o el Juez, aprecie racionalmente un peligro grave para la persona, libertad o bienes de quien pretenda ampararse en ellas, su cónyuge o su conviviente, o sus ascendientes, descendientes o hermanos."
+          ],
+          "note": "El decreto entró en vigencia a los 90 días de su publicación."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Este artículo rige en todo el país desde el 1 de julio de 2014 (Ley 30077). El resto del Código entró en vigencia por etapas."
+    }
+  ]
+}

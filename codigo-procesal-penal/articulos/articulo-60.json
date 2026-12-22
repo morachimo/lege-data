@@ -1,0 +1,50 @@
+{
+  "id": "art-60",
+  "label": "Artículo 60",
+  "heading": {
+    "text": "Funciones",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-60-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. El Ministerio Público es el titular del ejercicio de la acción penal. Actúa de oficio, a instancia de la víctima, por acción popular o por noticia policial."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-60-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. El Fiscal conduce desde su inicio la investigación del delito. Con tal propósito la Policía Nacional está obligada a cumplir los mandatos del Ministerio Público en el ámbito de su función."
+          ]
+        },
+        {
+          "from": "2023-12-22",
+          "norm": "dleg-1605",
+          "text": [
+            "2. El Fiscal conduce desde su inicio la investigación del delito de acuerdo al principio de legalidad, coordinando con la Policía los actos de investigación. Con tal propósito la Policía Nacional debe cumplir los mandatos del Ministerio Público en el ámbito de su función."
+          ]
+        },
+        {
+          "from": "2024-10-11",
+          "norm": "ley-32130",
+          "text": [
+            "2. El Fiscal conduce jurídicamente la investigación preliminar, la cual es llevada a cabo por la Policía Nacional del Perú, así como la Investigación Preparatoria, de acuerdo al principio de legalidad. La Policía Nacional del Perú cumple los mandatos del Ministerio Público en el ámbito de su función."
+          ]
+        }
+      ]
+    }
+  ]
+}

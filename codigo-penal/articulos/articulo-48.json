@@ -1,0 +1,25 @@
+{
+  "id": "art-48",
+  "label": "Artículo 48",
+  "heading": {
+    "text": "Concurso ideal de delitos",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-04-09",
+      "norm": "original",
+      "text": [
+        "Cuando varias disposiciones son aplicables al mismo hecho se reprimirá con la que establezca la pena más grave.",
+        "Las penas accesorias y medidas de seguridad podrán ser aplicadas aunque sólo estén previstas en una de esas disposiciones."
+      ]
+    },
+    {
+      "from": "2006-05-10",
+      "norm": "ley-28726",
+      "text": [
+        "Cuando varias disposiciones son aplicables al mismo hecho se reprimirá hasta con el máximo de la pena más grave, pudiendo incrementarse ésta hasta en una cuarta parte, sin que en ningún caso pueda exceder de treinta y cinco años."
+      ]
+    }
+  ]
+}

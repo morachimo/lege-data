@@ -1,0 +1,33 @@
+{
+  "id": "art-255",
+  "label": "Artículo 255",
+  "heading": {
+    "text": "Fabricación o introducción en el territorio de la República de instrumentos destinados a la falsificación de billetes o monedas",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-04-09",
+      "norm": "original",
+      "text": [
+        "Cuando la fabricación ilícita, la falsificación, la alteración de moneda de curso legal sea de muy poca gravedad, por su valor nominal o número, o por la facilidad con que pueda ser reconocida, la pena privativa de libertad no mayor de un año o prestación de servicio comunitario de veinte a treinta jornadas."
+      ]
+    },
+    {
+      "from": "1996-12-28",
+      "norm": "ley-26714",
+      "text": [
+        "El que fabrica o introduce en el territorio de la República, máquinas, cuños o cualquier otra clase de instrumentos o insumos destinados a la falsificación de billetes o monedas o que, a sabiendas, los conserva en su poder, será reprimido con pena privativa de libertad no menor de cinco ni mayor de doce años y con ciento ochenta a trescientos sesenta y cinco días-multa."
+      ],
+      "status": "replaced",
+      "note": "La nueva redacción es distinta de principio a fin, por eso no se compara palabra por palabra con la anterior."
+    },
+    {
+      "from": "2001-12-14",
+      "norm": "ley-27593",
+      "text": [
+        "El que fabrica, introduce en el territorio de la República o retira de él, máquinas, matrices, cuños o cualquier otra clase de instrumentos o insumos destinados a la falsificación de billetes o monedas o se encuentra en posesión de uno o más pliegos de billetes falsificados, o extrae de un billete auténtico medidas de seguridad, con el objeto de insertarlas en uno falso o alterado, o que, a sabiendas, los conserva en su poder será reprimido con pena privativa de libertad no menor de cinco ni mayor de doce años y con ciento ochenta a trescientos sesenta y cinco días multa."
+      ]
+    }
+  ]
+}

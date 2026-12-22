@@ -1,0 +1,49 @@
+{
+  "id": "art-141",
+  "label": "Artículo 141",
+  "heading": {
+    "text": "Recomposición de expedientes",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-141-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Si no existe copia de los documentos, el Fiscal o el Juez, luego de constatar el contenido del acto faltante, ordenará poner los hechos en conocimiento del órgano disciplinario competente, y dispondrá -de oficio o a pedido de parte- su recomposición, para lo cual recibirá las pruebas que evidencien su preexistencia y su contenido."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-141-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Cuando sea imposible obtener copia de una actuación procesal, se dispondrá la renovación del acto, prescribiendo el modo de realizarla."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-141-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. Si aparece el expediente, será agregado al rehecho."
+          ]
+        }
+      ]
+    }
+  ]
+}

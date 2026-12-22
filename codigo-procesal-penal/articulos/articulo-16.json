@@ -1,0 +1,84 @@
+{
+  "id": "art-16",
+  "label": "Artículo 16",
+  "heading": {
+    "text": "Potestad jurisdiccional",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "2004-07-29",
+      "norm": "original",
+      "text": [
+        "La potestad jurisdiccional del Estado en materia penal se ejerce por:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-16-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. La Sala Penal de la Corte Suprema."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-16-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Las Salas Penales de las Cortes Superiores."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-16-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. Los Juzgados Penales, constituidos en órganos colegiados o unipersonales, según la competencia que le asigna la Ley."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-16-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "4. Los Juzgados de la Investigación Preparatoria."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-16-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "5. Los Juzgados de Paz Letrados, con las excepciones previstas por la Ley para los Juzgados de Paz."
+          ]
+        }
+      ]
+    }
+  ]
+}

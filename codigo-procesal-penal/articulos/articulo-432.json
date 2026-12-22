@@ -1,0 +1,49 @@
+{
+  "id": "art-432",
+  "label": "Artículo 432",
+  "heading": {
+    "text": "Competencia",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-432-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. El recurso atribuye a la Sala Penal de la Corte Suprema el conocimiento del proceso sólo en cuanto a las causales de casación expresamente invocadas por el recurrente, sin perjuicio de las cuestiones que sean declarables de oficio en cualquier estado y grado del proceso."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-432-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. La competencia de la Sala Penal de la Corte Suprema se ejerce sobre los errores jurídicos que contenga la resolución recurrida. Está sujeta de manera absoluta a los hechos legalmente comprobados y establecidos en la sentencia o auto recurridos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-432-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. Los errores jurídicos de la sentencia recurrida que no influyeren en su parte dispositiva no causan nulidad. La Sala deberá corregirlos en la sentencia casatoria."
+          ]
+        }
+      ]
+    }
+  ]
+}

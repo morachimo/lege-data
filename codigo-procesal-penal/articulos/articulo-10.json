@@ -1,0 +1,36 @@
+{
+  "id": "art-10",
+  "label": "Artículo 10",
+  "heading": {
+    "text": "Indicios de delitos en proceso extra - penal",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-10-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Cuando en la sustanciación de un proceso extra - penal aparezcan indicios de la comisión de un delito de persecución pública el Juez de oficio o a pedido de parte, comunicará al Ministerio Público para los fines consiguientes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-10-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Si el Fiscal luego de las primeras diligencias decide continuar con la Investigación Preparatoria lo comunicará al Juez extra penal, quien suspenderá el proceso, siempre que considere que la sentencia penal puede influir en la resolución que le corresponde dictar."
+          ]
+        }
+      ]
+    }
+  ]
+}

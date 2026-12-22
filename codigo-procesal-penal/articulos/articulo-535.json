@@ -1,0 +1,42 @@
+{
+  "id": "art-535",
+  "label": "Artículo 535",
+  "heading": {
+    "text": "Prohibiciones",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-535-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Los documentos, antecedentes, informaciones o pruebas obtenidas en aplicación de la asistencia judicial no podrán divulgarse o utilizarse para propósitos diferentes de aquellos especificados en la carta rogatoria, sin previo consentimiento de la Fiscalía de la Nación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-535-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. La autoridad judicial nacional al aceptar la solicitud de asistencia o, en su caso y posteriormente, la Fiscalía de la Nación podrá disponer que la información o las pruebas suministradas al Estado requirente se conserven en confidencialidad. Corresponde a la Fiscalía de la Nación realizar las coordinaciones con la autoridad central del país requirente para determinar las condiciones de confidencialidad que mutuamente resulten convenientes."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Este artículo rige en todo el país desde el 1 de febrero de 2006 (Ley 28460). El resto del Código entró en vigencia por etapas."
+    }
+  ]
+}

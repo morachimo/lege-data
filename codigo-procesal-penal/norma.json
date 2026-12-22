@@ -1,0 +1,1859 @@
+{
+  "id": "codigo-procesal-penal",
+  "title": "Código Procesal Penal",
+  "subtitle": "Decreto Legislativo 957",
+  "published": "2004-07-29",
+  "inForce": "2004-07-29",
+  "checked": "2026-12-22",
+  "inForceNote": "El Código se publicó el 29 de julio de 2004, la fecha que Lege muestra como inicio de su texto original. Entró en vigencia por etapas: empezó el 1 de julio de 2006 en Huaura y terminó en Lima el 15 de junio de 2021. Algunos artículos rigieron antes en todo el país, y cada uno lo indica.",
+  "structure": [
+    {
+      "id": "titulo-preliminar",
+      "kind": "titulo",
+      "label": "Título Preliminar",
+      "articles": [
+        "i",
+        "ii",
+        "iii",
+        "iv",
+        "v",
+        "vi",
+        "vii",
+        "viii",
+        "ix",
+        "x"
+      ]
+    },
+    {
+      "id": "libro-1",
+      "kind": "libro",
+      "label": "Libro Primero",
+      "heading": "Disposiciones generales",
+      "children": [
+        {
+          "id": "libro-1-sec-1",
+          "kind": "seccion",
+          "label": "Sección I",
+          "heading": "La acción penal",
+          "articles": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10"
+          ]
+        },
+        {
+          "id": "libro-1-sec-2",
+          "kind": "seccion",
+          "label": "Sección II",
+          "heading": "La acción civil",
+          "articles": [
+            "11",
+            "12",
+            "13",
+            "14",
+            "15"
+          ]
+        },
+        {
+          "id": "libro-1-sec-3",
+          "kind": "seccion",
+          "label": "Sección III",
+          "heading": "La jurisdicción y competencia",
+          "children": [
+            {
+              "id": "libro-1-sec-3-titulo-1",
+              "kind": "titulo",
+              "label": "Título I",
+              "heading": "La jurisdicción",
+              "articles": [
+                "16",
+                "17",
+                "18"
+              ]
+            },
+            {
+              "id": "libro-1-sec-3-titulo-2",
+              "kind": "titulo",
+              "label": "Título II",
+              "heading": "La competencia",
+              "articles": [
+                "19",
+                "20"
+              ],
+              "children": [
+                {
+                  "id": "libro-1-sec-3-titulo-2-cap-1",
+                  "kind": "capitulo",
+                  "label": "Capítulo I",
+                  "heading": "La competencia por el territorio",
+                  "articles": [
+                    "21",
+                    "22",
+                    "23",
+                    "24",
+                    "25"
+                  ]
+                },
+                {
+                  "id": "libro-1-sec-3-titulo-2-cap-2",
+                  "kind": "capitulo",
+                  "label": "Capítulo II",
+                  "heading": "La competencia objetiva y funcional",
+                  "articles": [
+                    "26",
+                    "27",
+                    "28",
+                    "29",
+                    "30"
+                  ]
+                },
+                {
+                  "id": "libro-1-sec-3-titulo-2-cap-3",
+                  "kind": "capitulo",
+                  "label": "Capítulo III",
+                  "heading": "La competencia por conexión",
+                  "articles": [
+                    "31",
+                    "32"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "libro-1-sec-3-titulo-3",
+              "kind": "titulo",
+              "label": "Título III",
+              "heading": "Concurso procesal de delitos",
+              "articles": [
+                "33"
+              ]
+            },
+            {
+              "id": "libro-1-sec-3-titulo-4",
+              "kind": "titulo",
+              "label": "Título IV",
+              "heading": "Cuestiones de competencia",
+              "children": [
+                {
+                  "id": "libro-1-sec-3-titulo-4-cap-1",
+                  "kind": "capitulo",
+                  "label": "Capítulo I",
+                  "heading": "La declinatoria de competencia",
+                  "articles": [
+                    "34",
+                    "35",
+                    "36",
+                    "37",
+                    "38"
+                  ]
+                },
+                {
+                  "id": "libro-1-sec-3-titulo-4-cap-2",
+                  "kind": "capitulo",
+                  "label": "Capítulo II",
+                  "heading": "La transferencia de competencia",
+                  "articles": [
+                    "39",
+                    "40",
+                    "41"
+                  ]
+                },
+                {
+                  "id": "libro-1-sec-3-titulo-4-cap-3",
+                  "kind": "capitulo",
+                  "label": "Capítulo III",
+                  "heading": "La contienda de competencia",
+                  "articles": [
+                    "42",
+                    "43",
+                    "44",
+                    "45"
+                  ]
+                },
+                {
+                  "id": "libro-1-sec-3-titulo-4-cap-4",
+                  "kind": "capitulo",
+                  "label": "Capítulo IV",
+                  "heading": "La acumulación",
+                  "articles": [
+                    "46",
+                    "47",
+                    "48",
+                    "49",
+                    "50",
+                    "51",
+                    "52"
+                  ]
+                },
+                {
+                  "id": "libro-1-sec-3-titulo-4-cap-5",
+                  "kind": "capitulo",
+                  "label": "Capítulo V",
+                  "heading": "La inhibición y recusación",
+                  "articles": [
+                    "53",
+                    "54",
+                    "55",
+                    "56",
+                    "57",
+                    "58",
+                    "59"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "libro-1-sec-4",
+          "kind": "seccion",
+          "label": "Sección IV",
+          "heading": "El Ministerio Público y los demás sujetos procesales",
+          "children": [
+            {
+              "id": "libro-1-sec-4-titulo-1",
+              "kind": "titulo",
+              "label": "Título I",
+              "heading": "El Ministerio Público y la Policía Nacional",
+              "children": [
+                {
+                  "id": "libro-1-sec-4-titulo-1-cap-1",
+                  "kind": "capitulo",
+                  "label": "Capítulo I",
+                  "heading": "El Ministerio Público",
+                  "articles": [
+                    "60",
+                    "61",
+                    "62",
+                    "63",
+                    "64",
+                    "65",
+                    "66"
+                  ]
+                },
+                {
+                  "id": "libro-1-sec-4-titulo-1-cap-2",
+                  "kind": "capitulo",
+                  "label": "Capítulo II",
+                  "heading": "La policía",
+                  "articles": [
+                    "67",
+                    "68",
+                    "68-a",
+                    "69",
+                    "70"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "libro-1-sec-4-titulo-2",
+              "kind": "titulo",
+              "label": "Título II",
+              "heading": "El imputado y el abogado defensor",
+              "children": [
+                {
+                  "id": "libro-1-sec-4-titulo-2-cap-1",
+                  "kind": "capitulo",
+                  "label": "Capítulo I",
+                  "heading": "El imputado",
+                  "articles": [
+                    "71",
+                    "72",
+                    "73",
+                    "74",
+                    "75",
+                    "76",
+                    "77",
+                    "78",
+                    "79"
+                  ]
+                },
+                {
+                  "id": "libro-1-sec-4-titulo-2-cap-2",
+                  "kind": "capitulo",
+                  "label": "Capítulo II",
+                  "heading": "El abogado defensor",
+                  "articles": [
+                    "80",
+                    "81",
+                    "82",
+                    "83",
+                    "84",
+                    "85"
+                  ]
+                },
+                {
+                  "id": "libro-1-sec-4-titulo-2-cap-3",
+                  "kind": "capitulo",
+                  "label": "Capítulo III",
+                  "heading": "La declaración del imputado",
+                  "articles": [
+                    "86",
+                    "87",
+                    "88",
+                    "89"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "libro-1-sec-4-titulo-3",
+              "kind": "titulo",
+              "label": "Título III",
+              "heading": "Las personas jurídicas",
+              "articles": [
+                "90",
+                "91",
+                "92",
+                "93"
+              ]
+            },
+            {
+              "id": "libro-1-sec-4-titulo-4",
+              "kind": "titulo",
+              "label": "Título IV",
+              "heading": "La víctima",
+              "children": [
+                {
+                  "id": "libro-1-sec-4-titulo-4-cap-1",
+                  "kind": "capitulo",
+                  "label": "Capítulo I",
+                  "heading": "El agraviado",
+                  "articles": [
+                    "94",
+                    "95",
+                    "96",
+                    "97"
+                  ]
+                },
+                {
+                  "id": "libro-1-sec-4-titulo-4-cap-2",
+                  "kind": "capitulo",
+                  "label": "Capítulo II",
+                  "heading": "El actor civil",
+                  "articles": [
+                    "98",
+                    "99",
+                    "100",
+                    "101",
+                    "102",
+                    "103",
+                    "104",
+                    "105",
+                    "106"
+                  ]
+                },
+                {
+                  "id": "libro-1-sec-4-titulo-4-cap-3",
+                  "kind": "capitulo",
+                  "label": "Capítulo III",
+                  "heading": "El querellante particular",
+                  "articles": [
+                    "107",
+                    "108",
+                    "109",
+                    "110"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "libro-1-sec-4-titulo-5",
+              "kind": "titulo",
+              "label": "Título V",
+              "heading": "El tercero civil",
+              "articles": [
+                "111",
+                "112",
+                "113"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "libro-2",
+      "kind": "libro",
+      "label": "Libro Segundo",
+      "heading": "La actividad procesal",
+      "children": [
+        {
+          "id": "libro-2-sec-1",
+          "kind": "seccion",
+          "label": "Sección I",
+          "heading": "Preceptos generales",
+          "children": [
+            {
+              "id": "libro-2-sec-1-titulo-1",
+              "kind": "titulo",
+              "label": "Título I",
+              "heading": "Las actuaciones procesales",
+              "children": [
+                {
+                  "id": "libro-2-sec-1-titulo-1-cap-1",
+                  "kind": "capitulo",
+                  "label": "Capítulo I",
+                  "heading": "Las formalidades",
+                  "articles": [
+                    "114",
+                    "115",
+                    "116",
+                    "117",
+                    "118",
+                    "119",
+                    "119-a"
+                  ]
+                },
+                {
+                  "id": "libro-2-sec-1-titulo-1-cap-2",
+                  "kind": "capitulo",
+                  "label": "Capítulo II",
+                  "heading": "Las actas",
+                  "articles": [
+                    "120",
+                    "121"
+                  ]
+                },
+                {
+                  "id": "libro-2-sec-1-titulo-1-cap-3",
+                  "kind": "capitulo",
+                  "label": "Capítulo III",
+                  "heading": "Las disposiciones y las resoluciones",
+                  "articles": [
+                    "122",
+                    "123",
+                    "124",
+                    "125",
+                    "126"
+                  ]
+                },
+                {
+                  "id": "libro-2-sec-1-titulo-1-cap-4",
+                  "kind": "capitulo",
+                  "label": "Capítulo IV",
+                  "heading": "Las notificaciones y citaciones",
+                  "articles": [
+                    "127",
+                    "128",
+                    "129",
+                    "130",
+                    "131"
+                  ]
+                },
+                {
+                  "id": "libro-2-sec-1-titulo-1-cap-5",
+                  "kind": "capitulo",
+                  "label": "Capítulo V",
+                  "heading": "Comunicación entre autoridades",
+                  "articles": [
+                    "132",
+                    "133"
+                  ]
+                },
+                {
+                  "id": "libro-2-sec-1-titulo-1-cap-6",
+                  "kind": "capitulo",
+                  "label": "Capítulo VI",
+                  "heading": "La formación del expediente fiscal y judicial",
+                  "articles": [
+                    "134",
+                    "135",
+                    "136",
+                    "137",
+                    "138",
+                    "139",
+                    "140",
+                    "141"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "libro-2-sec-1-titulo-2",
+              "kind": "titulo",
+              "label": "Título II",
+              "heading": "Los plazos",
+              "articles": [
+                "142",
+                "143",
+                "144",
+                "145",
+                "146",
+                "147",
+                "148"
+              ]
+            },
+            {
+              "id": "libro-2-sec-1-titulo-3",
+              "kind": "titulo",
+              "label": "Título III",
+              "heading": "La nulidad",
+              "articles": [
+                "149",
+                "150",
+                "151",
+                "152",
+                "153",
+                "154"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "libro-2-sec-2",
+          "kind": "seccion",
+          "label": "Sección II",
+          "heading": "La prueba",
+          "children": [
+            {
+              "id": "libro-2-sec-2-titulo-1",
+              "kind": "titulo",
+              "label": "Título I",
+              "heading": "Preceptos generales",
+              "articles": [
+                "155",
+                "156",
+                "157",
+                "158",
+                "159"
+              ]
+            },
+            {
+              "id": "libro-2-sec-2-titulo-2",
+              "kind": "titulo",
+              "label": "Título II",
+              "heading": "Los medios de prueba",
+              "children": [
+                {
+                  "id": "libro-2-sec-2-titulo-2-cap-1",
+                  "kind": "capitulo",
+                  "label": "Capítulo I",
+                  "heading": "La confesión",
+                  "articles": [
+                    "160",
+                    "161"
+                  ]
+                },
+                {
+                  "id": "libro-2-sec-2-titulo-2-cap-2",
+                  "kind": "capitulo",
+                  "label": "Capítulo II",
+                  "heading": "El testimonio",
+                  "articles": [
+                    "162",
+                    "163",
+                    "164",
+                    "165",
+                    "166",
+                    "167",
+                    "168",
+                    "169",
+                    "170",
+                    "171"
+                  ]
+                },
+                {
+                  "id": "libro-2-sec-2-titulo-2-cap-3",
+                  "kind": "capitulo",
+                  "label": "Capítulo III",
+                  "heading": "La pericia",
+                  "articles": [
+                    "172",
+                    "173",
+                    "174",
+                    "175",
+                    "176",
+                    "177",
+                    "178",
+                    "179",
+                    "180",
+                    "181"
+                  ]
+                },
+                {
+                  "id": "libro-2-sec-2-titulo-2-cap-4",
+                  "kind": "capitulo",
+                  "label": "Capítulo IV",
+                  "heading": "El careo",
+                  "articles": [
+                    "182",
+                    "183"
+                  ]
+                },
+                {
+                  "id": "libro-2-sec-2-titulo-2-cap-5",
+                  "kind": "capitulo",
+                  "label": "Capítulo V",
+                  "heading": "La prueba documental",
+                  "articles": [
+                    "184",
+                    "185",
+                    "186",
+                    "187",
+                    "188"
+                  ]
+                },
+                {
+                  "id": "libro-2-sec-2-titulo-2-cap-6",
+                  "kind": "capitulo",
+                  "label": "Capítulo VI",
+                  "heading": "Los otros medios de prueba",
+                  "children": [
+                    {
+                      "id": "libro-2-sec-2-titulo-2-cap-6-subcap-1",
+                      "kind": "subcapitulo",
+                      "label": "Subcapítulo I",
+                      "heading": "El reconocimiento",
+                      "articles": [
+                        "189",
+                        "190",
+                        "191"
+                      ]
+                    },
+                    {
+                      "id": "libro-2-sec-2-titulo-2-cap-6-subcap-2",
+                      "kind": "subcapitulo",
+                      "label": "Subcapítulo II",
+                      "heading": "La inspección judicial y la reconstrucción",
+                      "articles": [
+                        "192",
+                        "193",
+                        "194"
+                      ]
+                    },
+                    {
+                      "id": "libro-2-sec-2-titulo-2-cap-6-subcap-3",
+                      "kind": "subcapitulo",
+                      "label": "Subcapítulo III",
+                      "heading": "Las pruebas especiales",
+                      "articles": [
+                        "195",
+                        "196",
+                        "197",
+                        "198",
+                        "199",
+                        "200",
+                        "201",
+                        "201-a"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "libro-2-sec-2-titulo-3",
+              "kind": "titulo",
+              "label": "Título III",
+              "heading": "La búsqueda de pruebas y restricción de derechos",
+              "children": [
+                {
+                  "id": "libro-2-sec-2-titulo-3-cap-1",
+                  "kind": "capitulo",
+                  "label": "Capítulo I",
+                  "heading": "Preceptos generales",
+                  "articles": [
+                    "202",
+                    "203",
+                    "204"
+                  ]
+                },
+                {
+                  "id": "libro-2-sec-2-titulo-3-cap-2",
+                  "kind": "capitulo",
+                  "label": "Capítulo II",
+                  "heading": "El control de identidad y la videovigilancia",
+                  "children": [
+                    {
+                      "id": "libro-2-sec-2-titulo-3-cap-2-subcap-1",
+                      "kind": "subcapitulo",
+                      "label": "Subcapítulo I",
+                      "heading": "El control de identidad policial",
+                      "articles": [
+                        "205",
+                        "206"
+                      ]
+                    },
+                    {
+                      "id": "libro-2-sec-2-titulo-3-cap-2-subcap-2",
+                      "kind": "subcapitulo",
+                      "label": "Subcapítulo II",
+                      "heading": "La videovigilancia",
+                      "articles": [
+                        "207"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "libro-2-sec-2-titulo-3-cap-3",
+                  "kind": "capitulo",
+                  "label": "Capítulo III",
+                  "heading": "Las pesquisas",
+                  "articles": [
+                    "208",
+                    "209",
+                    "210"
+                  ]
+                },
+                {
+                  "id": "libro-2-sec-2-titulo-3-cap-4",
+                  "kind": "capitulo",
+                  "label": "Capítulo IV",
+                  "heading": "La intervención corporal",
+                  "articles": [
+                    "211",
+                    "212",
+                    "213"
+                  ]
+                },
+                {
+                  "id": "libro-2-sec-2-titulo-3-cap-5",
+                  "kind": "capitulo",
+                  "label": "Capítulo V",
+                  "heading": "El allanamiento",
+                  "articles": [
+                    "214",
+                    "215",
+                    "216",
+                    "217"
+                  ]
+                },
+                {
+                  "id": "libro-2-sec-2-titulo-3-cap-6",
+                  "kind": "capitulo",
+                  "label": "Capítulo VI",
+                  "heading": "La exhibición forzosa y la incautación",
+                  "children": [
+                    {
+                      "id": "libro-2-sec-2-titulo-3-cap-6-subcap-1",
+                      "kind": "subcapitulo",
+                      "label": "Subcapítulo I",
+                      "heading": "La exhibición e incautación de bienes",
+                      "articles": [
+                        "218",
+                        "219",
+                        "220",
+                        "221",
+                        "221-a",
+                        "222",
+                        "223"
+                      ]
+                    },
+                    {
+                      "id": "libro-2-sec-2-titulo-3-cap-6-subcap-2",
+                      "kind": "subcapitulo",
+                      "label": "Subcapítulo II",
+                      "heading": "La exhibición e incautación de actuaciones y documentos no privados",
+                      "articles": [
+                        "224",
+                        "225"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "libro-2-sec-2-titulo-3-cap-7",
+                  "kind": "capitulo",
+                  "label": "Capítulo VII",
+                  "heading": "El control de comunicaciones y documentos privados",
+                  "children": [
+                    {
+                      "id": "libro-2-sec-2-titulo-3-cap-7-subcap-1",
+                      "kind": "subcapitulo",
+                      "label": "Subcapítulo I",
+                      "heading": "La interceptación e incautación postal",
+                      "articles": [
+                        "226",
+                        "227",
+                        "228",
+                        "229"
+                      ]
+                    },
+                    {
+                      "id": "libro-2-sec-2-titulo-3-cap-7-subcap-2",
+                      "kind": "subcapitulo",
+                      "label": "Subcapítulo II",
+                      "heading": "La intervención de comunicaciones y telecomunicaciones",
+                      "articles": [
+                        "230",
+                        "230-a",
+                        "230-b",
+                        "231"
+                      ]
+                    },
+                    {
+                      "id": "libro-2-sec-2-titulo-3-cap-7-subcap-3",
+                      "kind": "subcapitulo",
+                      "label": "Subcapítulo III",
+                      "heading": "El aseguramiento e incautación de documentos privados",
+                      "articles": [
+                        "232",
+                        "233",
+                        "234"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "libro-2-sec-2-titulo-3-cap-8",
+                  "kind": "capitulo",
+                  "label": "Capítulo VIII",
+                  "heading": "El levantamiento del secreto bancario y de la reserva tributaria",
+                  "articles": [
+                    "235",
+                    "236"
+                  ]
+                },
+                {
+                  "id": "libro-2-sec-2-titulo-3-cap-9",
+                  "kind": "capitulo",
+                  "label": "Capítulo IX",
+                  "heading": "La clausura o vigilancia de locales e inmovilización",
+                  "articles": [
+                    "237",
+                    "238",
+                    "239",
+                    "240",
+                    "241"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "libro-2-sec-2-titulo-4",
+              "kind": "titulo",
+              "label": "Título IV",
+              "heading": "La prueba anticipada",
+              "articles": [
+                "242",
+                "243",
+                "244",
+                "245",
+                "246"
+              ]
+            },
+            {
+              "id": "libro-2-sec-2-titulo-5",
+              "kind": "titulo",
+              "label": "Título V",
+              "heading": "Las medidas de protección",
+              "articles": [
+                "247",
+                "248",
+                "249",
+                "250",
+                "251",
+                "252"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "libro-2-sec-3",
+          "kind": "seccion",
+          "label": "Sección III",
+          "heading": "Las medidas de coerción procesal",
+          "children": [
+            {
+              "id": "libro-2-sec-3-titulo-1",
+              "kind": "titulo",
+              "label": "Título I",
+              "heading": "Preceptos generales",
+              "articles": [
+                "253",
+                "254",
+                "255",
+                "256",
+                "257",
+                "258"
+              ]
+            },
+            {
+              "id": "libro-2-sec-3-titulo-2",
+              "kind": "titulo",
+              "label": "Título II",
+              "heading": "La detención",
+              "articles": [
+                "259",
+                "260",
+                "261",
+                "261-a",
+                "262",
+                "263",
+                "264",
+                "265",
+                "266",
+                "267"
+              ]
+            },
+            {
+              "id": "libro-2-sec-3-titulo-3",
+              "kind": "titulo",
+              "label": "Título III",
+              "heading": "La prisión preventiva",
+              "children": [
+                {
+                  "id": "libro-2-sec-3-titulo-3-cap-1",
+                  "kind": "capitulo",
+                  "label": "Capítulo I",
+                  "heading": "Los presupuestos de la prisión preventiva",
+                  "articles": [
+                    "268",
+                    "268-a",
+                    "268-b",
+                    "269",
+                    "270",
+                    "271"
+                  ]
+                },
+                {
+                  "id": "libro-2-sec-3-titulo-3-cap-2",
+                  "kind": "capitulo",
+                  "label": "Capítulo II",
+                  "heading": "La duración de la prisión preventiva",
+                  "articles": [
+                    "272",
+                    "273",
+                    "274",
+                    "275",
+                    "276",
+                    "277"
+                  ]
+                },
+                {
+                  "id": "libro-2-sec-3-titulo-3-cap-3",
+                  "kind": "capitulo",
+                  "label": "Capítulo III",
+                  "heading": "La impugnación de la prisión preventiva",
+                  "articles": [
+                    "278"
+                  ]
+                },
+                {
+                  "id": "libro-2-sec-3-titulo-3-cap-4",
+                  "kind": "capitulo",
+                  "label": "Capítulo IV",
+                  "heading": "La revocatoria de la comparecencia por prisión preventiva",
+                  "articles": [
+                    "279"
+                  ]
+                },
+                {
+                  "id": "libro-2-sec-3-titulo-3-cap-5",
+                  "kind": "capitulo",
+                  "label": "Capítulo V",
+                  "heading": "La incomunicación",
+                  "articles": [
+                    "280",
+                    "281",
+                    "282"
+                  ]
+                },
+                {
+                  "id": "libro-2-sec-3-titulo-3-cap-6",
+                  "kind": "capitulo",
+                  "label": "Capítulo VI",
+                  "heading": "La cesación de la prisión preventiva",
+                  "articles": [
+                    "283",
+                    "284",
+                    "285"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "libro-2-sec-3-titulo-4",
+              "kind": "titulo",
+              "label": "Título IV",
+              "heading": "La comparecencia",
+              "articles": [
+                "286",
+                "287",
+                "287-a",
+                "288",
+                "289",
+                "290",
+                "291",
+                "292",
+                "292-a"
+              ]
+            },
+            {
+              "id": "libro-2-sec-3-titulo-5",
+              "kind": "titulo",
+              "label": "Título V",
+              "heading": "La internación preventiva",
+              "articles": [
+                "293",
+                "294"
+              ]
+            },
+            {
+              "id": "libro-2-sec-3-titulo-6",
+              "kind": "titulo",
+              "label": "Título VI",
+              "heading": "El impedimento de salida",
+              "articles": [
+                "295",
+                "296"
+              ]
+            },
+            {
+              "id": "libro-2-sec-3-titulo-7",
+              "kind": "titulo",
+              "label": "Título VII",
+              "heading": "La suspensión preventiva de derechos",
+              "articles": [
+                "297",
+                "298",
+                "299",
+                "300",
+                "301"
+              ]
+            },
+            {
+              "id": "libro-2-sec-3-titulo-8",
+              "kind": "titulo",
+              "label": "Título VIII",
+              "heading": "El embargo",
+              "articles": [
+                "302",
+                "303",
+                "304",
+                "305",
+                "306",
+                "307",
+                "308",
+                "309"
+              ]
+            },
+            {
+              "id": "libro-2-sec-3-titulo-9",
+              "kind": "titulo",
+              "label": "Título IX",
+              "heading": "Otras medidas reales",
+              "articles": [
+                "310",
+                "311",
+                "312",
+                "312-a",
+                "313",
+                "313-a",
+                "314",
+                "315"
+              ]
+            },
+            {
+              "id": "libro-2-sec-3-titulo-10",
+              "kind": "titulo",
+              "label": "Título X",
+              "heading": "La incautación",
+              "articles": [
+                "316",
+                "317",
+                "318",
+                "319",
+                "320"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "libro-3",
+      "kind": "libro",
+      "label": "Libro Tercero",
+      "heading": "El proceso común",
+      "children": [
+        {
+          "id": "libro-3-sec-1",
+          "kind": "seccion",
+          "label": "Sección I",
+          "heading": "La investigación preparatoria",
+          "children": [
+            {
+              "id": "libro-3-sec-1-titulo-1",
+              "kind": "titulo",
+              "label": "Título I",
+              "heading": "Normas generales",
+              "articles": [
+                "321",
+                "322",
+                "323",
+                "324",
+                "325"
+              ]
+            },
+            {
+              "id": "libro-3-sec-1-titulo-2",
+              "kind": "titulo",
+              "label": "Título II",
+              "heading": "La denuncia y los actos iniciales de la investigación",
+              "children": [
+                {
+                  "id": "libro-3-sec-1-titulo-2-cap-1",
+                  "kind": "capitulo",
+                  "label": "Capítulo I",
+                  "heading": "La denuncia",
+                  "articles": [
+                    "326",
+                    "327",
+                    "328"
+                  ]
+                },
+                {
+                  "id": "libro-3-sec-1-titulo-2-cap-2",
+                  "kind": "capitulo",
+                  "label": "Capítulo II",
+                  "heading": "Actos iniciales de la investigación",
+                  "articles": [
+                    "329",
+                    "330",
+                    "331",
+                    "332",
+                    "333"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "libro-3-sec-1-titulo-3",
+              "kind": "titulo",
+              "label": "Título III",
+              "heading": "La investigación preparatoria",
+              "articles": [
+                "334",
+                "335",
+                "336",
+                "337",
+                "338",
+                "339"
+              ]
+            },
+            {
+              "id": "libro-3-sec-1-titulo-4",
+              "kind": "titulo",
+              "label": "Título IV",
+              "heading": "Los actos especiales de investigación",
+              "articles": [
+                "340",
+                "341",
+                "341-a"
+              ]
+            },
+            {
+              "id": "libro-3-sec-1-titulo-5",
+              "kind": "titulo",
+              "label": "Título V",
+              "heading": "Conclusión de la investigación preparatoria",
+              "articles": [
+                "342",
+                "343"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "libro-3-sec-2",
+          "kind": "seccion",
+          "label": "Sección II",
+          "heading": "La etapa intermedia",
+          "children": [
+            {
+              "id": "libro-3-sec-2-titulo-1",
+              "kind": "titulo",
+              "label": "Título I",
+              "heading": "El sobreseimiento",
+              "articles": [
+                "344",
+                "345",
+                "346",
+                "347",
+                "348"
+              ]
+            },
+            {
+              "id": "libro-3-sec-2-titulo-2",
+              "kind": "titulo",
+              "label": "Título II",
+              "heading": "La acusación",
+              "articles": [
+                "349",
+                "350",
+                "351",
+                "352"
+              ]
+            },
+            {
+              "id": "libro-3-sec-2-titulo-3",
+              "kind": "titulo",
+              "label": "Título III",
+              "heading": "El auto de enjuiciamiento",
+              "articles": [
+                "353",
+                "354"
+              ]
+            },
+            {
+              "id": "libro-3-sec-2-titulo-4",
+              "kind": "titulo",
+              "label": "Título IV",
+              "heading": "El auto de citación a juicio",
+              "articles": [
+                "355"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "libro-3-sec-3",
+          "kind": "seccion",
+          "label": "Sección III",
+          "heading": "El juzgamiento",
+          "children": [
+            {
+              "id": "libro-3-sec-3-titulo-1",
+              "kind": "titulo",
+              "label": "Título I",
+              "heading": "Preceptos generales",
+              "articles": [
+                "356",
+                "357",
+                "358",
+                "359",
+                "360",
+                "361",
+                "362",
+                "363",
+                "364",
+                "365",
+                "366"
+              ]
+            },
+            {
+              "id": "libro-3-sec-3-titulo-2",
+              "kind": "titulo",
+              "label": "Título II",
+              "heading": "La preparación del debate",
+              "articles": [
+                "367",
+                "368",
+                "369",
+                "370"
+              ]
+            },
+            {
+              "id": "libro-3-sec-3-titulo-3",
+              "kind": "titulo",
+              "label": "Título III",
+              "heading": "El desarrollo del juicio",
+              "articles": [
+                "371",
+                "372",
+                "373",
+                "374"
+              ]
+            },
+            {
+              "id": "libro-3-sec-3-titulo-4",
+              "kind": "titulo",
+              "label": "Título IV",
+              "heading": "La actuación probatoria",
+              "articles": [
+                "375",
+                "376",
+                "377",
+                "378",
+                "379",
+                "380",
+                "381",
+                "382",
+                "383",
+                "384",
+                "385"
+              ]
+            },
+            {
+              "id": "libro-3-sec-3-titulo-5",
+              "kind": "titulo",
+              "label": "Título V",
+              "heading": "Los alegatos finales",
+              "articles": [
+                "386",
+                "387",
+                "388",
+                "389",
+                "390",
+                "391"
+              ]
+            },
+            {
+              "id": "libro-3-sec-3-titulo-6",
+              "kind": "titulo",
+              "label": "Título VI",
+              "heading": "La deliberación y la sentencia",
+              "articles": [
+                "392",
+                "393",
+                "394",
+                "395",
+                "396",
+                "397",
+                "398",
+                "399",
+                "400",
+                "401",
+                "402",
+                "403"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "libro-4",
+      "kind": "libro",
+      "label": "Libro Cuarto",
+      "heading": "La impugnación",
+      "children": [
+        {
+          "id": "libro-4-sec-1",
+          "kind": "seccion",
+          "label": "Sección I",
+          "heading": "Preceptos generales",
+          "articles": [
+            "404",
+            "405",
+            "406",
+            "407",
+            "408",
+            "409",
+            "410",
+            "411",
+            "412"
+          ]
+        },
+        {
+          "id": "libro-4-sec-2",
+          "kind": "seccion",
+          "label": "Sección II",
+          "heading": "Los recursos",
+          "articles": [
+            "413",
+            "414"
+          ]
+        },
+        {
+          "id": "libro-4-sec-3",
+          "kind": "seccion",
+          "label": "Sección III",
+          "heading": "El recurso de reposición",
+          "articles": [
+            "415"
+          ]
+        },
+        {
+          "id": "libro-4-sec-4",
+          "kind": "seccion",
+          "label": "Sección IV",
+          "heading": "El recurso de apelación",
+          "children": [
+            {
+              "id": "libro-4-sec-4-titulo-1",
+              "kind": "titulo",
+              "label": "Título I",
+              "heading": "Preceptos generales",
+              "articles": [
+                "416",
+                "417",
+                "418",
+                "419"
+              ]
+            },
+            {
+              "id": "libro-4-sec-4-titulo-2",
+              "kind": "titulo",
+              "label": "Título II",
+              "heading": "La apelación de autos",
+              "articles": [
+                "420"
+              ]
+            },
+            {
+              "id": "libro-4-sec-4-titulo-3",
+              "kind": "titulo",
+              "label": "Título III",
+              "heading": "La apelación de sentencias",
+              "articles": [
+                "421",
+                "422",
+                "423",
+                "424",
+                "425",
+                "426"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "libro-4-sec-5",
+          "kind": "seccion",
+          "label": "Sección V",
+          "heading": "El recurso de casación",
+          "articles": [
+            "427",
+            "428",
+            "429",
+            "430",
+            "431",
+            "432",
+            "433",
+            "434",
+            "435",
+            "436"
+          ]
+        },
+        {
+          "id": "libro-4-sec-6",
+          "kind": "seccion",
+          "label": "Sección VI",
+          "heading": "El recurso de queja",
+          "articles": [
+            "437",
+            "438"
+          ]
+        },
+        {
+          "id": "libro-4-sec-7",
+          "kind": "seccion",
+          "label": "Sección VII",
+          "heading": "La acción de revisión",
+          "articles": [
+            "439",
+            "440",
+            "441",
+            "442",
+            "443",
+            "444",
+            "445"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "libro-5",
+      "kind": "libro",
+      "label": "Libro Quinto",
+      "heading": "Los procesos especiales",
+      "children": [
+        {
+          "id": "libro-5-sec-1",
+          "kind": "seccion",
+          "label": "Sección I",
+          "heading": "El proceso inmediato",
+          "articles": [
+            "446",
+            "447",
+            "448"
+          ]
+        },
+        {
+          "id": "libro-5-sec-2",
+          "kind": "seccion",
+          "label": "Sección II",
+          "heading": "El proceso por razón de la función pública",
+          "children": [
+            {
+              "id": "libro-5-sec-2-titulo-1",
+              "kind": "titulo",
+              "label": "Título I",
+              "heading": "El proceso por delitos de función atribuidos a altos funcionarios públicos",
+              "articles": [
+                "449",
+                "450",
+                "451"
+              ]
+            },
+            {
+              "id": "libro-5-sec-2-titulo-2",
+              "kind": "titulo",
+              "label": "Título II",
+              "heading": "El proceso por delitos comunes atribuidos a congresistas y otros altos funcionarios",
+              "articles": [
+                "452",
+                "453"
+              ]
+            },
+            {
+              "id": "libro-5-sec-2-titulo-3",
+              "kind": "titulo",
+              "label": "Título III",
+              "heading": "El proceso por delitos de función atribuidos a otros funcionarios públicos",
+              "articles": [
+                "454",
+                "455"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "libro-5-sec-3",
+          "kind": "seccion",
+          "label": "Sección III",
+          "heading": "El proceso de seguridad",
+          "articles": [
+            "456",
+            "457",
+            "458"
+          ]
+        },
+        {
+          "id": "libro-5-sec-4",
+          "kind": "seccion",
+          "label": "Sección IV",
+          "heading": "Proceso por delito de ejercicio privado de la acción penal",
+          "articles": [
+            "459",
+            "460",
+            "461",
+            "462",
+            "463",
+            "464",
+            "465",
+            "466",
+            "467"
+          ]
+        },
+        {
+          "id": "libro-5-sec-5",
+          "kind": "seccion",
+          "label": "Sección V",
+          "heading": "El proceso de terminación anticipada",
+          "articles": [
+            "468",
+            "469",
+            "470",
+            "471"
+          ]
+        },
+        {
+          "id": "libro-5-sec-6",
+          "kind": "seccion",
+          "label": "Sección VI",
+          "heading": "Proceso por colaboración eficaz",
+          "articles": [
+            "472",
+            "473",
+            "473-a",
+            "474",
+            "475",
+            "476",
+            "476-a",
+            "477",
+            "478",
+            "479",
+            "480",
+            "481",
+            "481-a"
+          ]
+        },
+        {
+          "id": "libro-5-sec-7",
+          "kind": "seccion",
+          "label": "Sección VII",
+          "heading": "El proceso por faltas",
+          "articles": [
+            "482",
+            "483",
+            "484",
+            "485",
+            "486",
+            "487"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "libro-6",
+      "kind": "libro",
+      "label": "Libro Sexto",
+      "heading": "La ejecución y las costas",
+      "children": [
+        {
+          "id": "libro-6-sec-1",
+          "kind": "seccion",
+          "label": "Sección I",
+          "heading": "La ejecución de la sentencia",
+          "articles": [
+            "488",
+            "489",
+            "490",
+            "491",
+            "492",
+            "493",
+            "494",
+            "495",
+            "496"
+          ]
+        },
+        {
+          "id": "libro-6-sec-2",
+          "kind": "seccion",
+          "label": "Sección II",
+          "heading": "Las costas",
+          "articles": [
+            "497",
+            "498",
+            "499",
+            "500",
+            "501",
+            "502",
+            "503",
+            "504",
+            "505",
+            "506",
+            "507"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "libro-7",
+      "kind": "libro",
+      "label": "Libro Séptimo",
+      "heading": "La cooperación judicial internacional",
+      "children": [
+        {
+          "id": "libro-7-sec-1",
+          "kind": "seccion",
+          "label": "Sección I",
+          "heading": "Preceptos generales",
+          "articles": [
+            "508",
+            "509",
+            "510",
+            "511",
+            "512",
+            "512-a"
+          ]
+        },
+        {
+          "id": "libro-7-sec-2",
+          "kind": "seccion",
+          "label": "Sección II",
+          "heading": "La extradición",
+          "children": [
+            {
+              "id": "libro-7-sec-2-titulo-1",
+              "kind": "titulo",
+              "label": "Título I",
+              "heading": "Condiciones generales",
+              "articles": [
+                "513",
+                "514",
+                "515"
+              ]
+            },
+            {
+              "id": "libro-7-sec-2-titulo-2",
+              "kind": "titulo",
+              "label": "Título II",
+              "heading": "La extradición pasiva",
+              "articles": [
+                "516",
+                "517",
+                "518",
+                "519",
+                "520",
+                "521",
+                "521-a",
+                "521-b",
+                "521-c",
+                "522",
+                "523",
+                "523-a",
+                "523-b",
+                "524"
+              ]
+            },
+            {
+              "id": "libro-7-sec-2-titulo-3",
+              "kind": "titulo",
+              "label": "Título III",
+              "heading": "La extradición activa",
+              "articles": [
+                "525",
+                "526",
+                "527"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "libro-7-sec-3",
+          "kind": "seccion",
+          "label": "Sección III",
+          "heading": "La asistencia judicial internacional",
+          "articles": [
+            "528",
+            "529",
+            "530",
+            "531",
+            "532",
+            "533",
+            "534",
+            "535",
+            "536",
+            "537"
+          ]
+        },
+        {
+          "id": "libro-7-sec-4",
+          "kind": "seccion",
+          "label": "Sección IV",
+          "heading": "Las diligencias en el exterior",
+          "articles": [
+            "538",
+            "539"
+          ]
+        },
+        {
+          "id": "libro-7-sec-5",
+          "kind": "seccion",
+          "label": "Sección V",
+          "heading": "El cumplimiento de condenas",
+          "children": [
+            {
+              "id": "libro-7-sec-5-titulo-1",
+              "kind": "titulo",
+              "label": "Título I",
+              "heading": "Las penas y las medidas privativas de libertad efectivas",
+              "articles": [
+                "540",
+                "541",
+                "542",
+                "543",
+                "544",
+                "544-a"
+              ]
+            },
+            {
+              "id": "libro-7-sec-5-titulo-2",
+              "kind": "titulo",
+              "label": "Título II",
+              "heading": "Las otras penas y medidas de seguridad",
+              "articles": [
+                "545",
+                "546",
+                "547",
+                "548",
+                "549"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "libro-7-sec-6",
+          "kind": "seccion",
+          "label": "Sección VI",
+          "heading": "La entrega vigilada",
+          "articles": [
+            "550",
+            "551",
+            "552",
+            "553"
+          ]
+        },
+        {
+          "id": "libro-7-sec-7",
+          "kind": "seccion",
+          "label": "Sección VII",
+          "heading": "Cooperación con la Corte Penal Internacional",
+          "children": [
+            {
+              "id": "libro-7-sec-7-titulo-1",
+              "kind": "titulo",
+              "label": "Título I",
+              "heading": "Aspectos generales",
+              "articles": [
+                "554",
+                "555",
+                "556"
+              ]
+            },
+            {
+              "id": "libro-7-sec-7-titulo-2",
+              "kind": "titulo",
+              "label": "Título II",
+              "heading": "La detención y entrega de personas y la detención provisional",
+              "articles": [
+                "557",
+                "558",
+                "559",
+                "560",
+                "561"
+              ]
+            },
+            {
+              "id": "libro-7-sec-7-titulo-3",
+              "kind": "titulo",
+              "label": "Título III",
+              "heading": "Los demás actos de cooperación",
+              "articles": [
+                "562",
+                "563",
+                "564"
+              ]
+            },
+            {
+              "id": "libro-7-sec-7-titulo-4",
+              "kind": "titulo",
+              "label": "Título IV",
+              "heading": "La ejecución de la pena",
+              "articles": [
+                "565",
+                "566"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "disposiciones-finales",
+      "kind": "disposiciones",
+      "heading": "Disposiciones finales",
+      "disposiciones": [
+        "disposicion-final-1",
+        "disposicion-final-2",
+        "disposicion-final-3",
+        "disposicion-final-4",
+        "disposicion-final-5",
+        "disposicion-final-6"
+      ]
+    },
+    {
+      "id": "disposiciones-modificatorias",
+      "kind": "disposiciones",
+      "heading": "Disposiciones modificatorias y derogatorias",
+      "disposiciones": [
+        "disposicion-modificatoria-1",
+        "disposicion-modificatoria-2",
+        "disposicion-modificatoria-3"
+      ]
+    }
+  ]
+}

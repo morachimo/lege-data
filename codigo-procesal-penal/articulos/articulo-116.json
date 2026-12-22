@@ -1,0 +1,36 @@
+{
+  "id": "art-116",
+  "label": "Artículo 116",
+  "heading": {
+    "text": "Lugar",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-116-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Las actuaciones procesales se realizarán en el Despacho del Fiscal o del Juez, según el caso."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-116-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. No obstante ello, el Fiscal o el Juez podrán constituirse en cualquier lugar del territorio nacional, cuando resulte indispensable, y no sea imposible o de muy difícil consecución, conocer directamente elementos de convicción decisivos en una causa bajo su conocimiento."
+          ]
+        }
+      ]
+    }
+  ]
+}

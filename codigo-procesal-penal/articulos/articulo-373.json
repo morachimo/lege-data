@@ -1,0 +1,49 @@
+{
+  "id": "art-373",
+  "label": "Artículo 373",
+  "heading": {
+    "text": "Solicitud de nueva prueba",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-373-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Culminado el trámite anterior, si se dispone la continuación del juicio, las partes pueden ofrecer nuevos medios de prueba. Sólo se admitirán aquellos que las partes han tenido conocimiento con posterioridad a la audiencia de control de la acusación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-373-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Excepcionalmente, las partes podrán reiterar el ofrecimiento de medios de prueba inadmitidos en la audiencia de control, para lo cual se requiere especial argumentación de las partes. El Juez decidirá en ese mismo acto, previo traslado del pedido a las demás partes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-373-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. La resolución no es recurrible."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "id": "art-288",
+  "label": "Artículo 288",
+  "heading": {
+    "text": "Las restricciones",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "2004-07-29",
+      "norm": "original",
+      "text": [
+        "Las restricciones que el Juez puede imponer son las siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-288-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. La obligación de someterse al cuidado y vigilancia de una persona o institución determinada, quién informará periódicamente en los plazos designados."
+          ]
+        },
+        {
+          "from": "2015-09-26",
+          "norm": "dleg-1229",
+          "text": [
+            "1. La obligación de someterse al cuidado y vigilancia de una persona o institución determinada, quien informará periódicamente en los plazos designados."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-288-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. La obligación de no ausentarse de la localidad en que reside, de no concurrir a determinados lugares, o de presentarse a la autoridad en los días que se le fijen."
+          ]
+        },
+        {
+          "from": "2024-10-11",
+          "norm": "ley-32130",
+          "text": [
+            "2. La obligación de no ausentarse de la localidad en que reside, de no concurrir a determinados lugares, o de presentarse a la autoridad en los días que se le fijen. El Juez concede, en todos los casos, el permiso de desplazamiento al imputado cuando cumpla los siguientes requisitos:",
+            "a) Solicitar por escrito el permiso.",
+            "b) Especificar los motivos que justifican el desplazamiento.",
+            "c) Especificar el tiempo y el lugar o los lugares donde se va a desplazar.",
+            "El Juez, bajo responsabilidad, resuelve el pedido en un plazo no mayor de tres días hábiles, debiendo notificar dicha decisión a la comisaría más cercana del lugar a donde se desplazará el imputado.",
+            "La Policía Nacional es responsable del cuidado y vigilancia del imputado, debiendo informar al Juez competente de forma continua durante el periodo que dure el permiso de desplazamiento."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-288-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. La prohibición de comunicarse con personas determinadas, siempre que no afecte el derecho de defensa."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-288-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "4. La prestación de una caución económica, si las posibilidades del imputado lo permiten. La caución podrá ser sustituida por una fianza personal idónea y suficiente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-288-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2015-09-26",
+          "norm": "dleg-1229",
+          "text": [
+            "5. La vigilancia electrónica personal, de conformidad a la ley de la materia y su reglamento, la que se cumplirá de la siguiente forma:",
+            "a) La ejecución se realizará en el domicilio o lugar que señale el imputado, a partir del cual se determinará su radio de acción, itinerario de desplazamiento y tránsito.",
+            "b) El imputado estará sujeto a vigilancia electrónica personal para cuyo cumplimiento el juez fijará las reglas de conducta que prevé la ley, así como todas aquellas reglas que consideren necesarias a fin de asegurar la idoneidad del mecanismo de control.",
+            "c) El imputado que no haya sido anteriormente sujeto de sentencia condenatoria por delito doloso podrá acceder a la vigilancia electrónica personal. Se dará prioridad a:",
+            "i. Los mayores de 65 años."
+          ]
+        },
+        {
+          "from": "2020-06-05",
+          "norm": "dleg-1514",
+          "text": [],
+          "note": "El Decreto Legislativo 1514 suprimió este inciso."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-288-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2015-09-26",
+        "norm": "dleg-1229",
+        "text": [
+          "ii. Los que sufren de enfermedad grave, acreditada con pericia médico legal.",
+          "iii. Los que adolezcan de discapacidad física o permanente que afecte sensiblemente su capacidad de desplazamiento.",
+          "iv. Las mujeres gestantes dentro del tercer trimestre del proceso de gestación. Igual tratamiento tendrán durante los doce meses siguientes a las fecha de nacimiento.",
+          "v. La madre que sea cabeza de familia con hijo menor o con hijo o cónyuge que sufra de discapacidad permanente, siempre y cuando haya estado bajo su cuidado. En ausencia de ella, el padre que se encuentre en las mismas circunstancias tendrá el mismo tratamiento.",
+          "d) El imputado deberá previamente acreditar las condiciones de vida personal laboral, familiar y social con un informe social y pericia psicológica."
+        ]
+      },
+      {
+        "from": "2020-06-05",
+        "norm": "dleg-1514",
+        "text": [],
+        "note": "El Decreto Legislativo 1514 suprimió este párrafo."
+      }
+    ]
+  }
+}

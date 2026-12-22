@@ -1,0 +1,49 @@
+{
+  "id": "art-212",
+  "label": "Artículo 212",
+  "heading": {
+    "text": "Examen corporal de otras personas",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-212-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Otras personas no inculpadas también pueden ser examinadas sin su consentimiento, sólo en consideración de testigos, siempre que deba ser constatado, para el esclarecimiento de los hechos, si se encuentra en su cuerpo determinada huella o secuela del delito."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-212-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. En otras personas no inculpadas, los exámenes para la constatación de descendencia y la extracción de análisis sanguíneos sin el consentimiento del examinado son admisibles si no cabe temer ningún daño para su salud y la medida es indispensable para la averiguación de la verdad. Los exámenes y la extracción de análisis sanguíneos sólo pueden ser efectuados por un médico."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-212-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. Los exámenes o extracciones de análisis sanguíneos pueden ser rehusados por los mismos motivos que el testimonio. Si se trata de menores de edad o incapaces, decide su representante legal, salvo que esté inhabilitado para hacerlo por ser imputado en el delito, en cuyo caso decide el Juez."
+          ]
+        }
+      ]
+    }
+  ]
+}

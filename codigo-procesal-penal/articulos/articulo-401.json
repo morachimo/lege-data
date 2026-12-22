@@ -1,0 +1,63 @@
+{
+  "id": "art-401",
+  "label": "Artículo 401",
+  "heading": {
+    "text": "Recurso de apelación",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-401-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Al concluir la lectura de la sentencia, el Juzgador preguntará a quien corresponda si interpone recurso de apelación. No es necesario que en ese acto fundamente el recurso. También puede reservarse la decisión de impugnación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-401-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Para los acusados no concurrentes a la audiencia, el plazo empieza a correr desde el día siguiente de la notificación en su domicilio procesal."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-401-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. Rige en lo pertinente lo dispuesto en el artículo 405."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-401-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2017-03-30",
+          "norm": "dleg-1307",
+          "text": [
+            "4. Si se trata de una sentencia emitida conforme a lo previsto en el artículo 448, el recurso se interpondrá en el mismo acto de lectura. No es necesario su formalización por escrito. En caso el acusado no concurra a la audiencia de lectura, rige el literal c) del inciso 1 del artículo 414. La Sala Penal Superior, recibido el cuaderno de apelación, comunicará a las partes que pueden ofrecer medios probatorios en el plazo de tres (3) días."
+          ],
+          "note": "El decreto entró en vigencia a los 90 días de su publicación."
+        }
+      ]
+    }
+  ]
+}

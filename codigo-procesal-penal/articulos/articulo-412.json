@@ -1,0 +1,36 @@
+{
+  "id": "art-412",
+  "label": "Artículo 412",
+  "heading": {
+    "text": "Ejecución provisional",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-412-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Salvo disposición contraría de la Ley, la resolución impugnada mediante recurso se ejecuta provisionalmente, dictando las disposiciones pertinentes si el caso lo requiere."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-412-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Las impugnaciones contra las sentencias y demás resoluciones que dispongan la libertad del imputado no podrán tener efecto suspensivo."
+          ]
+        }
+      ]
+    }
+  ]
+}

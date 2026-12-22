@@ -1,0 +1,72 @@
+{
+  "id": "art-272",
+  "label": "Artículo 272",
+  "heading": {
+    "text": "Duración",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-272-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. La prisión preventiva no durará más de nueve meses."
+          ]
+        },
+        {
+          "from": "2017-03-30",
+          "norm": "dleg-1307",
+          "text": [
+            "1. La prisión preventiva no durará más de nueve (9) meses."
+          ],
+          "note": "El decreto entró en vigencia a los 90 días de su publicación."
+        }
+      ]
+    },
+    {
+      "id": "art-272-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Tratándose de procesos complejos, el plazo límite de la prisión preventiva no durará más de dieciocho meses."
+          ]
+        },
+        {
+          "from": "2017-03-30",
+          "norm": "dleg-1307",
+          "text": [
+            "2. Tratándose de procesos complejos, el plazo límite de la prisión preventiva no durará más de dieciocho (18) meses."
+          ],
+          "note": "El decreto entró en vigencia a los 90 días de su publicación."
+        }
+      ]
+    },
+    {
+      "id": "art-272-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2017-03-30",
+          "norm": "dleg-1307",
+          "text": [
+            "3. Para los procesos de criminalidad organizada, el plazo de la prisión preventiva no durará más de treinta y seis (36) meses."
+          ],
+          "note": "El decreto entró en vigencia a los 90 días de su publicación."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Este artículo rige en todo el país desde el 22 de noviembre de 2015 (Decreto Legislativo 1206). El resto del Código entró en vigencia por etapas."
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "id": "art-181",
+  "label": "Artículo 181",
+  "heading": {
+    "text": "Proxenetismo",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-04-09",
+      "norm": "original",
+      "text": [
+        "El que compromete, seduce, o sustrae a una persona para entregarla a otro con el objeto de practicar relaciones sexuales, o el que la entrega con este fin, será reprimido con pena privativa de libertad no menor de dos ni mayor de cinco años.",
+        "La pena será no menor de cinco ni mayor de doce años, cuando:"
+      ]
+    },
+    {
+      "from": "2004-06-09",
+      "norm": "ley-28251",
+      "text": [
+        "El que compromete, seduce, o sustrae a una persona para entregarla a otro con el objeto de tener acceso carnal, será reprimido con pena privativa de libertad no menor de tres ni mayor de seis años.",
+        "La pena será no menor de seis ni mayor de doce años, cuando:"
+      ]
+    },
+    {
+      "from": "2019-06-19",
+      "norm": "ley-30963",
+      "text": [
+        "El que dirige o gestiona la prostitución de otra persona será reprimido con pena privativa de libertad no menor de cuatro ni mayor de seis años.",
+        "La pena será no menor de seis ni mayor de doce años, cuando:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-181-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "1. La víctima tiene menos de dieciocho años de edad."
+          ]
+        },
+        {
+          "from": "2004-06-09",
+          "norm": "ley-28251",
+          "text": [
+            "1. La víctima tiene menos de dieciocho años."
+          ]
+        },
+        {
+          "from": "2019-06-19",
+          "norm": "ley-30963",
+          "text": [
+            "1. El agente cometa el delito en el ámbito del turismo, en el marco de la actividad de una persona jurídica o en el contexto de cualquier actividad económica."
+          ],
+          "status": "replaced",
+          "note": "La nueva redacción trata otra materia o es distinta de principio a fin, por eso no se compara con la anterior."
+        }
+      ]
+    },
+    {
+      "id": "art-181-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "2. El agente emplea violencia, amenaza, abuso de autoridad u otro medio de coerción."
+          ]
+        },
+        {
+          "from": "2019-06-19",
+          "norm": "ley-30963",
+          "text": [
+            "2. El agente sea ascendiente o descendiente por consanguinidad, adopción o por afinidad, pariente colateral hasta el cuarto grado de consanguinidad o adopción o segundo grado de afinidad; cónyuge, excónyuge, conviviente, exconviviente o tenga hijos en común con la víctima o habite en el mismo domicilio de la víctima, siempre que no medien relaciones contractuales o laborales."
+          ],
+          "status": "replaced",
+          "note": "La nueva redacción trata otra materia o es distinta de principio a fin, por eso no se compara con la anterior."
+        }
+      ]
+    },
+    {
+      "id": "art-181-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "3. La víctima es cónyuge, concubina, descendiente, hijo adoptivo, hijo de su cónyuge o de su concubina, o si está a su cuidado."
+          ]
+        },
+        {
+          "from": "2019-06-19",
+          "norm": "ley-30963",
+          "text": [
+            "3. El proxenetismo sea un medio de subsistencia del agente."
+          ],
+          "status": "replaced",
+          "note": "La nueva redacción trata otra materia o es distinta de principio a fin, por eso no se compara con la anterior."
+        }
+      ]
+    },
+    {
+      "id": "art-181-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "4. La víctima es entregada a un proxeneta."
+          ]
+        },
+        {
+          "from": "2004-06-09",
+          "norm": "ley-28251",
+          "text": [
+            "4. Si el agente actúa como integrante de una organización delictiva o banda."
+          ],
+          "status": "replaced",
+          "note": "El contenido anterior de este inciso pasó al inciso 5."
+        },
+        {
+          "from": "2014-07-01",
+          "norm": "ley-30077",
+          "text": [
+            "4. El agente actúa como integrante de una organización criminal."
+          ],
+          "note": "La ley entró en vigencia el 1 de julio de 2014."
+        },
+        {
+          "from": "2019-06-19",
+          "norm": "ley-30963",
+          "text": [
+            "4. La víctima esté en situación de abandono o extrema necesidad económica."
+          ],
+          "status": "replaced",
+          "note": "La nueva redacción trata otra materia o es distinta de principio a fin, por eso no se compara con la anterior."
+        }
+      ]
+    },
+    {
+      "id": "art-181-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2004-06-09",
+          "norm": "ley-28251",
+          "text": [
+            "5. La víctima es entregada a un proxeneta."
+          ]
+        },
+        {
+          "from": "2019-06-19",
+          "norm": "ley-30963",
+          "text": [
+            "5. Exista pluralidad de personas en prostitución."
+          ],
+          "status": "replaced",
+          "note": "La nueva redacción trata otra materia o es distinta de principio a fin, por eso no se compara con la anterior."
+        }
+      ]
+    },
+    {
+      "id": "art-181-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "2019-06-19",
+          "norm": "ley-30963",
+          "text": [
+            "6. La persona en prostitución tenga discapacidad, sea adulta mayor, padezca de una enfermedad grave, pertenezca a un pueblo indígena u originario o presente cualquier situación de vulnerabilidad."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-181-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "2019-06-19",
+          "norm": "ley-30963",
+          "text": [
+            "7. Se produzca una lesión grave o se ponga en peligro inminente la vida o la salud de la persona en prostitución."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-181-inc-8",
+      "label": "Inciso 8",
+      "versions": [
+        {
+          "from": "2019-06-19",
+          "norm": "ley-30963",
+          "text": [
+            "8. El agente actúe como integrante de una banda u organización criminal."
+          ]
+        }
+      ]
+    }
+  ]
+}

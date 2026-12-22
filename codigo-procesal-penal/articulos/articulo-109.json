@@ -1,0 +1,36 @@
+{
+  "id": "art-109",
+  "label": "Artículo 109",
+  "heading": {
+    "text": "Facultades del querellante particular",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-109-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. El querellante particular está facultado para participar en todas las diligencias del proceso, ofrecer prueba de cargo sobre la culpabilidad y la reparación civil, interponer recursos impugnatorios referidos al objeto penal y civil del proceso, y cuantos medios de defensa y requerimientos en salvaguarda de su derecho."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-109-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. El querellante particular podrá intervenir en el procedimiento a través de un apoderado designado especialmente a este efecto. Esta designación no lo exime de declarar en el proceso."
+          ]
+        }
+      ]
+    }
+  ]
+}

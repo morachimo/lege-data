@@ -1,0 +1,198 @@
+{
+  "id": "art-84",
+  "label": "Artículo 84",
+  "heading": {
+    "text": "Derechos del Abogado Defensor",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "2004-07-29",
+      "norm": "original",
+      "text": [
+        "El Abogado Defensor goza de todos los derechos que la Ley le confiere para el ejercicio de su profesión, especialmente de los siguientes:"
+      ]
+    },
+    {
+      "from": "2013-08-20",
+      "norm": "ley-30076",
+      "text": [
+        "El abogado defensor goza de todos los derechos que la ley le confiere para el ejercicio de su profesión, especialmente de los siguientes:"
+      ],
+      "heading": "Derechos y deberes del abogado defensor"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-84-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Prestar asesoramiento desde que su patrocinado fuere citado o detenido por la autoridad policial."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-84-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Interrogar directamente a su defendido, así como a los demás procesados, testigos y peritos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-84-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. Recurrir a la asistencia reservada de un experto en ciencia, técnica o arte durante el desarrollo de una diligencia, siempre que sus conocimientos sean requeridos para mejor defender. El asistente deberá abstenerse de intervenir de manera directa."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-84-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "4. Participar en todas las diligencias, excepto en la declaración prestada durante la etapa de Investigación por el imputado que no defienda."
+          ]
+        },
+        {
+          "from": "2013-08-20",
+          "norm": "ley-30076",
+          "text": [
+            "4. Participar en todas las diligencias, excepto en la declaración prestada durante la etapa de investigación por el imputado que no defienda."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-84-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "5. Aportar los medios de investigación y de prueba que estime pertinentes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-84-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "6. Presentar peticiones orales o escritas para asuntos de simple trámite."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-84-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "7. Tener acceso al expediente fiscal y judicial para informarse del proceso, sin más limitación que la prevista en la Ley, así como a obtener copia simple de las actuaciones en cualquier estado o grado del procedimiento."
+          ]
+        },
+        {
+          "from": "2013-08-20",
+          "norm": "ley-30076",
+          "text": [
+            "7. Tener acceso a los expedientes fiscal y judicial para informarse del proceso, sin más limitación que la prevista en la ley, así como a obtener copia simple de las actuaciones en cualquier estado o grado del procedimiento."
+          ]
+        },
+        {
+          "from": "2024-10-11",
+          "norm": "ley-32130",
+          "text": [
+            "7. Tener acceso en todo el desarrollo del proceso a los documentos de ámbito policial y a los expedientes de ámbito fiscal y judicial para informarse del proceso, sin más limitación que la prevista en la ley, así como a obtener copia simple de las actuaciones en cualquier estado o grado del procedimiento."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-84-inc-8",
+      "label": "Inciso 8",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "8. Ingresar a los establecimientos penales y dependencias policiales, previa identificación, para entrevistarse con su patrocinado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-84-inc-9",
+      "label": "Inciso 9",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "9. Expresarse con amplia libertad en el curso de la defensa, oralmente y por escrito, siempre que no se ofenda el honor de las personas, ya sean naturales o jurídicas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-84-inc-10",
+      "label": "Inciso 10",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "10. Interponer cuestiones previas, cuestiones prejudiciales, excepciones, recursos impugnatorios y los demás medios de defensa permitidos por la Ley."
+          ]
+        },
+        {
+          "from": "2013-08-20",
+          "norm": "ley-30076",
+          "text": [
+            "10. Interponer cuestiones previas, cuestiones prejudiciales, excepciones, recursos impugnatorios y los demás medios de defensa permitidos por la ley."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-84-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2013-08-20",
+        "norm": "ley-30076",
+        "text": [
+          "El abogado defensor está prohibido de recurrir al uso de mecanismos dilatorios que entorpezcan el correcto funcionamiento de la administración de justicia."
+        ]
+      }
+    ]
+  }
+}

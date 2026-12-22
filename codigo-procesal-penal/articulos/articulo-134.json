@@ -1,0 +1,36 @@
+{
+  "id": "art-134",
+  "label": "Artículo 134",
+  "heading": {
+    "text": "Contenido del Expediente Fiscal",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-134-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. El Fiscal, con motivo de su actuación procesal, abrirá un expediente para la documentación de las actuaciones de la investigación. Contendrá la denuncia, el Informe Policial de ser el caso, las diligencias de investigación que hubiera realizado o dispuesto ejecutar, los documentos obtenidos, los dictámenes periciales realizados, las actas y las disposiciones y providencias dictadas, los requerimientos formulados, las resoluciones emitidas por el Juez de la Investigación Preparatoria, así como toda documentación útil a los fines de la investigación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-134-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. El Fiscal de la Nación reglamentará todo lo relacionado con la formación, custodia, conservación, traslado, recomposición y archivo de las actuaciones del Ministerio Público en su función de investigación del delito. Podrá disponer la utilización de los sistemas tecnológicos que se consideren necesarios para el registro, archivo, copia, transcripción y seguridad del expediente."
+          ]
+        }
+      ]
+    }
+  ]
+}

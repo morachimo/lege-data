@@ -1,0 +1,45 @@
+{
+  "id": "disposicion-modificatoria-3",
+  "label": "Tercera disposición modificatoria y derogatoria",
+  "heading": {
+    "text": "Disposición Derogatoria",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "2004-07-29",
+      "norm": "original",
+      "text": [
+        "Quedan derogados:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "disposicion-modificatoria-3-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. El Código de Procedimientos Penales, promulgado por Ley Nº 9024 y las demás normas ampliatorias y modificatorias."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "disposicion-modificatoria-3-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. El Código Procesal Penal, aprobado por Decreto Legislativo Nº 638, y las demás normas ampliatorias y modificatorias."
+          ]
+        }
+      ]
+    }
+  ]
+}

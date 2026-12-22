@@ -1,0 +1,36 @@
+{
+  "id": "art-426",
+  "label": "Artículo 426",
+  "heading": {
+    "text": "Nulidad del juicio",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-426-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. En los casos del literal a) del numeral 3) del artículo anterior, no podrán intervenir los jueces que conocieron del juicio anulado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-426-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Si el nuevo juicio se dispuso como consecuencia de un recurso a favor del imputado, en éste no podrá aplicarse una pena superior a la impuesta en el primero."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "art-275",
+  "label": "Artículo 275",
+  "heading": {
+    "text": "Formas agravadas",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-04-09",
+      "norm": "original",
+      "text": [
+        "La pena será privativa de libertad no menor de seis ni mayor de quince años cuando en la comisión del delito previsto en el artículo 273 concurre cualquiera de las siguientes circunstancias:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-275-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "1. Si hay peligro de muerte para las personas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-275-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "2. Si el incendio provoca explosión o destruye bienes de valor científico, histórico, artístico, cultural, religioso, asistencial, militar o de importancia económica."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-275-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "3. Si resultan lesiones graves o muerte y el agente pudo prever estos resultados."
+          ]
+        }
+      ]
+    }
+  ]
+}

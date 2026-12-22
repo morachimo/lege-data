@@ -1,0 +1,49 @@
+{
+  "id": "art-494",
+  "label": "Artículo 494",
+  "heading": {
+    "text": "Incautación y Comiso",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-494-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Cuando en la sentencia se ordene el comiso de algún bien, el Juez de la Investigación Preparatoria, de no estar asegurado judicialmente, dispondrá su aprehensión. A los bienes materia de comiso se le dará el destino que corresponda según su naturaleza, conforme a las normas de la materia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-494-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Los bienes incautados no sujetos a comiso, serán devueltos a quien se le incautaron, inmediatamente después de la firmeza de la sentencia. Si hubieran sido entregados en depósito provisional, se notificará al depositario la entrega definitiva."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-494-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. Los bienes incautados de propiedad del condenado que no fueron objeto de comiso, podrán ser inmediatamente embargados para hacer efectivo el cobro de las costas del proceso y de la responsabilidad pecuniaria y civil declarada en la sentencia."
+          ]
+        }
+      ]
+    }
+  ]
+}

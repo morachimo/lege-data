@@ -1,0 +1,39 @@
+{
+  "id": "art-254",
+  "label": "Artículo 254",
+  "heading": {
+    "text": "Requisitos y trámite del auto judicial",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-254-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Las medidas que el Juez de la Investigación Preparatoria imponga en esos casos requieren resolución judicial especialmente motivada, previa solicitud del sujeto procesal legitimado. A los efectos del trámite rigen los numerales 2) y 4) del artículo 203."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-254-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. El auto judicial deberá contener, bajo sanción de nulidad:",
+            "a) La descripción sumaria del hecho, con la indicación de las normas legales que se consideren transgredidas.",
+            "b) La exposición de las específicas finalidades perseguidas y de los elementos de convicción que justifican en concreto la medida dispuesta, con cita de la norma procesal aplicable.",
+            "c) La fijación del término de duración de la medida, en los supuestos previstos por la Ley, y de los controles y garantías de su correcta ejecución."
+          ]
+        }
+      ]
+    }
+  ]
+}

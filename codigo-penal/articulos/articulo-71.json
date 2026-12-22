@@ -1,0 +1,45 @@
+{
+  "id": "art-71",
+  "label": "Artículo 71",
+  "heading": {
+    "text": "Medidas de seguridad. Clases",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-04-09",
+      "norm": "original",
+      "text": [
+        "Las medidas de seguridad que establece este Código son:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-71-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "1. Internación; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-71-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "2. Tratamiento ambulatorio."
+          ]
+        }
+      ]
+    }
+  ]
+}

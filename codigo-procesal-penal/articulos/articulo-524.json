@@ -1,0 +1,55 @@
+{
+  "id": "art-524",
+  "label": "Artículo 524",
+  "heading": {
+    "text": "Extradición de tránsito",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-524-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. El tránsito de un extraditado de un tercer Estado y el de sus guardas, por el territorio nacional, será permitido, mediante la presentación de copia auténtica del documento que conceda la extradición y de la solicitud correspondiente, salvo si a ello no se opusieren graves motivos de orden público o de derechos humanos. La autorización y, en su caso, la denegación será dispuesta por la Fiscalía de la Nación, en coordinación con los Ministerios de Justicia y de Relaciones Exteriores."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-524-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Si el medio de transporte empleado es el aéreo, la autorización será necesaria solamente cuando tuviere alguna escala prevista en territorio nacional."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-524-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. La denegación del tránsito podrá darse en el caso de entrega del extraditado hecha sin garantías de justicia."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Este artículo rige en todo el país desde el 1 de febrero de 2006 (Ley 28460). El resto del Código entró en vigencia por etapas."
+    }
+  ]
+}

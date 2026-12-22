@@ -1,0 +1,34 @@
+{
+  "id": "art-294",
+  "label": "Artículo 294",
+  "heading": {
+    "text": "Venta de medicinas adulteradas",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-04-09",
+      "norm": "original",
+      "text": [
+        "El que, teniendo autorización para la venta de sustancias medicinales, las entrega en especie, calidad o cantidad no correspondiente a la receta médica o distinta de la declarada o convenida o vencido el plazo que garantiza su buen estado, será reprimido con pena privativa de libertad no menor de uno ni mayor de tres años."
+      ]
+    },
+    {
+      "from": "2005-05-24",
+      "norm": "ley-28513",
+      "text": [
+        "El que, teniendo autorización para la venta de sustancias medicinales, las entrega en especie, calidad o cantidad no correspondiente a la receta médica o distinta de la declarada o convenida, será reprimido con pena privativa de libertad no menor de uno ni mayor de tres años."
+      ],
+      "heading": "Suministro infiel de medicamentos"
+    },
+    {
+      "from": "2011-04-13",
+      "norm": "ley-29675",
+      "text": [
+        "El que teniendo o no autorización para la venta de productos farmacéuticos, dispositivos médicos o productos sanitarios, a sabiendas, los entrega en especie, calidad o cantidad no correspondiente a la receta médica o distinta de la declarada o convenida, será reprimido con pena privativa de libertad no menor de dos ni mayor de cuatro años.",
+        "Lo dispuesto en el párrafo precedente no será aplicable cuando el químico farmacéutico proceda conforme a lo dispuesto en el segundo párrafo del artículo 32 de la Ley 29459, Ley de los Productos Farmacéuticos, Dispositivos Médicos y Productos Sanitarios."
+      ],
+      "heading": "Suministro infiel de productos farmacéuticos, dispositivos médicos o productos sanitarios"
+    }
+  ]
+}

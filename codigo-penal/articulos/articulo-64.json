@@ -1,0 +1,173 @@
+{
+  "id": "art-64",
+  "label": "Artículo 64",
+  "heading": {
+    "text": "Reglas de conducta",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-04-09",
+      "norm": "original",
+      "text": [
+        "El Juez, al disponer la reserva del fallo condenatorio, impondrá las reglas de conducta siguientes:"
+      ]
+    },
+    {
+      "from": "2013-08-20",
+      "norm": "ley-30076",
+      "text": [
+        "Al disponer la reserva del fallo, el juez impone de manera debidamente motivada las siguientes reglas de conducta que resulten aplicables al caso:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-64-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "1. Prohibición de frecuentar determinados lugares;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-64-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "2. Prohibición de ausentarse del lugar donde reside sin autorización del Juez;"
+          ]
+        },
+        {
+          "from": "2013-08-20",
+          "norm": "ley-30076",
+          "text": [
+            "2. Prohibición de ausentarse del lugar donde reside sin autorización del juez;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-64-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "3. Comparecer mensualmente al juzgado, personal y obligatoriamente, para informar y justificar sus actividades;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-64-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "4. Reparar los daños ocasionados por el delito, salvo que demuestre que esté imposibilitado de hacerlo;"
+          ]
+        },
+        {
+          "from": "2013-08-20",
+          "norm": "ley-30076",
+          "text": [
+            "4. Reparar los daños ocasionados por el delito o cumplir con su pago fraccionado, salvo cuando demuestre que está en imposibilidad de hacerlo;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-64-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "5. Que el agente no tenga en su poder objetos susceptibles de facilitar la realización de otro delito; y"
+          ]
+        },
+        {
+          "from": "2013-08-20",
+          "norm": "ley-30076",
+          "text": [
+            "5. Prohibición de poseer objetos susceptibles de facilitar la realización de otro delito;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-64-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "6. Las demás reglas de conducta que el Juez estime convenientes para la rehabilitación social del agente, siempre que no atente contra la dignidad del procesado."
+          ]
+        },
+        {
+          "from": "2013-08-20",
+          "norm": "ley-30076",
+          "text": [
+            "6. Obligación de someterse a un tratamiento de desintoxicación de drogas o alcohol;"
+          ],
+          "status": "replaced",
+          "note": "La nueva redacción trata otra materia o es distinta de principio a fin, por eso no se compara con la anterior."
+        }
+      ]
+    },
+    {
+      "id": "art-64-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "2013-08-20",
+          "norm": "ley-30076",
+          "text": [
+            "7. Obligación de seguir tratamiento o programas laborales o educativos, organizados por la autoridad de ejecución penal o institución competente; o,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-64-inc-8",
+      "label": "Inciso 8",
+      "versions": [
+        {
+          "from": "2013-08-20",
+          "norm": "ley-30076",
+          "text": [
+            "8. Los demás deberes adecuados a la rehabilitación social del agente, siempre que no atenten contra la dignidad del condenado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-64-inc-9",
+      "label": "Inciso 9",
+      "versions": [
+        {
+          "from": "2017-01-08",
+          "norm": "dleg-1351",
+          "text": [
+            "9. Obligación de someterse a un tratamiento psicológico o psiquiátrico."
+          ]
+        }
+      ]
+    }
+  ]
+}

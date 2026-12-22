@@ -1,0 +1,36 @@
+{
+  "id": "art-111",
+  "label": "Artículo 111",
+  "heading": {
+    "text": "Citación a personas que tengan responsabilidad civil",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-111-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Las personas que conjuntamente con el imputado tengan responsabilidad civil por las consecuencias del delito, podrán ser incorporadas como parte en el proceso penal a solicitud del Ministerio Público o del actor civil."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-111-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. La solicitud deberá ser formulada al Juez en la forma y oportunidad prevista en los artículos 100 - 102, con indicación del nombre y domicilio del emplazado y su vínculo jurídico con el imputado."
+          ]
+        }
+      ]
+    }
+  ]
+}

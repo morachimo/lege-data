@@ -1,0 +1,36 @@
+{
+  "id": "art-201",
+  "label": "Artículo 201",
+  "heading": {
+    "text": "Preexistencia y Valorización",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-201-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. En los delitos contra el patrimonio deberá acreditarse la preexistencia de la cosa materia del delito, con cualquier medio de prueba idóneo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-201-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. La valorización de las cosas o bienes o la determinación del importe del perjuicio o daños sufridos, cuando corresponda, se hará pericialmente, salvo que no resulte necesario hacerlo por existir otro medio de prueba idóneo o sea posible una estimación judicial por su simplicidad o evidencia."
+          ]
+        }
+      ]
+    }
+  ]
+}

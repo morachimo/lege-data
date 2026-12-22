@@ -1,0 +1,48 @@
+{
+  "id": "art-344",
+  "label": "Artículo 344",
+  "heading": {
+    "text": "Decisión del Ministerio Público",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-344-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Dispuesta la conclusión de la Investigación Preparatoria, de conformidad con el numeral 1) del artículo 343, el Fiscal decidirá en el plazo de quince días si formula acusación, siempre que exista base suficiente para ello, o si requiere el sobreseimiento de la causa."
+          ]
+        },
+        {
+          "from": "2017-03-30",
+          "norm": "dleg-1307",
+          "text": [
+            "1. Dispuesta la conclusión de la Investigación Preparatoria, de conformidad con el numeral 1) del artículo 343, el Fiscal decidirá en el plazo de quince días si formula acusación, siempre que exista base suficiente para ello, o si requiere el sobreseimiento de la causa. En casos complejos y de criminalidad organizada, el Fiscal decide en el plazo de treinta días, bajo responsabilidad."
+          ],
+          "note": "El decreto entró en vigencia a los 90 días de su publicación."
+        }
+      ]
+    },
+    {
+      "id": "art-344-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. El sobreseimiento procede cuando:",
+            "a) El hecho objeto de la causa no se realizó o no puede atribuírsele al imputado;",
+            "b) El hecho imputado no es típico o concurre una causa de justificación, de inculpabilidad o de no punibilidad;",
+            "c) La acción penal se ha extinguido; y,",
+            "d) No existe razonablemente la posibilidad de incorporar nuevos datos a la investigación y no haya elementos de convicción suficientes para solicitar fundadamente el enjuiciamiento del imputado."
+          ]
+        }
+      ]
+    }
+  ]
+}

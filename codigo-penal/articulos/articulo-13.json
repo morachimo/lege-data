@@ -1,0 +1,65 @@
+{
+  "id": "art-13",
+  "label": "Artículo 13",
+  "heading": {
+    "text": "Omisión impropia",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-04-09",
+      "norm": "original",
+      "text": [
+        "El que omite impedir la realización del hecho punible será sancionado:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-13-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "1.Si tiene el deber moral o jurídico de impedirla o si crea un peligro inminente que fuere propio para producirla; y"
+          ]
+        },
+        {
+          "from": "1996-11-12",
+          "norm": "ley-26682",
+          "text": [
+            "1. Si tiene el deber jurídico de impedirlo o si crea un peligro inminente que fuera propio para producirlo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-13-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "2. Si la omisión corresponde a la realización del tipo penal mediante un hacer."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-13-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1991-04-09",
+        "norm": "original",
+        "text": [
+          "La pena del omiso podrá ser atenuada."
+        ]
+      }
+    ]
+  }
+}

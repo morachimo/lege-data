@@ -1,0 +1,49 @@
+{
+  "id": "art-192",
+  "label": "Artículo 192",
+  "heading": {
+    "text": "Objeto",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-192-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Las diligencias de inspección judicial y reconstrucción son ordenadas por el Juez, o por el Fiscal durante la investigación preparatoria."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-192-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. La inspección tiene por objeto comprobar las huellas y otros efectos materiales que el delito haya dejado en los lugares y cosas o en las personas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-192-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. La reconstrucción del hecho tiene por finalidad verificar si el delito se efectuó, o pudo acontecer, de acuerdo con las declaraciones y demás pruebas actuadas. No se obligará al imputado a intervenir en el acto, que deberá practicarse con la mayor reserva posible."
+          ]
+        }
+      ]
+    }
+  ]
+}

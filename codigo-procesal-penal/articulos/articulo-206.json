@@ -1,0 +1,50 @@
+{
+  "id": "art-206",
+  "label": "Artículo 206",
+  "heading": {
+    "text": "Controles policiales públicos en delitos graves",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-206-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Para el descubrimiento y ubicación de los partícipes en un delito causante de grave alarma social y para la incautación de instrumentos, efectos o pruebas del mismo, la Policía -dando cuenta al Ministerio Público- podrá establecer controles en las vías, lugares o establecimientos públicos, en la medida indispensable a estos fines, al objeto de proceder a la identificación de las personas que transiten o se encuentren en ellos, al registro de los vehículos y al control superficial de los efectos personales, con el fin de comprobar que no se porten sustancias o instrumentos prohibidos o peligrosos."
+          ]
+        },
+        {
+          "from": "2023-12-22",
+          "norm": "dleg-1605",
+          "text": [
+            "1.Para el descubrimiento y ubicación de los partícipes en un delito causante de grave alarma social y para la incautación de instrumentos, efectos o pruebas del mismo, la Policía Nacional -comunicando al Ministerio Público- puede establecer controles en las vías, lugares o establecimientos públicos, en la medida indispensable a estos fines, al objeto de proceder a la identificación de las personas que transiten o se encuentren en ellos, al registro de los vehículos y al control superficial de los efectos personales, con el fin de comprobar que no se porten sustancias o instrumentos prohibidos o peligrosos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-206-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. La Policía abrirá un Libro-Registro de Controles Policiales Públicos. El resultado de las diligencias, con las actas correspondientes, se pondrá de inmediato en conocimiento del Ministerio Público."
+          ]
+        },
+        {
+          "from": "2023-12-22",
+          "norm": "dleg-1605",
+          "text": [
+            "2.La Policía abrirá un Libro-Registro de Controles Policiales Públicos, donde consta el resultado de las diligencias, con las actas correspondientes, las mismas que se pone en conocimiento del Ministerio Público."
+          ]
+        }
+      ]
+    }
+  ]
+}

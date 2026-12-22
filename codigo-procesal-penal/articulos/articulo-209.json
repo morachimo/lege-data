@@ -1,0 +1,50 @@
+{
+  "id": "art-209",
+  "label": "Artículo 209",
+  "heading": {
+    "text": "Retenciones",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-209-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. La Policía, por sí -dando cuenta al Fiscal- o por orden de aquél, cuando resulte necesario que se practique una pesquisa, podrá disponer que durante la diligencia no se ausenten las personas halladas en el lugar o que comparezca cualquier otra."
+          ]
+        },
+        {
+          "from": "2023-12-22",
+          "norm": "dleg-1605",
+          "text": [
+            "1. La Policía, por propia iniciativa, dando cuenta al Fiscal, o por disposición de aquel, cuando resulte necesario que se practique una pesquisa, puede disponer que durante la diligencia no se ausenten las personas halladas en el lugar o que comparezca cualquier otra."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-209-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. La retención sólo podrá durar cuatro horas, luego de lo cual se debe recabar, inmediatamente, orden judicial para extender en el tiempo la presencia de los intervenidos."
+          ]
+        },
+        {
+          "from": "2026-02-13",
+          "norm": "dleg-1735",
+          "text": [
+            "2. La retención podrá durar cuatro (4) horas, excepcionalmente puede ampliarse hasta por el mismo plazo, en casos relacionados con los delitos de sicariato, extorsión, secuestro y criminalidad sistemática, luego de lo cual se debe recabar, inmediatamente, orden judicial para extender en el tiempo la presencia de los intervenidos."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "art-500",
+  "label": "Artículo 500",
+  "heading": {
+    "text": "Fijación de las costas al imputado",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-500-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Las costas serán impuestas al imputado cuando sea declarado culpable, incluso cuando se apliquen los artículos 62 y 68 del Código PenaI. También se impondrán cuando se imponga una medida de seguridad."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-500-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Cuando en una sentencia se pronuncian absoluciones y condenas, se establecerá el porcentaje que asumen el respectivo imputado y el que corresponde a los demás condenados conforme al numeral anterior."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-500-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. Cuando sean varios los condenados por el mismo delito, incluyendo los supuestos de los artículos 62 y 68 del Código Penal y la imposición de medidas de seguridad, responden solidariamente al pago de costas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-500-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "4. Cuando el imputado tenga solvencia económica, deberá pagar al Ministerio de Justicia los servicios del defensor de oficio que se le hubiere designado."
+          ]
+        }
+      ]
+    }
+  ]
+}

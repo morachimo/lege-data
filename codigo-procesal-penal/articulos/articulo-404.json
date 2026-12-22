@@ -1,0 +1,62 @@
+{
+  "id": "art-404",
+  "label": "Artículo 404",
+  "heading": {
+    "text": "Facultad de recurrir",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-404-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Las resoluciones judiciales son impugnables sólo por los medios y en los casos expresamente establecidos por la Ley. Los recursos impugnatorios se interponen ante el juez que emitió la resolución recurrida."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-404-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. El derecho de impugnación corresponde sólo a quien la Ley se lo confiere expresamente. Si la Ley no distingue entre los diversos sujetos procesales, el derecho corresponde a cualquiera de ellos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-404-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. El defensor podrá recurrir directamente en favor de su patrocinado, quien posteriormente si no está conforme podrá desistirse. El desistimiento requiere autorización expresa de abogado defensor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-404-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "4. Los sujetos procesales, cuando tengan derecho de recurrir, podrán adherirse, antes que el expediente se eleve al Juez que corresponda, al recurso interpuesto por cualquiera de ellos, siempre que cumpla con las formalidades de interposición."
+          ]
+        }
+      ]
+    }
+  ]
+}

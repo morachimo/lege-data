@@ -1,0 +1,73 @@
+{
+  "id": "art-525",
+  "label": "Artículo 525",
+  "heading": {
+    "text": "Ámbito e Iniciación",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-525-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. El Poder Ejecutivo del Perú, a instancia de la Sala Penal de la Corte Suprema podrá requerir la extradición de un procesado, acusado o condenado al Estado en que dicha persona se encuentra, siempre que lo permitan los Tratados o, en reciprocidad, la Ley del Estado requerido."
+          ]
+        },
+        {
+          "from": "2016-12-30",
+          "norm": "dleg-1281",
+          "text": [
+            "1. El fiscal o el agraviado puede requerir al juez que conoce del proceso penal la extradición de una persona procesada o condenada que se encuentre en otro Estado."
+          ],
+          "status": "replaced",
+          "note": "La nueva redacción trata otra materia o es distinta de principio a fin, por eso no se compara con la anterior."
+        }
+      ]
+    },
+    {
+      "id": "art-525-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Para dar curso al procedimiento de extradición activa, el Juez de la Investigación Preparatoria o el Juez Penal, según el caso, de oficio o a solicitud de parte, y sin trámite alguno, deberá pronunciarse al respecto. La resolución de requerimiento de extradición activa deberá precisar los hechos objeto de imputación, su calificación legal, la conminación penal, los fundamentos que acreditan la realidad de los hechos delictivos y la vinculación del imputado en los mismos, como autor o partícipe, y, en su caso, la declaración de ausencia o contumacia, así como la orden de detención con fines de extradición. La resolución desestimatoria es apelable ante la Sala Penal Superior, que la resolverá previa audiencia con citación e intervención de las partes que concurran al acto en el plazo de cinco días."
+          ]
+        },
+        {
+          "from": "2016-12-30",
+          "norm": "dleg-1281",
+          "text": [
+            "2. El pedido de extradición procede cuando el delito que se persigue tiene una sanción igual o mayor a dos años de pena privativa de la libertad o si el reclamado tiene por cumplir una pena no menor a un año al momento de presentarse la solicitud; siempre que no sea posible utilizar otros mecanismos tecnológicos y de comunicación para la comparecencia a juicio del reclamado, atendiendo a la gravedad del hecho delictivo o a las condiciones especiales del reclamado."
+          ],
+          "status": "replaced",
+          "note": "La nueva redacción trata otra materia o es distinta de principio a fin, por eso no se compara con la anterior."
+        }
+      ]
+    },
+    {
+      "id": "art-525-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2016-12-30",
+          "norm": "dleg-1281",
+          "text": [
+            "3. Para dar curso al procedimiento de extradición activa, el juez que conoce del proceso penal debe pronunciarse sobre el pedido de extradición. La resolución de requerimiento de extradición activa debe precisar los hechos objeto de imputación, su calificación legal, la conminación penal, los indicios suficientes que vinculen al reclamado como autor o partícipe en los hechos delictivos imputados, y, en su caso, la declaración de ausencia o contumacia, así como la orden de detención con fines de extradición. La resolución desestimatoria es apelable ante la Sala Penal Superior, que resuelve previa audiencia con citación e intervención de las partes que concurran al acto en el plazo de cinco días."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Este artículo rige en todo el país desde el 1 de febrero de 2006 (Ley 28460). El resto del Código entró en vigencia por etapas."
+    }
+  ]
+}

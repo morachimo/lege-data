@@ -1,0 +1,36 @@
+{
+  "id": "art-219",
+  "label": "Artículo 219",
+  "heading": {
+    "text": "Contenido de la resolución",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-219-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. La resolución autoritativa especificará el nombre del Fiscal autorizado, la designación concreta del bien o cosa cuya incautación o exhibición se ordena y, de ser necesario, autorización para obtener copia o fotografía o la filmación o grabación con indicación del sitio en el que tendrá lugar, y el apercibimiento de Ley para el caso de desobediencia al mandato."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-219-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Se aplicará, en lo pertinente, las mismas reglas para la resolución confirmatoria."
+          ]
+        }
+      ]
+    }
+  ]
+}

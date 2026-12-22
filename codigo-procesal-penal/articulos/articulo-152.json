@@ -1,0 +1,39 @@
+{
+  "id": "art-152",
+  "label": "Artículo 152",
+  "heading": {
+    "text": "Convalidación",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-152-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Salvo los casos de defectos absolutos, los vicios quedarán convalidados en los siguientes casos:",
+            "a) Cuando el Ministerio Público o los demás sujetos procesales no hayan solicitado oportunamente su saneamiento;",
+            "b) Cuando quienes tengan derecho a impugnarlo hayan aceptado, expresa o tácitamente, los efectos del acto;",
+            "c) Si, no obstante su irregularidad, el acto ha conseguido su fin respecto de los interesados o si el defecto no ha afectado los derechos y las facultades de los intervinientes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-152-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. El saneamiento no procederá cuando el acto irregular no modifique, de ninguna manera, el desarrollo del proceso ni perjudique la intervención de los interesados."
+          ]
+        }
+      ]
+    }
+  ]
+}

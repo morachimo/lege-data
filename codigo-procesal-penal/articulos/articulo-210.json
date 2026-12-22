@@ -1,0 +1,88 @@
+{
+  "id": "art-210",
+  "label": "Artículo 210",
+  "heading": {
+    "text": "Registro de personas",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-210-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. La Policía, por sí -dando cuenta al Fiscal- o por orden de aquél, cuando existan fundadas razones para considerar que una persona oculta en su cuerpo o ámbito personal bienes relacionados con el delito, procederá a registrarla. Antes de su realización se invitará a la persona a que exhiba y entregue el bien buscado. Si el bien se presenta no se procederá al registro, salvo que se considere útil proceder a fin de completar las investigaciones."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-210-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. El registro se efectuará respetando la dignidad y, dentro de los límites posibles, el pudor de la persona. Corresponderá realizarlo a una persona del mismo sexo del intervenido, salvo que ello importe demora en perjuicio de la investigación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-210-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. El registro puede comprender no sólo las vestimentas que llevare el intervenido, sino también el equipaje o bultos que portare y el vehículo utilizado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-210-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "4. Antes de iniciar el registro se expresará al intervenido las razones de su ejecución, y se le indicará del derecho que tiene de hacerse asistir en ese acto por una persona de su confianza, siempre que ésta se pueda ubicar rápidamente y sea mayor de edad."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-210-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "5. De todo lo acontecido se levantará un acta, que será firmada por todos los concurrentes. Si alguien no lo hiciera, se expondrá la razón."
+          ]
+        },
+        {
+          "from": "2023-12-22",
+          "norm": "dleg-1605",
+          "text": [
+            "5.De todo lo acontecido se levanta un acta, la misma que se redacta en el lugar de los hechos, siempre y cuando las circunstancias del caso lo permitan, de lo contrario se realiza de manera obligatoria en la Comisaría de la jurisdicción. Dicha acta es firmada por todos los intervinientes directos en la respectiva diligencia. Si alguien no lo hiciera, se expone la razón."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "El numeral 4 rige en todo el país desde el 20 de noviembre de 2009 (Ley 29439)."
+    }
+  ]
+}

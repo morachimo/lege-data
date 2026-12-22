@@ -1,0 +1,71 @@
+{
+  "id": "art-481-a",
+  "label": "Artículo 481-A",
+  "heading": {
+    "text": "Utilidad de la información en otros procesos",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-481-a-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2017-03-30",
+          "norm": "dleg-1301",
+          "text": [
+            "1. Los elementos de convicción recabados en las diligencias de corroboración podrán ser empleados para requerir medidas limitativas de derechos o medidas coercitivas en los procesos derivados o conexos al proceso especial de colaboración eficaz."
+          ],
+          "note": "El decreto entró en vigencia a los 90 días de su publicación."
+        }
+      ]
+    },
+    {
+      "id": "art-481-a-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2017-03-30",
+          "norm": "dleg-1301",
+          "text": [
+            "2. La declaración del colaborador también podrá ser empleada para dichos efectos, en cuyo caso se deberá cautelar su identidad, salvaguardando que la información utilizada no permita su identificación. En estos casos, deberá acompañarse de otros elementos de convicción, rigiendo el numeral 2 del artículo 158."
+          ],
+          "note": "El decreto entró en vigencia a los 90 días de su publicación."
+        },
+        {
+          "from": "2024-03-22",
+          "norm": "ley-31990",
+          "text": [
+            "2. La declaración del aspirante a colaborador también podrá ser empleada para dichos efectos, en cuyo caso se deberá cautelar su identidad, salvaguardando que la información utilizada no permita su identificación. En estos casos, deberá acompañarse de otros elementos de convicción del proceso especial por colaboración, rigiendo el numeral 2 del artículo 158."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-481-a-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2024-03-22",
+          "norm": "ley-31990",
+          "text": [
+            "3. Cuando el requerimiento se sustente en varias declaraciones de aspirantes a colaborador eficaz, estas serán valoradas solo si están corroboradas de manera independiente en su propia carpeta Fiscal de colaboración."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-481-a-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2024-03-22",
+          "norm": "ley-31990",
+          "text": [
+            "4. Cuando el requerimiento se sustente en una o más declaraciones de aspirantes a colaborador eficaz o de testigos protegidos, el Fiscal informará de manera reservada al Juez sobre la identidad de dichas personas, a fin de evitar la doble valoración de una misma declaración."
+          ]
+        }
+      ]
+    }
+  ]
+}

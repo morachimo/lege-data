@@ -1,0 +1,166 @@
+{
+  "id": "art-215",
+  "label": "Artículo 215",
+  "heading": {
+    "text": "Modalidades de libramientos indebidos",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-04-09",
+      "norm": "original",
+      "text": [
+        "Será reprimido con pena privativa de la libertad no menor de uno ni mayor de cuatro años, el que gira un cheque, cuando:"
+      ]
+    },
+    {
+      "from": "2000-10-17",
+      "norm": "ley-27287",
+      "text": [
+        "Será reprimido con pena privativa de la libertad no menor de uno ni mayor de cinco años, el que gire, transfiera o cobre un Cheque, en los siguientes casos:"
+      ],
+      "note": "La ley entró en vigencia a los 120 días de su publicación."
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-215-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "1) No tenga provisión de fondos o autorización para sobregirarse."
+          ]
+        },
+        {
+          "from": "2000-10-17",
+          "norm": "ley-27287",
+          "text": [
+            "1) Cuando gire sin tener provisión de fondos suficientes o autorización para sobregirar la cuenta corriente;"
+          ],
+          "note": "La ley entró en vigencia a los 120 días de su publicación."
+        }
+      ]
+    },
+    {
+      "id": "art-215-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "2) Frustra maliciosamente el pago."
+          ]
+        },
+        {
+          "from": "2000-10-17",
+          "norm": "ley-27287",
+          "text": [
+            "2) Cuando frustre maliciosamente por cualquier medio su pago;"
+          ],
+          "status": "replaced",
+          "note": "La nueva redacción trata otra materia o es distinta de principio a fin, por eso no se compara con la anterior. La ley entró en vigencia a los 120 días de su publicación."
+        }
+      ]
+    },
+    {
+      "id": "art-215-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "3) Hace giro en talonario adjunto."
+          ]
+        },
+        {
+          "from": "2000-10-17",
+          "norm": "ley-27287",
+          "text": [
+            "3) Cuando gire a sabiendas que al tiempo de su presentación no podrá ser pagado legalmente;"
+          ],
+          "status": "replaced",
+          "note": "La nueva redacción trata otra materia o es distinta de principio a fin, por eso no se compara con la anterior. La ley entró en vigencia a los 120 días de su publicación."
+        }
+      ]
+    },
+    {
+      "id": "art-215-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "4) Gira a sabiendas que al tiempo de su presentación no podrá ser pagado legalmente."
+          ]
+        },
+        {
+          "from": "2000-10-17",
+          "norm": "ley-27287",
+          "text": [
+            "4) Cuando revoque el cheque durante su plazo legal de presentación a cobro, por causa falsa;"
+          ],
+          "status": "replaced",
+          "note": "La nueva redacción trata otra materia o es distinta de principio a fin, por eso no se compara con la anterior. La ley entró en vigencia a los 120 días de su publicación."
+        }
+      ]
+    },
+    {
+      "id": "art-215-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2000-10-17",
+          "norm": "ley-27287",
+          "text": [
+            "5) Cuando utilice cualquier medio para suplantar al beneficiario o al endosatario, sea en su identidad o firmas; o modifique sus cláusulas, líneas de cruzamiento, o cualquier otro requisito formal del Cheque;"
+          ],
+          "note": "La ley entró en vigencia a los 120 días de su publicación."
+        }
+      ]
+    },
+    {
+      "id": "art-215-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "2000-10-17",
+          "norm": "ley-27287",
+          "text": [
+            "6) Cuando lo endose a sabiendas que no tiene provisión de fondos."
+          ],
+          "note": "La ley entró en vigencia a los 120 días de su publicación."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-215-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1991-04-09",
+        "norm": "original",
+        "text": [
+          "El que endosa el documento a sabiendas que no tiene provisión de fondos, será reprimido con la misma pena.",
+          "En los casos de los incisos 1, 2 y 4 el agente debe ser informado de la falta de pago mediante protesto u otra forma documentada de requerimiento.",
+          "No procede la acción penal, si el agente abona el importe del documento dentro del tercer día hábil a la fecha de requerimiento."
+        ]
+      },
+      {
+        "from": "2000-10-17",
+        "norm": "ley-27287",
+        "text": [
+          "En los casos de los incisos 1) y 6) se requiere del protesto o de la constancia expresa puesta por el banco girado en el mismo documento, señalando el motivo de la falta de pago.",
+          "Con excepción del incisos 4) y 5), no procederá la acción penal, si el agente abona el monto total del Cheque dentro del tercer día hábil de la fecha de requerimiento escrito y fehaciente, sea en forma directa, notarial, judicial o por cualquier otro medio con entrega fehaciente que se curse al girador."
+        ],
+        "note": "La ley entró en vigencia a los 120 días de su publicación."
+      }
+    ]
+  }
+}

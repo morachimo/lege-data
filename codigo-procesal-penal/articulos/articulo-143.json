@@ -1,0 +1,84 @@
+{
+  "id": "art-143",
+  "label": "Artículo 143",
+  "heading": {
+    "text": "Cómputo",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "2004-07-29",
+      "norm": "original",
+      "text": [
+        "Los plazos se computarán:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-143-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Cuando son por horas, desde el instante en que se produjo el acto procesal, incluyendo las horas del día inhábil, salvo expresa disposición contraria de la Ley."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-143-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Cuando son por días, a partir del día siguiente hábil de conocido el mandato o de notificado con él."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-143-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. Sólo se computará los días inhábiles tratándose de medidas coercitivas que afectan la libertad personal y cuando la Ley lo permita."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-143-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "4. Salvo lo dispuesto en el numeral 3) para el caso de medidas coercitivas que afectan la libertad personal, cuando un plazo venza en día inhábil, se prorroga de pleno derecho al día siguiente hábil."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-143-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "5. Los plazos comunes se computarán desde el día siguiente hábil de la última notificación."
+          ]
+        }
+      ]
+    }
+  ]
+}

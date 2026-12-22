@@ -1,0 +1,45 @@
+{
+  "id": "art-192",
+  "label": "Artículo 192",
+  "heading": {
+    "text": "Apropiación irregular",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-04-09",
+      "norm": "original",
+      "text": [
+        "Será reprimido con pena privativa de libertad no mayor de dos años o con limitación de días libres de diez a veinte jornadas, quien realiza cualquiera de las acciones siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-192-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "1. Se apropia de un bien que encuentra perdido o de un tesoro, o de la parte del tesoro correspondiente al propietario del suelo, sin observar las normas del Código Civil."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-192-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "2. Se apropia de un bien ajeno en cuya tenencia haya entrado a consecuencia de un error, caso fortuito o por cualquier otro motivo independiente de su voluntad."
+          ]
+        }
+      ]
+    }
+  ]
+}

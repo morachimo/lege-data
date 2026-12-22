@@ -1,0 +1,77 @@
+{
+  "id": "art-321",
+  "label": "Artículo 321",
+  "heading": {
+    "text": "Finalidad",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-321-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. La Investigación Preparatoria persigue reunir los elementos de convicción, de cargo y de descargo, que permitan al Fiscal decidir si formula o no acusación y, en su caso, al imputado preparar su defensa. Tiene por finalidad determinar si la conducta incriminada es delictuosa, las circunstancias o móviles de la perpetración, la identidad del autor o partícipe y de la víctima, así como la existencia del daño causado."
+          ]
+        },
+        {
+          "from": "2024-10-11",
+          "norm": "ley-32130",
+          "text": [
+            "1. La Investigación Preparatoria persigue reunir los elementos de convicción, de cargo y de descargo, que permitan al Fiscal decidir si formula o no acusación y, en su caso, al imputado preparar su defensa. Tiene por finalidad determinar si la conducta incriminada es delictuosa, las circunstancias o móviles de la perpetración, la identidad del autor o partícipe y de la víctima, así como la existencia del daño causado.",
+            "La Investigación Preparatoria se divide en dos subetapas: la investigación preliminar realizada por la Policía Nacional del Perú con la conducción jurídica del Ministerio Público y la Investigación Preparatoria formalizada dirigida por el Ministerio Público con el apoyo en la realización de diligencias de investigación de la Policía Nacional del Perú."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-321-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. La Policía y sus órganos especializados en criminalística, el Instituto de Medicina Legal, el Sistema Nacional de Control, y los demás organismos técnicos del Estado, están obligados a prestar apoyo al Fiscal. Las Universidades, Institutos Superiores y entidades privadas, de ser el caso y sin perjuicio de la celebración de los convenios correspondientes, están facultadas para proporcionar los informes y los estudios que requiera el Ministerio Público."
+          ]
+        },
+        {
+          "from": "2006-03-23",
+          "norm": "ley-28697",
+          "text": [
+            "2. La Policía Nacional del Perú y sus órganos especializados en criminalística, la Dirección de Policía Contra la Corrupción, el Instituto de Medicina Legal y los demás organismos técnicos del Estado, están obligados a prestar apoyo al Fiscal. Las universidades, institutos superiores y entidades privadas, de ser el caso y sin perjuicio de la celebración de los convenios correspondientes, están facultados para proporcionar los informes y los estudios que requiere el Ministerio Público. La Contraloría General de la República, conforme a sus atribuciones y competencia, a solicitud del Titular del Ministerio Público, podrá prestar el apoyo correspondiente, en el marco de la normativa de control."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-321-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. El Fiscal, mediante una Disposición, y con arreglo a las directivas emanadas de la Fiscalía de la Nación, podrá contar con la asesoría de expertos de entidades públicas y privadas para formar un equipo interdisciplinario de investigación científica para casos específicos, el mismo que actuará bajo su dirección."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-321-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2026-12-16",
+          "norm": "dleg-1757",
+          "text": [
+            "4. En el marco de la investigación preliminar o la investigación preparatoria formalizada se realizan, cuando corresponda, investigaciones financieras a fin de rastrear e identificar bienes, títulos, ingresos y demás activos de una persona natural o jurídica. Dichas acciones, que se realizan en el marco de una investigación penal, se desarrollan en observancia de las garantías constitucionales, y en respeto a los controles judiciales que la ley establece. Asimismo, estas investigaciones son acciones de apoyo técnico para el fiscal y no constituyen un estadio o etapa del proceso penal."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "art-29",
+  "label": "Artículo 29",
+  "heading": {
+    "text": "Duración de la pena privativa de libertad",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-04-09",
+      "norm": "original",
+      "text": [
+        "La pena privativa de libertad tendrá una duración mínima de dos días y una máxima de veinticinco años."
+      ]
+    },
+    {
+      "from": "1992-05-07",
+      "norm": "dl-25475",
+      "text": [
+        "La pena privativa de libertad tendrá una duración mínima de dos días hasta cadena perpetua."
+      ]
+    },
+    {
+      "from": "1994-09-30",
+      "norm": "ley-26360",
+      "text": [
+        "La pena privativa de libertad puede ser temporal o de cadena perpetua. En el primer caso tendrá una duración mínima de 2 días y una máxima de 25 años."
+      ]
+    },
+    {
+      "from": "1998-05-24",
+      "norm": "dleg-895",
+      "text": [
+        "La pena privativa de libertad puede ser temporal o de cadena perpetua. En el primer caso, tendrá una duración mínima de 2 días y una máxima de 35 años"
+      ]
+    },
+    {
+      "from": "2001-11-18",
+      "norm": "tc-00005-2001",
+      "text": [],
+      "note": "El Tribunal Constitucional declaró inconstitucional el Decreto Legislativo 895, que había dado la última redacción de este artículo. El SPIJ no muestra ningún texto entre esta sentencia y el Decreto Legislativo 982, de 2007."
+    },
+    {
+      "from": "2007-07-23",
+      "norm": "dleg-982",
+      "text": [
+        "La pena privativa de libertad puede ser temporal o de cadena perpetua. En el primer caso, tendrá una duración mínima de dos días y una máxima de treinta y cinco años."
+      ],
+      "note": "El Decreto Legislativo 982 volvió a fijar la duración mínima y máxima de la pena."
+    }
+  ]
+}

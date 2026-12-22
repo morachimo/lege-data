@@ -1,0 +1,79 @@
+{
+  "id": "art-78",
+  "label": "Artículo 78",
+  "heading": {
+    "text": "Causales de extinción",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-04-09",
+      "norm": "original",
+      "text": [
+        "La acción penal se extingue:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-78-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "1. Por muerte del imputado, prescripción y amnistía."
+          ]
+        },
+        {
+          "from": "1998-11-25",
+          "norm": "ley-26993",
+          "text": [
+            "1. Por muerte del imputado, prescripción, amnistía y el derecho de gracia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-78-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "2. Por autoridad de cosa juzgada."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-78-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "3. En los casos que sólo proceda la acción privada, ésta se extingue, además de las establecidas en el inciso 1, por desistimiento o transacción; y, en los delitos contra la libertad y el honor sexuales, por matrimonio subsiguiente."
+          ]
+        },
+        {
+          "from": "1997-04-16",
+          "norm": "ley-26770",
+          "text": [
+            "3. En los casos que sólo proceda la acción privada ésta se extingue, además de las establecidas en el inciso 1) por desistimiento o transacción."
+          ]
+        },
+        {
+          "from": "1998-11-25",
+          "norm": "ley-26993",
+          "text": [
+            "3. En los casos que sólo proceda la acción privada, ésta se extingue, además de las establecidas en el numeral 1, por desistimiento o transacción."
+          ]
+        }
+      ]
+    }
+  ]
+}

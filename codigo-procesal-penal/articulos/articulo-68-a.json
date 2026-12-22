@@ -1,0 +1,67 @@
+{
+  "id": "art-68-a",
+  "label": "Artículo 68-A",
+  "heading": {
+    "text": "Operativo de revelación del delito",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-68-a-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2017-03-30",
+          "norm": "dleg-1307",
+          "text": [
+            "1. Ante la inminente perpetración de un delito, durante su comisión o para su esclarecimiento, el Fiscal, en coordinación con la Policía, podrá disponer la realización de un operativo conjunto con la finalidad de identificar y, de ser el caso, detener a sus autores, el que deberá ser perennizado a través del medio idóneo, conforme a las circunstancias del caso."
+          ],
+          "note": "El decreto entró en vigencia a los 90 días de su publicación."
+        },
+        {
+          "from": "2023-12-22",
+          "norm": "dleg-1605",
+          "text": [
+            "1. Ante la inminente perpetración de un delito y durante su comisión, el Fiscal, en coordinación con la Policía, podrá disponer la realización de un operativo con la finalidad de identificar y, de ser el caso, detener a sus presuntos autores, perennizándolo a través del medio idóneo, conforme a las circunstancias del caso. Asimismo, para el esclarecimiento de un evento delictivo dicho operativo debe realizarse de manera conjunta entre el Fiscal y la Policía."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-68-a-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2017-03-30",
+          "norm": "dleg-1307",
+          "text": [
+            "2. Para el operativo el Fiscal podrá disponer la asistencia y participación de otras entidades, siempre que no genere un riesgo de frustración."
+          ],
+          "note": "El decreto entró en vigencia a los 90 días de su publicación."
+        },
+        {
+          "from": "2023-12-22",
+          "norm": "dleg-1605",
+          "text": [
+            "2. En los supuestos en los que se les imposibilite a la Fiscalía estar presente en el operativo de manera inmediata, la Policía debe proceder a ejecutarlo sin su presencia cuando se amenace la vida, la integridad o la libertad personal de la víctima. Sin embargo, debe apersonarse lo más pronto posible al lugar de los hechos a fin de convalidar los actos realizados por la Policía."
+          ],
+          "status": "replaced",
+          "note": "La nueva redacción trata otra materia o es distinta de principio a fin, por eso no se compara con la anterior."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-68-a-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2023-12-22",
+        "norm": "dleg-1605",
+        "text": [
+          "3 Para el operativo el Fiscal podrá disponer la asistencia y participación de otras entidades, siempre que no genere un riesgo para la integridad de los intervinientes y para la realización del operativo."
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "art-257-a",
+  "label": "Artículo 257-A",
+  "heading": {
+    "text": "Formas agravadas",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "2001-12-14",
+      "norm": "ley-27593",
+      "text": [
+        "Será reprimido con pena privativa de libertad no menor de seis años ni mayor de catorce años y con ciento ochenta a trescientos sesenta y cinco días-multa el que comete los delitos establecidos en los Artículos 252, 253, 254, 255 y 257 si concurriera cualquiera de las siguientes circunstancias agravantes:"
+      ]
+    },
+    {
+      "from": "2014-07-01",
+      "norm": "ley-30077",
+      "text": [
+        "Será reprimido con pena privativa de libertad no menor de seis ni mayor de catorce años y con ciento ochenta a trescientos sesenta y cinco días-multa el que comete los delitos establecidos en los artículos 252, 253, 254, 255 y 257, si concurriera cualquiera de las siguientes circunstancias agravantes:"
+      ],
+      "note": "La ley entró en vigencia el 1 de julio de 2014."
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-257-a-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2001-12-14",
+          "norm": "ley-27593",
+          "text": [
+            "1. Si el agente obra como miembro de una asociación delictiva o en calidad de integrante de una banda."
+          ]
+        },
+        {
+          "from": "2014-07-01",
+          "norm": "ley-30077",
+          "text": [
+            "1. Si el agente actúa como integrante de una organización criminal."
+          ],
+          "note": "La ley entró en vigencia el 1 de julio de 2014."
+        }
+      ]
+    },
+    {
+      "id": "art-257-a-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2001-12-14",
+          "norm": "ley-27593",
+          "text": [
+            "2. Si el agente labora o ha laborado en imprentas o talleres gráficos o en la industria metalmecánica y se ha valido de su conocimiento para perpetrar el delito."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-257-a-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2001-12-14",
+          "norm": "ley-27593",
+          "text": [
+            "3. Si el agente labora o ha laborado en el Banco Central de Reserva del Perú y se ha valido de esa circunstancia para obtener información privilegiada, sobre los procesos de fabricación y las medidas de seguridad, claves o marcas secretas de las monedas o billetes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-257-a-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2001-12-14",
+          "norm": "ley-27593",
+          "text": [
+            "4. Si para facilitar la circulación de monedas o billetes falsificados, el agente los mezcla con monedas o billetes genuinos."
+          ]
+        }
+      ]
+    }
+  ]
+}

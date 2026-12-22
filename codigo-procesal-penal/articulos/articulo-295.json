@@ -1,0 +1,36 @@
+{
+  "id": "art-295",
+  "label": "Artículo 295",
+  "heading": {
+    "text": "Solicitud del Fiscal",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-295-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Cuando durante la investigación de un delito sancionado con pena privativa de libertad mayor de tres años resulte indispensable para la indagación de la verdad, el Fiscal podrá solicitar al Juez expida contra el imputado orden de impedimento de salida del país o de la localidad donde domicilia o del lugar que se le fije. Igual petición puede formular respecto del que es considerado testigo importante."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-295-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. El requerimiento será fundamentado y precisará el nombre completo y demás datos necesarios de la persona afectada, e indicará la duración de la medida."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "art-4",
+  "label": "Artículo 4",
+  "heading": {
+    "text": "Excepciones al Principio de Extraterritorialidad",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-04-09",
+      "norm": "original",
+      "text": [
+        "Las disposiciones contenidas en el Artículo 2, incisos 2, 3, 4 y 5, no se aplican:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-4-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "1. Cuando se ha extinguido la acción penal conforme a una u otra legislación;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-4-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "2. Cuando se trata de delitos políticos o hechos conexos con ellos; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-4-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "3. Cuando el procesado ha sido absuelto en el extranjero o el condenado ha cumplido la pena o ésta se halla prescrita o remitida."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-4-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1991-04-09",
+        "norm": "original",
+        "text": [
+          "Si el agente no ha cumplido totalmente la pena impuesta, puede renovarse el proceso ante los tribunales de la República, pero se computará la parte de la pena cumplida."
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "art-241",
+  "label": "Artículo 241",
+  "heading": {
+    "text": "Fraude en remates, licitaciones y concursos públicos",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-04-09",
+      "norm": "original",
+      "text": [
+        "Serán reprimidos con pena privativa de libertad no mayor de tres años o con ciento ochenta a trescientos sesenticinco días-multa quienes practiquen las siguientes acciones:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-241-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "1. Solicitan o aceptan dádivas o promesas para no tomar parte en un remate público, en una licitación pública o en un concurso público de precios."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-241-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "2. Intentan alejar a los postores por medio de amenazas, dádivas, promesas o cualquier otro artificio."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-241-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "3. Conciertan entre sí con el objeto de alterar el precio."
+          ]
+        },
+        {
+          "from": "2008-07-25",
+          "norm": "dleg-1034",
+          "text": [],
+          "note": "El Decreto Legislativo 1034 suprimió este inciso. El decreto entró en vigencia a los 30 días de su publicación."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-241-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1991-04-09",
+        "norm": "original",
+        "text": [
+          "Si se tratare de concurso público de precios o de licitación pública, se impondrá además al agente o a la empresa o persona por él representada, la suspensión del derecho a contratar con el Estado por un período no menor de tres ni mayor de cinco años."
+        ]
+      }
+    ]
+  }
+}

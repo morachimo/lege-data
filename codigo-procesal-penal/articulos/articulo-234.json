@@ -1,0 +1,36 @@
+{
+  "id": "art-234",
+  "label": "Artículo 234",
+  "heading": {
+    "text": "Aseguramiento e incautación de documentos contables y administrativos",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-234-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. La Fiscalía, o la Policía por orden del Fiscal, cuando se trata de indagaciones indispensables para el esclarecimiento de un delito, puede inspeccionar los libros, comprobantes y documentos contables y administrativos de una persona, natural o jurídica. Si de su revisión considera que debe incautar dicha documentación, total o parcialmente, y no cuenta con orden judicial, se limitará a asegurarla, levantando el acta correspondiente. Acto seguido el Fiscal requerirá la inmediata intervención judicial, antes de vencidas veinticuatro horas de la diligencia, acompañando un informe razonado y el acta respectiva, solicitando a su vez el mandato de incautación correspondiente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-234-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Rige, en lo pertinente, lo dispuesto en los artículos 230 y 231."
+          ]
+        }
+      ]
+    }
+  ]
+}

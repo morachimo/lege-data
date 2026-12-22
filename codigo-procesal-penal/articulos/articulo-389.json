@@ -1,0 +1,36 @@
+{
+  "id": "art-389",
+  "label": "Artículo 389",
+  "heading": {
+    "text": "Alegato oral del abogado del tercero civil",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-389-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. El abogado del tercero civil podrá negar la existencia del hecho delictivo atribuido al acusado, o refutar la existencia de la responsabilidad civil solidaria que le atribuye la acusación o el actor civil, o la magnitud del daño causado y el monto de la indemnización solicitada."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-389-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. El abogado del tercero civil podrá referirse íntegramente al hecho objeto de imputación y, sin cuestionar el ámbito penal de la misma, resaltar la inexistencia de los criterios de imputación de derecho civil."
+          ]
+        }
+      ]
+    }
+  ]
+}
