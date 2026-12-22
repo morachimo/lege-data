@@ -1,0 +1,63 @@
+{
+  "id": "art-58",
+  "label": "Artículo 58",
+  "heading": {
+    "text": "Medidas cautelares",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2021-07-24",
+      "norm": "original",
+      "text": [
+        "Sin perjuicio de las medidas cautelares establecidas en los artículos 18, 19 y 20 del presente código, el juez, de oficio o a solicitud de parte, puede:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-58-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "1. Que mientras dure el proceso, se inscriba en el registro o banco de datos que la información cuestionada está sometida a un proceso constitucional."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-58-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "2. Disponer el bloqueo o la suspensión provisional de la difusión del dato o de la información sometida al proceso, cuando sea manifiesto su carácter discriminatorio, falso, inexacto o si contiene información sensible o privada cuya difusión pudiese causar un daño irreparable."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-58-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "3. La colocación de sellos de seguridad en los ambientes de las entidades, la incautación por parte del juez y la verificación o reproducción de la información, cuando el juez aprecie riesgo de su ocultación, desaparición o destrucción."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

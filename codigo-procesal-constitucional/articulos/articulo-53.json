@@ -1,0 +1,19 @@
+{
+  "id": "art-53",
+  "label": "Artículo 53",
+  "heading": {
+    "text": "Definición del banco de datos",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2021-07-24",
+      "norm": "original",
+      "text": [
+        "Se entiende por archivo, registro, base o banco de datos a todo conjunto de datos organizado de información personal y que sean objeto de tratamiento o procesamiento físico, electrónico o computarizado, ya sea público o privado, y cualquiera que fuere la modalidad de su formación, almacenamiento, organización o acceso."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

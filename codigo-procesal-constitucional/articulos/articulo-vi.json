@@ -1,0 +1,32 @@
+{
+  "id": "art-vi",
+  "label": "Artículo VI",
+  "heading": {
+    "text": "Precedente vinculante",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2021-07-24",
+      "norm": "original",
+      "text": [
+        "Las sentencias del Tribunal Constitucional que adquieren la autoridad de cosa juzgada constituyen precedente vinculante cuando así lo exprese la sentencia, precisando el extremo de su efecto normativo, formulando la regla jurídica en la que consiste el precedente. Cuando el Tribunal Constitucional resuelva apartándose del precedente, debe expresar los fundamentos de hecho y de derecho que sustentan la sentencia y las razones por las cuales se aparta del precedente.",
+        "Para crear, modificar, apartarse o dejar sin efecto un precedente vinculante se requiere la reunión del Pleno del Tribunal Constitucional y el voto conforme de cinco magistrados.",
+        "En los procesos de acción popular, la sala competente de la Corte Suprema de la República también puede crear, modificar o derogar precedentes vinculantes con el voto conforme de cuatro jueces supremos. La sentencia que lo establece formula la regla jurídica en la que consiste el precedente, expresa el extremo de su efecto normativo y, en el caso de su apartamiento, los fundamentos de hecho y de derecho en que se sustenta."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2024-11-06",
+      "norm": "ley-32153",
+      "text": [
+        "Las sentencias del Tribunal Constitucional que adquieren la autoridad de cosa juzgada constituyen precedente vinculante cuando así lo exprese la sentencia, precisando el extremo de su efecto normativo, formulando la regla jurídica en la que consiste el precedente. Cuando el Tribunal Constitucional resuelva apartándose del precedente, debe expresar los fundamentos de hecho y de derecho que sustentan la sentencia y las razones por las cuales se aparta del precedente.",
+        "Para crear, modificar, apartarse o dejar sin efecto un precedente vinculante se requiere la reunión del Pleno del Tribunal Constitucional y el voto conforme de cinco magistrados.",
+        "En los procesos de acción popular, la sala competente de la Corte Suprema de la República también puede crear, modificar o derogar precedentes vinculantes del Poder Judicial con el voto conforme de cuatro jueces supremos, siempre que sean conformes a la interpretación que resulte de las resoluciones del Tribunal Constitucional. La sentencia que lo establece formula la regla jurídica en la que consiste el precedente, expresa el extremo de su efecto normativo y, en el caso de su apartamiento, los fundamentos de hecho y de derecho en que se sustenta."
+      ],
+      "note": "Los procesos iniciados antes del 6 de noviembre de 2024 siguen con las reglas anteriores, salvo los que ya estaban en trámite ante el Tribunal Constitucional.",
+      "checked": "2026-12-22"
+    }
+  ]
+}

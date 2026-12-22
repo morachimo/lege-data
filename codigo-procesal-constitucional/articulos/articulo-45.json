@@ -1,0 +1,131 @@
+{
+  "id": "art-45",
+  "label": "Artículo 45",
+  "heading": {
+    "text": "Plazo de interposición de la demanda",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2021-07-24",
+      "norm": "original",
+      "text": [
+        "El plazo para interponer la demanda de amparo prescribe a los sesenta días hábiles de producida la afectación, siempre que el afectado hubiese tenido conocimiento del acto lesivo y se hubiese hallado en posibilidad de interponer la demanda. Si esto no hubiese sido posible, el plazo se computará desde el momento de la remoción del impedimento.",
+        "Tratándose del proceso de amparo iniciado contra resolución judicial, el plazo para interponer la demanda es de treinta días hábiles y se inicia con la notificación de la resolución que tiene la condición de firme.",
+        "Para el cómputo del plazo se observarán las siguientes reglas:"
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2022-10-06",
+      "norm": "ley-31583",
+      "text": [
+        "El plazo para interponer la demanda de amparo prescribe a los sesenta días hábiles de producida la afectación, siempre que el afectado hubiese tenido conocimiento del acto lesivo y se hubiese hallado en posibilidad de interponer la demanda. Si esto no hubiese sido posible, el plazo se computará desde el momento de la remoción del impedimento.",
+        "Tratándose del proceso de amparo iniciado contra resolución judicial o laudo arbitral, el plazo para interponer la demanda es de 30 días hábiles y se inicia con la notificación de la resolución o laudo arbitral que tiene la condición de firme.",
+        "Para el cómputo del plazo se observarán las siguientes reglas:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-45-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "1) El plazo se computa desde el momento en que se produce la afectación, aun cuando la orden respectiva haya sido dictada con anterioridad."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-45-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "2) Si la afectación y la orden que la ampara son ejecutadas simultáneamente, el cómputo del plazo se inicia en dicho momento."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-45-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "3) Si los actos que constituyen la afectación son continuados, el plazo se computa desde la fecha en que haya cesado totalmente su ejecución."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-45-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "4) La amenaza de ejecución de un acto lesivo no da inicio al cómputo del plazo. Solo si la afectación se produce se deberá empezar a contar el plazo."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-45-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "5) Si el agravio consiste en una omisión, el plazo no transcurrirá mientras ella subsista."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-45-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "6) El plazo comenzará a contarse una vez agotada la vía previa, cuando ella proceda."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-45-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "7) Si se trata de normas autoaplicativas el plazo no prescribe, salvo que la norma sea derogada o declarada inconstitucional."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

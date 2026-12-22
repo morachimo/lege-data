@@ -1,0 +1,378 @@
+{
+  "id": "codigo-procesal-constitucional",
+  "title": "Nuevo Código Procesal Constitucional",
+  "subtitle": "Ley 31307",
+  "published": "2021-07-23",
+  "inForce": "2021-07-24",
+  "structure": [
+    {
+      "id": "titulo-preliminar",
+      "kind": "titulo",
+      "label": "Título Preliminar",
+      "articles": [
+        "i",
+        "ii",
+        "iii",
+        "iv",
+        "v",
+        "vi",
+        "vii",
+        "viii",
+        "ix"
+      ]
+    },
+    {
+      "id": "titulo-1",
+      "kind": "titulo",
+      "label": "Título I",
+      "heading": "Procesos de habeas corpus, amparo, habeas data y cumplimiento",
+      "children": [
+        {
+          "id": "titulo-1-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Disposiciones generales",
+          "articles": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17"
+          ]
+        },
+        {
+          "id": "titulo-1-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Medida cautelar",
+          "articles": [
+            "18",
+            "19",
+            "20"
+          ]
+        },
+        {
+          "id": "titulo-1-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "Medios impugnatorios",
+          "articles": [
+            "21",
+            "22",
+            "23",
+            "24",
+            "25"
+          ]
+        },
+        {
+          "id": "titulo-1-cap-4",
+          "kind": "capitulo",
+          "label": "Capítulo IV",
+          "heading": "Actuación y ejecución de sentencias",
+          "articles": [
+            "26",
+            "27",
+            "28"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-2",
+      "kind": "titulo",
+      "label": "Título II",
+      "heading": "Proceso de habeas corpus",
+      "children": [
+        {
+          "id": "titulo-2-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Disposiciones generales",
+          "articles": [
+            "29",
+            "30",
+            "31",
+            "32"
+          ]
+        },
+        {
+          "id": "titulo-2-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Derechos protegidos",
+          "articles": [
+            "33"
+          ]
+        },
+        {
+          "id": "titulo-2-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "Procedimiento",
+          "articles": [
+            "34",
+            "35",
+            "36",
+            "37",
+            "38"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-3",
+      "kind": "titulo",
+      "label": "Título III",
+      "heading": "Proceso de amparo",
+      "children": [
+        {
+          "id": "titulo-3-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Disposiciones generales",
+          "articles": [
+            "39",
+            "40",
+            "41",
+            "42",
+            "43"
+          ]
+        },
+        {
+          "id": "titulo-3-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Derechos protegidos",
+          "articles": [
+            "44"
+          ]
+        },
+        {
+          "id": "titulo-3-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "Procedimiento",
+          "articles": [
+            "45",
+            "46",
+            "47",
+            "48",
+            "49",
+            "50",
+            "51",
+            "52",
+            "52-a"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-4",
+      "kind": "titulo",
+      "label": "Título IV",
+      "heading": "Proceso de habeas data",
+      "children": [
+        {
+          "id": "titulo-4-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Disposiciones generales",
+          "articles": [
+            "53",
+            "54",
+            "55",
+            "56",
+            "57",
+            "58"
+          ]
+        },
+        {
+          "id": "titulo-4-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Derechos protegidos",
+          "articles": [
+            "59"
+          ]
+        },
+        {
+          "id": "titulo-4-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "Procedimiento",
+          "articles": [
+            "60",
+            "61",
+            "62",
+            "63",
+            "64"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-5",
+      "kind": "titulo",
+      "label": "Título V",
+      "heading": "Proceso de cumplimiento",
+      "articles": [
+        "65",
+        "66",
+        "67",
+        "68",
+        "69",
+        "70",
+        "71",
+        "72",
+        "73"
+      ]
+    },
+    {
+      "id": "titulo-6",
+      "kind": "titulo",
+      "label": "Título VI",
+      "heading": "Procesos de acción popular, inconstitucionalidad y competencial",
+      "children": [
+        {
+          "id": "titulo-6-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Disposiciones generales",
+          "articles": [
+            "74",
+            "75",
+            "76",
+            "77",
+            "78",
+            "79",
+            "80",
+            "81",
+            "82"
+          ]
+        },
+        {
+          "id": "titulo-6-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Proceso de acción popular",
+          "articles": [
+            "83",
+            "84",
+            "85",
+            "86",
+            "87",
+            "88",
+            "89",
+            "90",
+            "91",
+            "92",
+            "93",
+            "94",
+            "95",
+            "96"
+          ]
+        },
+        {
+          "id": "titulo-6-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "Proceso de inconstitucionalidad",
+          "articles": [
+            "97",
+            "98",
+            "99",
+            "100",
+            "101",
+            "102",
+            "103",
+            "104",
+            "105",
+            "106",
+            "107"
+          ]
+        },
+        {
+          "id": "titulo-6-cap-4",
+          "kind": "capitulo",
+          "label": "Capítulo IV",
+          "heading": "Proceso competencial",
+          "articles": [
+            "108",
+            "109",
+            "110",
+            "111",
+            "112"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-7",
+      "kind": "titulo",
+      "label": "Título VII",
+      "heading": "Tramitación en sede del Tribunal Constitucional",
+      "articles": [
+        "113",
+        "114",
+        "115",
+        "116",
+        "117",
+        "118",
+        "119",
+        "120",
+        "121"
+      ]
+    },
+    {
+      "id": "titulo-8",
+      "kind": "titulo",
+      "label": "Título VIII",
+      "heading": "Jurisdicción internacional",
+      "articles": [
+        "122",
+        "123",
+        "124"
+      ]
+    },
+    {
+      "id": "disposiciones-complementarias-finales",
+      "kind": "disposiciones",
+      "heading": "Disposiciones complementarias finales",
+      "disposiciones": [
+        "disposicion-complementaria-final-1",
+        "disposicion-complementaria-final-2",
+        "disposicion-complementaria-final-3",
+        "disposicion-complementaria-final-4",
+        "disposicion-complementaria-final-5"
+      ]
+    },
+    {
+      "id": "disposiciones-complementarias-transitorias",
+      "kind": "disposiciones",
+      "heading": "Disposición complementaria transitoria",
+      "disposiciones": [
+        "disposicion-complementaria-transitoria-1"
+      ]
+    },
+    {
+      "id": "disposiciones-complementarias-derogatorias",
+      "kind": "disposiciones",
+      "heading": "Disposición complementaria derogatoria",
+      "disposiciones": [
+        "disposicion-complementaria-derogatoria-1"
+      ]
+    }
+  ]
+}

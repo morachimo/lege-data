@@ -1,0 +1,30 @@
+{
+  "id": "art-viii",
+  "label": "Artículo VIII",
+  "heading": {
+    "text": "Interpretación de los derechos humanos y tratados internacionales",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2021-07-24",
+      "norm": "original",
+      "text": [
+        "El contenido y alcances de los derechos constitucionales protegidos por los procesos regulados en el presente código deben interpretarse de conformidad con la Declaración Universal de Derechos Humanos, los tratados sobre derechos humanos, así como con las decisiones adoptadas por los tribunales internacionales sobre derechos humanos constituidos según tratados de los que el Perú es parte.",
+        "En caso de incompatibilidad entre una norma convencional y una constitucional, los jueces preferirán la norma que más favorezca a la persona y sus derechos humanos."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2024-11-06",
+      "norm": "ley-32153",
+      "text": [
+        "El contenido y alcances de los derechos constitucionales protegidos por los procesos regulados en el presente código deben interpretarse de conformidad con la Declaración Universal de Derechos Humanos, los tratados sobre derechos humanos de los que el Perú es parte, así como las sentencias adoptadas por los tribunales internacionales sobre derechos humanos en los procesos donde el Perú es parte.",
+        "En caso de incompatibilidad entre una norma convencional y una constitucional, o de incompatibilidad entre decisiones de tribunales internacionales y del Tribunal Constitucional, los jueces preferirán la norma o decisión que más favorezca a la persona y sus derechos humanos."
+      ],
+      "note": "Los procesos iniciados antes del 6 de noviembre de 2024 siguen con las reglas anteriores, salvo los que ya estaban en trámite ante el Tribunal Constitucional.",
+      "checked": "2026-12-22"
+    }
+  ]
+}

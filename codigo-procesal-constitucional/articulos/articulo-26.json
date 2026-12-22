@@ -1,0 +1,31 @@
+{
+  "id": "art-26",
+  "label": "Artículo 26",
+  "heading": {
+    "text": "Actuación de sentencia",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2021-07-24",
+      "norm": "original",
+      "text": [
+        "La sentencia estimatoria de primer grado es de actuación inmediata si el juez estima que no se generará una situación de irreversibilidad, ni se ocasionará daños desproporcionados al demandado. Es independiente de la apelación que se interponga contra ella y se solicita ante el juez que emitió la resolución.",
+        "La resolución que ordena la actuación inmediata de sentencia es inimpugnable y mantiene su vigencia hasta que se emita resolución última y definitiva que pone fin al proceso."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2024-11-06",
+      "norm": "ley-32153",
+      "text": [
+        "La sentencia estimatoria de primer grado es de actuación inmediata si el juez estima que no se generará una situación de irreversibilidad, ni se ocasionará daños desproporcionados al demandado. Es independiente de la apelación que se interponga contra ella y se solicita ante el juez que emitió la resolución.",
+        "La resolución que ordena la actuación inmediata de sentencia es inimpugnable y mantiene su vigencia hasta que se emita resolución última y definitiva que pone fin al proceso.",
+        "Lo dispuesto en el presente artículo no se aplica a los supuestos del artículo 52-A."
+      ],
+      "note": "Los procesos iniciados antes del 6 de noviembre de 2024 siguen con las reglas anteriores, salvo los que ya estaban en trámite ante el Tribunal Constitucional.",
+      "checked": "2026-12-22"
+    }
+  ]
+}

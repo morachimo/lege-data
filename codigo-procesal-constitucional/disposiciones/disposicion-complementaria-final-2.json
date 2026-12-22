@@ -1,0 +1,26 @@
+{
+  "id": "disposicion-complementaria-final-2",
+  "label": "Segunda disposición complementaria final",
+  "heading": {
+    "text": "Jueces especializados",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2021-07-24",
+      "norm": "original",
+      "text": [
+        "En los distritos jurisdiccionales del Poder Judicial donde no existan jueces ni salas constitucionales, los procesos de amparo, habeas data y de cumplimiento son competencia de los juzgados especializados en lo civil o mixto, según corresponda y, en segunda instancia, las salas civiles correspondientes.",
+        "En los procesos de habeas corpus la competencia recae en los jueces de investigación preparatoria y, en segunda instancia, en las salas de apelaciones respectivas."
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "El Tribunal Constitucional interpretó que el Poder Judicial puede habilitar provisionalmente a juzgados ordinarios para ver estos procesos, si la carga supera la capacidad de los juzgados constitucionales (expediente 00030-2021-PI/TC, publicado el 11 de marzo de 2023)."
+    }
+  ]
+}

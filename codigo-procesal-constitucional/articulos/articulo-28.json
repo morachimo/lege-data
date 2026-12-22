@@ -1,0 +1,31 @@
+{
+  "id": "art-28",
+  "label": "Artículo 28",
+  "heading": {
+    "text": "Costas y costos",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2021-07-24",
+      "norm": "original",
+      "text": [
+        "Si la sentencia declara fundada la demanda, se impondrán las costas y costos que el juez establezca a la autoridad, funcionario o persona demandada. Si el amparo fuere desestimado por el juez, este podrá condenar al demandante al pago de costas y costos cuando estime que incurrió en manifiesta temeridad.",
+        "En los procesos constitucionales, el Estado solo puede ser condenado al pago de costos.",
+        "En aquello que no esté expresamente establecido en el presente código, los costos se regulan por los artículos 410 al 419 del Código Procesal Civil."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2022-10-06",
+      "norm": "ley-31583",
+      "text": [
+        "Si la sentencia declara fundada la demanda, se impondrán las costas y costos que el juez establezca a la autoridad, funcionario o persona demandada, salvo en los supuestos de temeridad procesal. Si el proceso fuere desestimado por el juez, este podrá condenar al demandante al pago de costas y costos cuando estime que incurrió en manifiesta temeridad.",
+        "En los procesos de habeas corpus, amparo y de cumplimiento, el Estado solo puede ser condenado al pago de costos. En los procesos de habeas data, el Estado está exento de la condena de costas y costos.",
+        "En aquello que no esté expresamente establecido en el presente código, los costos se regulan por los artículos 410 al 419 del Código Procesal Civil."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

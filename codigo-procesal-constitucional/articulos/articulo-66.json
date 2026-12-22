@@ -1,0 +1,77 @@
+{
+  "id": "art-66",
+  "label": "Artículo 66",
+  "heading": {
+    "text": "Reglas aplicables para resolver la demanda",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-66-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "1) Cuando el mandato sea genérico o poco claro, el juez, previa interpretación de la norma legal o del acto administrativo firme, entra a resolver el fondo del asunto, debiendo observar las siguientes reglas:",
+            "1.1) Para la interpretación de la norma legal, el juez utiliza los métodos clásicos de interpretación jurídica; debiendo su resultado respetar lo que establecen las leyes de la materia y la propia Constitución.",
+            "1.2) La interpretación del acto administrativo firme debe respetar los principios generales del Derecho Administrativo; la jurisprudencia de los órganos administrativos correspondientes, así como la del Tribunal Constitucional."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-66-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "2) Cuando el mandato esté sujeto a controversia compleja o a interpretaciones dispares, el juez, previo esclarecimiento de la controversia, entra a resolver el fondo del asunto. Para ello, deberá observar las siguientes reglas:",
+            "2.1) El juez aplica una mínima actividad interpretativa para superar la controversia, atendiendo a los métodos clásicos de interpretación jurídica, y aplicando los criterios de especialidad, cronológico y jerárquico.",
+            "2.2) Asimismo, y de ser necesario, el juez aplica una mínima actividad probatoria que, sin comprometer la finalidad urgente y perentoria del proceso de cumplimiento, permita confirmar la veracidad del mandato."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-66-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "3) Cuando, para determinar la obligatoriedad o incuestionabilidad del mandato contenido en una norma legal o acto administrativo firme resulte necesario entrar al fondo del asunto, el juez admite a trámite la demanda, y esclarecerá la controversia."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-66-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "4) Cuando el mandato, no obstante ser imperativo, sea contrario a la ley o a la Constitución, el juez debe así declararlo, y en consecuencia, desestimar la demanda."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Sobre estas reglas hay un precedente vinculante del Tribunal Constitucional: el fundamento 17 de la sentencia del expediente 04745-2022-PC/TC, publicada el 11 de mayo de 2025."
+    }
+  ]
+}

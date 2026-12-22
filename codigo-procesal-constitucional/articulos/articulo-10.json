@@ -1,0 +1,77 @@
+{
+  "id": "art-10",
+  "label": "Artículo 10",
+  "heading": {
+    "text": "Procesos constitucionales durante los regímenes de excepción",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2021-07-24",
+      "norm": "original",
+      "text": [
+        "Los procesos constitucionales no se suspenden durante la vigencia de los regímenes de excepción. Cuando se interponen en relación con derechos suspendidos, el órgano jurisdiccional examinará la razonabilidad y proporcionalidad del acto restrictivo, atendiendo a los siguientes criterios:"
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-10-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "1) Si la demanda se refiere a derechos constitucionales que no han sido suspendidos;"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-10-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "2) si tratándose de derechos suspendidos, las razones que sustentan el acto restrictivo del derecho no tienen relación directa con las causas o motivos que justificaron la declaración del régimen de excepción; o,"
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "art-10-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2021-07-24",
+          "norm": "original",
+          "text": [
+            "3) si tratándose de derechos suspendidos, el acto restrictivo del derecho resulta manifiestamente innecesario o injustificado atendiendo a la conducta del agraviado o a la situación de hecho evaluada sumariamente por el juez."
+          ],
+          "checked": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-10-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2021-07-24",
+        "norm": "original",
+        "text": [
+          "La suspensión de los derechos constitucionales tendrá vigencia y alcance únicamente en los ámbitos geográficos especificados en el decreto que declara el régimen de excepción."
+        ],
+        "checked": "2026-12-22"
+      }
+    ]
+  }
+}
