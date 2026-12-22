@@ -1,0 +1,23 @@
+# Cada día avisa a Bing y a otros buscadores (IndexNow) qué páginas de Lege cambiaron el día anterior.
+# A mano, con "todas", avisa de todas las páginas: solo hace falta la primera vez.
+name: Avisar a los buscadores
+on:
+  schedule:
+    - cron: '20 11 * * *' # 6:20 a. m. en Lima
+  workflow_dispatch:
+    inputs:
+      todas:
+        description: Avisar de todas las páginas
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  avisar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node scripts/indexnow.mjs ${{ inputs.todas && 'todas' || '' }}

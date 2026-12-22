@@ -28,6 +28,7 @@ Las claves están en inglés porque las lee el código del sitio; los textos est
 | `published` | Fecha de publicación en El Peruano |
 | `inForce` | Fecha de entrada en vigencia del texto original. Si la ley entró en vigencia por partes, la primera de esas fechas. El Código Procesal Penal es la excepción: rigió por etapas, distrito por distrito, y sus textos originales llevan la fecha de publicación. |
 | `inForceNote` | Cómo entró en vigencia la norma, si no basta con una fecha. El sitio lo muestra en la portada de la ley. |
+| `checked` | Último día en que se comparó el texto completo con la fuente: el SPIJ, o El Peruano donde el SPIJ todavía no muestra un cambio. El sitio la muestra como «Última revisión de Lege». Actualízala solo cuando se revise la norma entera. |
 | `structure` | Títulos (`kind: "titulo"`) con sus capítulos (`kind: "capitulo"`). Cada capítulo lista sus artículos en orden (`articles: ["1", "2"]`). Un título sin capítulos lista sus artículos directamente. Los grupos `kind: "disposiciones"` listan archivos de `disposiciones/` por su nombre; su `heading` es opcional (el preámbulo y la declaración no lo llevan). Los códigos tienen más niveles: `libro`, `seccion`, `titulo`, `capitulo` y `subcapitulo`, en ese orden, y cada uno puede faltar. En el Código Penal las secciones van dentro de los capítulos. |
 | `headingsNote` | Qué valor tienen las sumillas de la norma, si hace falta decirlo. Ver «Sumillas». |
 | `regulates` | Solo en un reglamento: la carpeta de la ley que desarrolla |

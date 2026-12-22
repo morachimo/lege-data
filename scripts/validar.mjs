@@ -31,6 +31,8 @@ for (const work of works) {
   for (const [k, d] of [['regulates', norma.regulates], ['replaces', norma.replaces], ['repealed.by', norma.repealed?.by]]) if (d && !works.includes(d)) fail(`${work}/norma.json`, `${k}: no existe la carpeta "${d}"`);
   if (norma.repealed && (!isDate(norma.repealed.from) || !norma.repealed.by)) fail(`${work}/norma.json`, 'repealed necesita from (una fecha) y by');
 
+  if (norma.checked && !isDate(norma.checked)) fail(`${work}/norma.json`, 'checked no es una fecha AAAA-MM-DD');
+
   const listed = [], listedDisp = [];
   const walk = (nodes, w) => (nodes || []).forEach(n => {
     if (!['libro', 'seccion', 'titulo', 'capitulo', 'subcapitulo', 'disposiciones'].includes(n.kind)) fail(w, `${n.id}: kind "${n.kind}" no es válido`);
