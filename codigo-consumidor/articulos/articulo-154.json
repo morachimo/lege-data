@@ -1,0 +1,118 @@
+{
+  "id": "art-154",
+  "label": "Artículo 154",
+  "heading": {
+    "text": "Prohibiciones para las asociaciones de consumidores",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2010-10-02",
+      "norm": "original",
+      "text": [
+        "Para efectos de la independencia y transparencia de las asociaciones de consumidores, estas no pueden:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-154-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "a. Incluir como asociadas a personas jurídicas con fines de lucro."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-154-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "b. Percibir financiamiento de los proveedores que comercializan productos y servicios."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-154-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "c. Dedicarse a actividades distintas a su finalidad o incompatibles con ella."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-154-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "d. Destinar los fondos públicos entregados por concepto de multas para una finalidad distinta a la asignada."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-154-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "e. Actuar con manifiesta temeridad presentando denuncias maliciosas debidamente sancionadas en la vía administrativa o judicial."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-154-inc-f",
+      "label": "Literal f",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "f. Incumplir las disposiciones establecidas por el presente Código o las resoluciones emitidas por el Consejo Directivo del Indecopi sobre la materia."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-154-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2010-10-02",
+        "norm": "original",
+        "text": [
+          "El incumplimiento de cualquiera de estas disposiciones es sancionado por el Indecopi con la suspensión o la cancelación del registro especial hasta por un período de dos (2) años, previo procedimiento, teniendo en cuenta la gravedad o el reiterado incumplimiento de las disposiciones establecidas para estos efectos."
+        ]
+      },
+      {
+        "from": "2018-09-06",
+        "norm": "dleg-1390",
+        "text": [
+          "El incumplimiento de cualquiera de estas disposiciones es sancionado por el Indecopi por infracción a las normas de protección al consumidor, de conformidad con el artículo 106, con la suspensión o la cancelación del registro especial hasta por un período de dos (2) años, previo procedimiento, teniendo en cuenta la gravedad o el reiterado incumplimiento de las disposiciones establecidas para estos efectos."
+        ]
+      }
+    ]
+  }
+}

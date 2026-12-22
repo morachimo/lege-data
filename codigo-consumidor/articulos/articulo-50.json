@@ -1,0 +1,124 @@
+{
+  "id": "art-50",
+  "label": "Artículo 50",
+  "heading": {
+    "text": "Cláusulas abusivas de ineficacia absoluta",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2010-10-02",
+      "norm": "original",
+      "text": [
+        "Son cláusulas abusivas de ineficacia absoluta las siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-50-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "a. Las que excluyan o limiten la responsabilidad del proveedor o sus dependientes por dolo o culpa, o las que trasladen la responsabilidad al consumidor por los hechos u omisiones del proveedor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-50-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "b. Las que faculten al proveedor a suspender o resolver unilateralmente un contrato, salvo disposición legal distinta o la aplicación de normas prudenciales debidamente sustentadas emitidas por la autoridad correspondiente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-50-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "c. Las que faculten al proveedor a resolver un contrato sin comunicación previa o a poner fin a un contrato de duración indeterminada sin un plazo de antelación razonable, salvo disposición legal distinta o la aplicación de normas prudenciales debidamente sustentadas emitidas por la autoridad correspondiente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-50-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "d. Las que establezcan a favor del proveedor la facultad unilateral de prorrogar o renovar el contrato."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-50-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "e. Las que excluyan o limiten los derechos legales reconocidos a los consumidores, como el derecho a efectuar pagos anticipados o prepagos, o a oponer la excepción de incumplimiento o a ejercer el derecho de retención, consignación, entre otros."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-50-inc-f",
+      "label": "Literal f",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "f. Las que establezcan respecto del consumidor limitaciones a la facultad de oponer excepciones procesales, limitaciones a la presentación de pruebas, inversión a la carga de la prueba, entre otros derechos concernientes al debido proceso."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-50-inc-g",
+      "label": "Literal g",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "g. Las que establezcan la renuncia del consumidor a formular denuncia por infracción a las normas del presente Código."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-50-inc-h",
+      "label": "Literal h",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "h. Las que sean contrarias o violatorias a normas de orden público o de carácter imperativo."
+          ]
+        }
+      ]
+    }
+  ]
+}

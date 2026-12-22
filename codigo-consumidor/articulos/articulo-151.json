@@ -1,0 +1,25 @@
+{
+  "id": "art-151",
+  "label": "Artículo 151",
+  "heading": {
+    "text": "Exhibición del libro de reclamaciones",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2010-10-02",
+      "norm": "original",
+      "text": [
+        "A efectos del artículo 150, los establecimientos comerciales deben exhibir, en un lugar visible y fácilmente accesible al público, un aviso que indique la existencia del libro de reclamaciones y el derecho que tienen los consumidores de solicitarlo cuando lo estimen conveniente."
+      ]
+    },
+    {
+      "from": "2025-11-12",
+      "norm": "ley-32495",
+      "text": [
+        "A efectos del artículo 150, los establecimientos comerciales deben exhibir, en un lugar visible y fácilmente accesible al público, un aviso que indique la existencia del libro de reclamaciones y el derecho que tienen los consumidores de solicitarlo cuando lo estimen conveniente; asimismo, las plataformas digitales de comercio electrónico exhiben permanentemente en un lugar visible y fácilmente accesible el enlace al libro de reclamaciones."
+      ]
+    }
+  ]
+}

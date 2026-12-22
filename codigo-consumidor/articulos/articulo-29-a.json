@@ -1,0 +1,130 @@
+{
+  "id": "art-29-a",
+  "label": "Artículo 29-A",
+  "heading": {
+    "text": "Sistema de Alertas de Productos y Servicios Peligrosos (Sistema de Alertas de Consumo)",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-29-a-inc-1",
+      "label": "Numeral 29-A.1",
+      "versions": [
+        {
+          "from": "2025-01-09",
+          "norm": "ley-32230",
+          "text": [
+            "29-A.1. El Sistema de Alertas de Productos y Servicios Peligrosos llamado también Sistema de Alertas de Consumo es un conjunto de normas y procedimientos orientado a difundir información a la ciudadanía sobre riesgos no previstos o imprevisibles en productos o servicios, a fin de salvaguardar la salud y la seguridad de los consumidores o de sus bienes, de conformidad con lo dispuesto en el presente Código."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-29-a-inc-2",
+      "label": "Numeral 29-A.2",
+      "versions": [
+        {
+          "from": "2025-01-09",
+          "norm": "ley-32230",
+          "text": [
+            "29-A.2. En el caso de que se detecte un producto o servicio peligroso, la autoridad administrativa está facultada para realizar las siguientes acciones:"
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "art-29-a-inc-2-a",
+          "label": "Literal a",
+          "versions": [
+            {
+              "from": "2025-01-09",
+              "norm": "ley-32230",
+              "text": [
+                "a) Solicitar, consolidar y verificar información relacionada con productos y servicios peligrosos."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "art-29-a-inc-2-b",
+          "label": "Literal b",
+          "versions": [
+            {
+              "from": "2025-01-09",
+              "norm": "ley-32230",
+              "text": [
+                "b) Publicar y difundir alertas de productos y servicios peligrosos."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "art-29-a-inc-2-c",
+          "label": "Literal c",
+          "versions": [
+            {
+              "from": "2025-01-09",
+              "norm": "ley-32230",
+              "text": [
+                "c) Realizar monitoreo, seguimiento, actualización y verificación de las alertas publicadas y difundidas."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "art-29-a-inc-2-d",
+          "label": "Literal d",
+          "versions": [
+            {
+              "from": "2025-01-09",
+              "norm": "ley-32230",
+              "text": [
+                "d) Supervisar el cumplimiento del procedimiento de comunicación de advertencias y alertas de productos y servicios peligrosos."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-29-a-inc-3",
+      "label": "Numeral 29-A.3",
+      "versions": [
+        {
+          "from": "2025-01-09",
+          "norm": "ley-32230",
+          "text": [
+            "29-A.3. Otras acciones pueden ser incorporadas por ley u otras normas aplicables."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-29-a-inc-4",
+      "label": "Numeral 29-A.4",
+      "versions": [
+        {
+          "from": "2025-01-09",
+          "norm": "ley-32230",
+          "text": [
+            "29-A.4. Los plazos, reglas, condiciones o restricciones sobre el Sistema de Alertas de Productos y Servicios Peligrosos (Sistema de Alertas de Consumo) son establecidos en la normativa correspondiente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-29-a-inc-5",
+      "label": "Numeral 29-A.5",
+      "versions": [
+        {
+          "from": "2025-01-09",
+          "norm": "ley-32230",
+          "text": [
+            "29-A.5. La gestión del Sistema de Alertas de Productos y Servicios Peligrosos (Sistema de Alertas de Consumo) está a cargo del Indecopi, en su calidad de Autoridad Nacional de Protección del Consumidor, sin perjuicio de que todas las entidades del Estado colaboren para alcanzar la finalidad del sistema."
+          ]
+        }
+      ]
+    }
+  ]
+}

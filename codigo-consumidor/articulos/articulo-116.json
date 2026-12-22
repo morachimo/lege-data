@@ -1,0 +1,113 @@
+{
+  "id": "art-116",
+  "label": "Artículo 116",
+  "heading": {
+    "text": "Medidas correctivas complementarias",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2010-10-02",
+      "norm": "original",
+      "text": [
+        "Las medidas correctivas complementarias tienen el objeto de revertir los efectos de la conducta infractora o evitar que esta se produzca nuevamente en el futuro y pueden ser, entre otras, las siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-116-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "a. Que el proveedor cumpla con atender la solicitud de información requerida por el consumidor, siempre que dicho requerimiento guarde relación con el producto adquirido o servicio contratado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-116-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "b. Declarar inexigibles las cláusulas que han sido identificadas como abusivas en el procedimiento."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-116-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "c. El decomiso y destrucción de la mercadería, envases, envolturas o etiquetas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-116-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "d. En caso de infracciones muy graves y de reincidencia o reiterancia:",
+            "(i) Solicitar a la autoridad correspondiente la clausura temporal del establecimiento industrial, comercial o de servicios por un plazo máximo de seis (6) meses.",
+            "(ii) Solicitar a la autoridad competente la inhabilitación, temporal o permanente, del proveedor en función de los alcances de la infracción sancionada."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-116-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "e. Publicación de avisos rectificatorios o informativos en la forma que determine el Indecopi, tomando en consideración los medios que resulten idóneos para revertir los efectos que el acto objeto de sanción ha ocasionado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-116-inc-f",
+      "label": "Literal f",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "f. Cualquier otra medida correctiva que tenga el objeto de revertir los efectos de la conducta infractora o evitar que esta se produzca nuevamente en el futuro."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-116-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2010-10-02",
+        "norm": "original",
+        "text": [
+          "El Indecopi está facultado para solicitar a la autoridad municipal y policial el apoyo respectivo para la ejecución de las medidas correctivas complementarias correspondientes."
+        ]
+      }
+    ]
+  }
+}

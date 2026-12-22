@@ -1,0 +1,118 @@
+{
+  "id": "art-47",
+  "label": "Artículo 47",
+  "heading": {
+    "text": "Protección mínima del contrato de consumo",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2010-10-02",
+      "norm": "original",
+      "text": [
+        "En los contratos de consumo se observa lo siguiente:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-47-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "a. En los contratos cuyas condiciones consten por escrito o en algún otro tipo de soporte, debe constar en forma inequívoca la voluntad de contratar del consumidor. Es responsabilidad de los proveedores establecer en los contratos las restricciones o condiciones especiales del producto o servicio puesto a disposición del consumidor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-47-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "b. No pueden incluirse cláusulas o ejercerse prácticas que impongan obstáculos onerosos o desproporcionados para el ejercicio de los derechos reconocidos al consumidor en los contratos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-47-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "c. Los consumidores tienen derecho a emplear los mismos mecanismos de forma, lugar y medios utilizados para la celebración de los contratos para desvincularse de estos, como por ejemplo la vía telefónica, cualquier medio electrónico u otro análogo. Esta facultad comprende la contratación de prestaciones adicionales o complementarias."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-47-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "d. En el caso de formularios contractuales, los caracteres de éstos deben ser adecuadamente legibles para los consumidores, no debiendo ser inferiores a tres (3) milímetros. La redacción y términos utilizados deben facilitar su comprensión por los consumidores."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-47-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "e. Los proveedores deben entregar a los usuarios copia de los contratos y demás documentación relacionada con dichos actos jurídicos cuando éstos hayan sido celebrados por escrito, incluidas las condiciones generales de la contratación. Los proveedores son responsables de dejar constancia de la entrega de los documentos al consumidor. En el caso de contratación electrónica, el proveedor es responsable de acreditar que la información fue puesta oportunamente a disposición del consumidor."
+          ]
+        },
+        {
+          "from": "2022-07-29",
+          "norm": "ley-31537",
+          "text": [
+            "e. Los proveedores deben entregar a los usuarios copia de los contratos y demás documentación relacionada con dichos actos jurídicos cuando estos hayan sido celebrados por escrito, incluidas las condiciones generales de la contratación. Asimismo, cuando el consumidor solicite copia física o virtual de estos, el proveedor debe entregar los documentos en un plazo máximo de quince días hábiles contados desde que recibió la solicitud. Los proveedores son responsables de dejar constancia de la entrega de los documentos al consumidor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-47-inc-f",
+      "label": "Literal f",
+      "versions": [
+        {
+          "from": "2022-07-29",
+          "norm": "ley-31537",
+          "text": [
+            "f. En el caso de contratación por vía electrónica, telefónica o bajo cualquier sistema de atención automatizada asistido por inteligencia artificial o asistente digital, el proveedor es responsable de acreditar que la información fue puesta oportunamente a disposición del consumidor y que este aceptó los términos contratados. Asimismo, cuando el consumidor solicite copia de los documentos que acrediten la contratación, aplica el plazo establecido en el literal e); siendo el proveedor responsable de su entrega."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-47-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2010-10-02",
+        "norm": "original",
+        "text": [
+          "No son exigibles las cláusulas, condiciones, estipulaciones y prácticas que infrinjan el presente artículo."
+        ]
+      }
+    ]
+  }
+}

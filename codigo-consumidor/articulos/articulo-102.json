@@ -1,0 +1,72 @@
+{
+  "id": "art-102",
+  "label": "Artículo 102",
+  "heading": {
+    "text": "Definición de producto defectuoso",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2010-10-02",
+      "norm": "original",
+      "text": [
+        "Es producto defectuoso el que no ofrece la seguridad a la que las personas tienen derecho, tomando en consideración las circunstancias relevantes, tales como:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-102-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "a. El diseño del producto."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-102-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "b. La manera en la cual el producto ha sido puesto en el mercado, incluyendo su apariencia, el uso de cualquier marca, la publicidad referida al mismo y el empleo de instrucciones o advertencias."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-102-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "c. El uso previsible del producto."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-102-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "d. Los materiales, el contenido y la condición del producto."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "art-38",
+  "label": "Artículo 38",
+  "heading": {
+    "text": "Prohibición de discriminación de consumidores",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-38-inc-1",
+      "label": "Numeral 38.1",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "38.1 Los proveedores no pueden establecer discriminación alguna por motivo de origen, raza, sexo, idioma, religión, opinión, condición económica o de cualquier otra índole, respecto de los consumidores, se encuentren estos dentro o expuestos a una relación de consumo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-38-inc-2",
+      "label": "Numeral 38.2",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "38.2 Está prohibida la exclusión de personas sin que medien causas de seguridad del establecimiento o tranquilidad de sus clientes u otros motivos similares."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-38-inc-3",
+      "label": "Numeral 38.3",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "38.3 El trato diferente de los consumidores debe obedecer a causas objetivas y razonables. La atención preferente en un establecimiento debe responder a situaciones de hecho distintas que justifiquen un trato diferente y existir una proporcionalidad entre el fin perseguido y el trato diferente que se otorga."
+          ]
+        }
+      ]
+    }
+  ]
+}

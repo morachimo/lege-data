@@ -1,0 +1,37 @@
+{
+  "id": "art-68",
+  "label": "Artículo 68",
+  "heading": {
+    "text": "Responsabilidad por la prestación de servicios de salud",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-68-inc-1",
+      "label": "Numeral 68.1",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "68.1 El establecimiento de salud es responsable por las infracciones al presente Código generadas por el ejercicio negligente, imprudente o imperito de las actividades de los profesionales, de los técnicos o de los auxiliares que se desempeñen en el referido establecimiento, sin perjuicio de las responsabilidades que les correspondan a estos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-68-inc-2",
+      "label": "Numeral 68.2",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "68.2 El establecimiento de salud también es responsable por los actos de los profesionales que de manera independiente desarrollen sus actividades empleando la infraestructura o equipos del primero, salvo que el servicio haya sido ofrecido sin utilizar la imagen, reputación o marca del referido establecimiento y esa independencia haya sido informada previa y expresamente al consumidor; sin perjuicio de lo dispuesto en el párrafo 68.1. La responsabilidad del establecimiento de salud conforme a esta norma es solidaria."
+          ]
+        }
+      ]
+    }
+  ]
+}

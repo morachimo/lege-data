@@ -1,0 +1,97 @@
+{
+  "id": "art-42",
+  "label": "Artículo 42",
+  "heading": {
+    "text": "Información sobre consumidores en centrales privadas de riesgo",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-42-inc-1",
+      "label": "Numeral 42.1",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "42.1 Todo consumidor tiene derecho a conocer los datos, el contenido y las anotaciones de su historial crediticio registrado en las centrales de riesgo en forma gratuita mediante la visualización en pantalla y cuando lo considere necesario."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-42-inc-2",
+      "label": "Numeral 42.2",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "42.2 Todo consumidor tiene derecho, a su solicitud, a obtener gratuita y semestralmente de cualquier central de riesgo o cuando la información contenida en sus bancos de datos haya sido objeto de rectificación, un reporte escrito con la información sobre su historial crediticio que conste en dicha base de datos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-42-inc-3",
+      "label": "Numeral 42.3",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "42.3 El consumidor tiene derecho a la actualización de su registro en una central de riesgo, dentro de un plazo no mayor a cinco (5) días hábiles contados desde que la central de riesgo recibe la información pertinente que le permita efectuar la actualización. El acreedor tiene la obligación de informar oportunamente en los plazos previstos en la normativa correspondiente a las centrales de riesgo a las que reportó de un deudor moroso, en el momento en que este haya cancelado su obligación, para el registro respectivo."
+          ]
+        },
+        {
+          "from": "2025-05-11",
+          "norm": "ley-32327",
+          "text": [
+            "42.3. El consumidor tiene derecho a la actualización de su registro en una central de riesgo, dentro de un plazo no mayor de dos días hábiles contados desde que la central de riesgo recibe la información pertinente que le permita efectuar la actualización.",
+            "El acreedor tiene la obligación de informar oportunamente en los plazos previstos en la normativa correspondiente a las centrales de riesgo a las que reportó de un deudor moroso, en el momento en que este haya cancelado su obligación, para el registro respectivo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-42-inc-4",
+      "label": "Numeral 42.4",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "42.4 La información que haya originado una anotación errónea debe ser retirada inmediatamente, bajo responsabilidad y costo de la misma central de riesgo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-42-inc-5",
+      "label": "Numeral 42.5",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "42.5 Las centrales de riesgo están en la obligación de salvaguardar la información personal de los consumidores bajo responsabilidad y a que la información que sea pública responda a la situación real del titular de la información en determinado momento, conforme a la normativa correspondiente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-42-inc-6",
+      "label": "Numeral 42.6",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "42.6 Las disposiciones del presente artículo se aplican en concordancia con la legislación especial sobre la materia."
+          ]
+        }
+      ]
+    }
+  ]
+}

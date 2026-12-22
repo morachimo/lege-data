@@ -1,0 +1,92 @@
+{
+  "id": "art-80",
+  "label": "Artículo 80",
+  "heading": {
+    "text": "Servicio posventa",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2010-10-02",
+      "norm": "original",
+      "text": [
+        "Los proveedores deben implementar y mantener procedimientos para ofrecer una información completa sobre lo siguiente:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-80-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "a. Los períodos de garantía, que son establecidos por el proveedor de acuerdo con los siguientes criterios: (i) si son componentes o materiales, de acuerdo con lo establecido por el proveedor de los mismos; (ii) si son aspectos estructurales, como mínimo cinco (5) años desde emitido el certificado de finalización de obra y recepción de obra por parte de la municipalidad."
+          ]
+        },
+        {
+          "from": "2017-01-11",
+          "norm": "ley-30534",
+          "text": [
+            "a) Los períodos de garantía, que son establecidos por el proveedor de acuerdo con los siguientes criterios: (i) si son componentes o materiales, de acuerdo con lo establecido por el proveedor de los mismos; (ii) si son aspectos estructurales, como mínimo diez (10) años desde emitido el certificado de finalización de obra y recepción de obra por parte de la municipalidad."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-80-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "b. El manual de uso del propietario, que debe contener como mínimo la descripción de los componentes del inmueble, los cuidados que hay que observar para el mantenimiento adecuado y los riesgos que pueden derivarse del mal uso."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-80-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "c. Disponer de personal idóneo y ofrecer diferentes alternativas de contacto para la recepción de sugerencias, reclamos o solicitudes de servicios."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-80-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "d. Ofrecer servicio de atención: dar respuesta dentro del plazo establecido por el proveedor e informar las causas ajenas al mismo que pueden afectar su cumplimiento."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-80-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "e. Establecer un procedimiento de atención de quejas sencillo y rápido que incluya el registro y seguimiento de las mismas."
+          ]
+        }
+      ]
+    }
+  ]
+}

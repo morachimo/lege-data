@@ -1,0 +1,50 @@
+{
+  "id": "art-49",
+  "label": "Artículo 49",
+  "heading": {
+    "text": "Definición de cláusulas abusivas",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-49-inc-1",
+      "label": "Numeral 49.1",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "49.1 En los contratos por adhesión y en las cláusulas generales de contratación no aprobadas administrativamente, se consideran cláusulas abusivas y, por tanto, inexigibles todas aquellas estipulaciones no negociadas individualmente que, en contra de las exigencias de la buena fe, coloquen al consumidor, en su perjuicio, en una situación de desventaja o desigualdad o anulen sus derechos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-49-inc-2",
+      "label": "Numeral 49.2",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "49.2 Para la evaluación de las cláusulas abusivas, se tiene en cuenta la naturaleza de los productos o servicios objeto del contrato, todas las circunstancias que concurren en el momento de su celebración, incluida la información que se haya brindado, así como todas las demás cláusulas del contrato o de otro del que este dependa."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-49-inc-3",
+      "label": "Numeral 49.3",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "49.3 El hecho de que ciertos elementos de una cláusula o que una cláusula aislada se haya negociado individualmente no excluye la aplicación de las normas sobre cláusulas abusivas al resto del contrato. El proveedor que afirme que una determinada cláusula ha sido negociada individualmente asume la carga de la prueba."
+          ]
+        }
+      ]
+    }
+  ]
+}

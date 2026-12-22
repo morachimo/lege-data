@@ -1,0 +1,72 @@
+{
+  "id": "art-48",
+  "label": "Artículo 48",
+  "heading": {
+    "text": "Requisitos de las cláusulas contenidas en un contrato de consumo por adhesión",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2010-10-02",
+      "norm": "original",
+      "text": [
+        "En los contratos de consumo celebrados por adhesión o con cláusulas generales de contratación, debe cumplirse con los siguientes requisitos:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-48-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "a. Concreción, claridad y sencillez en la redacción, con posibilidad de comprensión directa, sin reenvíos a textos o documentos que no se faciliten previa o simultáneamente a la conclusión del contrato, y a los que, en todo caso, debe hacerse referencia expresa en el documento contractual."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-48-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "b. Accesibilidad y legibilidad, de forma que permita al consumidor y usuario el conocimiento previo del contenido del contrato antes de su suscripción."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-48-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "c. Buena fe y equilibrio necesario en los derechos y obligaciones de las partes, lo que en todo caso excluye la utilización de cláusulas abusivas."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-48-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2010-10-02",
+        "norm": "original",
+        "text": [
+          "Lo dispuesto en el presente artículo resulta de aplicación a los contratos celebrados en base a cláusulas generales de contratación, se encuentren o no sometidas a aprobación administrativa."
+        ]
+      }
+    ]
+  }
+}

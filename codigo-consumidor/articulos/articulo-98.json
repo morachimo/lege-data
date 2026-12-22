@@ -1,0 +1,60 @@
+{
+  "id": "art-98",
+  "label": "Artículo 98",
+  "heading": {
+    "text": "Derechos del consumidor frente a los defectos en la cantidad",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2010-10-02",
+      "norm": "original",
+      "text": [
+        "Los consumidores tienen derecho a la reposición del producto o a la devolución de la cantidad pagada en exceso, en los casos siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-98-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "a. Cuando, considerados los límites de tolerancia permitidos, el contenido neto de un producto sea inferior al que debiera ser o menor al indicado en el envase o empaque."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-98-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2010-10-02",
+          "norm": "original",
+          "text": [
+            "b. Cuando el consumidor advierta que un instrumento empleado para la medición opera o ha sido utilizado en su perjuicio, fuera de los límites de tolerancia fijados por la autoridad competente para este tipo de instrumentos."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-98-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2010-10-02",
+        "norm": "original",
+        "text": [
+          "La reclamación del derecho establecido en los literales a y b debe presentarse al proveedor dentro de los diez (10) días hábiles siguientes a la fecha en que se advierta la deficiencia de la medición o del instrumento empleado para ella.",
+          "El proveedor incurre en mora si no satisface la reclamación dentro de un plazo de quince (15) días hábiles."
+        ]
+      }
+    ]
+  }
+}
