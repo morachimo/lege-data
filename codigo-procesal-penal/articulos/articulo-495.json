@@ -1,0 +1,49 @@
+{
+  "id": "art-495",
+  "label": "Artículo 495",
+  "heading": {
+    "text": "Sentencia declarativa de falsedad instrumental",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-495-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Cuando una sentencia declare falso un instrumento público, corresponderá al Juez de la Investigación Preparatoria ordenar que el acto sea reconstruido, suprimido o reformado. Si es del caso, ordenará las rectificaciones registrales que correspondan."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-495-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Si el documento ha sido extraído de un archivo, será restituido a él, con nota marginal en cada página, y se agregará copia de la sentencia que hubiera establecido la falsedad total o parcial."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-495-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. Si se trata de un documento protocolizado, la declaración hecha en la sentencia se anotará al margen de la matriz, en los testimonios que se hayan presentado y en el registro respectivo."
+          ]
+        }
+      ]
+    }
+  ]
+}

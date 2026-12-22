@@ -1,0 +1,70 @@
+{
+  "id": "art-208",
+  "label": "Artículo 208",
+  "heading": {
+    "text": "Motivos y objeto de la inspección",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-208-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. La Policía, por sí -dando cuenta al Fiscal - o por orden de aquél, podrá inspeccionar o disponer pesquisas en lugares abiertos, cosas o personas, cuando existan motivos plausibles para considerar que se encontrarán rastros del delito, o considere que en determinado lugar se oculta el imputado o alguna persona prófuga, procede a realizar una inspección."
+          ]
+        },
+        {
+          "from": "2023-12-22",
+          "norm": "dleg-1605",
+          "text": [
+            "1. La Policía Nacional, por si o por disposición Fiscal, inspecciona o realiza pesquisas en lugares abiertos, cosas o personas, cuando existan motivos plausibles para considerar que se encontrarán rastros del delito o cuando considere que en determinado lugar se oculta el imputado o alguna persona prófuga.",
+            "Ante la comprobación de los supuestos señalados debe comunicar de manera inmediata al Fiscal."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-208-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. La pesquisa tiene por objeto comprobar el estado de las personas, lugares, cosas, los rastros y otros efectos materiales que hubiere, de utilidad para la investigación. De su realización se levantará un acta que describirá lo acontecido y, cuando fuere posible, se recogerá o conservarán los elementos materiales útiles."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-208-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. Si el hecho no dejó rastros o efectos materiales o si estos han desaparecido o han sido alterados, se describirá el estado actual, procurando consignar el anterior, el modo, tiempo y causa de su desaparición y alteración, y los medios de convicción de los cuales se obtuvo ese conocimiento. Análogamente se procederá cuando la persona buscada no se halla en el lugar."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-208-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "4. De ser posible se levantarán planos de señales, descriptivos y fotográficos y toda otra operación técnica, adecuada y necesaria al efecto."
+          ]
+        }
+      ]
+    }
+  ]
+}

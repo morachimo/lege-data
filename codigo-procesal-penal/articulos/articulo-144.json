@@ -1,0 +1,36 @@
+{
+  "id": "art-144",
+  "label": "Artículo 144",
+  "heading": {
+    "text": "Caducidad",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-144-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. El vencimiento de un plazo máximo implica la caducidad de lo que se pudo o debió hacer, salvo que la Ley permita prorrogarlo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-144-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Los plazos que sólo tienen como fin regular la actividad de Fiscales y Jueces, serán observados rigurosamente por ellos. Su inobservancia sólo acarrea responsabilidad disciplinaria."
+          ]
+        }
+      ]
+    }
+  ]
+}

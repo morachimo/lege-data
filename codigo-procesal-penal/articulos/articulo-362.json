@@ -1,0 +1,36 @@
+{
+  "id": "art-362",
+  "label": "Artículo 362",
+  "heading": {
+    "text": "Incidentes",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-362-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Los incidentes promovidos en el transcurso de la audiencia serán tratados en un solo acto y se resolverán inmediatamente. En su discusión se concederá la palabra a las partes, por el tiempo que fije el Juez Penal, a fin de que se pronuncien sobre su mérito."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-362-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Las resoluciones que recaen sobre estos incidentes son recurribles sólo en los casos expresamente previstos en este Código."
+          ]
+        }
+      ]
+    }
+  ]
+}

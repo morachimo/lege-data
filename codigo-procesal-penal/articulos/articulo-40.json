@@ -1,0 +1,42 @@
+{
+  "id": "art-40",
+  "label": "Artículo 40",
+  "heading": {
+    "text": "Trámite",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-40-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. La transferencia podrá solicitarla el Fiscal, el imputado, y las demás partes puntualizando los fundamentos y adjuntando la prueba. Formado el incidente se pondrá en conocimiento de los demás sujetos procesales, quienes en el término de cinco días, expondrán lo conveniente. Vencido el plazo será elevado el incidente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-40-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. La Sala resolverá en el plazo de tres días."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Este artículo rige en todo el país desde el 4 de abril de 2005 (Ley 28482). El resto del Código entró en vigencia por etapas."
+    }
+  ]
+}

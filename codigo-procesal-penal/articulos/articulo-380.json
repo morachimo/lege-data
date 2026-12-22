@@ -1,0 +1,36 @@
+{
+  "id": "art-380",
+  "label": "Artículo 380",
+  "heading": {
+    "text": "Examen especial del testigo o perito",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-380-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. El juez, de oficio o a solicitud de parte, puede ordenar que el acusado no esté presente en la audiencia durante un interrogatorio, si es de temer que otro procesado, un testigo o un perito no dirá la verdad en su presencia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-380-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. De igual manera se procederá si, en el interrogatorio de un menor de diez y seis años, es de temer un perjuicio relevante para él, o si, en el interrogatorio de otra persona como testigo o perito, en presencia del acusado, existe el peligro de un perjuicio grave para su integridad física o salud. Tan pronto como el acusado esté presente de nuevo, debe instruírsele sobre el contenido esencial de aquello que se ha dicho o discutido en su ausencia."
+          ]
+        }
+      ]
+    }
+  ]
+}

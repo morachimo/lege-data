@@ -1,0 +1,36 @@
+{
+  "id": "art-135",
+  "label": "Artículo 135",
+  "heading": {
+    "text": "Requerimientos del Fiscal",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-135-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Los requerimientos que el Fiscal formula al Juez de la Investigación Preparatoria deben acompañarse con el expediente original o con las copias certificadas correspondientes, según la investigación esté concluida o no, o en todo caso si la remisión del expediente original no producirá retraso grave o perjuicio a las partes y a la investigación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-135-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. El Fiscal de la Nación emitirá las directivas e instrucciones necesarias para garantizar y uniformizar la presentación de las actuaciones que deben acompañar los requerimientos fiscales al Juez de la Investigación Preparatoria, cuando la investigación no esté concluida."
+          ]
+        }
+      ]
+    }
+  ]
+}

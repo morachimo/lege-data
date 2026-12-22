@@ -1,0 +1,110 @@
+{
+  "id": "art-196-a",
+  "label": "Artículo 196-A",
+  "heading": {
+    "text": "Estafa agravada",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "2013-08-20",
+      "norm": "ley-30076",
+      "text": [
+        "La pena será privativa de libertad no menor de cuatro ni mayor de ocho años y con noventa a doscientos días-multa, cuando la estafa:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-196-a-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2013-08-20",
+          "norm": "ley-30076",
+          "text": [
+            "1. Se cometa en agravio de menores de edad, personas con discapacidad, mujeres en estado de gravidez o adulto mayor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-196-a-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2013-08-20",
+          "norm": "ley-30076",
+          "text": [
+            "2. Se realice con la participación de dos o más personas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-196-a-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2013-08-20",
+          "norm": "ley-30076",
+          "text": [
+            "3. Se cometa en agravio de pluralidad de víctimas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-196-a-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2013-08-20",
+          "norm": "ley-30076",
+          "text": [
+            "4. Se realice con ocasión de compra-venta de vehículos motorizados o bienes inmuebles."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-196-a-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2013-08-20",
+          "norm": "ley-30076",
+          "text": [
+            "5. Se realice para sustraer o acceder a los datos de tarjetas de ahorro o de crédito, emitidos por el sistema financiero o bancario."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-196-a-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "2017-01-08",
+          "norm": "dleg-1351",
+          "text": [
+            "6. Se realice con aprovechamiento de la situación de vulnerabilidad de la víctima."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-196-a-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "2025-04-30",
+          "norm": "ley-32314",
+          "text": [
+            "7. Se realice mediante la manipulación de la voz, imagen, audio o movimiento corporal de terceros, utilizando inteligencia artificial o tecnologías análogas de forma que cause un perjuicio económico a la víctima."
+          ]
+        }
+      ]
+    }
+  ]
+}

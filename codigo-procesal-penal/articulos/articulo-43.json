@@ -1,0 +1,36 @@
+{
+  "id": "art-43",
+  "label": "Artículo 43",
+  "heading": {
+    "text": "Contienda de competencia por inhibición",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-43-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Cuando el Juez se inhibe, de oficio o a instancia de las partes, remitirá copia de las piezas pertinentes a otro Juez si hubiera detenido; en caso contrario remitirá el proceso."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-43-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Si el segundo Juez también se inhibe elevará las copias en el plazo de un día hábil, o el principal, para que la Sala Penal Superior resuelva."
+          ]
+        }
+      ]
+    }
+  ]
+}

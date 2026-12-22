@@ -1,0 +1,36 @@
+{
+  "id": "art-257",
+  "label": "Artículo 257",
+  "heading": {
+    "text": "Impugnación",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-257-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Los autos que impongan, desestimen, reformen, sustituyan o acumulen las medidas previstas en esta Sección son impugnables por el Ministerio Público y el imputado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-257-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. El actor civil y el tercero civil sólo podrán recurrir respecto de las medidas patrimoniales que afecten su derecho en orden a la reparación civil."
+          ]
+        }
+      ]
+    }
+  ]
+}

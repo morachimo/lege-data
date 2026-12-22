@@ -1,0 +1,51 @@
+{
+  "id": "art-293",
+  "label": "Artículo 293",
+  "heading": {
+    "text": "Presupuestos",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-293-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. El Juez de la Investigación Preparatoria podrá ordenar la internación preventiva del imputado en un establecimiento psiquiátrico, previa comprobación, por dictamen pericial, de que sufre una grave alteración o insuficiencia de sus facultades mentales, que lo tornan peligroso para sí o para terceros, cuando medien los siguientes presupuestos:",
+            "a) La existencia de elementos de convicción suficientes para sostener, razonablemente, que es autor de un hecho punible o partícipe en él y probablemente será objeto de una medida de seguridad de internación.",
+            "b) La existencia de una presunción suficiente de que no se someterá al procedimiento u obstruirá un acto concreto de investigación. Rigen análogamente los artículos 269 y 270."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-293-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Si se establece que el imputado está incurso en el artículo 20, inciso dos, del Código Penal, el Juez de la Investigación Preliminar informará al Juzgado Penal competente para dictar la decisión final sobre su inimputabilidad e internación y lo pondrá a su disposición."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-293-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2004-07-29",
+        "norm": "original",
+        "text": [
+          "Rige lo dispuesto en los numerales 2) y 3) del artículo 274. No será necesaria la concurrencia del imputado si su estado de salud no lo permite, pero es obligatoria la presencia de su defensor. El Imputado podrá ser representado por un familiar."
+        ]
+      }
+    ]
+  }
+}

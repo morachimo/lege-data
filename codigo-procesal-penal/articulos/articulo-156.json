@@ -1,0 +1,49 @@
+{
+  "id": "art-156",
+  "label": "Artículo 156",
+  "heading": {
+    "text": "Objeto de prueba",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-156-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Son objeto de prueba los hechos que se refieran a la imputación, la punibilidad y la determinación de la pena o medida de seguridad, así como los referidos a la responsabilidad civil derivada del delito."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-156-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. No son objeto de prueba las máximas de la experiencia, las Leyes naturales, la norma jurídica interna vigente, aquello que es objeto de cosa juzgada, lo imposible y lo notorio."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-156-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. Las partes podrán acordar que determinada circunstancia no necesita ser probada, en cuyo caso se valorará como un hecho notorio. El acuerdo se hará constar en el acta."
+          ]
+        }
+      ]
+    }
+  ]
+}

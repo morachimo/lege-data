@@ -1,0 +1,137 @@
+{
+  "id": "art-272",
+  "label": "Artículo 272",
+  "heading": {
+    "text": "Comercio clandestino",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-04-09",
+      "norm": "original",
+      "text": [
+        "Será reprimido con pena privativa de libertad no mayor de un año, el que:"
+      ]
+    },
+    {
+      "from": "2000-08-01",
+      "norm": "ley-27335",
+      "text": [
+        "Será reprimido con pena privativa de libertad no menor de 1 (un) año ni mayor de 3 (tres) años y con 170 (ciento setenta) a 340 (trescientos cuarenta) días-multa, el que:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-272-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "1. Se dedique a una actividad comercial sujeta a autorización sin haber cumplido los requisitos que exijan las leyes o reglamentos respecto de los productos que se refiere el artículo."
+          ]
+        },
+        {
+          "from": "2000-08-01",
+          "norm": "ley-27335",
+          "text": [
+            "1. Se dedique a una actividad comercial sujeta a autorización sin haber cumplido los requisitos que exijan las leyes o reglamentos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-272-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "2. Emplee, expenda o haga circular mercaderías y productos sin el timbre o precinto correspondiente, cuando deban llevarlo o sin acreditar el pago del tributo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-272-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "3. Utilice mercaderías exoneradas de tributos en fines distintos de los previstos en la ley exonerativa respectiva."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-272-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2012-03-05",
+          "norm": "dleg-1103",
+          "text": [
+            "4. Evada el control fiscal en la comercialización, transporte o traslado de bienes sujetos a control y fiscalización dispuesto por normas especiales."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-272-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2012-03-05",
+          "norm": "dleg-1103",
+          "text": [
+            "5. Utilice rutas distintas a las rutas fiscales en el transporte o traslado de bienes, insumos o productos sujetos a control y fiscalización."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-272-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2000-08-01",
+        "norm": "ley-27335",
+        "text": [
+          "En el supuesto previsto en el inciso 3), constituirá circunstancia agravante sancionada con pena privativa de libertad no menor de 5 (cinco) ni mayor de 8 (ocho) años y con 365 (trescientos sesenta y cinco) a 730 (setecientos treinta) días-multa, cuando la conducta descrita se realice:",
+          "a) Por el Consumidor Directo de acuerdo con lo dispuesto en las normas tributarias;",
+          "b) Utilizando documento falso o falsificado; o",
+          "c) Por una organización delictiva."
+        ]
+      },
+      {
+        "from": "2012-03-05",
+        "norm": "dleg-1103",
+        "text": [
+          "En los supuestos previstos en los incisos 3), 4) y 5), constituirán circunstancias agravantes sancionadas con pena privativa de libertad no menor de 5 (cinco) ni mayor de 8 (ocho) años y con 365 (trescientos sesenta y cinco) a 730 (setecientos treinta) días-multa, cuando cualquiera de las conductas descritas se realice:",
+          "a) Por el Consumidor Directo de acuerdo con lo dispuesto en las normas tributarias;",
+          "b) Utilizando documento falso o falsificado; o",
+          "c) Por una organización delictiva;o",
+          "d) En los supuestos 4) y 5), si la conducta se realiza en dos o más oportunidades dentro de un plazo de 10 años."
+        ]
+      },
+      {
+        "from": "2014-07-01",
+        "norm": "ley-30077",
+        "text": [
+          "En los supuestos previstos en los incisos 3), 4) y 5) constituyen circunstancias agravantes sancionadas con pena privativa de libertad no menor de cinco ni mayor de ocho años y con trescientos sesenta y cinco a setecientos treinta días-multa, cuando cualquiera de las conductas descritas se realice:",
+          "a) Por el Consumidor Directo de acuerdo con lo dispuesto en las normas tributarias;",
+          "b) Utilizando documento falso o falsificado; o",
+          "c) Por una organización criminal;",
+          "d) En los supuestos 4) y 5), si la conducta se realiza en dos o más oportunidades dentro de un plazo de 10 años."
+        ],
+        "note": "La ley entró en vigencia el 1 de julio de 2014."
+      }
+    ]
+  }
+}

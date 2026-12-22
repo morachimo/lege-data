@@ -1,0 +1,91 @@
+{
+  "id": "art-360",
+  "label": "Artículo 360",
+  "heading": {
+    "text": "Continuidad, suspensión e interrupción del juicio",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-360-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Instalada la audiencia, ésta seguirá en sesiones continuas e ininterrumpidas hasta su conclusión. Si no fuere posible realizar el debate en un solo día, éste continuará durante los días consecutivos que fueran necesarios hasta su conclusión."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-360-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. La audiencia sólo podrá suspenderse:",
+            "a) Por razones de enfermedad del Juez, del Fiscal o del imputado o su defensor;",
+            "b) Por razones de fuerza mayor o caso fortuito; y,",
+            "c) Cuando este Código lo disponga."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-360-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. La suspensión del juicio oral no podrá exceder de ocho días hábiles. Superado el impedimento, la audiencia continuará, previa citación por el medio más rápido, al día siguiente, siempre que éste no dure más del plazo fijado inicialmente. Cuando la suspensión dure más de ese plazo, se producirá la interrupción del debate y se dejará sin efecto el juicio, sin perjuicio de señalarse nueva fecha para su realización."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-360-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "4. Si en la misma localidad se halla enfermo un testigo o un perito cuyo examen se considera de trascendental importancia, el Juzgado puede suspender la audiencia para constituirse en su domicilio o centro de salud, y examinarlo. A esta declaración concurrirán el Juzgado y las partes. Las declaraciones, en esos casos, se tomarán literalmente, sin perjuicio de filmarse o grabarse. De ser posible, el Juzgado utilizará el método de videoconferencia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-360-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "5. Entre sesiones, o durante el plazo de suspensión, no podrán realizarse otros juicios, siempre que las características de la nueva causa lo permitan."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-360-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "2026-02-13",
+          "norm": "dleg-1735",
+          "text": [
+            "6. El plazo establecido en el párrafo 3 no excede de cinco (5) días hábiles, cuando el juicio oral en el marco de un proceso común comprenda un solo acusado y agraviado, o en su defecto, un solo actor civil."
+          ]
+        }
+      ]
+    }
+  ]
+}

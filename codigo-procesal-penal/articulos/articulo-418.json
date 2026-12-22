@@ -1,0 +1,36 @@
+{
+  "id": "art-418",
+  "label": "Artículo 418",
+  "heading": {
+    "text": "Efectos",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-418-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. El recurso de apelación tendrá efecto suspensivo contra las sentencias y los autos de sobreseimiento, así como los demás autos que pongan fin a la instancia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-418-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Si se trata de una sentencia condenatoria que imponga pena privativa de libertad efectiva, este extremo se ejecutará provisionalmente. En todo caso, el Tribunal Superior en cualquier estado del procedimiento recursal decidirá mediante auto inimpugnable, atendiendo a las circunstancias del caso, si la ejecución provisional de la sentencia debe suspenderse."
+          ]
+        }
+      ]
+    }
+  ]
+}

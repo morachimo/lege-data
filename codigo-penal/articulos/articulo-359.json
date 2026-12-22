@@ -1,0 +1,130 @@
+{
+  "id": "art-359",
+  "label": "Artículo 359",
+  "heading": {
+    "text": "Atentados contra el derecho de sufragio",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-04-09",
+      "norm": "original",
+      "text": [
+        "Será reprimido con pena privativa de libertad no menor de dos ni mayor de ocho años el que, con propósito de impedir o alterar el resultado de un proceso electoral, realiza cualquiera de las acciones siguientes:"
+      ]
+    },
+    {
+      "from": "2008-12-07",
+      "norm": "ley-29287",
+      "text": [
+        "Será reprimido con pena privativa de libertad no menor de dos ni mayor de ocho años el que, con propósito de impedir o alterar el resultado de un proceso o favorecer o perjudicar a un candidato u organización política, realiza cualquiera de las acciones siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-359-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "1. Inserta o hace insertar o suprime o hace suprimir, indebidamente, nombres en la formación de un registro electoral."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-359-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "2.Falsifica o destruye, de cualquier modo, en todo o en parte un registro electoral, libretas electorales o actas de escrutinio u oculta, retiene o hace desaparecer los documentos mencionados, de manera que el hecho pueda dificultar la elección o falsear su resultado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-359-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "3. Sustrae, destruye o sustituye ánforas utilizadas en una elección antes de realizarse el escrutinio."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-359-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "4. Sustrae, destruye o sustituye cédulas de sufragio que fueron depositadas por los electores."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-359-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "5. Altera, de cualquier manera, el resultado de una elección o torna imposible la realización del escrutinio."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-359-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "6. Recibe, siendo miembro de una mesa de sufragio, el voto de un ciudadano no incluído en la lista de electores de esa mesa o rechaza injustificadamente el voto de un elector incluído en dicha lista."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-359-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "7. Despoja a un ciudadano, indebidamente, de su libreta electoral o la retiene con el propósito de impedirle que sufrague."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-359-inc-8",
+      "label": "Inciso 8",
+      "versions": [
+        {
+          "from": "2008-12-07",
+          "norm": "ley-29287",
+          "text": [
+            "8) Realiza cambio de domicilio o induce a realizarlo a una circunscripción distinta al de su residencia habitual, induciendo a error en la formación del Registro Electoral."
+          ]
+        }
+      ]
+    }
+  ]
+}

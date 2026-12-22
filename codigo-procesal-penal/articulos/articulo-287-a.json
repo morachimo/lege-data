@@ -1,0 +1,49 @@
+{
+  "id": "art-287-a",
+  "label": "Artículo 287-A",
+  "heading": {
+    "text": "Comparecencia restrictiva con vigilancia electrónica personal",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-287-a-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2020-06-05",
+          "norm": "dleg-1514",
+          "text": [
+            "1.El juez puede imponer la medida de comparecencia restrictiva con vigilancia electrónica, antes que la medida de prisión preventiva, si de la valoración de las condiciones de vida personal, laboral, familiar o social, o las condiciones de salud, de la persona procesada; si con ella se garantiza en el mismo grado el normal desarrollo del proceso."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-287-a-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2020-06-05",
+          "norm": "dleg-1514",
+          "text": [
+            "2. El Juez puede disponer la cesación de la prisión preventiva por la comparecencia restrictiva con vigilancia electrónica personal, si, aun cuando subsistan los presupuestos del artículo 268, la persona procesada acredita que tiene condiciones de vida personal, laboral, familiar o social, o las condiciones de salud, que permiten concluir que con esta medida se asegura la finalidad del proceso en el mismo grado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-287-a-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2020-06-05",
+          "norm": "dleg-1514",
+          "text": [
+            "3. En ambos casos, el Juez impone las medidas restrictivas del artículo 288, conjuntamente con las disposiciones que regulan la vigilancia electrónica personal."
+          ]
+        }
+      ]
+    }
+  ]
+}

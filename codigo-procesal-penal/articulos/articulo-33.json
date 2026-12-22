@@ -1,0 +1,36 @@
+{
+  "id": "art-33",
+  "label": "Artículo 33",
+  "heading": {
+    "text": "Trámite",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-33-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. En caso de concurso de delitos sujetos a distintos trámites procesales, el procedimiento se seguirá de acuerdo al que corresponde al delito con pena más grave."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-33-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Los procesos por delitos de acción privada seguirán las mismas reglas, pero la acumulación sólo procederá entre ellas."
+          ]
+        }
+      ]
+    }
+  ]
+}

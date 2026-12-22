@@ -1,0 +1,76 @@
+{
+  "id": "art-61",
+  "label": "Artículo 61",
+  "heading": {
+    "text": "Atribuciones y obligaciones",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-61-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. El Fiscal actúa en el proceso penal con independencia de criterio. Adecua sus actos a un criterio objetivo, rigiéndose únicamente por la Constitución y la Ley, sin perjuicio de las directivas o instrucciones de carácter general que emita la Fiscalía de la Nación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-61-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Conduce la Investigación Preparatoria. Practicará u ordenará practicar los actos de investigación que correspondan, indagando no sólo las circunstancias que permitan comprobar la imputación, sino también las que sirvan para eximir o atenuar la responsabilidad del imputado. Solicitará al Juez las medidas que considere necesarias, cuando corresponda hacerlo."
+          ]
+        },
+        {
+          "from": "2024-10-11",
+          "norm": "ley-32130",
+          "text": [
+            "2. Conduce jurídicamente la Investigación Preparatoria. Dispone de inmediato, en caso de delito flagrante o de existir detenido, el inicio de la investigación preliminar y, en el término no mayor de veinticuatro horas en los casos de delitos de tráfico ilícito de drogas, terrorismo, sicariato, extorsión, secuestro, feminicidio y criminalidad organizada. En caso de no existir detenido ni flagrancia y, en otro tipo de delitos, lo hará en el término no mayor de cuarenta y ocho horas a fin de indagar por intermedio de la Policía Nacional del Perú no sólo las circunstancias que permitan comprobar la imputación, sino también las que sirvan para eximir o atenuar la responsabilidad del imputado. Solicitará al Juez las medidas que considere necesarias, cuando corresponda hacerlo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-61-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. Interviene permanentemente en todo el desarrollo del proceso. Tiene legitimación para interponer los recursos y medios de impugnación que la Ley establece."
+          ]
+        },
+        {
+          "from": "2024-10-11",
+          "norm": "ley-32130",
+          "text": [
+            "3. Interviene en la emisión de la disposición para la investigación preliminar que está a cargo de la Policía Nacional del Perú, e interviene permanentemente desde la formalización de la Investigación Preparatoria y durante todo el desarrollo del proceso. Tiene legitimación para interponer los recursos y medios de impugnación que la Ley establece."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-61-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "4. Está obligado a apartarse del conocimiento de una investigación o proceso cuando esté incurso en las causales de inhibición establecidas en el artículo 53."
+          ]
+        }
+      ]
+    }
+  ]
+}

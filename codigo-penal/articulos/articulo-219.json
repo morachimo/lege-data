@@ -1,0 +1,41 @@
+{
+  "id": "art-219",
+  "label": "Artículo 219",
+  "heading": {
+    "text": "Falsa atribución de autoría de obra",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-04-09",
+      "norm": "original",
+      "text": [
+        "El que edita, reproduce o pone en circulación una obra o producción intelectual en mayor número que el autorizado en forma escrita, será reprimido con pena privativa de libertad no menor de dos ni mayor de cuatro años y con veinte a treinta días-multa."
+      ]
+    },
+    {
+      "from": "1996-05-24",
+      "norm": "dleg-822",
+      "text": [
+        "Será reprimido con pena privativa de libertad no menor de dos ni mayor de ocho años y sesenta a ciento ochenta días-multa, el que con respecto a una obra, la difunda como propia, en todo o en parte, copiándola o reproduciéndola textualmente, o tratando de disimular la copia mediante ciertas alteraciones, atribuyéndose o atribuyendo a otro, la autoría o titularidad ajena."
+      ],
+      "approx": true,
+      "note": "El decreto entró en vigencia a los 30 días de su publicación."
+    },
+    {
+      "from": "2004-07-21",
+      "norm": "ley-28289",
+      "text": [
+        "Será reprimido con pena privativa de libertad no menor de cuatro ni mayor de ocho años y noventa a ciento ochenta días multa, el que con respecto a una obra, la difunda como propia, en todo o en parte, copiándola o reproduciéndola textualmente, o tratando de disimular la copia mediante ciertas alteraciones, atribuyéndose o atribuyendo a otro, la autoría o titularidad ajena."
+      ],
+      "heading": "Plagio"
+    },
+    {
+      "from": "2025-04-30",
+      "norm": "ley-32314",
+      "text": [
+        "Será reprimido con pena privativa de libertad no menor de tres ni mayor de seis años y noventa a ciento ochenta días multa, el que, con respecto a una obra de autoría humana, la difunda como propia, en todo o en parte, copiándola o reproduciéndola textualmente, o tratando de disimular la copia mediante ciertas alteraciones, atribuyéndose o atribuyendo a otro, la autoría o titularidad ajena."
+      ]
+    }
+  ]
+}

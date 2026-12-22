@@ -1,0 +1,36 @@
+{
+  "id": "art-335",
+  "label": "Artículo 335",
+  "heading": {
+    "text": "Prohibición de nueva denuncia",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-335-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. La Disposición de archivo prevista en el primer y último numeral del artículo anterior, impide que otro Fiscal pueda promover u ordenar que el inferior jerárquico promueva una Investigación Preparatoria por los mismos hechos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-335-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Se exceptúa esta regla, si se aportan nuevos elementos de convicción, en cuyo caso deberá reexaminar los actuados el Fiscal que previno. En el supuesto que se demuestre que la denuncia anterior no fue debidamente investigada, el Fiscal Superior que previno designará a otro Fiscal Provincial."
+          ]
+        }
+      ]
+    }
+  ]
+}

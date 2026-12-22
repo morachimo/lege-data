@@ -1,0 +1,36 @@
+{
+  "id": "disposicion-final-2",
+  "label": "Segunda disposición complementaria final",
+  "heading": {
+    "text": "Normas generales de aplicación",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "disposicion-final-2-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Al entrar en vigencia este Código según las previsiones de la Disposición anterior, los procesos en trámite se regirán por las normas que se establezcan en las normas complementarias y de implementación de este cuerpo normativo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "disposicion-final-2-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. En todo caso, salvo disposición expresa en contrario, continuarán rigiéndose por la norma procesal anterior las reglas de competencia, los recursos impugnatorios interpuestos, los actos procesales que se encuentren en vía de ejecución, y los plazos que hubieran empezado a computarse."
+          ]
+        }
+      ]
+    }
+  ]
+}

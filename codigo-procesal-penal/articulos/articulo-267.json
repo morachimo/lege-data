@@ -1,0 +1,58 @@
+{
+  "id": "art-267",
+  "label": "Artículo 267",
+  "heading": {
+    "text": "Recurso de apelación",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-267-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Contra el auto previsto en el numeral 1) del artículo 261, y los que decretan la incomunicación y la convalidación de la detención procede recurso de apelación. El plazo para apelar es de un día. La apelación no suspende la ejecución del auto impugnado."
+          ]
+        },
+        {
+          "from": "2017-01-29",
+          "norm": "dleg-1298",
+          "text": [
+            "1. Contra el auto previsto en el numeral 1) del artículo 261 y los que decreten la incomunicación y detención judicial en caso de flagrancia procede recurso de apelación. El plazo para apelar es de un día. La apelación no suspende la ejecución del auto impugnado."
+          ],
+          "note": "El decreto entró en vigencia a los 30 días de su publicación."
+        }
+      ]
+    },
+    {
+      "id": "art-267-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. El Juez elevará los actuados inmediatamente a la Sala Penal, la que resolverá previa vista de la causa que la señalará dentro de las cuarenta y ocho horas de recibidos los autos. La decisión se expedirá el día de la vista o al día siguiente, bajo responsabilidad."
+          ]
+        },
+        {
+          "from": "2017-01-29",
+          "norm": "dleg-1298",
+          "text": [
+            "2. El Juez eleva en el día los actuados a la Sala Penal, la que resuelve previa audiencia dentro de las cuarenta y ocho horas de recibidos los autos. La decisión se expide en audiencia, bajo responsabilidad."
+          ],
+          "note": "El decreto entró en vigencia a los 30 días de su publicación."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Este artículo rige en todo el país desde el 29 de enero de 2017 (Decreto Legislativo 1298). El resto del Código entró en vigencia por etapas."
+    }
+  ]
+}

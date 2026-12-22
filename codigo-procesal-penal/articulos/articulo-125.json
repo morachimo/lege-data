@@ -1,0 +1,36 @@
+{
+  "id": "art-125",
+  "label": "Artículo 125",
+  "heading": {
+    "text": "Firma",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-125-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Sin perjuicio de disposiciones especiales y de las normas establecidas en la Ley Orgánica del Poder Judicial, las resoluciones serán firmadas por los jueces o por los miembros del Juzgado o de la Sala en que actuaron."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-125-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. La falta de alguna firma, fuera de lo dispuesto en la Ley Orgánica del Poder Judicial, provocará la ineficacia del acto, salvo que la resolución no se haya podido firmar por un impedimento invencible surgido después de haber participado en la deliberación y votación."
+          ]
+        }
+      ]
+    }
+  ]
+}

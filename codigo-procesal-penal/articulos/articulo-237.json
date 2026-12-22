@@ -1,0 +1,36 @@
+{
+  "id": "art-237",
+  "label": "Artículo 237",
+  "heading": {
+    "text": "Procedencia",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-237-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. El Juez, a pedido del Fiscal y cuando fuere indispensable para la investigación de un delito sancionado con pena superior a cuatro años de privación de libertad, podrá disponer la clausura o la vigilancia temporal de un local, por un plazo no mayor de quince días, prorrogables por un plazo igual si las circunstancias lo exigieran."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-237-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Asimismo, podrá disponer la inmovilización de cosas muebles que por su naturaleza o dimensión no puedan ser mantenidas en depósito y puedan servir como medios de prueba. En este caso se procederá a asegurarlas según las reglas del allanamiento. Los plazos de permanencia de dichos bienes en poder de la autoridad son los mismos del numeral anterior."
+          ]
+        }
+      ]
+    }
+  ]
+}

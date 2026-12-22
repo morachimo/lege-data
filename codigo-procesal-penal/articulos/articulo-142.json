@@ -1,0 +1,36 @@
+{
+  "id": "art-142",
+  "label": "Artículo 142",
+  "heading": {
+    "text": "Regulación",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-142-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Las actuaciones procesales se practican puntualmente en el día y hora señalados, sin admitirse dilación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-142-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Sin perjuicio de lo dispuesto en el numeral anterior, los plazos de la actividad procesal regulados por este Código son por días, horas y el de la distancia. Se computan según el calendario común."
+          ]
+        }
+      ]
+    }
+  ]
+}

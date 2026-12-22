@@ -1,0 +1,142 @@
+{
+  "id": "art-425",
+  "label": "Artículo 425",
+  "heading": {
+    "text": "Funcionario o servidor público",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-04-09",
+      "norm": "original",
+      "text": [
+        "Se consideran funcionarios o servidores públicos:"
+      ]
+    },
+    {
+      "from": "2013-12-14",
+      "norm": "ley-30124",
+      "text": [
+        "Son funcionarios o servidores públicos:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-425-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "1. Los que están comprendidos en la carrera administrativa."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-425-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "2. Los que desempeñan cargos políticos o de confianza, incluso si emanan de elección popular."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-425-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "3.- Los de empresas del Estado o sociedades de economía mixta y de organismos sometidos por el Estado."
+          ]
+        },
+        {
+          "from": "1996-12-28",
+          "norm": "ley-26713",
+          "text": [
+            "3.Todo aquel que independientemente del régimen laboral en que se encuentre, mantiene vínculo laboral o contractual de cualquier naturaleza con entidades u organismos del Estado y que en virtud de ello ejerce funciones en dichas entidades u organismos."
+          ],
+          "status": "replaced",
+          "note": "La nueva redacción trata otra materia o es distinta de principio a fin, por eso no se compara con la anterior."
+        },
+        {
+          "from": "2013-12-14",
+          "norm": "ley-30124",
+          "text": [
+            "3. Todo aquel que, independientemente del régimen laboral en que se encuentre, mantiene vínculo laboral o contractual de cualquier naturaleza con entidades u organismos del Estado, incluidas las empresas del Estado o sociedades de economía mixta comprendidas en la actividad empresarial del Estado, y que en virtud de ello ejerce funciones en dichas entidades u organismos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-425-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "4. Los administradores y depositarios de caudales embargados o depositados por autoridad competente, aunque pertenezcan a particulares."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-425-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "5. Los miembros de las Fuerzas Armadas y Policía Nacional."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-425-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "6. Los demás indicados por la Constitución Política y la ley."
+          ]
+        },
+        {
+          "from": "2013-12-14",
+          "norm": "ley-30124",
+          "text": [
+            "6. Los designados, elegidos o proclamados, por autoridad competente, para desempeñar actividades o funciones en nombre o al servicio del Estado o sus entidades."
+          ],
+          "status": "replaced",
+          "note": "El contenido anterior de este inciso pasó al inciso 7."
+        }
+      ]
+    },
+    {
+      "id": "art-425-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "2013-12-14",
+          "norm": "ley-30124",
+          "text": [
+            "7. Los demás indicados por la Constitución Política y la ley."
+          ]
+        }
+      ]
+    }
+  ]
+}

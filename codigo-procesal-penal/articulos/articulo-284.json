@@ -1,0 +1,71 @@
+{
+  "id": "art-284",
+  "label": "Artículo 284",
+  "heading": {
+    "text": "Impugnación",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-284-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. El imputado y el Ministerio Público podrán interponer recurso de apelación, dentro del tercer día de notificado. La apelación no impide la excarcelación del imputado a favor de quien se dictó auto de cesación de la prisión preventiva."
+          ]
+        },
+        {
+          "from": "2023-11-23",
+          "norm": "dleg-1585",
+          "text": [
+            "1. El imputado y el Ministerio Público pueden interponer recurso de apelación, dentro del tercer día de notificado, respecto al auto que se pronuncia sobre la solicitud de cesación de la prisión preventiva. En este supuesto, la apelación no impide la excarcelación del imputado a favor de quien se dicta auto de cesación de la prisión preventiva."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-284-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Rige lo dispuesto, en lo pertinente, en los numerales 1) y 2) del artículo 278."
+          ]
+        },
+        {
+          "from": "2023-11-23",
+          "norm": "dleg-1585",
+          "text": [
+            "2. En caso se dicte la cesación de la prisión preventiva en el marco de la revisión de oficio, el Ministerio Público puede interponer recurso de apelación dentro del tercer día de notificado. La apelación impide la excarcelación del imputado a favor de quien se dictó auto de cesación de la prisión preventiva hasta que la impugnación sea resuelta."
+          ],
+          "status": "replaced",
+          "note": "El contenido anterior de este inciso pasó al inciso 3."
+        }
+      ]
+    },
+    {
+      "id": "art-284-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2023-11-23",
+          "norm": "dleg-1585",
+          "text": [
+            "3. Rige lo dispuesto, en lo pertinente, en los numerales 1) y 2) del artículo 278."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Este artículo rige en todo el país desde el 22 de noviembre de 2015 (Decreto Legislativo 1206). El resto del Código entró en vigencia por etapas."
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "id": "art-206",
+  "label": "Artículo 206",
+  "heading": {
+    "text": "Formas agravadas",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-04-09",
+      "norm": "original",
+      "text": [
+        "La pena para el delito previsto en el artículo 205 será privativa de libertad no menor de uno ni mayor de seis años cuando:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-206-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "1. Es ejecutado en bienes de valor científico, artístico, histórico o cultural, siempre que por el lugar en que se encuentren estén librados a la confianza pública o destinados al servicio, a la utilidad o a la reverencia de un número indeterminado de personas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-206-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "2. Recae sobre medios o vías de comunicación, diques o canales o instalaciones destinadas al servicio público."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-206-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "3. La acción es ejecutada empleando violencia o amenaza contra las personas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-206-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "4. Causa destrucción de plantaciones o muerte de animales."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-206-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "5. Es efectuado en bienes cuya entrega haya sido ordenada judicialmente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-206-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "2010-09-19",
+          "norm": "ley-29583",
+          "text": [
+            "6. Recae sobre infraestructura o instalaciones de transporte de uso público, de sus equipos o elementos de seguridad, o de prestación de servicios públicos de saneamiento, electricidad, gas o telecomunicaciones."
+          ]
+        },
+        {
+          "from": "2016-11-07",
+          "norm": "dleg-1245",
+          "text": [
+            "6. Recae sobre infraestructura o instalaciones de transporte de uso público, de sus equipos o elementos de seguridad, o de prestación de servicios públicos de saneamiento, electricidad o telecomunicaciones."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-206-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "2016-11-07",
+          "norm": "dleg-1245",
+          "text": [
+            "7. Si la conducta recae sobre la infraestructura o instalaciones públicas o privadas para la exploración, explotación, procesamiento, refinación, almacenamiento, transporte, distribución, comercialización o abastecimiento de gas, de hidrocarburos o de sus productos derivados conforme a la legislación de la materia."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "art-190",
+  "label": "Artículo 190",
+  "heading": {
+    "text": "Otros reconocimientos",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-190-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Cuando se disponga reconocer voces, sonidos y cuanto pueda ser objeto de percepción sensorial, se observarán, en lo aplicable, las disposiciones previstas en el artículo anterior."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-190-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Sin perjuicio de levantar el acta respectiva, se podrá disponer que se documente mediante prueba fotográfica o videográfica o mediante otros instrumentos o procedimientos."
+          ]
+        }
+      ]
+    }
+  ]
+}

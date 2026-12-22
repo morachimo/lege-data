@@ -1,0 +1,36 @@
+{
+  "id": "art-466",
+  "label": "Artículo 466",
+  "heading": {
+    "text": "Recursos",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-466-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Contra la sentencia procede recurso de apelación. Rigen las reglas comunes para la admisión y trámite del citado recurso."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-466-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Contra la sentencia de la Sala Penal Superior no procede recurso alguno."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "art-460",
+  "label": "Artículo 460",
+  "heading": {
+    "text": "Control de Admisibilidad",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-460-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Si el Juez considera que la querella no es clara o está incompleta, dispondrá que el querellante particular, dentro de tercer día, aclare o subsane la omisión respecto a los puntos que señale. Si el querellante no lo hiciere, se expedirá resolución dando por no presentada la querella y ordenando su archivo definitivo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-460-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Consentida o ejecutoriada esta resolución, se prohíbe renovar querella sobre el mismo hecho punible."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-460-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. El Juez, por auto especialmente motivado, podrá rechazar de plano la querella cuando sea manifiesto que el hecho no constituye delito, o la acción esté evidentemente prescrita, o verse sobre hechos punibles de acción pública."
+          ]
+        }
+      ]
+    }
+  ]
+}

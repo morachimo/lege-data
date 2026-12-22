@@ -1,0 +1,49 @@
+{
+  "id": "art-182",
+  "label": "Artículo 182",
+  "heading": {
+    "text": "Procedencia",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-182-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Cuando entre lo declarado por el imputado y lo declarado por otro imputado, testigo o el agraviado surjan contradicciones importantes, cuyo esclarecimiento requiera oír a ambos, se realizará el careo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-182-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. De igual manera procede el careo entre agraviados o entre testigos o éstos con los primeros."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-182-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. No procede el careo entre el imputado y la víctima menor de catorce años de edad, salvo que quien lo represente o su defensa lo solicite expresamente."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "art-464",
+  "label": "Artículo 464",
+  "heading": {
+    "text": "Abandono y desistimiento",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-464-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. La inactividad procesal durante tres meses, produce el abandono del proceso, que será declarado de oficio."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-464-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. En cualquier estado del proceso, el querellante puede desistirse o transigir."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-464-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. El que se ha desistido de una querella o la ha abandonado, no podrá intentarla de nuevo."
+          ]
+        }
+      ]
+    }
+  ]
+}

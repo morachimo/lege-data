@@ -1,0 +1,45 @@
+{
+  "id": "art-120",
+  "label": "Artículo 120",
+  "heading": {
+    "text": "Aborto sentimental y eugenésico",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-04-09",
+      "norm": "original",
+      "text": [
+        "El aborto será reprimido con pena privativa de libertad no mayor de tres meses:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-120-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "1.Cuando el embarazo sea consecuencia de violación sexual fuera de matrimonio o inseminación artificial no consentida y ocurrida fuera de matrimonio, siempre que los hechos hubieren sido denunciados o investigados, cuando menos policialmente; o"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-120-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "2. Cuando es probable que el ser en formación conlleve al nacimiento graves taras físicas o psíquicas, siempre que exista diagnóstico médico."
+          ]
+        }
+      ]
+    }
+  ]
+}

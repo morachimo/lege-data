@@ -1,0 +1,36 @@
+{
+  "id": "art-314",
+  "label": "Artículo 314",
+  "heading": {
+    "text": "Pensión anticipada de alimentos",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-314-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. En los delitos de homicidio, lesiones graves, omisión de asistencia familiar prevista en el artículo 150 del Código Penal, violación de la libertad sexual, o delitos que se relacionan con la violencia familiar, el Juez a solicitud de la parte legitimada impondrá una pensión de alimentos para los directamente ofendidos que como consecuencia del hecho punible perpetrado en su agravio se encuentran imposibilitados de obtener el sustento para sus necesidades."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-314-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. El Juez señalará el monto de la asignación que el imputado o el tercero civil ha de pagar por mensualidades adelantadas, las que serán descontadas de la que se establezca en la sentencia firme."
+          ]
+        }
+      ]
+    }
+  ]
+}

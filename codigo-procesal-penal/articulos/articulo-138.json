@@ -1,0 +1,56 @@
+{
+  "id": "art-138",
+  "label": "Artículo 138",
+  "heading": {
+    "text": "Obtención de copias",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-138-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Los sujetos procesales están facultados para solicitar, en cualquier momento, copia, simple o certificada, de las actuaciones insertas en los expedientes fiscal y judicial, así como de las primeras diligencias y de las actuaciones realizadas por la Policía. De la solicitud conoce la autoridad que tiene a su cargo la causa al momento en que se interpone."
+          ]
+        },
+        {
+          "from": "2024-06-22",
+          "norm": "ley-32068",
+          "text": [
+            "1. Los sujetos procesales están facultados para solicitar, en cualquier momento, copia, simple o certificada, de las actuaciones insertas en los expedientes fiscal y judicial, así como de las primeras diligencias y de las actuaciones realizadas por la Policía. De dicha solicitud conoce la autoridad que tiene a su cargo la causa al momento en que se interpone. Las copias solicitadas son otorgadas en forma física o digitalizada; para este último caso, su emisión es gratuita."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-138-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. El Ministerio Público, cuando sea necesario para el cumplimiento de la Investigación Preparatoria, está facultado para obtener de otro Fiscal o del Juez copia de las actuaciones procesales relacionadas con otros procesos e informaciones escritas de su contenido."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-138-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. Si el estado de la causa no lo impide, ni obstaculiza su normal prosecución, siempre que no afecte irrazonablemente derechos fundamentales de terceros, el Fiscal o el Juez podrán ordenar la expedición de copias, informes o certificaciones que hayan sido pedidos mediante solicitud motivada por una autoridad pública o por particulares que acrediten legítimo interés en obtenerlos."
+          ]
+        }
+      ]
+    }
+  ]
+}

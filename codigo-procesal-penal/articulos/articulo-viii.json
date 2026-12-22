@@ -1,0 +1,49 @@
+{
+  "id": "art-viii",
+  "label": "Artículo VIII",
+  "heading": {
+    "text": "Legitimidad de la prueba",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-viii-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Todo medio de prueba será valorado sólo si ha sido obtenido e incorporado al proceso por un procedimiento constitucionalmente legítimo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-viii-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Carecen de efecto legal las pruebas obtenidas, directa o indirectamente, con violación del contenido esencial de los derechos fundamentales de la persona."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-viii-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. La inobservancia de cualquier regla de garantía constitucional establecida a favor del procesado no podrá hacerse valer en su perjuicio."
+          ]
+        }
+      ]
+    }
+  ]
+}

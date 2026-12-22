@@ -1,0 +1,36 @@
+{
+  "id": "art-13",
+  "label": "Artículo 13",
+  "heading": {
+    "text": "Desistimiento",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-13-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. El actor civil podrá desistirse de su pretensión de reparación civil hasta antes del inicio de la Etapa Intermedia del proceso. Ello no perjudica su derecho a ejercerlo en la vía del proceso civil."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-13-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. El desistimiento genera la obligación del pago de costas."
+          ]
+        }
+      ]
+    }
+  ]
+}

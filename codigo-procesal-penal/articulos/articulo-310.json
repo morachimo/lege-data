@@ -1,0 +1,36 @@
+{
+  "id": "art-310",
+  "label": "Artículo 310",
+  "heading": {
+    "text": "Orden de inhibición",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-310-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. El Fiscal o el actor civil, en su caso, podrán solicitar, cumplidos los requisitos establecidos en el artículo 303, que el Juez dicte orden de inhibición para disponer o gravar los bienes del imputado o del tercero civil, que se inscribirá en los Registros Públicos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-310-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Rige, en lo pertinente, lo dispuesto en el Título anterior."
+          ]
+        }
+      ]
+    }
+  ]
+}

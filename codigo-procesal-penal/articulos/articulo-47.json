@@ -1,0 +1,36 @@
+{
+  "id": "art-47",
+  "label": "Artículo 47",
+  "heading": {
+    "text": "Acumulación obligatoria y facultativa",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-47-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. La acumulación es obligatoria en el supuesto del numeral 2) del artículo 31."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-47-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. En los demás casos será facultativa, siempre que los procesos se encuentren en el mismo estado e instancia, y no ocasionen grave retardo en la administración de justicia."
+          ]
+        }
+      ]
+    }
+  ]
+}

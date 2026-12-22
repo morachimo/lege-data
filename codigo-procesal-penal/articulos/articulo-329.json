@@ -1,0 +1,43 @@
+{
+  "id": "art-329",
+  "label": "Artículo 329",
+  "heading": {
+    "text": "Formas de iniciar la investigación",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-329-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. El Fiscal inicia los actos de investigación cuando tenga conocimiento de la sospecha de la comisión de un hecho que reviste los caracteres de delito. Promueve la investigación de oficio o a petición de los denunciantes."
+          ]
+        },
+        {
+          "from": "2024-10-11",
+          "norm": "ley-32130",
+          "text": [
+            "1. La Policía Nacional del Perú inicia los actos de investigación comunicando de forma inmediata al Fiscal cuando tenga conocimiento de la sospecha de la comisión de un hecho que reviste los caracteres de delito por denuncia de los agraviados o mediante disposición fiscal."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-329-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. La inicia de oficio cuando llega a su conocimiento la comisión de un delito de persecución pública."
+          ]
+        }
+      ]
+    }
+  ]
+}

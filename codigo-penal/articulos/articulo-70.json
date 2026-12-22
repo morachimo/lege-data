@@ -1,0 +1,24 @@
+{
+  "id": "art-70",
+  "label": "Artículo 70",
+  "heading": {
+    "text": "Prohibición de comunicación de antecedentes",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-04-09",
+      "norm": "original",
+      "text": [
+        "Producida la rehabilitación, los registros o anotaciones de cualquier clase relativas a la condena impuesta, no pueden ser comunicados a ninguna entidad o persona."
+      ]
+    },
+    {
+      "from": "2013-08-20",
+      "norm": "ley-30076",
+      "text": [
+        "Producida la rehabilitación, los registros o anotaciones de cualquier clase relativas a la condena impuesta solo podrán ser comunicados a solicitud del Ministerio Público o del juez."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "art-181",
+  "label": "Artículo 181",
+  "heading": {
+    "text": "Examen pericial",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-181-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. El examen o interrogatorio del perito en la audiencia se orientará a obtener una mejor explicación sobre la comprobación que se haya efectuado respecto al objeto de la pericia, sobre los fundamentos y la conclusión que sostiene. Tratándose de dictámenes periciales emitidos por una entidad especializada, el interrogatorio podrá entenderse con el perito designado por la entidad."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-181-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. En el caso de informes periciales oficiales discrepantes se promoverá, de oficio inclusive, en el curso del acto oral un debate pericial."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-181-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. En el caso del artículo 180.2, es obligatorio abrir el debate entre el perito oficial y el de parte."
+          ]
+        }
+      ]
+    }
+  ]
+}

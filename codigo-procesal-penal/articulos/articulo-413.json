@@ -1,0 +1,71 @@
+{
+  "id": "art-413",
+  "label": "Artículo 413",
+  "heading": {
+    "text": "Clases",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "2004-07-29",
+      "norm": "original",
+      "text": [
+        "Los recursos contra las resoluciones judiciales son:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-413-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Recurso de reposición"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-413-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Recurso de apelación"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-413-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. Recurso de casación"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-413-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "4. Recurso de queja"
+          ]
+        }
+      ]
+    }
+  ]
+}

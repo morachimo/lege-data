@@ -1,0 +1,27 @@
+{
+  "id": "art-378",
+  "label": "Artículo 378",
+  "heading": {
+    "text": "Denegación o deficiente apoyo policial",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-04-09",
+      "norm": "original",
+      "text": [
+        "El policía que rehusa, omite o retarda, sin causa justificada, la prestación de un auxilio legalmente requerido por la autoridad civil competente, será reprimido con pena privativa de libertad no mayor de dos años.",
+        "Si la prestación de auxilio es requerida por un particular en situación de peligro, la pena será no menor de dos ni mayor de cuatro años."
+      ]
+    },
+    {
+      "from": "2015-11-24",
+      "norm": "ley-30364",
+      "text": [
+        "El policía que rehúsa, omite o retarda, sin causa justificada, la prestación de un auxilio legalmente requerido por la autoridad civil competente, será reprimido con pena privativa de libertad no mayor de dos años.",
+        "Si la prestación de auxilio es requerida por un particular en situación de peligro, la pena será no menor de dos ni mayor de cuatro años.",
+        "La pena prevista en el párrafo segundo se impondrá, si la prestación de auxilio está referida a una solicitud de garantías personales o un caso de violencia familiar."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "art-485",
+  "label": "Artículo 485",
+  "heading": {
+    "text": "Medidas de coerción",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-485-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. El Juez sólo podrá dictar mandato de comparecencia sin restricciones contra el imputado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-485-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Cuando el imputado no se presente voluntariamente a la audiencia, podrá hacérsele comparecer por medio de la fuerza pública, y si fuera necesario se ordenará la prisión preventiva hasta que se realice y culmine la audiencia, la cual se celebrará inmediatamente."
+          ]
+        }
+      ]
+    }
+  ]
+}

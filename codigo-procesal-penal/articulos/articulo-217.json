@@ -1,0 +1,36 @@
+{
+  "id": "art-217",
+  "label": "Artículo 217",
+  "heading": {
+    "text": "Solicitud del Fiscal para incautación y registro de personas",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-217-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Cuando sea el caso, el Fiscal solicitará que el allanamiento comprenda la detención de personas y también la incautación de bienes que puedan servir como prueba o ser objeto de decomiso. En este caso se hará un inventario en varios ejemplares, uno de los cuales se dejará al responsable del recinto allanado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-217-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. El allanamiento, si el Fiscal lo decide, podrá comprender el registro personal de las personas presentes o que lleguen, cuando considere que las mismas pueden ocultar bienes delictivos o que se relacionen con el mismo. El Fiscal, asimismo, podrá disponer, consignando los motivos en el acta, que determinada persona no se aleje antes de que la diligencia haya concluido. El trasgresor será retenido y conducido nuevamente y en forma coactiva al lugar."
+          ]
+        }
+      ]
+    }
+  ]
+}

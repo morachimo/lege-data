@@ -1,0 +1,36 @@
+{
+  "id": "art-388",
+  "label": "Artículo 388",
+  "heading": {
+    "text": "Alegato oral del actor civil",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-388-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. El abogado del actor civil argumentará sobre el agravio que el hecho ha ocasionado a su patrocinado, demostrará el derecho a la reparación que tiene su defendido y destacará la cuantía en que estima el monto de la indemnización, así como pedirá la restitución del bien, si aún es posible, o el pago de su valor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-388-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. El abogado del actor civil podrá esclarecer con toda amplitud los hechos delictuosos en tanto sean relevantes para la imputación de la responsabilidad civil, así como el conjunto de circunstancias que influyan en su apreciación. Está prohibido de calificar el delito."
+          ]
+        }
+      ]
+    }
+  ]
+}

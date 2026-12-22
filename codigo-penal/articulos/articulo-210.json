@@ -1,0 +1,35 @@
+{
+  "id": "art-210",
+  "label": "Artículo 210",
+  "heading": {
+    "text": "Comisión de delito por culpa del agente",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-04-09",
+      "norm": "original",
+      "text": [
+        "El comerciante que causa su propia quiebra perjudicando a sus acreedores por sus gastos excesivos en relación al capital o por cualquier otro acto de negligencia o imprudencia manifiesta, será reprimido con pena privativa de libertad no menor de uno ni mayor de tres años e inhabilitación de uno a dos años conforme el artículo 36, incisos 2 y 4."
+      ]
+    },
+    {
+      "from": "1996-10-23",
+      "norm": "dleg-861",
+      "text": [
+        "El comerciante que causa su propia quiebra perjudicando a sus acreedores por sus gastos excesivos e innecesarios en relación al capital o por cualquier acto de negligencia o imprudencia manifiesta, será reprimido con pena privativa de libertad no menor de uno ni mayor de tres (3) años e inhabilitación de uno a dos (2) años conforme al artículo 36, incisos 2 y 4.",
+        "Si el acto hubiese sido cometido dentro de un proceso de titulización la pena privativa de libertad será no menor de tres (3) ni mayor de cinco (5) años e inhabilitación de dos (2) a cuatro (4) años conforme al artículo 36, incisos 2 y 4."
+      ],
+      "approx": true
+    },
+    {
+      "from": "1999-06-25",
+      "norm": "ley-27146",
+      "text": [
+        "Si el agente realiza por culpa alguna de las conductas descritas en el Artículo 209, los límites máximo y mínimo de las penas privativas de libertad e inhabilitación se reducirán en una mitad."
+      ],
+      "status": "replaced",
+      "note": "La nueva redacción es distinta de principio a fin, por eso no se compara palabra por palabra con la anterior."
+    }
+  ]
+}

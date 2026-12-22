@@ -1,0 +1,36 @@
+{
+  "id": "art-403",
+  "label": "Artículo 403",
+  "heading": {
+    "text": "Inscripción de la condena",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-403-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Se inscribirán en el Registro correspondiente, a cargo del Poder Judicial, todas las penas y medidas de seguridad impuestas y que constan de sentencia firme."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-403-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. La inscripción caducará automáticamente con el cumplimiento de la pena o medida de seguridad impuesta."
+          ]
+        }
+      ]
+    }
+  ]
+}

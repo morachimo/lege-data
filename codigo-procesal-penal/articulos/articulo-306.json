@@ -1,0 +1,36 @@
+{
+  "id": "art-306",
+  "label": "Artículo 306",
+  "heading": {
+    "text": "Sentencia firme y embargo",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-306-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Firme una sentencia absolutoria, un auto de sobreseimiento o resolución equivalente, se alzará de oficio o a petición de parte el embargo adoptado, y se procederá de ser el caso a la determinación de los daños y perjuicios que hubiera podido producir dicha medida si la solicitó el actor civil."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-306-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Firme que sea una sentencia condenatoria, se requerirá de inmediato al afectado el cumplimiento de las responsabilidades correspondientes, bajo apercibimiento de iniciar la ejecución forzosa respecto del bien afectado."
+          ]
+        }
+      ]
+    }
+  ]
+}

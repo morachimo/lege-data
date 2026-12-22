@@ -1,0 +1,75 @@
+{
+  "id": "art-213",
+  "label": "Artículo 213",
+  "heading": {
+    "text": "Examen corporal para prueba de alcoholemia",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-213-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. La Policía, ya sea en su misión de prevención de delitos o en el curso de una inmediata intervención como consecuencia de la posible comisión de un delito mediante la conducción de vehículos, podrá realizar la comprobación de tasas de alcoholemia en aire aspirado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-213-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Si el resultado de la comprobación es positiva o, en todo caso, si se presentan signos evidentes de estar bajo la influencia de bebidas alcohólicas u otro tipo de sustancia prohibida, el intervenido será retenido y conducido al centro de control sanitario correspondiente para realizar la prueba de intoxicación en sangre o en otros fluidos según la prescripción del facultativo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-213-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. La Policía, cuando interviene en operaciones de prevención del delito, según el numeral 1) del presente artículo, elaborará un acta de las diligencias realizadas, abrirá un Libro-Registro en el que se harán constar las comprobaciones de aire aspirado realizadas, y comunicará lo ejecutado al Ministerio Público adjuntando un informe razonado de su intervención."
+          ]
+        },
+        {
+          "from": "2023-12-22",
+          "norm": "dleg-1605",
+          "text": [
+            "3. La Policía, según el numeral 1) del presente artículo, elabora un acta de las diligencias realizadas, abre un Libro-Registro en el que se hace constar las comprobaciones de aire aspirado realizadas. En caso sea positivo el resultado de la prueba de alcoholemia, comunica lo ejecutado al Ministerio Público adjuntando un informe razonado de su intervención."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-213-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "4. Cuando se trata de una intervención como consecuencia de la posible comisión de un delito y deba procederse con arreglo al numeral 2) del presente artículo, rige lo dispuesto en el numeral 4) del artículo 210."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Este artículo rige en todo el país desde el 20 de noviembre de 2009 (Ley 29439). El resto del Código entró en vigencia por etapas."
+    }
+  ]
+}

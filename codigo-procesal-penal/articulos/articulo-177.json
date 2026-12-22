@@ -1,0 +1,49 @@
+{
+  "id": "art-177",
+  "label": "Artículo 177",
+  "heading": {
+    "text": "Perito de parte",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-177-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Producido el nombramiento del perito, los sujetos procesales, dentro del quinto día de notificados u otro plazo que acuerde el Juez, pueden designar, cada uno por su cuenta, los peritos que considere necesarios."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-177-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. El perito de parte está facultado a presenciar las operaciones periciales del perito oficial, hacer las observaciones y dejar las constancias que su técnica les aconseje."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-177-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. Las operaciones periciales deben esperar la designación del perito de parte, salvo que sean sumamente urgentes o en extremo simples."
+          ]
+        }
+      ]
+    }
+  ]
+}

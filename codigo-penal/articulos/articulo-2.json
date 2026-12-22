@@ -1,0 +1,148 @@
+{
+  "id": "art-2",
+  "label": "Artículo 2",
+  "heading": {
+    "text": "Principio de Extraterritorialidad, Principio Real o de Defensa y Principio de Personalidad Activa y Pasiva",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-04-09",
+      "norm": "original",
+      "text": [
+        "La Ley Penal peruana se aplica a todo delito cometido en el extranjero, cuando:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-2-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "1. El agente es funcionario o servidor público en desempeño de su cargo;"
+          ]
+        },
+        {
+          "from": "2022-06-30",
+          "norm": "ley-31501",
+          "text": [
+            "1. El agente es funcionario o servidor público en desempeño de su cargo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "2. Atenta contra la seguridad o la tranquilidad públicas, siempre que produzca sus efectos en el territorio de la República;"
+          ]
+        },
+        {
+          "from": "2007-07-23",
+          "norm": "dleg-982",
+          "text": [
+            "2. Atenta contra la seguridad o la tranquilidad pública o se traten de conductas tipificadas como lavado de activos, siempre que produzcan sus efectos en el territorio de la República;"
+          ]
+        },
+        {
+          "from": "2022-06-30",
+          "norm": "ley-31501",
+          "text": [
+            "2. Atenta contra la seguridad o la tranquilidad pública o se traten de conductas tipificadas como lavado de activos, siempre que produzcan sus efectos en el territorio de la República."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "3. Agravia al Estado y la defensa nacional; a los Poderes del Estado y el orden constitucional o al orden monetario;"
+          ]
+        },
+        {
+          "from": "2022-06-30",
+          "norm": "ley-31501",
+          "text": [
+            "3. Agravia al Estado y la defensa nacional; a los Poderes del Estado y el orden constitucional o al orden monetario."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "4. Es perpetrado contra peruano o por peruano y el delito esté previsto como susceptible de extradición según la Ley peruana, siempre que sea punible también en el Estado en que se cometió y el agente ingresa de cualquier manera al territorio de la República; y,"
+          ]
+        },
+        {
+          "from": "2007-07-23",
+          "norm": "dleg-982",
+          "text": [
+            "4. Es perpetrado contra peruano o por peruano y el delito esté previsto como susceptible de extradición según la Ley peruana, siempre que sea punible también en el Estado en que se cometió y el agente ingresa de cualquier manera al territorio de la República;"
+          ]
+        },
+        {
+          "from": "2022-06-30",
+          "norm": "ley-31501",
+          "text": [
+            "4. Es perpetrado contra peruano o por peruano y el delito esté previsto como susceptible de extradición según la Ley peruana, siempre que sea punible también en el Estado en que se cometió y el agente ingresa de cualquier manera al territorio de la República."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "5. El Perú está obligado a reprimir conforme a tratados internacionales."
+          ]
+        },
+        {
+          "from": "2022-06-30",
+          "norm": "ley-31501",
+          "text": [
+            "5. Se trate del delito de cohecho activo transnacional perpetrado por peruano o representante de una persona jurídica domiciliada en el Perú."
+          ],
+          "status": "replaced",
+          "note": "El contenido anterior de este inciso pasó al inciso 6."
+        }
+      ]
+    },
+    {
+      "id": "art-2-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "2022-06-30",
+          "norm": "ley-31501",
+          "text": [
+            "6. El Perú está obligado a reprimir conforme a tratados internacionales."
+          ]
+        }
+      ]
+    }
+  ]
+}

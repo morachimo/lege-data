@@ -1,0 +1,36 @@
+{
+  "id": "art-391",
+  "label": "Artículo 391",
+  "heading": {
+    "text": "Autodefensa del acusado",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-391-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Concluidos los alegatos orales, se concederá la palabra al acusado para que exponga lo que estime conveniente a su defensa. Limitará su exposición al tiempo que se le ha fijado y a lo que es materia del juicio. Si no cumple con la limitación precedente se le podrá llamar la atención y requerirlo para que concrete su exposición."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-391-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Si el acusado incumple con la limitación impuesta, se dará por terminada su exposición y, en caso grave, se dispondrá se le desaloje de la Sala de Audiencias. En este último supuesto, la sentencia podrá leerse no estando presente el acusado pero estando su defensor o el nombrado de oficio, sin perjuicio de notificársele con arreglo a Ley."
+          ]
+        }
+      ]
+    }
+  ]
+}

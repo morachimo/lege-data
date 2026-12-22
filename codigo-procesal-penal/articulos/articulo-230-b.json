@@ -1,0 +1,19 @@
+{
+  "id": "art-230-b",
+  "label": "Artículo 230-B",
+  "heading": {
+    "text": "Acceso a los datos derivados de las comunicaciones",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "2026-12-16",
+      "norm": "dleg-1757",
+      "text": [
+        "El fiscal, de oficio o a pedido de la Policía Nacional del Perú, en el marco de sus funciones de investigación, y sin autorización judicial previa, puede solicitar a las empresas operadoras de servicios de telecomunicaciones la entrega de los siguientes datos derivados de las comunicaciones que se encuentran bajo su alcance y control: a) el registro histórico de las llamadas telefónicas entrantes y salientes, incluyendo los números de origen y destino, la fecha, hora de inicio y duración de la comunicación, b) los datos de identificación del abonado titular de una línea móvil o de un servicio de internet fijo asociado al IP requerido, y c) los códigos IMEI de los equipos terminales móviles, e IMSI de la tarjeta SIM. La solicitud procede únicamente cuando la información resulte indispensable para la investigación y se trate de delitos tipificados en los artículos 108-C, 108-D, 152, las conductas descritas en los párrafos 200.1, 200.2, 200.3, 200.6, 200.7, 200.8 y 200.9 del artículo 200, y en los artículos 200-A, 279-G, 317, 317-A, 317-B, 317-C y 318-B del Código Penal, y debe observar los principios de necesidad, idoneidad y proporcionalidad. Quedan prohibidos los requerimientos genéricos, indiscriminados o prospectivos.",
+        "Las empresas operadoras de servicios de telecomunicaciones deben atender dicha solicitud en un plazo máximo de cuarenta y ocho (48) horas.",
+        "Una vez recibida la información, el fiscal, dentro del plazo de setenta y dos (72) horas, requiere al Juez competente la correspondiente resolución confirmatoria. El Juez competente emite la resolución correspondiente dentro del plazo máximo de setenta y dos (72) horas, contados a partir del día siguiente de recibido el requerimiento fiscal."
+      ]
+    }
+  ]
+}

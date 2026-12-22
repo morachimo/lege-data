@@ -1,0 +1,36 @@
+{
+  "id": "art-183",
+  "label": "Artículo 183",
+  "heading": {
+    "text": "Reglas del careo",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-183-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. El Juez hará referencia a las declaraciones de los sometidos a careo, les preguntará si las confirman o las modifican, invitándoles, si fuere necesario, a referirse recíprocamente a sus versiones."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-183-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Acto seguido, el Ministerio Público y los demás sujetos procesales podrán interrogar, a los sometidos a careo exclusivamente sobre los puntos materia de contradicción y que determinaron la procedencia de la diligencia."
+          ]
+        }
+      ]
+    }
+  ]
+}

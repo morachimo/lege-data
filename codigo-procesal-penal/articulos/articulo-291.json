@@ -1,0 +1,36 @@
+{
+  "id": "art-291",
+  "label": "Artículo 291",
+  "heading": {
+    "text": "Comparecencia simple",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-291-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. El Juez prescindirá de las restricciones previstas en el artículo 288, cuando el hecho punible denunciado esté penado con una sanción leve o los actos de investigación aportados no lo justifiquen."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-291-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. La infracción de la comparecencia, en los casos en que el imputado sea citado para su declaración o para otra diligencia, determinará la orden de ser conducido compulsivamente por la Policía."
+          ]
+        }
+      ]
+    }
+  ]
+}

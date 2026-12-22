@@ -1,0 +1,108 @@
+{
+  "id": "art-512",
+  "label": "Artículo 512",
+  "heading": {
+    "text": "Autoridad central",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-512-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. La autoridad central en materia de Cooperación Judicial Internacional es la Fiscalía de la Nación. La autoridad extranjera se dirigirá a ella para instar los actos de Cooperación Judicial Internacional, y para coordinar y efectuar consultas en esta materia."
+          ]
+        },
+        {
+          "from": "2016-12-30",
+          "norm": "dleg-1281",
+          "text": [
+            "1. La Fiscalía de la Nación es la Autoridad Central en materia de cooperación jurídica internacional, quien, cuando así lo permitan los tratados, se comunica de manera directa con las Autoridades Centrales extranjeras."
+          ],
+          "status": "replaced",
+          "note": "La nueva redacción trata otra materia o es distinta de principio a fin, por eso no se compara con la anterior."
+        }
+      ]
+    },
+    {
+      "id": "art-512-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Corresponde al Ministerio de Relaciones Exteriores brindar el apoyo necesario a la Fiscalía de la Nación, como autoridad central en sus relaciones con los demás países y órganos internacionales, así como intervenir en la tramitación de las solicitudes de cooperación que formulen las autoridades nacionales. De igual manera, si así lo disponen los Tratados, recibir y poner a disposición de la Fiscalía de la Nación las solicitudes de Cooperación Judicial Internacional que presentan las autoridades extranjeras."
+          ]
+        },
+        {
+          "from": "2016-12-30",
+          "norm": "dleg-1281",
+          "text": [
+            "2. Corresponde a la Autoridad Central, con el apoyo del Ministerio de Relaciones Exteriores cuando así corresponda, gestionar y realizar el seguimiento de las solicitudes de cooperación jurídica internacional, cautelar los plazos y absolver consultas formuladas por las autoridades extranjeras y nacionales."
+          ],
+          "status": "replaced",
+          "note": "El contenido anterior de este inciso pasó al inciso 5."
+        }
+      ]
+    },
+    {
+      "id": "art-512-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. La Fiscalía de la Nación, en coordinación con el Ministerio de Relaciones Exteriores, podrá celebrar con las autoridades centrales del extranjero actos dirigidos al intercambio de tecnología, experiencia, coordinación de la cooperación judicial, capacitación o cualquier otro acto que tenga similares propósitos."
+          ]
+        },
+        {
+          "from": "2016-12-30",
+          "norm": "dleg-1281",
+          "text": [
+            "3. La Autoridad Central recibe y verifica la presentación y otorgamiento de las garantías diplomáticas solicitadas por el Poder Judicial y el Poder Ejecutivo; asimismo, realiza el seguimiento del cumplimiento de las garantías ofrecidas por el Estado peruano o el Estado requirente."
+          ],
+          "status": "replaced",
+          "note": "La nueva redacción trata otra materia o es distinta de principio a fin, por eso no se compara con la anterior."
+        }
+      ]
+    },
+    {
+      "id": "art-512-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2016-12-30",
+          "norm": "dleg-1281",
+          "text": [
+            "4. La Autoridad Central coadyuva con las autoridades nacionales competentes para verificar el cumplimiento del ordenamiento jurídico internacional y el derecho nacional, en materia de cooperación jurídica internacional."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-512-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2016-12-30",
+          "norm": "dleg-1281",
+          "text": [
+            "5. Corresponde al Ministerio de Relaciones Exteriores brindar el apoyo necesario a la Fiscalía de la Nación como Autoridad Central en sus relaciones con los demás países y órganos internacionales, así como intervenir en la tramitación de las solicitudes de cooperación que formulen las autoridades nacionales. De igual manera, si así lo disponen los Tratados, recibir y poner a disposición de la Autoridad Central las solicitudes de cooperación Jurídica internacional que presentan las autoridades extranjeras."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Este artículo rige en todo el país desde el 1 de febrero de 2006 (Ley 28460). El resto del Código entró en vigencia por etapas."
+    }
+  ]
+}

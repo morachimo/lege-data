@@ -1,0 +1,74 @@
+{
+  "id": "art-353",
+  "label": "Artículo 353",
+  "heading": {
+    "text": "Contenido del auto de enjuiciamiento",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-353-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Resueltas las cuestiones planteadas, el Juez dictará el auto de enjuiciamiento. Dicha resolución no es recurrible."
+          ]
+        },
+        {
+          "from": "2024-10-11",
+          "norm": "ley-32130",
+          "text": [
+            "1. Resueltas las cuestiones planteadas, el Juez dictará el auto de enjuiciamiento. Dicha resolución es recurrible si no se encuentra debidamente formulada la imputación necesaria, identificando los hechos y los elementos probatorios que tienden a acreditarla o las observaciones asumidas en la etapa intermedia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-353-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. El auto de enjuiciamiento deberá indicar, bajo sanción de nulidad:",
+            "a) El nombre de los imputados y de los agraviados, siempre que en este último supuesto hayan podido ser identificados;",
+            "b) El delito o delitos materia de la acusación fiscal con indicación del texto legal y, si se hubiere planteado, las tipificaciones alternativas o subsidiarias;",
+            "c) Los medios de prueba admitidos y, de ser el caso, el ámbito de las convenciones probatorias de conformidad con el numeral 6) del artículo anterior;",
+            "d) La indicación de las partes constituidas en la causa.",
+            "e) La orden de remisión de los actuados al Juez encargado del juicio oral."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-353-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. El Juez, si resulta necesario, de oficio o según el pedido de parte formulado conforme a lo dispuesto en el numeral 1 c) del artículo 350, se pronunciará sobre la procedencia o la subsistencia de las medidas de coerción o su sustitución, disponiendo en su caso la libertad del imputado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-353-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2026-12-16",
+          "norm": "dleg-1757",
+          "text": [
+            "4. Si el juez identifica que la acción penal comprendida en el requerimiento acusatorio debió ser encausada a través del proceso inmediato, remite copias a la Autoridad Nacional de Control del Ministerio Público y a la Junta Nacional de Justicia, sin que ello implique la nulidad del proceso penal."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "art-32",
+  "label": "Artículo 32",
+  "heading": {
+    "text": "Competencia por conexión",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "2004-07-29",
+      "norm": "original",
+      "text": [
+        "En los supuestos de conexión previstos en el artículo 31, la competencia se determinará:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-32-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. En el numeral 1), le corresponde al Juez que conoce del delito con pena más grave. A igual gravedad, corresponde al Juez que primero recibió la comunicación prevista en el artículo 3."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-32-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. En el numeral 2), la competencia se determinará subsidiariamente por la fecha de comisión del delito, por el turno en el momento de la comunicación prevista en el numeral 3) o por quien tuviera el proceso más avanzado. En caso de procesos incoados en distintos distritos judiciales, la competencia se establece por razón del territorio."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-32-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. En los numerales 3) y 5), corresponde al que conoce el delito con pena más grave. A igual gravedad compete al Juez Penal que primero hubiera recibido la comunicación prevista en el numeral 3)."
+          ]
+        },
+        {
+          "from": "2013-08-20",
+          "norm": "ley-30076",
+          "text": [
+            "3. En los numerales 3) y 5), corresponde al que conoce el delito con pena más grave. A igual gravedad compete al juez penal que primero hubiera recibido la comunicación prevista en el artículo 3."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-32-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "4. En el numeral 4) corresponderá al que conoce del delito con pena más grave."
+          ]
+        }
+      ]
+    }
+  ]
+}

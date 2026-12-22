@@ -1,0 +1,62 @@
+{
+  "id": "art-154",
+  "label": "Artículo 154",
+  "heading": {
+    "text": "Efectos de la nulidad",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-154-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. La nulidad de un acto anula todos los efectos o actos consecutivos que dependen de él. El Juez precisará los actos dependientes que son anulados."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-154-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Los defectos deberán ser subsanados, siempre que sea posible, renovando el acto, rectificando su error o cumpliendo el acto omitido."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-154-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. La declaración de nulidad conlleva la regresión del proceso al estado e instancia en que se ha cumplido el acto nulo. Sin embargo, no se podrá retraer el proceso a etapas ya precluidas salvo en los casos en que así correspondiere de acuerdo con las normas del recurso de apelación o de casación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-154-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "4. La declaración de nulidad de actuaciones realizadas durante la Investigación Preparatoria, no importará la reapertura de ésta. Asimismo, las nulidades declaradas durante el desarrollo del juicio oral no retrotraerán el procedimiento a la etapa de investigación o a la etapa intermedia."
+          ]
+        }
+      ]
+    }
+  ]
+}

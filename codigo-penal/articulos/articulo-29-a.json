@@ -1,0 +1,146 @@
+{
+  "id": "art-29-a",
+  "label": "Artículo 29-A",
+  "heading": {
+    "text": "Cumplimiento de la pena de vigilancia electrónica personal",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "2010-01-20",
+      "norm": "ley-29499",
+      "text": [
+        "La pena de vigilancia electrónica personal se cumplirá de la siguiente forma:"
+      ],
+      "note": "La vigilancia electrónica se aplicó por etapas, según un calendario por distritos judiciales."
+    },
+    {
+      "from": "2020-06-05",
+      "norm": "dleg-1514",
+      "text": [
+        "La pena de vigilancia electrónica personal se cumple de la siguiente forma:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-29-a-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2010-01-20",
+          "norm": "ley-29499",
+          "text": [
+            "1. La ejecución se realizará en el domicilio o lugar que señale el condenado, a partir del cual se determinará su radio de acción, itinerario de desplazamiento y tránsito."
+          ],
+          "note": "La vigilancia electrónica se aplicó por etapas, según un calendario por distritos judiciales."
+        },
+        {
+          "from": "2020-06-05",
+          "norm": "dleg-1514",
+          "text": [
+            "1. La ejecución se realiza en el domicilio o lugar que señale el condenado, a partir del cual se determina su radio de acción, itinerario de desplazamiento y tránsito, sujeto a aprobación del Juez."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-29-a-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2010-01-20",
+          "norm": "ley-29499",
+          "text": [
+            "2. El condenado estará sujeto a vigilancia electrónica personal para cuyo cumplimiento el juez fijará las reglas de conducta que prevé la ley, así como todas aquellas reglas que considere necesarias a fin de asegurar la idoneidad del mecanismo de control."
+          ],
+          "note": "La vigilancia electrónica se aplicó por etapas, según un calendario por distritos judiciales."
+        },
+        {
+          "from": "2020-06-05",
+          "norm": "dleg-1514",
+          "text": [
+            "2. La persona condenada está sujeta a vigilancia electrónica personal, para lo cual el Juez fija las reglas de conducta previstas en la ley, así como todas aquellas que considere necesarias para asegurar la idoneidad del mecanismo de control."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-29-a-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2010-01-20",
+          "norm": "ley-29499",
+          "text": [
+            "3. El cómputo de la aplicación de la vigilancia electrónica personal será a razón de un día de privación de libertad por un día de vigilancia electrónica personal."
+          ],
+          "note": "La vigilancia electrónica se aplicó por etapas, según un calendario por distritos judiciales."
+        },
+        {
+          "from": "2020-06-05",
+          "norm": "dleg-1514",
+          "text": [
+            "3. El cómputo de la aplicación de la vigilancia electrónica personal es a razón de un día de privación de libertad por un día de vigilancia electrónica personal."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-29-a-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2010-01-20",
+          "norm": "ley-29499",
+          "text": [
+            "4. El condenado que no haya sido anteriormente sujeto de sentencia condenatoria por delito doloso podrá acceder a la pena de vigilancia electrónica personal. Se dará prioridad a:",
+            "a) Los mayores de 65 años.",
+            "b) Los que sufran de enfermedad grave, acreditada con pericia médico legal.",
+            "c) Los que adolezcan de discapacidad física permanente que afecte sensiblemente su capacidad de desplazamiento.",
+            "d) Las mujeres gestantes dentro del tercer trimestre del proceso de gestación. Igual tratamiento tendrán durante los doce meses siguientes a la fecha del nacimiento.",
+            "e) La madre que sea cabeza de familia con hijo menor o con hijo o cónyuge que sufra de discapacidad permanente, siempre y cuando haya estado bajo su cuidado. En ausencia de ella, el padre que se encuentre en las mismas circunstancias tendrá el mismo tratamiento."
+          ],
+          "note": "La vigilancia electrónica se aplicó por etapas, según un calendario por distritos judiciales."
+        },
+        {
+          "from": "2020-06-05",
+          "norm": "dleg-1514",
+          "text": [
+            "4. No procede imponer la pena de vigilancia electrónica personal a quien haya sido anteriormente condenado por delito doloso, siempre que sea considerado como reincidente o habitual, conforme a lo dispuesto por los artículos 46-B y 46-C del Código Penal."
+          ],
+          "status": "replaced",
+          "note": "La nueva redacción trata otra materia o es distinta de principio a fin, por eso no se compara con la anterior."
+        }
+      ]
+    },
+    {
+      "id": "art-29-a-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2010-01-20",
+          "norm": "ley-29499",
+          "text": [
+            "5. El condenado deberá previamente acreditar las condiciones de su vida personal, laboral, familiar o social con un informe social y psicológico."
+          ],
+          "note": "La vigilancia electrónica se aplicó por etapas, según un calendario por distritos judiciales."
+        },
+        {
+          "from": "2020-06-05",
+          "norm": "dleg-1514",
+          "text": [
+            "5. Para imponer la pena de vigilancia electrónica personal, el Juez debe valorar las condiciones, previamente acreditadas, de vida personal, laboral, familiar o social, de la persona condenada; así como, de ser el caso, si estas se encuentran en alguno de los siguientes supuestos:",
+            "a) Los mayores de 65 años.",
+            "b) Los que sufran de enfermedad grave, acreditada con pericia médico legal.",
+            "c) Los que adolezcan de discapacidad física permanente que afecte sensiblemente su capacidad de desplazamiento.",
+            "d) Las mujeres gestantes dentro del tercer trimestre del proceso de gestación. Igual tratamiento tendrán durante los doce meses siguientes a la fecha del nacimiento.",
+            "e) La madre que sea cabeza de familia con hijo menor o con hijo o cónyuge que sufra de discapacidad permanente, siempre y cuando haya estado bajo su cuidado. En ausencia de ella, el padre que se encuentre en las mismas circunstancias tendrá el mismo tratamiento."
+          ],
+          "status": "replaced",
+          "note": "La nueva redacción trata otra materia o es distinta de principio a fin, por eso no se compara con la anterior."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "art-124",
+  "label": "Artículo 124",
+  "heading": {
+    "text": "Error material, aclaración y adición",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-124-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. El Juez podrá corregir, en cualquier momento, los errores puramente materiales o numéricos contenidos en una resolución."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-124-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. En cualquier momento, el Juez podrá aclarar los términos oscuros, ambiguos o contradictorios en que estén redactadas las resoluciones o podrá adicionar su contenido, si hubiera omitido resolver algún punto controvertido, siempre que tales actos no impliquen una modificación de lo resuelto."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-124-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. Dentro de los tres días posteriores a la notificación, las partes podrán solicitar la aclaración o la adición de los pronunciamientos. La solicitud suspenderá el término para interponer los recursos que procedan."
+          ]
+        }
+      ]
+    }
+  ]
+}

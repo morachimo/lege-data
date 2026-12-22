@@ -1,0 +1,102 @@
+{
+  "id": "art-127",
+  "label": "Artículo 127",
+  "heading": {
+    "text": "Notificación",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-127-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Las Disposiciones y las Resoluciones deben ser notificadas a los sujetos procesales, dentro de las veinticuatro horas después de ser dictadas, salvo que se disponga un plazo menor."
+          ]
+        },
+        {
+          "from": "2024-06-22",
+          "norm": "ley-32068",
+          "text": [
+            "1. Las disposiciones y las resoluciones deben ser notificadas a los sujetos procesales, por medio físico o electrónico, dentro de las veinticuatro horas después de ser dictadas, salvo que se disponga un plazo menor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-127-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. La primera notificación al imputado detenido o preso será efectuada en el primer centro de detención donde fue conducido, mediante la entrega de copia a la persona, o si no es posible el Director del Establecimiento informará inmediatamente al detenido o preso con el medio más rápido."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-127-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. Salvo que el imputado no detenido haya fijado domicilio procesal, la primera notificación se hará personalmente, entregándole una copia, en su domicilio real o centro de trabajo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-127-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "4. Si las partes tienen defensor o apoderado, las notificaciones deberán ser dirigidas solamente a estos, excepto si la Ley o la naturaleza del acto exigen que aquellas también sean notificadas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-127-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "5. Cuando la notificación deba practicarse por medio de lectura, se leerá el contenido de la resolución y si el interesado solicita copia se le entregará."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-127-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "6. Rige, en lo pertinente, lo dispuesto en el Código Procesal Civil, con las precisiones establecidas en los Reglamentos respectivos que dictarán la Fiscalía de la Nación y el Consejo Ejecutivo del Poder Judicial, en el ámbito que les corresponda."
+          ]
+        },
+        {
+          "from": "2024-06-22",
+          "norm": "ley-32068",
+          "text": [
+            "6. Rige, en lo pertinente, lo dispuesto en el Código Procesal Civil, con las precisiones establecidas en los reglamentos respectivos que dictarán la Fiscalía de la Nación y el Consejo Ejecutivo del Poder Judicial, en el ámbito que les corresponda, sin contravenir las disposiciones vigentes."
+          ]
+        }
+      ]
+    }
+  ]
+}

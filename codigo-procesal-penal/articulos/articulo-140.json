@@ -1,0 +1,49 @@
+{
+  "id": "art-140",
+  "label": "Artículo 140",
+  "heading": {
+    "text": "Reemplazo de los originales faltantes por copias",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-140-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Cuando, por cualquier causa se destruya, se pierda o sea sustraído el expediente, o el original de las disposiciones y resoluciones o de otros actos procesales necesarios, la copia certificada tendrá el valor del original y será insertado en el lugar en que debería encontrarse el original."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-140-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Con tal fin, el Fiscal o el Juez, según el caso, incluso de oficio, ordenará, a quien tenga la copia, entregarla a la Secretaría, sin perjuicio del derecho de obtener gratuitamente otra copia certificada."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-140-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. La reposición también podrá efectuarse utilizando los archivos informáticos del Ministerio Público o del Poder Judicial."
+          ]
+        }
+      ]
+    }
+  ]
+}

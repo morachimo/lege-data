@@ -1,0 +1,36 @@
+{
+  "id": "art-92",
+  "label": "Artículo 92",
+  "heading": {
+    "text": "Designación de apoderado judicial",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-92-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Una vez que la persona jurídica es incorporada al proceso, se requerirá a su órgano social que designe un apoderado judicial. No podrá designarse como tal a la persona natural que se encuentre imputada por los mismos hechos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-92-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Si, previo requerimiento, en el plazo de cinco días, no se designa un apoderado judicial, lo hará el Juez."
+          ]
+        }
+      ]
+    }
+  ]
+}

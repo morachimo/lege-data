@@ -1,0 +1,58 @@
+{
+  "id": "art-271",
+  "label": "Artículo 271",
+  "heading": {
+    "text": "Elaboración clandestina de productos",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-04-09",
+      "norm": "original",
+      "text": [
+        "Será reprimido con pena privativa de libertad no menor de uno ni mayor de cuatro años, sin perjuicio del decomiso cuando ello proceda, el que:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-271-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "1. Elabora mercaderías gravadas cuya producción, sin autorización, esté prohibida."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-271-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "2. Habiendo cumplido los requisitos establecidos, realiza la elaboración de dichas mercaderías con maquinarias, equipos o instalaciones ignoradas por la autoridad o modificados sin conocimiento de ésta."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-271-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "3. Ocultar la producción o existencia de estas mercaderías."
+          ]
+        }
+      ]
+    }
+  ]
+}

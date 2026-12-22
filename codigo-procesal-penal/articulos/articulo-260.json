@@ -1,0 +1,49 @@
+{
+  "id": "art-260",
+  "label": "Artículo 260",
+  "heading": {
+    "text": "Arresto Ciudadano",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-260-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. En los casos previstos en el artículo anterior, toda persona podrá proceder al arresto en estado de flagrancia delictiva."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-260-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. En este caso debe entregar inmediatamente al arrestado y las cosas que constituyan el cuerpo del delito a la Policía más cercana. Se entiende por entrega inmediata el tiempo que demanda el dirirgirse a la dependencia policial más cercana o al Policía que se halle por inmediaciones del lugar. En ningún caso el arresto autoriza a encerrar o mantener privada de su libertad en un lugar público o privado hasta su entrega a la autoridad policial. La Policía redactará un acta donde se haga constar la entrega y las demás circunstancias de la intervención."
+          ]
+        },
+        {
+          "from": "2025-05-24",
+          "norm": "ley-32348",
+          "text": [
+            "2. En este caso debe entregar inmediatamente al arrestado y las cosas que constituyan el cuerpo del delito a la Policía Nacional del Perú, para que esta última los conduzca a la Unidad de Flagrancia Delictiva respectiva, bajo responsabilidad funcional. Se entiende por entrega inmediata el tiempo que demanda el dirigirse a la dependencia policial más cercana o al Policía que se halle por inmediaciones del lugar. En ningún caso el arresto autoriza a encerrar o mantener privada de su libertad en un lugar público o privado hasta su entrega a la autoridad policial. El juzgado o la Policía, dependiendo del caso, redactará un acta donde se haga constar la entrega y las demás circunstancias de la intervención."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Este artículo rige en todo el país desde el 1 de julio de 2009 (Ley 29372). El resto del Código entró en vigencia por etapas."
+    }
+  ]
+}

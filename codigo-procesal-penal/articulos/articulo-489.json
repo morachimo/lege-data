@@ -1,0 +1,36 @@
+{
+  "id": "art-489",
+  "label": "Artículo 489",
+  "heading": {
+    "text": "Ejecución Penal",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-489-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. La ejecución de las sentencias condenatorias firmes, salvo lo dispuesto por el Código de Ejecución Penal respecto de los beneficios penitenciarios, serán de competencia del Juez de la Investigación Preparatoria."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-489-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. El Juez de la Investigación Preparatoria está facultado para resolver todos los incidentes que se susciten durante la ejecución de las sanciones establecidas en el numeral anterior. Hará las comunicaciones dispuestas por la Ley y practicará las diligencias necesarias para su debido cumplimiento."
+          ]
+        }
+      ]
+    }
+  ]
+}

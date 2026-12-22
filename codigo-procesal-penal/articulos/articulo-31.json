@@ -1,0 +1,84 @@
+{
+  "id": "art-31",
+  "label": "Artículo 31",
+  "heading": {
+    "text": "Conexión procesal",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "2004-07-29",
+      "norm": "original",
+      "text": [
+        "Existe conexión de procesos en los siguientes casos:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-31-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Cuando se imputa a una persona la comisión de varios delitos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-31-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Cuando varias personas aparezcan como autores o partícipes del mismo hecho punible."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-31-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. Cuando varias personas vinculadas por una misma voluntad criminal hayan cometido diversos hechos punibles en tiempo y lugar diferentes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-31-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "4. Cuando el hecho delictuoso ha sido cometido para facilitar otro delito o para asegurar la impunidad."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-31-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "5. Cuando se trate de imputaciones recíprocas."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "art-410",
+  "label": "Artículo 410",
+  "heading": {
+    "text": "Impugnación diferida",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-410-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. En los procesos con pluralidad de imputados o de delitos, cuando se dicte auto de sobreseimiento, estando pendiente el juzgamiento de los otros, la impugnación que se presente si es concedida reservará la remisión de los autos hasta que se pronuncie la sentencia que ponga fin a la instancia, salvo que ello ocasione grave perjuicio a alguna de las partes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-410-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. En este último caso, la parte afectada podrá interponer recurso de queja, en el modo y forma previsto por la Ley."
+          ]
+        }
+      ]
+    }
+  ]
+}

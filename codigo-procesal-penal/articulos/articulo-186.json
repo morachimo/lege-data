@@ -1,0 +1,36 @@
+{
+  "id": "art-186",
+  "label": "Artículo 186",
+  "heading": {
+    "text": "Reconocimiento",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-186-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Cuando sea necesario se ordenará el reconocimiento del documento, por su autor o por quien resulte identificado según su voz, imagen, huella, señal u otro medio, así como por aquél que efectuó el registro. Podrán ser llamados a reconocerlo personas distintas, en calidad de testigos, si están en condiciones de hacerlo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-186-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. También podrá acudirse a la prueba pericial cuando corresponda establecer la autenticidad de un documento."
+          ]
+        }
+      ]
+    }
+  ]
+}

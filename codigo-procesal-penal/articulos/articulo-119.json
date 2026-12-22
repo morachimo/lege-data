@@ -1,0 +1,36 @@
+{
+  "id": "art-119",
+  "label": "Artículo 119",
+  "heading": {
+    "text": "Interrogatorio",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-119-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Las personas que sean interrogadas deberán responder de viva voz y sin consultar notas ni documentos, con excepción de los peritos y de quienes sean autorizados para ello, incluso los imputados, en razón de sus condiciones o de la naturaleza de los hechos o circunstancias del proceso."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-119-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. El declarante será invitado a manifestar cuanto conozca sobre el asunto de que se trate y después, si es necesario, se le interrogará. Las preguntas que se le formulen no serán impertinentes, capciosas ni sugestivas."
+          ]
+        }
+      ]
+    }
+  ]
+}

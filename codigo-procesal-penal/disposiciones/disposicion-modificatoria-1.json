@@ -1,0 +1,36 @@
+{
+  "id": "disposicion-modificatoria-1",
+  "label": "Primera disposición modificatoria y derogatoria",
+  "heading": {
+    "text": "Control del Ministerio Público de los bienes incautados",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "disposicion-modificatoria-1-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Corresponde al Ministerio Público la supervisión de los organismos que por Ley se han creado o habilitado para el depósito, administración y disposición durante el proceso de bienes incautados."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "disposicion-modificatoria-1-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. El Fiscal de la Nación dictará las normas reglamentarias que hagan efectiva la supervisión de dichas entidades por el Ministerio Público."
+          ]
+        }
+      ]
+    }
+  ]
+}

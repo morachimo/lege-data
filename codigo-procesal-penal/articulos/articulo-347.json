@@ -1,0 +1,53 @@
+{
+  "id": "art-347",
+  "label": "Artículo 347",
+  "heading": {
+    "text": "Auto de sobreseimiento",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-347-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. El auto que dispone el sobreseimiento de la causa deberá expresar:",
+            "a) Los datos personales del imputado;",
+            "b) La exposición del hecho objeto de la Investigación Preparatoria;",
+            "c) Los fundamentos de hecho y de derecho; y,",
+            "d) La parte resolutiva, con la indicación expresa de los efectos del sobreseimiento que correspondan."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-347-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. El sobreseimiento tiene carácter definitivo. Importa el archivo definitivo de la causa con relación al imputado en cuyo favor se dicte y tiene la autoridad de cosa juzgada. En dicha resolución se levantarán las medidas coercitivas, personales y reales, que se hubieren expedido contra la persona o bienes del imputado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-347-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. Contra el auto de sobreseimiento procede recurso de apelación. La impugnación no impide la inmediata libertad del imputado a quien favorece."
+          ]
+        }
+      ]
+    }
+  ]
+}

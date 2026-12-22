@@ -1,0 +1,69 @@
+{
+  "id": "art-196",
+  "label": "Artículo 196",
+  "heading": {
+    "text": "Necropsia",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-196-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Cuando sea probable que se trate de un caso de criminalidad se practicará la necropsia para determinar la causa de la muerte."
+          ]
+        },
+        {
+          "from": "2021-06-11",
+          "norm": "ley-31212",
+          "text": [
+            "1. Cuando sea probable que se trate de un caso de criminalidad se practicará la necropsia para determinar la causa de la muerte. En el contexto de declaratoria de emergencia sanitaria nacional, regional o local y cuando exista sospecha criminal, la necropsia y los actos previos se realizarán conforme a los protocolos emitidos para tal efecto por la autoridad sanitaria competente, en coordinación con el Ministerio Público."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-196-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. En caso de muerte producida por accidente en un medio de transporte, o como resultado de un desastre natural, en que las causas de la misma sea consecuencia directa de estos hechos, no será exigible la necropsia sin perjuicio de la identificación del cadáver antes de la entrega a sus familiares. En todo caso, es obligatoria la necropsia al cadáver de quien tenía a cargo la conducción del medio de transporte siniestrado. En los demás casos se practica a solicitud de parte o de sus familiares."
+          ]
+        },
+        {
+          "from": "2021-06-11",
+          "norm": "ley-31212",
+          "text": [
+            "2. En caso de muerte producida por accidente en un medio de transporte, o como resultado de un desastre natural o enfermedad epidémica o pandémica que implique la declaratoria de emergencia sanitaria nacional, regional o local, en que las causas de la misma sea consecuencia directa de estos hechos, no será exigible la necropsia sin perjuicio de la identificación del cadáver antes de la entrega a sus familiares. Es obligatoria la necropsia al cadáver de quien tenía a cargo la conducción del medio de transporte siniestrado. En los demás casos se practica a solicitud de parte o de sus familiares."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-196-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. La necropsia será practicada por peritos. El Fiscal decidirá si él o su adjunto deban presenciarla. Al acto pueden asistir los abogados de los demás sujetos procesales e incluso acreditar peritos de parte."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Este artículo rige en todo el país desde el 11 de junio de 2021 (Ley 31212). El resto del Código entró en vigencia por etapas."
+    }
+  ]
+}

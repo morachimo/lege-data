@@ -1,0 +1,162 @@
+{
+  "id": "art-108-c",
+  "label": "Artículo 108-C",
+  "heading": {
+    "text": "Sicariato",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "2015-07-28",
+      "norm": "dleg-1181",
+      "text": [
+        "El que mata a otro por orden, encargo o acuerdo, con el propósito de obtener para sí o para otro un beneficio económico o de cualquier otra índole, será reprimido con pena privativa de libertad no menor de veinticinco años y con inhabilitación establecida en el numeral 6 del artículo 36, según corresponda.",
+        "Las mismas penas se imponen a quien ordena, encarga, acuerda el sicariato o actúa como intermediario.",
+        "Será reprimido con pena privativa de libertad de cadena perpetua si la conducta descrita en el primer párrafo se realiza:"
+      ]
+    },
+    {
+      "from": "2025-10-18",
+      "norm": "ley-32468",
+      "text": [
+        "El que mata a otro por orden, encargo o acuerdo, con el propósito de obtener para sí o para otro un beneficio económico o de cualquier otra índole, será reprimido con pena privativa de libertad no menor de treinta años y con inhabilitación establecida en el numeral 6 del artículo 36, según corresponda.",
+        "Las mismas penas se imponen a quien ordena, encarga, acuerda el sicariato o actúa como intermediario.",
+        "Será reprimido con pena privativa de libertad de cadena perpetua si la conducta descrita en el primer párrafo se realiza:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-108-c-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2015-07-28",
+          "norm": "dleg-1181",
+          "text": [
+            "1. Valiéndose de un menor de edad o de otro inimputable para ejecutar la conducta"
+          ]
+        },
+        {
+          "from": "2025-10-18",
+          "norm": "ley-32468",
+          "text": [
+            "1. Valiéndose de un menor de edad o de otro inimputable para ejecutar la conducta."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-108-c-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2015-07-28",
+          "norm": "dleg-1181",
+          "text": [
+            "2. Para dar cumplimiento a la orden de una organización criminal"
+          ]
+        },
+        {
+          "from": "2025-10-18",
+          "norm": "ley-32468",
+          "text": [
+            "2. Para dar cumplimiento a la orden de una banda criminal u organización criminal."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-108-c-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2015-07-28",
+          "norm": "dleg-1181",
+          "text": [
+            "3. Cuando en la ejecución intervienen dos o más personas"
+          ]
+        },
+        {
+          "from": "2025-10-18",
+          "norm": "ley-32468",
+          "text": [
+            "3. Cuando en la ejecución intervienen dos o más personas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-108-c-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2015-07-28",
+          "norm": "dleg-1181",
+          "text": [
+            "4. Cuando las víctimas sean dos o más personas"
+          ]
+        },
+        {
+          "from": "2025-10-18",
+          "norm": "ley-32468",
+          "text": [
+            "4. Cuando las víctimas sean dos o más personas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-108-c-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2015-07-28",
+          "norm": "dleg-1181",
+          "text": [
+            "5. Cuando las víctimas estén comprendidas en los artículos 107 primer párrafo, 108-A y 108-B primer párrafo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-108-c-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "2015-07-28",
+          "norm": "dleg-1181",
+          "text": [
+            "6. Cuando se utilice armas de guerra."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-108-c-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "2025-10-18",
+          "norm": "ley-32468",
+          "text": [
+            "7. Contra quien realiza o promueve cualquier tipo de servicio público, actividad comercial o actividad empresarial."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-108-c-inc-8",
+      "label": "Inciso 8",
+      "versions": [
+        {
+          "from": "2025-10-18",
+          "norm": "ley-32468",
+          "text": [
+            "8. Para dar cumplimiento a una orden proveniente del interior de un establecimiento penitenciario."
+          ]
+        }
+      ]
+    }
+  ]
+}

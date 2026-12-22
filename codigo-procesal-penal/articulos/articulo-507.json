@@ -1,0 +1,36 @@
+{
+  "id": "art-507",
+  "label": "Artículo 507",
+  "heading": {
+    "text": "Anticipo de gastos",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-507-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Cuando sea necesario efectuar un gasto, el órgano jurisdiccional respectivo lo estimará, y quien ofreció la medida lo anticipará, consignando la suma necesaria para llevar a cabo la diligencia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-507-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Si está en imposibilidad de sufragar el anticipo del gasto, siempre que sea posible y la medida imprescindible, lo hará el Estado con cargo a su devolución cuando corresponda."
+          ]
+        }
+      ]
+    }
+  ]
+}

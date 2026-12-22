@@ -1,0 +1,17 @@
+{
+  "id": "art-x",
+  "label": "Artículo X",
+  "heading": {
+    "text": "Aplicación Supletoria de la Ley Penal",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-04-09",
+      "norm": "original",
+      "text": [
+        "Las normas generales de este Código son aplicables a los hechos punibles previstos en leyes especiales."
+      ]
+    }
+  ]
+}

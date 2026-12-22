@@ -1,0 +1,36 @@
+{
+  "id": "art-199",
+  "label": "Artículo 199",
+  "heading": {
+    "text": "Examen de lesiones y de agresión sexual",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-199-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. En caso de lesiones corporales se exigirá que el perito determine el arma o instrumento que la haya ocasionado, y si dejaron o no deformaciones y señales permanentes en el rostro, puesto en peligro la vida, causado enfermedad incurable o la pérdida de un miembro u órgano y, en general, todas las circunstancias que conforme al Código Penal influyen en la calificación del delito."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-199-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. En caso de agresión sexual, el examen médico será practicado exclusivamente por el médico encargado del servicio con la asistencia, si fuera necesario de un profesional auxiliar. Sólo se permitirá la presencia de otras personas previo consentimiento de la persona examinada."
+          ]
+        }
+      ]
+    }
+  ]
+}

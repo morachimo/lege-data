@@ -1,0 +1,98 @@
+{
+  "id": "art-429",
+  "label": "Artículo 429",
+  "heading": {
+    "text": "Causales",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "2004-07-29",
+      "norm": "original",
+      "text": [
+        "Son causales para interponer recurso de casación:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-429-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Si la sentencia o auto han sido expedidos con inobservancia de algunas de las garantías constitucionales de carácter procesal o material, o con una indebida o errónea aplicación de dichas garantías."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-429-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Si la sentencia o auto incurre o deriva de una inobservancia de las normas legales de carácter procesal sancionadas con la nulidad."
+          ]
+        },
+        {
+          "from": "2024-10-11",
+          "norm": "ley-32130",
+          "text": [
+            "2. Si la sentencia o auto incurre o deriva de una inobservancia de las normas legales de carácter procesal."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-429-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. Si la sentencia o auto importa una indebida aplicación, una errónea interpretación o una falta de aplicación de la Ley penal o de otras normas jurídicas necesarias para su aplicación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-429-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "4. Si la sentencia o auto ha sido expedido con falta o manifiesta ilogicidad de la motivación, cuando el vicio resulte de su propio tenor."
+          ]
+        },
+        {
+          "from": "2024-10-11",
+          "norm": "ley-32130",
+          "text": [
+            "4. Si la sentencia o auto ha sido expedido con falta o manifiesta ilogicidad de la motivación, cuando el vicio resulte de su propio tenor o se ha pronunciado en contraposición de lo resuelto en casos similares, siempre y cuando favorezca al reo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-429-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "5. Si la sentencia o auto se aparta de la doctrina jurisprudencial establecida por la Corte Suprema o, en su caso, por el Tribunal Constitucional."
+          ]
+        }
+      ]
+    }
+  ]
+}

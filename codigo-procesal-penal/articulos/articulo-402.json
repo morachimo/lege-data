@@ -1,0 +1,36 @@
+{
+  "id": "art-402",
+  "label": "Artículo 402",
+  "heading": {
+    "text": "Ejecución provisional",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-402-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. La sentencia condenatoria, en su extremo penal, se cumplirá provisionalmente aunque se interponga recurso contra ella, salvo los casos en que la pena sea de multa o limitativa de derechos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-402-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Si el condenado estuviere en libertad y se impone pena o medida de seguridad privativa de libertad de carácter efectivo, el Juez Penal según su naturaleza o gravedad y el peligro de fuga, podrá optar por su inmediata ejecución o imponer algunas de las restricciones previstas en el artículo 288 mientras se resuelve el recurso."
+          ]
+        }
+      ]
+    }
+  ]
+}

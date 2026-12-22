@@ -1,0 +1,84 @@
+{
+  "id": "art-134",
+  "label": "Artículo 134",
+  "heading": {
+    "text": "Prueba de la verdad de las imputaciones",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-04-09",
+      "norm": "original",
+      "text": [
+        "El autor del delito previsto en el artículo 132 puede probar la veracidad de sus imputaciones sólo en los casos siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-134-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "1. Cuando la persona ofendida es un funcionario público y los hechos, cualidades o conductas que se le hubieran atribuído se refieren al ejercicio de sus funciones."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-134-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "2. Cuando por los hechos imputados está aún abierto un proceso penal contra la persona ofendida."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-134-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "3. Cuando es evidente que el autor del delito ha actuado en interés de causa pública o en defensa propia."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-134-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "4. Cuando el querellante pide formalmente que el proceso se siga hasta establecer la verdad o falsedad de los hechos o de la cualidad o conducta que se le haya atribuido."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-134-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "1991-04-09",
+        "norm": "original",
+        "text": [
+          "Si la verdad de los hechos, cualidad o conducta resulta probada, el autor de la imputación estará exento de pena."
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "art-463",
+  "label": "Artículo 463",
+  "heading": {
+    "text": "Medidas de coerción personal",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-463-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Únicamente podrá dictarse contra el querellado la medida de comparecencia, simple o restrictiva, según el caso. Las restricciones sólo se impondrán si existen fundamentos razonables de peligro de fuga o de entorpecimiento de la actividad probatoria."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-463-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Si el querellado, debidamente notificado, no asiste al juicio oral o se ausente durante su desarrollo, se le declarará reo contumaz y se dispondrá su conducción compulsiva, reservándose el proceso hasta que sea habido."
+          ]
+        }
+      ]
+    }
+  ]
+}

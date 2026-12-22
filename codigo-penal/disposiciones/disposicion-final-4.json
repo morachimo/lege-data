@@ -1,0 +1,97 @@
+{
+  "id": "disposicion-final-4",
+  "label": "Cuarta disposición final y transitoria",
+  "heading": {
+    "text": "Conversión de condenas. Reglas",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-04-09",
+      "norm": "original",
+      "text": [
+        "Las condenas impuestas por sentencias firmes, durante la vigencia del anterior Código Penal, se sujetan a las siguientes reglas:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "disposicion-final-4-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "1. Las sentencias a pena de internamiento con mínimo de veinticinco años, se convierten en pena privativa de libertad de veinticinco años."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "disposicion-final-4-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "2. Las sentencias a penas de prisión o penitenciaría se convierten en penas privativas de libertad con los mismos límites señalados en las respectivas condenas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "disposicion-final-4-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "3. Las sentencias a penas de relegación relativamente indeterminada y absolutamente indeterminada, se convierten en pena privativa de libertad cuya duración queda limitada al extremo mínimo de las penas impuestas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "disposicion-final-4-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "4. Las sentencias a penas de inhabilitación de duración indeterminada o perpetua, se convierten en inhabilitación de cinco años; y las de inhabilitación a tiempo fijo que exceden de cinco años se reducen a ese límite."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "disposicion-final-4-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "5. Las sentencias a pena de multa, fijada conforme a leyes especiales, conservan sus efectos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "disposicion-final-4-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "6. Los condenados como reincidentes o habituales, conforme a los artículos 111 al 116 del Código Penal de 1924, serán liberados al cumplir la mitad de la pena de prisión o penitenciaría; o la mitad del mínimo de la pena de relegación."
+          ]
+        }
+      ]
+    }
+  ]
+}

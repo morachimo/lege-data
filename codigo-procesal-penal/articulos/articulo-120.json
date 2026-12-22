@@ -1,0 +1,62 @@
+{
+  "id": "art-120",
+  "label": "Artículo 120",
+  "heading": {
+    "text": "Régimen General",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-120-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. La actuación procesal, fiscal o judicial, se documenta por medio de acta, utilizándose de ser posible los medios técnicos que correspondan."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-120-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. El acta debe ser fechada con indicación del lugar, año, mes, día y hora en que haya sido redactada, las personas que han intervenido y una relación sucinta o integral -según el caso- de los actos realizados. Se debe hacer constar en el acta el cumplimiento de las disposiciones especiales previstas para las actuaciones que así lo requieran."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-120-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. Será posible la reproducción audiovisual de la actuación procesal, sin perjuicio de efectuarse la transcripción respectiva en un acta. La Fiscalía de la Nación y el Consejo Ejecutivo del Poder Judicial, cada uno en su ámbito, en función a las posibilidades de la Institución, dictarán disposiciones que permitan su utilización."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-120-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "4. El acta será suscrita por el funcionario o autoridad que dirige y por los demás intervinientes previa lectura. Si alguno no puede o no quiere firmar, se dejará constancia de ese hecho. Si alguien no sabe firmar, podrá hacerlo, en su lugar, otra persona, a su ruego o bien un testigo de actuación, sin perjuicio de que se imprima su huella digital."
+          ]
+        }
+      ]
+    }
+  ]
+}

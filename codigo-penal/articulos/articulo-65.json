@@ -1,0 +1,58 @@
+{
+  "id": "art-65",
+  "label": "Artículo 65",
+  "heading": {
+    "text": "Efectos del incumplimiento",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1991-04-09",
+      "norm": "original",
+      "text": [
+        "Cuando el agente incumpliera las reglas de conducta impuestas, por razones atribuíbles a su responsabilidad, el Juez podrá:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-65-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "1. Hacerle una severa advertencia;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-65-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "2. Prorrogar el régimen de prueba sin exceder la mitad del plazo inicialmente fijado. En ningún caso la prórroga acumulada sobrepasará de tres años; o"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-65-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "1991-04-09",
+          "norm": "original",
+          "text": [
+            "3. Revocar el régimen de prueba."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -17,6 +17,8 @@ Este repositorio solo tiene datos. El sitio web se genera a partir de ellos en u
 | `ds-003-2013-jus/` | El reglamento anterior, derogado desde el 30 de marzo de 2025. |
 | `codigo-civil/` | Código Civil (Decreto Legislativo 295, de 1984): 2,149 artículos. |
 | `codigo-procesal-civil/` | Código Procesal Civil (Decreto Legislativo 768, texto único ordenado de 1993): 872 artículos y sus disposiciones. |
+| `codigo-penal/` | Código Penal (Decreto Legislativo 635, de 1991): 663 artículos y sus disposiciones. |
+| `codigo-procesal-penal/` | Código Procesal Penal (Decreto Legislativo 957, de 2004): 600 artículos y sus disposiciones. |
 | `codigo-procesal-constitucional/` | Nuevo Código Procesal Constitucional (Ley 31307, de 2021): 134 artículos y sus disposiciones. |
 | `ley-27444/` | Ley del Procedimiento Administrativo General (2001): 275 artículos y sus disposiciones, con los números del texto único ordenado de 2026. |
 

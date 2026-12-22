@@ -1,0 +1,76 @@
+{
+  "id": "art-540",
+  "label": "Artículo 540",
+  "heading": {
+    "text": "Bases y requisitos",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-540-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. Las sentencias de la justicia penal nacional que imponen penas privativas de libertad o medidas de seguridad privativas de libertad a nacionales de otro país podrán ser cumplidas en ese país. Asimismo, las sentencias de la justicia penal extranjera que impongan penas y medidas de seguridad privativas de libertad a peruanos podrán ser cumplidas en el Perú."
+          ]
+        },
+        {
+          "from": "2016-12-30",
+          "norm": "dleg-1281",
+          "text": [
+            "1. Las sentencias de la justicia penal nacional que imponen penas privativas de libertad o medidas de seguridad privativas de libertad a nacionales de otro país pueden ser cumplidas en el país de origen de la persona condenada o en el que acredite arraigo. Asimismo, las sentencias de la justicia penal extranjera que impongan penas y medidas de seguridad privativas de libertad a peruanos pueden ser cumplidas en el Perú."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-540-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. Corresponde decidir el traslado de condenados, activo o pasivo, al Gobierno mediante Resolución Suprema expedida con acuerdo del Consejo de Ministros, previo informe de la Comisión a que hace referencia el artículo 514. La decisión del Gobierno requiere la necesaria intervención judicial en los términos establecidos en esta Sección."
+          ]
+        },
+        {
+          "from": "2016-12-30",
+          "norm": "dleg-1281",
+          "text": [
+            "2. Corresponde decidir el traslado activo o pasivo de personas condenadas al Poder Ejecutivo, mediante Resolución Suprema expedida con acuerdo del Consejo de Ministros, previo informe de la Comisión de Extradiciones y Traslado de Personas Condenadas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-540-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. La ejecución de la sanción del trasladado se cumplirá de acuerdo a las normas de ejecución o del régimen penitenciario del Estado de cumplimiento."
+          ]
+        },
+        {
+          "from": "2016-12-30",
+          "norm": "dleg-1281",
+          "text": [
+            "3. La ejecución de la pena se cumplirá de acuerdo a las normas de ejecución o del régimen penitenciario del Estado de cumplimiento."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Este artículo rige en todo el país desde el 1 de febrero de 2006 (Ley 28460). El resto del Código entró en vigencia por etapas."
+    }
+  ]
+}

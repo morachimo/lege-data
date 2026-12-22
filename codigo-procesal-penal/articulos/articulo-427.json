@@ -1,0 +1,82 @@
+{
+  "id": "art-427",
+  "label": "Artículo 427",
+  "heading": {
+    "text": "Procedencia",
+    "official": true
+  },
+  "parts": [
+    {
+      "id": "art-427-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "1. El recurso de casación procede contra las sentencias definitivas, los autos de sobreseimiento, y los autos que pongan fin al procedimiento, extingan la acción penal o la pena o denieguen la extinción, conmutación, reserva o suspensión de la pena, expedidos en apelación por las Salas Penales Superiores."
+          ]
+        },
+        {
+          "from": "2024-10-11",
+          "norm": "ley-32130",
+          "text": [
+            "1. El recurso de casación procede contra las sentencias definitivas, la denegación de autos de sobreseimiento, y los autos que pongan fin al procedimiento, extingan la acción penal o la pena o denieguen la extinción, conmutación, reserva o suspensión de la pena, expedidos en apelación por las Salas Penales Superiores."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-427-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "2. La procedencia del recurso de casación, en los supuestos indicados en el numeral 1), está sujeta a las siguientes limitaciones:",
+            "a) Si se trata de autos que pongan fin al procedimiento, cuando el delito imputado más grave tenga señalado en la Ley, en su extremo mínimo, una pena privativa de libertad mayor de seis años.",
+            "b) Si se trata de sentencias, cuando el delito más grave a que se refiere la acusación escrita del Fiscal tenga señalado en la Ley, en su extremo mínimo, una pena privativa de libertad mayor a seis años.",
+            "c) Si se trata de sentencias que impongan una medida de seguridad, cuando ésta sea la de internación."
+          ]
+        },
+        {
+          "from": "2024-10-11",
+          "norm": "ley-32130",
+          "text": [
+            "2. La procedencia del recurso de casación, en los supuestos indicados en el numeral 1), está sujeta a las siguientes limitaciones:",
+            "a) Si se trata de autos que pongan fin al proceso, cuando el delito imputado más grave tenga señalado en la Ley, en su extremo mínimo, una pena privativa de libertad efectiva o mayor de seis años.",
+            "b) Si se trata de sentencias, cuando el delito más grave a que se refiere la acusación escrita del Fiscal tenga señalado en la Ley, en su extremo mínimo, una pena privativa de libertad efectiva o mayor de seis años.",
+            "c) Si se trata de sentencias que impongan una medida de seguridad, cuando ésta sea la de internación."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-427-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "3. Si la impugnación se refiere a la responsabilidad civil, cuando el monto fijado en la sentencia de primera o de segunda instancia sea superior a cincuenta Unidades de Referencia Procesal o cuando el objeto de la restitución no pueda ser valorado económicamente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-427-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2004-07-29",
+          "norm": "original",
+          "text": [
+            "4. Excepcionalmente, será procedente el recurso de casación en casos distintos de los arriba mencionados, cuando la Sala Penal de la Corte Suprema, discrecionalmente, lo considere necesario para el desarrollo de la doctrina jurisprudencial."
+          ]
+        }
+      ]
+    }
+  ]
+}
