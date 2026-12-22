@@ -1,0 +1,62 @@
+{
+  "id": "art-40",
+  "label": "Artículo 40",
+  "heading": {
+    "text": "Rehabilitación automática",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2010-09-02",
+      "norm": "original",
+      "text": [
+        "El militar o el policía que ha cumplido la pena o medida de seguridad que le fue impuesta, o que de otro modo ha extinguido su responsabilidad, queda rehabilitado sin más trámite.",
+        "La rehabilitación produce los siguientes efectos:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-40-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "1. Restituye al militar o al policía en los derechos suspendidos o restringidos por la sentencia. No produce el efecto de reponer en los cargos, comandos, comisiones, empleos, honores o condecoraciones de los que se le privó; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-40-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "2. Suprime el antecedente penal o judicial relacionado con el delito, en los registros del Fuero Militar Policial."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-40-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2010-09-02",
+        "norm": "original",
+        "text": [
+          "Tratándose de pena privativa de libertad impuesta por la comisión de delito doloso, la cancelación de antecedentes penales será provisional hasta por cinco años. Vencido dicho plazo y sin que medie reincidencia la cancelación será definitiva.",
+          "Para fines de la rehabilitación, el jefe de la prisión deberá comunicar el cumplimiento de la condena al juez competente, quien sin más trámite expedirá la resolución de rehabilitación correspondiente.",
+          "Tratándose de pena privativa de libertad condicional, el juez competente emite la resolución de rehabilitación al cumplirse el plazo de prueba fijado en la sentencia."
+        ]
+      }
+    ]
+  }
+}

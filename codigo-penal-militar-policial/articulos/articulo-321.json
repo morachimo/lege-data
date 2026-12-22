@@ -1,0 +1,140 @@
+{
+  "id": "art-321",
+  "label": "Artículo 321",
+  "heading": {
+    "text": "Medidas de coerción",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-01-01",
+      "norm": "original",
+      "text": [
+        "El fiscal militar policial o el actor civil podrán solicitar al juez la imposición de cualquiera de las medidas que se indican a continuación:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-321-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1. La obligación de someterse al cuidado o vigilancia de una persona o institución determinada, en las condiciones que le fije;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-321-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2. La obligación de presentarse ante el juez o ante la autoridad que él designe;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-321-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "3. La prohibición de salir del ámbito territorial que se determine;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-321-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "4. La prohibición de concurrir a determinadas reuniones o de visitar ciertos lugares o de comunicarse con personas determinadas, siempre que no se afecte el derecho a la defensa;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-321-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "5. La suspensión en el ejercicio del cargo;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-321-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "6. La obligación de no realizar alguna actividad, si pudiere corresponder la pena de inhabilitación, reteniendo en su caso la licencia o documento que acredita la habilitación correspondiente;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-321-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "7. La promesa del imputado de someterse al procedimiento y de no obstaculizarlo; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-321-inc-8",
+      "label": "Inciso 8",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "8. Prisión preventiva."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-321-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2011-01-01",
+        "norm": "original",
+        "text": [
+          "El juez militar policial resolverá la solicitud dentro de las veinticuatro horas si el imputado se encuentra detenido y en el término de tres días, en los demás casos.",
+          "El requerimiento de una medida de coerción y la resolución del juez deberán efectuarse en audiencia oral y pública convocada a tal efecto.",
+          "No se podrá aplicar una medida de coerción sin expreso pedido del fiscal militar policial o del actor civil.",
+          "Siempre que el peligro de fuga o de entorpecimiento de la investigación pueda ser evitado razonablemente por aplicación de otra medida menos grave para el imputado que la requerida por el fiscal o el actor civil, el juez deberá imponerle alguna de las previstas en el presente artículo, en forma individual o combinada."
+        ]
+      }
+    ]
+  }
+}

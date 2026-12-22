@@ -1,0 +1,98 @@
+{
+  "id": "art-379",
+  "label": "Artículo 379",
+  "heading": {
+    "text": "Defensor",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-01-01",
+      "norm": "original",
+      "text": [
+        "Recibida la acusación fiscal, el juez comunicará a la defensa para que la examine conjuntamente con los elementos presentados. En el plazo de diez días, la defensa podrá:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-379-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1.- Objetar la acusación por defectos formales;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-379-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2.- Oponer excepciones;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-379-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "3.- Solicitar el saneamiento o la declaración de nulidad de un acto;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-379-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "4.- Oponerse a la reclamación civil; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-379-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "5.- Ofrecer pruebas para el juicio."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-379-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2011-01-01",
+        "norm": "original",
+        "text": [
+          "Si el imputado adujo hechos extintivos o modificatorios de su obligación de reparar, el fiscal podrá responder los argumentos y ofrecer nueva prueba dentro de tres días."
+        ]
+      }
+    ]
+  }
+}

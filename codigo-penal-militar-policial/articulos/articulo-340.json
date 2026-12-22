@@ -1,0 +1,37 @@
+{
+  "id": "art-340",
+  "label": "Artículo 340",
+  "heading": {
+    "text": "Autorización para vender el bien embargado",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-340-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1. Si el procesado o condenado decidiere vender el bien o derecho embargado, pedirá autorización al juez; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-340-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2. La venta se realizará en subasta pública. Del precio pagado se deducirá el monto que corresponda al embargo y se depositará en el Banco de la Nación. La diferencia será entregada al procesado o a quien él indique."
+          ]
+        }
+      ]
+    }
+  ]
+}

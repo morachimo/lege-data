@@ -1,0 +1,37 @@
+{
+  "id": "art-13",
+  "label": "Artículo 13",
+  "heading": {
+    "text": "Autores",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-13-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "1. El militar o el policía que realiza la conducta punible de función por sí o por medio de otro y los que la cometan conjuntamente serán reprimidos como autores, con la pena prevista para dicho delito; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-13-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "2. El militar o el policía que actuando en representación de otro militar o policía, comete un delito de función, aunque los elementos especiales que fundamentan o agravan la pena no concurran en él, pero sí en quien representa, es responsable como autor."
+          ]
+        }
+      ]
+    }
+  ]
+}

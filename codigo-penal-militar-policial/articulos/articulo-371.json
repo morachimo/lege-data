@@ -1,0 +1,98 @@
+{
+  "id": "art-371",
+  "label": "Artículo 371",
+  "heading": {
+    "text": "Sobreseimiento",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-01-01",
+      "norm": "original",
+      "text": [
+        "El sobreseimiento procederá:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-371-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1.- Si el hecho no se cometió;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-371-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2.- Si el imputado no es autor o partícipe del mismo;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-371-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "3.- Si el hecho no se adecua a una figura penal;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-371-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "4.- Si media una causa de justificación, inculpabilidad oausencia de punibilidad;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-371-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "5.- Si la acción penal se extinguió; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-371-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "6.- Si no existe razonablemente la posibilidad de incorporar nuevos elementos de prueba ni fundamentos para la apertura a juicio."
+          ]
+        }
+      ]
+    }
+  ]
+}

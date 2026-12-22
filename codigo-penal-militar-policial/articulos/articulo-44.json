@@ -1,0 +1,85 @@
+{
+  "id": "art-44",
+  "label": "Artículo 44",
+  "heading": {
+    "text": "Causales de extinción de la pena",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2010-09-02",
+      "norm": "original",
+      "text": [
+        "La ejecución de la pena se extingue:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-44-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "1.- Por muerte del condenado;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-44-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "2.- Por amnistía;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-44-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "3.- Por indulto;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-44-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "4.- Por cumplimiento de la pena; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-44-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "5.- Por prescripción."
+          ]
+        }
+      ]
+    }
+  ]
+}

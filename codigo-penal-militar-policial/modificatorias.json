@@ -1,0 +1,20 @@
+{
+  "original": {
+    "kind": "codigo",
+    "label": "Texto original",
+    "title": "Código Penal Militar Policial de 2010",
+    "published": "2010-09-01"
+  },
+  "tc-00022-2011": {
+    "kind": "sentencia-tc",
+    "label": "STC 00022-2011-PI/TC",
+    "title": "Retira delitos que no son de función y recorta la sedición y la conspiración",
+    "published": "2015-08-22"
+  },
+  "ley-32735": {
+    "kind": "ley-reforma",
+    "label": "Ley 32735",
+    "title": "Nueva definición del delito de función y cadena perpetua por colaborar con bandas en una muerte",
+    "published": "2026-07-21"
+  }
+}

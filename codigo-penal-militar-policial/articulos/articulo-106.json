@@ -1,0 +1,87 @@
+{
+  "id": "art-106",
+  "label": "Artículo 106",
+  "heading": {
+    "text": "Deserción agravada",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2010-09-02",
+      "norm": "original",
+      "text": [
+        "Incurre en deserción agravada, el militar o el policía que:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-106-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "1. Abandona su unidad, buque, base o establecimiento militar o policial encontrándose de servicio, cualquiera sea la naturaleza de éste, quebrantando castigo o detención judicial;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-106-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "2. Se halla en país extranjero;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-106-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "3. Deserte durante enfrentamiento contra grupo hostil o conflicto armado internacional o frente al adversario;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-106-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "4. Cuando deserte se lleve armas, municiones, embarcaciones, aeronaves o animales del servicio."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-106-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2010-09-02",
+        "norm": "original",
+        "text": [
+          "En los casos de los incisos 1 y 2 del presente artículo, la pena será privativa de libertad no menor de cuatro ni mayor de ocho años, con la accesoria de inhabilitación.",
+          "En los casos de los incisos 3 y 4 del presente artículo, la pena será privativa de libertad no menor diez ni mayor de quince años, con la accesoria de inhabilitación.",
+          "Si el agente es un militar o policía con grado de Oficial, la pena privativa de libertad máxima se aumentará en dos años."
+        ]
+      }
+    ]
+  }
+}

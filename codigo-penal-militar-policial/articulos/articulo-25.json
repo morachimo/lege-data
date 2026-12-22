@@ -1,0 +1,37 @@
+{
+  "id": "art-25",
+  "label": "Artículo 25",
+  "heading": {
+    "text": "Efectos de la separación del servicio",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-25-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "1. La separación absoluta del servicio producirá el pase a la situación militar o policial de retiro del condenado; mientras que la separación temporal causará el pase a la situación militar o policial de disponibilidad durante el tiempo de la condena."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-25-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "2. La separación temporal será de un mes a dos años."
+          ]
+        }
+      ]
+    }
+  ]
+}

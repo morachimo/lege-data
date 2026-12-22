@@ -1,0 +1,46 @@
+{
+  "id": "art-491",
+  "label": "Artículo 491",
+  "heading": {
+    "text": "Salidas transitorias y beneficios",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-01-01",
+      "norm": "original",
+      "text": [
+        "El juez militar policial encargado de la ejecución, podrá conceder al interno que se encuentre en fase de prelibertad, los beneficios siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-491-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "a) Permiso de salida el fin de semana, en cuyo caso, egresará del centro el sábado a las ocho horas y retornará el domingo antes de las veinte horas; o"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-491-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "b) Salida diurna permanente a partir de las siete horas, con la obligación de retornar al centro a pernoctar antes de las veinte horas."
+          ]
+        }
+      ]
+    }
+  ]
+}

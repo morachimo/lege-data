@@ -1,0 +1,105 @@
+{
+  "id": "art-58",
+  "label": "Artículo 58",
+  "heading": {
+    "text": "Traición a la patria",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2010-09-02",
+      "norm": "original",
+      "text": [
+        "Será sancionado con pena no menor de treinta años y hasta pena perpetua, el militar o policía que durante conflicto armado internacional cometa alguna de las acciones siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-58-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "1. Tomar las armas contra el Perú o sus aliados o formar parte en la organización militar de la parte adversaria."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-58-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "2. Inducir a personal militar o policial para pasarse al adversario o favorecer dicha acción."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-58-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "3. Atentar contra la defensa nacional, favoreciendo al adversario, potencia extranjera u organización internacional o intentando favorecerlo, en los siguientes casos:",
+            "a. Entregando tropas, territorio, plaza, puesto o posición, construcción, edificio, armamento o cualquier otro recurso humano o material de la defensa o induciendo u obligando a otro a hacerlo.",
+            "b. Inutilizando, impidiendo o entorpeciendo el funcionamiento o utilización, de forma temporal o permanente, de cualquier recurso o medio necesario para la defensa nacional.",
+            "c. Proporcionando cualquier información, procedimiento, asunto, acto, documento, dato u objeto cuya reunión o explotación sirva para tal fin.",
+            "d. Proporcionando información falsa u omitiendo la exacta respecto del adversario.",
+            "e. Difundiendo noticias desmoralizadoras o ejecutando cualquier acción derrotista, entre el personal militar o la población.",
+            "f. Sosteniendo inteligencia con el adversario.",
+            "g. Negándose a ejecutar o dejando de cumplir, parcial o totalmente, una orden militar o alterándola arbitrariamente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-58-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "4. Conspirar o inducir para que otro Estado u organización extranjera entre en conflicto armado internacional contra el Perú."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-58-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "5. Ejecutar cualquier acto dirigido a favorecer las operaciones militares del adversario o a perjudicar las operaciones de las Fuerzas Armadas peruanas."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-58-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2010-09-02",
+        "norm": "original",
+        "text": [
+          "En caso de guerra exterior podrá aplicarse la pena de muerte, acorde con nuestra legislación."
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "art-28",
+  "label": "Artículo 28",
+  "heading": {
+    "text": "Pena de multa",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2010-09-02",
+      "norm": "original",
+      "text": [
+        "La multa se impone como accesoria a la pena principal.",
+        "Consiste en la obligación de pagar, mediante depósito judicial en el Banco de la Nación, a la orden del Fuero Militar Policial, la suma de dinero fijada en días multa.",
+        "El importe del día multa es equivalente al ingreso promedio diario del condenado y se determina atendiendo a su patrimonio, rentas, remuneraciones, nivel de gasto y demás signos exteriores de riqueza.",
+        "El importe del día multa no podrá ser menor del veinticinco por ciento ni mayor del cincuenta por ciento del ingreso diario del condenado, cuando viva exclusivamente de su trabajo; y se extenderá de un mínimo de treinta días multa a un máximo de trescientos sesenta y cinco días multa, salvo disposición distinta de la ley."
+      ]
+    }
+  ]
+}

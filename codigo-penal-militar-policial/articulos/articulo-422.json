@@ -1,0 +1,72 @@
+{
+  "id": "art-422",
+  "label": "Artículo 422",
+  "heading": {
+    "text": "Admisibilidad",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-01-01",
+      "norm": "original",
+      "text": [
+        "Durante la etapa preparatoria se podrá aplicar el procedimiento abreviado cuando:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-422-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1. El imputado admita el hecho que se le atribuye y consienta la aplicación de este procedimiento;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-422-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2. El fiscal y el actor civil manifiesten su conformidad; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-422-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "3. La pena acordada no supere los tres años de pena privativa de libertad."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-422-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2011-01-01",
+        "norm": "original",
+        "text": [
+          "La existencia de co-imputados no impide la aplicación de estas reglas a alguno de ellos."
+        ]
+      }
+    ]
+  }
+}

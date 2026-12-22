@@ -1,0 +1,75 @@
+{
+  "id": "art-411",
+  "label": "Artículo 411",
+  "heading": {
+    "text": "Correlación entre sentencia y acusación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-01-01",
+      "norm": "original",
+      "text": [
+        "La sentencia no podrá tener por acreditados hechos u otras circunstancias que los descritos en la acusación y, en su caso, en la acusación ampliatoria, salvo cuando favorezcan al imputado.",
+        "En la condena, no se podrá modificar la calificación jurídica del hecho objeto de la acusación o su ampliatoria, salvo que la sala o el tribunal haya advertido a las partes sobre esta posibilidad, antes de la culminación de la actividad probatoria.",
+        "En la condena, la sala o el tribunal podrá aplicar al hecho objeto de acusación una sanción más grave que la solicitada por el fiscal. Esta posibilidad debe motivarse especialmente haciendo mención expresa de los fundamentos en que se sustenta.",
+        "Si el fiscal considera que los cargos formulados contra el acusado han sido enervados en el juicio, retirará la acusación. En este supuesto el trámite será el siguiente:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-411-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "a. El juzgador, después de oír a los abogados de las demás partes, resolverá en la misma audiencia lo que corresponda o la suspenderá con tal fin por el término de dos días hábiles."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-411-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "b. Si el juzgador está de acuerdo con el requerimiento del fiscal sobreseerá definitivamente la causa."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-411-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "c. Si el juzgador discrepa del requerimiento del fiscal, elevará los autos al fiscal jerárquicamente superior para que decida, dentro del tercer día."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-411-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "d. La decisión del fiscal jerárquicamente superior vincula al fiscal inferior y al juzgador."
+          ]
+        }
+      ]
+    }
+  ]
+}

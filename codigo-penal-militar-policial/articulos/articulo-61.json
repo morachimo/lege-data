@@ -1,0 +1,53 @@
+{
+  "id": "art-61",
+  "label": "Artículo 61",
+  "heading": {
+    "text": "Exención y atenuación de pena",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2010-09-02",
+      "norm": "original",
+      "text": [
+        "Son causas de exención o atenuación de pena, según lo determine el juzgador atendiendo a las circunstancias y gravedad del ilícito:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-61-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "1. Denunciar la rebelión antes de empezar a ejecutarse y a tiempo de evitar sus consecuencias."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-61-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "2. Someterse a las autoridades, siendo sólo ejecutores de la rebelión antes de consumar actos de violencia."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "tc-00022-2011",
+      "text": "El delito de rebelión militar policial (artículo 60) fue declarado inconstitucional en 2015. Este artículo, que trata de sus atenuantes, sigue en el texto."
+    }
+  ]
+}

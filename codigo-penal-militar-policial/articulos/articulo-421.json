@@ -1,0 +1,85 @@
+{
+  "id": "art-421",
+  "label": "Artículo 421",
+  "heading": {
+    "text": "Plazos",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-01-01",
+      "norm": "original",
+      "text": [
+        "Este proceso tendrá los plazos siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-421-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1. La investigación preparatoria tendrá una duración máxima de diez días improrrogables;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-421-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2. Formulada la acusación fiscal, la defensa examinará la acusación y los elementos presentados en el plazo de veinticuatro horas;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-421-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "3. El juicio oral se iniciará no antes de dos días ni después de cuatro, de recibida la acusación fiscal;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-421-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "4. La audiencia se realizará sin interrupción, pudiendo suspenderse sólo por un día; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-421-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "5. La sentencia podrá ser impugnada en el mismo acto de lectura o en el plazo de un día."
+          ]
+        }
+      ]
+    }
+  ]
+}

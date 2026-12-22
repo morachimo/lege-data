@@ -1,0 +1,41 @@
+{
+  "id": "art-46",
+  "label": "Artículo 46",
+  "heading": {
+    "text": "Inicio del plazo de prescripción",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-46-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "1. Los plazos de prescripción de la acción penal comienzan:",
+            "a. A partir del día en que se consumó, en el delito instantáneo;",
+            "b. A partir del día en que terminó la actividad delictuosa, en el delito continuado;",
+            "c. A partir del día en que cesó la permanencia, en el delito permanente; y,",
+            "d. A partir del día en que cesó la actividad delictuosa, en la tentativa."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-46-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "2. El plazo de prescripción de la pena comienza desde el día en que la sentencia condenatoria quedó firme."
+          ]
+        }
+      ]
+    }
+  ]
+}

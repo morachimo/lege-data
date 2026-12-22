@@ -1,0 +1,111 @@
+{
+  "id": "art-32",
+  "label": "Artículo 32",
+  "heading": {
+    "text": "Circunstancias atenuantes",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2010-09-02",
+      "norm": "original",
+      "text": [
+        "Son circunstancias atenuantes, salvo disposición contraria de la ley:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-32-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "1. Las comprendidas en el artículo 16, cuando no estén plenamente probadas o no concurran en ellas todos los requisitos necesarios para eximir de responsabilidad;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-32-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "2. Tener menos de seis meses en el servicio;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-32-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "3. La carencia de antecedentes penales;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-32-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "4. Anular o disminuir voluntariamente los efectos del delito cometido;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-32-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "5. Reparar o indemnizar voluntariamente el daño ocasionado;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-32-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "6. La confesión sincera, espontánea, coherente y útil; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-32-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "7. Tener menos de 21 años."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "art-162",
+  "label": "Artículo 162",
+  "heading": {
+    "text": "Medidas de coerción",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-162-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1. Los derechos fundamentales reconocidos por la Constitución Política y los tratados relativos a derechos humanos ratificados por el Perú, sólo podrán ser limitados en el marco del proceso penal militar policial, si la Constitución Política y la Ley lo permiten y con las garantías previstas en ellas;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-162-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2. La limitación de un derecho fundamental requiere de expresa autorización legal, y se impondrá con respeto al principio de proporcionalidad y siempre que, en la medida y exigencia necesarias, existan suficientes elementos de convicción;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-162-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "3. La restricción de un derecho fundamental sólo tendrá lugar cuando fuere indispensable, en la medida y por el tiempo estrictamente necesario, para prevenir, según los casos, los riesgos de fuga, de ocultamiento de bienes o de insolvencia sobrevenida, así como para impedir se obstaculice la averiguación de la verdad y evitar el peligro de reiteración delictiva; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-162-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "4. Las medidas de coerción procesal tendrán carácter instrumental, excepcional, provisional y variarán dependiendo de la estabilidad o el cambio de los presupuestos que hicieron posible su adopción."
+          ]
+        }
+      ]
+    }
+  ]
+}

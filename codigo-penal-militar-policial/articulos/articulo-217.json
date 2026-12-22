@@ -1,0 +1,37 @@
+{
+  "id": "art-217",
+  "label": "Artículo 217",
+  "heading": {
+    "text": "Calidad de agraviado",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-217-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1. Se considera agraviado a todo aquél que resulte directamente ofendido por el delito o perjudicado por las consecuencias de este. Tratándose de incapaces, de personas jurídicas o del Estado, su representación corresponde a quienes la Ley designe."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-217-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2. En los delitos cuyo resultado sea la muerte del agraviado, tendrán tal condición los herederos legales."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "art-279",
+  "label": "Artículo 279",
+  "heading": {
+    "text": "Trámite de la autorización",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-01-01",
+      "norm": "original",
+      "text": [
+        "Siempre que por este Código se requiera de autorización para la realización de un medio de prueba, el fiscal militar policial deberá requerirla por escrito fundado, que podrá contener:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-279-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1. La determinación concreta del lugar o los lugares que deberán ser registrados;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-279-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2. La finalidad del registro, mencionando los objetos a decomisar y si es necesario, las personas a detener;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-279-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "3. El nombre del fiscal militar policial responsable del control de la ejecución de la medida;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-279-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "4. Los motivos que fundan la necesidad de la medida; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-279-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "5. La firma del fiscal militar policial que requiere la autorización."
+          ]
+        }
+      ]
+    }
+  ]
+}

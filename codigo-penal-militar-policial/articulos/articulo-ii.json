@@ -1,0 +1,28 @@
+{
+  "id": "art-ii",
+  "label": "Artículo II",
+  "heading": {
+    "text": "Delito de función",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2010-09-02",
+      "norm": "original",
+      "text": [
+        "El delito de función es toda conducta ilícita cometida por un militar o un policía en situación de actividad, en acto del servicio o con ocasión de él, y que atenta contra bienes jurídicos vinculados con la existencia, organización, operatividad o funciones de las Fuerzas Armadas o Policía Nacional."
+      ]
+    },
+    {
+      "from": "2026-07-22",
+      "norm": "ley-32735",
+      "text": [
+        "El delito de función es toda conducta ilícita por acción u omisión, cometida por un militar en acciones militares o un policía en situación de actividad, en acción de armas, en acto del servicio, consecuencia del servicio o con ocasión de él, y que atenta contra bienes jurídicos vinculados con la existencia, organización, operatividad o funciones de las Fuerzas Armadas o Policía Nacional.",
+        "Para el personal de las Fuerzas Armadas se considera delito de función toda conducta ilícita que se cometa durante acciones militares para el mantenimiento o restablecimiento del orden interno y en el cumplimiento de otras funciones legalmente establecidas, en el marco de un estado de emergencia.",
+        "En el caso del personal de la Policía Nacional se considera delito de función toda conducta ilícita que se cometa en el cumplimiento de su finalidad fundamental y de sus funciones y atribuciones de prevención e investigación del delito, de control de identidad, de inteligencia, de fiscalización del cumplimiento de las normas de tránsito, de seguridad personal, domiciliaria y de instalaciones, de vigilancia y control de fronteras, de práctica y emisión de peritajes oficiales de criminalística, así como de otras funciones establecidas en sus leyes y reglamentos, en el marco de un estado de emergencia."
+      ],
+      "note": "La misma ley dispone que, si lo pide una de las partes o el juez militar policial, la justicia ordinaria archive los procesos sin sentencia firme cuando los mismos hechos y personas se siguen o se siguieron en el fuero militar policial (disposición complementaria final única de la Ley 32735)."
+    }
+  ]
+}

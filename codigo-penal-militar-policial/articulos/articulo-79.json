@@ -1,0 +1,47 @@
+{
+  "id": "art-79",
+  "label": "Artículo 79",
+  "heading": {
+    "text": "Non Bis In Idem",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2010-09-02",
+      "norm": "original",
+      "text": [
+        "En los delitos contenidos en el presente Título y respecto de la competencia de la Corte Penal Internacional, será de aplicación el principio Non Bis In Idem.",
+        "Será inaplicable este principio cuando el proceso interno:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-79-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "a. Obedeciera al propósito de sustraer al acusado de su responsabilidad penal por delito de la competencia de la Corte Penal Internacional."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-79-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "b. No hubiere sido instruida en forma independiente o imparcial de conformidad con las debidas garantías procesales reconocidas por el derecho internacional o lo hubiere sido de alguna manera que, en las circunstancias del caso, fuere incompatible con la intención de someter a la persona a la acción de la justicia."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": "art-375",
+  "label": "Artículo 375",
+  "heading": {
+    "text": "Acusación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-01-01",
+      "norm": "original",
+      "text": [
+        "Si el fiscal militar policial estima que de la investigación resultan fundamentos para someter a juicio al imputado, presentará la acusación, la que deberá contener:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-375-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1.- Los datos que sirvan para identificar al imputado;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-375-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2.- La relación clara, precisa y detallada del hecho que se le imputa;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-375-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "3.- La fundamentación de la acusación, con expresión de los elementos de convicción que la motivan;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-375-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "4.- La calificación legal;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-375-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "5.- La determinación precisa del daño cuya reparación se reclama; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-375-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "6.- El ofrecimiento de la prueba."
+          ]
+        }
+      ]
+    }
+  ]
+}

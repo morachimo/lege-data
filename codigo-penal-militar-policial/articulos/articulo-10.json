@@ -1,0 +1,37 @@
+{
+  "id": "art-10",
+  "label": "Artículo 10",
+  "heading": {
+    "text": "Tentativa",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-10-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "1. En la tentativa el agente comienza la ejecución de un delito de función militar o policial doloso, sin consumarlo. El juez reprimirá la tentativa disminuyendo prudencialmente la pena."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-10-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "2. No es punible la tentativa cuando es imposible la consumación del delito, por la inidoneidad del medio empleado o la impropiedad del objeto."
+          ]
+        }
+      ]
+    }
+  ]
+}

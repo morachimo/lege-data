@@ -1,0 +1,59 @@
+{
+  "id": "art-501",
+  "label": "Artículo 501",
+  "heading": {
+    "text": "Clasificación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-01-01",
+      "norm": "original",
+      "text": [
+        "Los centros de reclusión militar policial se sectorizan en:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-501-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "a) Sector para varones; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-501-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "b) Sector para mujeres."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-501-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2011-01-01",
+        "norm": "original",
+        "text": [
+          "La creación y cierre de centros de reclusión militar policial será decidido por cada instituto armado o la Policía Nacional, de acuerdo con sus necesidades."
+        ]
+      }
+    ]
+  }
+}

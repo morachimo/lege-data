@@ -1,0 +1,37 @@
+{
+  "id": "art-204",
+  "label": "Artículo 204",
+  "heading": {
+    "text": "Enfermedad del imputado",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-204-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1. Si durante la privación de libertad el imputado se enfermara, el juez militar policial de la investigación preparatoria o el tribunal o sala, de oficio o a solicitud de parte, dispondrá su inmediata evaluación por parte del médico legista o, en su defecto, del perito médico que designe."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-204-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2. Evacuado el informe, se podrá ordenar, si fuere necesario, el ingreso del imputado a un centro hospitalario."
+          ]
+        }
+      ]
+    }
+  ]
+}

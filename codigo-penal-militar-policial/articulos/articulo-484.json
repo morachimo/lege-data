@@ -1,0 +1,73 @@
+{
+  "id": "art-484",
+  "label": "Artículo 484",
+  "heading": {
+    "text": "Diagnóstico y ubicación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-01-01",
+      "norm": "original",
+      "text": [
+        "En los centros de reclusión militar policial se efectuará la evaluación del interno a través de un equipo multidisciplinario, con la finalidad de definir su ubicación en el centro y establecer un plan de atención para el interno.",
+        "El estudio se realizará en un plazo máximo de ocho días calendarios a partir de su ingreso al referido centro. La evaluación y el diagnóstico comprende, entre otros, los siguientes aspectos:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-484-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1. Situación de salud física y psicológica;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-484-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2. Personalidad;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-484-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "3. Situación socio-económica; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-484-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "4. Situación jurídica."
+          ]
+        }
+      ]
+    }
+  ]
+}

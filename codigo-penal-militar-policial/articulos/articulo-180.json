@@ -1,0 +1,59 @@
+{
+  "id": "art-180",
+  "label": "Artículo 180",
+  "heading": {
+    "text": "Resolución de contienda de competencia",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-01-01",
+      "norm": "original",
+      "text": [
+        "Las contiendas de competencia que afectan a la jurisdicción militar policial, se resolverán:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-180-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1. Por el Tribunal Supremo Militar Policial, cuando se susciten entre Tribunales Superiores Militares Policiales o entre Juzgados de distintos Tribunales Superiores Militares Policiales;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-180-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2. Por los Tribunales Superiores Militares Policiales, cuando se susciten entre Juzgados de los mismos Tribunales; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-180-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "3. Por la Sala Penal de la Corte Suprema de la República, cuando se susciten entre la jurisdicción militar policial y la jurisdicción común."
+          ]
+        }
+      ]
+    }
+  ]
+}

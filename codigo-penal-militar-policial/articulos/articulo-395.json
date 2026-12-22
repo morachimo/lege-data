@@ -1,0 +1,126 @@
+{
+  "id": "art-395",
+  "label": "Artículo 395",
+  "heading": {
+    "text": "Continuidad, suspensión e interrupción",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-01-01",
+      "norm": "original",
+      "text": [
+        "La audiencia se realizará sin interrupción durante las sesiones consecutivas que sean necesarias hasta su conclusión, pero se podrá suspender por un plazo máximo de diez días, computados continuamente, en los casos siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-395-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1. Cuando deba resolverse alguna cuestión incidental que por su naturaleza no pueda decidirse inmediatamente;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-395-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2. Cuando sea necesario practicar algún acto fuera del lugar de la audiencia y no pueda cumplirse en el intervalo entre una y otra sesión;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-395-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "3. Cuando no comparezcan testigos, peritos o intérpretes cuya intervención, a criterio de quien lo propuso, sea indispensable;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-395-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "4. Cuando algún vocal, fiscal o defensor no puede continuar su actuación en el juicio;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-395-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "5. Por enfermedad comprobada del imputado en cuyo caso podrá ordenarse la separación de juicios y continuarse el trámite con los otros imputados, si los hubiere;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-395-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "6. Si alguna revelación o retractación inesperada produce alteraciones sustanciales en la causa, haciendo indispensable una prueba extraordinaria; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-395-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "7. Cuando el imputado o su defensor lo soliciten después de ampliada la acusación, a fin de preparar la defensa."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-395-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2011-01-01",
+        "norm": "original",
+        "text": [
+          "Cuando la suspensión exceda el plazo máximo fijado, todo el debate deberá realizarse nuevamente. En todo caso, los vocales evitarán suspensiones y dilaciones y, en caso de ausencia o demora de algún testigo o perito, continuarán con los otros, salvo que ello produzca una grave distorsión de la actividad de las partes.",
+          "El vocal que preside decidirá la suspensión y anunciará el día y hora de la nueva audiencia y ello valdrá como citación para todos los comparecientes.",
+          "La contumacia o incapacidad del imputado interrumpirá el juicio."
+        ]
+      }
+    ]
+  }
+}

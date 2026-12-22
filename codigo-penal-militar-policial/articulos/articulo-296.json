@@ -1,0 +1,37 @@
+{
+  "id": "art-296",
+  "label": "Artículo 296",
+  "heading": {
+    "text": "Procedencia",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-296-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1. La pericia procederá siempre que, para la explicación y mejor comprensión de algún hecho, se requiera del conocimiento especializado de naturaleza científica, técnica, artística o de experiencia calificada."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-296-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2. No regirán las reglas de la prueba pericial para quien declare sobre hechos o circunstancias que conoció espontáneamente, aunque utilice para informar las aptitudes especiales que posee en una ciencia, arte o técnica. En este caso regirán las reglas de la prueba testimonial."
+          ]
+        }
+      ]
+    }
+  ]
+}

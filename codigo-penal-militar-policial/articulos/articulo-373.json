@@ -1,0 +1,74 @@
+{
+  "id": "art-373",
+  "label": "Artículo 373",
+  "heading": {
+    "text": "Trámite",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-01-01",
+      "norm": "original",
+      "text": [
+        "Cuando el fiscal militar policial requiera el sobreseimiento, el juez ordenará la comunicación al imputado, al agraviado y al actor civil.",
+        "En el plazo común de diez días, fundadamente, podrán:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-373-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1.- El actor civil, objetar el pedido de sobreseimiento y solicitar la continuación de la investigación;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-373-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2.- El agraviado, objetar el pedido de sobreseimiento y requerir que el fiscal continúe la investigación; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-373-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "3.- El imputado, pedir que se modifiquen los fundamentos o se precise la descripción de los hechos que sirvieron de base al sobreseimiento."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-373-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2011-01-01",
+        "norm": "original",
+        "text": [
+          "Cuando para resolver alguna de estas peticiones resulte necesario producir prueba, el juez militar policial de la investigación preparatoria convocará a audiencia dentro de diez días. Quien ofreció prueba, tendrá la carga de presentarla en la audiencia. En los demás casos el juez resolverá sin más trámite.",
+          "El sobreseimiento podrá ser materia del recurso impugnatorio correspondiente."
+        ]
+      }
+    ]
+  }
+}

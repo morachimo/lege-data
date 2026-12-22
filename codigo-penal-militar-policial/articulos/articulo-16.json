@@ -1,0 +1,111 @@
+{
+  "id": "art-16",
+  "label": "Artículo 16",
+  "heading": {
+    "text": "Eximentes de responsabilidad",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2010-09-02",
+      "norm": "original",
+      "text": [
+        "Están exentos de responsabilidad penal y de pena:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-16-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "1. El que por anomalía psíquica, grave alteración de la conciencia o por sufrir alteraciones en la percepción, no posea la facultad de comprender el carácter delictuoso de su acto o para conducirse según esta comprensión;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-16-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "2. El que obra en defensa de bienes jurídicos propios o de terceros, siempre que concurran la agresión ilegítima, la necesidad racional del medio empleado para impedirla o repelerla, y la falta de provocación suficiente de quien hace la defensa;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-16-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "3. El que ante un peligro actual e insuperable de otro modo, que amenace la vida, la integridad corporal, la libertad u otro bien jurídico, realiza un hecho destinado a conjurar dicho peligro de sí mismo o de otro, siempre que de la apreciación de los bienes jurídicos en conflicto afectados y de la intensidad del peligro que amenaza el bien protegido resulta predominante sobre el interés dañado, y se emplee un medio adecuado para vencer el peligro;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-16-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "4. El que, ante un peligro actual y no evitable de otro modo, que signifique una amenaza para la vida, la integridad corporal o la libertad, realiza un hecho antijurídico para alejar el peligro de sí mismo o de otro. No procede esta exención si al agente pudo exigírsele que aceptase o soportase el peligro en atención a las circunstancias; especialmente, si causó el peligro o estuvo obligado por una particular relación jurídica;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-16-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "5. El que obra en cumplimiento legítimo de un deber militar o policial o en el ejercicio de un derecho;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-16-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "6. El que actúa violentado por una fuerza física irresistible; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-16-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "7. El que actúa con el consentimiento válido del titular de un bien jurídico de libre disposición."
+          ]
+        }
+      ]
+    }
+  ]
+}

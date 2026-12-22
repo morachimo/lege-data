@@ -1,0 +1,46 @@
+{
+  "id": "art-77",
+  "label": "Artículo 77",
+  "heading": {
+    "text": "Órdenes superiores",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2010-09-02",
+      "norm": "original",
+      "text": [
+        "En los casos de delito contra el Derecho Internacional Humanitario, se atenuará la pena a aquel que obra en cumplimiento de una orden emitida por un gobierno, autoridad o superior, sea civil o militar, siempre que:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-77-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "a. No supiera que la orden era ilícita; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-77-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "b. La orden no fuera manifiestamente ilícita."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "art-508",
+  "label": "Artículo 508",
+  "heading": {
+    "text": "Sanciones por faltas graves",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-01-01",
+      "norm": "original",
+      "text": [
+        "En los casos de faltas graves, sólo podrán imponerse las sanciones siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-508-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "a) Restricción de permisos de salida por plazo no mayor de ciento veinte (120) días;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-508-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "b) Privación de actividades recreativas hasta por treinta (30) días;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-508-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "c) Aislamiento en celda por plazo no mayor de treinta (30) días. La sanción de aislamiento será no mayor de cuarenta y cinco (45) días, cuando la falta disciplinaria se comete dentro de la vigencia de una sanción anterior de aislamiento; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-508-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "d) Restricción de visita general y visita íntima por el plazo de treinta (30) días."
+          ]
+        }
+      ]
+    }
+  ]
+}

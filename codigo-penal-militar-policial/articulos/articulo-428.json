@@ -1,0 +1,98 @@
+{
+  "id": "art-428",
+  "label": "Artículo 428",
+  "heading": {
+    "text": "Plazos",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-01-01",
+      "norm": "original",
+      "text": [
+        "Una vez autorizado este procedimiento, producirá los efectos siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-428-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1. El plazo ordinario de la prisión preventiva se extenderá hasta un máximo de tres años;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-428-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2. El plazo acordado para concluir la investigación preparatoria será de un año y las prórrogas de un año más cada una;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-428-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "3. Los plazos establecidos a favor de las partes para realizar alguna actuación y aquellos que establecen determinado tiempo para celebrar las audiencias se duplicarán;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-428-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "4. Cuando la duración del debate sea menor de treinta días, el plazo máximo de la deliberación se extenderá a tres días y el de dictar sentencia a diez. Cuando la duración del debate sea mayor, esos plazos serán de diez y veinte días, respectivamente;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-428-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "5. Los plazos de impugnación se duplicarán; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-428-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "6. El plazo autorizado para la reserva parcial de actuaciones se extenderá a treinta días."
+          ]
+        }
+      ]
+    }
+  ]
+}

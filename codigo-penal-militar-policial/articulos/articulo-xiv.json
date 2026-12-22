@@ -1,0 +1,85 @@
+{
+  "id": "art-xiv",
+  "label": "Artículo XIV",
+  "heading": {
+    "text": "Principios militares policiales esenciales",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-xiv-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "a. Disciplina: La disciplina es el conjunto de deberes que imponen al militar y al policía su permanencia en el servicio, el acatamiento y observancia fiel del orden establecido y de los preceptos que la reglamentan. Es la subordinación a la autoridad legítima y al puntual cumplimiento de las obligaciones que dicha relación de subordinación impone a superiores y subalternos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-xiv-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "b. Jerarquía y subordinación: La jerarquía militar y policial es la base de la estructura orgánica de las Fuerzas Armadas y la Policía Nacional. Cada grado tiene una autoridad directa que encarna el superior inmediato, se halla sometido, al mismo tiempo, a todos los grados superiores y ejerce, a su vez, autoridad sobre los inferiores en grado.",
+            "El medio por el cual se ejercita la autoridad del superior sobre el inferior en grado es la subordinación y ella consiste en el respeto y acatamiento a cada grado militar o policial. La subordinación entraña respeto, obediencia y colaboración. El superior se presenta ante sus subordinados con el grado y la autoridad legítimos que la Nación le ha otorgado por sus aptitudes y merecimientos. La jerarquía y la subordinación son principios absolutamente impersonales, pues tanto el oficial como el subalterno forman parte de una organización militar o policial, cuyo fin es el cumplimiento de sus deberes militares o policiales."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-xiv-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "c. Principio de mando y obediencia: El mando es el privilegio y la obligación de dar órdenes. Todo superior debe mantener, por todos los medios posibles, su autoridad sobre sus subordinados. Cualquiera que sea su grado o la dificultad que se le presente se halla absolutamente obligado a exigir la obediencia y el respeto que le son debidos, la estricta ejecución de sus órdenes y el cumplimiento de las leyes, reglamentos y consignas que importan el servicio."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-xiv-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "d. Principio de defensa y seguridad de la República: Las Fuerzas Armadas y la Policía Nacional tienen como función primordial la defensa y la seguridad de la República, conforme a los artículos 165 y 166 de la Constitución Política, para cuyo cumplimiento es imprescindible la preservación de la existencia, organización y operatividad de las fuerzas del orden, dado que la defensa nacional es integral y permanente, tal como lo establece el artículo 163 de la Carta Fundamental.",
+            "Por ello, el delito de función previene y sanciona todo acto de los efectivos militares o policiales que atente contra el cumplimiento de las funciones, la existencia, organización y operatividad de las Fuerzas Armadas o la Policía Nacional."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-xiv-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "e. Principio de subordinación al poder constitucional: Las Fuerzas Armadas y Policía Nacional no son deliberantes y están subordinadas al poder constitucional; por esta razón, en los efectivos militares y policiales recae el deber de defender la estabilidad de la organización política y viabilizar el normal desarrollo de la vida y acción del Estado, en concordancia con los artículos 165, 166, 169 y 171 de la Constitución Política. En consecuencia, el delito de función previene y sanciona todo acto de un militar o policía que atente contra el orden constitucional."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "tc-00022-2011",
+      "text": "El Tribunal Constitucional ordenó interpretar los literales d y e según el artículo 173 de la Constitución y los elementos del delito de función que fija su jurisprudencia (expediente 00022-2011-PI/TC, publicado el 22 de agosto de 2015)."
+    }
+  ]
+}

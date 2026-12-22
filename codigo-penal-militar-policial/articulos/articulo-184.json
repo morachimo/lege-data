@@ -1,0 +1,37 @@
+{
+  "id": "art-184",
+  "label": "Artículo 184",
+  "heading": {
+    "text": "Inhibición del juez",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-184-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1. Cuando el Juzgado Penal Militar Policial que ha recibido la acusación conoce que otro de igual jerarquía tiene otro proceso para audiencia sobre el mismo caso, podrá solicitarle se inhiba, para lo cual le enviará copia de las piezas pertinentes. Si el Juzgado Penal Militar Policial requerido acepta, expedirá resolución y remitirá lo actuado, con conocimiento del Tribunal Superior Militar Policial correspondiente y de las partes. Si por el contrario, mantiene su competencia, elevará el cuaderno al Tribunal respectivo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-184-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2. El Tribunal Superior Militar Policial, en última instancia, dentro del quinto día de recibidos los autos, previa audiencia con la intervención de las partes, resolverá lo que corresponda."
+          ]
+        }
+      ]
+    }
+  ]
+}

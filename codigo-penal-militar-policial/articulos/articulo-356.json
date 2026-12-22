@@ -1,0 +1,59 @@
+{
+  "id": "art-356",
+  "label": "Artículo 356",
+  "heading": {
+    "text": "Valoración inicial",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-01-01",
+      "norm": "original",
+      "text": [
+        "Dentro de quince días de recibida la denuncia, el informe policial o del instituto o practicada la investigación preliminar, el fiscal dispondrá lo siguiente:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-356-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1.- La apertura de la investigación preparatoria;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-356-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2.- La desestimación de la denuncia o de las actuaciones policiales o del instituto; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-356-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "3.- El archivo."
+          ]
+        }
+      ]
+    }
+  ]
+}

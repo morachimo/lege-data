@@ -1,0 +1,111 @@
+{
+  "id": "art-26",
+  "label": "Artículo 26",
+  "heading": {
+    "text": "Inhabilitación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2010-09-02",
+      "norm": "original",
+      "text": [
+        "La inhabilitación producirá, según disponga la sentencia:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-26-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "1. La pérdida del mando, comando, cargo, empleo o comisión que ejercía el condenado;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-26-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "2. Imposibilidad para obtener mando, comando, cargo, empleo o comisión de carácter público;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-26-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "3. Imposibilidad para prestar servicios en las Fuerzas Armadas y la Policía Nacional;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-26-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "4. Incapacidad para ejercer, por cuenta propia o por intermedio de tercero, profesión, comercio, arte o industria, que tenga relación con las Fuerzas Armadas y la Policía Nacional."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-26-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "5. Incapacidad para portar o hacer uso de armas de fuego;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-26-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "6. Suspensión o cancelación de la autorización para conducir cualquier tipo de vehículo militar o policial; y,"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-26-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "7. Privación de grados militares o policiales, títulos honoríficos u otras distinciones que correspondan al cargo, profesión u oficio del que se hubiese servido el agente para cometer el delito."
+          ]
+        }
+      ]
+    }
+  ]
+}

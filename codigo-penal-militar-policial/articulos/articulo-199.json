@@ -1,0 +1,150 @@
+{
+  "id": "art-199",
+  "label": "Artículo 199",
+  "heading": {
+    "text": "Derechos del Imputado",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-01-01",
+      "norm": "original",
+      "text": [
+        "A todo imputado se le asegurarán las garantías necesarias para su defensa, debiendo la policía, el fiscal y los jueces informarle de manera inmediata y comprensible los derechos siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-199-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1. A conocer la causa o el motivo de su detención y el funcionario que la ordenó, entregándole la orden judicial emitida en su contra;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-199-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2. A guardar silencio, sin que ello implique presunción de culpabilidad, y a designar la persona a la que debe comunicarse su captura y que el aviso se haga en forma inmediata. Si el imputado ejerciere este derecho, se dejará constancia de la producción del aviso y del resultado obtenido;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-199-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "3. A ser asistido desde el primer acto del procedimiento por un abogado defensor;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-199-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "4. A presentarse al fiscal o al juez militar policial para que se le informe y escuche sobre los hechos que se le imputan;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-199-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "5. A prestar declaración dentro de las veinticuatro horas de haber sido detenido;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-199-inc-6",
+      "label": "Inciso 6",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "6. A ampliar su declaración, con la presencia de su defensor, siempre que su declaración sea pertinente y no como un medio dilatorio del procedimiento, lo que se le hará saber cada vez que manifieste su deseo de hacerlo;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-199-inc-7",
+      "label": "Inciso 7",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "7. A no ser sometido a técnicas o métodos que induzcan o alteren su libre voluntad o a medidas contrarias a su dignidad;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-199-inc-8",
+      "label": "Inciso 8",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "8. A que no se empleen medios que impidan el libre movimiento de su persona en el lugar y durante la realización de un acto procesal, sin perjuicio de las medidas de vigilancia que en casos especiales y a su prudente arbitrio, estimen ordenar el juez o el fiscal militar policial; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-199-inc-9",
+      "label": "Inciso 9",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "9. A acceder a toda la información disponible desde el momento en que tenga noticia sobre la existencia del proceso, según las previsiones de este Código."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-199-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2011-01-01",
+        "norm": "original",
+        "text": [
+          "En todos los casos deberá dejarse constancia del cumplimiento del deber de información de los derechos del imputado establecidos en este artículo."
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "art-283",
+  "label": "Artículo 283",
+  "heading": {
+    "text": "Objetos no sometidos a comiso",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-01-01",
+      "norm": "original",
+      "text": [
+        "No podrán ser objeto de comiso:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-283-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1. Las notas que hayan tomado los nombrados anteriormente sobre comunicaciones confiadas por el imputado, o sobre cualquier circunstancia a la cual se extienda el derecho o el deber de abstenerse de declarar;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-283-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2. Los resultados de exámenes o diagnósticos relativos a las ciencias médicas realizados al imputado bajo secreto profesional; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-283-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "3. Los documentos militares o policiales clasificados, cuya divulgación, pueda afectar la defensa nacional."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-283-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2011-01-01",
+        "norm": "original",
+        "text": [
+          "En el caso de los incisos 1 y 2, la limitación sólo regirá cuando las comunicaciones u objetos estén en poder de aquellas personas que deban abstenerse de declarar, o en el caso de personas obligadas por el secreto profesional, si están en su poder o archivadas en sus oficinas o en un establecimiento hospitalario."
+        ]
+      }
+    ]
+  }
+}

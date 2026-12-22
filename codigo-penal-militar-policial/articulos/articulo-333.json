@@ -1,0 +1,20 @@
+{
+  "id": "art-333",
+  "label": "Artículo 333",
+  "heading": {
+    "text": "Detención",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-01-01",
+      "norm": "original",
+      "text": [
+        "El juez, a pedido del fiscal militar policial, podrá ordenar la detención del imputado cuando razonablemente existan suficientes indicios de que es autor o partícipe de un delito por el que proceda prisión preventiva.",
+        "La detención no podrá exceder de veinticuatro horas. Si el fiscal estima que la persona debe quedar detenida por más tiempo, solicitará al juez la prisión preventiva para que dentro de las cuarenta y ocho horas siguientes, se convoque a una audiencia oral y pública en la que se resuelva la procedencia de lo peticionado o la aplicación de otra medida de coerción menos grave.",
+        "Nadie puede ser detenido sino por mandamiento escrito y motivado del juez o por las autoridades policiales, en caso de flagrante delito."
+      ]
+    }
+  ]
+}

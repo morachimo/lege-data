@@ -1,0 +1,73 @@
+{
+  "id": "art-439",
+  "label": "Artículo 439",
+  "heading": {
+    "text": "Decisiones impugnables",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-01-01",
+      "norm": "original",
+      "text": [
+        "Podrán impugnarse las sentencias definitivas, el sobreseimiento, la aplicación de medidas cautelares, la denegatoria de la aplicación de la suspensión del proceso a prueba y del proceso abreviado y otros que señale este Código.",
+        "Los recursos impugnatorios son:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-439-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "a. Recurso de reposición, se interpone en el plazo de dos días y procede contra decretos;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-439-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "b. Recurso de apelación, se interpone en el plazo de cinco días y procede contra las sentencias, autos de sobreseimiento y los que resuelvan cuestiones previas, cuestiones prejudiciales y excepciones, o que declaren extinguida la acción penal o que pongan fin al procedimiento o a la instancia; los autos que revoquen la condena condicional, los autos que se pronuncien sobre la constitución de las partes y sobre la aplicación de medidas coercitivas o de cesación de la prisión preventiva; y los autos expresamente declarados apelables o que causen gravamen irreparable; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-439-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "c. Recurso de queja, se interpone en el plazo de tres días y procede contra la resolución del juez que declara inadmisible el recurso de apelación. La interposición del recurso no suspende la tramitación del principal ni la eficacia de la resolución denegatoria."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-439-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2011-01-01",
+        "norm": "original",
+        "text": [
+          "El plazo se computará desde el día siguiente a la notificación de la resolución."
+        ]
+      }
+    ]
+  }
+}

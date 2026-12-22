@@ -1,0 +1,53 @@
+{
+  "id": "art-95",
+  "label": "Artículo 95",
+  "heading": {
+    "text": "Delitos contra operaciones humanitarias",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2010-09-02",
+      "norm": "original",
+      "text": [
+        "Será reprimido con pena privativa de libertad no menor de cinco ni mayor de diez años, el militar o el policía que en estados de excepción y cuando las Fuerzas Armadas asumen el control del orden interno:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-95-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "1. Ataque a personas, instalaciones materiales, unidades o vehículos participantes en una misión de mantenimiento de la paz o de asistencia humanitaria de conformidad con la Carta de Naciones Unidas, siempre que tengan derecho a la protección otorgada a civiles o a objetos civiles con arreglo al Derecho Internacional Humanitario, o"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-95-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "2. Ataque a personas, edificios materiales, unidades sanitarias o medios de transporte sanitarios que estén identificados con los signos protectores de los Convenios de Ginebra de conformidad con el Derecho Internacional Humanitario."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "tc-00022-2011",
+      "text": "El Tribunal Constitucional confirmó que este artículo es constitucional (expediente 00022-2011-PI/TC, publicado el 22 de agosto de 2015)."
+    }
+  ]
+}

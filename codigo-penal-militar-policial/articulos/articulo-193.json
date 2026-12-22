@@ -1,0 +1,63 @@
+{
+  "id": "art-193",
+  "label": "Artículo 193",
+  "heading": {
+    "text": "Requisitos de la recusación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "parts": [
+    {
+      "id": "art-193-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1. Si el juez militar policial no se inhibe, puede ser recusado por las partes. La recusación se formulará por escrito, bajo sanción de inadmisibilidad, siempre que la recusación se sustente en alguna de las causales señaladas en el artículo anterior, esté explicada con toda claridad la causal que invoca y se adjunten, si los tuviera, los elementos de convicción pertinentes. También será inadmisible y se rechazará de plano por el propio juez de la causa la recusación que se interponga fuera del plazo legal;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-193-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2. La recusación será interpuesta dentro de los tres días de conocida la causal que se invoque. En ningún caso procederá luego del tercer día hábil anterior al fijado para la audiencia, la cual se resolverá antes de iniciarse esta. No obstante ello, si con posterioridad al inicio de la audiencia el juez advierte, por sí o por intermedio de las partes, un hecho constitutivo de causal de inhibición deberá declararla de oficio;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-193-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "3. Cuando se trate del procedimiento recursal, la recusación será interpuesta dentro del tercer día hábil del ingreso de la causa a esa instancia; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-193-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "4. Todas las causales de recusación deben ser alegadas en el mismo recurso o pedido."
+          ]
+        }
+      ]
+    }
+  ]
+}

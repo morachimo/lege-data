@@ -1,0 +1,86 @@
+{
+  "id": "art-105",
+  "label": "Artículo 105",
+  "heading": {
+    "text": "Deserción",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2010-09-02",
+      "norm": "original",
+      "text": [
+        "Incurre en deserción y será sancionado con pena privativa de libertad no mayor de cuatro años, el militar o el policía que:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-105-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "1. Sin autorización, y con ánimo de sustraerse definitivamente del servicio, abandone su unidad, buque, base o establecimiento militar o policial donde se encuentre desempeñando funciones militares o policiales;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-105-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "2. Hallándose de franco, con permiso o licencia no se presente a su unidad, buque, base o establecimiento militar o policial al término del mismo. Si cumpliera con presentarse dentro de los ocho días siguientes al vencimiento de su franco, permiso o licencia, el hecho será reprimido como falta administrativa disciplinaria;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-105-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "3. No se presenta a su unidad, estando por emprender la marcha, zarpar el buque o iniciar itinerario la aeronave a que pertenezca;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-105-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "4. Enviado en comisión o por cualquier otro motivo, a lugar distinto de su unidad no se presente, sin causa justificada, a la autoridad o jefe ante quien fuese dirigido, o si después de cumplida su misión no regresa a su destino."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-105-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2010-09-02",
+        "norm": "original",
+        "text": [
+          "Si el agente es un militar o un policía con grado de técnico, suboficial u oficial de mar, la pena privativa de libertad será no menor de dos ni mayor de cinco años, con la accesoria de inhabilitación.",
+          "Si el agente es un militar o un policía con grado de oficial, la pena privativa de libertad será no menor de tres ni mayor de seis años, con la accesoria de inhabilitación."
+        ]
+      }
+    ]
+  }
+}

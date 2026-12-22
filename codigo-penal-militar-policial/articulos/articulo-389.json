@@ -1,0 +1,72 @@
+{
+  "id": "art-389",
+  "label": "Artículo 389",
+  "heading": {
+    "text": "Publicidad",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-01-01",
+      "norm": "original",
+      "text": [
+        "El juicio debe ser público. No obstante, la Sala o el Tribunal Superior Militar Policial podrán decidir motivadamente que se realice total o parcialmente en forma privada en los casos siguientes, cuando:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-389-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1.- Se afecte el pudor, la vida privada o la integridad física de alguno de los intervinientes;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-389-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2.- Peligre un secreto oficial, profesional, particular, comercial o industrial cuya debelación cause perjuicio grave, conforme a la legislación de la materia;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-389-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "3.- Se tome la referencia a un menor de edad; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-389-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "4.- Se atente contra la seguridad y defensa nacionales."
+          ]
+        }
+      ]
+    }
+  ]
+}

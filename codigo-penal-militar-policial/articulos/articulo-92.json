@@ -1,0 +1,66 @@
+{
+  "id": "art-92",
+  "label": "Artículo 92",
+  "heading": {
+    "text": "Medios prohibidos en las hostilidades",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2010-09-02",
+      "norm": "original",
+      "text": [
+        "Será reprimido con pena privativa de libertad no menor de ocho ni mayor de quince años el militar o el policía que en estados de excepción y cuando las Fuerzas Armadas asumen el control del orden interno:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-92-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "1. Utilice veneno o armas venenosas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-92-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "2. Utilice armas biológicas o químicas o"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-92-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2010-09-02",
+          "norm": "original",
+          "text": [
+            "3. Utilice balas que se abran o aplasten fácilmente en el cuerpo humano, en especial balas de camisa dura que no recubra totalmente la parte interior o que tengan incisiones."
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "norm": "tc-00022-2011",
+      "text": "El Tribunal Constitucional confirmó que este artículo es constitucional (expediente 00022-2011-PI/TC, publicado el 22 de agosto de 2015)."
+    }
+  ]
+}

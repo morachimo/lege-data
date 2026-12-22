@@ -1,0 +1,85 @@
+{
+  "id": "art-495",
+  "label": "Artículo 495",
+  "heading": {
+    "text": "Requisitos",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-01-01",
+      "norm": "original",
+      "text": [
+        "Para la concesión de la liberación condicional deberá cumplirse con los requisitos siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-495-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "a) Constancia de haber desarrollado actividades de trabajo o estudio en el centro de reclusión, la que deberá contener el cómputo de redención;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-495-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "b) Que haya observado buena conducta;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-495-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "c) Que tenga el propósito de desarrollar alguna actividad laboral o educativa en libertad;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-495-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "d) Informe favorable emitido por los profesionales encargados del plan de atención del condenado; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-495-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "e) Certificado policial que acredite lugar de domicilio."
+          ]
+        }
+      ]
+    }
+  ]
+}

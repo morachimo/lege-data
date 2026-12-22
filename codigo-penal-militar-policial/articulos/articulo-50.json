@@ -1,0 +1,21 @@
+{
+  "id": "art-50",
+  "label": "Artículo 50",
+  "heading": {
+    "text": "Interrupción del plazo de prescripción de la pena",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2010-09-02",
+      "norm": "original",
+      "text": [
+        "El plazo de prescripción de la pena se interrumpe y queda sin efecto el tiempo transcurrido por el comienzo de su ejecución o haber sido aprehendido el condenado a causa de la comisión de un nuevo delito doloso.",
+        "Una vez interrumpida la prescripción, comienza a correr de nuevo, si hay lugar a ello, como si antes no se hubiese iniciado.",
+        "En los casos de revocación de la condena condicional, la prescripción comienza a correr desde el día de la revocación.",
+        "Sin embargo la pena prescribe, en todo caso, en los mismos plazos que la acción penal."
+      ]
+    }
+  ]
+}

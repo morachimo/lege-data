@@ -1,0 +1,72 @@
+{
+  "id": "art-442",
+  "label": "Artículo 442",
+  "heading": {
+    "text": "Sentencia absolutoria",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-01-01",
+      "norm": "original",
+      "text": [
+        "La sentencia absolutoria podrá impugnarse por los motivos siguientes:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-442-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1. Cuando se alegue la inobservancia del derecho a la tutela judicial del agraviado;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-442-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2. Cuando se haya aplicado erróneamente la ley;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-442-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "3. Cuando la sentencia carezca de motivación suficiente, o sea contradictoria, ilógica o arbitraria; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-442-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "4. Cuando no se cumpla con los requisitos esenciales de la sentencia."
+          ]
+        }
+      ]
+    }
+  ]
+}

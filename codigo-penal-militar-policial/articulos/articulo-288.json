@@ -1,0 +1,85 @@
+{
+  "id": "art-288",
+  "label": "Artículo 288",
+  "heading": {
+    "text": "Destino de los objetos comisados",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-01-01",
+      "norm": "original",
+      "text": [
+        "La custodia, administración y destino de los objetos comisados se regirá por un reglamento específico dictado por el Tribunal Supremo Militar Policial, de acuerdo a los siguientes principios:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-288-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1. Devolución inmediata a quien tenga mejor derecho cuando no sean imprescindibles para la investigación;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-288-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2. La preservación de los derechos de los damnificados;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-288-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "3. La conservación evitando su deterioro y destrucción;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-288-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "4. La eliminación de gastos innecesarios o excesivos; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-288-inc-5",
+      "label": "Inciso 5",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "5. La atención al interés de utilidad pública de los bienes."
+          ]
+        }
+      ]
+    }
+  ]
+}

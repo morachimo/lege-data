@@ -1,0 +1,72 @@
+{
+  "id": "art-244",
+  "label": "Artículo 244",
+  "heading": {
+    "text": "Resoluciones judiciales",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-01-01",
+      "norm": "original",
+      "text": [
+        "Las resoluciones judiciales contendrán:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-244-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1. El lugar, día y hora e identificación del proceso;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-244-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2. El objeto a decidir y las peticiones de las partes;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-244-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "3. La decisión y sus fundamentos; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-244-inc-4",
+      "label": "Inciso 4",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "4. La firma del juez."
+          ]
+        }
+      ]
+    }
+  ]
+}

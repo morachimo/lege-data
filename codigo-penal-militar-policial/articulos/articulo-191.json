@@ -1,0 +1,75 @@
+{
+  "id": "art-191",
+  "label": "Artículo 191",
+  "heading": {
+    "text": "Órganos jurisdiccionales militares policiales",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2011-01-01",
+      "norm": "original",
+      "text": [
+        "Son órganos jurisdiccionales militares policiales, en los casos y formas que las leyes determinan:"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-191-inc-1",
+      "label": "Inciso 1",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "1. El Tribunal Supremo Militar Policial compuesto por:",
+            "a. Sala Suprema Revisora;",
+            "b. Sala Suprema de Guerra;",
+            "c. Vocalía Suprema;"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-191-inc-2",
+      "label": "Inciso 2",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "2. Los Tribunales Superiores Militares Policiales; y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art-191-inc-3",
+      "label": "Inciso 3",
+      "versions": [
+        {
+          "from": "2011-01-01",
+          "norm": "original",
+          "text": [
+            "3. Los Juzgados Penales Militares Policiales."
+          ]
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-191-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2011-01-01",
+        "norm": "original",
+        "text": [
+          "La organización, funciones y competencia de los órganos jurisdiccionales penales militares policiales se regirán por las disposiciones de la Ley de Organización y Funciones del Fuero Militar Policial y este Código."
+        ]
+      }
+    ]
+  }
+}
