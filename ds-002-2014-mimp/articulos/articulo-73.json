@@ -1,0 +1,53 @@
+{
+  "id": "art-73",
+  "label": "Artículo 73",
+  "heading": {
+    "text": "Recopilación, procesamiento y actualización de información en la temática de discapacidad",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-73-inc-1",
+      "label": "Párrafo 73.1",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "73.1 El CONADIS brinda asistencia técnica en la perspectiva de discapacidad al Instituto Nacional de Estadística e Informática - INEI, los órganos que integran el Sistema Estadístico Nacional y las entidades u organismos de los diferentes sectores y niveles de gobierno, en la realización de los censos, encuestas y registros estadísticos para la recopilación y procesamiento de información."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-73-inc-2",
+      "label": "Párrafo 73.2",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "73.2 La información brindada por las instituciones precedentes permite al Gobierno Nacional, Gobiernos Regionales y Locales la formulación, planeamiento y ejecución de políticas públicas y programas relacionados a la discapacidad."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-73-inc-3",
+      "label": "Párrafo 73.3",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "73.3 El Instituto Nacional de Estadística e Informática, el Registro Nacional de Identificación y Estado Civil y el CONADIS establecen mecanismos de apoyo interinstitucional, que permiten la actualización de los datos contenidos en el Registro Nacional de las Personas con Discapacidad."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

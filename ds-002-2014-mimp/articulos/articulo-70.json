@@ -1,0 +1,39 @@
+{
+  "id": "art-70",
+  "label": "Artículo 70",
+  "heading": {
+    "text": "Registro Nacional de la Persona con Discapacidad",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-70-inc-1",
+      "label": "Párrafo 70.1",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "70.1 El CONADIS, a través del órgano de línea competente, es la entidad encargada de organizar y actualizar el Registro Nacional de la Persona con Discapacidad y otros Registros. Desarrolla técnicas y procedimientos para un manejo eficaz e integrado de la información."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-70-inc-2",
+      "label": "Párrafo 70.2",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "70.2 El CONADIS elabora lineamientos, brinda asistencia técnica y capacitación a los Gobiernos Regionales y Locales para la implementación del Registro Regional y Local de la Persona con Discapacidad."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

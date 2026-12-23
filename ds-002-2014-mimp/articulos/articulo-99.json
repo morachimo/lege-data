@@ -1,0 +1,109 @@
+{
+  "id": "art-99",
+  "label": "Artículo 99",
+  "heading": {
+    "text": "Autoridades del procedimiento sancionador",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2014-04-09",
+      "norm": "original",
+      "text": [
+        "Para los efectos de la aplicación de las normas sobre el procedimiento sancionador establecido en la Ley, las autoridades son las siguientes:"
+      ],
+      "checked": "2026-12-23"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-99-inc-1",
+      "label": "Párrafo 99.1",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "99.1 El (La) Secretario (a) General: es la autoridad instructora del procedimiento, siendo responsable de llevar a cabo las diligencias preliminares, así como conducir y desarrollar la fase instructora.",
+            "Resuelve en primera instancia el procedimiento, siendo competente para decidir el archivo o imponer la sanción correspondiente, mediante acto expreso y motivado. Este acto será notificado también a quien promovió el procedimiento."
+          ],
+          "checked": "2026-12-23"
+        },
+        {
+          "from": "2016-02-12",
+          "norm": "ds-002-2016-mimp",
+          "text": [
+            "99.1 La Dirección de Fiscalización y Sanciones: es la autoridad instructora del procedimiento, siendo responsable de llevar a cabo las diligencias preliminares, así como conducir y desarrollar la fase instructora."
+          ],
+          "checked": "2026-12-23"
+        },
+        {
+          "from": "2021-06-05",
+          "norm": "ds-005-2021-mimp",
+          "text": [
+            "99.1 La Subdirección de Infracción y Sanciones, o la que haga sus veces: Es la autoridad instructora del procedimiento, siendo responsable de llevar a cabo las diligencias preliminares, así como de iniciar, conducir y desarrollar la fase instructora."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-99-inc-2",
+      "label": "Párrafo 99.2",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "99.2 El (La) Presidente (a) del CONADIS: es la autoridad resolutora del procedimiento, siendo competente para resolver el recurso administrativo en última instancia y su decisión agota la vía administrativa."
+          ],
+          "checked": "2026-12-23"
+        },
+        {
+          "from": "2021-06-05",
+          "norm": "ds-005-2021-mimp",
+          "text": [
+            "99.2 La Dirección de Fiscalización y Sanciones, o la que haga sus veces: Es la autoridad que resuelve en primera instancia el procedimiento, siendo competente para decidir el archivo o imponer la sanción correspondiente, mediante acto expreso y motivado."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-99-inc-3",
+      "label": "Párrafo 99.3",
+      "versions": [
+        {
+          "from": "2021-06-05",
+          "norm": "ds-005-2021-mimp",
+          "text": [
+            "99.3 La Presidencia del CONADIS: Es la autoridad competente para resolver el recurso administrativo en última instancia y su decisión agota la vía administrativa."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-99-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2014-04-09",
+        "norm": "original",
+        "text": [
+          "Los Centros de Coordinación Regional a nivel nacional, o los que hagan sus veces, remitirán los documentos del procedimiento sancionador a la sede central del CONADIS, en Lima para el trámite pertinente, en un plazo no mayor de 3 días hábiles de presentados los documentos que motivan el procedimiento sancionador."
+        ],
+        "checked": "2026-12-23"
+      },
+      {
+        "from": "2021-06-05",
+        "norm": "ds-005-2021-mimp",
+        "text": [],
+        "note": "El Decreto Supremo 005-2021-MIMP reescribió el artículo y ya no recoge este párrafo.",
+        "checked": "2026-12-23"
+      }
+    ]
+  }
+}

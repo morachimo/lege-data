@@ -1,0 +1,63 @@
+{
+  "id": "art-83",
+  "label": "Artículo 83",
+  "heading": {
+    "text": "Aplicación de las multas",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2012-12-25",
+      "norm": "original",
+      "text": [
+        "De acuerdo a la infracción determinada, la multa a imponerse es la siguiente:"
+      ],
+      "checked": "2026-12-23"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-83-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2012-12-25",
+          "norm": "original",
+          "text": [
+            "a) Infracciones leves de 1 UIT hasta 5 UIT."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-83-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2012-12-25",
+          "norm": "original",
+          "text": [
+            "b) Infracciones graves mayor a 5 UIT hasta 10 UIT."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-83-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2012-12-25",
+          "norm": "original",
+          "text": [
+            "c) Infracciones muy graves mayor a 10 UIT hasta 20 UIT."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

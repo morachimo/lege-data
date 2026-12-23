@@ -1,0 +1,39 @@
+{
+  "id": "art-33",
+  "label": "Artículo 33",
+  "heading": {
+    "text": "Investigación de Discapacidades",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-33-inc-1",
+      "label": "Párrafo 33.1",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "33.1 El Ministerio de Salud, a través del Instituto Nacional de Salud, en coordinación con los Gobiernos Regionales, diseñan, desarrollan y difunden la investigación científica-tecnológica en la temática de la discapacidad, priorizando el desarrollo de ayudas, dispositivos y tecnologías de apoyo."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-33-inc-2",
+      "label": "Párrafo 33.2",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "33.2 ESSALUD y los Ministerios del Interior y Defensa desarrollan acciones de investigación científica - tecnológica en discapacidad."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

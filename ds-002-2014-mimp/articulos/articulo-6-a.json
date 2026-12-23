@@ -1,0 +1,39 @@
+{
+  "id": "art-6-a",
+  "label": "Artículo 6-A",
+  "heading": {
+    "text": "Promoción y facilitación del acceso al empleo de familiares cuidadores de personas con discapacidad en situación de dependencia",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-6-a-inc-1",
+      "label": "Párrafo 6-A.1",
+      "versions": [
+        {
+          "from": "2026-04-09",
+          "norm": "ds-001-2026-mimp",
+          "text": [
+            "6-A.1 El Estado, en sus tres niveles de gobierno, impulsa normas, estrategias, medidas y acciones para promover y facilitar el acceso al empleo de los familiares cuidadores de las personas con discapacidad en situación de dependencia, las cuales están orientadas a conciliar la vida familiar con el derecho al trabajo, en armonía con las necesidades de cuidado de las personas que integran este grupo de especial protección."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-6-a-inc-2",
+      "label": "Párrafo 6-A.2",
+      "versions": [
+        {
+          "from": "2026-04-09",
+          "norm": "ds-001-2026-mimp",
+          "text": [
+            "6-A.2 El Ministerio de Trabajo y Promoción del Empleo en coordinación con el Ministerio de la Mujer y Poblaciones Vulnerables y los tres niveles de gobierno, impulsan normas, estrategias, acciones, entre otros, dirigidas a conciliar la vida familiar con el derecho al trabajo, a fin que los familiares cuidadores de personas con discapacidad en situación de dependencia que trabajan en el sector público o privado o están en búsqueda de un trabajo, puedan desempeñar sus actividades laborales sin discriminación, impulsando la corresponsabilidad familiar y reciprocidad de hombres y mujeres en el trabajo de cuidado."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

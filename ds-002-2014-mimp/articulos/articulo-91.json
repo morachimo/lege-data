@@ -1,0 +1,67 @@
+{
+  "id": "art-91",
+  "label": "Artículo 91",
+  "heading": {
+    "text": "Graduación de la Sanción",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-91-inc-1",
+      "label": "Párrafo 91.1",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "91.1 Para graduar la sanción a imponerse debe observarse el principio de razonabilidad de la potestad sancionadora previsto en el numeral 3 del artículo 230 de la Ley Nº 27444, Ley del Procedimiento Administrativo General, así como la conducta procedimental del infractor."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-91-inc-2",
+      "label": "Párrafo 91.2",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "91.2 En caso de que las infracciones continúen, debe imponerse una sanción mayor a la previamente impuesta conforme a los términos establecidos en el numeral 7 del artículo 230 de la Ley Nº 27444, Ley del Procedimiento Administrativo General."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-91-inc-3",
+      "label": "Párrafo 91.3",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "91.3 Procederá la atenuación de la responsabilidad ante la subsanación voluntaria por parte del posible sancionado del acto u omisión imputado como constitutivo de infracción administrativa, con anterioridad a la notificación de la imputación de cargos, de conformidad con el artículo 236-A de la Ley Nº 27444, Ley del Procedimiento Administrativo General."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-91-inc-4",
+      "label": "Párrafo 91.4",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "91.4 Las sanciones previstas en la Ley se imponen sin perjuicio de la responsabilidad civil o penal a que hubiere lugar."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

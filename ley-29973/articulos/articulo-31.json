@@ -1,0 +1,39 @@
+{
+  "id": "art-31",
+  "label": "Artículo 31",
+  "heading": {
+    "text": "Servicios de habilitación y rehabilitación",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-31-inc-1",
+      "label": "Párrafo 31.1",
+      "versions": [
+        {
+          "from": "2012-12-25",
+          "norm": "original",
+          "text": [
+            "31.1 La persona con discapacidad tiene derecho a acceder a servicios de habilitación y rehabilitación en materia de salud, empleo y educación, así como a servicios sociales. El Ministerio de Salud y los gobiernos regionales, en coordinación con el Seguro Social de Salud (EsSalud) y los establecimientos de salud de los ministerios de Defensa y del Interior, formulan, planifican y ejecutan estrategias de rehabilitación basadas en la comunidad con la participación de la persona con discapacidad, su familia y su comunidad, en coordinación con los servicios educativos, laborales y sociales correspondientes."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-31-inc-2",
+      "label": "Párrafo 31.2",
+      "versions": [
+        {
+          "from": "2012-12-25",
+          "norm": "original",
+          "text": [
+            "31.2 Los ministerios de Salud, de Defensa y del Interior, así como el Seguro Social de Salud (EsSalud), cuentan con servicios de habilitación y rehabilitación relacionados con la salud en todos sus hospitales, incluyendo centros de producción y bancos de ayudas compensatorias."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

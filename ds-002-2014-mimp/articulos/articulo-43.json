@@ -1,0 +1,53 @@
+{
+  "id": "art-43",
+  "label": "Artículo 43",
+  "heading": {
+    "text": "Federaciones Deportivas de Personas con Discapacidad",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-43-inc-1",
+      "label": "Párrafo 43.1",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "43.1 El Instituto Peruano del Deporte - IPD, a través de los Consejos Regionales del Deporte, promueve la formación y constitución de Federaciones Deportivas de Personas con Discapacidad de las diferentes disciplinas deportivas por las que opten éstas y que demanden las diferentes discapacidades; para tal fin le brindan la correspondiente asesoría técnica."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-43-inc-2",
+      "label": "Párrafo 43.2",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "43.2 Las federaciones deportivas de personas con discapacidad se conforman con no menos de tres asociaciones de personas con discapacidad que comparten la misma disciplina deportiva."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-43-inc-3",
+      "label": "Párrafo 43.3",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "43.3 Los Consejos Regionales del Deporte apoyan y supervisan la participación de las Federaciones Deportivas de Personas con Discapacidad de su jurisdicción, integradas por asociaciones y/o clubes deportivos, a fin que éstas se integren al Comité Paraolímpico Internacional."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

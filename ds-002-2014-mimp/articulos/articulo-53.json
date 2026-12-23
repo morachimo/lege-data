@@ -1,0 +1,39 @@
+{
+  "id": "art-53",
+  "label": "Artículo 53",
+  "heading": {
+    "text": "La cuota de empleo en el sector público",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-53-inc-1",
+      "label": "Párrafo 53.1",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "53.1 Las entidades públicas están obligadas a contratar no menos del 5% de trabajadores con discapacidad del total de su personal, independientemente del régimen laboral en que se encuentren, en el marco normativo vigente."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-53-inc-2",
+      "label": "Párrafo 53.2",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "53.2 La presente disposición es de alcance al personal civil que integra las Fuerzas Armadas y la Policía Nacional del Perú."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

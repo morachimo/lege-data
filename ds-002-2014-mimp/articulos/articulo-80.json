@@ -1,0 +1,38 @@
+{
+  "id": "art-80",
+  "label": "Artículo 80",
+  "heading": {
+    "text": "Principios rectores del SINAPEDIS",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2014-04-09",
+      "norm": "original",
+      "text": [
+        "El SINAPEDIS tiene como finalidad articular el diseño y la ejecución de programas que implementen políticas públicas en discapacidad en los niveles de gobierno. Se rige por los principios de Gestión por Resultados, Focalización, Planeamiento, Competencias, Subsidiariedad, Autonomía, Eficacia y Eficiencia."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2021-06-05",
+      "norm": "ds-005-2021-mimp",
+      "text": [
+        "El Sistema Nacional para la Integración de la Persona con Discapacidad (SINAPEDIS), constituye un sistema funcional que organiza y articula, a través de principios, normas, procedimientos, técnicas, instrumentos y mecanismos, el funcionamiento sistémico de las normas y políticas públicas en materia de discapacidad, en el ámbito de competencias de las entidades que participan o intervienen en la promoción, protección y realización, en condiciones de igualdad, de los derechos de la persona con discapacidad, permitiendo que las personas con discapacidad alcancen su desarrollo integral en una sociedad inclusiva, garantizando el pleno goce de sus derechos humanos y sus libertades fundamentales."
+      ],
+      "status": "replaced",
+      "heading": "Naturaleza del SINAPEDIS",
+      "note": "El Decreto Supremo 005-2021-MIMP puso en este número un artículo sobre otra materia. La finalidad pasó al artículo 80-B y los principios rectores, al 80-C.",
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2026-04-09",
+      "norm": "ds-001-2026-mimp",
+      "text": [
+        "El Sistema Nacional para la Integración de la Persona con Discapacidad (SINAPEDIS) constituye un sistema funcional que organiza y articula, a través de principios, normas, procedimientos, técnicas, instrumentos y mecanismos, el funcionamiento sistémico de las normas y políticas públicas en materia de discapacidad, en los niveles de gobierno nacional, gobierno regional y gobierno local. Las intervenciones de las entidades se realizan en el ámbito de sus competencias, para la promoción, protección y ejercicio, en condiciones de igualdad, de los derechos de la persona con discapacidad, permitiendo que alcancen su desarrollo integral en una sociedad inclusiva, garantizando el pleno goce de sus derechos humanos y sus libertades fundamentales."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

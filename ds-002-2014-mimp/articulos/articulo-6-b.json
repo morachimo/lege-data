@@ -1,0 +1,67 @@
+{
+  "id": "art-6-b",
+  "label": "Artículo 6-B",
+  "heading": {
+    "text": "Derecho a la asistencia personal de la persona con discapacidad en situación de dependencia",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-6-b-inc-1",
+      "label": "Párrafo 6-B.1",
+      "versions": [
+        {
+          "from": "2026-04-09",
+          "norm": "ds-001-2026-mimp",
+          "text": [
+            "6-B.1 La persona con discapacidad en situación de dependencia que sea mayor de edad y que manifieste su voluntad tiene derecho a la asistencia personal, conforme a los principios de libre determinación y autonomía."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-6-b-inc-2",
+      "label": "Párrafo 6-B.2",
+      "versions": [
+        {
+          "from": "2026-04-09",
+          "norm": "ds-001-2026-mimp",
+          "text": [
+            "6-B.2 La asistencia personal está dirigida por la persona con discapacidad y le permite realizar actividades orientadas a promover su vida de forma independiente y ser incluida en la comunidad, en igualdad de condiciones que las demás."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-6-b-inc-3",
+      "label": "Párrafo 6-B.3",
+      "versions": [
+        {
+          "from": "2026-04-09",
+          "norm": "ds-001-2026-mimp",
+          "text": [
+            "6-B.3 La asistencia personal se regula mediante contrato entre la persona con discapacidad asistida y quien brinda el servicio, pudiendo ser orientado por el plan de asistencia personal."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-6-b-inc-4",
+      "label": "Párrafo 6-B.4",
+      "versions": [
+        {
+          "from": "2026-04-09",
+          "norm": "ds-001-2026-mimp",
+          "text": [
+            "6-B.4 En caso sea otra persona quien contrate el servicio de asistencia personal, es la persona con discapacidad en situación de dependencia quien sigue detentando el poder de decisión respecto de la asistencia personal, respetándose en todo momento sus preferencias y necesidades individuales."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

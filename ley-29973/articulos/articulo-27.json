@@ -1,0 +1,39 @@
+{
+  "id": "art-27",
+  "label": "Artículo 27",
+  "heading": {
+    "text": "Aseguramiento",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-27-inc-1",
+      "label": "Párrafo 27.1",
+      "versions": [
+        {
+          "from": "2012-12-25",
+          "norm": "original",
+          "text": [
+            "27.1 El Ministerio de Salud garantiza y promueve el ingreso de la persona con discapacidad a un sistema de aseguramiento universal que garantice prestaciones de salud, de rehabilitación y de apoyo de calidad. Las condiciones de discapacidad poco frecuentes y de alto costo serán atendidas de acuerdo a lo que dispone el artículo 10 de la Ley 29761."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-27-inc-2",
+      "label": "Párrafo 27.2",
+      "versions": [
+        {
+          "from": "2012-12-25",
+          "norm": "original",
+          "text": [
+            "27.2 El Seguro Social de Salud (EsSalud) garantiza y promueve el acceso de la persona con discapacidad a regímenes de aportación y afiliación regular y potestativa asequibles que garanticen prestaciones de salud, de rehabilitación y de apoyo, incluidas la atención domiciliaria, la asistencia personal, los centros de atención intermedia y los centros residenciales, según las necesidades del asegurado."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

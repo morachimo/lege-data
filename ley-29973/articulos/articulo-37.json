@@ -1,0 +1,39 @@
+{
+  "id": "art-37",
+  "label": "Artículo 37",
+  "heading": {
+    "text": "Calidad del servicio educativo",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-37-inc-1",
+      "label": "Párrafo 37.1",
+      "versions": [
+        {
+          "from": "2012-12-25",
+          "norm": "original",
+          "text": [
+            "37.1 Las instituciones educativas de las diferentes etapas, modalidades y niveles del sistema educativo nacional están obligadas a realizar las adaptaciones metodológicas y curriculares, así como los ajustes razonables necesarios para garantizar el acceso y permanencia del estudiante con discapacidad."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-37-inc-2",
+      "label": "Párrafo 37.2",
+      "versions": [
+        {
+          "from": "2012-12-25",
+          "norm": "original",
+          "text": [
+            "37.2 El Ministerio de Educación y los gobiernos regionales garantizan la prestación de servicios de apoyo y acompañamiento para la inclusión del estudiante con discapacidad, así como la formación y capacitación permanente del personal directivo, docente y administrativo en cuestiones relativas a la discapacidad y los derechos de la persona con discapacidad. Para tal fin, asignan los recursos necesarios para el adecuado funcionamiento de los centros de educación básica especial."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "art-46",
+  "label": "Artículo 46",
+  "heading": {
+    "text": "Descuento sobre el valor de la entrada a los espectáculos",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-46-inc-1",
+      "label": "Párrafo 46.1",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "46.1 Los organizadores, promotores e intermediarios de los espectáculos culturales, deportivos y recreativos reservarán hasta el máximo del porcentaje del número total de entradas que venderán para el ingreso a dichos espectáculos, a efecto que sean vendidas a las personas con discapacidad, quienes acceden al beneficio del descuento dispuesto por el artículo 44 de la Ley, presentando indistintamente su Certificado de Discapacidad, Resolución Ejecutiva o Carné emitido por el CONADIS; además del Documento Nacional de Identidad - DNI."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-46-inc-2",
+      "label": "Párrafo 46.2",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "46.2 La entrada que se obtiene con el beneficio otorgado a favor de la persona con discapacidad es personal e intransferible. Asimismo, los organizadores, promotores e intermediarios de los espectáculos culturales, deportivos y recreativos establecen mecanismos de control al ingreso de los espectáculos, que no vulneren la dignidad de la persona con discapacidad."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-46-inc-3",
+      "label": "Párrafo 46.3",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "46.3 Los Gobiernos Locales, en cumplimiento de sus funciones, velan por el cumplimiento de lo dispuesto por el presente artículo."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

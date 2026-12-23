@@ -1,0 +1,39 @@
+{
+  "id": "art-28",
+  "label": "Artículo 28",
+  "heading": {
+    "text": "Seguros de salud y de vida privados",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-28-inc-1",
+      "label": "Párrafo 28.1",
+      "versions": [
+        {
+          "from": "2012-12-25",
+          "norm": "original",
+          "text": [
+            "28.1 El Estado garantiza y promueve el acceso de la persona con discapacidad a los productos y servicios ofertados por las aseguradoras de salud y de vida privadas, sin discriminación. Las aseguradoras están prohibidas de negarse a prestar cobertura de seguros de salud y de vida por motivos de discapacidad."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-28-inc-2",
+      "label": "Párrafo 28.2",
+      "versions": [
+        {
+          "from": "2012-12-25",
+          "norm": "original",
+          "text": [
+            "28.2 La Superintendencia de Banca, Seguros y Administradoras Privadas de Fondos de Pensiones garantiza el acceso de la persona con discapacidad a los productos y servicios ofertados por las aseguradoras y supervisa que las primas de los seguros se fijen de manera justa y razonable, sobre la base de cálculos actuariales y estadísticos, y valoradas individualmente."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "art-54",
+  "label": "Artículo 54",
+  "heading": {
+    "text": "Procedimiento para el cumplimiento de la cuota de empleo en el sector público",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-54-inc-1",
+      "label": "Párrafo 54.1",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "54.1 En caso que la entidad pública verifique que no cumple con la cuota de empleo, ésta debe considerar para la convocatoria de selección de personal o concurso de méritos que en caso de presentarse un empate entre postulantes con y sin discapacidad, se prioriza la contratación de personas con discapacidad, en cumplimiento del beneficio de la cuota laboral."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-54-inc-2",
+      "label": "Párrafo 54.2",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "54.2 La Autoridad Nacional del Servicio Civil - SERVIR, dentro del marco de sus competencias, formula políticas en materia de recursos humanos con discapacidad."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "art-38",
+  "label": "Artículo 38",
+  "heading": {
+    "text": "Acceso a la formación superior de la persona con discapacidad",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-38-inc-1",
+      "label": "Párrafo 38.1",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "38.1 Las universidades, institutos y escuelas superiores, públicos y privados, en todos los procesos de admisión incorporan medios de información y comunicación accesibles, de conformidad con lo establecido en el artículo 21 de la Ley. Del mismo modo realizan las adaptaciones y/o ajustes razonables respectivos en el examen de admisión."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-38-inc-2",
+      "label": "Párrafo 38.2",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "38.2 El postulante con discapacidad, a fin de acceder a la reserva del 5% de vacantes asignadas por las universidades, institutos y escuelas superiores, públicos y privados, presenta su Certificado de Discapacidad emitido por autoridad competente.",
+            "En el caso de acceso a las Escuelas de Oficiales y Escuelas Superiores de las Fuerzas Armadas y de la Policía Nacional del Perú, éste se regula de acuerdo a las leyes especiales sobre la materia."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

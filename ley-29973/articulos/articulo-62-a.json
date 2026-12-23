@@ -1,0 +1,39 @@
+{
+  "id": "art-62-a",
+  "label": "Artículo 62-A",
+  "heading": {
+    "text": "Seguridad y protección en situaciones de emergencia",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-62-a-inc-1",
+      "label": "Párrafo 62-A.1",
+      "versions": [
+        {
+          "from": "2020-04-24",
+          "norm": "dleg-1468",
+          "text": [
+            "62-A.1 La persona con discapacidad tiene derecho a que se garantice su seguridad, protección y el acceso a la prestación de servicios básicos que le permitan subsistir de manera digna y respetando el ejercicio de su capacidad jurídica, en situaciones de emergencia."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-62-a-inc-2",
+      "label": "Párrafo 62-A.2",
+      "versions": [
+        {
+          "from": "2020-04-24",
+          "norm": "dleg-1468",
+          "text": [
+            "62-A.2 El Estado, mediante la actuación articulada de sus tres niveles de gobierno, garantiza a la persona con discapacidad el respeto de sus derechos y atención de sus necesidades específicas, en la preparación, respuesta y recuperación en situaciones de emergencia."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

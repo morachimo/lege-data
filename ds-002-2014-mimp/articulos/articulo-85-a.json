@@ -1,0 +1,67 @@
+{
+  "id": "art-85-a",
+  "label": "Artículo 85-A",
+  "heading": {
+    "text": "Instancias de Diálogo del SINAPEDIS",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-85-a-inc-1",
+      "label": "Párrafo 85-A.1",
+      "versions": [
+        {
+          "from": "2026-04-09",
+          "norm": "ds-001-2026-mimp",
+          "text": [
+            "85-A.1 Las Instancias de Diálogo del SINAPEDIS se configuran como un espacio local o regional para la promoción de la participación activa, igualitaria y representativa de las personas con discapacidad y las organizaciones conformadas o que representan a las personas con discapacidad, así como para el intercambio de conocimiento y experiencias en materia de discapacidad e identificación de las barreras, necesidades y expectativas que enfrentan."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-85-a-inc-2",
+      "label": "Párrafo 85-A.2",
+      "versions": [
+        {
+          "from": "2026-04-09",
+          "norm": "ds-001-2026-mimp",
+          "text": [
+            "85-A.2 Las Instancias de Diálogo Local son lideradas por los gobiernos locales, en coordinación con el CONADIS, y tienen como resultado un documento que recoge la identificación de las barreras, necesidades y expectativas de las personas con discapacidad en el territorio. Este documento debe orientar la formulación y el planeamiento de los gobiernos locales y ser presentado al gobierno regional en el mes de diciembre de cada año."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-85-a-inc-3",
+      "label": "Párrafo 85-A.3",
+      "versions": [
+        {
+          "from": "2026-04-09",
+          "norm": "ds-001-2026-mimp",
+          "text": [
+            "85-A.3 Las Instancias de Diálogo Regional son lideradas por los gobiernos regionales, en coordinación con el CONADIS, y tienen como resultado un documento que recoge la identificación de las barreras, necesidades y expectativas de las personas con discapacidad en el territorio. Este documento debe orientar la formulación y el planeamiento de los gobiernos regionales y ser presentado al CONADIS en el mes de marzo de cada año."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-85-a-inc-4",
+      "label": "Párrafo 85-A.4",
+      "versions": [
+        {
+          "from": "2026-04-09",
+          "norm": "ds-001-2026-mimp",
+          "text": [
+            "85-A.4 El CONADIS sistematiza, publica y presenta a los ministerios que conforman el SINAPEDIS, en el mes de abril de cada año fiscal, un documento que contiene la identificación de las barreras, necesidades y expectativas de las personas con discapacidad y las organizaciones conformadas o que representan a las personas con discapacidad, con la finalidad de orientar la formulación y planeamiento de sus intervenciones."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

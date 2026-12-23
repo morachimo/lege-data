@@ -1,0 +1,91 @@
+{
+  "id": "art-50",
+  "label": "Artículo 50",
+  "heading": {
+    "text": "Ajustes razonables para personas con discapacidad",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-50-inc-1",
+      "label": "Párrafo 50.1",
+      "versions": [
+        {
+          "from": "2012-12-25",
+          "norm": "original",
+          "text": [
+            "50.1 La persona con discapacidad tiene derecho a ajustes razonables en el lugar de trabajo. Estas medidas comprenden la adaptación de las herramientas de trabajo, las maquinarias y el entorno de trabajo, así como la introducción de ajustes en la organización del trabajo y los horarios, en función de las necesidades del trabajador con discapacidad."
+          ],
+          "checked": "2026-12-23"
+        },
+        {
+          "from": "2018-09-14",
+          "norm": "dleg-1417",
+          "text": [
+            "50.1 La persona con discapacidad tiene derecho a ajustes razonables en el proceso de selección de recursos humanos y en el lugar de trabajo."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-50-inc-2",
+      "label": "Párrafo 50.2",
+      "versions": [
+        {
+          "from": "2012-12-25",
+          "norm": "original",
+          "text": [
+            "50.2 El Ministerio de Trabajo y Promoción del Empleo y los gobiernos regionales prestan asesoramiento y orientación a los empleadores para la realización de ajustes razonables para personas con discapacidad en el lugar de trabajo. Los empleadores públicos y privados generadores de rentas de tercera categoría tienen una deducción adicional en el pago del impuesto a la renta sobre los gastos por ajustes razonables para personas con discapacidad, en un porcentaje que es fijado por decreto supremo del Ministerio de Economía y Finanzas."
+          ],
+          "checked": "2026-12-23"
+        },
+        {
+          "from": "2018-09-14",
+          "norm": "dleg-1417",
+          "text": [
+            "50.2 Los ajustes razonables en el proceso de selección comprenden la adecuación de las metodologías, procedimientos, instrumentos de evaluación y métodos de entrevista. En el lugar de empleo de las personas con discapacidad, los ajustes razonables comprenden la adaptación de las herramientas de trabajo, las maquinarias y el entorno de trabajo, incluyendo la provisión de ayudas técnicas y servicios de apoyo; así como la introducción de ajustes en la organización del trabajo y los horarios, en función de las necesidades del trabajador con discapacidad."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-50-inc-3",
+      "label": "Párrafo 50.3",
+      "versions": [
+        {
+          "from": "2012-12-25",
+          "norm": "original",
+          "text": [
+            "50.3 Los empleadores realizan los ajustes razonables, salvo cuando demuestren que suponen una carga económica excesiva, de conformidad con los criterios fijados por el Ministerio de Trabajo y Promoción del Empleo."
+          ],
+          "checked": "2026-12-23"
+        },
+        {
+          "from": "2018-09-14",
+          "norm": "dleg-1417",
+          "text": [
+            "50.3 El Ministerio de Trabajo y Promoción del Empleo y los gobiernos regionales prestan asesoramiento y orientación a los empleadores para la realización de ajustes razonables para personas con discapacidad en el lugar de trabajo. Los empleadores públicos y privados generadores de rentas de tercera categoría tienen una deducción adicional en el pago del impuesto a la renta sobre los gastos por ajustes razonables para personas con discapacidad, en un porcentaje que es fijado por decreto supremo del Ministerio de Economía y Finanzas."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-50-inc-4",
+      "label": "Párrafo 50.4",
+      "versions": [
+        {
+          "from": "2018-09-14",
+          "norm": "dleg-1417",
+          "text": [
+            "50.4 Los empleadores del sector público y privado están obligados a realizar los ajustes razonables, salvo cuando demuestren que suponen una carga desproporcionada o indebida, de conformidad con los criterios fijados por el Ministerio de Trabajo y Promoción del Empleo, que se aplican en el sector público y en el privado."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

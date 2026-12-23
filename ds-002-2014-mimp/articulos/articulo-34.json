@@ -1,0 +1,142 @@
+{
+  "id": "art-34",
+  "label": "Artículo 34",
+  "heading": {
+    "text": "Educación con enfoque inclusivo",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2014-04-09",
+      "norm": "original",
+      "text": [
+        "El Ministerio de Educación en coordinación con los Gobiernos Regionales y Locales, y la Asamblea Nacional de Rectores - ANR, emite normas orientadas a garantizar la implementación de políticas públicas educativas con enfoque inclusivo en todas las etapas, modalidades, niveles, ciclos y programas del sistema educativo nacional, considerando la valoración de la diversidad, así como las capacidades, potencialidades y requerimientos de los estudiantes con discapacidad; para ello se deberá:"
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2026-04-09",
+      "norm": "ds-001-2026-mimp",
+      "text": [
+        "El Ministerio de Educación, en el marco de sus competencias y en coordinación con los Gobiernos Regionales y Locales, emite normas orientadas a garantizar la implementación de políticas públicas educativas en el marco de la educación inclusiva en todas las etapas, modalidades, niveles, ciclos y programas del sistema educativo nacional, considerando la valoración de la diversidad, así como de las capacidades, potencialidades y requerimientos de los estudiantes con discapacidad; para ello se deberá:"
+      ],
+      "heading": "Educación inclusiva",
+      "checked": "2026-12-23"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-34-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "a) Garantizar una atención educativa de calidad en relación con las características, necesidades y el contexto."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-34-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "b) Orientar la formación inicial y el servicio de los docentes para establecer el perfil específico y desarrollar las competencias que les permitan brindar una respuesta educativa pertinente."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-34-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "c) Elaborar los criterios para el diseño, adaptación, adquisición y distribución de textos, mobiliario y materiales educativos por discapacidad que responda a las necesidades educativas."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-34-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "d) Orientar la aplicación de metodologías y estrategias de enseñanza diferenciadas dirigidas al desarrollo integral e inclusión social."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-34-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "e) Establecer criterios para realizar los ajustes razonables en el marco del currículo que permitan la respuesta educativa en función de las capacidades, motivaciones, estilos y ritmos de aprendizaje."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-34-inc-f",
+      "label": "Literal f",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "f) Garantizar la asignación de servicios de apoyo y asesoramiento dirigidos a los agentes educativos comprometidos en el proceso formativo de estudiantes con discapacidad."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-34-inc-g",
+      "label": "Literal g",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "g) Formular las normas técnicas del diseño arquitectónico de la infraestructura educativa de acuerdo al principio de “diseño universal” recogido en el Reglamento Nacional de Edificaciones."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-34-inc-h",
+      "label": "Literal h",
+      "versions": [
+        {
+          "from": "2026-04-09",
+          "norm": "ds-001-2026-mimp",
+          "text": [
+            "h) Establecer orientaciones y/o disposiciones respecto a la presencia del cuidador o el asistente personal de la persona con discapacidad en situación de dependencia, en las instituciones educativas, como ajuste razonable, sin que ello genere cobros adicionales, trabas administrativas u otros obstáculos. Ello debe garantizar una participación educativa plena y efectiva, respetando la dignidad y autonomía de la persona con discapacidad en situación de dependencia. En el caso de la educación superior, se implementa en el marco de su autonomía. La presencia del cuidador o asistente personal en la institución educativa no reemplaza los apoyos educativos que requiera el estudiante, debido a que este no realiza una labor pedagógica. Asimismo, las instituciones educativas no pueden condicionar la matrícula ni la permanencia de las personas con discapacidad en situación de dependencia a contar con un cuidador o asistente personal."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

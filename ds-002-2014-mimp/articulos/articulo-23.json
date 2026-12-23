@@ -1,0 +1,39 @@
+{
+  "id": "art-23",
+  "label": "Artículo 23",
+  "heading": {
+    "text": "Acceso a la justicia",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-23-inc-1",
+      "label": "Párrafo 23.1",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "23.1 Los organismos vinculados a la administración de justicia garantizan la tutela preferente y accesibilidad de las personas con discapacidad a la infraestructura de los órganos que lo conforman; disponen las medidas conducentes al acceso a todos los servicios aprobados que requieran, así como la disposición de los apoyos y recursos que garanticen su seguridad, movilidad, comprensión, privacidad y comunicación. Establecen e implementan manuales de buenas prácticas de revisión permanente."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-23-inc-2",
+      "label": "Párrafo 23.2",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "23.2 Para el caso de los mecanismos alternativos de resolución de conflictos les es aplicable, en lo que corresponda, lo señalado en el párrafo anterior."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

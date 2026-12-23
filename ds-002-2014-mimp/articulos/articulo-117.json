@@ -1,0 +1,39 @@
+{
+  "id": "art-117",
+  "label": "Artículo 117",
+  "heading": {
+    "text": "Registro de Infractores",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-117-inc-1",
+      "label": "Párrafo 117.1",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "117.1 Créase un Registro de infractores, el mismo que debe consignar como información mínima los datos completos del infractor, la naturaleza de la sanción impuesta, el número y fecha de la resolución de sanción, los recursos impugnativos y procesos judiciales."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-117-inc-2",
+      "label": "Párrafo 117.2",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "117.2 El Registro de infractores tiene como principal finalidad proporcionar información que sea tomada como antecedente para la imposición de una nueva sanción y/o la aplicación del beneficio contemplado en el artículo 115 del presente Reglamento. La vigencia de los antecedentes en el Registro de Sanciones será de cinco (5) años, contados a partir de la fecha en que la resolución de sanción quedó firme."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

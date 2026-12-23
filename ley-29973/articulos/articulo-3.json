@@ -1,0 +1,53 @@
+{
+  "id": "art-3",
+  "label": "Artículo 3",
+  "heading": {
+    "text": "Derechos de la persona con discapacidad",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-3-inc-1",
+      "label": "Párrafo 3.1",
+      "versions": [
+        {
+          "from": "2012-12-25",
+          "norm": "original",
+          "text": [
+            "3.1 La persona con discapacidad tiene los mismos derechos que el resto de la población, sin perjuicio de las medidas específicas establecidas en las normas nacionales e internacionales para que alcance la igualdad de hecho. El Estado garantiza un entorno propicio, accesible y equitativo para su pleno disfrute sin discriminación."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-2",
+      "label": "Párrafo 3.2",
+      "versions": [
+        {
+          "from": "2012-12-25",
+          "norm": "original",
+          "text": [
+            "3.2 Los derechos de la persona con discapacidad son interpretados de conformidad con los principios y derechos contenidos en la Declaración universal de los Derechos Humanos, la Convención sobre los Derechos de las Personas con Discapacidad y con los demás instrumentos internacionales sobre derechos humanos ratificados por el Perú."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-3",
+      "label": "Párrafo 3.3",
+      "versions": [
+        {
+          "from": "2026-07-05",
+          "norm": "ley-32697",
+          "text": [
+            "3.3. El Estado protege los derechos de la persona con discapacidad, promoviéndolos y procurando su desarrollo individual y social. Esta protección es extensiva, en lo pertinente, a los derechos de la persona de quien este dependa o a cuyo cuidado esté y a las organizaciones que promuevan la prevención, desarrollo e integración de la persona con discapacidad."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

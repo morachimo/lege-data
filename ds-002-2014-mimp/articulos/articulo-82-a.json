@@ -1,0 +1,77 @@
+{
+  "id": "art-82-a",
+  "label": "Artículo 82-A",
+  "heading": {
+    "text": "De las opiniones que emite el CONADIS",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2021-06-05",
+      "norm": "ds-005-2021-mimp",
+      "text": [
+        "El CONADIS, en el marco de la rectoría sobre la materia de discapacidad, se encuentra facultado para emitir los siguientes tipos de opiniones técnicas:"
+      ],
+      "checked": "2026-12-23"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-82-a-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2021-06-05",
+          "norm": "ds-005-2021-mimp",
+          "text": [
+            "a) Opinión técnica que permite validar técnicamente si las orientaciones, normas técnicas y regulaciones sectoriales necesarias para la implementación efectiva en su respectivo ámbito de competencia, de las normas sustantivas y políticas públicas que se propongan en materia de discapacidad, se enmarcan en el ordenamiento jurídico y los tratados internacionales."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-82-a-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2021-06-05",
+          "norm": "ds-005-2021-mimp",
+          "text": [
+            "b) Opinión técnica vinculante derivada de una acción de seguimiento para supervisar el cumplimiento de las normas sustantivas y políticas públicas en materia de discapacidad, a fin de establecer las medidas correctivas, de corresponder."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-82-a-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2021-06-05",
+          "norm": "ds-005-2021-mimp",
+          "text": [
+            "c) Opinión técnica de carácter orientador que permita absolver consultas vinculadas a la aplicación del ordenamiento jurídico en materia de discapacidad."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-82-a-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2021-06-05",
+          "norm": "ds-005-2021-mimp",
+          "text": [
+            "d) Opinión técnico-legal que sustenta la propuesta de resolución del procedimiento sancionador sobre una infracción prevista en la Ley Nº 29973."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

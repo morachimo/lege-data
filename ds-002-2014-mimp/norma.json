@@ -1,0 +1,327 @@
+{
+  "id": "ds-002-2014-mimp",
+  "title": "Reglamento de la Ley General de la Persona con Discapacidad",
+  "subtitle": "Decreto Supremo 002-2014-MIMP",
+  "published": "2014-04-08",
+  "inForce": "2014-04-09",
+  "checked": "2026-12-23",
+  "regulates": "ley-29973",
+  "about": "El artículo 66-B, sobre el impuesto predial, rige desde el 1 de enero de 2027 (Decreto Supremo 226-2026-EF).",
+  "structure": [
+    {
+      "id": "capitulo-1",
+      "kind": "capitulo",
+      "label": "Capítulo I",
+      "heading": "Disposiciones generales",
+      "articles": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "id": "capitulo-2",
+      "kind": "capitulo",
+      "label": "Capítulo II",
+      "heading": "Competencias del Estado",
+      "articles": [
+        "4",
+        "5"
+      ]
+    },
+    {
+      "id": "capitulo-3",
+      "kind": "capitulo",
+      "label": "Capítulo III",
+      "heading": "Derechos de las personas con discapacidad",
+      "articles": [
+        "6",
+        "6-a",
+        "6-b",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ]
+    },
+    {
+      "id": "capitulo-4",
+      "kind": "capitulo",
+      "label": "Capítulo IV",
+      "heading": "Accesibilidad",
+      "articles": [
+        "13",
+        "13-a",
+        "14",
+        "14-a",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "21-a",
+        "22",
+        "23",
+        "24"
+      ]
+    },
+    {
+      "id": "capitulo-5",
+      "kind": "capitulo",
+      "label": "Capítulo V",
+      "heading": "Salud y rehabilitación",
+      "articles": [
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33"
+      ]
+    },
+    {
+      "id": "capitulo-6",
+      "kind": "capitulo",
+      "label": "Capítulo VI",
+      "heading": "Educación y deporte",
+      "articles": [
+        "34",
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45",
+        "46"
+      ]
+    },
+    {
+      "id": "capitulo-7",
+      "kind": "capitulo",
+      "label": "Capítulo VII",
+      "heading": "Trabajo y empleo",
+      "articles": [
+        "47",
+        "48",
+        "49",
+        "50",
+        "51",
+        "52",
+        "53",
+        "54",
+        "55",
+        "56",
+        "57",
+        "58",
+        "59"
+      ]
+    },
+    {
+      "id": "capitulo-8",
+      "kind": "capitulo",
+      "label": "Capítulo VIII",
+      "heading": "Empresas promocionales de personas con discapacidad",
+      "articles": [
+        "60",
+        "61"
+      ]
+    },
+    {
+      "id": "capitulo-9",
+      "kind": "capitulo",
+      "label": "Capítulo IX",
+      "heading": "Nivel de vida adecuado y protección social",
+      "articles": [
+        "62",
+        "63",
+        "64",
+        "65",
+        "66",
+        "66-a",
+        "66-b"
+      ]
+    },
+    {
+      "id": "capitulo-10",
+      "kind": "capitulo",
+      "label": "Capítulo X",
+      "heading": "De la certificación y el registro",
+      "articles": [
+        "67",
+        "68",
+        "69",
+        "70",
+        "71",
+        "72",
+        "73"
+      ]
+    },
+    {
+      "id": "capitulo-11",
+      "kind": "capitulo",
+      "label": "Capítulo XI",
+      "heading": "Consejo Nacional para la Integración de la Persona con Discapacidad",
+      "articles": [
+        "74",
+        "75",
+        "76",
+        "77"
+      ]
+    },
+    {
+      "id": "capitulo-12",
+      "kind": "capitulo",
+      "label": "Capítulo XII",
+      "heading": "Oficinas regionales y locales de atención a las personas con discapacidad",
+      "articles": [
+        "78",
+        "79"
+      ]
+    },
+    {
+      "id": "capitulo-13",
+      "kind": "capitulo",
+      "label": "Capítulo XIII",
+      "heading": "Sistema Nacional para la Integración de la Persona con Discapacidad",
+      "articles": [
+        "80",
+        "80-a",
+        "80-b",
+        "80-c",
+        "81",
+        "82",
+        "82-a",
+        "83",
+        "83-a",
+        "83-b",
+        "84",
+        "84-a",
+        "85",
+        "85-a",
+        "86",
+        "87",
+        "88",
+        "89"
+      ]
+    },
+    {
+      "id": "capitulo-14",
+      "kind": "capitulo",
+      "label": "Capítulo XIV",
+      "heading": "Infracciones y sanciones",
+      "articles": [
+        "90",
+        "91",
+        "92",
+        "93",
+        "94",
+        "95",
+        "96",
+        "97"
+      ]
+    },
+    {
+      "id": "capitulo-15",
+      "kind": "capitulo",
+      "label": "Capítulo XV",
+      "heading": "Procedimiento sancionador",
+      "children": [
+        {
+          "id": "capitulo-15-sub-1",
+          "kind": "subcapitulo",
+          "label": "Subcapítulo I",
+          "heading": "Disposiciones generales",
+          "articles": [
+            "98",
+            "99",
+            "100",
+            "101",
+            "102"
+          ]
+        },
+        {
+          "id": "capitulo-15-sub-2",
+          "kind": "subcapitulo",
+          "label": "Subcapítulo II",
+          "heading": "Etapa instructora",
+          "articles": [
+            "103",
+            "104",
+            "105",
+            "106",
+            "107",
+            "108"
+          ]
+        },
+        {
+          "id": "capitulo-15-sub-3",
+          "kind": "subcapitulo",
+          "label": "Subcapítulo III",
+          "heading": "Etapa sancionadora",
+          "articles": [
+            "109",
+            "110"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "capitulo-16",
+      "kind": "capitulo",
+      "label": "Capítulo XVI",
+      "heading": "Revisión del procedimiento sancionador",
+      "articles": [
+        "111",
+        "112",
+        "113"
+      ]
+    },
+    {
+      "id": "capitulo-17",
+      "kind": "capitulo",
+      "label": "Capítulo XVII",
+      "heading": "Ejecución de sanciones",
+      "articles": [
+        "114",
+        "115",
+        "116",
+        "117"
+      ]
+    },
+    {
+      "id": "disposiciones-complementarias-finales",
+      "kind": "disposiciones",
+      "heading": "Disposiciones complementarias finales",
+      "disposiciones": [
+        "disposicion-complementaria-final-1",
+        "disposicion-complementaria-final-2",
+        "disposicion-complementaria-final-3",
+        "disposicion-complementaria-final-4",
+        "disposicion-complementaria-final-5",
+        "disposicion-complementaria-final-6",
+        "disposicion-complementaria-final-7",
+        "disposicion-complementaria-final-8",
+        "disposicion-complementaria-final-9",
+        "disposicion-complementaria-final-10",
+        "disposicion-complementaria-final-11",
+        "disposicion-complementaria-final-12",
+        "disposicion-complementaria-final-13",
+        "disposicion-complementaria-final-14",
+        "disposicion-complementaria-final-15",
+        "disposicion-complementaria-final-16"
+      ]
+    }
+  ]
+}
