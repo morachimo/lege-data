@@ -2,7 +2,7 @@
   "id": "art-49",
   "label": "Artículo 49",
   "heading": {
-    "text": "Renta neta del capital, empresarial y del trabajo",
+    "text": "Renta neta global",
     "official": false
   },
   "versions": [
@@ -22,13 +22,14 @@
       "from": "2009-01-01",
       "norm": "dleg-972",
       "text": [
+        "La renta neta prevista en el Artículo 36 de la Ley se denominará renta neta del capital; la renta neta de tercera categoría se denominará renta neta empresarial; y la suma de las rentas netas de cuarta y quinta categorías se denominará renta neta del trabajo. No serán susceptibles de compensación entre sí los resultados que arrojen las distintas rentas netas de un mismo contribuyente, determinándose el impuesto correspondiente a cada una de éstas en forma independiente.",
         "De la renta neta del trabajo se podrá deducir lo siguiente:",
         "a) El Impuesto a las Transacciones Financieras establecido por la Ley Nº 28194. La deducción tendrá como límite un monto equivalente a la renta neta de cuarta categoría.",
-        "Contra las rentas netas distintas a la rentas neta empresarial y la renta de fuente extranjera no podrán deducirse pérdidas.",
         "b) El gasto por concepto de donaciones otorgadas en favor de las entidades y dependencias del Sector Público Nacional, excepto empresas, y de las entidades sin fines de lucro cuyo objeto social comprenda uno o varios de los siguientes fines: (i) beneficencia, (ii) asistencia o bienestar social, (iii) educación, (iv) culturales, (v) científicas, (vi) artísticas, (vii) literarias, (viii) deportivas, (ix) salud, (x) patrimonio histórico cultural indígena, y otras de fines semejantes, siempre que dichas entidades y dependencias cuenten con la calificación previa por parte del Ministerio de Economía y Finanzas mediante Resolución Ministerial. La deducción no podrá exceder del 10% de la suma de la renta neta del trabajo y la renta de fuente extranjera.",
-        "La renta neta prevista en el Artículo 36 de la Ley se denominará renta neta del capital; la renta neta de tercera categoría se denominará renta neta empresarial; y la suma de las rentas netas de cuarta y quinta categorías se denominará renta neta del trabajo. No serán susceptibles de compensación entre sí los resultados que arrojen las distintas rentas netas de un mismo contribuyente, determinándose el impuesto correspondiente a cada una de éstas en forma independiente."
+        "Contra las rentas netas distintas a la rentas neta empresarial y la renta de fuente extranjera no podrán deducirse pérdidas."
       ],
-      "checked": "2026-12-23"
+      "checked": "2026-12-23",
+      "heading": "Renta neta del capital, empresarial y del trabajo"
     },
     {
       "from": "2010-01-01",
@@ -37,8 +38,8 @@
         "Las rentas netas previstas en el artículo 36 de la Ley se denominarán rentas netas del capital; la renta neta de tercera categoría se denominará renta neta empresarial; y la suma de las rentas netas de cuarta y quinta categorías se denominará renta neta del trabajo. La renta neta de primera categoría y la renta neta de segunda categoría a que se refiere el segundo párrafo del artículo 36 de esta Ley, se determinarán anualmente por separado. No serán susceptibles de compensación entre sí los resultados que arrojen las distintas rentas netas de un mismo contribuyente, determinándose el impuesto correspondiente a cada una de éstas en forma independiente.",
         "De la renta neta del trabajo se podrá deducir lo siguiente:",
         "a) El Impuesto a las Transacciones Financieras establecido por la Ley Nº 28194. La deducción tendrá como límite un monto equivalente a la renta neta de cuarta categoría.",
-        "Contra las rentas netas distintas a la renta neta de segunda categoría a que se refiere el segundo párrafo del artículo 36 de esta Ley, la renta neta empresarial y la renta de fuente extranjera no podrán deducirse pérdidas.",
-        "b) El gasto por concepto de donaciones otorgadas en favor de las entidades y dependencias del Sector Público Nacional, excepto empresas, y de las entidades sin fines de lucro cuyo objeto social comprenda uno o varios de los siguientes fines: (i) beneficencia, (ii) asistencia o bienestar social, (iii) educación, (iv) culturales, (v) científicas, (vi) artísticas, (vii) literarias, (viii) deportivas, (ix) salud, (x) patrimonio histórico cultural indígena, y otras de fines semejantes, siempre que dichas entidades y dependencias cuenten con la calificación previa por parte del Ministerio de Economía y Finanzas mediante Resolución Ministerial. La deducción no podrá exceder del 10% de la suma de la renta neta del trabajo y la renta de fuente extranjera."
+        "b) El gasto por concepto de donaciones otorgadas en favor de las entidades y dependencias del Sector Público Nacional, excepto empresas, y de las entidades sin fines de lucro cuyo objeto social comprenda uno o varios de los siguientes fines: (i) beneficencia, (ii) asistencia o bienestar social, (iii) educación, (iv) culturales, (v) científicas, (vi) artísticas, (vii) literarias, (viii) deportivas, (ix) salud, (x) patrimonio histórico cultural indígena, y otras de fines semejantes, siempre que dichas entidades y dependencias cuenten con la calificación previa por parte del Ministerio de Economía y Finanzas mediante Resolución Ministerial. La deducción no podrá exceder del 10% de la suma de la renta neta del trabajo y la renta de fuente extranjera.",
+        "Contra las rentas netas distintas a la renta neta de segunda categoría a que se refiere el segundo párrafo del artículo 36 de esta Ley, la renta neta empresarial y la renta de fuente extranjera no podrán deducirse pérdidas."
       ],
       "checked": "2026-12-23"
     },

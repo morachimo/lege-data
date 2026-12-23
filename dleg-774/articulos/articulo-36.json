@@ -2,7 +2,7 @@
   "id": "art-36",
   "label": "Artículo 36",
   "heading": {
-    "text": "Renta neta de primera y segunda categoría",
+    "text": "Renta neta de segunda categoría",
     "official": false
   },
   "versions": [
@@ -23,7 +23,8 @@
       "text": [
         "Para establecer la renta neta de la primera y segunda categoría, se deducirá por todo concepto el veinte por ciento (20%) del total de la renta bruta. Dicha deducción no es aplicable para las rentas de segunda categoría comprendidas en el inciso i) del Artículo 24."
       ],
-      "checked": "2026-12-23"
+      "checked": "2026-12-23",
+      "heading": "Renta neta de primera y segunda categoría"
     },
     {
       "from": "2010-01-01",

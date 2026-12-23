@@ -34,6 +34,7 @@
       "from": "2006-01-01",
       "norm": "ley-28655",
       "text": [
+        "En el caso de Fondos Mutuos de Inversión en Valores y Fondos de Inversión, empresariales o no, las utilidades, rentas o ganancias de capital serán atribuidas a los partícipes o inversionistas. Entiéndese por Fondo de Inversión Empresarial a aquel fondo que realiza inversiones, parcial o totalmente, en negocios inmobiliarios o cualquier explotación económica que genere rentas de tercera categoría.",
         "En el caso de fideicomisos, el Impuesto a la Renta será determinado de la siguiente forma:",
         "1) Fideicomiso Bancario",
         "Las utilidades, rentas o ganancias de capital que se obtengan de los bienes y/o derechos que se transfieran en fideicomiso al amparo de la Ley General del Sistema Financiero y del Sistema de Seguros y Orgánica de la Superintendencia de Banca y Seguros, Ley Nº 26702, serán atribuidas al fideicomitente.",
@@ -50,6 +51,10 @@
         "Mantiene la naturaleza de fideicomiso con retorno toda aquella transferencia fiduciaria de bienes que, habiéndose pactado en tal modalidad, no retornen al originador o fideicomitente en el momento de la extinción del patrimonio fideicometido, por haberse producido la pérdida total o parcial de tales bienes por caso fortuito o de fuerza mayor.",
         "b) Si se establece en el acto constitutivo que el bien o derecho transferido no retornará al originador o fideicomitente en el momento de la extinción del Patrimonio Fideicometido, la transferencia fiduciaria será tratada como una enajenación desde el momento en que se efectuó dicha transferencia.",
         "c) Si pese a haberse pactado en el acto constitutivo que los bienes o derechos retornarían al fideicomitente, dicho retorno no se produjese a la extinción del fideicomiso por operaciones efectuadas por los bienes o derechos entregados en fiducia sin observar las reglas de valor de mercado o de otros supuestos que denoten la intención de diferir el pago del Impuesto, de acuerdo a las normas que establezca el Reglamento; el fideicomitente u originador deberá recalcular el Impuesto a la Renta que corresponda al período en el que se efectuó la transferencia fiduciaria, considerando como valor de enajenación el valor de mercado a la fecha de la transferencia fiduciaria y como costo computable el que correspondiese a esa fecha. Esta disposición sólo será de aplicación para efectos del Impuesto a cargo del fideicomitente. Lo dispuesto en el párrafo anterior es de aplicación sin perjuicio de lo señalado en la Norma VIII del Título Preliminar del Código Tributario.",
+        "Asimismo, el fideicomitente u originador deberá recalcular el Impuesto a la Renta que corresponda al período en el que se efectuó la transferencia fiduciaria, considerando como valor de enajenación el valor de mercado a la fecha de la transferencia fiduciaria y como costo computable el que correspondiese a esa fecha; cuando se produzca la enajenación de los bienes o derechos dados en fiducia, en fideicomisos con retorno, si dicho retorno no se produjese a la extinción del fideicomiso, en los siguientes casos:",
+        "i) Cuando se trate de enajenaciones efectuadas entre partes vinculadas.",
+        "ii) Cuando la enajenación se realice desde, hacia o a través de países o territorios de baja o nula imposición o establecimientos permanentes situados o establecidos en tales países o territorios.",
+        "En todos los demás casos, la transferencia a terceros será reconocida por el fideicomitente en el ejercicio en que se realice, de conformidad con las normas del Impuesto a la Renta.",
         "4) Fideicomisos Testamentarios",
         "Tratándose de fideicomisos testamentarios, las utilidades, rentas o ganancias generadas por los bienes o derechos transferidos, serán atribuidas a los fideicomisarios que resulten beneficiarios de las mismas.",
         "De conformidad con lo dispuesto en el artículo 247 de la Ley Nº 26702, los fideicomisos testamentarios se entienden constituidos desde la apertura de la sucesión.",
@@ -58,12 +63,7 @@
         "Excepcionalmente, en los Fideicomisos en Garantía la transferencia fiduciaria será tratada como una enajenación, siendo el Impuesto de cargo del fideicomitente cuando:",
         "(i) Se ejecute la garantía, desde el momento de dicha ejecución; o,",
         "(ii) Se produzca cualquiera de las situaciones previstas en el inciso c) del numeral 3) del presente.",
-        "No se otorga el tratamiento de Fideicomiso en Garantía establecido en este numeral a aquel Patrimonio Fideicometido constituido con flujos futuros de efectivo. En estos casos, la condición de contribuyente y los efectos de la transferencia fiduciaria se sujetarán a las disposiciones establecidas en los numerales 1), 2) o 3) de este artículo, según corresponda.",
-        "Asimismo, el fideicomitente u originador deberá recalcular el Impuesto a la Renta que corresponda al período en el que se efectuó la transferencia fiduciaria, considerando como valor de enajenación el valor de mercado a la fecha de la transferencia fiduciaria y como costo computable el que correspondiese a esa fecha; cuando se produzca la enajenación de los bienes o derechos dados en fiducia, en fideicomisos con retorno, si dicho retorno no se produjese a la extinción del fideicomiso, en los siguientes casos:",
-        "i) Cuando se trate de enajenaciones efectuadas entre partes vinculadas.",
-        "ii) Cuando la enajenación se realice desde, hacia o a través de países o territorios de baja o nula imposición o establecimientos permanentes situados o establecidos en tales países o territorios.",
-        "En todos los demás casos, la transferencia a terceros será reconocida por el fideicomitente en el ejercicio en que se realice, de conformidad con las normas del Impuesto a la Renta.",
-        "En el caso de Fondos Mutuos de Inversión en Valores y Fondos de Inversión, empresariales o no, las utilidades, rentas o ganancias de capital serán atribuidas a los partícipes o inversionistas. Entiéndese por Fondo de Inversión Empresarial a aquel fondo que realiza inversiones, parcial o totalmente, en negocios inmobiliarios o cualquier explotación económica que genere rentas de tercera categoría."
+        "No se otorga el tratamiento de Fideicomiso en Garantía establecido en este numeral a aquel Patrimonio Fideicometido constituido con flujos futuros de efectivo. En estos casos, la condición de contribuyente y los efectos de la transferencia fiduciaria se sujetarán a las disposiciones establecidas en los numerales 1), 2) o 3) de este artículo, según corresponda."
       ],
       "checked": "2026-12-23"
     },
@@ -88,6 +88,10 @@
         "Mantiene la naturaleza de fideicomiso con retorno toda aquella transferencia fiduciaria de bienes que, habiéndose pactado en tal modalidad, no retornen al originador o fideicomitente en el momento de la extinción del patrimonio fideicometido, por haberse producido la pérdida total o parcial de tales bienes por caso fortuito o de fuerza mayor.",
         "b) Si se establece en el acto constitutivo que el bien o derecho transferido no retornará al originador o fideicomitente en el momento de la extinción del Patrimonio Fideicometido, la transferencia fiduciaria será tratada como una enajenación desde el momento en que se efectuó dicha transferencia.",
         "c) Si pese a haberse pactado en el acto constitutivo que los bienes o derechos retornarían al fideicomitente, dicho retorno no se produjese a la extinción del fideicomiso por operaciones efectuadas por los bienes o derechos entregados en fiducia sin observar las reglas de valor de mercado o de otros supuestos que denoten la intención de diferir el pago del Impuesto, de acuerdo a las normas que establezca el Reglamento; el fideicomitente u originador deberá recalcular el Impuesto a la Renta que corresponda al período en el que se efectuó la transferencia fiduciaria, considerando como valor de enajenación el valor de mercado a la fecha de la transferencia fiduciaria y como costo computable el que correspondiese a esa fecha. Esta disposición sólo será de aplicación para efectos del Impuesto a cargo del fideicomitente. Lo dispuesto en el párrafo anterior es de aplicación sin perjuicio de lo señalado en la Norma VIII del Título Preliminar del Código Tributario.",
+        "Asimismo, el fideicomitente u originador deberá recalcular el Impuesto a la Renta que corresponda al período en el que se efectuó la transferencia fiduciaria, considerando como valor de enajenación el valor de mercado a la fecha de la transferencia fiduciaria y como costo computable el que correspondiese a esa fecha; cuando se produzca la enajenación de los bienes o derechos dados en fiducia, en fideicomisos con retorno, si dicho retorno no se produjese a la extinción del fideicomiso, en los siguientes casos:",
+        "i) Cuando se trate de enajenaciones efectuadas entre partes vinculadas.",
+        "ii) Cuando la enajenación se realice desde, hacia o a través de países o territorios de baja o nula imposición o establecimientos permanentes situados o establecidos en tales países o territorios.",
+        "En todos los demás casos, la transferencia a terceros será reconocida por el fideicomitente en el ejercicio en que se realice, de conformidad con las normas del Impuesto a la Renta.",
         "4) Fideicomisos Testamentarios",
         "Tratándose de fideicomisos testamentarios, las utilidades, rentas o ganancias generadas por los bienes o derechos transferidos, serán atribuidas a los fideicomisarios que resulten beneficiarios de las mismas.",
         "De conformidad con lo dispuesto en el artículo 247 de la Ley Nº 26702, los fideicomisos testamentarios se entienden constituidos desde la apertura de la sucesión.",
@@ -96,11 +100,7 @@
         "Excepcionalmente, en los Fideicomisos en Garantía la transferencia fiduciaria será tratada como una enajenación, siendo el Impuesto de cargo del fideicomitente cuando:",
         "(i) Se ejecute la garantía, desde el momento de dicha ejecución; o,",
         "(ii) Se produzca cualquiera de las situaciones previstas en el inciso c) del numeral 3) del presente.",
-        "No se otorga el tratamiento de Fideicomiso en Garantía establecido en este numeral a aquel Patrimonio Fideicometido constituido con flujos futuros de efectivo. En estos casos, la condición de contribuyente y los efectos de la transferencia fiduciaria se sujetarán a las disposiciones establecidas en los numerales 1), 2) o 3) de este artículo, según corresponda.",
-        "Asimismo, el fideicomitente u originador deberá recalcular el Impuesto a la Renta que corresponda al período en el que se efectuó la transferencia fiduciaria, considerando como valor de enajenación el valor de mercado a la fecha de la transferencia fiduciaria y como costo computable el que correspondiese a esa fecha; cuando se produzca la enajenación de los bienes o derechos dados en fiducia, en fideicomisos con retorno, si dicho retorno no se produjese a la extinción del fideicomiso, en los siguientes casos:",
-        "i) Cuando se trate de enajenaciones efectuadas entre partes vinculadas.",
-        "ii) Cuando la enajenación se realice desde, hacia o a través de países o territorios de baja o nula imposición o establecimientos permanentes situados o establecidos en tales países o territorios.",
-        "En todos los demás casos, la transferencia a terceros será reconocida por el fideicomitente en el ejercicio en que se realice, de conformidad con las normas del Impuesto a la Renta."
+        "No se otorga el tratamiento de Fideicomiso en Garantía establecido en este numeral a aquel Patrimonio Fideicometido constituido con flujos futuros de efectivo. En estos casos, la condición de contribuyente y los efectos de la transferencia fiduciaria se sujetarán a las disposiciones establecidas en los numerales 1), 2) o 3) de este artículo, según corresponda."
       ],
       "checked": "2026-12-23"
     },
@@ -128,6 +128,7 @@
         "Asimismo, el fideicomitente u originador debe recalcular el Impuesto a la Renta que corresponda al período en el que se efectuó la transferencia fiduciaria, considerando como valor de enajenación el valor de mercado a la fecha de la transferencia fiduciaria y como costo computable el que correspondiese a esa fecha; cuando se produzca la enajenación de los bienes o derechos dados en fiducia, en fideicomisos con retorno, si dicho retorno no se produjese a la extinción del fideicomiso, en los siguientes casos:",
         "i) Cuando se trate de enajenaciones efectuadas entre partes vinculadas.",
         "ii) Cuando la enajenación se realice desde, hacia o a través de países o territorios no cooperantes o de baja o nula imposición o establecimientos permanentes situados o establecidos en tales países o territorios.",
+        "En todos los demás casos, la transferencia a terceros será reconocida por el fideicomitente en el ejercicio en que se realice, de conformidad con las normas del Impuesto a la Renta.",
         "4) Fideicomisos Testamentarios",
         "Tratándose de fideicomisos testamentarios, las utilidades, rentas o ganancias generadas por los bienes o derechos transferidos, serán atribuidas a los fideicomisarios que resulten beneficiarios de las mismas.",
         "De conformidad con lo dispuesto en el artículo 247 de la Ley Nº 26702, los fideicomisos testamentarios se entienden constituidos desde la apertura de la sucesión.",
@@ -136,8 +137,7 @@
         "Excepcionalmente, en los Fideicomisos en Garantía la transferencia fiduciaria será tratada como una enajenación, siendo el Impuesto de cargo del fideicomitente cuando:",
         "(i) Se ejecute la garantía, desde el momento de dicha ejecución; o,",
         "(ii) Se produzca cualquiera de las situaciones previstas en el inciso c) del numeral 3) del presente.",
-        "No se otorga el tratamiento de Fideicomiso en Garantía establecido en este numeral a aquel Patrimonio Fideicometido constituido con flujos futuros de efectivo. En estos casos, la condición de contribuyente y los efectos de la transferencia fiduciaria se sujetarán a las disposiciones establecidas en los numerales 1), 2) o 3) de este artículo, según corresponda.",
-        "En todos los demás casos, la transferencia a terceros será reconocida por el fideicomitente en el ejercicio en que se realice, de conformidad con las normas del Impuesto a la Renta."
+        "No se otorga el tratamiento de Fideicomiso en Garantía establecido en este numeral a aquel Patrimonio Fideicometido constituido con flujos futuros de efectivo. En estos casos, la condición de contribuyente y los efectos de la transferencia fiduciaria se sujetarán a las disposiciones establecidas en los numerales 1), 2) o 3) de este artículo, según corresponda."
       ],
       "checked": "2026-12-23"
     }
