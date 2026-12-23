@@ -1,0 +1,37 @@
+{
+  "id": "art-20",
+  "label": "Artículo 20",
+  "heading": {
+    "text": "Congreso de la República",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "Las Elecciones para Congresistas se realizan conjuntamente con las elecciones para Presidente y Vicepresidentes de la República."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2005-10-30",
+      "norm": "ley-28617",
+      "text": [
+        "Las Elecciones para Congresistas se realizan conjuntamente con las elecciones para Presidente y Vicepresidentes de la República.",
+        "Para acceder al procedimiento de distribución de escaños del Congreso de la República se requiere haber alcanzado al menos seis (6) representantes al Congreso en más de una circunscripción electoral, es decir cinco por ciento (5%) del número legal de sus miembros o haber alcanzado al menos el cinco por ciento (5%) de los votos válidos a nivel nacional."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2025-01-16",
+      "norm": "ley-32245",
+      "text": [
+        "Las Elecciones para senadores y diputados del Congreso de la República se realizan conjuntamente con las elecciones para presidente y vicepresidentes de la República.",
+        "Para acceder al procedimiento de distribución de escaños en la Cámara de Diputados o en el Senado, se requiere haber alcanzado al menos el cinco por ciento del número legal de miembros y al menos el cinco por ciento de los votos válidos a nivel nacional en la respectiva cámara."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "art-79",
+  "label": "Artículo 79",
+  "heading": {
+    "text": "Inicio y fin del proceso electoral",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "El proceso electoral se inicia con la convocatoria a Elecciones por el Presidente de la República y termina 15 (quince) días después de la promulgación de los resultados."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2017-11-19",
+      "norm": "ley-30682",
+      "text": [
+        "El proceso electoral se inicia con la convocatoria a Elecciones por el Presidente de la República y termina con la publicación, en el diario oficial, de la resolución del Jurado Nacional de Elecciones que declara su conclusión."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

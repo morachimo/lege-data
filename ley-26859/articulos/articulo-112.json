@@ -1,0 +1,33 @@
+{
+  "id": "art-112",
+  "label": "Artículo 112",
+  "heading": {
+    "text": "Requisito para ser elegido Congresista",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "Para ser elegido representante al Congreso de la República y representante ante el Parlamento Andino se requiere:",
+        "a) Ser peruano de nacimiento;",
+        "b) Ser mayor de veinticinco (25) años;",
+        "c) Gozar del derecho de sufragio; y,",
+        "d) Estar inscrito en el Registro Nacional de Identificación y Estado Civil."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2025-01-16",
+      "norm": "ley-32245",
+      "text": [
+        "Son requisitos para ser elegido miembro del Congreso de la República, los siguientes:",
+        "a. Para senador se requiere ser peruano de nacimiento, haber cumplido cuarenta y cinco años al momento de la postulación o haber sido congresista o diputado, gozar del derecho de sufragio y estar inscrito en el Registro Nacional de Identificación y Estado Civil.",
+        "b. Para diputado se requiere ser peruano de nacimiento, haber cumplido veinticinco años al momento de la postulación, gozar del derecho de sufragio y estar inscrito en el Registro Nacional de Identificación y Estado Civil."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

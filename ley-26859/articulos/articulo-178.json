@@ -1,0 +1,39 @@
+{
+  "id": "art-178",
+  "label": "Artículo 178",
+  "heading": {
+    "text": "Contenido del acta de escrutinio",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "En el Acta de Escrutinio debe registrarse la siguiente información:",
+        "a) Número de votos obtenidos por cada lista de candidatos u opción según sea el caso.",
+        "b) Número de votos nulos.",
+        "c) Número de votos en blanco.",
+        "d) Horas en que empezó y concluyó el escrutinio.",
+        "e) Reclamaciones u observaciones formuladas por los Personeros, así como las resoluciones de la Mesa. Y,",
+        "f) Nombres, números de Documento Nacional de Identificación y firmas de los Miembros de la Mesa y Personeros que deseen suscribirla."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2025-01-15",
+      "norm": "ley-32243",
+      "text": [
+        "En el acta de escrutinio debe registrarse la siguiente información:",
+        "a) Número total de ciudadanos que votaron.",
+        "b) Número de votos obtenidos por cada lista de candidatos u opción según sea el caso.",
+        "c) Número de votos nulos.",
+        "d) Número de votos en blanco.",
+        "e) Horas en que empezó y concluyó el escrutinio.",
+        "f) Reclamaciones u observaciones formuladas por los personeros, así como las resoluciones de la mesa.",
+        "g) Nombres, números de documento nacional de identificación y firmas de los miembros de la mesa y personeros que deseen suscribirla."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

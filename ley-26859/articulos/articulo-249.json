@@ -1,0 +1,28 @@
+{
+  "id": "art-249",
+  "label": "Artículo 249",
+  "heading": {
+    "text": "Instalación de la mesa de sufragio",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "Los miembros de las Mesas de Sufragio se reúnen en el local señalado para su funcionamiento a las siete y treinta (07.30) horas del día de las elecciones, a fin de que aquéllas sean instaladas a las ocho (08.00) horas, a más tardar.",
+        "La instalación de la mesa de sufragio se hace constar en el Acta Electoral."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2024-11-22",
+      "norm": "ley-32166",
+      "text": [
+        "Los miembros de las mesas de sufragio se reúnen en el local señalado para su funcionamiento a las 06:00 horas del día de las elecciones, a fin de que aquellas sean instaladas a las 07:00 horas, a más tardar.",
+        "La instalación de la mesa de sufragio se hace constar en el Acta Electoral."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

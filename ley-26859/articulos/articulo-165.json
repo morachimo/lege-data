@@ -1,0 +1,28 @@
+{
+  "id": "art-165",
+  "label": "Artículo 165",
+  "heading": {
+    "text": "Diseño de la cédula y sorteo de ubicación",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "La Oficina Nacional de Procesos Electorales tiene a su cargo el diseño de la cédula de sufragio correspondiente al proceso electoral en curso.",
+        "El diseño y el procedimiento de ubicación de las candidaturas o símbolos deben publicarse y presentarse ante los personeros de partidos políticos, organizaciones políticas, agrupaciones independientes y candidatos dentro de los dos (2) días naturales después del cierre de la inscripción de candidaturas. La ubicación de las candidaturas o símbolos se efectúa mediante sorteo público, en presencia de los personeros y de notario público."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2017-10-21",
+      "norm": "ley-30673",
+      "text": [
+        "La Oficina Nacional de Procesos Electorales tiene a su cargo el diseño de la cédula de sufragio correspondiente al proceso electoral en curso.",
+        "El diseño y el procedimiento para la ubicación de las candidaturas o símbolos deben publicarse y presentarse ante los personeros de las organizaciones políticas y candidatos, de ser el caso, dentro de los dos (2) días calendario después del vencimiento del plazo para la presentación de solicitudes de inscripción de fórmulas y listas de candidatos. La ubicación de las candidaturas o símbolos se efectúa mediante sorteo público, en presencia de los personeros y de notario público, el cual debe realizarse luego de vencido el plazo para el retiro de fórmula o lista de candidatos previsto en la presente ley."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "art-220",
+  "label": "Artículo 220",
+  "heading": {
+    "text": "Ejecución del simulacro",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "En la realización del simulacro se efectúan las siguientes actividades generales:",
+        "a) Ingreso de la información desde las actas de pruebas.",
+        "b) Consolidación y procesamiento de la información.",
+        "c) Emisión de todos los informes que conforman el Sistema de Cómputo Electoral.",
+        "d) Control y evaluación de procedimientos.",
+        "e) Evaluación de contingencias.",
+        "f) Informes de resultado final. y,",
+        "g) Elaboración de informes de resultados."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

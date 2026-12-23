@@ -1,0 +1,19 @@
+{
+  "id": "art-64",
+  "label": "Artículo 64",
+  "heading": {
+    "text": "Elecciones en Segunda Vuelta",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "En caso de haber Elecciones en Segunda Vuelta, los miembros de mesa son los mismos que las conformaron en la primera vuelta, sin necesidad de nuevo sorteo."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

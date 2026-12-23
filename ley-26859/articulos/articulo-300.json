@@ -1,0 +1,38 @@
+{
+  "id": "art-300",
+  "label": "Artículo 300",
+  "heading": {
+    "text": "Fin del Escrutinio",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "Las cédulas escrutadas y no impugnadas son destruidas por el Presidente de la Mesa de Sufragio, después de concluido el escrutinio, bajo responsabilidad."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2025-01-15",
+      "norm": "ley-32243",
+      "text": [
+        "Concluido el escrutinio, las cédulas de sufragio no impugnadas son colocadas en un sobre lacrado y remitidas a la Oficina Nacional de Procesos Electorales (ONPE) para su custodia y conservación, bajo responsabilidad, por un plazo no menor de noventa días calendario de realizado el acto electoral. Transcurrido dicho plazo, la ONPE procede con la destrucción de las cédulas de sufragio en acto público con la presencia de un representante del Ministerio Público.",
+        "La ejecución de lo dispuesto en el presente artículo se realiza con cargo al presupuesto electoral."
+      ],
+      "status": "replaced",
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2025-04-12",
+      "norm": "ley-32299",
+      "text": [
+        "Concluido el escrutinio, las cédulas de sufragio no impugnadas son colocadas en un sobre lacrado y remitidas a la Oficina Nacional de Procesos Electorales (ONPE) para su custodia y conservación, bajo responsabilidad, hasta el día siguiente de la publicación de la proclamación de resultados del proceso electoral respectivo por parte del Jurado Nacional de Elecciones. Transcurrido dicho plazo, la ONPE procede con la destrucción de las cédulas de sufragio en acto público con la presencia de un representante del Ministerio Público, del Jurado Nacional de Elecciones y de los personeros acreditados por los partidos políticos.",
+        "La ejecución de lo dispuesto en el presente artículo se realiza con cargo al presupuesto electoral."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

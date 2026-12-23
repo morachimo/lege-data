@@ -1,0 +1,36 @@
+{
+  "id": "art-310",
+  "label": "Artículo 310",
+  "heading": {
+    "text": "Actas no recibidas o extraviadas",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "En el caso de que las Actas de una mesa no hayan sido recibidas, el cómputo se realiza con el ejemplar que se entregó al Jurado Electoral Especial y ante la falta de éste con el que se entregó a los miembros de las Fuerzas Armadas y que las Oficinas Descentralizadas de Procesos Electorales debe solicitar y, en defecto de aquél, con las copias que presenten los personeros."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2011-07-04",
+      "norm": "ley-29688",
+      "text": [
+        "Cuando el acta electoral de una mesa, correspondiente a la oficina descentralizada de procesos electorales, no haya sido recibida, el cómputo se realiza con el ejemplar que se entregó al jurado electoral especial y, ante la falta de este, con el correspondiente a la Oficina Nacional de Procesos Electorales o al Jurado Nacional de Elecciones. En ausencia de todas ellas, se solicitan las copias certificadas de las actas que hayan sido entregadas a los personeros, conforme al procedimiento que, para dicho efecto, establezca la Oficina Nacional de Procesos Electorales."
+      ],
+      "note": "Rige desde el 4 de julio de 2011, el día siguiente de las elecciones municipales complementarias.",
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2025-04-12",
+      "norm": "ley-32299",
+      "text": [
+        "Cuando el acta electoral de una mesa, correspondiente a la Oficina Descentralizada de Procesos Electorales, no haya sido recibida, el cómputo se realiza con el ejemplar que se entregó al Jurado Electoral Especial y, ante la falta de este, con el correspondiente a la Oficina Nacional de Procesos Electorales o al Jurado Nacional de Elecciones. En ausencia de todas ellas, el Jurado Electoral Especial dispone el recuento de los votos, de conformidad con lo dispuesto por el artículo 284.",
+        "En ausencia de todos los ejemplares del acta electoral y del sobre lacrado con las cédulas de votación respectivas, se solicitan las copias del acta que hayan sido entregadas a los personeros, conforme al procedimiento que, para dicho efecto, establezca la Oficina Nacional de Procesos Electorales."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "art-239",
+  "label": "Artículo 239",
+  "heading": {
+    "text": "Duración de la votación",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "Todos los actos referentes a la instalación de la Mesa, votación y escrutinio se realizan el mismo día. Debe instalarse la Mesa antes de las ocho (08:00) de la mañana y efectuarse la votación hasta las dieciséis (16:00) horas.",
+        "Alternativamente, en el caso de ciudadanos peruanos residentes en el extranjero, se establece el Voto Postal o Voto por Correspondencia, que consiste en la emisión del voto por el ciudadano en una cédula que previamente solicita y luego de ejercido su derecho devuelve por la vía postal o de correos al Consulado en que se encuentra inscrito, dentro de los términos establecidos en el Reglamento correspondiente. El voto postal sólo es aplicable en Referendos o Elecciones de carácter general."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2024-11-22",
+      "norm": "ley-32166",
+      "text": [
+        "Todos los actos referentes a la instalación de la mesa, votación y escrutinio se realizan el mismo día. Debe instalarse la mesa antes de las 07:00 de la mañana y efectuarse la votación hasta las 17:00 horas.",
+        "Alternativamente, en el caso de ciudadanos peruanos residentes en el extranjero, se establece el Voto Postal o Voto por Correspondencia, que consiste en la emisión del voto por el ciudadano en una cédula que previamente solicita y luego de ejercido su derecho devuelve por la vía postal o de correos al Consulado en que se encuentra inscrito, dentro de los términos establecidos en el Reglamento correspondiente. El voto postal sólo es aplicable en Referendos o Elecciones de carácter general."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

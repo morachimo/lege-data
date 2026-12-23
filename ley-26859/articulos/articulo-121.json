@@ -1,0 +1,34 @@
+{
+  "id": "art-121",
+  "label": "Artículo 121",
+  "heading": {
+    "text": "Inscripción definitiva de las listas al Congreso",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "Consentida la inscripción de listas de candidatos al Congreso de la República o ejecutoriadas las resoluciones recaídas en las tachas que se hubiesen formulado, el Jurado Nacional de Elecciones efectúa la inscripción definitiva de las listas de candidatos y dispone su publicación, siempre que dichas listas respeten los porcentajes a que se refiere el Artículo 116 de la Ley."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2000-12-30",
+      "norm": "ley-27387",
+      "text": [
+        "Consentida la inscripción de listas de candidatos al Congreso de la República o ejecutoriadas las resoluciones recaídas en las tachas que se hubiesen formulado, el Jurado Electoral Especial efectúa la inscripción definitiva de las listas de candidatos y dispone su publicación."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2025-01-16",
+      "norm": "ley-32245",
+      "text": [
+        "Consentida la inscripción de listas de candidatos al Senado o la Cámara de Diputados del Congreso de la República o ejecutoriadas las resoluciones recaídas en las tachas que se hubiesen formulado, el Jurado Electoral Especial efectúa la inscripción definitiva de las listas de candidatos y dispone su publicación."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

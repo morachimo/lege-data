@@ -1,0 +1,31 @@
+{
+  "id": "art-123",
+  "label": "Artículo 123",
+  "heading": {
+    "text": "Efectos de las tachas",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "Mientras no esté ejecutoriada la resolución sobre la tacha, la inscripción del candidato surte plenos efectos.",
+        "Todas las tachas contra los candidatos deben quedar resueltas antes de la fecha de las elecciones.",
+        "La tacha declarada fundada respecto de uno o más candidatos de una lista no invalida la inscripción de los demás candidatos de ella, quienes participan en la elección como si integrasen una lista completa. Tampoco resulta invalidada la inscripción de la lista si fallecieran o renunciaran uno o más de sus miembros integrantes o no alcanzara el porcentaje a que se refiere el Artículo 116 de la Ley por efecto de la tacha.",
+        "Después de las elecciones, sólo puede tacharse a un candidato si se descubriese y se probara, documentadamente, que no tiene la nacionalidad peruana."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2017-10-21",
+      "norm": "ley-30673",
+      "text": [
+        "Las tachas contra las listas o candidatos, así como los procedimientos de exclusión contra estos, se resuelven, bajo responsabilidad, hasta treinta (30) días calendario antes de la elección correspondiente, sin perjuicio de lo dispuesto en los artículos 33 y 35 de la Constitución Política.",
+        "La tacha declarada fundada respecto de uno o más candidatos de una lista no invalida la inscripción de los demás candidatos de ella, quienes participan en la elección como si integrasen una lista completa. Tampoco resulta invalidada la inscripción de la lista si fallecieran o renunciaran uno o más de sus miembros integrantes o no alcanzara el porcentaje a que se refiere el artículo 116 de la Ley por efecto de la tacha."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

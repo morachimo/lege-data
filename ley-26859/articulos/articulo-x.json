@@ -1,0 +1,19 @@
+{
+  "id": "art-x",
+  "label": "Artículo X",
+  "heading": {
+    "text": "Principio de conservación del voto y en pro de la participación",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2023-06-05",
+      "norm": "ley-31764",
+      "text": [
+        "Ante distintas interpretaciones de la norma electoral se prefiere aquella que otorgue validez al voto o permita la mayor tutela del derecho de participación política, evitando toda interpretación formalista que restrinja o limite el mismo."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "art-225",
+  "label": "Artículo 225",
+  "heading": {
+    "text": "Fecha de la votación en el extranjero",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "El voto de los ciudadanos peruanos residentes en el extranjero se emite en la misma fecha señalada para las elecciones en el territorio de la República."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

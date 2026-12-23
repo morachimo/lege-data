@@ -1,0 +1,26 @@
+{
+  "id": "art-228",
+  "label": "Artículo 228",
+  "heading": {
+    "text": "Padrón de electores residentes en el extranjero",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "El Padrón de electores peruanos residentes en el extranjero es elaborado por el Registro Nacional de Identificación y Estado Civil. Sobre la base del Padrón recibido y aprobado por el Jurado Nacional de Elecciones, la Oficina Nacional de Procesos Electorales procede conforme al Artículo 202 de la presente Ley Orgánica de Elecciones y, en coordinación con el Ministerio de Relaciones Exteriores, es responsable de remitir las Listas de Electores a las Oficinas Consulares."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2017-10-21",
+      "norm": "ley-30673",
+      "text": [
+        "El Padrón de electores peruanos residentes en el extranjero es elaborado por el Registro Nacional de Identificación y Estado Civil bajo los criterios y plazos previstos en la presente ley. La Oficina Nacional de Procesos Electorales procede conforme al artículo 202 de la presente ley y, en coordinación con el Ministerio de Relaciones Exteriores, es responsable de remitir las listas de electores a las oficinas consulares."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

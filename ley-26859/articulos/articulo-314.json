@@ -1,0 +1,19 @@
+{
+  "id": "art-314",
+  "label": "Artículo 314",
+  "heading": {
+    "text": "Cómputo del sufragio",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "Para el cómputo del sufragio no se toman en cuenta los votos nulos ni los votos en blanco."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

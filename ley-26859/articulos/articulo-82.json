@@ -1,0 +1,29 @@
+{
+  "id": "art-82",
+  "label": "Artículo 82",
+  "heading": {
+    "text": "Plazos para Convocatoria a Elecciones",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "La convocatoria a Elecciones Generales se hace con anticipación no menor de 120 (ciento veinte) días naturales y no mayor de 150 (ciento cincuenta).",
+        "La convocatoria a Referéndum o Consultas Populares se hace con una anticipación no mayor de 90 (noventa) días naturales ni menor de 60 (sesenta)."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2017-10-21",
+      "norm": "ley-30673",
+      "text": [
+        "La convocatoria a Elecciones Generales se hace con anticipación no menor a doscientos setenta (270) días de la fecha del acto electoral.",
+        "La convocatoria a Referéndum o Consultas Populares se hace con una anticipación no mayor de 90 (noventa) días calendario ni menor de 60 (sesenta)."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

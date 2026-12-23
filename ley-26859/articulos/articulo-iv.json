@@ -1,0 +1,19 @@
+{
+  "id": "art-iv",
+  "label": "Artículo IV",
+  "heading": {
+    "text": "Principio de publicidad",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2023-06-05",
+      "norm": "ley-31764",
+      "text": [
+        "El proceso electoral debe ser objeto de publicidad y difusión con la finalidad de promover la libre concurrencia y competencia efectiva, facilitando la supervisión y el control de los actos provenientes de los ciudadanos que participen en forma individual y asociada."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "art-1",
+  "label": "Artículo 1",
+  "heading": {
+    "text": "Organismos que forman el sistema electoral",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "El Sistema Electoral está conformado por el Jurado Nacional de Elecciones, la Oficina Nacional de Procesos Electorales y el Registro Nacional de Identificación y Estado Civil, los que actúan con autonomía y mantienen entre sí relación de coordinación, de acuerdo con sus atribuciones."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

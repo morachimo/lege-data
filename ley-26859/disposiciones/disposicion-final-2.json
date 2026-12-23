@@ -1,0 +1,18 @@
+{
+  "id": "disposicion-final-2",
+  "label": "Segunda disposición final",
+  "heading": {
+    "text": "Carácter público del registro del RENIEC",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "El Registro Nacional de Identificación y Estado Civil es un registro de carácter público."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

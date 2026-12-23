@@ -1,0 +1,18 @@
+{
+  "id": "art-219",
+  "label": "Artículo 219",
+  "heading": {
+    "text": "Cómputo manual de los datos de prueba",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "Antes de cada simulacro, se debe realizar un cómputo manual de los datos de pruebas que sirva de comparación con el resultado del cómputo automatizado."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "art-151",
+  "label": "Artículo 151",
+  "heading": {
+    "text": "Personero ante cada mesa de sufragio",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "Los partidos, agrupaciones independientes y alianzas pueden nombrar a un personero ante cada Mesa de Sufragio, hasta siete (7) días antes de las elecciones, sólo en las localidades donde presenten candidatos. Dicho nombramiento se realiza ante el Jurado Electoral Especial respectivo."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "1998-05-10",
+      "norm": "ley-26947",
+      "text": [
+        "Los partidos, agrupaciones independientes y alianzas pueden nombrar a un personero ante cada mesa de sufragio, hasta siete (7) días antes de las elecciones sólo en las circunscripciones donde presenten candidatos. Dicho nombramiento se realiza ante el Jurado Especial respectivo. También puede efectuarse la acreditación de personeros, uno por cada mesa electoral, ante las propias mesas electorales el mismo día de las elecciones y con tal que se haya instalado la correspondiente mesa electoral."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

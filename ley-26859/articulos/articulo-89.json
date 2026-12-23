@@ -1,0 +1,26 @@
+{
+  "id": "art-89",
+  "label": "Artículo 89",
+  "heading": {
+    "text": "Denominaciones prohibidas para inscribirse",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "El Partido Político, la Agrupación Independiente o la Alianza que solicite su inscripción, no puede adoptar denominación igual a la de otro Partido, Agrupación Independiente o Alianza ya inscrito, ni el nombre de una persona natural o jurídica, ni uno que sea lesivo o alusivo a nombres de instituciones o personas, o atente contra la moral y las buenas costumbres."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2019-08-28",
+      "norm": "ley-30995",
+      "text": [
+        "La organización política que solicite su inscripción no puede adoptar denominación igual a la de otro partido, movimiento regional o alianza ya inscrito, ni el nombre de una persona natural o jurídica, ni uno que sea lesivo o alusivo a nombres de instituciones o personas, o atente contra la moral y las buenas costumbres."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

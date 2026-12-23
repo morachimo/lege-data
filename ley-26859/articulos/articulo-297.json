@@ -1,0 +1,29 @@
+{
+  "id": "art-297",
+  "label": "Artículo 297",
+  "heading": {
+    "text": "Acta Electoral del Jurado Electoral Especial",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "El ejemplar del Acta Electoral dirigido al Jurado Electoral Especial se utiliza para resolver las impugnaciones, cuando el Acta de la Oficina Nacional de Procesos Electorales esté ilegible o cuando el Jurado Electoral Especial lo estime conveniente por reclamos de los personeros.",
+        "El ejemplar del Acta Electoral destinado al Jurado Electoral Especial se introduce en un sobre específicamente destinado para ese fin. En este mismo sobre se anota el número de Mesa y se indica si dicha acta contiene alguna impugnación. En el interior de este sobre se insertan también los sobres con los votos impugnados a que se refieren los Artículos 268 y 282 de la presente Ley. Debe necesariamente constar lo que la Mesa resolvió."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2025-04-12",
+      "norm": "ley-32299",
+      "text": [
+        "El ejemplar del acta electoral dirigido al Jurado Electoral Especial se utiliza para resolver las impugnaciones, cuando el Acta de la Oficina Descentralizada de Procesos Electorales presente errores materiales o cuando el Jurado Electoral Especial lo estime conveniente por reclamos de los personeros, de conformidad con el artículo 363.",
+        "El ejemplar del acta electoral destinado al Jurado Electoral Especial se introduce en un sobre específicamente destinado para ese fin. En este mismo sobre se anota el número de mesa y se indica si dicha acta contiene alguna impugnación. En el interior de este sobre se insertan también los sobres con los votos impugnados a que se refieren los artículos 268 y 282 de la presente Ley. Debe necesariamente constar lo que la Mesa resolvió."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

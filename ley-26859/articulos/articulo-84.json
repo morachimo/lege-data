@@ -1,0 +1,27 @@
+{
+  "id": "art-84",
+  "label": "Artículo 84",
+  "heading": {
+    "text": "Disolución del Congreso",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "El Presidente de la República está facultado para disolver el Congreso de la República si éste ha censurado (2) dos Consejos de Ministros o les ha negado la confianza. El decreto de disolución contiene la convocatoria extraordinaria a elecciones para nuevo Congreso."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2025-01-16",
+      "norm": "ley-32245",
+      "text": [
+        "El presidente de la República está facultado para disolver la Cámara de Diputados si ésta ha censurado o negado su confianza a dos Consejos de Ministros. El decreto de disolución contiene la convocatoria extraordinaria a elecciones para una nueva Cámara de Diputados, la que completa el periodo de elección de la cámara disuelta."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

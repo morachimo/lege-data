@@ -1,0 +1,18 @@
+{
+  "id": "disposicion-transitoria-1",
+  "label": "Primera disposición transitoria",
+  "heading": {
+    "text": "Mesas mientras no exista el documento único de identidad",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "Mientras no se implemente el Número Unico de Identificación y el Documento Nacional de Identidad. en cada distrito político de la República hay tantas Mesas de Sufragio como Libros de Inscripción Electoral les corresponda. Debe tener cada Mesa la misma numeración del Libro de Inscripción respectivo."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

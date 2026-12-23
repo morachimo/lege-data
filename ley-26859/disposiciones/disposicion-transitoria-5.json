@@ -1,0 +1,24 @@
+{
+  "id": "disposicion-transitoria-5",
+  "label": "Quinta disposición transitoria",
+  "heading": {
+    "text": "Horario de instalación y votación en 2021",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "2020-08-23",
+      "norm": "ley-31038",
+      "text": [
+        "Todos los actos referentes a la instalación de la Mesa, votación, y escrutinio se realizan el mismo día. Debe instalarse la Mesa antes de las siete (07:00) de la mañana y efectuarse la votación hasta las diecinueve (19:00) horas. Solo en el caso que hubieran votado todos los electores que figuran en la Lista de Electores de la Mesa de Sufragio, puede el Presidente declarar terminada la votación antes de dicha hora. Se deja constancia expresa de ello en el Acta de Sufragio."
+      ],
+      "checked": "2026-12-23"
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "La Ley 32114, publicada el 3 de setiembre de 2024 y vigente 90 días calendario después, derogó la Ley 31038, que agregó esta disposición. El SPIJ todavía la muestra, por eso Lege conserva el texto."
+    }
+  ]
+}

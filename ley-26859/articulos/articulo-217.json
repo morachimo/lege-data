@@ -1,0 +1,21 @@
+{
+  "id": "art-217",
+  "label": "Artículo 217",
+  "heading": {
+    "text": "Etapas de los simulacros",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "Los simulacros se desarrollan en las siguientes etapas:",
+        "a) Preparación de datos de prueba.",
+        "b) Ejecución del simulacro.",
+        "c) Evaluación de resultados."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

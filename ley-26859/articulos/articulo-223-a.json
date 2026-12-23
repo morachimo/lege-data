@@ -1,0 +1,22 @@
+{
+  "id": "art-223-a",
+  "label": "Artículo 223-A",
+  "heading": {
+    "text": "Alternatividad del voto digital",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2025-03-25",
+      "norm": "ley-32270",
+      "text": [
+        "El voto digital o sufragio digital es un mecanismo alternativo y equivalente al sufragio por cédula. Su uso es voluntario y su aplicación, progresiva.",
+        "El voto digital garantiza el carácter personal, libre, igual y secreto del voto, para lo cual se implementan mecanismos de seguridad digital que garanticen dichos atributos.",
+        "La solución tecnológica mediante la cual se viabiliza el voto digital garantiza como atributos mínimos la integralidad, la disponibilidad y la confidencialidad de esta."
+      ],
+      "note": "El voto digital se aplica de forma progresiva: la ONPE decide dónde empieza.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

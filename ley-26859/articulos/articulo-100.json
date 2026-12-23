@@ -1,0 +1,20 @@
+{
+  "id": "art-100",
+  "label": "Artículo 100",
+  "heading": {
+    "text": "Publicación de síntesis del Asiento de Inscripción",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "El Jurado Nacional de Elecciones publica, en el Diario Oficial El Peruano, por una sola vez, una síntesis del asiento de inscripción del Partido Político, Agrupación Independiente o Alianza.",
+        "La publicación del asiento de inscripción debe efectuarse dentro de los dos (2) días naturales después de la inscripción."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

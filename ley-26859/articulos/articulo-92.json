@@ -1,0 +1,32 @@
+{
+  "id": "art-92",
+  "label": "Artículo 92",
+  "heading": {
+    "text": "Proceso de listas de firmas",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "Los lotes de listas de firmas de adherentes deben procesarse en el orden de recepción y de acuerdo con el número que se les asignen. Se incluyen listas adicionales, de así requerirse. La primera entrega tiene que ser igual o mayor que el número mínimo requerido de adherentes.",
+        "La Oficina Nacional de Procesos Electorales puede suspender la verificación, en caso de que se alcance el mínimo requerido.",
+        "El plazo para la comprobación de la autenticidad de las firmas de los adherentes es de diez días."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2000-11-19",
+      "norm": "ley-27369",
+      "text": [
+        "Los lotes de listas de firmas de adherentes deben procesarse en el orden de recepción y de acuerdo con el número que se les asignen. Se incluyen listas adicionales de así requerirse. La primera entrega tiene que ser igual o mayor que el número mínimo requerido de adherentes.",
+        "El RENIEC puede suspender la verificación en caso de que se alcance el mínimo requerido.",
+        "El plazo para la comprobación de la autenticidad de las firmas de adherentes es de diez (10) días naturales.",
+        "Durante la comprobación de la lista de adherentes puede participar y hacer las impugnaciones del caso el representante legal de la organización política. Asimismo, pueden participar los representantes de las organizaciones de observación electoral reconocidas."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

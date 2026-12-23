@@ -1,0 +1,54 @@
+{
+  "id": "art-45",
+  "label": "Artículo 45",
+  "heading": {
+    "text": "Conformación de los Jurados Electorales Especiales",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "Los Jurados Electorales Especiales están constituidos por tres (3) miembros:",
+        "a) Un (1) miembro nombrado por la Corte Superior bajo cuya circunscripción se encuentra la sede del Jurado Electoral Especial, elegido entre sus magistrados jubilados y en actividad. El magistrado nombrado preside el Jurado Electoral Especial. La Corte Superior debe, en el mismo acto de nombramiento, designar a un miembro suplente.",
+        "b) Dos (2) miembros designados por el Jurado Nacional de Elecciones mediante sorteo en acto público de una lista de veinticinco (25) ciudadanos que residan en la sede del Jurado Electoral Especial y que se encuentren inscritos en el Registro Nacional de Identificación y Estado Civil. Dicha lista es elaborada por una comisión integrada por tres miembros del Ministerio Público elegidos de acuerdo con las normas electorales correspondientes. En el mismo acto se designan por sorteo, igualmente, dos (2) miembros suplentes.",
+        "En los casos en que no existan tres Fiscales, la Comisión estará integrada de la siguiente manera:",
+        "1) En los casos en que existan sólo dos Fiscales, la Comisión estará integrada por dichos Magistrados.",
+        "2) En las provincias donde exista un solo Fiscal, la Comisión estará integrada por dicho Magistrado y el Registrador.",
+        "3) En las provincias donde no existan Fiscales, la Comisión estará integrada por un Juez Especializado o el Juez de Paz Letrado y el Registrador.",
+        "4) En las provincias donde sólo exista un Juez, la Comisión estará formada por dicho Magistrado y el Registrador.",
+        "En las provincias donde no existan Jueces o Fiscales, la lista será elaborada por el Registrador.",
+        "Los ciudadanos propuestos deberán reunir los siguientes requisitos: Residir en la capital de la provincia, estar inscritos en el Registro Provincial y ser escogidos entre los ciudadanos de mayor grado de instrucción.",
+        "Las Listas de los ciudadanos propuestos serán publicadas, una sola vez, en el Diario Oficial El Peruano para la provincia de Lima, en el diario de los Avisos Judiciales para las demás provincias, y a falta de éste mediante carteles que se colocarán en los municipios y lugares públicos de la localidad.",
+        "Las tachas se formularán en el plazo de tres días contados a partir de la publicación de las listas y serán resueltas por la Comisión, o el Registrador en su caso, en el término de tres días. Sólo se admitirán tachas sustentadas con prueba documental.",
+        "El sorteo determina la designación de dos (2) miembros titulares y dos (2) miembros suplentes."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2000-11-19",
+      "norm": "ley-27369",
+      "text": [
+        "Los Jurados Electorales Especiales están constituidos por tres (3) miembros:",
+        "a) Un (1) miembro nombrado por la Corte Superior bajo cuya circunscripción se encuentra la sede del Jurado Electoral Especial, elegido entre sus magistrados jubilados y en actividad. El magistrado nombrado preside el Jurado Electoral Especial. La Corte Superior debe, en el mismo acto de nombramiento, designar a un miembro suplente.",
+        "b) Dos (2) miembros designados por el Jurado Nacional de Elecciones mediante sorteo en acto público de una lista de veinticinco (25) ciudadanos que residan en la sede del Jurado Electoral Especial y que se encuentren inscritos en el Registro Nacional de Identificación y Estado Civil. Dicha lista es elaborada mediante selección aleatoria sobre la base computarizada de los ciudadanos de mayor grado de instrucción en cada circunscripción electoral.",
+        "Las listas de los ciudadanos seleccionados serán publicadas una sola vez en el Diario Oficial El Peruano para la provincia de Lima, en el diario de los avisos judiciales para las demás provincias y, a falta de éste, mediante carteles que se colocarán en los municipios y lugares públicos de la localidad.",
+        "Las tachas se formularán en el plazo de cinco (5) días naturales contados a partir de la publicación de las listas y serán resueltas por una Comisión de los tres (3) fiscales más antiguos en el término de tres (3) días.",
+        "El sorteo determina la designación de dos (2) miembros titulares y dos (2) miembros suplentes."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2011-07-04",
+      "norm": "ley-29688",
+      "text": [
+        "Los jurados electorales especiales están constituidos conforme a lo dispuesto en la Ley Orgánica del Jurado Nacional de Elecciones."
+      ],
+      "note": "Rige desde el 4 de julio de 2011, el día siguiente de las elecciones municipales complementarias.",
+      "status": "replaced",
+      "checked": "2026-12-23"
+    }
+  ]
+}

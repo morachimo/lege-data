@@ -1,0 +1,27 @@
+{
+  "id": "art-299",
+  "label": "Artículo 299",
+  "heading": {
+    "text": "Acta Electoral de la Fuerza Armada o Policía Nacional",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "El ejemplar del Acta Electoral destinado a la Fuerza Armada o Policía Nacional se introduce en un sobre específicamente destinado para ese fin. En este mismo sobre se anota el número de mesa y se indica si dicha acta está impugnada o no.",
+        "El Jurado Electoral Especial puede solicitar este último ejemplar, en caso de no recibir ninguno de los ejemplares que le corresponden."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2005-07-21",
+      "norm": "ley-28581",
+      "text": [],
+      "note": "La Ley 28581 derogó este artículo.",
+      "checked": "2026-12-23"
+    }
+  ]
+}
