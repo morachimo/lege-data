@@ -1,0 +1,89 @@
+{
+  "id": "art-13",
+  "label": "Artículo 13",
+  "heading": {
+    "text": "Diseño urbano y arquitectónico de las ciudades",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-13-inc-1",
+      "label": "Párrafo 13.1",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "13.1 Los Gobiernos Locales norman, regulan y otorgan licencias y autorizaciones que contemplen las disposiciones contenidas en las normas técnicas de accesibilidad para personas con discapacidad, garantizando su movilidad, desplazamiento autónomo y seguridad."
+          ],
+          "checked": "2026-12-23"
+        },
+        {
+          "from": "2019-03-12",
+          "norm": "ds-006-2019-mimp",
+          "text": [
+            "13.1 Los gobiernos locales norman, regulan y otorgan licencias y autorizaciones que contemplen las disposiciones contenidas en el Reglamento Nacional de Edificaciones y demás normas técnicas de accesibilidad, para las personas con discapacidad, principalmente niños, niñas y adolescentes, garantizando su movilidad, desplazamiento autónomo y seguridad."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-13-inc-2",
+      "label": "Párrafo 13.2",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "13.2 Los Gobiernos Locales desarrollan y ejecutan acciones tendientes a la adecuación progresiva del diseño urbano y arquitectónico de las ciudades, adaptándolas y dotándolas de los elementos técnicos de accesibilidad."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-13-inc-3",
+      "label": "Párrafo 13.3",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "13.3 Las edificaciones existentes deben adecuarse a las normas técnicas de accesibilidad para las personas con discapacidad."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-13-inc-4",
+      "label": "Párrafo 13.4",
+      "versions": [
+        {
+          "from": "2019-03-12",
+          "norm": "ds-006-2019-mimp",
+          "text": [
+            "13.4 Los gobiernos locales realizan actividades de concientización y capacitación dirigidos a la comunidad sobre el cumplimiento de las normas de accesibilidad para las personas con discapacidad en el entorno urbano y las edificaciones. Para tal efecto, el Ministerio de Vivienda, Construcción y Saneamiento brinda asistencia técnica a los gobiernos locales que lo soliciten, referente a temas de accesibilidad y/o eliminación de barreras arquitectónicas en proyectos de habilitaciones urbanas y/o edificaciones."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-13-inc-5",
+      "label": "Párrafo 13.5",
+      "versions": [
+        {
+          "from": "2019-03-12",
+          "norm": "ds-006-2019-mimp",
+          "text": [
+            "13.5 El Instituto Nacional de Calidad - INACAL, en coordinación con el CONADIS, emite la Norma Técnica que contiene los requisitos técnicos para los juegos infantiles ubicados en los espacios públicos y privados de uso público con fines recreacionales, para los niños, niñas y adolescentes con discapacidad, considerando criterios de accesibilidad y diseño universal, garantizando especialmente su seguridad."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

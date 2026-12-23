@@ -1,0 +1,78 @@
+{
+  "id": "art-66-b",
+  "label": "Artículo 66-B",
+  "heading": {
+    "text": "Disposiciones para la deducción de la base imponible del Impuesto Predial en el caso de personas con discapacidad severa",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2027-01-01",
+      "norm": "ds-226-2026-ef",
+      "text": [
+        "Para efectos de aplicar la deducción de las 50 UIT de la base imponible del Impuesto Predial en el caso de las personas con discapacidad severa, debe cumplirse lo siguiente:"
+      ],
+      "note": "El Decreto Supremo 226-2026-EF rige desde el 1 de enero de 2027.",
+      "checked": "2026-12-23"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-66-b-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2027-01-01",
+          "norm": "ds-226-2026-ef",
+          "text": [
+            "a) Contar con un Certificado de Discapacidad que establezca como nivel de gravedad: “discapacidad severa”. Emitido por establecimientos de salud del Ministerio de Salud, de los gobiernos regionales, del Seguro Social de Salud (EsSalud), de las sanidades de las Fuerzas Armadas y de la Policía Nacional del Perú, de los gobiernos locales, del Instituto Nacional Penitenciario (INPE), así como por establecimientos privados autorizados, según corresponda a la normativa sanitaria vigente."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-66-b-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2027-01-01",
+          "norm": "ds-226-2026-ef",
+          "text": [
+            "b) El requisito de la única propiedad se cumple cuando además de la vivienda, la persona con discapacidad severa posea otra unidad inmobiliaria constituida por la cochera."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-66-b-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2027-01-01",
+          "norm": "ds-226-2026-ef",
+          "text": [
+            "c) El predio debe estar destinado a vivienda del beneficiario. El uso parcial del inmueble con fines productivos, comerciales y/o profesionales, con aprobación de la municipalidad respectiva, no afecta la deducción."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-66-b-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2027-01-01",
+          "norm": "ds-226-2026-ef",
+          "text": [
+            "d) Los ingresos brutos de la persona con discapacidad severa, o de la sociedad conyugal, no deben exceder de 1 UIT mensual."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

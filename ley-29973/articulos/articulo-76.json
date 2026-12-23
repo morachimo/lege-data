@@ -1,0 +1,44 @@
+{
+  "id": "art-76",
+  "label": "Artículo 76",
+  "heading": {
+    "text": "Certificación de la discapacidad",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2012-12-25",
+      "norm": "original",
+      "text": [
+        "El certificado de discapacidad acredita la condición de persona con discapacidad. Es otorgado por todos los hospitales de los ministerios de Salud, de Defensa y del Interior y el Seguro Social de Salud (EsSalud). La evaluación, calificación y la certificación son gratuitas."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2016-11-11",
+      "norm": "dleg-1246",
+      "text": [
+        "El certificado de discapacidad acredita la condición de persona con discapacidad y es otorgado por médicos certificadores registrados de establecimientos de salud pública y privada a nivel nacional. La evaluación, calificación y la certificación son gratuitas.",
+        "La certificación es inmediata cuando la discapacidad sea evidente o congénita.",
+        "Las Brigadas Itinerantes Calificadoras de Discapacidad (BICAD) están a cargo del Ministerio de Salud y deberán atender la demanda de certificación de personas con discapacidad que no puedan acudir a los establecimientos de salud a nivel nacional."
+      ],
+      "heading": "Certificado de la discapacidad",
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2018-09-14",
+      "norm": "dleg-1417",
+      "text": [
+        "76.1 El certificado de discapacidad acredita la condición de persona con discapacidad y es otorgado por médicos certificadores registrados de las Instituciones Prestadoras de Servicios de Salud-IPRESS, públicas, privadas y mixtas a nivel nacional.",
+        "La evaluación es financiada por la Institución Administradora de Fondos de Aseguramiento en Salud - IAFAS a la que esté afiliado o adscrito el/la solicitante. La calificación y certificación son gratuitas.",
+        "En caso la persona no se encuentre afiliada, el Ministerio de Salud promueve su afiliación a la IAFA correspondiente; de no lograr su afiliación, la evaluación, calificación y certificación son gratuitas.",
+        "76.2 La certificación es inmediata en los casos de deficiencia evidente o congénita, una vez constatada la discapacidad.",
+        "76.3 En la calificación que realiza el médico certificador registrado de Instituciones Prestadoras de Servicios de Salud-IPRESS públicas, privadas y mixtas, se considera la limitación en la actividad y la restricción en la participación de las personas con discapacidad.",
+        "76.4 Las Brigadas Itinerantes Calificadoras de Discapacidad (BICAD) están a cargo del Ministerio de Salud y deben atender la demanda de certificación a solicitud de la Dirección Regional de Salud, Gerencia Regional de Salud, Dirección de Redes Integradas de Salud o quien haga sus veces, una vez realizada la evaluación de las necesidades de las personas con discapacidad que no puedan ser atendidas por sus dependencias por limitaciones en la disponibilidad de especialistas necesarios para tal fin.",
+        "76.5 El Ministerio de Salud brinda información sobre la emisión de los certificados de discapacidad a las entidades que lo soliciten, a fin de verificar su autenticidad, con estricta observancia de lo dispuesto en la Ley Nº 29733, Ley de protección de datos personales."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

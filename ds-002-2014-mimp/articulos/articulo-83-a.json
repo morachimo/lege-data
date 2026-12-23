@@ -1,0 +1,127 @@
+{
+  "id": "art-83-a",
+  "label": "Artículo 83-A",
+  "heading": {
+    "text": "Rol de los Gobiernos Regionales en el SINAPEDIS",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2021-06-05",
+      "norm": "ds-005-2021-mimp",
+      "text": [
+        "Los gobiernos regionales, en el marco del SINAPEDIS, tienen los siguientes roles:"
+      ],
+      "checked": "2026-12-23"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-83-a-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2021-06-05",
+          "norm": "ds-005-2021-mimp",
+          "text": [
+            "a) Formular, implementar, realizar el seguimiento y evaluar las intervenciones en discapacidad a nivel regional, acorde con las políticas nacionales."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-83-a-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2021-06-05",
+          "norm": "ds-005-2021-mimp",
+          "text": [
+            "b) Proveer bienes y servicios dirigidos a la inclusión de las personas con discapacidad apropiadas a la realidad regional y basadas en evidencia."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-83-a-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2021-06-05",
+          "norm": "ds-005-2021-mimp",
+          "text": [
+            "c) Articular con los gobiernos locales la adecuación del marco estratégico, a efecto que guarde concordancia con la política nacional en materia de discapacidad; así como brindar el soporte institucional necesario."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-83-a-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2021-06-05",
+          "norm": "ds-005-2021-mimp",
+          "text": [
+            "d) Recopilar información sobre los bienes y servicios que prestan los gobiernos locales a las personas con discapacidad y remitir reportes sobre dichas acciones al CONADIS."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-83-a-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2021-06-05",
+          "norm": "ds-005-2021-mimp",
+          "text": [
+            "e) Incorporar en su accionar la perspectiva de discapacidad de manera transversal en el diseño, implementación, seguimiento y evaluación de sus intervenciones."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-83-a-inc-f",
+      "label": "Literal f",
+      "versions": [
+        {
+          "from": "2021-06-05",
+          "norm": "ds-005-2021-mimp",
+          "text": [
+            "f) Realizar el seguimiento y evaluar la cobertura y calidad de los bienes y servicios, en materia de discapacidad, que prestan los gobiernos locales."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-83-a-inc-g",
+      "label": "Literal g",
+      "versions": [
+        {
+          "from": "2021-06-05",
+          "norm": "ds-005-2021-mimp",
+          "text": [
+            "g) Desarrollar los procesos de consulta previo a la aprobación de normas legislativas y administrativas, políticas y programas sobre cuestiones relativas a la discapacidad, de acuerdo a los mecanismos e instrumentos establecidos por el CONADIS."
+          ],
+          "checked": "2026-12-23"
+        },
+        {
+          "from": "2026-04-09",
+          "norm": "ds-001-2026-mimp",
+          "text": [
+            "g) Desarrollar los procesos de consulta previos a la aprobación de normas legislativas y administrativas, políticas y programas sobre cuestiones relativas a la discapacidad, de acuerdo con las disposiciones e instrumentos establecidos por el CONADIS."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

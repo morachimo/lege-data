@@ -1,0 +1,53 @@
+{
+  "id": "art-77",
+  "label": "Artículo 77",
+  "heading": {
+    "text": "Recursos del CONADIS",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-77-inc-1",
+      "label": "Párrafo 77.1",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "77.1 El 50% señalado en el literal b) del artículo 68 de la Ley, se calcula sobre la base del porcentaje a que se refiere el segundo párrafo de la Quinta Disposición Transitoria y Complementaria de la Ley Nº 26918 y sus modificatorias."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-77-inc-2",
+      "label": "Párrafo 77.2",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "77.2 Los recursos abonados por las Sociedades de Beneficencia Pública son entregados por el ente rector del Sistema Nacional para la Población en Riesgo al CONADIS, previa presentación y en función de los proyectos de asistencia social orientados a la población con discapacidad que presente."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-77-inc-3",
+      "label": "Párrafo 77.3",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "77.3 Las Sociedades de Beneficencia Pública realizan el depósito de los recursos indicados en el presente artículo en la cuenta bancaria que para tal efecto señale el ente rector del Sistema Nacional para la Población en Riesgo, en el marco de la normativa del Sistema Nacional de Tesorería."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

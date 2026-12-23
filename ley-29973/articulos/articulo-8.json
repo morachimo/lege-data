@@ -1,0 +1,39 @@
+{
+  "id": "art-8",
+  "label": "Artículo 8",
+  "heading": {
+    "text": "Derecho a la igualdad y no discriminación",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-8-inc-1",
+      "label": "Párrafo 8.1",
+      "versions": [
+        {
+          "from": "2012-12-25",
+          "norm": "original",
+          "text": [
+            "8.1 La persona con discapacidad tiene derecho a la igualdad ante la ley y a no ser discriminada por motivos de discapacidad."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-8-inc-2",
+      "label": "Párrafo 8.2",
+      "versions": [
+        {
+          "from": "2012-12-25",
+          "norm": "original",
+          "text": [
+            "8.2 Es nulo todo acto discriminatorio por motivos de discapacidad que afecte los derechos de las personas. Se considera como tal toda distinción, exclusión o restricción por motivos de discapacidad que tenga el propósito o el efecto de obstaculizar o dejar sin efecto el reconocimiento, goce o ejercicio, en igualdad de condiciones, de uno o varios derechos, incluida la denegación de ajustes razonables. No se consideran discriminatorias las medidas positivas encaminadas a alcanzar la igualdad de hecho de la persona con discapacidad."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

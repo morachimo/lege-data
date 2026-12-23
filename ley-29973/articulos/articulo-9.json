@@ -1,0 +1,39 @@
+{
+  "id": "art-9",
+  "label": "Artículo 9",
+  "heading": {
+    "text": "Igual reconocimiento como persona ante la ley",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-9-inc-1",
+      "label": "Párrafo 9.1",
+      "versions": [
+        {
+          "from": "2012-12-25",
+          "norm": "original",
+          "text": [
+            "9.1 La persona con discapacidad tiene capacidad jurídica en todos los aspectos de la vida, en igualdad de condiciones que las demás. El Código Civil regula los sistemas de apoyo y los ajustes razonables que requieran para la toma de decisiones."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-9-inc-2",
+      "label": "Párrafo 9.2",
+      "versions": [
+        {
+          "from": "2012-12-25",
+          "norm": "original",
+          "text": [
+            "9.2 El Estado garantiza el derecho de la persona con discapacidad a la propiedad, a la herencia, a contratar libremente y a acceder en igualdad de condiciones que las demás a seguros, préstamos bancarios, hipotecas y otras modalidades de crédito financiero. Asimismo, garantiza su derecho a contraer matrimonio y a decidir libremente sobre el ejercicio de su sexualidad y su fertilidad."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "art-12",
+  "label": "Artículo 12",
+  "heading": {
+    "text": "Derecho a la participación en la vida política y pública",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-12-inc-1",
+      "label": "Párrafo 12.1",
+      "versions": [
+        {
+          "from": "2012-12-25",
+          "norm": "original",
+          "text": [
+            "12.1 La persona con discapacidad tiene derecho a participar en la vida política y pública en igualdad de condiciones que las demás, directamente o a través de representantes libremente elegidos, incluyendo el derecho a elegir y ser elegido, a ejercer cargos públicos y a desempeñar cualquier función pública, sin discriminación."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-12-inc-2",
+      "label": "Párrafo 12.2",
+      "versions": [
+        {
+          "from": "2012-12-25",
+          "norm": "original",
+          "text": [
+            "12.2 No se puede restringir el derecho al voto por motivos de discapacidad. El sistema electoral adopta las medidas necesarias para garantizar este derecho, asegurando que los procedimientos, instalaciones y materiales sean adecuados, accesibles y fáciles de entender y utilizar."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

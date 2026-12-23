@@ -1,0 +1,107 @@
+{
+  "id": "art-78",
+  "label": "Artículo 78",
+  "heading": {
+    "text": "Oficina Regional de Atención a las Personas con Discapacidad - OREDIS",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2014-04-09",
+      "norm": "original",
+      "text": [],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2021-06-05",
+      "norm": "ds-005-2021-mimp",
+      "text": [],
+      "heading": "Oficinas Regionales de Atención a las Personas con Discapacidad - OREDIS",
+      "checked": "2026-12-23"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-78-inc-1",
+      "label": "Párrafo 78.1",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "78.1 Los Gobiernos Regionales y la Municipalidad Metropolitana de Lima adecúan su estructura orgánica y sus instrumentos de gestión, a fin de incorporar a la Oficina Regional de Atención a las Personas con Discapacidad - OREDIS. Asimismo, llevan a cabo el diseño para el funcionamiento de la OREDIS.",
+            "La implementación y funcionamiento de la Oficina Regional de Atención a las Personas con Discapacidad - OREDIS se financia con cargo al presupuesto institucional del Gobierno Regional o de la Municipalidad Metropolitana de Lima, según corresponda en el marco de la normativa vigente."
+          ],
+          "checked": "2026-12-23"
+        },
+        {
+          "from": "2021-06-05",
+          "norm": "ds-005-2021-mimp",
+          "text": [
+            "78.1 Los Gobiernos Regionales y la Municipalidad Metropolitana de Lima, adecuan su estructura orgánica y sus instrumentos de gestión, a fin de incorporar las funciones que correspondan a las Oficinas Regionales de Atención a las Personas con Discapacidad (OREDIS), o las que hagan sus veces, siguiendo las normas que regulan la materia la estructura, organización y funcionamiento del Estado; así como las orientaciones que establezca el CONADIS, respecto del cumplimiento de dichas funciones."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-78-inc-2",
+      "label": "Párrafo 78.2",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "78.2 Los Gobiernos Regionales y la Municipalidad Metropolitana de Lima incorporan la perspectiva de discapacidad con enfoque transversal en la formulación y ejecución de sus políticas, programas y planes regionales."
+          ],
+          "checked": "2026-12-23"
+        },
+        {
+          "from": "2021-06-05",
+          "norm": "ds-005-2021-mimp",
+          "text": [
+            "78.2. Las Oficinas Regionales de Atención a las Personas con Discapacidad (OREDIS), o las que hagan sus veces, establecen el marco estratégico y articulan las intervenciones en materia de discapacidad bajo su jurisdicción a través de las unidades de organización de línea del Gobierno Regional o de la Municipalidad Metropolitana de Lima, y en coordinación con las municipalidades, a través de las Oficinas Municipales de Atención a las Personas con Discapacidad (OMAPED), o las que hagan sus veces."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-78-inc-3",
+      "label": "Párrafo 78.3",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "78.3 Los Gobiernos Regionales y la Municipalidad Metropolitana de Lima crean las Oficinas Regionales de Atención a las Personas con Discapacidad - OREDIS, conforme a la normativa vigente."
+          ],
+          "checked": "2026-12-23"
+        },
+        {
+          "from": "2021-06-05",
+          "norm": "ds-005-2021-mimp",
+          "text": [
+            "78.3. La implementación y funcionamiento de la Oficina Regional de Atención a las Personas con Discapacidad - OREDIS se financia con cargo al presupuesto institucional del Gobierno Regional o de la Municipalidad Metropolitana de Lima, según corresponda en el marco de la normativa vigente."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-78-inc-4",
+      "label": "Párrafo 78.4",
+      "versions": [
+        {
+          "from": "2026-04-09",
+          "norm": "ds-001-2026-mimp",
+          "text": [
+            "78.4 Las Oficinas Regionales de Atención a las Personas con Discapacidad (OREDIS) garantizan la participación de las organizaciones que están conformadas o que representan a las personas con discapacidad, bajo las disposiciones establecidas por el CONADIS, considerando identificar las barreras que enfrentan, sus necesidades y expectativas."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

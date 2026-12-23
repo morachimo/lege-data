@@ -1,0 +1,86 @@
+{
+  "id": "art-66-a",
+  "label": "Artículo 66-A",
+  "heading": {
+    "text": "Prestación de los servicios de asistencia personal y cuidados",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-66-a-inc-1",
+      "label": "Párrafo 66-A.1",
+      "versions": [
+        {
+          "from": "2026-04-09",
+          "norm": "ds-001-2026-mimp",
+          "text": [
+            "66-A.1 El Ministerio de la Mujer y Poblaciones Vulnerables, a través del CONADIS, los gobiernos regionales y gobiernos locales brindan el servicio de asistencia personal, implementan espacios de respiro, centros de atención para personas con discapacidad y otros de corresponder."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-66-a-inc-2",
+      "label": "Párrafo 66-A.2",
+      "versions": [
+        {
+          "from": "2026-04-09",
+          "norm": "ds-001-2026-mimp",
+          "text": [
+            "66-A.2 El CONADIS diseña y aprueba el modelo del servicio de asistencia personal, espacios de respiro, centros de atención para personas con discapacidad y otros de corresponder. Así también, realiza asistencia técnica, acompañamiento, seguimiento y supervisión para garantizar la correcta prestación de los servicios de asistencia personal y cuidados, en favor de las personas con discapacidad, bajo parámetros de cumplimiento de los derechos de autonomía personal, vida independiente e inclusión en la comunidad."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-66-a-inc-3",
+      "label": "Párrafo 66-A.3",
+      "versions": [
+        {
+          "from": "2026-04-09",
+          "norm": "ds-001-2026-mimp",
+          "text": [
+            "66-A.3 Los gobiernos regionales y gobiernos locales, para la adecuada implementación de los servicios de asistencia personal y cuidados en favor de las personas con discapacidad, cumplen los siguientes roles:",
+            "a) Brindar, promover, coordinar y articular la implementación de servicios de asistencia personal en favor de las personas con discapacidad, bajo parámetros de cumplimiento de los derechos de vida independiente, autonomía e inclusión en la comunidad, en coordinación con el CONADIS.",
+            "b) Promover el acompañamiento para cuidadores, el fortalecimiento de servicios comunitarios orientados a promover la vida independiente de personas con discapacidad y la generación de espacios de respiro destinados a cuidadoras, en coordinación con el CONADIS u otras entidades competentes en la materia.",
+            "c) Promover la certificación de competencias laborales y programas de capacitación laboral para las personas que brindan el servicio de asistencia personal, en coordinación con el Ministerio de Trabajo y Promoción del Empleo, a través de su Dirección General de Normalización, Formación para el Empleo y Certificación de Competencias Laborales o la que haga sus veces.",
+            "d) Promover el desarrollo de capacitación y oferta formativa pertinente en las instituciones de su territorio, que permita la certificación y/o titulación, según corresponda, de las personas que brindan servicios de asistencia personal y cuidados a personas con discapacidad en situación de dependencia.",
+            "e) Promover el desarrollo de cursos de capacitación dirigidos a familiares cuidadores, orientados a promover la autonomía y vida independiente de personas con discapacidad en situación de dependencia."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-66-a-inc-4",
+      "label": "Párrafo 66-A.4",
+      "versions": [
+        {
+          "from": "2026-04-09",
+          "norm": "ds-001-2026-mimp",
+          "text": [
+            "66-A.4 El Ministerio de la Mujer y Poblaciones Vulnerables, a través de CONADIS y en coordinación con el Ministerio de Trabajo y Promoción del Empleo, a través de su Dirección General de Normalización, Formación para el Empleo y Certificación de Competencias Laborales o la que haga sus veces, emiten los instrumentos técnico-normativos que permitan la implementación de los cursos de formación en materia de cuidados y asistencia personal a los asistentes personales y cuidadores de las personas con discapacidad."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-66-a-inc-5",
+      "label": "Párrafo 66-A.5",
+      "versions": [
+        {
+          "from": "2026-04-09",
+          "norm": "ds-001-2026-mimp",
+          "text": [
+            "66-A.5 El Ministerio de Educación, en coordinación con el Ministerio de la Mujer y Poblaciones Vulnerables, a través del CONADIS, promueven la implementación progresiva de las acciones formativas que puedan ser ofertadas en la educación superior y técnico productiva, a fin de que responda a las necesidades y condiciones de los asistentes personales y cuidadores, de acuerdo con los procesos establecidos en su marco normativo."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

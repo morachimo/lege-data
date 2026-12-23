@@ -1,0 +1,105 @@
+{
+  "id": "art-22",
+  "label": "Artículo 22",
+  "heading": {
+    "text": "Accesibilidad en los medios de comunicación",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-22-inc-1",
+      "label": "Párrafo 22.1",
+      "versions": [
+        {
+          "from": "2012-12-25",
+          "norm": "original",
+          "text": [
+            "22.1 El Ministerio de Transportes y Comunicaciones promueve y regula las condiciones de accesibilidad para la persona con discapacidad, que deben garantizar los medios de comunicación, públicos y privados, así como los prestadores de servicios de telecomunicación."
+          ],
+          "checked": "2026-12-23"
+        },
+        {
+          "from": "2026-07-11",
+          "norm": "ley-32724",
+          "text": [
+            "22.1 Los medios de comunicación social del Estado y los privados garantizan el acceso de las personas con discapacidad a sus servicios mediante la implementación de mecanismos como la lengua de señas, subtítulos ocultos, audiodescripción u otros sistemas de apoyo, según corresponda."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-22-inc-2",
+      "label": "Párrafo 22.2",
+      "versions": [
+        {
+          "from": "2012-12-25",
+          "norm": "original",
+          "text": [
+            "22.2 Los programas informativos, educativos y culturales transmitidos mediante radiodifusión por televisión cuentan con intérpretes de lengua de señas o subtítulos."
+          ],
+          "checked": "2026-12-23"
+        },
+        {
+          "from": "2026-07-11",
+          "norm": "ley-32724",
+          "text": [
+            "22.2 Los programas informativos, educativos, culturales y de interés público transmitidos mediante radiodifusión por televisión, tanto de señal abierta como por suscripción, garantizan el acceso de las personas con discapacidad auditiva mediante intérpretes de lengua de señas peruana o subtítulos ocultos de manera continua y sin discriminación de horario, en los siguientes casos:",
+            "a) La totalidad de los programas informativos, noticieros y ediciones extraordinarias.",
+            "b) Los mensajes oficiales de las entidades del Estado.",
+            "c) Las comunicaciones oficiales en situaciones de emergencia o desastre.",
+            "d) Los debates electorales y procesos de participación ciudadana.",
+            "e) Los programas de interés público definidos por la autoridad competente."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-22-inc-3",
+      "label": "Párrafo 22.3",
+      "versions": [
+        {
+          "from": "2026-07-11",
+          "norm": "ley-32724",
+          "text": [
+            "22.3 La implementación de la lengua de señas debe cumplir, como mínimo, con los siguientes criterios de accesibilidad:",
+            "a) Visibilidad. El recuadro del intérprete no debe ocupar menos del diez por ciento 10 % del área de la pantalla, garantizando una imagen nítida y sin distorsiones.",
+            "b) Ubicación. La posición del recuadro no debe afectar la comprensión del contenido principal y debe garantizar que la imagen permita una correcta interpretación del mensaje.",
+            "c) Certificación. El rol de intérprete de lengua de señas peruana debe ser desempeñado de manera exclusiva por personal que cuente con la certificación o acreditación oficial emitida por el Ministerio de Educación o instituciones debidamente autorizadas, y que se encuentre inscrito en el registro correspondiente del Consejo Nacional para la Integración de la Persona con Discapacidad (CONADIS)."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-22-inc-4",
+      "label": "Párrafo 22.4",
+      "versions": [
+        {
+          "from": "2026-07-11",
+          "norm": "ley-32724",
+          "text": [
+            "22.4 El Ministerio de Transportes y Comunicaciones (MTC) puede establecer estándares técnicos de accesibilidad adicionales mediante el reglamento."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-22-inc-5",
+      "label": "Párrafo 22.5",
+      "versions": [
+        {
+          "from": "2026-07-11",
+          "norm": "ley-32724",
+          "text": [
+            "22.5 El MTC supervisa el cumplimiento de las obligaciones de accesibilidad, en coordinación con el Ministerio de la Mujer y Poblaciones Vulnerables y el Consejo Consultivo de Radio y Televisión (CONCORTV). Ante la omisión de los estándares establecidos, el MTC dispone la ejecución de medidas correctivas para garantizar un acceso idóneo, oportuno y efectivo a la información de las personas con discapacidad auditiva. Estas medidas priorizan la adecuación técnica inmediata y la restauración del derecho a la información del usuario."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

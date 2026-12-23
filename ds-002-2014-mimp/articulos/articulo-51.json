@@ -1,0 +1,39 @@
+{
+  "id": "art-51",
+  "label": "Artículo 51",
+  "heading": {
+    "text": "Bonificación en los concursos públicos de mérito",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-51-inc-1",
+      "label": "Párrafo 51.1",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "51.1 La persona con discapacidad será bonificada con el 15%, sobre el puntaje final aprobatorio obtenido en el proceso de evaluación, siempre que haya alcanzado un puntaje mínimo aprobatorio."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-51-inc-2",
+      "label": "Párrafo 51.2",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "51.2 La Autoridad Nacional del Servicio Civil - SERVIR, emite las disposiciones normativas, complementarias a lo establecido en el artículo 48 de la Ley Nº 29973, a fin de que en los concursos públicos de mérito, cumplan con lo dispuesto en el presente artículo."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "art-51",
+  "label": "Artículo 51",
+  "heading": {
+    "text": "Readaptación y rehabilitación profesional",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-51-inc-1",
+      "label": "Párrafo 51.1",
+      "versions": [
+        {
+          "from": "2012-12-25",
+          "norm": "original",
+          "text": [
+            "51.1 El Ministerio de Salud y el Seguro Social de Salud (EsSalud) cuentan con servicios de readaptación y rehabilitación profesional para personas con discapacidad dirigidos a la obtención, el progreso y la conservación del empleo."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-51-inc-2",
+      "label": "Párrafo 51.2",
+      "versions": [
+        {
+          "from": "2012-12-25",
+          "norm": "original",
+          "text": [
+            "51.2 El Consejo Nacional para la Integración de la Persona con Discapacidad (Conadis) promueve y supervisa la aplicación de la normatividad de los programas de prevención de accidentes laborales y de contaminación ambiental que ocasionen enfermedades profesionales y generen discapacidad."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

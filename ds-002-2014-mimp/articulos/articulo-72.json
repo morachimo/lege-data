@@ -1,0 +1,58 @@
+{
+  "id": "art-72",
+  "label": "Artículo 72",
+  "heading": {
+    "text": "Requisitos para la inscripción en el Registro Nacional de la Persona con Discapacidad",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2014-04-09",
+      "norm": "original",
+      "text": [
+        "Son requisitos para la inscripción en el Registro Nacional de la Persona con Discapacidad, los siguientes documentos:"
+      ],
+      "checked": "2026-12-23"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-72-inc-1",
+      "label": "Párrafo 72.1",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "72.1 Requisitos para la inscripción de Personas Naturales:",
+            "a) Solicitud de la persona con discapacidad o de representante legal, padres, curadores o tutores, dirigida al Presidente del CONADIS.",
+            "b) Exhibir el Documento Nacional de Identidad - DNI del solicitante y del representante legal, padres, curadores o tutores, y presentar copia simple de los mismos; los menores de edad que no cuenten con DNI deben presentar su partida de nacimiento.",
+            "c) Exhibir el Certificado de Discapacidad original y presentar copia simple.",
+            "d) Una fotografía reciente a color, en fondo blanco."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-72-inc-2",
+      "label": "Párrafo 72.2",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "72.2 Requisitos para la Inscripción de Personas Jurídicas",
+            "a) Solicitud del representante de la persona jurídica, dirigida al Presidente del CONADIS.",
+            "b) Exhibir la escritura pública de constitución de la persona jurídica y presentar copia simple.",
+            "c) Exhibir Certificado de Vigencia de Poder y presentar copia simple.",
+            "d) Exhibir Documento Nacional de Identidad - DNI del representante legal y presentar copia simple.",
+            "El CONADIS implementa registros adicionales, de acuerdo a las disposiciones normativas, considerando las características e información que contengan los mismos."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

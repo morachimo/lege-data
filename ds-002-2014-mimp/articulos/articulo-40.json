@@ -1,0 +1,39 @@
+{
+  "id": "art-40",
+  "label": "Artículo 40",
+  "heading": {
+    "text": "Formación Superior en Discapacidad",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-40-inc-1",
+      "label": "Párrafo 40.1",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "40.1 Las universidades, institutos y escuelas superiores, públicas y privadas implementan estrategias orientadas a la sostenibilidad del formato o medio de comunicación utilizado por el estudiante con discapacidad, así como los docentes capacitados en los mismos."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-40-inc-2",
+      "label": "Párrafo 40.2",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "40.2 El Ministerio de Educación diseña la estructura curricular y establece las orientaciones para los ajustes razonables en los currículos y programas de los institutos y escuelas superiores públicas y privadas para la atención de los estudiantes con discapacidad."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

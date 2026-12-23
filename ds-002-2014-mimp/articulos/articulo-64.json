@@ -1,0 +1,42 @@
+{
+  "id": "art-64",
+  "label": "Artículo 64",
+  "heading": {
+    "text": "Requisitos y condiciones para acceder a la Pensión No Contributiva",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-64-inc-1",
+      "label": "Párrafo 64.1",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "64.1 Los requisitos para acceder a la pensión no contributiva son los siguientes:",
+            "a) Contar con un certificado de Discapacidad severa, emitido por los establecimientos de salud debidamente acreditados por las Direcciones Regionales de Salud y las Direcciones de Salud de Lima Metropolitana.",
+            "b) Encontrarse en situación de pobreza bajo los criterios del Sistema de Focalización de Hogares - SISFOH.",
+            "c) No percibir ingreso o pensión que provenga del ámbito público o privado."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-64-inc-2",
+      "label": "Párrafo 64.2",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "64.2 De ser el caso, la entrega de la pensión no contributiva se realizará al representante legal de la persona con discapacidad severa, indicado en el Registro Nacional de la Persona con Discapacidad y de acuerdo con la normativa vigente."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

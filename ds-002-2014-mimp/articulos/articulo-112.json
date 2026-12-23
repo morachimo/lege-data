@@ -1,0 +1,69 @@
+{
+  "id": "art-112",
+  "label": "Artículo 112",
+  "heading": {
+    "text": "Resolución del Recurso Administrativo",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-112-inc-1",
+      "label": "Párrafo 112.1",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "112.1 El recurso administrativo será resuelto previo informe de la Oficina de Asesoría Jurídica del CONADIS o la que haga sus veces."
+          ],
+          "checked": "2026-12-23"
+        },
+        {
+          "from": "2016-02-12",
+          "norm": "ds-002-2016-mimp",
+          "text": [
+            "112.1 El recurso administrativo será resuelto previo informe de la Oficina de Asesoría Jurídica del CONADIS o la que haga sus veces, según la instancia que corresponda resolver el recurso."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-112-inc-2",
+      "label": "Párrafo 112.2",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "112.2 La resolución que resuelve el recurso administrativo debe estar debidamente motivada. Para tal efecto, puede motivarse mediante la declaración de conformidad con los fundamentos y conclusiones del informe de la Oficina de Asesoría Jurídica, a condición que aquél quede identificado de modo certero."
+          ],
+          "checked": "2026-12-23"
+        },
+        {
+          "from": "2016-02-12",
+          "norm": "ds-002-2016-mimp",
+          "text": [
+            "112.2 La resolución que resuelve el recurso administrativo debe estar debidamente motivada. Para tal efecto, puede motivarse mediante la declaración de conformidad con los fundamentos y conclusiones del informe de la Oficina de Asesoría Jurídica o de la instancia que corresponda resolver el recurso, a condición que aquél quede identificado de modo certero."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-112-inc-3",
+      "label": "Párrafo 112.3",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "112.3 Con la resolución que agota la vía administrativa, queda expedito el derecho del infractor a impugnarla en la vía judicial a través del proceso contencioso administrativo, regulado por la normativa vigente."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

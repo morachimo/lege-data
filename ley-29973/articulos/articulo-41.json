@@ -1,0 +1,39 @@
+{
+  "id": "art-41",
+  "label": "Artículo 41",
+  "heading": {
+    "text": "Promoción del deporte",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-41-inc-1",
+      "label": "Párrafo 41.1",
+      "versions": [
+        {
+          "from": "2012-12-25",
+          "norm": "original",
+          "text": [
+            "41.1 El Instituto Peruano del Deporte (IPD) promueve y coordina la participación de la persona con discapacidad en las actividades deportivas generales y específicas, y la formación y capacitación de técnicos, dirigentes y profesionales deportivos en cuestiones relativas a la práctica del deporte de la persona con discapacidad."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-41-inc-2",
+      "label": "Párrafo 41.2",
+      "versions": [
+        {
+          "from": "2012-12-25",
+          "norm": "original",
+          "text": [
+            "41.2 Las federaciones deportivas nacionales y el Comité Olímpico Peruano promueven la participación de la persona con discapacidad en las distintas disciplinas deportivas a su cargo."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "art-14",
+  "label": "Artículo 14",
+  "heading": {
+    "text": "Responsabilidad de los funcionarios en el otorgamiento de licencias",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-14-inc-1",
+      "label": "Párrafo 14.1",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "14.1 Los gobiernos locales son los responsables de fiscalizar el cumplimiento de las normas de accesibilidad para el otorgamiento de licencias y/o autorizaciones de construcción, modificación, rehabilitación y/o funcionamiento, de acuerdo a lo dispuesto en el Reglamento Nacional de Edificaciones."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-14-inc-2",
+      "label": "Párrafo 14.2",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "14.2 Los miembros de las comisiones técnicas municipales y de las comisiones técnicas calificadoras de proyectos y de licencias de construcción, o quien haga sus veces, son responsables de evaluar y verificar el cumplimiento de las normas técnicas de accesibilidad de acuerdo al ordenamiento legal vigente."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

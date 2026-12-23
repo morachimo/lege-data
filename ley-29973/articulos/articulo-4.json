@@ -1,0 +1,49 @@
+{
+  "id": "art-4",
+  "label": "Artículo 4",
+  "heading": {
+    "text": "Principios rectores de las políticas y programas del Estado",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-4-inc-1",
+      "label": "Párrafo 4.1",
+      "versions": [
+        {
+          "from": "2012-12-25",
+          "norm": "original",
+          "text": [
+            "4.1 Las políticas y programas de los distintos sectores y niveles de gobierno se sujetan a los siguientes principios:",
+            "a) El respeto de la dignidad inherente; la autonomía individual, incluida la libertad de tomar las propias decisiones; y la independencia de la persona con discapacidad.",
+            "b) La no discriminación de la persona con discapacidad.",
+            "c) La participación y la inclusión plenas y efectivas en la sociedad de la persona con discapacidad.",
+            "d) El respeto por la diferencia y la aceptación de la persona con discapacidad como parte de la diversidad y la condición humanas.",
+            "e) La igualdad de oportunidades para la persona con discapacidad.",
+            "f) La accesibilidad.",
+            "g) La igualdad entre el hombre y la mujer con discapacidad.",
+            "h) El respeto a la evolución de las facultades del niño y la niña con discapacidad y de su derecho a preservar su identidad.",
+            "i) La razonabilidad.",
+            "j) La interculturalidad."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-4-inc-2",
+      "label": "Párrafo 4.2",
+      "versions": [
+        {
+          "from": "2012-12-25",
+          "norm": "original",
+          "text": [
+            "4.2 Los distintos sectores y niveles de gobierno incluyen la perspectiva de discapacidad en todas sus políticas y programas, de manera transversal."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

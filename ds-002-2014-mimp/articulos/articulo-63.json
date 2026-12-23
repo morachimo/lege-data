@@ -1,0 +1,55 @@
+{
+  "id": "art-63",
+  "label": "Artículo 63",
+  "heading": {
+    "text": "Pensión no contributiva",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-63-inc-1",
+      "label": "Párrafo 63.1",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "63.1 El Ministerio de Salud, de acuerdo a sus competencias, controla, regula, ejecuta y supervisa el proceso de certificación de discapacidad severa y coordina con los gobiernos regionales su implementación."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-63-inc-2",
+      "label": "Párrafo 63.2",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "63.2 El Ministerio de la Mujer y Poblaciones Vulnerables, el Ministerio de Desarrollo e Inclusión Social y el Ministerio de Salud, diseñan e implementan los mecanismos y procedimientos para el otorgamiento de la pensión no contributiva."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-63-inc-3",
+      "label": "Párrafo 63.3",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "63.3 El CONADIS incorpora en el Registro Nacional de la Persona con Discapacidad, entre otros, lo siguiente:",
+            "a) La información sobre los certificados de discapacidad severa.",
+            "b) La condición de beneficiarios de la pensión no contributiva."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

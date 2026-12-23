@@ -1,0 +1,123 @@
+{
+  "id": "art-75",
+  "label": "Artículo 75",
+  "heading": {
+    "text": "Composición del Sistema Nacional para la Integración de la Persona con Discapacidad (Sinapedis)",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2012-12-25",
+      "norm": "original",
+      "text": [
+        "El Sistema Nacional para la Integración de la Persona con Discapacidad (Sinapedis) está compuesto por:"
+      ],
+      "checked": "2026-12-23"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-75-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2012-12-25",
+          "norm": "original",
+          "text": [
+            "a) El Consejo Nacional para la Integración de la Persona con Discapacidad (Conadis)."
+          ],
+          "checked": "2026-12-23"
+        },
+        {
+          "from": "2023-10-19",
+          "norm": "ley-31901",
+          "text": [
+            "a) El Consejo Nacional para la Integración de la Persona con Discapacidad (Conadis), en calidad de ente rector."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-75-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2012-12-25",
+          "norm": "original",
+          "text": [
+            "b) Los gobiernos regionales, sus programas y proyectos."
+          ],
+          "checked": "2026-12-23"
+        },
+        {
+          "from": "2023-10-19",
+          "norm": "ley-31901",
+          "text": [
+            "b) Los ministerios que conforman el Estado."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-75-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2012-12-25",
+          "norm": "original",
+          "text": [
+            "c) Las municipalidades provinciales y distritales, sus organismos, programas y proyectos."
+          ],
+          "checked": "2026-12-23"
+        },
+        {
+          "from": "2023-10-19",
+          "norm": "ley-31901",
+          "text": [
+            "c) Los gobiernos regionales."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-75-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2023-10-19",
+          "norm": "ley-31901",
+          "text": [
+            "d) Los gobiernos locales."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "id": "art-75-cierre",
+    "label": "Párrafo final",
+    "versions": [
+      {
+        "from": "2012-12-25",
+        "norm": "original",
+        "text": [
+          "El reglamento establece la organización y define el rol de las entidades públicas conformantes del Sistema Nacional para la Integración de la Persona con Discapacidad (Sinapedis)."
+        ],
+        "checked": "2026-12-23"
+      },
+      {
+        "from": "2023-10-19",
+        "norm": "ley-31901",
+        "text": [
+          "Asimismo, están incluidos los organismos públicos, programas y proyectos especiales de cada nivel de gobierno, según sea el caso; y las organizaciones de la sociedad civil y el sector privado, conforme lo establezca el reglamento."
+        ],
+        "checked": "2026-12-23"
+      }
+    ]
+  }
+}

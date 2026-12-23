@@ -1,0 +1,53 @@
+{
+  "id": "art-19",
+  "label": "Artículo 19",
+  "heading": {
+    "text": "Estacionamientos accesibles",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-19-inc-1",
+      "label": "Párrafo 19.1",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "19.1 El Ministerio de Transportes y Comunicaciones emite el permiso especial de parqueo para personas con discapacidad, de conformidad con lo establecido en el artículo 4 de la Ley Nº 28084."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-19-inc-2",
+      "label": "Párrafo 19.2",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "19.2 Los Gobiernos Locales supervisan y fiscalizan la dimensión, proporción, reserva del parqueo y del uso del estacionamiento accesible en su jurisdicción, de conformidad con lo dispuesto por la Ley Nº 28084, Ley que Regula el Parqueo Especial para Vehículos ocupados por Personas con Discapacidad y la Norma Técnica de Accesibilidad para Personas con Discapacidad."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-19-inc-3",
+      "label": "Párrafo 19.3",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "19.3 En las zonas de Parqueo público, la Policía Nacional del Perú, será la encargada de aplicar las sanciones establecidas en la Ley Nº 28084. En los establecimientos privados será de competencia de la Municipalidad del Sector, en ausencia de la Policía Nacional del Perú."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

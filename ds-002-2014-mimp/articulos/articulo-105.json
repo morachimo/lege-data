@@ -1,0 +1,35 @@
+{
+  "id": "art-105",
+  "label": "Artículo 105",
+  "heading": {
+    "text": "Acto de notificación",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2014-04-09",
+      "norm": "original",
+      "text": [
+        "La resolución de inicio del procedimiento sancionador, junto con los documentos que motivaron su emisión, serán notificados al administrado en el plazo máximo de tres (3) días hábiles."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2016-02-12",
+      "norm": "ds-002-2016-mimp",
+      "text": [
+        "La resolución de inicio del procedimiento sancionador, junto con los documentos que motivaron su emisión, serán notificados al administrado en el plazo máximo de cinco (5) días hábiles."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2021-06-05",
+      "norm": "ds-005-2021-mimp",
+      "text": [
+        "La resolución de inicio, junto con los documentos que motivaron su emisión, son notificados al administrado en el plazo máximo de cinco (5) días hábiles, contados desde su fecha de expedición para que se efectúe el descargo respectivo."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

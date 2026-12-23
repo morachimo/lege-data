@@ -1,0 +1,53 @@
+{
+  "id": "art-30",
+  "label": "Artículo 30",
+  "heading": {
+    "text": "Servicios de habilitación y rehabilitación",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-30-inc-1",
+      "label": "Párrafo 30.1",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "30.1 Los servicios de habilitación y rehabilitación deben generar, recuperar, fortalecer y afianzar las funciones, capacidades, habilidades y destrezas de las personas con discapacidad para lograr y mantener la máxima independencia, capacidad física, mental, social y vocacional, así como su inclusión y participación plena en todos los aspectos de la vida."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-30-inc-2",
+      "label": "Párrafo 30.2",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "30.2 El Ministerio de Salud emite los procedimientos para la habilitación y rehabilitación, incluyendo la estrategia de Rehabilitación Basada en la Comunidad; los Gobiernos Regionales los incorporan en sus Planes Regionales asegurando su implementación, en coordinación con los Gobiernos Municipales."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-30-inc-3",
+      "label": "Párrafo 30.3",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "30.3 Los establecimientos de salud del Ministerio del Interior, Ministerio de Defensa y ESSALUD incorporan la estrategia de Rehabilitación Basada en la Comunidad en sus planes institucionales asegurando su implementación."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "art-88",
+  "label": "Artículo 88",
+  "heading": {
+    "text": "De las estrategias, planes y programas del SINAPEDIS",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2014-04-09",
+      "norm": "original",
+      "text": [
+        "Las estrategias, planes y programas constituyen instrumentos que estructuran y organizan objetivos, recursos, plazos y responsabilidades a fin de ejecutar de forma efectiva, eficaz y oportuna la política de discapacidad. El gobierno nacional y los niveles descentralizados de gobierno, diseñan y aplican participativamente dichos instrumentos."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2021-06-05",
+      "norm": "ds-005-2021-mimp",
+      "text": [
+        "88.1 Las entidades públicas que presten bienes y servicios incorporan en sus bases de datos o registros administrativos un rubro para recoger información sobre las personas con discapacidad. Los lineamientos y orientaciones que el CONADIS dicte para la gestión de la información de las personas con discapacidad, considera como mínimo la presentación de datos desagregados, teniendo en cuenta los enfoques transversales como género, interculturalidad, curso de vida e interseccionalidad.",
+        "88.2 La información contenida en los sistemas de información o registros administrativos de los bienes y servicios que presten las entidades públicas deben ser remitidas al Consejo Nacional para la Integración de la Persona con Discapacidad, bajo responsabilidad, sujetándose a las normas contempladas en la Ley Nº 29733, Ley de Protección de Datos Personales; Decreto Legislativo Nº 1412, Decreto Legislativo que aprueba la Ley de Gobierno Digital y la Ley Nº 29733, Ley de Protección de Datos Personales.",
+        "88.3 Las entidades públicas son responsables de publicar en la Plataforma Nacional de Datos Abiertos los datos gubernamentales sistematizados y digitalizados sobre personas con discapacidad que administre o mantenga para fines de producción estadística oficial, innovación, diseño de políticas e investigación, conforme el marco legal vigente en materia de gobierno y transformación digital."
+      ],
+      "status": "replaced",
+      "heading": "Información estadística en materia de discapacidad",
+      "note": "El Decreto Supremo 005-2021-MIMP puso en este número un artículo sobre otra materia. Lo que decía sobre los planes pasó, en parte, al artículo 86.",
+      "checked": "2026-12-23"
+    }
+  ]
+}
