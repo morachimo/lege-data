@@ -1,0 +1,25 @@
+{
+  "id": "art-86",
+  "label": "Artículo 86",
+  "heading": {
+    "text": "Otros servicios de radiocomunicaciones",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "Otros servicios de radiocomunicaciones son:",
+        "1. Emisiones de frecuencia patrón y de señales horarias.",
+        "2. Radioastronomía.",
+        "3. Ayuda a la Meteorología.",
+        "4. Radiolocalización.",
+        "5. Servicio de exploración de la Tierra por satélite.",
+        "6. Cualquier otro servicio que el Ministerio clasifique como tal mediante resolución ministerial."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

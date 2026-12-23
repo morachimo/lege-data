@@ -1,0 +1,20 @@
+{
+  "id": "art-51",
+  "label": "Artículo 51",
+  "heading": {
+    "text": "Definición del servicio móvil marítimo",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "El servicio móvil marítimo es el servicio de radiocomunicación prestado entre estaciones costeras o portuarias y estaciones de barco o embarcaciones de cualquier índole y estaciones portátiles de apoyo a este servicio, con el fin de cursar comunicaciones entre éstos.",
+        "Este servicio comprende también las facilidades de radiocomunicación de embarcaciones que operan en los lagos y ríos."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

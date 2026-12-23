@@ -1,0 +1,28 @@
+{
+  "id": "art-67",
+  "label": "Artículo 67",
+  "heading": {
+    "text": "Guía de abonados",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "Es obligación de los concesionarios de servicios de telefonía fija y télex, publicar por lo menos cada dos (2) años una guía de abonados de su área de servicio. Asimismo, los concesionarios deberán publicar suplementos de guía anualmente, en los años que no corresponda publicar una guía de abonados, conteniendo los nuevos abonados y cambios de números."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2008-08-17",
+      "norm": "ds-024-2008-mtc",
+      "text": [
+        "Es obligación de los concesionarios de servicios de telefonía fija y télex, publicar por lo menos cada dos (2) años una guía de abonados de su área de servicio. Asimismo, los concesionarios deberán publicar suplementos de guía anualmente, en los años que no corresponda publicar una guía de abonados, conteniendo los nuevos abonados y cambios de números.",
+        "Están exonerados de esta obligación los operadores de telecomunicaciones de telefonía fija calificados como Operadores Rurales por el Ministerio. Tratándose de operadores de telecomunicaciones que presten servicios en áreas rurales o lugares de preferente interés social, la referida exoneración se aplicará hasta el 31 de diciembre de 2018."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

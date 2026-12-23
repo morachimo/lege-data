@@ -1,0 +1,29 @@
+{
+  "id": "art-65",
+  "label": "Artículo 65",
+  "heading": {
+    "text": "Homologación para importar, fabricar y vender equipos",
+    "official": false,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1993-05-07",
+      "norm": "original",
+      "text": [
+        "Para la importación, fabricación y venta en el país de cualquier equipo o aparato de telecomunicación es requisito estar homologado.",
+        "El Ministerio de Transportes, Comunicaciones, Vivienda y Construcción aprobará y publicará una lista de marcas y modelos homologados. La inclusión en esta lista supone el cumplimiento automático del requisito que exige este artículo. Esta lista será permanentemente actualizada de oficio o, a petición de parte."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2007-07-05",
+      "norm": "ley-28737",
+      "text": [
+        "Para la importación, fabricación y venta en el país de cualquier equipo o aparato de telecomunicaciones, a los que se refiere el artículo 63 de la presente Ley, es requisito estar homologado."
+      ],
+      "checked": "2026-12-22",
+      "note": "Los cambios de la Ley 28737 rigen desde el día siguiente a la publicación del texto único ordenado del reglamento, el 4 de julio de 2007."
+    }
+  ]
+}

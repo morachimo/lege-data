@@ -1,0 +1,24 @@
+{
+  "id": "art-91",
+  "label": "Artículo 91",
+  "heading": {
+    "text": "Servicio de exploración de la Tierra por satélite",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "El servicio de exploración de la Tierra por satélite es el servicio de radiocomunicación entre estaciones terrenas y/o plataformas de recolección de datos, y una o varias estaciones espaciales que puede incluir enlaces entre estaciones espaciales y en el que:",
+        "1. Se obtiene información de diversas fuentes que pueden estar ubicadas en cualquier lugar del mundo.",
+        "2. La información es captada mediante un conjunto de sensores, reunida y transmitida por las plataformas a los satélites para ser almacenada y retransmitida a las estaciones terrenas de recolección de datos y de allí a un centro de gestión del sistema.",
+        "3. Las plataformas de recolección de datos pueden ser fijas y/o móviles.",
+        "4. Puede incluir un sistema de localización que determine las coordenadas de las plataformas de transmisión.",
+        "5. Puede incluirse la interrogación a las plataformas y el intercambio de mensajes cortos codificados."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

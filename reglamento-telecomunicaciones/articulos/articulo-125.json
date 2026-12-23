@@ -1,0 +1,27 @@
+{
+  "id": "art-125",
+  "label": "Artículo 125",
+  "heading": {
+    "text": "Impedimentos para ser concesionarios",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "No podrán ser concesionarios las personas prohibidas de contratar con el Estado por mandato legal o de autoridad competente."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2025-03-28",
+      "norm": "ds-004-2025-mtc",
+      "text": [
+        "No podrán ser concesionarios las personas prohibidas de contratar con el Estado por mandato legal o de autoridad competente. Por normativa especial, se pueden contemplar regulaciones específicas en torno a las prohibiciones y/o impedimentos para ser concesionario."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

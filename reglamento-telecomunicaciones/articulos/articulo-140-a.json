@@ -1,0 +1,19 @@
+{
+  "id": "art-140-a",
+  "label": "Artículo 140-A",
+  "heading": {
+    "text": "Prohibiciones en la comercialización de servicios y/o tráfico",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2019-05-29",
+      "norm": "ds-015-2019-mtc",
+      "text": [
+        "Para la comercialización de servicios y/o tráfico está prohibida la utilización, como medio de transmisión, de alguna porción de espectro radioeléctrico sobre la cual alguno de los concesionarios tiene derecho de uso; lo cual incluye la compartición, cesión o cualquier otra modalidad que permita dicha utilización al comercializador, salvo en lo aplicable a los mecanismos que permiten, expresamente, el uso de bandas de frecuencias regulados por normativa específica y para la comercialización del servicio móvil por satélite y radioenlaces digitales punto a punto."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

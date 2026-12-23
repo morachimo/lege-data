@@ -1,0 +1,19 @@
+{
+  "id": "art-95",
+  "label": "Artículo 95",
+  "heading": {
+    "text": "Servicio de distribución de radiodifusión por cable",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "El servicio de distribución de radiodifusión por cable es aquel que distribuye señales de radiodifusión de multicanales a multipunto, a través de cables y/u ondas radioeléctricas, desde una o más estaciones pertenecientes a un mismo sistema de distribución, dentro del área de concesión."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

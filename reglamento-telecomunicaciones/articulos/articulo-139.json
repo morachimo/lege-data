@@ -1,0 +1,44 @@
+{
+  "id": "art-139",
+  "label": "Artículo 139",
+  "heading": {
+    "text": "Comercializadores puros",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "Son comercializadores puros aquellos que no construyen infraestructura en telecomunicaciones ni cuenten con concesión; para tal efecto, deben inscribirse en el registro de comercializadores a cargo del Ministerio. Previo al inicio de sus actividades de comercialización deberán obtener el correspondiente certificado.",
+        "Corresponde al Ministerio establecer los requisitos y procedimientos para la inscripción en el registro de comercializadores.",
+        "Asimismo, en el marco de lo dispuesto en el artículo precedente, los equipos o aparatos de telecomunicaciones que se conecten a la red pública, deberán estar previamente homologados. Asimismo, las relaciones entre los agentes que participan en esta actividad deben establecerse sobre la base de los principios de neutralidad, no discriminación y libre y leal competencia."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2019-11-09",
+      "norm": "ds-033-2019-mtc",
+      "text": [
+        "139.1 El comercializador, previo al inicio de sus actividades, obtiene un certificado de inscripción en el Registro de Comercializadores, en el cual se indica el tipo de tráfico y/o servicio a comercializar, expedido por la Dirección de Gestión Contractual de la Dirección General de Programas y Proyectos de Comunicaciones del Ministerio.",
+        "139.2 El Registro de Comercializadores contiene como mínimo la siguiente información:",
+        "1. Datos de identificación:",
+        "- Nombres y apellidos completos o razón social.",
+        "- Número de Documento Nacional de Identidad (DNI) o carné de extranjería del administrado, de ser el caso.",
+        "- Número de Registro Único de Contribuyente (RUC).",
+        "2. Domicilio real.",
+        "3. Teléfono y correo electrónico.",
+        "4. El número de asiento y partida registral, así como la oficina registral, donde se encuentre registrado el poder del representante, de ser el caso.",
+        "5. Fecha de la inscripción.",
+        "6. Número de registro.",
+        "7. Los servicios y/o tráfico a comercializar.",
+        "8. El área en la cual se desarrollan sus actividades.",
+        "139.3 Los equipos o aparatos de telecomunicaciones que se conecten a la red pública, deben estar previamente homologados.",
+        "139.4 Las relaciones entre los agentes que participan en esta actividad deben establecerse sobre la base de los principios de neutralidad, no discriminación y libre y leal competencia."
+      ],
+      "heading": "Registro de comercializadores",
+      "checked": "2026-12-22"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "art-10",
+  "label": "Artículo 10",
+  "heading": {
+    "text": "Qué son los servicios portadores",
+    "official": false,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1993-05-07",
+      "norm": "original",
+      "text": [
+        "Se considera servicios portadores a aquellos servicios de telecomunicaciones que proporcionan la capacidad necesaria para el transporte de señales que permiten la prestación de servicios finales, de difusión y de valor añadido. Estos servicios pueden ser desarrollados tanto por empresas privadas como por empresas conformantes de la actividad empresarial del Estado y requerirán de concesión expresa para su ejercicio."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

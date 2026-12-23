@@ -1,0 +1,28 @@
+{
+  "id": "art-122",
+  "label": "Artículo 122",
+  "heading": {
+    "text": "Mecanismos para el otorgamiento de concesión y asignación de espectro radioeléctrico",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "Las concesiones, así como la asignación de espectro que corresponda, se otorgarán a solicitud de parte o mediante concurso público de ofertas."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2025-03-28",
+      "norm": "ds-004-2025-mtc",
+      "text": [
+        "Las concesiones, así como la asignación de espectro que corresponda, se otorgarán a solicitud de parte o mediante concurso público de ofertas, conforme a lo dispuesto en el Subtítulo I y el Subtítulo II del presente Título, respectivamente.",
+        "El Ministerio puede contemplar mecanismos especiales para el otorgamiento de concesiones con asignación de espectro radioeléctrico, cuyos procedimientos se tramitan conforme a sus respectivos marcos sectoriales y lo establecido en la Ley y el presente Reglamento, en lo que les resulte aplicable."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

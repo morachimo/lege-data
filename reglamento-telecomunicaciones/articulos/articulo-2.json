@@ -1,0 +1,20 @@
+{
+  "id": "art-2",
+  "label": "Artículo 2",
+  "heading": {
+    "text": "Facultades del Ministerio",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "El Ministerio de Transportes y Comunicaciones está facultado para dictar los Reglamentos Específicos y demás disposiciones complementarias que resulten necesarias para el cumplimiento de la Ley de Telecomunicaciones y del presente Reglamento.",
+        "La prestación de teleservicios o servicios finales públicos de telecomunicaciones, será reglamentada por el Ministerio a propuesta de Osiptel."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

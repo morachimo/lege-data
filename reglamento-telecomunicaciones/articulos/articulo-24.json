@@ -1,0 +1,32 @@
+{
+  "id": "art-24",
+  "label": "Artículo 24",
+  "heading": {
+    "text": "Definición de servicios privados",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "Son servicios privados aquellos que han sido establecidos por una persona natural o jurídica para satisfacer, estrictamente, sus propias necesidades de comunicación dentro del territorio nacional salvo, los casos previstos en los artículos 17 y 18.",
+        "No podrá clasificarse como servicio privado aquel que es ofrecido a terceros a cambio de una contraprestación que tenga relación con el servicio, sea ésta directa o indirecta.",
+        "Los teleservicios, los servicios de difusión y los servicios de valor añadido pueden ser privados."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2008-08-17",
+      "norm": "ds-024-2008-mtc",
+      "text": [
+        "Son servicios privados aquellos que han sido establecidos por una persona natural o jurídica para satisfacer, estrictamente, sus propias necesidades de comunicaciones dentro del territorio nacional, con excepción de los casos previstos en los artículos 17 y 18 del presente Reglamento. Asimismo, se consideran servicios privados, la transmisión gratuita de voz y/o datos, puestos a disposición de los proyectos de telecomunicaciones financiados por FITEL.",
+        "La facilidad de transmisión a que se refiere el párrafo precedente, no será considerada como un servicio público de telecomunicaciones.",
+        "No podrá clasificarse como servicio privado aquel que es ofrecido a terceros a cambio de una contraprestación que tenga relación con el servicio, sea ésta directa o indirecta. Tratándose de los proyectos de telecomunicaciones financiados por el FITEL, los costos de mantenimiento, reparación u otros a ser asumidos por el adjudicatario, no serán considerados como contraprestación por el servicio.",
+        "Los teleservicios, los servicios de difusión y los servicios de valor añadido pueden ser servicios privados."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

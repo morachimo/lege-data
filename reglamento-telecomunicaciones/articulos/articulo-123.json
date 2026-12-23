@@ -1,0 +1,22 @@
+{
+  "id": "art-123",
+  "label": "Artículo 123",
+  "heading": {
+    "text": "Concurso público",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "El otorgamiento de la concesión, así como las asignaciones de espectro que correspondan, se efectuarán obligatoriamente por concurso público de ofertas cuando:",
+        "1. En una determinada localidad o área de servicio, exista restricción en la disponibilidad de frecuencias o banda de frecuencias disponible, para la prestación de un determinado servicio público de telecomunicaciones.",
+        "2. Se señale en el PNAF.",
+        "3. Se restrinja el número de concesionarios de un determinado servicio público al amparo del artículo 70 de la Ley debido a restricciones técnicas basadas en recursos escasos."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

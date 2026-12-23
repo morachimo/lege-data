@@ -1,0 +1,19 @@
+{
+  "id": "art-2",
+  "label": "Artículo 2",
+  "heading": {
+    "text": "Las telecomunicaciones son de interés nacional",
+    "official": false,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1993-05-07",
+      "norm": "original",
+      "text": [
+        "Declárese de interés nacional la modernización y desarrollo de las telecomunicaciones, dentro del marco de libre competencia. Su fomento, administración y control corresponde al Estado de acuerdo a la presente Ley."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "art-99",
+  "label": "Artículo 99",
+  "heading": {
+    "text": "Clasificación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "Son servicios de valor añadido los siguientes:",
+        "1. Facsímil en la forma de almacenamiento y retransmisión de fax.- Es el servicio de circulares de fax, el de conversión gráfico a texto y texto a formato fax.",
+        "2. Videotex.- Es el servicio interactivo que se presta por la red de telecomunicaciones y que permite la visualización de textos o gráficos por medio de un dispositivo situado en el domicilio del usuario.",
+        "3. Teletex.- Es el servicio que difunde información en forma de texto a diversos usuarios tales como noticias, información de bolsa, entre otros.",
+        "4. Teletexto.- Es el servicio que consiste en insertar información de un texto en la trama de la señal de televisión y es distribuido a través de radiodifusión.",
+        "5. Teleacción.- Es el servicio que emplea mensajes cortos y que requiere velocidades de transmisión muy bajas entre el usuario y la red de telecomunicaciones.",
+        "6. Telemando.- Es el servicio mediante el cual se actúa desde un dispositivo de control distante sobre el sistema supervisado para modificar las condiciones en que se encuentra.",
+        "7. Telealarma.- Es el servicio mediante el cual se genera una señal eléctrica hacia un dispositivo de control distante, cada vez que las condiciones del sistema supervisado se modifican, de forma que se apartan de un margen permitido.",
+        "8. Almacenamiento y retransmisión de datos.- Es el servicio que, a través de la red pública de telecomunicaciones, permite el intercambio de mensajes entre terminales de usuarios empleando medios de almacenamiento y retransmisión. Es decir, permite el intercambio en tiempo diferido de mensajes entre usuarios geográficamente dispersos.",
+        "9. Teleproceso y procesamiento de datos.- Es el servicio interactivo que a través de la red pública de telecomunicaciones permite el procesamiento de datos e intercambio de mensajes a distancia entre terminales de usuarios geográficamente dispersos.",
+        "10. Mensajería interpersonal (correo electrónico en todas sus modalidades).- Es el servicio que permite a los usuarios enviar mensajes a uno o más destinatarios y recibir mensajes a través de redes de telecomunicaciones, empleando una combinación de técnicas de almacenamiento y de retransmisión de datos, para la recuperación del mensaje por el usuario final.",
+        "Las modalidades que puede adoptar este servicio son:",
+        "a) Correo electrónico (X.400).",
+        "Es la mensajería interpersonal que usa las normas internacionales X.400 del CCITT.",
+        "b) Transmisión electrónica de documentos (EDI).",
+        "Es la mensajería interpersonal que usa las normas de comunicación EDIFACT.",
+        "c) Transferencia electrónica de fondos.",
+        "d) Correo electrónico de voz.",
+        "Es la mensajería interpersonal que a través de la digitalización, almacena la voz como archivo digital y la transfiere a otra localidad para su recepción por el destinatario.",
+        "e) Otros que determine el Ministerio.",
+        "11. Mensajería de voz.- Es el servicio de transmisión de un mensaje verbal. A petición del solicitante (abonado o no), una operadora transmite un breve mensaje ya sea llamando a uno o a varios números telefónicos a una hora determinada, ya sea respondiendo a la llamada de una persona determinada (abonado o no).",
+        "12. Servicio de consulta.- Es el servicio interactivo que proporciona la capacidad de acceder a la información almacenada en centros de bases de datos. Esta información se enviará al usuario únicamente a petición. La información puede consultarse individualmente en el momento en que debe comenzar la secuencia de información deseada, encontrándose bajo el control del usuario.",
+        "13. Servicio de conmutación de datos por paquetes.- Es el servicio que sin utilizar redes propias, fracciona de acuerdo a una secuencia o trama, las señales de datos en tamaño normalizado denominados paquetes, utilizando las normas X.25 y X.75 de la CCITT.",
+        "Este servicio puede incluir modalidades de nuevas tecnologías similares.",
+        "Queda excluido de este servicio el tráfico de voz en tiempo real.",
+        "14. Suministro de información.- Es el servicio que suministra información obtenida mediante los servicios de radiocomunicaciones.",
+        "15. Cualquier otro que el Ministerio clasifique como tal mediante resolución ministerial."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

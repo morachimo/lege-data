@@ -1,0 +1,29 @@
+{
+  "id": "art-1",
+  "label": "Artículo 1",
+  "heading": {
+    "text": "Qué regula la ley",
+    "official": false,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1993-05-07",
+      "norm": "original",
+      "text": [
+        "Las Telecomunicaciones, como vehículo de pacificación y desarrollo, en sus distintas formas y modalidades, se rigen por la presente ley, por los reglamentos que la complementan y por las disposiciones emanadas de la autoridad competente con sujeción a lo establecido en los tratados y acuerdos internacionales de Telecomunicaciones de los que el Perú es parte. Solamente quedan exceptuados de los alcances de esta norma, aquellos servicios de telecomunicaciones declarados expresamente excluidos, por esta Ley o por Decreto Supremo debidamente motivado."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2007-07-05",
+      "norm": "ley-28737",
+      "text": [
+        "Las Telecomunicaciones, como vehículo de pacificación y desarrollo, en sus distintas formas y modalidades, se rigen por la presente Ley, por los reglamentos que la complementan y por las disposiciones emanadas de la autoridad competente con sujeción a lo establecido en los tratados y acuerdos internacionales de Telecomunicaciones de los que el Perú es parte. Solamente quedan exceptuados de los alcances de esta norma, aquellos servicios de telecomunicaciones declarados expresamente excluidos por esta Ley.",
+        "El Estado promueve la convergencia de redes y servicios, facilitando la interoperabilidad de diferentes plataformas de red, así como la prestación de diversos servicios y aplicaciones sobre una misma plataforma tecnológica, reconociendo a la convergencia como un elemento fundamental para el desarrollo de la Sociedad de la Información y la integración de las diferentes regiones del país."
+      ],
+      "checked": "2026-12-22",
+      "note": "Los cambios de la Ley 28737 rigen desde el día siguiente a la publicación del texto único ordenado del reglamento, el 4 de julio de 2007."
+    }
+  ]
+}

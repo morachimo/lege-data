@@ -1,0 +1,19 @@
+{
+  "id": "art-101",
+  "label": "Artículo 101",
+  "heading": {
+    "text": "Destino de lo recaudado",
+    "official": false,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1993-05-07",
+      "norm": "original",
+      "text": [
+        "Los ingresos recaudados por concepto de derechos, tasas, canon y multas, luego de la aplicación a los fines específicos que se considera en esta Ley, serán destinados exclusivamente al desarrollo de las telecomunicaciones, al control y monitoreo del espectro radioeléctrico y a sufragar las obligaciones contraídas con los organismos internacionales de telecomunicaciones."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

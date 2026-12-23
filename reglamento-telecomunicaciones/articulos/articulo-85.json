@@ -1,0 +1,21 @@
+{
+  "id": "art-85",
+  "label": "Artículo 85",
+  "heading": {
+    "text": "Servicio de meteorología por satélite",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "El servicio de meteorología por satélite es el servicio de exploración de la tierra con fines meteorológicos a través de satélites.",
+        "SUBCAPÍTULO VI",
+        "Otros Servicios de Radiocomunicaciones"
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

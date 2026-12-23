@@ -1,0 +1,32 @@
+{
+  "id": "art-53",
+  "label": "Artículo 53",
+  "heading": {
+    "text": "Clasificación de teleservicios públicos",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "Se consideran teleservicios públicos a los siguientes:",
+        "1. Servicio telefónico.- Es el que permite a los usuarios la conversación telefónica en tiempo real, en ambos sentidos de transmisión, a través de la red de telecomunicaciones.",
+        "2. Servicio télex.- Es el que permite la comunicación interactiva de textos entre abonados mediante aparatos teleimpresores, que se comunican entre sí a través de una red télex, mediante la transmisión de datos convenientemente codificados.",
+        "3. Servicio telegráfico (telegrama).- Es el que permite la transmisión de mensajes escritos para ser entregados al destinatario.",
+        "4. Servicio de buscapersonas.-",
+        "a) En su modalidad unidireccional: Es el que permite al abonado recibir un aviso por radio por medio de un equipo radioeléctrico portátil utilizado en una determinada zona. Este aviso puede ser un mensaje verbal o una presentación visual codificada.",
+        "b) En su modalidad bidireccional: Es el que permite al abonado recibir un aviso por radio por medio de un equipo radioeléctrico portátil utilizado en una determinada zona, el mismo que puede ser un mensaje verbal o una presentación visual codificada. Adicionalmente, permite enviar un aviso de confirmación de recepción del mensaje o enviar un mensaje corto, entre otros.",
+        "5. Servicio móvil de canales múltiples de selección automática (troncalizado).- Es el que permite a los abonados cursar señales de voz y datos, individuales o de grupo, mediante el uso de canales múltiples de radiocomunicación cuya asignación se realiza en forma automática.",
+        "6. Servicio de conmutación para transmisión de datos.- Es el que utilizando una red propia permite a los abonados comunicaciones individuales en forma de datos entre equipos informáticos situados en lugares diferentes.",
+        "7. Servicio multimedios.- Es el servicio de telecomunicaciones que además brinda servicios de informática y servicios audiovisuales, convergentes en un sistema, una banda o un dispositivo, con fines de negocio, seguridad, entretenimiento, entre otros.",
+        "8. Servicio de comunicaciones personales.- Es el servicio que utilizando Sistemas de Comunicaciones Personales (PCS) permite brindar servicios de telecomunicaciones móviles que mediante un terminal asociado al abonado posibilitan comunicaciones en todo momento dentro del área de concesión.",
+        "9. Servicios móviles por satélite.- Son servicios móviles de telecomunicaciones que se brindan mediante terminales portátiles, utilizando satélites.",
+        "10. Servicio móvil de datos marítimo por satélite.- Aquel servicio de telecomunicaciones que proporciona datos, como el posicionamiento de las embarcaciones, utilizando satélites. Este servicio se prestará en las bandas atribuidas para los servicios públicos de telecomunicaciones de acuerdo al PNAF.",
+        "11. Cualquier otro que el Ministerio clasifique como tal mediante resolución ministerial."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

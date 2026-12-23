@@ -1,0 +1,24 @@
+{
+  "id": "art-21",
+  "label": "Artículo 21",
+  "heading": {
+    "text": "Clasificación general de los servicios de telecomunicaciones",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "De conformidad con el artículo 8 de la Ley, los servicios de telecomunicaciones se clasifican en:",
+        "1. Servicios portadores.",
+        "2. Teleservicios, también llamados servicios finales.",
+        "3. Servicios de difusión.",
+        "4. Servicios de valor añadido.",
+        "Para efecto del citado artículo 8 de la Ley, se entiende por red digital integrada de servicios y sistemas, a la red que mediante la aplicación de tecnologías digitales permite la integración de todos los servicios en una red única."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

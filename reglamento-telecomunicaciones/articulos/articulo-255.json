@@ -1,0 +1,23 @@
+{
+  "id": "art-255",
+  "label": "Artículo 255",
+  "heading": {
+    "text": "Tarifas del proveedor importante",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "En cumplimiento de las normas que prohiben los subsidios cruzados, tarifas discriminatorias y desigualdad de acceso, las tarifas del proveedor importante de aquellos servicios públicos de telecomunicaciones que sean ofrecidos ya sea a través de sí mismos, de sus sucursales, de sus subsidiarias o de sus divisiones, y que utilicen, a su vez, instalaciones esenciales brindadas por el mismo proveedor importante, estarán sujetas a una prueba periódica de imputación.",
+        "La prueba de imputación de un servicio público de telecomunicaciones determinado, consistirá en que la tarifa minorista cobrada por dicho proveedor importante por dicho servicio, deberá ser tal que permita al menos cubrir los costos y gastos en que incurre para su prestación más un margen razonable de utilidad, si es que es aplicable.",
+        "Para efectos de la aplicación de la prueba, los costos totales deberán clasificarse en dos grupos:",
+        "1. Los costos de las instalaciones esenciales definidas en el artículo 254 valorados de acuerdo a tarifas imputadas, las cuales deberán ser determinadas y aprobadas por Osiptel.",
+        "2. Los restantes costos incurridos para la provisión del servicio que está siendo objeto de la prueba de imputación."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

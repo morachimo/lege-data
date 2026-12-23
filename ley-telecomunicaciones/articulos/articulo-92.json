@@ -1,0 +1,25 @@
+{
+  "id": "art-92",
+  "label": "Artículo 92",
+  "heading": {
+    "text": "Multas por infracciones leves",
+    "official": false,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1993-05-07",
+      "norm": "original",
+      "text": [
+        "Las infracciones consideradas como leves, serán sancionadas con multa de 1/2 UIT y (10) UIT."
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "La Ley 27336, publicada el 5 de agosto de 2000, derogó los montos y graduaciones de multas de este texto. Las multas se rigen hoy por esa ley."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "art-170",
+  "label": "Artículo 170",
+  "heading": {
+    "text": "Alcances de la autorización",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "La autorización, salvo los servicios de canales ómnibus (banda ciudadana) y radioaficionados que por sus particulares características tienen un tratamiento especial, comprende el establecimiento, instalación, operación, explotación y el uso del espectro radioeléctrico de ser necesario.",
+        "Adicionalmente a la autorización, para la operación de servicios de radiocomunicación, se requiere previamente la expedición de la licencia correspondiente."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2019-11-09",
+      "norm": "ds-033-2019-mtc",
+      "text": [
+        "170.1 La autorización, salvo los servicios de canales ómnibus (banda ciudadana) y radioaficionados que por sus particulares características tienen un tratamiento especial, comprende el establecimiento, instalación, operación, explotación y el uso del espectro radioeléctrico de ser necesario.",
+        "170.2 Adicionalmente a la autorización, para la operación de servicios de radiocomunicación, se requiere previamente la expedición de la licencia correspondiente.",
+        "170.3 La autorización puede ser ampliada para establecer estaciones adicionales de servicios privados de telecomunicaciones, de conformidad con lo dispuesto en el artículo 173-A del Reglamento."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "art-100",
+  "label": "Artículo 100",
+  "heading": {
+    "text": "Entrega de equipos en zonas sin servicio",
+    "official": false,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1993-05-07",
+      "norm": "original",
+      "text": [
+        "Con el objeto de desarrollar servicios de telecomunicaciones en aéreas o lugares donde no se presten éstos, el Ministerio de Transportes, Comunicaciones, Vivienda y Construcción podrá donar a entidades del sector público o a personas, sin fines de lucro, que los soliciten los bienes y equipos incautados; para tal efecto deberá garantizarse el funcionamiento de los bienes y equipos al momento de expedirse la respectiva concesión o autorización."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

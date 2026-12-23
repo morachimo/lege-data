@@ -1,0 +1,29 @@
+{
+  "id": "art-68",
+  "label": "Artículo 68",
+  "heading": {
+    "text": "Precios libres en el valor añadido",
+    "official": false,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1993-05-07",
+      "norm": "original",
+      "text": [
+        "La fijación de precios por la prestación de servicios de valor añadido es libre y se regula por la oferta y la demanda."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2014-01-01",
+      "norm": "ley-30114",
+      "text": [
+        "La fijación de precios por la prestación de servicios de valor añadido es libre y se regula por la oferta y demanda. Sin embargo, en caso el OSIPTEL determine la ausencia de condiciones de competencia en la prestación de algún servicio de valor añadido, o declare la existencia de un proveedor importante, podrá establecer la regulación tarifaria en dicho servicio de valor añadido."
+      ],
+      "heading": "Precios del valor añadido y cuándo puede regularlos Osiptel",
+      "checked": "2026-12-22",
+      "note": "Rige desde el 1 de enero de 2014."
+    }
+  ]
+}

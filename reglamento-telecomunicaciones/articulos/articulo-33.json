@@ -1,0 +1,21 @@
+{
+  "id": "art-33",
+  "label": "Artículo 33",
+  "heading": {
+    "text": "Modalidades de los servicios portadores",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "Las modalidades que pueden adoptar los servicios portadores son:",
+        "1. Servicios que utilizan las redes de telecomunicaciones conmutadas para enlazar los puntos de terminación de red. Pertenecen a esta modalidad, entre otros, los servicios portadores para: servicios de conmutación de datos por paquetes, servicios de conmutación de circuitos, servicio telefónico o servicio télex.",
+        "2. Servicios que utilizan las redes de telecomunicaciones no conmutadas. Pertenecen a esta modalidad, entre otros, el servicio de arrendamiento de circuitos del tipo punto a punto y punto a multipunto."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

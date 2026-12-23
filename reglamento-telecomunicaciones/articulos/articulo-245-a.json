@@ -1,0 +1,25 @@
+{
+  "id": "art-245-a",
+  "label": "Artículo 245-A",
+  "heading": {
+    "text": "Plazo para homologar equipos con permiso de internamiento",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2010-01-06",
+      "norm": "ds-001-2010-mtc",
+      "text": [
+        "Los equipos y aparatos de telecomunicaciones que cuenten con permiso de internamiento, sin estar homologados, deberán cumplir con solicitar la respectiva homologación dentro del plazo máximo de treinta (30) días hábiles de expedido el citado permiso, incluyendo aquellos ingresados al territorio nacional para uso privado. Están exceptuados de esta obligación, aquellos equipos y/o aparatos de telecomunicaciones para los que la homologación no es exigible."
+      ],
+      "checked": "2026-12-22"
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Según el Decreto Supremo 019-2019-MTC, este artículo no se aplica a los equipos terminales móviles: no se emiten permisos de internamiento definitivo para los que no estén homologados."
+    }
+  ]
+}

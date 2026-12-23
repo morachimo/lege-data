@@ -1,0 +1,19 @@
+{
+  "id": "art-64",
+  "label": "Artículo 64",
+  "heading": {
+    "text": "Equipos de las Fuerzas Armadas",
+    "official": false,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "1993-05-07",
+      "norm": "original",
+      "text": [
+        "Los equipos y aparatos de telecomunicaciones que utilizan las Fuerzas Armadas serán determinados por el Ministerio de Defensa. Dicho ministerio debe asegurar la compatibilidad de estos equipos y aparatos cuando se interconecten a la red pública."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

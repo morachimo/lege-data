@@ -1,0 +1,19 @@
+{
+  "id": "art-89",
+  "label": "Artículo 89",
+  "heading": {
+    "text": "Servicio de ayuda a la Meteorología",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "El servicio de ayuda a la Meteorología está constituido por facilidades de radiocomunicación, destinadas a la transmisión de resultados de observaciones meteorológicas realizadas por instituciones especializadas."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "art-268",
+  "label": "Artículo 268",
+  "heading": {
+    "text": "Beneficio de pago reducido",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "Las multas que se cancelen íntegramente dentro del plazo señalado en el artículo precedente, obtendrán el beneficio de pago reducido hasta el veinte por ciento (20%) de su monto total, siempre y cuando no exista recurso impugnativo en trámite."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2019-08-04",
+      "norm": "ds-028-2019-mtc",
+      "text": [
+        "Las multas que se paguen íntegramente dentro del plazo señalado en el artículo precedente, obtienen el beneficio de pago reducido hasta el treinta por ciento (30%) de su monto total, siempre y cuando no exista recurso impugnativo en trámite."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

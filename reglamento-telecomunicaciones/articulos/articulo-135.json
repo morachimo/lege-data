@@ -1,0 +1,27 @@
+{
+  "id": "art-135",
+  "label": "Artículo 135",
+  "heading": {
+    "text": "Resolución de contrato por incumplimiento del plazo de inicio de la prestación del servicio",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "Vencido el plazo indicado conforme al artículo anterior sin haberse iniciado la prestación del servicio de telecomunicaciones concedido, se producirá de pleno derecho la resolución del contrato de concesión, y simultáneamente quedará sin efecto la correspondiente resolución que asignó el uso del espectro."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2017-03-01",
+      "norm": "ds-005-2017-mtc",
+      "text": [
+        "Vencido el plazo indicado conforme al artículo anterior sin haberse iniciado la prestación del servicio de telecomunicaciones concedido, constituye causal de resolución del contrato de concesión, en cuyo caso simultáneamente quedará sin efecto la correspondiente resolución que asignó el uso del espectro."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

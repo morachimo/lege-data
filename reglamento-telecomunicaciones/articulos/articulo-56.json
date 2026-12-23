@@ -1,0 +1,19 @@
+{
+  "id": "art-56",
+  "label": "Artículo 56",
+  "heading": {
+    "text": "Definición del servicio telefónico móvil",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "El servicio telefónico móvil es aquel que se presta a través del medio radioeléctrico en las bandas específicamente determinadas por el Ministerio, mediante terminales móviles que se pueden transportar de un lugar a otro dentro del área de servicio de la empresa operadora, la misma que se encuentra configurada en células."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

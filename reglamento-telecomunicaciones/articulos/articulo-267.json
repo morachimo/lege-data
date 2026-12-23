@@ -1,0 +1,29 @@
+{
+  "id": "art-267",
+  "label": "Artículo 267",
+  "heading": {
+    "text": "Plazo para la cancelación de las multas",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "Las multas impuestas deberán ser canceladas dentro de los treinta (30) días hábiles siguientes a su imposición, a cuyo vencimiento se procederá a la cobranza coactiva, sin perjuicio de la aplicación de los recargos que establezca el Ministerio y de los intereses compensatorios y moratorios en base a la tasa que publique la Superintendencia de Banca y Seguros aplicados sobre el monto insoluto de la multa.",
+        "Para el pago de las multas administrativas, el Ministerio podrá emitir los dispositivos que fueran necesarios a fin de dar facilidades a las personas naturales o jurídicas que se encuentren adeudando por dicho concepto.",
+        "La cobranza de las multas podrá ser encargada a terceros."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2019-08-04",
+      "norm": "ds-028-2019-mtc",
+      "text": [
+        "Las multas impuestas deben ser pagadas dentro de los treinta (30) días hábiles siguientes a la fecha en que la resolución que la impuso quedó firme o se agotó la vía administrativa, a cuyo vencimiento se procede a la cobranza coactiva. Ello, sin perjuicio de la aplicación del 15% de la tasa de interés activa promedio de mercado efectiva en moneda nacional (TAMN) publicada por la Superintendencia de Banca, Seguros y Administradoras Privadas de Fondos de Pensiones, el último día hábil del mes anterior."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "art-75",
+  "label": "Artículo 75",
+  "heading": {
+    "text": "Definición",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "El servicio de radionavegación es aquel que permite determinar la posición, velocidad, orientación, mantenimiento en ruta u otras características de una aeronave o embarcación o la obtención de información relativa a estos parámetros, empleando ondas radioeléctricas."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

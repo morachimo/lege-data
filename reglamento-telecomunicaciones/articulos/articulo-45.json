@@ -1,0 +1,19 @@
+{
+  "id": "art-45",
+  "label": "Artículo 45",
+  "heading": {
+    "text": "Definición del servicio fijo aeronáutico",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "El servicio fijo aeronáutico es aquel servicio prestado por estaciones terminales instaladas en los aeropuertos con el propósito de cursar tráfico relativo a datos de navegación aérea, preparación y seguridad de los vuelos, informe sobre cargas, pasajeros y demás informaciones relativas al servicio de aeropuertos."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

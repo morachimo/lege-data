@@ -1,0 +1,27 @@
+{
+  "id": "art-127",
+  "label": "Artículo 127",
+  "heading": {
+    "text": "Supuestos en los que no se requiere obtener permisos para la instalación y operación de equipos",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "No será necesario solicitar permisos para instalar y operar equipos de telecomunicaciones para la prestación del servicio público concedido, cuando se trate de:",
+        "1. Estaciones radioeléctricas que utilizan una banda asignada con el carácter de uso exclusivo para un área determinada.",
+        "2. Estaciones radioeléctricas terminales que se instalan en el lado del cliente. Esto comprende, entre otras, las estaciones terminales del servicio portador local en las aplicaciones punto a multipunto, las estaciones radioeléctricas punto a punto que utilicen una banda asignada con carácter exclusivo y las estaciones remotas pertenecientes a los sistemas VSAT u otras de tecnología similar.",
+        "Las aplicaciones punto a punto distintas a las señaladas en el párrafo anterior sí requerirán el otorgamiento de los permisos correspondientes.",
+        "Sin perjuicio de lo señalado, los concesionarios que se encuentren comprendidos en los alcances del numeral 1) del presente artículo, con excepción de las estaciones radioeléctricas terminales que se instalen en el lado del cliente, presentarán al Ministerio antes de instalar la estación, lo siguiente:",
+        "a) Información técnica sobre dicha estación, de acuerdo al formato aprobado por el órgano competente del Ministerio.",
+        "b) Estudio teórico de radiaciones no ionizantes, de acuerdo al formato que apruebe el órgano competente del Ministerio, de encontrarse la estación en alguno de los supuestos contemplados en el artículo 5.2 del Decreto Supremo Nº 038-2003-MTC y sus modificatorias.",
+        "Las estaciones ubicadas en las proximidades de las estaciones de control y Radiogoniometría deberán sujetarse a lo establecido en la normativa correspondiente. Asimismo, deberán cumplir con las normas técnicas de protocolos de medición, restricciones radioeléctricas en áreas de uso público y demás normas que emita el Ministerio.",
+        "Es obligación de los concesionarios el obtener de los demás organismos públicos, las autorizaciones que resulten exigibles para proceder a la instalación y construcción respectivas."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}

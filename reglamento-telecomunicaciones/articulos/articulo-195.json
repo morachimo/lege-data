@@ -1,0 +1,28 @@
+{
+  "id": "art-195",
+  "label": "Artículo 195",
+  "heading": {
+    "text": "Evaluación de la solicitud de renovación",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "La solicitud de renovación será evaluada teniendo en cuenta si el concesionario cumplió con las obligaciones derivadas del contrato de concesión, de la Ley, del Reglamento y demás normas que resulten aplicables."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2026-11-26",
+      "norm": "ds-020-2026-mtc",
+      "text": [
+        "La expresión de interés de renovación es evaluada conforme al régimen de renovación establecido en el contrato de concesión."
+      ],
+      "heading": "De la expresión de interés de renovación",
+      "checked": "2026-12-22"
+    }
+  ]
+}

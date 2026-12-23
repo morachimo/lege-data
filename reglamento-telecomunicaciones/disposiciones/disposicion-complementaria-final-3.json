@@ -1,0 +1,27 @@
+{
+  "id": "disposicion-complementaria-final-3",
+  "label": "Tercera disposición complementaria final",
+  "heading": {
+    "text": "Régimen aplicable a la normalización y homologación de equipos",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "La normalización y homologación de equipos y aparatos de telecomunicaciones se sujeta a las disposiciones del Título X de la Sección Tercera del Texto Único Ordenado del Reglamento General de la Ley de Telecomunicaciones, así como a lo establecido en el Reglamento Específico de Homologación de Equipos y Aparatos de Telecomunicaciones.",
+        "Tratándose de permisos de internamiento definitivo de equipos y/o aparatos de telecomunicaciones, éstos podrán otorgarse también a personas naturales o jurídicas que no cuenten con concesión o autorización, siempre que sean destinados para uso privado. La Dirección de Gestión publicará periódicamente en la página web del Ministerio el listado de equipos y/o aparatos que se consideren de uso privado. Si, de ser el caso, dichos equipos y/o aparatos de telecomunicaciones no estuvieran homologados, éstos pueden ser internados al país, siempre y cuando no sean instalados, utilizados o comercializados hasta que se obtenga el certificado de homologación correspondiente, caso contrario estarán sujetos a las sanciones correspondientes."
+      ],
+      "checked": "2026-12-22"
+    },
+    {
+      "from": "2016-04-11",
+      "norm": "ds-001-2016-mtc",
+      "text": [],
+      "checked": "2026-12-22",
+      "note": "Rige a los treinta días de publicado el Decreto Supremo 001-2016-MTC."
+    }
+  ]
+}

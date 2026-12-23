@@ -1,0 +1,19 @@
+{
+  "id": "art-64",
+  "label": "Artículo 64",
+  "heading": {
+    "text": "Registro de solicitudes para la instalación de líneas",
+    "official": true,
+    "checked": "2026-12-22"
+  },
+  "versions": [
+    {
+      "from": "2007-07-05",
+      "norm": "original",
+      "text": [
+        "Los operadores del servicio telefónico local, llevarán un registro de solicitudes para la instalación de líneas telefónicas por orden cronológico."
+      ],
+      "checked": "2026-12-22"
+    }
+  ]
+}
