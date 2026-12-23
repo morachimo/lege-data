@@ -1,0 +1,29 @@
+{
+  "id": "art-102",
+  "label": "Artículo 102",
+  "heading": {
+    "text": "Oficina de Control de la Magistratura",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1993-06-03",
+      "norm": "original",
+      "text": [
+        "La Oficina de Control de la Magistratura es el órgano que tiene por función investigar regularmente la conducta funcional, la idoneidad y el desempeño de los Magistrados y auxiliares jurisdiccionales del Poder Judicial.",
+        "Esta facultad no excluye la evaluación permanente que deben ejercer los órganos jurisdiccionales al conocer de los procesos en grado."
+      ]
+    },
+    {
+      "from": "2019-05-09",
+      "norm": "ley-30943",
+      "text": [
+        "102.1 La Autoridad Nacional de Control del Poder Judicial es el órgano del Poder Judicial que tiene a su cargo el control funcional de los jueces de todas las instancias y del personal auxiliar jurisdiccional del Poder Judicial, salvo el caso de los jueces supremos que es competencia exclusiva de la Junta Nacional de Justicia.",
+        "102.2 El control funcional comprende la prevención, supervisión, inspección, investigación, instauración del procedimiento disciplinario e imposición de la sanción conforme a la Ley 29277, Ley de la Carrera Judicial."
+      ],
+      "status": "replaced",
+      "heading": "Autoridad Nacional de Control del Poder Judicial"
+    }
+  ]
+}

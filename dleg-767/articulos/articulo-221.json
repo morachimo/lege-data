@@ -1,0 +1,26 @@
+{
+  "id": "art-221",
+  "label": "Artículo 221",
+  "heading": {
+    "text": "Cuadro de antigüedad",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1993-06-03",
+      "norm": "original",
+      "text": [
+        "El cuadro de antigüedad contiene la relación de Magistrados de cada grado, ordenados de acuerdo a la fecha de ingreso en la carrera judicial.",
+        "El cómputo se hace a partir de la fecha de juramento al cargo.",
+        "La precedencia de los Magistrados depende de la antigüedad en el grado al que pertenecen. Si dos o más Magistrados han tomado posesión del cargo en la misma fecha, precede el que haya desempeñado durante mayor tiempo el cargo judicial anterior como titular o provisional, en el mismo cargo. En su defecto, el que tenga más tiempo como Abogado."
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Entre 1996 y 2000, durante la reorganización del Poder Judicial, este artículo estuvo suspendido en distintos momentos (Leyes 26695 y 27009), mientras gobernaba una Comisión Ejecutiva. La Ley 27367 desactivó esa comisión en noviembre de 2000."
+    }
+  ]
+}

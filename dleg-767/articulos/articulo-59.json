@@ -1,0 +1,26 @@
+{
+  "id": "art-59",
+  "label": "Artículo 59",
+  "heading": {
+    "text": "Apelación de Resoluciones",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1993-06-03",
+      "norm": "original",
+      "text": [
+        "Las resoluciones de Juzgados de Paz Letrados y Juzgados de Paz, son conocidas en grado de apelación por los respectivos Juzgados Especializados o Mixtos."
+      ]
+    },
+    {
+      "from": "2004-12-29",
+      "norm": "ley-28434",
+      "text": [
+        "Las resoluciones de los Juzgados de Paz son conocidas en grado de apelación por el Juez de Paz Letrado. Las emitidas por este último, por los Juzgados Especializados o Mixtos.",
+        "Las resoluciones emitidas por los Juzgados de Paz serán examinadas tomando en cuenta también las particularidades culturales y sociales, así como el criterio de justicia del Juez de Paz."
+      ]
+    }
+  ]
+}

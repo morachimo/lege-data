@@ -1,0 +1,26 @@
+{
+  "id": "art-290",
+  "label": "Artículo 290",
+  "heading": {
+    "text": "Presentación de escritos",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1993-06-03",
+      "norm": "original",
+      "text": [
+        "En los procesos, sin necesidad de la intervención de su cliente, el abogado puede presentar, suscribir y ofrecer todo tipo de escritos, con excepción de aquellos para los que se requiere poder especial con arreglo a ley."
+      ]
+    },
+    {
+      "from": "1996-06-21",
+      "norm": "ley-26624",
+      "text": [
+        "En los procesos, sin necesidad de la intervención de su cliente, el abogado puede presentar, suscribir y ofrecer todo tipo de escritos, con excepción de aquellos para los que se requiere poder especial con arreglo a ley.",
+        "El abogado no requiere poder especial para interponer medios impugnatorios, en representación de su cliente."
+      ]
+    }
+  ]
+}

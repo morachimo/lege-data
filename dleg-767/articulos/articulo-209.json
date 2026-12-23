@@ -1,0 +1,24 @@
+{
+  "id": "art-209",
+  "label": "Artículo 209",
+  "heading": {
+    "text": "Multa",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1993-06-03",
+      "norm": "original",
+      "text": [
+        "La multa se aplica en caso de negligencia inexcusable o cuando se hayan impuesto dos medidas de apercibimiento en el Año Judicial. Se impone por el superior inmediato y se ejecuta por la Dirección General de Administración."
+      ]
+    },
+    {
+      "from": "2009-05-06",
+      "norm": "ley-29277",
+      "text": [],
+      "note": "La Ley 29277 derogó este artículo."
+    }
+  ]
+}

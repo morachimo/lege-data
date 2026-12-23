@@ -1,0 +1,21 @@
+{
+  "id": "art-155-e",
+  "label": "Artículo 155-E",
+  "heading": {
+    "text": "Notificaciones por cédula",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2014-07-13",
+      "norm": "ley-30229",
+      "text": [
+        "Sin perjuicio de la notificación electrónica, las siguientes resoluciones judiciales deben ser notificadas solo mediante cédula:",
+        "1. La que contenga el emplazamiento de la demanda, la declaración de rebeldía y la medida cautelar.",
+        "2. La sentencia o auto que pone fin al proceso en cualquier instancia.",
+        "La resolución notificada por cédula surte efecto desde el día siguiente de notificada."
+      ]
+    }
+  ]
+}

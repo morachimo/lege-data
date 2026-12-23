@@ -1,0 +1,28 @@
+{
+  "id": "art-31",
+  "label": "Artículo 31",
+  "heading": {
+    "text": "Instancia de fallo",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1993-06-03",
+      "norm": "original",
+      "text": [
+        "La Corte Suprema conoce como órgano de instancia de fallo los siguientes procesos:",
+        "a) Los iniciados en las Cortes Superiores;",
+        "b) Los de materia constitucional;",
+        "c) Los originados en la propia Corte Suprema; y,",
+        "d) Los demás que señala la ley."
+      ]
+    },
+    {
+      "from": "2009-11-28",
+      "norm": "ley-29364",
+      "text": [],
+      "note": "La Ley 29364 derogó este artículo."
+    }
+  ]
+}

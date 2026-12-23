@@ -1,0 +1,27 @@
+{
+  "id": "art-219",
+  "label": "Artículo 219",
+  "heading": {
+    "text": "Cuadro de méritos y antigüedad",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1993-06-03",
+      "norm": "original",
+      "text": [
+        "El Consejo Ejecutivo del Poder Judicial, organiza el cuadro de antigüedad de Vocales Supremos y el de méritos y antigüedad de los Vocales Superiores, y los actualiza permanentemente.",
+        "Los Consejos Ejecutivos Distritales y las Cortes Superiores en su caso, hacen lo propio con los Magistrados que les conciernen."
+      ]
+    },
+    {
+      "from": "2009-05-06",
+      "norm": "ley-29277",
+      "text": [
+        "El Consejo Ejecutivo del Poder Judicial, organiza el cuadro de antigüedad de Jueces Supremos y Jueces Superiores, y los actualiza permanentemente.",
+        "Los Consejos Ejecutivos Distritales y las Cortes Superiores, en su caso, hacen lo propio con los Jueces Especializados o Mixtos y los Jueces de Paz Letrados."
+      ]
+    }
+  ]
+}

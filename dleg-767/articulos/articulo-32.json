@@ -1,0 +1,39 @@
+{
+  "id": "art-32",
+  "label": "Artículo 32",
+  "heading": {
+    "text": "Casación",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1993-06-03",
+      "norm": "original",
+      "text": [
+        "La Corte Suprema conoce de los procesos en vía de casación con arreglo a lo establecido en la ley procesal respectiva."
+      ]
+    },
+    {
+      "from": "1999-07-12",
+      "norm": "ley-27155",
+      "text": [
+        "La Corte Suprema conoce de los procesos en vía de casación con arreglo a lo establecido en la ley procesal respectiva.",
+        "Conoce igualmente en vía de casación, las sentencias expedidas por las Salas de Familia en cualquier materia de su competencia e independientemente de la Ley que norme el proceso respectivo. En cualquier caso, el recurso debe reunir los requisitos de forma y fondo establecidos por el Código Procesal Civil."
+      ]
+    },
+    {
+      "from": "2009-05-29",
+      "norm": "ley-29364",
+      "text": [
+        "La Corte Suprema conoce:",
+        "a) De los recursos de casación con arreglo a la ley procesal respectiva;",
+        "b) de las contiendas de competencia entre jueces de distritos judiciales distintos;",
+        "c) de las consultas cuando un órgano jurisdiccional resuelve ejerciendo el control difuso;",
+        "d) de las apelaciones previstas en el segundo párrafo del artículo 292 cuando la sanción es impuesta por una sala superior; y,",
+        "e) de la apelación y la consulta prevista en los artículos 93 y 95 del Código Procesal Constitucional, respectivamente."
+      ],
+      "heading": "Competencia"
+    }
+  ]
+}

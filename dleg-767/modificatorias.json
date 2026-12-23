@@ -1,0 +1,326 @@
+{
+  "original": {
+    "kind": "decreto-supremo",
+    "label": "Texto original",
+    "title": "Texto único ordenado de 1993",
+    "published": "1993-06-02"
+  },
+  "ley-26270": {
+    "kind": "ley-reforma",
+    "label": "Ley 26270",
+    "title": "Apertura del año judicial",
+    "published": "1994-01-01"
+  },
+  "ley-26373": {
+    "kind": "ley-reforma",
+    "label": "Ley 26373",
+    "title": "Elección del presidente de la Corte Suprema y gobierno judicial",
+    "published": "1994-10-26"
+  },
+  "ley-26397": {
+    "kind": "ley-reforma",
+    "label": "Ley 26397",
+    "title": "Consejo Nacional de la Magistratura",
+    "published": "1994-12-07"
+  },
+  "ley-26567": {
+    "kind": "ley-reforma",
+    "label": "Ley 26567",
+    "title": "Incompatibilidades por parentesco",
+    "published": "1995-12-31"
+  },
+  "ley-26586": {
+    "kind": "ley-reforma",
+    "label": "Ley 26586",
+    "title": "Personal del Poder Judicial",
+    "published": "1996-04-11"
+  },
+  "ley-26623": {
+    "kind": "ley-reforma",
+    "label": "Ley 26623",
+    "title": "Reorganización del Poder Judicial",
+    "published": "1996-06-19"
+  },
+  "ley-26624": {
+    "kind": "ley-reforma",
+    "label": "Ley 26624",
+    "title": "Presentación de escritos sin firma del cliente",
+    "published": "1996-06-20"
+  },
+  "ley-26636": {
+    "kind": "ley-reforma",
+    "label": "Ley 26636",
+    "title": "Ley Procesal del Trabajo",
+    "published": "1996-06-24"
+  },
+  "ley-26640": {
+    "kind": "ley-reforma",
+    "label": "Ley 26640",
+    "title": "Juramento de magistrados",
+    "published": "1996-06-26"
+  },
+  "ley-26695": {
+    "kind": "ley-reforma",
+    "label": "Ley 26695",
+    "title": "Salas de la Corte Suprema y reorganización",
+    "published": "1996-12-03"
+  },
+  "ley-26717": {
+    "kind": "ley-reforma",
+    "label": "Ley 26717",
+    "title": "Tiempos de ejercicio para ser magistrado",
+    "published": "1996-12-27"
+  },
+  "ley-26722": {
+    "kind": "ley-reforma",
+    "label": "Ley 26722",
+    "title": "Vocales y jueces provisionales",
+    "published": "1996-12-28"
+  },
+  "ley-26765": {
+    "kind": "ley-reforma",
+    "label": "Ley 26765",
+    "title": "Requisitos del juez de familia",
+    "published": "1997-04-08"
+  },
+  "ley-26766": {
+    "kind": "ley-reforma",
+    "label": "Ley 26766",
+    "title": "Incompatibilidades por parentesco",
+    "published": "1997-04-08"
+  },
+  "ley-26819": {
+    "kind": "ley-reforma",
+    "label": "Ley 26819",
+    "title": "Juzgados de familia",
+    "published": "1997-06-25"
+  },
+  "ley-26846": {
+    "kind": "ley-reforma",
+    "label": "Ley 26846",
+    "title": "Gratuidad de la justicia y tasas",
+    "published": "1997-07-27"
+  },
+  "ley-26898": {
+    "kind": "ley-reforma",
+    "label": "Ley 26898",
+    "title": "Composición de la Corte Suprema",
+    "published": "1997-12-15"
+  },
+  "ley-26966": {
+    "kind": "ley-reforma",
+    "label": "Ley 26966",
+    "title": "Gratuidad en procesos laborales y previsionales",
+    "published": "1998-06-23"
+  },
+  "ley-27019": {
+    "kind": "ley-reforma",
+    "label": "Ley 27019",
+    "title": "Servicio de defensa de oficio",
+    "published": "1998-12-23"
+  },
+  "ley-27020": {
+    "kind": "ley-reforma",
+    "label": "Ley 27020",
+    "title": "Requisitos para patrocinar",
+    "published": "1998-12-23"
+  },
+  "ley-27155": {
+    "kind": "ley-reforma",
+    "label": "Ley 27155",
+    "title": "Competencia en materia de familia",
+    "published": "1999-07-11"
+  },
+  "ley-27197": {
+    "kind": "ley-reforma",
+    "label": "Ley 27197",
+    "title": "Prohibiciones de los magistrados",
+    "published": "1999-11-08"
+  },
+  "ley-27231": {
+    "kind": "ley-reforma",
+    "label": "Ley 27231",
+    "title": "Entidades exoneradas de tasas",
+    "published": "1999-12-17"
+  },
+  "ley-27242": {
+    "kind": "ley-reforma",
+    "label": "Ley 27242",
+    "title": "Competencia en materia laboral",
+    "published": "1999-12-24"
+  },
+  "ley-27327": {
+    "kind": "ley-reforma",
+    "label": "Ley 27327",
+    "title": "Gratuidad en procesos laborales",
+    "published": "2000-07-25"
+  },
+  "ley-27362": {
+    "kind": "ley-reforma",
+    "label": "Ley 27362",
+    "title": "Composición y gobierno de la Corte Suprema",
+    "published": "2000-10-31"
+  },
+  "ley-27465": {
+    "kind": "ley-reforma",
+    "label": "Ley 27465",
+    "title": "Órganos de gobierno del Poder Judicial",
+    "published": "2001-05-30"
+  },
+  "ley-27536": {
+    "kind": "ley-reforma",
+    "label": "Ley 27536",
+    "title": "Funciones de control y del Consejo Ejecutivo",
+    "published": "2001-10-23"
+  },
+  "ley-27539": {
+    "kind": "ley-reforma",
+    "label": "Ley 27539",
+    "title": "Jueces de paz",
+    "published": "2001-10-25"
+  },
+  "ley-28149": {
+    "kind": "ley-reforma",
+    "label": "Ley 28149",
+    "title": "Oficina de Control de la Magistratura",
+    "published": "2004-01-06"
+  },
+  "ley-28219": {
+    "kind": "ley-reforma",
+    "label": "Ley 28219",
+    "title": "Prohibiciones y ausencias de los magistrados",
+    "published": "2004-05-07"
+  },
+  "ley-28367": {
+    "kind": "ley-reforma",
+    "label": "Ley 28367",
+    "title": "Magistrados provisionales",
+    "published": "2004-10-28"
+  },
+  "ley-28434": {
+    "kind": "ley-reforma",
+    "label": "Ley 28434",
+    "title": "Juzgados de paz letrados y juzgados de paz",
+    "published": "2004-12-28"
+  },
+  "ley-28439": {
+    "kind": "ley-reforma",
+    "label": "Ley 28439",
+    "title": "Procesos de alimentos",
+    "published": "2004-12-28"
+  },
+  "ley-28457": {
+    "kind": "ley-reforma",
+    "label": "Ley 28457",
+    "title": "Filiación extramatrimonial",
+    "published": "2005-01-08"
+  },
+  "ley-28490": {
+    "kind": "ley-reforma",
+    "label": "Ley 28490",
+    "title": "Motivación de las resoluciones",
+    "published": "2005-04-12"
+  },
+  "ley-28664": {
+    "kind": "ley-reforma",
+    "label": "Ley 28664",
+    "title": "Sistema de Inteligencia Nacional",
+    "published": "2006-01-04"
+  },
+  "ley-28665": {
+    "kind": "ley-reforma",
+    "label": "Ley 28665",
+    "title": "Justicia militar policial",
+    "published": "2006-01-07"
+  },
+  "stc-00004-2006": {
+    "kind": "sentencia-tc",
+    "label": "STC 0004-2006-PI/TC",
+    "title": "Sentencia sobre la justicia militar policial",
+    "published": "2006-04-21"
+  },
+  "ley-28901": {
+    "kind": "ley-reforma",
+    "label": "Ley 28901",
+    "title": "Remuneración de los magistrados",
+    "published": "2006-11-10"
+  },
+  "ley-28924": {
+    "kind": "ley-reforma",
+    "label": "Ley 28924",
+    "title": "Policía judicial",
+    "published": "2006-12-08"
+  },
+  "ley-29277": {
+    "kind": "ley-reforma",
+    "label": "Ley 29277",
+    "title": "Ley de la Carrera Judicial",
+    "published": "2008-11-07"
+  },
+  "ley-29364": {
+    "kind": "ley-reforma",
+    "label": "Ley 29364",
+    "title": "Recurso de casación",
+    "published": "2009-05-28"
+  },
+  "ley-29391": {
+    "kind": "ley-reforma",
+    "label": "Ley 29391",
+    "title": "Juzgados de tránsito y seguridad vial",
+    "published": "2009-08-01"
+  },
+  "ley-29497": {
+    "kind": "ley-reforma",
+    "label": "Ley 29497",
+    "title": "Nueva Ley Procesal del Trabajo",
+    "published": "2010-01-15"
+  },
+  "ley-29755": {
+    "kind": "ley-reforma",
+    "label": "Ley 29755",
+    "title": "Composición de la Corte Suprema y del Consejo Ejecutivo",
+    "published": "2011-07-16"
+  },
+  "ley-29824": {
+    "kind": "ley-reforma",
+    "label": "Ley 29824",
+    "title": "Ley de Justicia de Paz",
+    "published": "2012-01-03"
+  },
+  "ley-30125": {
+    "kind": "ley-reforma",
+    "label": "Ley 30125",
+    "title": "Haberes de los jueces",
+    "published": "2013-12-13"
+  },
+  "ley-30229": {
+    "kind": "ley-reforma",
+    "label": "Ley 30229",
+    "title": "Notificación electrónica",
+    "published": "2014-07-12"
+  },
+  "ley-30372": {
+    "kind": "ley-reforma",
+    "label": "Ley 30372",
+    "title": "Bonificación de los jueces (presupuesto 2016)",
+    "published": "2015-12-06"
+  },
+  "ley-30943": {
+    "kind": "ley-reforma",
+    "label": "Ley 30943",
+    "title": "Autoridad Nacional de Control del Poder Judicial",
+    "published": "2019-05-08"
+  },
+  "ley-31281": {
+    "kind": "ley-reforma",
+    "label": "Ley 31281",
+    "title": "Votos en las salas superiores en materia laboral",
+    "published": "2021-07-16"
+  },
+  "ley-31591": {
+    "kind": "ley-reforma",
+    "label": "Ley 31591",
+    "title": "Plenos jurisdiccionales y votos conformes",
+    "published": "2022-10-26"
+  }
+}

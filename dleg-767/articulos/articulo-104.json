@@ -1,0 +1,36 @@
+{
+  "id": "art-104",
+  "label": "Artículo 104",
+  "heading": {
+    "text": "Oficina Central. Competencia territorial",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1993-06-03",
+      "norm": "original",
+      "text": [
+        "La Oficina del Control de la Magistratura del Poder Judicial está constituída por una Oficina Central con sede en Lima, cuya competencia abarca todo el territorio de la República.",
+        "El Consejo Ejecutivo del Poder Judicial puede crear Oficinas descentralizadas de Control de la Magistratura, que abarcan uno o más Distritos Judiciales, fijando su ámbito de competencia así como sus facultades de sanción."
+      ]
+    },
+    {
+      "from": "2004-01-07",
+      "norm": "ley-28149",
+      "text": [
+        "La Oficina de Control de la Magistratura del Poder Judicial está constituida por una Oficina Central con sede en Lima, cuya competencia abarca todo el territorio de la República. El Consejo Ejecutivo del Poder Judicial puede crear Oficinas Desconcentradas de Control de la Magistratura que abarquen uno o más Distritos Judiciales, fijando su composición y ámbito de competencia, así como sus facultades de sanción.",
+        "Estas Oficinas contarán con representantes del Colegio o Colegios de Abogados del distrito o distritos judiciales y de las Facultades de Derecho del mismo ámbito territorial, elegidos de conformidad con lo establecido en el reglamento de la presente Ley, por el plazo improrrogable de dos (2) años."
+      ]
+    },
+    {
+      "from": "2019-05-09",
+      "norm": "ley-30943",
+      "text": [
+        "104.1 La Autoridad Nacional de Control del Poder Judicial está constituida por una oficina central con sede en Lima, cuya jurisdicción abarca el territorio de la República, por oficinas descentralizadas y por módulos itinerantes dependientes de las oficinas descentralizadas o, cuando las circunstancias lo ameriten, de la propia oficina central.",
+        "104.2 El Consejo Ejecutivo del Poder Judicial, a solicitud motivada del jefe de la Autoridad Nacional de Control del Poder Judicial, crea oficinas descentralizadas o módulos itinerantes que abarquen uno o más distritos judiciales, o circunscripciones más pequeñas, debidamente justificadas."
+      ],
+      "heading": "Organización territorial"
+    }
+  ]
+}

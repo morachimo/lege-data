@@ -1,0 +1,20 @@
+{
+  "id": "art-155-a",
+  "label": "Artículo 155-A",
+  "heading": {
+    "text": "Notificación electrónica",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2014-07-13",
+      "norm": "ley-30229",
+      "text": [
+        "La notificación electrónica es un medio alternativo a la notificación por cédula y se deriva a casilla electrónica de manera obligatoria en todos los procesos contenciosos y no contenciosos tramitados ante los órganos jurisdiccionales del Poder Judicial.",
+        "La notificación electrónica debe contar con firma digital y debe ser utilizada en el marco de la Ley 27269, Ley de Firmas y Certificados Digitales, su reglamento, así como la normativa relacionada."
+      ],
+      "note": "La notificación electrónica se fue aplicando por distritos judiciales, según el calendario del Consejo Ejecutivo del Poder Judicial."
+    }
+  ]
+}

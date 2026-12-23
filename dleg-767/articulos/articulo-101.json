@@ -1,0 +1,24 @@
+{
+  "id": "art-101",
+  "label": "Artículo 101",
+  "heading": {
+    "text": "Quórum",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1993-06-03",
+      "norm": "original",
+      "text": [
+        "La Junta se constituye válidamente para tomar acuerdos cuando asisten la mitad más uno de sus miembros, adoptándose los acuerdos por mayoría simple."
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Entre 1996 y 2000, durante la reorganización del Poder Judicial, este artículo estuvo suspendido en distintos momentos (Leyes 26623 y 27009), mientras gobernaba una Comisión Ejecutiva. La Ley 27367 desactivó esa comisión en noviembre de 2000."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "art-282",
+  "label": "Artículo 282",
+  "heading": {
+    "text": "Policía Judicial",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1993-06-03",
+      "norm": "original",
+      "text": [
+        "La Policía Judicial tiene por función realizar las citaciones y detenciones dispuestas por el Poder Judicial, para la comparecencia de los imputados, acusados, testigos y peritos, así como practicar las diligencias propias de sus funciones."
+      ]
+    },
+    {
+      "from": "2007-06-06",
+      "norm": "ley-28924",
+      "text": [
+        "La Policía Judicial tiene por función realizar las notificaciones dispuestas por el Poder Judicial que contengan un mandato de detención o una citación que implique la inmediata conducción compulsiva del imputado, testigos, peritos e intérpretes; así como practicar las diligencias propias de sus funciones."
+      ]
+    }
+  ]
+}

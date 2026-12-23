@@ -1,0 +1,24 @@
+{
+  "id": "art-225",
+  "label": "Artículo 225",
+  "heading": {
+    "text": "Ascenso",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1993-06-03",
+      "norm": "original",
+      "text": [
+        "El ascenso es desde el cargo judicial en el que se desempeñó el postulante, al inmediato superior."
+      ]
+    },
+    {
+      "from": "2009-05-06",
+      "norm": "ley-29277",
+      "text": [],
+      "note": "La Ley 29277 derogó este artículo."
+    }
+  ]
+}
