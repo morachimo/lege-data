@@ -1,0 +1,43 @@
+{
+  "id": "art-52",
+  "label": "Artículo 52",
+  "heading": {
+    "text": "Incremento patrimonial no justificado",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "2004-12-09",
+      "norm": "original",
+      "text": [
+        "Se presume que los incrementos patrimoniales cuyo origen no pueda ser justificado por el deudor tributario, constituyen renta neta no declarada por éste.",
+        "Los incrementos patrimoniales no podrán ser justificados con:",
+        "a) Donaciones recibidas u otras liberalidades que no consten en escritura pública o en otro documento fehaciente.",
+        "b) Utilidades derivadas de actividades ilícitas.",
+        "c) El ingreso al país de moneda extranjera cuyo origen no esté debidamente sustentado.",
+        "d) Los ingresos percibidos que estuvieran a disposición del deudor tributario pero que no los hubiera dispuesto ni cobrado, así como los saldos disponibles en cuentas de entidades del sistema financiero nacional o del extranjero que no hayan sido retirados.",
+        "e) Otros ingresos, entre ellos, los provenientes de préstamos que no reúnan las condiciones que señale el reglamento."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2023-01-01",
+      "norm": "dleg-1527",
+      "text": [
+        "Se presume que los incrementos patrimoniales cuyo origen no pueda ser justificado por el deudor tributario, constituyen renta neta no declarada por éste.",
+        "Los incrementos patrimoniales no podrán ser justificados con:",
+        "a) Donaciones recibidas u otras liberalidades que no consten en:",
+        "1) escritura pública, tratándose de la donación de bienes inmuebles o muebles, cuya transferencia requiera de dicho instrumento, según las normas de la materia,",
+        "2) documento de fecha cierta, tratándose de la donación de bienes muebles distintos a los señalados en el numeral 1), o",
+        "3) documento que acredite de manera fehaciente:",
+        "(i) la donación recibida, tratándose de bienes muebles previstos en el numeral 2) y que hayan sido recibidos con ocasión de bodas o acontecimientos similares o cuyo valor no supere el 25% de la UIT, o",
+        "(ii) la liberalidad recibida. En los casos que para su constitución o formalización se requiera de una escritura pública o documento de fecha cierta, según las normas sobre la materia, la liberalidad no podrá ser sustentada con documento que no cumplan con dicha formalidad.",
+        "b) Utilidades derivadas de actividades ilícitas.",
+        "c) El ingreso al país de moneda extranjera cuyo origen no esté debidamente sustentado.",
+        "d) Los ingresos percibidos que estuvieran a disposición del deudor tributario pero que no los hubiera dispuesto ni cobrado, así como los saldos disponibles en cuentas de entidades del sistema financiero nacional o del extranjero que no hayan sido retirados.",
+        "e) Otros ingresos, entre ellos, los provenientes de préstamos que no reúnan las condiciones que señale el reglamento."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

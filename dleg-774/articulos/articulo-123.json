@@ -1,0 +1,27 @@
+{
+  "id": "art-123",
+  "label": "Artículo 123",
+  "heading": {
+    "text": "Rentas de otras categorías",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2004-12-09",
+      "norm": "original",
+      "text": [
+        "En caso que los sujetos del presente Régimen perciban adicionalmente a las rentas de tercera categoría, ingresos de cualquier otra categoría, estos últimos se regirán de acuerdo a las normas del Régimen General del Impuesto a la Renta."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2007-01-01",
+      "norm": "dleg-968",
+      "text": [
+        "Si los sujetos del presente Régimen perciben adicionalmente a las rentas de tercera categoría, ingresos de cualquier otra categoría, estos últimos se regirán de acuerdo a las normas del Régimen General del Impuesto a la Renta."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

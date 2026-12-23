@@ -1,0 +1,19 @@
+{
+  "id": "art-40",
+  "label": "Artículo 40",
+  "heading": {
+    "text": "Depreciación de los demás bienes",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "2004-12-09",
+      "norm": "original",
+      "text": [
+        "Los demás bienes afectados a la producción de rentas gravadas se depreciarán aplicando, sobre su valor, el porcentaje que al efecto establezca el reglamento.",
+        "En ningún caso se podrá autorizar porcentajes de depreciación mayores a los contemplados en dicho reglamento."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

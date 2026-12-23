@@ -1,0 +1,24 @@
+{
+  "id": "art-115",
+  "label": "Artículo 115",
+  "heading": {
+    "text": "Rentas pasivas no atribuibles",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2013-01-01",
+      "norm": "dleg-1120",
+      "text": [
+        "No se efectuará la atribución a que se refiere el artículo 113 de esta ley de las siguientes rentas pasivas:",
+        "1. Las que sean de fuente peruana, salvo las previstas en el numeral 9 del artículo 114 de esta ley.",
+        "2. Las que hubiesen sido gravadas con un Impuesto a la Renta en un país o territorio distinto a aquél en el que la entidad controlada no domiciliada esté constituida o establecida, o sea residente o domiciliada, con una tasa superior al setenta y cinco por ciento (75%) del Impuesto a la Renta que correspondería en el Perú sobre las rentas de la misma naturaleza.",
+        "3. Las obtenidas por una entidad controlada no domiciliada en un ejercicio gravable -según lo establecido en el segundo párrafo del inciso a) del numeral 1 del artículo113 de esta ley- cuando:",
+        "a) El total de las rentas netas pasivas de dicha entidad no excedan de cinco (5) UIT. Para determinar este monto, se excluirán las rentas pasivas que se encuentren en los supuestos de los numerales 1 ó 2 de este artículo.",
+        "b) Los ingresos que califican como rentas pasivas son iguales o menores al veinte por ciento (20%) del total de los ingresos de la entidad controlada no domiciliada."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

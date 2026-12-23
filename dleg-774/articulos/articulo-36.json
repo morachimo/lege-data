@@ -1,0 +1,56 @@
+{
+  "id": "art-36",
+  "label": "Artículo 36",
+  "heading": {
+    "text": "Renta neta de primera y segunda categoría",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "2004-12-09",
+      "norm": "original",
+      "text": [
+        "Para establecer la renta neta de la segunda categoría, se deducirá por todo concepto el diez por ciento (10%) del total de la renta bruta. Dicha regla no es aplicable para las rentas de segunda categoría comprendidas en el inciso i) del Artículo 24.",
+        "Las pérdidas de capital originadas en la enajenación de inmuebles seguirán el tratamiento previsto en el Artículo 49 de la presente ley, salvo en los siguientes casos en los cuales no existirá reconocimiento de pérdidas:",
+        "1) Si la enajenación se realiza con partes vinculadas con el contribuyente o a través de un tercero cuyo propósito sea encubrir una operación entre personas vinculadas.",
+        "2) Cuando se produzca la readquisición, en cualquier modalidad, del inmueble materia de enajenación."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2009-01-01",
+      "norm": "dleg-972",
+      "text": [
+        "Para establecer la renta neta de la primera y segunda categoría, se deducirá por todo concepto el veinte por ciento (20%) del total de la renta bruta. Dicha deducción no es aplicable para las rentas de segunda categoría comprendidas en el inciso i) del Artículo 24."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2010-01-01",
+      "norm": "ley-29492",
+      "text": [
+        "Para establecer la renta neta de la primera y segunda categoría, se deducirá por todo concepto el veinte por ciento (20%) del total de la renta bruta. Dicha deducción no es aplicable para las rentas de segunda categoría comprendidas en el inciso i) del Artículo 24.",
+        "Las pérdidas de capital originadas en la enajenación de los bienes a que se refiere el inciso a) del artículo 2 de esta Ley se compensarán contra la renta neta anual originada por la enajenación de los bienes antes mencionados. Las referidas pérdidas se compensarán en el ejercicio y no podrán utilizarse en los ejercicios siguientes."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2013-01-01",
+      "norm": "dleg-1112",
+      "text": [
+        "Para establecer la renta neta de la primera y segunda categoría, se deducirá por todo concepto el veinte por ciento (20%) del total de la renta bruta. Dicha deducción no es aplicable para las rentas de segunda categoría comprendidas en el inciso i) del Artículo 24.",
+        "Las pérdidas de capital originadas en la enajenación de los bienes a que se refiere el inciso a) del artículo 2 de esta Ley se compensarán contra la renta neta anual originada por la enajenación de los bienes antes mencionados. Las referidas pérdidas se compensarán en el ejercicio y no podrán utilizarse en los ejercicios siguientes.",
+        "No será deducible la pérdida de capital originada en la enajenación de valores mobiliarios cuando:",
+        "1. Al momento de la enajenación o con posterioridad a ella, en un plazo que no exceda los treinta (30) días calendario, se produzca la adquisición de valores mobiliarios del mismo tipo que los enajenados u opciones de compra sobre los mismos.",
+        "2. Con anterioridad a la enajenación, en un plazo que no exceda los treinta (30) días calendario, se produzca la adquisición de valores mobiliarios del mismo tipo que los enajenados, o de opciones de compra sobre los mismos. Lo previsto en este numeral no se aplicará si, luego de la enajenación, el enajenante no mantiene ningún valor mobiliario del mismo tipo en propiedad. No obstante, se aplicará lo dispuesto en el numeral 1 de producirse una posterior adquisición.",
+        "Para la determinación de la pérdida de capital no deducible conforme a lo previsto en el párrafo anterior, se tendrá en cuenta lo siguiente:",
+        "a) Si se hubiese adquirido valores mobiliarios u opciones de compra en un número inferior a los valores mobiliarios enajenados, la pérdida de capital no deducible será la que corresponda a la enajenación de valores mobiliarios en un número igual al de los valores mobiliarios adquiridos y/o cuya opción de compra hubiera sido adquirida.",
+        "b) Si la enajenación de valores mobiliarios del mismo tipo se realizó en diversas oportunidades, se deberá determinar la deducibilidad de las pérdidas de capital en el orden en que se hubiesen generado.",
+        "Para tal efecto, respecto de cada enajenación se deberá considerar únicamente las adquisiciones realizadas hasta treinta (30) días calendario antes o después de la enajenación, empezando por las adquisiciones más antiguas, sin incluir los valores mobiliarios adquiridos ni las opciones de compra que hubiesen dado lugar a la no deducibilidad de otras pérdidas de capital.",
+        "c) Se entenderá por valores mobiliarios del mismo tipo a aquellos que otorguen iguales derechos y que correspondan al mismo emisor.",
+        "No se encuentran comprendidas en los dos párrafos anteriores las pérdidas de capital generadas a través de los fondos mutuos de inversión en valores, fondos de inversión, fondos de pensiones, y fideicomisos bancarios y de titulización."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

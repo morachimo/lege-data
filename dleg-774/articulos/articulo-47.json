@@ -1,0 +1,19 @@
+{
+  "id": "art-47",
+  "label": "Artículo 47",
+  "heading": {
+    "text": "Impuesto asumido por un tercero",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "2004-12-09",
+      "norm": "original",
+      "text": [
+        "El contribuyente no podrá deducir de la renta bruta el Impuesto a la Renta que haya asumido y que corresponda a un tercero. Por excepción, el contribuyente podrá deducir el Impuesto a la Renta que hubiere asumido y que corresponda a un tercero, cuando dicho tributo grave los intereses por operaciones de crédito a favor de beneficiarios del exterior. Esta deducción sólo será aceptable si el contribuyente es el obligado directo al pago de dichos intereses.",
+        "El impuesto asumido no podrá ser considerado como una mayor renta del perceptor de la renta."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

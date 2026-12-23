@@ -1,0 +1,28 @@
+{
+  "id": "art-6",
+  "label": "Artículo 6",
+  "heading": {
+    "text": "Alcance según el domicilio del contribuyente",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "2004-12-09",
+      "norm": "original",
+      "text": [
+        "Están sujetas al impuesto la totalidad de las rentas gravadas que obtengan los contribuyentes que, conforme a las disposiciones de esta Ley, se consideran domiciliados en el país, sin tener en cuenta la nacionalidad de las personas naturales, el lugar de constitución de las jurídicas, ni la ubicación de la fuente productora.",
+        "En caso de contribuyentes no domiciliados en el país, de sus sucursales, agencias o establecimientos permanentes, el impuesto recae sólo sobre las rentas gravadas de fuente peruana."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2019-01-01",
+      "norm": "dleg-1424",
+      "text": [
+        "Están sujetas al impuesto la totalidad de las rentas gravadas que obtengan los contribuyentes que, conforme a las disposiciones de esta Ley, se consideran domiciliados en el país, sin tener en cuenta la nacionalidad de las personas naturales, el lugar de constitución de las jurídicas, ni la ubicación de la fuente productora.",
+        "En caso de contribuyentes no domiciliados en el país, de las sucursales, agencias u otros establecimientos permanentes de empresas unipersonales, sociedades y entidades de cualquier naturaleza constituidas en el exterior a que se refiere el inciso e) del artículo 7, el impuesto recae solo sobre las rentas gravadas de fuente peruana."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

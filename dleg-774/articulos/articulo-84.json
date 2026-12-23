@@ -1,0 +1,40 @@
+{
+  "id": "art-84",
+  "label": "Artículo 84",
+  "heading": {
+    "text": "Pagos a cuenta de primera categoría",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "2004-12-09",
+      "norm": "original",
+      "text": [
+        "Los contribuyentes que obtengan rentas de primera categoría abonarán con carácter de pago a cuenta, correspondiente a esta renta, el monto que resulte de aplicar la tasa del quince por ciento (15%) sobre la renta neta, utilizando para efectos del pago el recibo por arrendamiento que apruebe la SUNAT, que se adquirirá dentro del plazo en que se devengue dicha renta conforme al procedimiento que establezca el Reglamento.",
+        "El arrendatario se encuentra obligado a exigir del locador el recibo por arrendamiento a que se refiere el párrafo anterior.",
+        "Los contribuyentes que obtengan renta ficta de primera categoría no están obligados a hacer pagos mensuales por dichas rentas, debiéndolas declarar y pagar anualmente."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2009-01-01",
+      "norm": "dleg-972",
+      "text": [
+        "Los contribuyentes que obtengan rentas de primera categoría abonarán con carácter de pago a cuenta, correspondiente a esta renta, el monto que resulte de aplicar la tasa del seis coma veinticinco por ciento (6,25%) sobre el importe que resulte de deducir el veinte por ciento (20%) de la renta bruta, utilizando para efectos del pago el recibo por arrendamiento que apruebe la SUNAT, que se obtendrá dentro del plazo en que se devengue dicha renta conforme al procedimiento que establezca el Reglamento.",
+        "El arrendatario se encuentra obligado a exigir del locador el recibo por arrendamiento a que se refiere el párrafo anterior.",
+        "Los contribuyentes que obtengan renta ficta de primera categoría no están obligados a hacer pagos mensuales por dichas rentas, debiéndolas declarar y pagar anualmente."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2026-01-01",
+      "norm": "ley-32541",
+      "text": [
+        "Los contribuyentes que obtengan rentas de primera categoría abonan con carácter de pago a cuenta, correspondiente a esta renta, el monto que resulte de aplicar la tasa del seis coma veinticinco por ciento (6,25 %) sobre el importe que resulte de deducir el veinte por ciento (20 %) de la renta bruta percibida, utilizando para estos efectos el recibo por arrendamiento que apruebe la SUNAT y que el locador obtiene con ocasión del pago realizado, conforme al procedimiento que establezca el Reglamento.",
+        "El arrendatario se encuentra obligado a exigir del locador el recibo por arrendamiento a que se refiere el párrafo anterior.",
+        "Los contribuyentes que obtengan renta ficta de primera categoría no están obligados a hacer pagos mensuales por dichas rentas, debiéndolas declarar y pagar anualmente."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

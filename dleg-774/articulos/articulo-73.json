@@ -1,0 +1,39 @@
+{
+  "id": "art-73",
+  "label": "Artículo 73",
+  "heading": {
+    "text": "Retención sobre intereses de valores al portador",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "2004-12-09",
+      "norm": "original",
+      "text": [
+        "Las personas jurídicas que paguen o acrediten rentas de obligaciones al portador u otros valores al portador, deberán retener el treinta por ciento (30%) de los importes pagados o acreditados y abonarlo al Fisco dentro de los plazos previstos por el Código Tributario para las obligaciones de periodicidad mensual, considerando como fecha de nacimiento de la obligación el mes en que se efectuó el pago de la renta o la acreditación correspondiente. Esta retención tendrá el carácter de pago definitivo."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2015-01-01",
+      "norm": "ley-30296",
+      "text": [
+        "Las personas jurídicas que paguen o acrediten rentas de obligaciones al portador u otros valores al portador, deberán retener el Impuesto a la Renta de los importes pagados o acreditados aplicando las tasas siguientes:",
+        "Ejercicios Gravables | Tasas",
+        "2015-2016 | 28%",
+        "2017-2018 | 27%",
+        "2019 en adelante | 26%",
+        "Dicha retención deberá ser abonada al fisco dentro de los plazos previstos por el Código Tributario para las obligaciones de periodicidad mensual, considerando como fecha de nacimiento de la obligación el mes en que se efectuó el pago de la renta o la acreditación correspondiente. Esta retención tendrá el carácter de pago definitivo."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2017-01-01",
+      "norm": "dleg-1261",
+      "text": [
+        "Las personas jurídicas que paguen o acrediten rentas de obligaciones al portador u otros valores al portador, deberán retener el veintinueve coma cincuenta por ciento (29,50%) de los importes pagados o acreditados y abonarlo al fisco dentro de los plazos previstos por el Código Tributario para las obligaciones de periodicidad mensual, considerando como fecha de nacimiento de la obligación el mes en que se efectuó el pago de la renta o la acreditación correspondiente. Esta retención tendrá el carácter de pago definitivo."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

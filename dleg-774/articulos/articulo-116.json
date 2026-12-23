@@ -1,0 +1,19 @@
+{
+  "id": "art-116",
+  "label": "Artículo 116",
+  "heading": {
+    "text": "Crédito por impuesto pagado en el exterior",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2013-01-01",
+      "norm": "dleg-1120",
+      "text": [
+        "Los contribuyentes domiciliados en el país, a quienes se les atribuya las rentas netas pasivas de una entidad controlada no domiciliada de acuerdo con lo previsto en este capítulo, deducirán del Impuesto en el país que grave dichas rentas, el impuesto pagado en el exterior por la referida entidad que grave dichas rentas, sin exceder los límites previstos en el inciso e) del artículo 88 de esta ley."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

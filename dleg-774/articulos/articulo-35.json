@@ -1,0 +1,26 @@
+{
+  "id": "art-35",
+  "label": "Artículo 35",
+  "heading": {
+    "text": "Renta neta de primera categoría",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "2004-12-09",
+      "norm": "original",
+      "text": [
+        "Para establecer la renta neta de la primera categoría, se deducirá por todo concepto el veinte por ciento (20%) del total de la renta bruta.",
+        "Las pérdidas extraordinarias sufridas por caso fortuito o fuerza mayor en los bienes generadores de renta de esta categoría que no hayan sido cubiertas por indemnizaciones o seguros, podrán compensarse con la renta neta global."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2009-01-01",
+      "norm": "dleg-972",
+      "text": [],
+      "note": "Derogado por el Decreto Legislativo 972.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

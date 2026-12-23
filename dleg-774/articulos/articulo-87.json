@@ -1,0 +1,29 @@
+{
+  "id": "art-87",
+  "label": "Artículo 87",
+  "heading": {
+    "text": "Regularización del impuesto anual",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "2004-12-09",
+      "norm": "original",
+      "text": [
+        "Si las cantidades abonadas a cuenta con arreglo a lo establecido en los artículos precedentes resultasen inferiores al monto del impuesto que, según declaración jurada anual, sea de cargo del contribuyente, la diferencia se cancelará al momento de presentar dicha declaración.",
+        "Si el monto de los pagos a cuenta excediera del impuesto que corresponda abonar al contribuyente según su declaración jurada anual, éste consignará tal circunstancia en dicha declaración y la SUNAT previa comprobación, devolverá el exceso pagado. Los contribuyentes que así lo prefieran podrán aplicar las sumas a su favor contra los pagos a cuenta mensuales que sean de su cargo, por los meses siguientes al de la presentación de la declaración jurada, de lo que dejarán constancia expresa en dicha declaración, sujeta a verificación por la SUNAT."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2008-01-01",
+      "norm": "dleg-979",
+      "text": [
+        "Si las cantidades abonadas a cuenta con arreglo a lo establecido en los artículos precedentes resultasen inferiores al monto del impuesto que, según declaración jurada anual, sea de cargo del contribuyente, la diferencia se cancelará al momento de presentar dicha declaración.",
+        "Si el monto de los pagos a cuenta excediera del impuesto que corresponda abonar al contribuyente según su declaración jurada anual, éste consignará tal circunstancia en dicha declaración y la SUNAT previa comprobación, devolverá el exceso pagado. Los contribuyentes que así lo prefieran podrán aplicar las sumas a su favor contra los pagos a cuenta mensuales que sean de su cargo, por los meses siguientes al de la presentación de la declaración jurada, de lo que dejarán constancia expresa en dicha declaración, sujeta a verificación por la SUNAT.",
+        "Se considera válida, por excepción, la aplicación efectuada contra los pagos a cuenta, del saldo a favor determinado en la declaración jurada anual que ha sido objeto de sustitución, cuando el saldo a favor consignado en la declaración sustitutoria permita cubrir total o parcialmente dicha aplicación. En los casos que el saldo a favor consignado en la declaración sustitutoria sólo permita cubrir de manera parcial la aplicación efectuada, ésta resultará válida únicamente por el monto que resulte cubierto con dicho saldo a favor."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

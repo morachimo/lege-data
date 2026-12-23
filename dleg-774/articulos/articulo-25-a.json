@@ -1,0 +1,25 @@
+{
+  "id": "art-25-a",
+  "label": "Artículo 25-A",
+  "heading": {
+    "text": "Márgenes de las cámaras de compensación de derivados",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "2007-01-01",
+      "norm": "dleg-970",
+      "text": [
+        "No constituyen renta gravable los márgenes y retornos que se exigen por las Cámaras de Compensación y Liquidación de Instrumentos Financieros Derivados con el objeto de nivelar las posiciones financieras en el contrato."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2009-01-01",
+      "norm": "dleg-972",
+      "text": [],
+      "note": "Derogado por el Decreto Legislativo 972.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

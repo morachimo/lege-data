@@ -1,0 +1,29 @@
+{
+  "id": "art-106",
+  "label": "Artículo 106",
+  "heading": {
+    "text": "Pérdidas en la reorganización",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "2004-12-09",
+      "norm": "original",
+      "text": [
+        "En la reorganización de sociedades o empresas, el adquirente no podrá imputar las pérdidas tributarias del transferente.",
+        "En caso que el adquirente tuviera pérdidas tributarias, no podrá imputar contra la renta de tercera categoría que se genere con posterioridad a la reorganización, un monto superior al 100% de su activo fijo, antes de la reorganización, y sin tomar en cuenta la revaluación voluntaria."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2013-01-01",
+      "norm": "dleg-1120",
+      "text": [
+        "En la reorganización de sociedades o empresas, el adquirente no podrá imputar las pérdidas tributarias del transferente.",
+        "En caso que el adquirente tuviera pérdidas tributarias, no podrá imputar contra la renta de tercera categoría que se genere con posterioridad a la reorganización, un monto superior al 100% de su activo fijo, antes de la reorganización, y sin tomar en cuenta la revaluación voluntaria.",
+        "La renta gravada determinada como consecuencia de la revaluación voluntaria de activos en aplicación del numeral 1 del artículo 104 de esta ley, no podrá ser compensada con las pérdidas tributarias de las partes intervinientes en la reorganización."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

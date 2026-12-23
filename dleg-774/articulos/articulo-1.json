@@ -1,0 +1,28 @@
+{
+  "id": "art-1",
+  "label": "Artículo 1",
+  "heading": {
+    "text": "Qué rentas grava el impuesto",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "2004-12-09",
+      "norm": "original",
+      "text": [
+        "El Impuesto a la Renta grava:",
+        "a) Las rentas que provengan del capital, del trabajo y de la aplicación conjunta de ambos factores, entendiéndose como tales aquellas que provengan de una fuente durable y susceptible de generar ingresos periódicos.",
+        "b) Las ganancias de capital.",
+        "c) Otros ingresos que provengan de terceros, establecidos por esta Ley.",
+        "d) Las rentas imputadas, incluyendo las de goce o disfrute, establecidas por esta Ley.",
+        "Están incluidas dentro de las rentas previstas en el inciso a), las siguientes:",
+        "1) Las regalías.",
+        "2) Los resultados de la enajenación de:",
+        "(i) Terrenos rústicos o urbanos por el sistema de urbanización o lotización.",
+        "(ii) Inmuebles, comprendidos o no bajo el régimen de propiedad horizontal, cuando hubieren sido adquiridos o edificados, total o parcialmente, para efectos de la enajenación.",
+        "3) Los resultados de la venta, cambio o disposición habitual de bienes."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

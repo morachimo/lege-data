@@ -1,0 +1,19 @@
+{
+  "id": "art-58",
+  "label": "Artículo 58",
+  "heading": {
+    "text": "Ventas a plazos",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "2004-12-09",
+      "norm": "original",
+      "text": [
+        "Los ingresos provenientes de la enajenación de bienes a plazo, cuyas cuotas convenidas para el pago sean exigibles en un plazo mayor a un (1) año, computado a partir de la fecha de la enajenación, podrán imputarse a los ejercicios comerciales en los que se hagan exigibles las cuotas convenidas para el pago.",
+        "Para determinar el monto del impuesto exigible en cada ejercicio gravable se dividirá el impuesto calculado sobre el íntegro de la operación entre el ingreso total de la enajenación y el resultado se multiplicará por los ingresos efectivamente percibidos en el ejercicio."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

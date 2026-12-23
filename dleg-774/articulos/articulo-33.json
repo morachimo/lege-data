@@ -1,0 +1,30 @@
+{
+  "id": "art-33",
+  "label": "Artículo 33",
+  "heading": {
+    "text": "Rentas de cuarta categoría",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "2004-12-09",
+      "norm": "original",
+      "text": [
+        "Son rentas de cuarta categoría las obtenidas por:",
+        "a) El ejercicio individual, de cualquier profesión, arte, ciencia, oficio o actividades no incluidas expresamente en la tercera categoría.",
+        "b) El desempeño de funciones de director de empresas, síndico, mandatario, gestor de negocios, albacea y actividades similares."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2008-01-01",
+      "norm": "dleg-979",
+      "text": [
+        "Son rentas de cuarta categoría las obtenidas por:",
+        "a) El ejercicio individual, de cualquier profesión, arte, ciencia, oficio o actividades no incluidas expresamente en la tercera categoría.",
+        "b) El desempeño de funciones de director de empresas, síndico, mandatario, gestor de negocios, albacea y actividades similares, incluyendo el desempeño de las funciones del regidor municipal o consejero regional, por las cuales perciban dietas."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}
