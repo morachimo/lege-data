@@ -1,0 +1,24 @@
+{
+  "id": "art-111",
+  "label": "Artículo 111",
+  "heading": {
+    "text": "Régimen Laboral del personal administrativo",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1993-06-03",
+      "norm": "original",
+      "text": [
+        "El personal administrativo del Poder Judicial está sujeto a las normas contenidas en el Decreto Legislativo Nº 276, Ley de Bases de la Carrera Administrativa y de Remuneraciones del Sector Público."
+      ]
+    },
+    {
+      "from": "1996-04-12",
+      "norm": "ley-26586",
+      "text": [],
+      "note": "La Ley 26586 derogó este artículo."
+    }
+  ]
+}

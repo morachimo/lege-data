@@ -1,0 +1,33 @@
+{
+  "id": "art-187",
+  "label": "Artículo 187",
+  "heading": {
+    "text": "Bonificaciones por tiempo de servicios",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1993-06-03",
+      "norm": "original",
+      "text": [
+        "Los Magistrados, con excepción de los Vocales de la Corte Suprema, perciben una bonificación equivalente al 25% de su remuneración básica, al cumplir diez años en el cargo sin haber sido promovidos. Esta bonificación no es computable al ascender, requiriéndose nuevamente diez años en el nuevo grado para percibirla.",
+        "Los Magistrados de la Corte Suprema que permanezcan más de cinco años en el ejercicio del cargo, perciben una bonificación adicional, equivalente a un 25% de su remuneración básica, sin considerar bonificaciones ni asignaciones especiales. Esta bonificación es pensionable sólo después que el Vocal cumpla treinta años de servicios al Estado, diez de los cuales deben corresponder al Poder Judicial."
+      ]
+    },
+    {
+      "from": "2016-01-01",
+      "norm": "ley-30372",
+      "text": [
+        "Los Jueces del Poder Judicial, con excepción de los Jueces Supremos de la Corte Suprema, perciben una bonificación equivalente al 25% de su remuneración básica, al cumplir diez años en el cargo sin haber sido promovidos. Esta bonificación no es computable al ascender, requiriéndose nuevamente diez años en el nuevo grado para percibirla.",
+        "Los Jueces Supremos de la Corte Suprema que permanezcan más de cinco años en el ejercicio del cargo, perciben una bonificación adicional, equivalente a tres (03) Unidades de Ingreso del Sector Público - UISP, sin considerar bonificaciones ni asignaciones especiales ni otras entregas dinerarias. Esta bonificación es pensionable sólo después que el Juez Supremo cumpla treinta años de servicios al Estado, diez de los cuales deben corresponder al Poder Judicial."
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Leyes posteriores (30693, 30879, 30970 y 32185) dieron reglas propias a la bonificación adicional del segundo párrafo, sin cambiar este texto. La Ley 32185, de diciembre de 2024, la extendió a todos los jueces supremos titulares, sin importar cuánto tiempo lleven en el cargo."
+    }
+  ]
+}

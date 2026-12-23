@@ -1,0 +1,25 @@
+{
+  "id": "art-12",
+  "label": "Artículo 12",
+  "heading": {
+    "text": "Motivación de Resoluciones",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1993-06-03",
+      "norm": "original",
+      "text": [
+        "Todas las resoluciones, con exclusión de las de mero trámite, son motivadas, bajo responsabilidad, con expresión de los fundamentos en que se sustentan, pudiendo éstos reproducirse en todo o en parte sólo en segunda instancia, al absolver el grado."
+      ]
+    },
+    {
+      "from": "2005-04-13",
+      "norm": "ley-28490",
+      "text": [
+        "Todas las resoluciones, con exclusión de las de mero trámite, son motivadas, bajo responsabilidad, con expresión de los fundamentos en que se sustentan. Esta disposición alcanza a los órganos jurisdiccionales de segunda instancia que absuelven el grado, en cuyo caso, la reproducción de los fundamentos de la resolución recurrida, no constituye motivación suficiente."
+      ]
+    }
+  ]
+}

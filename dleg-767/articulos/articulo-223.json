@@ -1,0 +1,30 @@
+{
+  "id": "art-223",
+  "label": "Artículo 223",
+  "heading": {
+    "text": "Antigüedad del reingresante",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1993-06-03",
+      "norm": "original",
+      "text": [
+        "El Magistrado cesante que reingrese al servicio, computa su antigüedad, agregando a su nuevo tiempo de servicios, el que tenía al tiempo de cesar."
+      ]
+    },
+    {
+      "from": "1994-12-08",
+      "norm": "ley-26397",
+      "text": [],
+      "note": "La Ley 26397 derogó este artículo."
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "La Ley 26397 derogó «el artículo 226 de la Ley Orgánica del Poder Judicial» sin aclarar si seguía la numeración del Decreto Legislativo 767 o la del texto único. El SPIJ entiende que es la primera, y por eso da por derogado este artículo. Con la del texto único, sería el 226."
+    }
+  ]
+}

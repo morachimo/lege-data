@@ -1,0 +1,25 @@
+{
+  "id": "art-123",
+  "label": "Artículo 123",
+  "heading": {
+    "text": "Apertura del Año Judicial",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1993-06-03",
+      "norm": "original",
+      "text": [
+        "El año Judicial se inicia con la ceremonia de apertura el día 2 de enero de cada año."
+      ]
+    },
+    {
+      "from": "1994-01-02",
+      "norm": "ley-26270",
+      "text": [
+        "El año judicial se inicia con la ceremonia de apertura el primer día útil del mes de enero de cada año."
+      ]
+    }
+  ]
+}

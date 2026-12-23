@@ -1,0 +1,27 @@
+{
+  "id": "art-62",
+  "label": "Artículo 62",
+  "heading": {
+    "text": "Tiempo para desempeño del cargo",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1993-06-03",
+      "norm": "original",
+      "text": [
+        "Los Juzgados de Paz dedican el tiempo necesario para el desempeño de su cargo."
+      ]
+    },
+    {
+      "from": "2012-04-03",
+      "norm": "ley-29824",
+      "text": [
+        "Las oficinas de apoyo son la Oficina Nacional de Apoyo a la Justicia de Paz (ONAJUP), con sede en Lima, y las Oficinas de Apoyo Distrital a la Justicia de Paz (ODAJUP), con sede en las ciudades sede de cada Corte Superior. La ONAJUP es un órgano de línea del Consejo Ejecutivo del Poder Judicial y las ODAJUP son órganos de las Cortes Superiores de Justicia."
+      ],
+      "status": "replaced",
+      "heading": "Oficinas de Apoyo a la Justicia de Paz"
+    }
+  ]
+}

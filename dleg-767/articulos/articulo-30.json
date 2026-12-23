@@ -1,0 +1,42 @@
+{
+  "id": "art-30",
+  "label": "Artículo 30",
+  "heading": {
+    "text": "Salas Especializadas",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1993-06-03",
+      "norm": "original",
+      "text": [
+        "El trabajo jurisdiccional de la Corte Suprema se distribuye en Salas Especializadas de cinco Vocales cada una, presididas por el de mayor antigüedad, en materia Civil, Penal y de Derecho Constitucional y Social."
+      ]
+    },
+    {
+      "from": "1996-12-04",
+      "norm": "ley-26695",
+      "text": [
+        "El trabajo jurisdiccional de la Corte Suprema se distribuye en Salas Especializadas Permanentes y Transitorias de cinco Vocales cada una, presidida por los que designe el Presidente de la Corte Suprema en materia Civil, Penal y de Derecho Constitucional y Social."
+      ]
+    },
+    {
+      "from": "2006-01-08",
+      "norm": "ley-28665",
+      "text": [
+        "El trabajo jurisdiccional de la Corte Suprema se distribuye en Salas Especializadas Permanentes y Transitorias de cinco Vocales cada una, presidida por los que designe el Presidente de la Corte Suprema en materia Civil, Penal y de Derecho Constitucional y Social.",
+        "El trabajo jurisdiccional en materia Penal Militar Policial, es realizado a través de la Sala Suprema Penal Militar Policia, cuya conformación y Presidencia, se regulan en la Ley de Organización, Funciones y Competencia de la Jurisdicción Especializada en Materia Penal Militar Policial."
+      ]
+    },
+    {
+      "from": "2006-10-22",
+      "norm": "stc-00004-2006",
+      "text": [
+        "El trabajo jurisdiccional de la Corte Suprema se distribuye en Salas Especializadas Permanentes y Transitorias de cinco Vocales cada una, presidida por los que designe el Presidente de la Corte Suprema en materia Civil, Penal y de Derecho Constitucional y Social.",
+        "El trabajo jurisdiccional en materia Penal Militar Policial es realizado a través de la Sala Suprema Penal Militar Policial."
+      ],
+      "note": "El Tribunal Constitucional declaró inconstitucional que la conformación y presidencia de la sala se regularan en otra ley. La sentencia dio seis meses antes de surtir efecto."
+    }
+  ]
+}
