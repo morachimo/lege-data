@@ -1,0 +1,20 @@
+{
+  "id": "art-365",
+  "label": "Artículo 365",
+  "heading": {
+    "text": "Causales de nulidad total de las elecciones",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "El Jurado Nacional de Elecciones declara la nulidad total de las elecciones en los siguientes casos:",
+        "1. Cuando los votos nulos o en blanco, sumados o separadamente, superan los dos tercios del número de votos válidos;",
+        "2. Si se anulan los procesos electorales de una o más circunscripciones que en conjunto representen el tercio de la votación nacional válida."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

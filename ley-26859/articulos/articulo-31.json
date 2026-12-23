@@ -1,0 +1,30 @@
+{
+  "id": "art-31",
+  "label": "Artículo 31",
+  "heading": {
+    "text": "Orden de los candidatos según el voto preferencial",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "El nuevo orden de los resultados se determina por el número de votos válidos obtenido por cada candidato dentro de su lista. Se colocan en forma sucesiva de mayor a menor en cada una de las listas. De esta manera se obtiene el orden definitivo de colocación de cada candidato en su lista.",
+        "Siguiendo el nuevo orden, son elegidos Congresistas en número igual al obtenido según lo descrito en el artículo anterior.",
+        "Los casos de empate entre los integrantes de una lista se resuelven por sorteo."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2025-01-16",
+      "norm": "ley-32245",
+      "text": [
+        "El nuevo orden de los resultados se determina por el número de votos válidos obtenido por cada candidato dentro de su lista. Se colocan en forma sucesiva, de mayor a menor, en cada una de las listas. De esta manera, se obtiene el orden definitivo de colocación de cada candidato en su lista.",
+        "Siguiendo el nuevo orden, son elegidos diputados o senadores en número igual al obtenido según lo descrito en el artículo 30. En los casos en los que se elija un solo representante al Senado por circunscripción electoral, es elegido el que obtiene la mayoría de los votos válidos.",
+        "Los casos de empate entre los integrantes de una lista se resuelven por sorteo."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

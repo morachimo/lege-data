@@ -1,0 +1,19 @@
+{
+  "id": "art-287",
+  "label": "Artículo 287",
+  "heading": {
+    "text": "Votos válidos",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "El número de votos válidos se obtiene luego de deducir, del total de votos emitidos, los votos en blanco y nulos."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

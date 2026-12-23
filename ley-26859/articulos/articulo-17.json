@@ -1,0 +1,26 @@
+{
+  "id": "art-17",
+  "label": "Artículo 17",
+  "heading": {
+    "text": "Elección de presidente y vicepresidentes por mayoría",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "El Presidente y Vicepresidentes de la República son elegidos por sufragio directo para un período de cinco años. Para ser elegidos se requiere haber obtenido más de la mitad de los votos válidos, sin computar los votos nulos y en blanco."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2000-12-30",
+      "norm": "ley-27387",
+      "text": [
+        "El Presidente y Vicepresidentes de la República son elegidos mediante sufragio directo, secreto y obligatorio en Distrito Electoral Único. Para ser elegidos se requiere haber obtenido más de la mitad de los votos válidos, sin computar los votos viciados y en blanco."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

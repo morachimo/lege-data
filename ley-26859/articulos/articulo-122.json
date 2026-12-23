@@ -1,0 +1,27 @@
+{
+  "id": "art-122",
+  "label": "Artículo 122",
+  "heading": {
+    "text": "Símbolo que identifica a cada Partido Político",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "Para la identificación de una lista de candidatos al Congreso de la República, se asigna a cada lista inscrita un símbolo a propuesta del respectivo Partido Político, Agrupación Independiente o Alianza."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2025-01-16",
+      "norm": "ley-32245",
+      "text": [
+        "Para la identificación de las listas de candidatos al Senado o la Cámara de Diputados del Congreso de la República, se asigna a cada lista inscrita un símbolo a propuesta de la organización política o alianza."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

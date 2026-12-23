@@ -1,0 +1,18 @@
+{
+  "id": "art-229",
+  "label": "Artículo 229",
+  "heading": {
+    "text": "Datos de las listas de electores en el extranjero",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "Cada lista de electores debe incluir, además de los datos sobre ellos, el nombre del país y la localidad donde residan dichos electores."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

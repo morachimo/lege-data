@@ -1,0 +1,19 @@
+{
+  "id": "art-vi",
+  "label": "Artículo VI",
+  "heading": {
+    "text": "Principio de independencia",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2023-06-05",
+      "norm": "ley-31764",
+      "text": [
+        "Los organismos electorales gozan de autonomía e independencia en el cumplimiento de sus funciones, y no dependen, administrativa ni funcionalmente, de ninguna entidad del Estado."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

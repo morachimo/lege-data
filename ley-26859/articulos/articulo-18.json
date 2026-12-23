@@ -1,0 +1,19 @@
+{
+  "id": "art-18",
+  "label": "Artículo 18",
+  "heading": {
+    "text": "Segunda vuelta",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "Si no se hubiese alcanzado la votación prevista en el artículo anterior, se procede a efectuar una segunda elección dentro de los 30 días siguientes a la proclamación de los cómputos oficiales, entre los dos candidatos que obtuvieron la votación más alta."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "art-288",
+  "label": "Artículo 288",
+  "heading": {
+    "text": "Acta de escrutinio",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "Concluido el escrutinio, se asienta el Acta de éste en la sección correspondiente del Acta Electoral, la que se hace en cinco ejemplares para los fines a que se refiere el Artículo 291."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2005-07-21",
+      "norm": "ley-28581",
+      "text": [
+        "Concluido el escrutinio, se asienta el Acta de éste en la sección correspondiente del Acta Electoral, la que se hace en el número de ejemplares a que se refiere el artículo 291."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

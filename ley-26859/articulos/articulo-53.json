@@ -1,0 +1,26 @@
+{
+  "id": "art-53",
+  "label": "Artículo 53",
+  "heading": {
+    "text": "Numeración de las mesas y lista de electores",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "Las mesas tienen un número que las identifica y las listas de electores por mesa se hacen sobre la base de los ciudadanos registrados en la circunscripción, en orden numérico."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2005-07-21",
+      "norm": "ley-28581",
+      "text": [
+        "Las mesas tienen un número que las identifica y las listas de electores por mesa se hacen sobre la base de los ciudadanos registrados en la circunscripción."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

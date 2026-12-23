@@ -1,0 +1,26 @@
+{
+  "id": "art-325",
+  "label": "Artículo 325",
+  "heading": {
+    "text": "Credenciales de los proclamados",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "El Jurado Nacional de Elecciones otorga las correspondientes credenciales a los ciudadanos proclamados Presidente, Vicepresidentes de la República y Congresistas."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2025-01-16",
+      "norm": "ley-32245",
+      "text": [
+        "El Jurado Nacional de Elecciones otorga las correspondientes credenciales a los ciudadanos proclamados presidente, vicepresidentes de la República, senadores y diputados del Congreso de la República."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

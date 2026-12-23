@@ -1,0 +1,39 @@
+{
+  "id": "art-30",
+  "label": "Artículo 30",
+  "heading": {
+    "text": "Cifra Repartidora en Elecciones de Representantes al Congreso de la República",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "Para Elecciones de Representantes al Congreso de la República, la Cifra Repartidora se establece bajo las normas siguientes:",
+        "a) Se determina el número de votos válidos obtenidos por cada lista de candidatos;",
+        "b) El total de votos válidos obtenidos por cada lista se divide, sucesivamente, entre 1, entre 2, entre 3, etc. según sea el número total de Congresistas que corresponda elegir;",
+        "c) Los cuocientes parciales obtenidos son colocados en orden sucesivo de mayor a menor, hasta tener un número de cuocientes igual al número de los Congresistas por elegir; el cuociente que ocupe el último lugar constituye la Cifra Repartidora;",
+        "d) El total de votos válidos de cada lista se divide entre la Cifra Repartidora, para establecer el número de Congresistas que corresponda a cada una de ellas;",
+        "e) El número de Congresistas de cada lista está definido por la parte entera del cuociente obtenido a que se refiere el inciso anterior. En caso de no alcanzarse el número total de Congresistas previstos, se adiciona la unidad a quien tenga mayor parte decimal; y,",
+        "f) El caso de empate se decide por sorteo entre los que hubieran obtenido igual votación."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2025-01-16",
+      "norm": "ley-32245",
+      "text": [
+        "Para la elección de diputados y senadores, la cifra repartidora se aplica en los casos en que se elija a más de un representante, bajo las normas siguientes:",
+        "a. Se determina el número de votos válidos obtenidos por cada lista de candidatos;",
+        "b. El total de votos válidos obtenidos por cada lista se divide, sucesivamente, entre 1, entre 2, entre 3, etc., según sea el número total de diputados o senadores que corresponda elegir;",
+        "c. Los cocientes parciales obtenidos son colocados en orden sucesivo de mayor a menor, hasta tener un número de cocientes igual al número de los diputados o senadores por elegir; el cociente que ocupe el último lugar constituye la cifra repartidora;",
+        "d. El total de votos válidos de cada lista se divide entre la cifra repartidora, para establecer el número de diputados o senadores que corresponda a cada una de ellas;",
+        "e. El número de diputados o senadores de cada lista está definido por la parte entera del cociente obtenido a que se refiere el literal anterior. En caso de no alcanzarse el número total de diputados o senadores previstos, se adiciona la unidad a quien tenga mayor parte decimal; y,",
+        "f. El caso de empate se decide por sorteo entre los que hubieran obtenido igual votación."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

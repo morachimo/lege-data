@@ -1,0 +1,29 @@
+{
+  "id": "art-274",
+  "label": "Artículo 274",
+  "heading": {
+    "text": "Fin de la Votación",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "La votación termina a las dieciséis (16.00) horas del mismo día. Se procede a cerrar el ingreso a los locales de votación. Los presidentes de mesa sólo reciben el voto de todos los electores que hayan ingresado al local antes de la hora de cierre, bajo responsabilidad.",
+        "Sólo en el caso en que hubieran votado todos los electores que figuran en la Lista de Electores de la Mesa de Sufragio, puede el Presidente declarar terminada la votación antes de dicha hora. Se deja constancia expresa de ello en el Acta de Sufragio."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2024-11-22",
+      "norm": "ley-32166",
+      "text": [
+        "La votación termina a las 17:00 horas del mismo día. Se procede a cerrar el ingreso a los locales de votación. Los presidentes de mesa solo reciben el voto de todos los electores que hayan ingresado al local antes de la hora de cierre, bajo responsabilidad.",
+        "Sólo en el caso en que hubieran votado todos los electores que figuran en la Lista de Electores de la Mesa de Sufragio, puede el Presidente declarar terminada la votación antes de dicha hora. Se deja constancia expresa de ello en el Acta de Sufragio."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

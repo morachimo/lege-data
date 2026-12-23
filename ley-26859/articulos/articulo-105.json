@@ -1,0 +1,43 @@
+{
+  "id": "art-105",
+  "label": "Artículo 105",
+  "heading": {
+    "text": "Mandato y reelección del presidente",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "El Presidente de la República es elegido por un período de cinco años. El Presidente puede ser reelegido de inmediato para un período adicional. Transcurrido otro período constitucional, como mínimo, el ex presidente puede volver a postular, sujeto a las mismas condiciones."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2000-11-19",
+      "norm": "ley-27369",
+      "text": [
+        "El mandato presidencial es de cinco (5) años, no hay reelección inmediata.",
+        "Transcurrido otro período constitucional, como mínimo, el ex presidente puede volver a postular sujeto a las mismas condiciones."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2001-07-11",
+      "norm": "ley-27505",
+      "text": [
+        "El mandato presidencial es de 5 (cinco) años, no hay reelección inmediata. Transcurrido otro período constitucional, como mínimo, el ex presidente puede volver a postular sujeto a las mismas condiciones."
+      ],
+      "heading": "No hay reelección inmediata",
+      "checked": "2026-12-23"
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "La sumilla «No hay reelección inmediata» es oficial y llegó con la Ley 27505. La que se ve en las versiones anteriores, «Mandato y reelección del presidente», es de Lege."
+    }
+  ]
+}

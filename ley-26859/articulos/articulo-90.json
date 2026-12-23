@@ -1,0 +1,29 @@
+{
+  "id": "art-90",
+  "label": "Artículo 90",
+  "heading": {
+    "text": "Control de Adherentes",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "Los electores que figuren en la relación de adherentes para la inscripción de un Partido Político, Agrupación Independiente o Alianza, no pueden adherirse en el mismo período electoral a otro Partido Político, Agrupación Independiente o Alianza.",
+        "La prioridad corresponde a quienes hayan solicitado su inscripción en primer término siempre que sea válida la firma presentada."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2019-08-28",
+      "norm": "ley-30995",
+      "text": [
+        "Los electores que figuren en la relación de afiliados para la inscripción de una organización política no pueden afiliarse en el mismo periodo electoral a otra organización política.",
+        "La prioridad corresponde a quienes hayan solicitado su inscripción en primer término, siempre que sea admitida."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

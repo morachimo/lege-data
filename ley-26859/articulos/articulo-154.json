@@ -1,0 +1,31 @@
+{
+  "id": "art-154",
+  "label": "Artículo 154",
+  "heading": {
+    "text": "Prohibiciones de los personeros de mesa",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "Los personeros acreditados ante la Mesa de Sufragio están prohibidos de:",
+        "a) Interrogar a los electores sobre su preferencia electoral.",
+        "b) Mantener conversación o discutir entre ellos, con los electores o con los miembros de mesa, durante la votación."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2000-11-19",
+      "norm": "ley-27369",
+      "text": [
+        "Los personeros acreditados ante la Mesa de Sufragio están prohibidos de:",
+        "a) Interrogar a los electores sobre su preferencia electoral.",
+        "b) Mantener conversación o discutir entre ellos, con los electores o con los miembros de mesa, durante la votación.",
+        "c)Interrumpir el escrutinio o solicitar la revisión de decisiones adoptadas por la Mesa de Sufragio cuando no se encontraba presente."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

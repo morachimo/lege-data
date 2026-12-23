@@ -1,0 +1,20 @@
+{
+  "id": "art-223-e",
+  "label": "Artículo 223-E",
+  "heading": {
+    "text": "Escrutinio de los votos",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2025-03-25",
+      "norm": "ley-32270",
+      "text": [
+        "Para la votación digital, el escrutinio es automatizado. Los miembros de mesa validan los resultados y suscriben el acta de escrutinio. Corresponde a los miembros de mesa que estén de turno en el momento del cierre de la votación suscribir el acta de escrutinio, aun cuando el acta de instalación haya sido suscrita por miembros del primer turno y por los personeros debidamente acreditados."
+      ],
+      "note": "El voto digital se aplica de forma progresiva: la ONPE decide dónde empieza.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

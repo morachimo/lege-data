@@ -1,0 +1,27 @@
+{
+  "id": "art-34",
+  "label": "Artículo 34",
+  "heading": {
+    "text": "Recursos de Impugnación",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "El Jurado Nacional de Elecciones resuelve, en instancia definitiva, los recursos que se interpongan contra las resoluciones expedidas por la Oficina Nacional de Procesos Electorales y el Registro Nacional de Identificación y Estado Civil, en cuanto tales se refieran a asuntos electorales, de referéndum u otro tipo de consultas populares."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2000-11-19",
+      "norm": "ley-27369",
+      "text": [
+        "El Jurado Nacional de Elecciones resuelve, en instancia definitiva, los recursos que se interpongan contra las resoluciones expedidas por la Oficina Nacional de Procesos Electorales y el Registro Nacional de Identificación y Estado Civil, en cuanto tales se refieran a asuntos electorales, de referéndum u otro tipo de consultas populares. Resuelve también las apelaciones o los recursos de nulidad que se interpongan contra las resoluciones de los Jurados Electorales Especiales."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

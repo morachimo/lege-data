@@ -1,0 +1,19 @@
+{
+  "id": "art-xi",
+  "label": "Artículo XI",
+  "heading": {
+    "text": "Principio de preclusión",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2023-06-05",
+      "norm": "ley-31764",
+      "text": [
+        "Los procesos electorales, por su estructura, se configuran en fases o etapas, las que no pueden retrotraerse. La tutela respecto de los derechos vulnerados en fases precluidas es indemnizatoria."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

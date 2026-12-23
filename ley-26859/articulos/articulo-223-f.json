@@ -1,0 +1,21 @@
+{
+  "id": "art-223-f",
+  "label": "Artículo 223-F",
+  "heading": {
+    "text": "Seguridad de la solución tecnológica",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2025-03-25",
+      "norm": "ley-32270",
+      "text": [
+        "Las herramientas digitales empleadas para el voto digital son auditadas antes y después de cada proceso electoral, para lo cual el JNE y la ONPE designan personal técnico especializado para el seguimiento continuo del funcionamiento y seguridad de dichas herramientas digitales.",
+        "El código fuente adecuado para cada proceso electoral convocado es compartido con las organizaciones políticas que lo soliciten hasta un día antes de la jornada electoral."
+      ],
+      "note": "El voto digital se aplica de forma progresiva: la ONPE decide dónde empieza.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

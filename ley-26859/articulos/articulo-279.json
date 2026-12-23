@@ -1,0 +1,30 @@
+{
+  "id": "art-279",
+  "label": "Artículo 279",
+  "heading": {
+    "text": "Conteo de las cédulas",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "Abierta el ánfora, el Presidente de la Mesa de Sufragio constata que cada cédula esté correctamente visada con su firma y que el número de cédulas depositadas en ella coincida con el número de votantes que aparece en el Acta de Sufragio.",
+        "Si el número de cédulas fuera mayor que el de votantes indicado en el Acta de Sufragio, el Presidente separa, al azar, un número de cédulas igual al de las excedentes, las que son inmediatamente destruidas, sin admitir reclamación alguna.",
+        "Si el número de cédulas encontradas en el ánfora fuera menor que el de votantes indicado en el Acta de Sufragio, se procede al escrutinio sin que se anule la votación, previas las operaciones a que se refieren los artículos siguientes, si fuera el caso."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2025-01-15",
+      "norm": "ley-32243",
+      "text": [
+        "Abierta el ánfora, el presidente de la mesa de sufragio constata que cada cédula esté correctamente visada con la firma de todos los miembros de mesa y que el número de cédulas depositadas en ella coincida con el número de votantes que aparece en el acta de sufragio.",
+        "Si el número de cédulas fuera mayor que el de votantes indicado en el Acta de Sufragio, el Presidente separa, al azar, un número de cédulas igual al de las excedentes, las que son inmediatamente destruidas, sin admitir reclamación alguna.",
+        "Si el número de cédulas encontradas en el ánfora fuera menor que el de votantes indicado en el Acta de Sufragio, se procede al escrutinio sin que se anule la votación, previas las operaciones a que se refieren los artículos siguientes, si fuera el caso."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "art-204",
+  "label": "Artículo 204",
+  "heading": {
+    "text": "Actualización del padrón electoral",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "Se agregan al Padrón Electoral las inscripciones conforme se vayan efectuando. Se observa rigurosamente el ordenamiento por distritos, provincias y departamentos. Asimismo, se eliminan, en forma permanente, las inscripciones que sean canceladas o las excluidas temporalmente.",
+        "El Registro Nacional de Identificación y Estado Civil remitirá trimestralmente, al Jurado Nacional de Elecciones y a la Oficina Nacional de Procesos Electorales, la relación de inscripciones agregadas o eliminadas del Padrón Electoral a nivel nacional, relación que deberá contener los mismos datos e imágenes que se consignan en el Padrón Electoral conforme al Artículo 210 de la presente Ley."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2005-07-21",
+      "norm": "ley-28581",
+      "text": [
+        "Se agregan al padrón electoral las inscripciones observando rigurosamente el ordenamiento por distritos, provincias y departamentos. Asimismo, se eliminan, en forma permanente, las inscripciones que sean canceladas o las excluidas temporalmente.",
+        "El Registro Nacional de Identificación y Estado Civil remitirá trimestralmente, al Jurado Nacional de Elecciones y a la Oficina Nacional de Procesos Electorales, la relación de inscripciones agregadas o eliminadas del Padrón Electoral a nivel nacional, relación que deberá contener los mismos datos e imágenes que se consignan en el Padrón Electoral conforme al artículo 210 de la presente Ley."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

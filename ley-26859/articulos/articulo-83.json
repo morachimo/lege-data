@@ -1,0 +1,37 @@
+{
+  "id": "art-83",
+  "label": "Artículo 83",
+  "heading": {
+    "text": "Decreto que rige un Proceso Electoral, Referéndum o Consulta Popular",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "Todo Decreto de Convocatoria a Elecciones debe especificar:",
+        "a) Objeto de las Elecciones.",
+        "b) Fecha de las Elecciones y, de requerirse, fecha de la segunda elección o de las elecciones complementarias.",
+        "c) Cargos por cubrir o temas por consultar.",
+        "d) Circunscripciones electorales en que se realizan.",
+        "e) Autorización del Presupuesto."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2005-07-21",
+      "norm": "ley-28581",
+      "text": [
+        "Todo decreto de convocatoria a elecciones debe especificar:",
+        "a) Objeto de las elecciones.",
+        "b) Fecha de las elecciones, y de requerirse, fecha de la segunda elección o de las elecciones complementarias.",
+        "c) Cargos por cubrir o temas por consultar.",
+        "d) Circunscripciones electorales en que se realizan.",
+        "e) Autorización del Presupuesto, La habilitación y entrega del presupuesto se efectúa en un plazo máximo de siete (7) días calendario a partir de la convocatoria. Excepcionalmente, los organismos electorales quedan autorizados para realizar sus contrataciones y adquisiciones mediante procesos de adjudicación de menor cuantía."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

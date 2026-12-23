@@ -1,0 +1,58 @@
+{
+  "id": "art-166",
+  "label": "Artículo 166",
+  "heading": {
+    "text": "Diseño y contenido de la cédula de sufragio",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "La cédula de votación tiene las siguientes características en su diseño y contenido:",
+        "a) No es menor que las dimensiones del formato A5.",
+        "b) Los espacios se distribuyen homogéneamente entre los partidos políticos, agrupaciones independientes y alianzas participantes, de acuerdo con las denominaciones y símbolos que los identifiquen; y, en el caso de listas independientes, con el número o letra que les corresponda. Dentro de cada grupo de símbolos o letras el espacio de cada uno debe ser el mismo.",
+        "c) Las letras que se impriman para identificar a los partidos políticos, agrupaciones independientes y alianzas participantes en el proceso guardan características similares en cuanto a su tamaño y forma.",
+        "d) Es impresa en idioma español y en forma legible.",
+        "e) El nombre y el símbolo de los partidos políticos, agrupaciones independientes y alianzas participantes son exactamente iguales a los presentados por sus representantes y se consignan de acuerdo con el orden establecido en los respectivos sorteos.",
+        "f) Incluye, en su caso, la fotografía de los candidatos a la presidencia de la República, del candidato que ocupa el primer lugar en las listas de candidatos al Congreso y de los candidatos a presidente de Región.",
+        "g) Otras que con la antelación del caso apruebe la Oficina Nacional de Procesos Electorales relacionadas con el color, el peso y la calidad del papel."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "1999-12-18",
+      "norm": "ley-27229",
+      "text": [
+        "La cédula de votación tiene las siguientes características en su diseño y contenido:",
+        "a) No es menor que las dimensiones del formato A5. En caso de segunda elección, en las elecciones presidenciales o municipales, la cédula de sufragio no es menor que las dimensiones del formato A6.",
+        "b) Los espacios se distribuyen homogéneamente entre los partidos políticos, agrupaciones independientes y alianzas participantes, de acuerdo con las denominaciones y símbolos que los identifiquen; y, en el caso de listas independientes, con el número o letra que les corresponda. Dentro de cada grupo de símbolos o letras el espacio de cada uno debe ser el mismo.",
+        "c) Las letras que se impriman para identificar a los partidos políticos, agrupaciones independientes y alianzas participantes en el proceso guardan características similares en cuanto a su tamaño y forma.",
+        "d) Es impresa en idioma español y en forma legible.",
+        "e) El nombre y el símbolo de los partidos políticos, agrupaciones independientes y alianzas participantes son exactamente iguales a los presentados por sus representantes y se consignan de acuerdo con el orden establecido en los respectivos sorteos.",
+        "f) Incluye la fotografía de los candidatos a la Presidencia de la República y, cuando corresponda, la de los candidatos a Presidente de Región.",
+        "g) Otras que con la antelación del caso apruebe la Oficina Nacional de Procesos Electorales relacionadas con el color, el peso y la calidad del papel."
+      ],
+      "note": "El literal a) lo cambió la Ley 27228 y el literal f), la Ley 27229, publicada el mismo día.",
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2025-03-21",
+      "norm": "ley-32264",
+      "text": [
+        "La cédula de votación se presenta en una sola hoja para garantizar su carácter único y tiene el siguiente diseño y contenido:",
+        "a) Los espacios se distribuyen homogéneamente entre los partidos políticos, agrupaciones independientes y alianzas participantes, de acuerdo con las denominaciones y símbolos que los identifiquen; y, en el caso de listas independientes, con el número o letra que les corresponda. Dentro de cada grupo de símbolos o letras el espacio de cada uno debe ser el mismo.",
+        "b) Las letras que se impriman para identificar a los partidos políticos, agrupaciones independientes y alianzas participantes en el proceso guardan características similares en cuanto a su tamaño y forma.",
+        "c) Es impresa en idioma español y en forma legible.",
+        "d) El nombre y el símbolo de los partidos políticos, agrupaciones independientes y alianzas participantes son exactamente iguales a los presentados por sus representantes y se consignan de acuerdo con el orden establecido en los respectivos sorteos.",
+        "e) La cédula de sufragio debe seguir el siguiente orden:",
+        "e.1) Para la elección del presidente y vicepresidentes de la República: el nombre de la organización política, su símbolo y la fotografía del candidato presidencial.",
+        "e.2) En las elecciones parlamentarias y de representantes ante el Parlamento Andino: el nombre de la organización política y su símbolo.",
+        "e.3) En las elecciones regionales y municipales: el nombre de la organización política y su símbolo.",
+        "f) Otras que con la antelación del caso apruebe la Oficina Nacional de Procesos Electorales relacionadas con el color, el peso y la calidad del papel."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

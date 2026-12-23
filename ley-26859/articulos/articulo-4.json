@@ -1,0 +1,38 @@
+{
+  "id": "art-4",
+  "label": "Artículo 4",
+  "heading": {
+    "text": "Interpretación a favor de la validez del voto",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "La interpretación de la presente ley, en lo pertinente, se realizará bajo la presunción de la validez del voto."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2018-12-29",
+      "norm": "ley-30682",
+      "text": [
+        "La interpretación de la presente ley, en lo pertinente, se realizará bajo la presunción de la validez del voto.",
+        "Todas las normas con rango de ley, relacionadas con procesos electorales o de consulta popular que se publican desde un (1) año antes del día de la elección o de la consulta popular, tienen vigencia el día siguiente de la publicación de la resolución que declara la culminación del proceso correspondiente.",
+        "Todas las normas reglamentarias relacionadas con procesos electorales o de consulta popular que se publican desde su convocatoria, tienen vigencia el día siguiente de la publicación de la resolución que declara la culminación del proceso correspondiente."
+      ],
+      "note": "La Ley 30682 agregó los dos últimos párrafos para que rigieran al terminar las elecciones regionales y municipales de 2018. La fecha es aproximada: el JNE publicó el cierre de las regionales el 28 de diciembre de 2018.",
+      "heading": "Interpretación y vigencia de las normas electorales",
+      "approx": true,
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2023-06-05",
+      "norm": "ley-31764",
+      "text": [],
+      "note": "La Ley 31764 derogó este artículo. La regla sobre desde cuándo rigen las normas electorales pasó al artículo XIII del título preliminar.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

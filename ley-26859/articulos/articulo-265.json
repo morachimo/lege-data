@@ -1,0 +1,25 @@
+{
+  "id": "art-265",
+  "label": "Artículo 265",
+  "heading": {
+    "text": "Tinta indeleble después de votar",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "Antes de retirarse, el elector introduce el dedo mayor en el frasco de tinta indeleble. La Oficina Nacional de Procesos Electorales puede exonerar de esta obligación a los votantes de las zonas de emergencia o cuando, por razones de seguridad personal, ello sea aconsejable."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2011-07-04",
+      "norm": "ley-29688",
+      "text": [],
+      "note": "La Ley 29688 derogó este artículo desde el 4 de julio de 2011, el día siguiente de las elecciones municipales complementarias.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

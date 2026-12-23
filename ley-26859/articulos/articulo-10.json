@@ -1,0 +1,45 @@
+{
+  "id": "art-10",
+  "label": "Artículo 10",
+  "heading": {
+    "text": "Suspensión del ejercicio de la ciudadanía",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "El ejercicio de la ciudadanía y por ende el derecho a elegir y ser elegido se suspenden en los casos siguientes:",
+        "a) Por resolución judicial de interdicción;",
+        "b) Por sentencia con pena privativa de la libertad;",
+        "c) Por sentencia con inhabilitación de los derechos políticos."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "1999-08-07",
+      "norm": "ley-27163",
+      "text": [
+        "El ejercicio de la ciudadanía se suspende en los casos siguientes:",
+        "a) Por resolución judicial de interdicción;",
+        "b) Por sentencia con pena privativa de la libertad;",
+        "c) Por sentencia con inhabilitación de los derechos políticos."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2000-11-19",
+      "norm": "ley-27369",
+      "text": [
+        "El ejercicio de la ciudadanía se suspende en los casos siguientes:",
+        "a) Por resolución judicial de interdicción;",
+        "b) Por sentencia con pena privativa de la libertad;",
+        "c) Por sentencia con inhabilitación de los derechos políticos.",
+        "d) No son elegibles los funcionarios públicos inhabilitados de conformidad con el Artículo 100 de la Constitución."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

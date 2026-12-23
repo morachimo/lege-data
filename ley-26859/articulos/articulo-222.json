@@ -1,0 +1,18 @@
+{
+  "id": "art-222",
+  "label": "Artículo 222",
+  "heading": {
+    "text": "Informes de los simulacros para los personeros",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "Los informes de los resultados están a disposición de los personeros ante el Jurado Nacional de Elecciones."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

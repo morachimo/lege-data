@@ -1,0 +1,29 @@
+{
+  "id": "art-263",
+  "label": "Artículo 263",
+  "heading": {
+    "text": "Votación de invidentes",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "Los invidentes son acompañados a la cámara secreta por una persona de su confianza y, de ser posible, se le proporciona una cédula especial que le permita emitir su voto."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2009-12-19",
+      "norm": "ley-29478",
+      "text": [
+        "Las personas con discapacidad, a su solicitud, pueden ser acompañadas a la cámara secreta por una persona de su confianza y, de ser posible, se les proporciona una cédula especial que les permita emitir su voto.",
+        "La Oficina Nacional de Procesos Electorales (ONPE) implementa las medidas y emite las disposiciones que resulten necesarias para facilitar que las personas con discapacidad emitan su voto en condiciones de accesibilidad y de equidad."
+      ],
+      "heading": "Votación de personas con discapacidad",
+      "checked": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "art-198",
+  "label": "Artículo 198",
+  "heading": {
+    "text": "Publicación del padrón inicial",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1997-10-02",
+      "norm": "original",
+      "text": [
+        "El Registro Nacional de Identificación y Estado Civil publica listas del padrón inicial que se colocan en sus Oficinas Distritales en lugar visible, después del cierre de inscripciones."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2017-10-21",
+      "norm": "ley-30673",
+      "text": [
+        "El Registro Nacional de Identificación y Estado Civil publica el padrón inicial a través de su portal institucional y, en aquellos lugares con insuficiente cobertura de internet, mediante listas del padrón inicial que se colocan en sus Oficinas Distritales, en lugar visible.",
+        "El Registro Nacional de Identificación y Estado Civil, antes del cierre del padrón electoral, comunica a los otros organismos que integran el Sistema Electoral y a las organizaciones políticas inscritas, las circunscripciones en las que las listas del padrón inicial se publican en sus Oficinas Distritales, por insuficiente cobertura de internet."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "art-xv",
+  "label": "Artículo XV",
+  "heading": {
+    "text": "Principio de interoperabilidad",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2023-06-05",
+      "norm": "ley-31764",
+      "text": [
+        "Los órganos del sistema electoral están prohibidos de exigir a los administrados o usuarios la información que pueda ser obtenida mediante la interoperabilidad u obre en poder de las entidades de la administración pública."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "art-123-a",
+  "label": "Artículo 123-A",
+  "heading": {
+    "text": "Retiro de listas de candidatos y renuncia de candidatos",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2017-10-21",
+      "norm": "ley-30673",
+      "text": [
+        "Las organizaciones políticas pueden solicitar ante el Jurado Electoral Especial competente, el retiro de la lista de candidatos al Congreso de la República que hubiesen presentado, hasta sesenta (60) días calendario antes del día de la elección.",
+        "Los candidatos al cargo de Congresista de la República pueden renunciar a su postulación ante el Jurado Electoral Especial competente, hasta sesenta (60) días calendario antes del día de la elección.",
+        "El retiro de la lista de candidatos, de ser el caso, no exime de los efectos que produce la no participación en el proceso electoral correspondiente, previstos en el literal a) del artículo 13 de la Ley 28094, Ley de Organizaciones Políticas."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2025-01-16",
+      "norm": "ley-32245",
+      "text": [
+        "Las organizaciones políticas pueden solicitar ante el Jurado Electoral Especial competente, el retiro de la lista de candidatos al Senado o a la Cámara de Diputados del Congreso de la República que hubiesen presentado, hasta sesenta días calendario antes del día de la elección.",
+        "Los candidatos al Senado o la Cámara de Diputados del Congreso de la República pueden renunciar a su postulación ante el Jurado Electoral Especial competente, hasta sesenta días calendario antes del día de la elección.",
+        "El retiro de la lista de candidatos, de ser el caso, no exime de los efectos que produce la no participación en el proceso electoral correspondiente, previstos en el literal a) del artículo 13 de la Ley 28094, Ley de Organizaciones Políticas."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}
