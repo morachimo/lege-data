@@ -1,0 +1,458 @@
+{
+  "original": {
+    "kind": "decreto-supremo",
+    "label": "Texto original",
+    "title": "Texto único ordenado de 1999 (Decreto Supremo 055-99-EF)",
+    "published": "1999-04-15"
+  },
+  "ley-27153": {
+    "kind": "ley",
+    "label": "Ley 27153",
+    "title": "Juegos de casino y máquinas tragamonedas",
+    "published": "1999-07-09"
+  },
+  "ley-27215": {
+    "kind": "ley",
+    "label": "Ley 27215",
+    "title": "Plazo de las exoneraciones",
+    "published": "1999-12-10"
+  },
+  "ley-27216": {
+    "kind": "ley",
+    "label": "Ley 27216",
+    "title": "Beneficios tributarios vigentes",
+    "published": "1999-12-10"
+  },
+  "ley-27350": {
+    "kind": "ley",
+    "label": "Ley 27350",
+    "title": "Crea el Impuesto Especial a las Ventas",
+    "published": "2000-10-06"
+  },
+  "ley-27384": {
+    "kind": "ley",
+    "label": "Ley 27384",
+    "title": "Plazo de las exoneraciones",
+    "published": "2000-12-28"
+  },
+  "dleg-911": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 911",
+    "title": "Documentos cancelatorios del Tesoro Público",
+    "published": "2001-04-07"
+  },
+  "dleg-918": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 918",
+    "title": "Deroga el Impuesto Especial a las Ventas",
+    "published": "2001-04-26"
+  },
+  "ley-27450": {
+    "kind": "ley",
+    "label": "Ley 27450",
+    "title": "Medicamentos para el cáncer y el VIH/SIDA",
+    "published": "2001-05-19"
+  },
+  "dleg-919": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 919",
+    "title": "Servicios a turistas como exportación",
+    "published": "2001-06-06"
+  },
+  "ley-27614": {
+    "kind": "ley",
+    "label": "Ley 27614",
+    "title": "Plazo de las exoneraciones",
+    "published": "2001-12-29"
+  },
+  "ley-27625": {
+    "kind": "ley",
+    "label": "Ley 27625",
+    "title": "Operaciones swap de metales",
+    "published": "2002-01-08"
+  },
+  "ley-27737": {
+    "kind": "ley",
+    "label": "Ley 27737",
+    "title": "Reintegro tributario en la Selva",
+    "published": "2002-05-28"
+  },
+  "ley-27799": {
+    "kind": "ley",
+    "label": "Ley 27799",
+    "title": "Responsables solidarios",
+    "published": "2002-07-27"
+  },
+  "ley-27896": {
+    "kind": "ley",
+    "label": "Ley 27896",
+    "title": "Plazo de las exoneraciones",
+    "published": "2002-12-30"
+  },
+  "ley-27940": {
+    "kind": "ley",
+    "label": "Ley 27940",
+    "title": "Sistema de precio de venta al público del impuesto selectivo",
+    "published": "2003-02-13"
+  },
+  "ley-28053": {
+    "kind": "ley",
+    "label": "Ley 28053",
+    "title": "Retenciones y percepciones",
+    "published": "2003-08-08"
+  },
+  "ley-28057": {
+    "kind": "ley",
+    "label": "Ley 28057",
+    "title": "Comisiones mercantiles a no domiciliados",
+    "published": "2003-08-08"
+  },
+  "dleg-935": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 935",
+    "title": "Donaciones al sector público y a entidades de cooperación",
+    "published": "2003-10-10"
+  },
+  "dleg-942": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 942",
+    "title": "Reintegro tributario para la Región Selva",
+    "published": "2003-12-20"
+  },
+  "dleg-944": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 944",
+    "title": "Nuevo título del Impuesto Selectivo al Consumo",
+    "published": "2003-12-23"
+  },
+  "ley-28144": {
+    "kind": "ley",
+    "label": "Ley 28144",
+    "title": "Exoneración de combustibles en la Amazonía",
+    "published": "2003-12-30"
+  },
+  "ley-28145": {
+    "kind": "ley",
+    "label": "Ley 28145",
+    "title": "Plazo de las exoneraciones",
+    "published": "2003-12-30"
+  },
+  "dleg-950": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 950",
+    "title": "Cambios generales al Impuesto General a las Ventas",
+    "published": "2004-02-03"
+  },
+  "ley-28443": {
+    "kind": "ley",
+    "label": "Ley 28443",
+    "title": "Exoneración de combustibles en la Amazonía",
+    "published": "2004-12-30"
+  },
+  "ley-28446": {
+    "kind": "ley",
+    "label": "Ley 28446",
+    "title": "Plazo de las exoneraciones",
+    "published": "2004-12-30"
+  },
+  "ley-28462": {
+    "kind": "ley",
+    "label": "Ley 28462",
+    "title": "Venta de bienes a naves y aeronaves como exportación",
+    "published": "2005-01-13"
+  },
+  "ley-28553": {
+    "kind": "ley",
+    "label": "Ley 28553",
+    "title": "Medicamentos para la diabetes",
+    "published": "2005-06-19"
+  },
+  "ley-28583": {
+    "kind": "ley",
+    "label": "Ley 28583",
+    "title": "Marina mercante nacional",
+    "published": "2005-07-22"
+  },
+  "ley-28658": {
+    "kind": "ley",
+    "label": "Ley 28658",
+    "title": "Plazo de las exoneraciones",
+    "published": "2005-12-29"
+  },
+  "ley-28780": {
+    "kind": "ley",
+    "label": "Ley 28780",
+    "title": "Servicios a turistas como exportación",
+    "published": "2006-07-13"
+  },
+  "dleg-965": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 965",
+    "title": "Servicios de crédito y exoneraciones",
+    "published": "2006-12-24"
+  },
+  "dleg-966": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 966",
+    "title": "Exoneración de combustibles en la Amazonía",
+    "published": "2006-12-24"
+  },
+  "dleg-980": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 980",
+    "title": "Cambios al IGV y al impuesto selectivo",
+    "published": "2007-03-15"
+  },
+  "ley-29173": {
+    "kind": "ley",
+    "label": "Ley 29173",
+    "title": "Régimen de percepciones",
+    "published": "2007-12-23"
+  },
+  "ley-29214": {
+    "kind": "ley",
+    "label": "Ley 29214",
+    "title": "Requisitos formales del crédito fiscal",
+    "published": "2008-04-23"
+  },
+  "ley-29335": {
+    "kind": "ley",
+    "label": "Ley 29335",
+    "title": "Compensación de retenciones y percepciones",
+    "published": "2009-03-27"
+  },
+  "ley-29491": {
+    "kind": "ley",
+    "label": "Ley 29491",
+    "title": "Plazo de las exoneraciones",
+    "published": "2009-12-31"
+  },
+  "ley-29546": {
+    "kind": "ley",
+    "label": "Ley 29546",
+    "title": "Plazo de las exoneraciones",
+    "published": "2010-06-29"
+  },
+  "ley-29566": {
+    "kind": "ley",
+    "label": "Ley 29566",
+    "title": "Registro de Compras electrónico",
+    "published": "2010-07-28"
+  },
+  "ley-29646": {
+    "kind": "ley",
+    "label": "Ley 29646",
+    "title": "Fomento del comercio exterior de servicios",
+    "published": "2011-01-01"
+  },
+  "ley-29772": {
+    "kind": "ley",
+    "label": "Ley 29772",
+    "title": "Seguros de vida",
+    "published": "2011-07-27"
+  },
+  "dleg-1108": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1108",
+    "title": "Venta de bienes a no domiciliados como exportación",
+    "published": "2012-06-20"
+  },
+  "dleg-1116": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1116",
+    "title": "Cambios al IGV y al impuesto selectivo",
+    "published": "2012-07-07"
+  },
+  "dleg-1119": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1119",
+    "title": "Exportación de bienes y servicios",
+    "published": "2012-07-18"
+  },
+  "dleg-1125": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1125",
+    "title": "Nuevos supuestos de exportación",
+    "published": "2012-07-23"
+  },
+  "ley-29966": {
+    "kind": "ley",
+    "label": "Ley 29966",
+    "title": "Plazo de las exoneraciones",
+    "published": "2012-12-16"
+  },
+  "ley-29973": {
+    "kind": "ley",
+    "label": "Ley 29973",
+    "title": "Ley General de la Persona con Discapacidad",
+    "published": "2012-12-24"
+  },
+  "ley-30050": {
+    "kind": "ley",
+    "label": "Ley 30050",
+    "title": "Promoción del mercado de valores",
+    "published": "2013-06-26"
+  },
+  "ley-30264": {
+    "kind": "ley",
+    "label": "Ley 30264",
+    "title": "Medidas para promover el crecimiento económico",
+    "published": "2014-11-16"
+  },
+  "ley-30404": {
+    "kind": "ley",
+    "label": "Ley 30404",
+    "title": "Plazo de las exoneraciones",
+    "published": "2015-12-30"
+  },
+  "ley-30498": {
+    "kind": "ley",
+    "label": "Ley 30498",
+    "title": "Donación de alimentos",
+    "published": "2016-08-08"
+  },
+  "ley-30524": {
+    "kind": "ley",
+    "label": "Ley 30524",
+    "title": "Prórroga del pago del IGV para pequeñas empresas",
+    "published": "2016-12-13"
+  },
+  "ley-30536": {
+    "kind": "ley",
+    "label": "Ley 30536",
+    "title": "Base imponible en la venta de vehículos",
+    "published": "2017-01-12"
+  },
+  "ley-30641": {
+    "kind": "ley",
+    "label": "Ley 30641",
+    "title": "Exportación de servicios y turismo",
+    "published": "2017-08-17"
+  },
+  "dleg-1395": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1395",
+    "title": "Perfeccionamiento del IGV e impuesto selectivo",
+    "published": "2018-09-06"
+  },
+  "dleg-1419": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1419",
+    "title": "Impuesto selectivo a casinos y tragamonedas",
+    "published": "2018-09-13"
+  },
+  "ley-30899": {
+    "kind": "ley",
+    "label": "Ley 30899",
+    "title": "Plazo de las exoneraciones",
+    "published": "2018-12-28"
+  },
+  "du-024-2019": {
+    "kind": "decreto-urgencia",
+    "label": "Decreto de Urgencia 024-2019",
+    "title": "Plazo de las exoneraciones",
+    "published": "2019-12-12"
+  },
+  "ley-31105": {
+    "kind": "ley",
+    "label": "Ley 31105",
+    "title": "Plazo de las exoneraciones",
+    "published": "2020-12-31"
+  },
+  "dleg-1519": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1519",
+    "title": "Plazo de las exoneraciones",
+    "published": "2021-12-30"
+  },
+  "dleg-1535": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1535",
+    "title": "Perfil de cumplimiento de los contribuyentes",
+    "published": "2022-03-19"
+  },
+  "dleg-1540": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1540",
+    "title": "Crédito fiscal y registros electrónicos",
+    "published": "2022-03-26"
+  },
+  "ley-31557": {
+    "kind": "ley",
+    "label": "Ley 31557",
+    "title": "Juegos y apuestas deportivas a distancia",
+    "published": "2022-08-13"
+  },
+  "ley-31651": {
+    "kind": "ley",
+    "label": "Ley 31651",
+    "title": "Plazo de las exoneraciones",
+    "published": "2022-12-29"
+  },
+  "dleg-1548": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1548",
+    "title": "Devolución del IGV a turistas",
+    "published": "2023-04-16"
+  },
+  "dleg-1552": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1552",
+    "title": "Venta de metales para joyas de exportación",
+    "published": "2023-05-05"
+  },
+  "dleg-1623": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1623",
+    "title": "IGV a los servicios digitales y bienes intangibles",
+    "published": "2024-08-04"
+  },
+  "dleg-1644": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1644",
+    "title": "Impuesto selectivo a juegos y apuestas a distancia",
+    "published": "2024-09-13"
+  },
+  "ley-32211": {
+    "kind": "ley",
+    "label": "Ley 32211",
+    "title": "Transferencias de fondos desde el exterior",
+    "published": "2024-12-20"
+  },
+  "ley-32387": {
+    "kind": "ley",
+    "label": "Ley 32387",
+    "title": "Descentralización fiscal y tasa del impuesto",
+    "published": "2025-06-16"
+  },
+  "ley-32542": {
+    "kind": "ley",
+    "label": "Ley 32542",
+    "title": "Plazo de las exoneraciones hasta 2028",
+    "published": "2025-12-31"
+  },
+  "ley-32549": {
+    "kind": "ley",
+    "label": "Ley 32549",
+    "title": "Fondos de vivienda militar y policial",
+    "published": "2026-01-08"
+  },
+  "ds-387-2017-ef": {
+    "kind": "decreto-supremo",
+    "label": "Decreto Supremo 387-2017-EF",
+    "title": "Cambios al Apéndice II",
+    "published": "2017-12-28"
+  },
+  "ds-068-2022-ef": {
+    "kind": "decreto-supremo",
+    "label": "Decreto Supremo 068-2022-EF",
+    "title": "Cambios temporales al Apéndice III",
+    "published": "2022-04-03"
+  },
+  "ds-008-2025-ef": {
+    "kind": "decreto-supremo",
+    "label": "Decreto Supremo 008-2025-EF",
+    "title": "Impuesto selectivo a los juegos a distancia",
+    "published": "2025-01-19"
+  }
+}

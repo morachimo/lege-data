@@ -1,0 +1,28 @@
+{
+  "id": "art-62",
+  "label": "Artículo 62",
+  "heading": {
+    "text": "Casos especiales",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1999-04-16",
+      "norm": "original",
+      "text": [
+        "En el caso de bienes contenidos en el Apéndice III y en el literal B del Apéndice IV, no son de aplicación las normas establecidas en el inciso B del Artículo 50 y los Artículos 53, 54, 57 y 58 del presente Título, en lo concerniente a la vinculación económica, venta en el país de bienes gravados efectuados por el importador, así como la determinación de la base imponible."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2003-02-14",
+      "norm": "ley-27940",
+      "text": [
+        "En el caso de bienes contenidos en el Apéndice III y en los literales B y C del Apéndice IV, no son de aplicación las normas establecidas en el inciso B del Artículo 50 y los Artículos 53, 54, 57 y 58 del presente Título, en lo concerniente a la vinculación económica, venta en el país de bienes gravados efectuados por el importador, así como la determinación de la base imponible."
+      ],
+      "approx": true,
+      "checked": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "art-45",
+  "label": "Artículo 45",
+  "heading": {
+    "text": "Territorio comprendido en la Región",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1999-04-16",
+      "norm": "original",
+      "text": [
+        "Se denominará\"Región\", para los efectos del presente Capítulo, al territorio comprendido por los departamentos de Loreto, Ucayali, San Martín, Amazonas y Madre de Dios."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2004-02-03",
+      "norm": "dleg-942",
+      "text": [
+        "Se denominará \"Región\", para efectos del presente Capítulo, al territorio comprendido por los departamentos de Loreto, Ucayali, San Martín, Amazonas y Madre de Dios."
+      ],
+      "note": "El reintegro ya no alcanza a toda la Región: quedaron fuera San Martín (Ley 28575), Amazonas, Ucayali, Madre de Dios y la provincia de Alto Amazonas (Decreto Legislativo 978) y, desde 2019, Loreto (Ley 30897).",
+      "checked": "2026-12-23"
+    }
+  ]
+}

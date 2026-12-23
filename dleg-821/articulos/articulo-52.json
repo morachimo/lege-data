@@ -1,0 +1,30 @@
+{
+  "id": "art-52",
+  "label": "Artículo 52",
+  "heading": {
+    "text": "Nacimiento de la obligación tributaria",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1999-04-16",
+      "norm": "original",
+      "text": [
+        "La obligación tributaria se origina en la misma oportunidad y condiciones que para el Impuesto General a las Ventas señala el Artículo 4 del presente dispositivo.",
+        "Para el caso de los juegos de azar y apuestas, la obligación tributaria se origina al momento en que se percibe el ingreso."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2024-04-01",
+      "norm": "ley-31557",
+      "text": [
+        "La obligación tributaria se origina en la misma oportunidad y condiciones que para el Impuesto General a las Ventas señala el Artículo 4 del presente dispositivo.",
+        "Para el caso de los juegos de azar y apuestas, la obligación tributaria se origina al momento en que se percibe el ingreso.",
+        "Tratándose de los juegos a distancia y apuestas deportivas a distancia la obligación tributaria se origina en el momento en que se perciba la apuesta, entendiéndose como tal el momento en que ésta es aplicada en el juego a distancia o apuesta deportiva a distancia."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

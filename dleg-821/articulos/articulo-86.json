@@ -1,0 +1,28 @@
+{
+  "id": "art-86",
+  "label": "Artículo 86",
+  "heading": {
+    "text": "Declaración y pago",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2000-11-01",
+      "norm": "ley-27350",
+      "text": [
+        "Los sujetos del Impuesto, sea en calidad de contribuyentes como de responsables, deberán presentar una declaración jurada sobre las operaciones gravadas realizadas en el período tributario del mes calendario anterior, en la cual dejarán constancia del Impuesto mensual y, en su caso, del Impuesto retenido.",
+        "La declaración y el pago del Impuesto se efectuará en el plazo previsto en las normas del Código Tributario y deberán efectuarse conjuntamente en la forma y condiciones que establezca la SUNAT, dentro del mes calendario siguiente al período tributario a que corresponde la declaración y pago.",
+        "Si no se efectuaren conjuntamente la declaración y el pago, la declaración o el pago serán recibidos, pero la Superintendencia Nacional de Administración Tributaria (SUNAT) aplicará los intereses y/o en su caso la sanción por la omisión y además procederá, si hubiere lugar, a la cobranza coactiva del Impuesto omitido de acuerdo con el procedimiento establecido en el Código Tributario."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2001-05-01",
+      "norm": "dleg-918",
+      "text": [],
+      "note": "Derogado por el Decreto Legislativo 918. Con él desapareció el Impuesto Especial a las Ventas.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

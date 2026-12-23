@@ -1,0 +1,20 @@
+{
+  "id": "art-11",
+  "label": "Artículo 11",
+  "heading": {
+    "text": "Determinación del impuesto",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1999-04-16",
+      "norm": "original",
+      "text": [
+        "El impuesto a pagar se determina mensualmente deduciendo del Impuesto Bruto de cada período el crédito fiscal, determinado de acuerdo a lo previsto en los Capítulos V, VI y VII del presente título.",
+        "En la importación de bienes, el Impuesto a pagar es el Impuesto Bruto."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

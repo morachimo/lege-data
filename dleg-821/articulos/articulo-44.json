@@ -1,0 +1,35 @@
+{
+  "id": "art-44",
+  "label": "Artículo 44",
+  "heading": {
+    "text": "Comprobantes de pago emitidos por operaciones no reales",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1999-04-16",
+      "norm": "original",
+      "text": [
+        "El comprobante de pago emitido que no corresponda a una operación real, obligará al pago del Impuesto consignado en ella, por el responsable de su emisión.",
+        "El que recibe el comprobante de pago no tendrá derecho al crédito fiscal."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2004-03-01",
+      "norm": "dleg-950",
+      "text": [
+        "El comprobante de pago o nota de débito emitido que no corresponda a una operación real, obligará al pago del Impuesto consignado en éstos, por el responsable de su emisión.",
+        "El que recibe el comprobante de pago o nota de débito no tendrá derecho al crédito fiscal o a otro derecho o beneficio derivado del Impuesto General a las Ventas originado por la adquisición de bienes, prestación o utilización de servicios o contratos de construcción.",
+        "Para estos efectos se considera como operación no real las siguientes situaciones:",
+        "a) Aquella en la que si bien se emite un comprobante de pago o nota de débito, la operación gravada que consta en éste es inexistente o simulada, permitiendo determinar que nunca se efectuó la transferencia de bienes, prestación o utilización de servicios o contrato de construcción.",
+        "b) Aquella en que el emisor que figura en el comprobante de pago o nota de débito no ha realizado verdaderamente la operación, habiéndose empleado su nombre y documentos para simular dicha operación. En caso que el adquirente cancele la operación a través de los medios de pago que señale el Reglamento, mantendrá el derecho al crédito fiscal. Para lo cual, deberá cumplir con lo dispuesto en el Reglamento.",
+        "La operación no real no podrá ser acreditada mediante:",
+        "1) La existencia de bienes o servicios que no hayan sido transferidos o prestados por el emisor del documento; o,",
+        "2) La retención efectuada o percepción soportada, según sea el caso."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

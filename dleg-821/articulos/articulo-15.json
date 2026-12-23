@@ -1,0 +1,35 @@
+{
+  "id": "art-15",
+  "label": "Artículo 15",
+  "heading": {
+    "text": "Base imponible en retiro de bienes y entrega a título gratuito",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1999-04-16",
+      "norm": "original",
+      "text": [
+        "Tratándose del retiro de bienes la base imponible será fijada de acuerdo con las operaciones onerosas efectuadas por el sujeto con terceros, en su defecto se aplicará el valor de mercado.",
+        "Tratándose de la entrega a título gratuito que no implique transferencia de propiedad de bienes que conforman el activo fijo de una empresa a otra vinculada económicamente, la base imponible será el valor de mercado aplicable al arrendamiento de los citados bienes.",
+        "Se entenderá por valor de mercado, el establecido en la Ley del Impuesto a la Renta.",
+        "En los casos que no resulte posible la aplicación de lo dispuesto en los párrafos anteriores, la base imponible se determinará de acuerdo a lo que establezca el reglamento."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2007-04-01",
+      "norm": "dleg-980",
+      "text": [
+        "Tratándose del retiro de bienes, la base imponible será fijada de acuerdo con las operaciones onerosas efectuadas por el sujeto con terceros, en su defecto se aplicará el valor de mercado.",
+        "En el caso de mutuo de bienes consumibles, la base imponible correspondiente a las ventas que efectúan el mutuante a favor del mutuatario y éste a favor de aquel será fijada de acuerdo con el valor de mercado de tales bienes.",
+        "Tratándose de la entrega a título gratuito que no implique transferencia de propiedad de bienes que conforman el activo fijo de una empresa a otra vinculada económicamente, la base imponible será el valor de mercado aplicable al arrendamiento de los citados bienes.",
+        "Se entenderá por valor de mercado, el establecido en la Ley del Impuesto a la Renta.",
+        "En los casos que no resulte posible la aplicación de lo dispuesto en los párrafos anteriores, la base imponible se determinará de acuerdo a lo que establezca el Reglamento."
+      ],
+      "heading": "Base imponible en retiro de bienes, mutuo y entrega a título gratuito",
+      "checked": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,311 @@
+{
+  "id": "dleg-821",
+  "title": "Ley del Impuesto General a las Ventas e Impuesto Selectivo al Consumo",
+  "subtitle": "Decreto Legislativo 821, texto único ordenado",
+  "published": "1999-04-15",
+  "inForce": "1999-04-16",
+  "checked": "2026-12-23",
+  "about": "Es el texto único ordenado de la Ley del IGV y del ISC (Decreto Legislativo 821), aprobado por el Decreto Supremo 055-99-EF. El historial de Lege empieza en abril de 1999 y no muestra los cambios anteriores. Los apéndices muestran el texto de hoy: su historial todavía no está en Lege.",
+  "structure": [
+    {
+      "id": "titulo-1",
+      "kind": "titulo",
+      "label": "Título I",
+      "heading": "Del Impuesto General a las Ventas",
+      "children": [
+        {
+          "id": "titulo-1-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Del ámbito de aplicación del impuesto y del nacimiento de la obligación tributaria",
+          "articles": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ]
+        },
+        {
+          "id": "titulo-1-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "De las exoneraciones",
+          "articles": [
+            "5",
+            "6",
+            "7",
+            "8"
+          ]
+        },
+        {
+          "id": "titulo-1-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "De los sujetos del impuesto",
+          "articles": [
+            "9",
+            "10"
+          ]
+        },
+        {
+          "id": "titulo-1-cap-4",
+          "kind": "capitulo",
+          "label": "Capítulo IV",
+          "heading": "Del cálculo del impuesto",
+          "articles": [
+            "11"
+          ]
+        },
+        {
+          "id": "titulo-1-cap-5",
+          "kind": "capitulo",
+          "label": "Capítulo V",
+          "heading": "Del impuesto bruto",
+          "articles": [
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17"
+          ]
+        },
+        {
+          "id": "titulo-1-cap-6",
+          "kind": "capitulo",
+          "label": "Capítulo VI",
+          "heading": "Del crédito fiscal",
+          "articles": [
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "22-a",
+            "23",
+            "24",
+            "25"
+          ]
+        },
+        {
+          "id": "titulo-1-cap-7",
+          "kind": "capitulo",
+          "label": "Capítulo VII",
+          "heading": "De los ajustes al impuesto bruto y al crédito fiscal",
+          "articles": [
+            "26",
+            "27",
+            "28"
+          ]
+        },
+        {
+          "id": "titulo-1-cap-8",
+          "kind": "capitulo",
+          "label": "Capítulo VIII",
+          "heading": "De la declaración y del pago",
+          "articles": [
+            "29",
+            "30",
+            "31",
+            "32"
+          ]
+        },
+        {
+          "id": "titulo-1-cap-9",
+          "kind": "capitulo",
+          "label": "Capítulo IX",
+          "heading": "De las exportaciones",
+          "articles": [
+            "33",
+            "33-a",
+            "34",
+            "34-a",
+            "35",
+            "36"
+          ]
+        },
+        {
+          "id": "titulo-1-cap-10",
+          "kind": "capitulo",
+          "label": "Capítulo X",
+          "heading": "De los medios de control, de los registros y los comprobantes de pago",
+          "articles": [
+            "37",
+            "38",
+            "39",
+            "40",
+            "41",
+            "42",
+            "43",
+            "44"
+          ]
+        },
+        {
+          "id": "titulo-1-cap-11",
+          "kind": "capitulo",
+          "label": "Capítulo XI",
+          "heading": "Del reintegro tributario para la Región Selva",
+          "articles": [
+            "45",
+            "46",
+            "47",
+            "48",
+            "49"
+          ]
+        },
+        {
+          "id": "titulo-1-cap-12",
+          "kind": "capitulo",
+          "label": "Capítulo XII",
+          "heading": "Del mecanismo de recaudación del Impuesto General a las Ventas que grava la utilización en el país de servicios digitales y la importación de bienes intangibles a través de Internet",
+          "articles": [
+            "49-a",
+            "49-b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-2",
+      "kind": "titulo",
+      "label": "Título II",
+      "heading": "Del Impuesto Selectivo al Consumo",
+      "children": [
+        {
+          "id": "titulo-2-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Del ámbito del impuesto y del nacimiento de la obligación tributaria",
+          "articles": [
+            "50",
+            "51",
+            "52"
+          ]
+        },
+        {
+          "id": "titulo-2-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "De los sujetos del impuesto",
+          "articles": [
+            "53",
+            "54"
+          ]
+        },
+        {
+          "id": "titulo-2-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "De la base imponible y de la tasa",
+          "articles": [
+            "55",
+            "56",
+            "57",
+            "58",
+            "59",
+            "60",
+            "61",
+            "62"
+          ]
+        },
+        {
+          "id": "titulo-2-cap-4",
+          "kind": "capitulo",
+          "label": "Capítulo IV",
+          "heading": "De los medios de control y del pago",
+          "articles": [
+            "63",
+            "63-a",
+            "63-b",
+            "64",
+            "65"
+          ]
+        },
+        {
+          "id": "titulo-2-cap-5",
+          "kind": "capitulo",
+          "label": "Capítulo V",
+          "heading": "De las disposiciones complementarias",
+          "articles": [
+            "66",
+            "67"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-3",
+      "kind": "titulo",
+      "label": "Título III",
+      "heading": "De las disposiciones finales",
+      "articles": [
+        "68",
+        "69",
+        "70",
+        "71",
+        "72",
+        "73",
+        "74",
+        "75",
+        "76",
+        "77",
+        "78",
+        "79"
+      ]
+    },
+    {
+      "id": "titulo-4",
+      "kind": "titulo",
+      "label": "Título IV",
+      "heading": "Del Impuesto Especial a las Ventas",
+      "articles": [
+        "80",
+        "81",
+        "82",
+        "83",
+        "84",
+        "85",
+        "86",
+        "87",
+        "88"
+      ]
+    },
+    {
+      "id": "disposiciones-finales",
+      "kind": "disposiciones",
+      "heading": "Disposiciones complementarias, transitorias y finales",
+      "disposiciones": [
+        "disposicion-final-1",
+        "disposicion-final-2",
+        "disposicion-final-3",
+        "disposicion-final-4",
+        "disposicion-final-5",
+        "disposicion-final-6",
+        "disposicion-final-7",
+        "disposicion-final-8",
+        "disposicion-final-9",
+        "disposicion-final-10",
+        "disposicion-final-11",
+        "disposicion-final-12",
+        "disposicion-final-13",
+        "disposicion-final-14",
+        "disposicion-final-15",
+        "disposicion-final-16",
+        "disposicion-final-17",
+        "disposicion-final-18"
+      ]
+    },
+    {
+      "id": "disposiciones-apendices",
+      "kind": "disposiciones",
+      "heading": "Apéndices",
+      "disposiciones": [
+        "apendice-1",
+        "apendice-2",
+        "apendice-3",
+        "apendice-4",
+        "apendice-5"
+      ]
+    }
+  ]
+}

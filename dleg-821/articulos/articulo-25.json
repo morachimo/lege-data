@@ -1,0 +1,19 @@
+{
+  "id": "art-25",
+  "label": "Artículo 25",
+  "heading": {
+    "text": "Crédito fiscal mayor al impuesto bruto",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1999-04-16",
+      "norm": "original",
+      "text": [
+        "Cuando en un mes determinado el monto del crédito fiscal sea mayor que el monto del Impuesto Bruto, el exceso constituirá saldo a favor del sujeto del Impuesto. Este saldo se aplicará como crédito fiscal en los meses siguientes hasta agotarlo."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

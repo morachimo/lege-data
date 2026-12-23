@@ -1,0 +1,37 @@
+{
+  "id": "art-60",
+  "label": "Artículo 60",
+  "heading": {
+    "text": "Sistema específico - determinación del impuesto",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1999-04-16",
+      "norm": "original",
+      "text": [
+        "Para el Sistema Específico, el Impuesto se determinará aplicando un monto fijo por volumen vendido o importado, cuyo valor es el establecido en el Apéndice III y en el literal B del Apéndice IV.",
+        "Tratándose de máquinas tragamonedas y otros aparatos electrónicos que entreguen premios canjeables por dinero, el Impuesto será equivalente a un porcentaje de la Unidad Impositiva Tributaria vigente en el mes, por cada máquina."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2004-01-01",
+      "norm": "dleg-944",
+      "text": [
+        "Para el Sistema Específico, el Impuesto se determinará aplicando un monto fijo por volumen vendido o importado, cuyo valor es el establecido en el Apéndice III y en el literal B del Apéndice IV"
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2019-01-01",
+      "norm": "dleg-1419",
+      "text": [
+        "Para el Sistema Específico, el Impuesto se determinará aplicando un monto fijo por volumen vendido o importado, cuyo valor es el establecido en el Apéndice III y en el literal B del Apéndice IV",
+        "Tratándose de juegos de casino y máquinas tragamonedas, el Impuesto se determina aplicando un monto fijo por cada mesa de juegos de casino y por cada máquina tragamonedas, respectivamente, que se encuentren en explotación. El impuesto a pagar por cada mesa de juegos de casino o por cada máquina tragamonedas en ningún caso es inferior al monto fijo establecido para el primer nivel de ingresos netos."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

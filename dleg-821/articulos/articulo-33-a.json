@@ -1,0 +1,39 @@
+{
+  "id": "art-33-a",
+  "label": "Artículo 33-A",
+  "heading": {
+    "text": "Exportación de servicios",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2011-01-02",
+      "norm": "ley-29646",
+      "text": [
+        "Los servicios a los que se refiere el artículo 33 de la Ley estarán sujetos a las siguientes normas:",
+        "A. Los servicios que se presten desde el territorio del país al territorio de cualquier otro país consignados en el literal A del Apéndice V de la Ley se consideran exportados cuando cumplan concurrentemente con los siguientes requisitos:",
+        "1. Se presten a título oneroso, lo que debe demostrarse con el comprobante de pago que corresponda, emitido de acuerdo con el reglamento de la materia y anotado en el Registro de Ventas e Ingresos.",
+        "2. El exportador sea una persona domiciliada en el país.",
+        "3. El usuario o beneficiario del servicio sea una persona no domiciliada en el país.",
+        "4. El uso, explotación o el aprovechamiento de los servicios por parte del no domiciliado tengan lugar en el extranjero.",
+        "B. Los servicios que se presten en el territorio del país a un consumidor de cualquier otro país consignados en el literal B del Apéndice V de la Ley, se consideran exportados cuando cumplan concurrentemente con los siguientes requisitos:",
+        "1. Se presten a título oneroso, lo que debe demostrarse con el comprobante de pago que corresponda, emitido de acuerdo con el reglamento de la materia y anotado en el Registro de Ventas e Ingresos.",
+        "2. El exportador sea una persona domiciliada en el país.",
+        "3. El usuario o beneficiario del servicio sea una persona no domiciliada en el país.",
+        "C. Los servicios prestados y consumidos en el territorio del país a favor de una persona natural no domiciliada consignados en el literal C del Apéndice V de la Ley se consideran exportados, y que otorgan el derecho a la devolución de impuestos definida en el artículo 76 de la Ley, cuando cumplan concurrentemente con los siguientes requisitos:",
+        "1. Se presten a título oneroso, lo que debe demostrarse con el comprobante de pago que corresponda, emitido de acuerdo con el reglamento de la materia y anotado en el Registro de Ventas e Ingresos.",
+        "2. El prestador del servicio sea una persona domiciliada en el país.",
+        "3. El usuario o beneficiario del servicio sea una persona natural no domiciliada en el país, que se encuentre en el país en el momento de la prestación y el consumo del servicio."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2012-08-01",
+      "norm": "dleg-1119",
+      "text": [],
+      "note": "Derogado por el Decreto Legislativo 1119.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

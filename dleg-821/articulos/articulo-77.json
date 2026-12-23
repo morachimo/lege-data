@@ -1,0 +1,28 @@
+{
+  "id": "art-77",
+  "label": "Artículo 77",
+  "heading": {
+    "text": "Simulación de hechos para gozar de beneficios",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1999-04-16",
+      "norm": "original",
+      "text": [
+        "La simulación de existencia de hechos que permitan gozar de los beneficios que corresponden a la Región de Selva y/o Zona de Frontera, constituirá delito de defraudación tributaria."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2004-03-01",
+      "norm": "dleg-950",
+      "text": [
+        "La simulación de existencia de hechos que permita gozar de los beneficios y exoneraciones establecidos en la presente norma, constituirá delito de defraudación tributaria."
+      ],
+      "heading": "Simulación de hechos para gozar de beneficios tributarios",
+      "checked": "2026-12-23"
+    }
+  ]
+}

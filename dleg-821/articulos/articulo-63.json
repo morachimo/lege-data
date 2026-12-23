@@ -1,0 +1,42 @@
+{
+  "id": "art-63",
+  "label": "Artículo 63",
+  "heading": {
+    "text": "Declaración y pago",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1999-04-16",
+      "norm": "original",
+      "text": [
+        "El plazo para la declaración y pago del Impuesto Selectivo al Consumo a cargo de los productores y los sujetos a que se refiere el Artículo 57 del presente dispositivo, se determinará de acuerdo a las normas del Código Tributario.",
+        "La SUNAT establecerá los lugares, condiciones, requisitos, información y formalidades concernientes a la declaración y el pago."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2024-04-01",
+      "norm": "ley-31557",
+      "text": [
+        "El plazo para la declaración y pago del Impuesto Selectivo al Consumo a cargo de los productores y los sujetos a que se refiere el Artículo 57 del presente dispositivo, se determinará de acuerdo a las normas del Código Tributario.",
+        "La SUNAT establecerá los lugares, condiciones, requisitos, información y formalidades concernientes a la declaración y el pago.",
+        "A los sujetos a que se refiere el inciso e) del artículo 53 que no se consideren domiciliados en el país, según las normas del Impuesto a la Renta, adicionalmente, se aplica lo siguiente:",
+        "a) La declaración podrá realizarse en moneda nacional o en dólares de los Estados Unidos de América, de acuerdo con lo que establezca la norma reglamentaria correspondiente.",
+        "b) En caso exista la obligación de llevar el Registro Electrónico Especial a que se refiere el artículo 63-A, la declaración deberá realizarse en la misma moneda utilizada en dicho registro.",
+        "c) El huso horario que se considera para determinar la fecha de nacimiento de la obligación tributaria, de presentación de las declaraciones y del pago será la hora continental peruana, la cual corresponde al Tiempo Universal Coordinado - GMT, por sus siglas en inglés, disminuido en 5 horas (GMT-5)."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2025-01-01",
+      "norm": "dleg-1644",
+      "text": [
+        "El plazo para la declaración y pago del Impuesto Selectivo al Consumo a cargo de los sujetos a que se refiere el artículo 53, excepto los importadores y los jugadores que son sujetos del Impuesto, así como el artículo 57 del presente dispositivo, se determina de acuerdo con las normas del Código Tributario.",
+        "La SUNAT establece los lugares, condiciones, requisitos, información y formalidades concernientes a la declaración y el pago."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

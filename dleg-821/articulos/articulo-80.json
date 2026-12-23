@@ -1,0 +1,30 @@
+{
+  "id": "art-80",
+  "label": "Artículo 80",
+  "heading": {
+    "text": "Operaciones gravadas y base imponible",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2000-11-01",
+      "norm": "ley-27350",
+      "text": [
+        "El Impuesto Especial a las Ventas grava la venta en el país y la importación del arroz en todas sus variedades. Mediante Decreto Supremo con el voto aprobatorio del Consejo de Ministros, refrendado por los Ministros de Economía y Finanzas y de Agricultura, con opinión técnica de la SUNAT, se podrá incluir o modificar el alcance de los bienes afectos al Impuesto a que se refiere el presente Título de esta Ley.",
+        "La base imponible está constituida por:",
+        "a) El valor de venta, en las ventas en el país.",
+        "b) El valor CIF aduanero determinado con arreglo a la legislación pertinente, más los Derechos de Importación pagados por la operación, tratándose de importaciones.",
+        "Para efecto del Impuesto es de aplicación el concepto de venta a que se refiere el Artículo 3 del presente dispositivo."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2001-05-01",
+      "norm": "dleg-918",
+      "text": [],
+      "note": "Derogado por el Decreto Legislativo 918. Con él desapareció el Impuesto Especial a las Ventas.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

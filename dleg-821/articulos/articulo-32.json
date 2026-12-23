@@ -1,0 +1,29 @@
+{
+  "id": "art-32",
+  "label": "Artículo 32",
+  "heading": {
+    "text": "Liquidación del impuesto que afecta la importación de bienes y la utilización de servicios en el país",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1999-04-16",
+      "norm": "original",
+      "text": [
+        "El Impuesto que afecta a las importaciones será liquidado por las Aduanas de la República, en el mismo documento en que se determinen los derechos aduaneros y será pagado conjuntamente con éstos.",
+        "El impuesto que afecta la utilización de servicios en el país prestados por no domiciliados será determinado y pagado por el contribuyente en la forma, plazo y condiciones que establezca la SUNAT."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2014-12-01",
+      "norm": "ley-30264",
+      "text": [
+        "El Impuesto que afecta las importaciones de bienes corporales será liquidado en el mismo documento en que se determinen los derechos aduaneros y será pagado conjuntamente con éstos.",
+        "El Impuesto que afecta la utilización de servicios en el país prestados por no domiciliados y la importación de bienes intangibles será determinado y pagado por el contribuyente en la forma, plazo y condiciones que establezca la SUNAT."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

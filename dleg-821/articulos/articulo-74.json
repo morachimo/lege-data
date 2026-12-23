@@ -1,0 +1,38 @@
+{
+  "id": "art-74",
+  "label": "Artículo 74",
+  "heading": {
+    "text": "Documentos cancelatorios - Tesoro Público a favor de las Fuerzas Armadas y Policiales, minusválidos y del Cuerpo General de Bomberos",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1999-04-16",
+      "norm": "original",
+      "text": [
+        "Los Impuestos General a las Ventas y Selectivo al Consumo que graven las adquisiciones de combustibles derivados del petróleo efectuadas por las Fuerzas Armadas y Policiales del Perú a la empresa productora, podrá ser cancelado mediante la entrega de documentos valorados denominados \"Documentos Cancelatorios - Tesoro Público\".",
+        "La empresa productora utilizará los documentos mencionados en el párrafo anterior para el pago de la deuda tributaria por el Impuesto General a las Ventas y/o el Impuesto Selectivo al Consumo a su cargo, indistintamente.",
+        "Cuando el importe de los Documentos Cancelatorios - Tesoro Público recibidos excedan el impuesto a pagar, podrá solicitarse la devolución a la SUNAT, adjuntando los Documentos Cancelatorios correspondientes.",
+        "En caso de importación de equipos y materiales destinados al Cuerpo General de Bomberos Voluntarios del Perú así como de vehículos especiales y prótesis para el uso exclusivo de minusválidos, el Impuesto General a las Ventas podrá ser cancelado mediante \"Documentos Cancelatorios - Tesoro Público\". Por Decreto Supremo se establecerán los requisitos y el procedimiento correspondientes."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2001-05-01",
+      "norm": "dleg-911",
+      "text": [
+        "El Impuesto General a las Ventas que grava la importación de equipos y materiales destinados al Cuerpo General de Bomberos Voluntarios del Perú así como de vehículos especiales y prótesis para el uso exclusivo de minusválidos, podrá ser cancelado mediante \"Documentos Cancelatorios - Tesoro Público\". Por Decreto Supremo se establecerán los requisitos y el procedimiento correspondientes."
+      ],
+      "heading": "Documentos cancelatorios - Tesoro Público a favor de los minusválidos y del Cuerpo General de Bomberos",
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2012-12-25",
+      "norm": "ley-29973",
+      "text": [],
+      "note": "Derogado por la Ley 29973.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

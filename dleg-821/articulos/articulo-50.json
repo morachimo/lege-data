@@ -1,0 +1,62 @@
+{
+  "id": "art-50",
+  "label": "Artículo 50",
+  "heading": {
+    "text": "Operaciones gravadas",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1999-04-16",
+      "norm": "original",
+      "text": [
+        "El Impuesto Selectivo al Consumo grava:",
+        "a) La venta en el país a nivel de productor y la importación de los bienes especificados en los Apéndices III y IV;",
+        "b) La venta en el país por el importador de los bienes especificados en el literal A del Apéndice IV; y,",
+        "c) Los juegos de azar y apuestas, tales como loterías, bingos, rifas, sorteos, máquinas tragamonedas y otros aparatos electrónicos, casinos de juego y eventos hípicos."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "1999-07-10",
+      "norm": "ley-27153",
+      "text": [
+        "El Impuesto Selectivo al Consumo grava:",
+        "a) La venta en el país a nivel de productor y la importación de los bienes especificados en los Apéndices III y IV;",
+        "b) La venta en el país por el importador de los bienes especificados en el literal A del Apéndice IV; y,",
+        "c) Los juegos de azar y apuestas, tales como loterías, bingos, rifas, sorteos y eventos hípicos."
+      ],
+      "note": "La misma Ley 27153 quitó del Título II las referencias a casinos y máquinas tragamonedas en el impuesto selectivo.",
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2019-01-01",
+      "norm": "dleg-1419",
+      "text": [
+        "El Impuesto Selectivo al Consumo grava:",
+        "a) La venta en el país a nivel de productor y la importación de los bienes especificados en los Apéndices III y IV;",
+        "b) La venta en el país por el importador de los bienes especificados en el literal A del Apéndice IV; y,",
+        "c) Los juegos de azar y apuestas, tales como juegos de casino, máquinas tragamonedas, loterías, bingos, rifas, sorteos y eventos hípicos."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2025-01-01",
+      "norm": "dleg-1644",
+      "text": [
+        "El Impuesto Selectivo al Consumo grava:",
+        "a) La venta en el país a nivel de productor y la importación de los bienes especificados en los Apéndices III y IV;",
+        "b) La venta en el país por el importador de los bienes especificados en el literal A del Apéndice IV; y,",
+        "c) Los juegos de azar y apuestas, tales como juegos de casino, máquinas tragamonedas, loterías, bingos, rifas, sorteos y eventos hípicos.",
+        "Tratándose de los juegos a distancia y apuestas deportivas a distancia desarrollados en plataformas tecnológicas explotadas por personas jurídicas constituidas en el exterior, el juego de azar o apuesta se entiende realizado o consumido en el país si el jugador tiene su residencia habitual en este. La residencia habitual del jugador se entiende ubicada en el país cuando ocurra cualquiera de los siguientes supuestos:",
+        "1. La dirección de protocolo de Internet (IP) u otro medio de geolocalización asignada al medio de juego a través del que se apuesta, corresponda al Perú.",
+        "2. El código país de la tarjeta del módulo de identidad del suscriptor (SIM), física o electrónica, u otra tecnología que la reemplace, del equipo terminal móvil a través del que se apuesta, corresponda al Perú.",
+        "3. Las tarjetas de crédito o de débito o cualquier soporte para el uso de dinero electrónico, las billeteras digitales o cualquier otro producto, con los que el jugador realice el depósito de dinero en su cuenta de juego, sean provistos por las empresas del sistema financiero peruano.",
+        "4. El domicilio que el jugador registre en la plataforma tecnológica de los juegos a distancia y/o apuestas deportivas a distancia se encuentre ubicado en el Perú.",
+        "El Reglamento podrá establecer supuestos adicionales para considerar que la residencia habitual del jugador se ubica en el país."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}
