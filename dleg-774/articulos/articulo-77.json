@@ -1,0 +1,26 @@
+{
+  "id": "art-77",
+  "label": "Artículo 77",
+  "heading": {
+    "text": "Rentas de sociedades de hecho a no domiciliados",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "2004-12-09",
+      "norm": "original",
+      "text": [
+        "Para los efectos del artículo anterior, las rentas provenientes de sociedades de hecho u otras entidades no consideradas personas jurídicas, se reputarán pagadas o acreditadas al vencimiento del plazo que la SUNAT fije para presentar las declaraciones juradas previstas en el Artículo 79 y aún cuando no se encontraran acreditadas en la cuenta particular del titular del exterior."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2008-01-01",
+      "norm": "dleg-979",
+      "text": [
+        "Para los efectos del Artículo 76, las rentas provenientes de sociedades de hecho u otras entidades no consideradas personas jurídicas, se reputarán pagadas o acreditadas al vencimiento del plazo que la SUNAT fije para presentar las declaraciones juradas previstas en el Artículo 79 y aún cuando no se encontraran acreditadas en la cuenta particular del titular del exterior."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

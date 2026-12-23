@@ -1,0 +1,44 @@
+{
+  "id": "art-121",
+  "label": "Artículo 121",
+  "heading": {
+    "text": "Cuota aplicable",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2004-12-09",
+      "norm": "original",
+      "text": [
+        "a) Los contribuyentes que se acojan al Régimen Especial y cuyas rentas de tercera categoría provengan exclusivamente de la realización de las actividades de comercio y/o industria, pagarán una cuota ascendente al 2.5% (dos y medio por ciento) de sus ingresos netos mensuales provenientes de sus rentas de tercera categoría.",
+        "Tratándose de aquellos contribuyentes cuyas rentas de tercera categoría provengan exclusivamente de la realización de actividades de servicios, la cuota a pagar ascenderá a 3.5% (tres y medio por ciento) de sus ingresos netos mensuales provenientes de sus rentas de tercera categoría.",
+        "Tratándose de sujetos cuyas rentas de tercera categoría provengan de la realización conjunta de las actividades de comercio y/o industria y actividades de servicios, el porcentaje que aplicarán será el de 3.5% (tres y medio por ciento) de sus ingresos netos mensuales provenientes de todas sus rentas de tercera categoría.",
+        "b) El pago de las cuotas realizado como consecuencia de lo dispuesto en el presente artículo, tiene carácter cancelatorio. Dicho pago deberá efectuarse en la oportunidad, forma y condiciones que la SUNAT establezca.",
+        "c) Los contribuyentes de este Régimen se encuentran sujetos a lo dispuesto por las normas del Impuesto General a las Ventas."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2007-01-01",
+      "norm": "dleg-968",
+      "text": [
+        "Los contribuyentes acogidos al Régimen Especial podrán ingresar al Régimen General en cualquier mes del ejercicio gravable, mediante la presentación de la declaración jurada que corresponda al Régimen General.",
+        "Los contribuyentes del Régimen General podrán optar por acogerse al Régimen Especial en cualquier mes del año y sólo una vez en el ejercicio gravable. Ello, sin perjuicio del cumplimiento de sus obligaciones tributarias generadas mientras estuvieron incluidos en el Régimen General."
+      ],
+      "heading": "Cambio de Régimen",
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2017-01-01",
+      "norm": "dleg-1269",
+      "text": [
+        "Los contribuyentes acogidos al Régimen Especial podrán acogerse al Régimen MYPE Tributario o ingresar al Régimen General en cualquier mes del ejercicio gravable, mediante la presentación de la declaración jurada que corresponda.",
+        "Los contribuyentes del Régimen General o Régimen MYPE Tributario podrán optar por acogerse al Régimen Especial en enero según el inciso b) del primer párrafo del artículo 119. En dicho caso:",
+        "a) Aplicarán contra sus pagos mensuales los saldos a favor a que se refiere el inciso c) del Artículo 88 de la Ley.",
+        "b) Perderán el derecho al arrastre de las pérdidas tributarias a que se refiere el Artículo 50 de la Ley."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

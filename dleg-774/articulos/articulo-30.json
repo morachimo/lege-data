@@ -1,0 +1,28 @@
+{
+  "id": "art-30",
+  "label": "Artículo 30",
+  "heading": {
+    "text": "Distribución de utilidades en especie",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "2004-12-09",
+      "norm": "original",
+      "text": [
+        "Las personas jurídicas constituidas en el país que distribuyan dividendos o utilidades en especie, excepto acciones de propia emisión, considerarán como ganancia o pérdida la diferencia que resulte de comparar el valor de mercado y el costo computable de las especies distribuidas.",
+        "Este tratamiento se aplicará aun cuando la distribución tenga lugar a raíz de la liquidación de las personas jurídicas que la efectúen."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2023-01-01",
+      "norm": "dleg-1541",
+      "text": [
+        "Las personas jurídicas o asociantes de un contrato de asociación en participación domiciliados en el país que distribuyan dividendos o utilidades en especie, excepto acciones de propia emisión, considerarán como ganancia o pérdida la diferencia que resulte de comparar el valor de mercado y el costo computable de las especies distribuidas.",
+        "Este tratamiento se aplicará aun cuando la distribución tenga lugar a raíz de la liquidación de las personas jurídicas que la efectúen."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

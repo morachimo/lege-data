@@ -1,0 +1,33 @@
+{
+  "id": "art-41",
+  "label": "Artículo 41",
+  "heading": {
+    "text": "Base de cálculo de la depreciación",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "2004-12-09",
+      "norm": "original",
+      "text": [
+        "Las depreciaciones se calcularán sobre el valor de adquisición o producción de los bienes o sobre los valores que resulten del ajuste por inflación del balance efectuado conforme a las disposiciones legales en vigencia. A dicho valor se agregará, en su caso, el de las mejoras incorporadas con carácter permanente.",
+        "En los casos de bienes importados no se admitirá, salvo prueba en contrario, un costo superior al que resulte de adicionar al precio ex fábrica vigente en el lugar de origen, los gastos a que se refiere el inciso 1) del Artículo 20. No integrarán el valor depreciable, las comisiones reconocidas a entidades con las que se guarde vinculación que hubieran actuado como intermediarios en la operación de compra, a menos que se pruebe la efectiva prestación de los servicios y la comisión no exceda de la que usualmente se hubiera reconocido a terceros independientes al adquirente."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2013-01-01",
+      "norm": "dleg-1112",
+      "text": [
+        "Las depreciaciones se calcularán sobre el costo de adquisición, producción o construcción, o el valor de ingreso al patrimonio de los bienes, o sobre los valores que resulten del ajuste por inflación del balance efectuado conforme a las disposiciones legales en vigencia. En el caso de costos posteriores se tendrá en cuenta lo siguiente:",
+        "a) Se entiende por:",
+        "(i) Costos iniciales: A los costos de adquisición, producción o construcción, o al valor de ingreso al patrimonio, incurridos con anterioridad al inicio de la afectación del bien a la generación de rentas gravadas.",
+        "(ii) Costos posteriores: A los costos incurridos respecto de un bien que ha sido afectado a la generación de rentas gravadas y que, de conformidad con lo dispuesto en las normas contables, se deban reconocer como costo.",
+        "b) El porcentaje anual de depreciación o el porcentaje máximo de depreciación, según corresponda a edificios o construcciones u otro tipo de bienes, se aplicará sobre el resultado de sumar los costos posteriores con los costos iniciales, o sobre los valores que resulten del ajuste por inflación del balance efectuado conforme a las disposiciones legales en vigencia.",
+        "c) El importe resultante de lo dispuesto en el literal anterior será el monto deducible o el máximo deducible en cada ejercicio gravable, según corresponda, salvo que en el último ejercicio el importe deducible sea mayor que el valor del bien que quede por depreciar, en cuyo caso se deducirá este último.",
+        "En los casos de bienes importados no se admitirá, salvo prueba en contrario, un costo superior al que resulte de adicionar al precio ex fábrica vigente en el lugar de origen, los gastos a que se refiere el inciso 1) del Artículo 20. No integrarán el valor depreciable, las comisiones reconocidas a entidades con las que se guarde vinculación que hubieran actuado como intermediarios en la operación de compra, a menos que se pruebe la efectiva prestación de los servicios y la comisión no exceda de la que usualmente se hubiera reconocido a terceros independientes al adquirente."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

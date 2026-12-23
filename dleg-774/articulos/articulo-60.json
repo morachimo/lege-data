@@ -1,0 +1,18 @@
+{
+  "id": "art-60",
+  "label": "Artículo 60",
+  "heading": {
+    "text": "Rentas en especie",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "2004-12-09",
+      "norm": "original",
+      "text": [
+        "Para los efectos de la liquidación del impuesto, las rentas en especie se computarán al valor de mercado de las especies en la fecha en que fueron percibidas."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

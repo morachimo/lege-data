@@ -1,0 +1,31 @@
+{
+  "id": "disposicion-transitoria-final-1",
+  "label": "Primera disposición transitoria y final",
+  "heading": {
+    "text": "Prohibición de acciones al portador",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "2004-12-09",
+      "norm": "original",
+      "text": [
+        "Está prohibido emitir acciones al portador.",
+        "Los notarios, bajo responsabilidad, no podrán elevar a escritura pública ninguna constitución de sociedad ni modificación de estatutos sociales que no establezcan la emisión de acciones nominativas.",
+        "Las sociedades estarán obligadas a comunicar a la SUNAT, dentro de los diez (10) primeros días de cada mes, las transferencias, emisiones y cancelación de acciones realizadas en el mes anterior, sin perjuicio del cumplimiento de las demás obligaciones legales. Igual obligación rige para el caso de participaciones sociales, en lo que fuere aplicable."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2012-01-01",
+      "norm": "ley-29663",
+      "text": [
+        "Está prohibido emitir acciones al portador.",
+        "Los notarios, bajo responsabilidad, no podrán elevar a escritura pública ninguna constitución de sociedad ni modificación de estatutos sociales que no establezcan la emisión de acciones nominativas.",
+        "Las personas jurídicas domiciliadas en el país estarán obligadas a comunicar a la Sunat, en la forma, plazos y condiciones que esta señale, las emisiones, transferencias y cancelación de acciones realizadas, incluyendo las enajenaciones indirectas a que se refiere el inciso e) del artículo 10 de esta Ley. Igual obligación rige para el caso de participaciones sociales, en lo que fuere aplicable. Mediante decreto supremo se podrá establecer excepciones a dicha obligación."
+      ],
+      "note": "La Ley 29757 toma como referencia el valor al 15 de febrero de 2011, día en que se publicó la Ley 29663. Lege muestra los cambios de la Ley 29663 desde el 1 de enero de 2012, porque en los impuestos anuales rigen desde el 1 de enero siguiente.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

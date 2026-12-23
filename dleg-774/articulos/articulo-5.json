@@ -1,0 +1,26 @@
+{
+  "id": "art-5",
+  "label": "Artículo 5",
+  "heading": {
+    "text": "Qué se entiende por enajenación",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "2004-12-09",
+      "norm": "original",
+      "text": [
+        "Para los efectos de esta ley, se entiende por enajenación la venta, permuta, cesión definitiva, expropiación, aporte a sociedades y, en general, todo acto de disposición por el que se transmita el dominio a título oneroso."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2023-01-01",
+      "norm": "dleg-1541",
+      "text": [
+        "Para los efectos de esta ley, se entiende por enajenación la venta, permuta, cesión definitiva, expropiación, aporte a sociedades, contribución de bienes en un contrato de asociación en participación y, en general, todo acto de disposición por el que se transmita el dominio a título oneroso."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "art-122",
+  "label": "Artículo 122",
+  "heading": {
+    "text": "Cambio de Régimen",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2004-12-09",
+      "norm": "original",
+      "text": [
+        "a) Los contribuyentes que opten por el Régimen Especial podrán ingresar al Régimen General en cualquier mes del ejercicio.",
+        "b) No obstante, deberán ingresar al Régimen General a partir del primer día calendario del mes siguiente a aquél en que se produjo cualquiera de los siguientes hechos:",
+        "i. Cuando sus ingresos netos en el transcurso del ejercicio gravable superasen el monto referencial a que se refiere el artículo 119 de esta ley, multiplicado por 12 (doce); o,",
+        "ii. Cuando incurran en cualquiera de los supuestos contemplados en los incisos a) y b) del artículo 118 de la presente Ley.",
+        "En este caso, los pagos efectuados según lo dispuesto por el Régimen Especial tendrán carácter cancelatorio, debiendo tributar según las normas del Régimen General a partir del cambio de régimen."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2007-01-01",
+      "norm": "dleg-968",
+      "text": [
+        "Si en un determinado mes, los contribuyentes acogidos al Régimen Especial incurren en alguno de los supuestos previstos en los incisos a) y b) del artículo 118, ingresarán al Régimen General a partir de dicho mes.",
+        "En este caso, los pagos efectuados según lo dispuesto por el Régimen Especial tendrán carácter cancelatorio, debiendo tributar según las normas del Régimen General a partir de su ingreso en éste."
+      ],
+      "heading": "Obligación de ingresar al Régimen General",
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2017-01-01",
+      "norm": "dleg-1269",
+      "text": [
+        "Si en un determinado mes, los contribuyentes acogidos al Régimen Especial incurren en alguno de los supuestos previstos en los incisos a) y b) del artículo 118, se acogerán al Régimen MYPE Tributario o ingresarán al Régimen General a partir de dicho mes, según corresponda.",
+        "En este caso, los pagos efectuados según lo dispuesto por el Régimen Especial tendrán carácter cancelatorio, debiendo tributar según las normas del Régimen MYPE Tributario o el Régimen General a partir de su ingreso en este."
+      ],
+      "heading": "Obligación de ingresar al Régimen MYPE Tributario o al Régimen General",
+      "checked": "2026-12-23"
+    }
+  ]
+}

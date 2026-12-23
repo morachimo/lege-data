@@ -1,0 +1,26 @@
+{
+  "id": "art-39",
+  "label": "Artículo 39",
+  "heading": {
+    "text": "Depreciación de edificios y construcciones",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "2004-12-09",
+      "norm": "original",
+      "text": [
+        "Los edificios y construcciones se depreciarán a razón del tres por ciento (3%) anual."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2010-01-01",
+      "norm": "ley-29342",
+      "text": [
+        "Los edificios y construcciones se depreciarán a razón del cinco por ciento (5%) anual."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

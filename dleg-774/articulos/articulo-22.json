@@ -1,0 +1,36 @@
+{
+  "id": "art-22",
+  "label": "Artículo 22",
+  "heading": {
+    "text": "Categorías de renta",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "2004-12-09",
+      "norm": "original",
+      "text": [
+        "Para los efectos del impuesto, las rentas afectas de fuente peruana se califican en las siguientes categorías:",
+        "a) Primera: Rentas producidas por el arrendamiento, subarrendamiento y cesión de bienes.",
+        "b) Segunda: Rentas de otros capitales.",
+        "c) Tercera: Rentas del comercio, la industria y otras expresamente consideradas por la Ley.",
+        "d) Cuarta: Rentas del trabajo independiente.",
+        "e) Quinta: Rentas del trabajo en relación de dependencia, y otras rentas del trabajo independiente expresamente señaladas por la ley."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2009-01-01",
+      "norm": "dleg-972",
+      "text": [
+        "Para los efectos del impuesto, las rentas afectas de fuente peruana se califican en las siguientes categorías:",
+        "a) Primera: Rentas producidas por el arrendamiento, subarrendamiento y cesión de bienes.",
+        "b) Segunda: Rentas del capital no comprendidas en la primera categoría.",
+        "c) Tercera: Rentas del comercio, la industria y otras expresamente consideradas por la Ley.",
+        "d) Cuarta: Rentas del trabajo independiente.",
+        "e) Quinta: Rentas del trabajo en relación de dependencia, y otras rentas del trabajo independiente expresamente señaladas por la ley."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

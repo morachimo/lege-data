@@ -1,0 +1,28 @@
+{
+  "id": "art-84-a",
+  "label": "Artículo 84-A",
+  "heading": {
+    "text": "Pago por la venta de inmuebles",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "2004-12-09",
+      "norm": "original",
+      "text": [
+        "En los casos de enajenación de inmuebles o derechos sobre los mismos, el enajenante abonará con carácter de pago a cuenta del impuesto que en definitiva le corresponda por el ejercicio gravable y dentro del mes siguiente de suscrita la minuta de compra venta o del negocio jurídico que corresponda, un importe equivalente al 0.5% del valor de venta.",
+        "El enajenante deberá presentar ante el notario público el comprobante o el formulario de pago que acredite el pago del Impuesto al que se refiere este artículo, como requisito previo a la elevación de la Escritura Pública de la minuta respectiva."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2009-01-01",
+      "norm": "dleg-972",
+      "text": [
+        "En los casos de enajenación de inmuebles o derechos sobre los mismos, el enajenante abonará con carácter de pago definitivo el monto que resulte de aplicar la tasa del seis coma veinticinco por ciento (6,25%) sobre el importe que resulte de deducir el veinte por ciento (20%) de la renta bruta.",
+        "El enajenante deberá presentar ante el notario público el comprobante o el formulario de pago que acredite el pago del Impuesto al que se refiere este artículo, como requisito previo a la elevación de la Escritura Pública de la minuta respectiva."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

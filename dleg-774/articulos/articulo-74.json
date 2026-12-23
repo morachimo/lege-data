@@ -1,0 +1,28 @@
+{
+  "id": "art-74",
+  "label": "Artículo 74",
+  "heading": {
+    "text": "Retención de rentas de cuarta categoría",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "2004-12-09",
+      "norm": "original",
+      "text": [
+        "Tratándose de rentas de cuarta categoría, las personas, empresas y entidades a que se refiere el inciso b) del Artículo 71 de esta ley, deberán retener con carácter de pago a cuenta del Impuesto a la Renta el 10% (diez por ciento) de las rentas brutas que abonen o acrediten.",
+        "El monto retenido se abonará según los plazos previstos por el Código Tributario para las obligaciones de periodicidad mensual."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2015-01-01",
+      "norm": "ley-30296",
+      "text": [
+        "Tratándose de rentas de cuarta categoría, las personas, empresas y entidades a que se refiere el inciso b) del artículo 71 de esta Ley, deberán retener con carácter de pago a cuenta del Impuesto a la Renta el 8% (ocho por ciento) de las rentas brutas que abonen o acrediten.",
+        "El monto retenido se abonará según los plazos previstos por el Código Tributario para las obligaciones de periodicidad mensual."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

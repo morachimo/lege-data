@@ -1,0 +1,29 @@
+{
+  "id": "art-124",
+  "label": "Artículo 124",
+  "heading": {
+    "text": "Libros y registros contables",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2004-12-09",
+      "norm": "original",
+      "text": [
+        "Mediante Resolución de Superintendencia se establecerá los libros y registros contables que los sujetos de este Régimen se encuentran obligados a llevar."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2008-10-01",
+      "norm": "dleg-1086",
+      "text": [
+        "Los sujetos del presente Régimen están obligados a llevar un Registro de Compras y un Registro de Ventas de acuerdo con las normas vigentes sobre la materia."
+      ],
+      "heading": "Libros y Registros Contables",
+      "approx": true,
+      "checked": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,343 @@
+{
+  "id": "dleg-774",
+  "title": "Ley del Impuesto a la Renta",
+  "subtitle": "Decreto Legislativo 774, texto único ordenado",
+  "published": "2004-12-08",
+  "inForce": "2004-12-09",
+  "checked": "2026-12-23",
+  "about": "Es el texto único ordenado de la Ley del Impuesto a la Renta (Decreto Legislativo 774), aprobado por el Decreto Supremo 179-2004-EF. El historial de Lege empieza en diciembre de 2004 y no muestra los cambios anteriores. El Capítulo XVI, sobre el anticipo adicional, no aparece: el Tribunal Constitucional lo declaró inconstitucional (expediente 00033-2004-AI/TC).",
+  "headingsNote": "El texto oficial solo trae sumillas en los capítulos XIV y XV y en parte de las disposiciones transitorias y finales. Las demás, entre corchetes, son de Lege.",
+  "structure": [
+    {
+      "id": "capitulo-1",
+      "kind": "capitulo",
+      "label": "Capítulo I",
+      "heading": "Del ámbito de aplicación",
+      "articles": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "5-a"
+      ]
+    },
+    {
+      "id": "capitulo-2",
+      "kind": "capitulo",
+      "label": "Capítulo II",
+      "heading": "De la base jurisdiccional del impuesto",
+      "articles": [
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13"
+      ]
+    },
+    {
+      "id": "capitulo-3",
+      "kind": "capitulo",
+      "label": "Capítulo III",
+      "heading": "De los contribuyentes",
+      "articles": [
+        "14",
+        "14-a",
+        "14-b",
+        "15",
+        "16",
+        "17"
+      ]
+    },
+    {
+      "id": "capitulo-4",
+      "kind": "capitulo",
+      "label": "Capítulo IV",
+      "heading": "De las inafectaciones y exoneraciones",
+      "articles": [
+        "18",
+        "19"
+      ]
+    },
+    {
+      "id": "capitulo-5",
+      "kind": "capitulo",
+      "label": "Capítulo V",
+      "heading": "De la renta bruta",
+      "articles": [
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "24-a",
+        "24-b",
+        "25",
+        "25-a",
+        "26",
+        "27",
+        "28",
+        "29",
+        "29-a",
+        "30",
+        "31",
+        "32",
+        "32-a",
+        "33",
+        "34"
+      ]
+    },
+    {
+      "id": "capitulo-6",
+      "kind": "capitulo",
+      "label": "Capítulo VI",
+      "heading": "De la renta neta",
+      "articles": [
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45",
+        "46",
+        "47",
+        "48",
+        "48-a",
+        "49",
+        "50",
+        "51",
+        "51-a",
+        "52"
+      ]
+    },
+    {
+      "id": "capitulo-7",
+      "kind": "capitulo",
+      "label": "Capítulo VII",
+      "heading": "De las tasas del impuesto",
+      "articles": [
+        "52-a",
+        "53",
+        "54",
+        "55",
+        "55-a",
+        "56"
+      ]
+    },
+    {
+      "id": "capitulo-8",
+      "kind": "capitulo",
+      "label": "Capítulo VIII",
+      "heading": "Del ejercicio gravable",
+      "articles": [
+        "57",
+        "58",
+        "59"
+      ]
+    },
+    {
+      "id": "capitulo-9",
+      "kind": "capitulo",
+      "label": "Capítulo IX",
+      "heading": "Del régimen para determinar la renta",
+      "articles": [
+        "60",
+        "61",
+        "62",
+        "63",
+        "64",
+        "65",
+        "66"
+      ]
+    },
+    {
+      "id": "capitulo-10",
+      "kind": "capitulo",
+      "label": "Capítulo X",
+      "heading": "De los responsables y de las retenciones del impuesto",
+      "articles": [
+        "67",
+        "68",
+        "69",
+        "70",
+        "71",
+        "72",
+        "73",
+        "73-a",
+        "73-b",
+        "73-c",
+        "73-d",
+        "74",
+        "75",
+        "76",
+        "76-a",
+        "77",
+        "77-a",
+        "78",
+        "78-a"
+      ]
+    },
+    {
+      "id": "capitulo-11",
+      "kind": "capitulo",
+      "label": "Capítulo XI",
+      "heading": "De las declaraciones juradas, liquidación y pago del impuesto",
+      "articles": [
+        "79",
+        "80",
+        "81",
+        "82",
+        "83",
+        "84",
+        "84-a",
+        "84-b",
+        "85",
+        "86",
+        "87",
+        "88",
+        "89"
+      ]
+    },
+    {
+      "id": "capitulo-12",
+      "kind": "capitulo",
+      "label": "Capítulo XII",
+      "heading": "De la administración del impuesto y su determinación sobre base presunta",
+      "articles": [
+        "90",
+        "91",
+        "92",
+        "93",
+        "94",
+        "95",
+        "96",
+        "97",
+        "98",
+        "99",
+        "100",
+        "101",
+        "102"
+      ]
+    },
+    {
+      "id": "capitulo-13",
+      "kind": "capitulo",
+      "label": "Capítulo XIII",
+      "heading": "De la reorganización de sociedades o empresas",
+      "articles": [
+        "103",
+        "104",
+        "105",
+        "105-a",
+        "106",
+        "107",
+        "108",
+        "109",
+        "110"
+      ]
+    },
+    {
+      "id": "capitulo-14",
+      "kind": "capitulo",
+      "label": "Capítulo XIV",
+      "heading": "Del régimen de transparencia fiscal internacional",
+      "articles": [
+        "111",
+        "112",
+        "113",
+        "114",
+        "115",
+        "116",
+        "116-a",
+        "116-b"
+      ]
+    },
+    {
+      "id": "capitulo-15",
+      "kind": "capitulo",
+      "label": "Capítulo XV",
+      "heading": "Del Régimen Especial del Impuesto a la Renta",
+      "articles": [
+        "117",
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "124-a"
+      ]
+    },
+    {
+      "id": "disposiciones-transitorias-finales",
+      "kind": "disposiciones",
+      "heading": "Disposiciones transitorias y finales",
+      "disposiciones": [
+        "disposicion-transitoria-final-1",
+        "disposicion-transitoria-final-2",
+        "disposicion-transitoria-final-3",
+        "disposicion-transitoria-final-4",
+        "disposicion-transitoria-final-5",
+        "disposicion-transitoria-final-6",
+        "disposicion-transitoria-final-7",
+        "disposicion-transitoria-final-8",
+        "disposicion-transitoria-final-9",
+        "disposicion-transitoria-final-10",
+        "disposicion-transitoria-final-11",
+        "disposicion-transitoria-final-12",
+        "disposicion-transitoria-final-13",
+        "disposicion-transitoria-final-14",
+        "disposicion-transitoria-final-15",
+        "disposicion-transitoria-final-16",
+        "disposicion-transitoria-final-17",
+        "disposicion-transitoria-final-18",
+        "disposicion-transitoria-final-19",
+        "disposicion-transitoria-final-20",
+        "disposicion-transitoria-final-21",
+        "disposicion-transitoria-final-22",
+        "disposicion-transitoria-final-23",
+        "disposicion-transitoria-final-24",
+        "disposicion-transitoria-final-25",
+        "disposicion-transitoria-final-26",
+        "disposicion-transitoria-final-27",
+        "disposicion-transitoria-final-28",
+        "disposicion-transitoria-final-29",
+        "disposicion-transitoria-final-30",
+        "disposicion-transitoria-final-31",
+        "disposicion-transitoria-final-32",
+        "disposicion-transitoria-final-33",
+        "disposicion-transitoria-final-34",
+        "disposicion-transitoria-final-35",
+        "disposicion-transitoria-final-36",
+        "disposicion-transitoria-final-37",
+        "disposicion-transitoria-final-38",
+        "disposicion-transitoria-final-39",
+        "disposicion-transitoria-final-40",
+        "disposicion-transitoria-final-41",
+        "disposicion-transitoria-final-42",
+        "disposicion-transitoria-final-43",
+        "disposicion-transitoria-final-44",
+        "disposicion-transitoria-final-45",
+        "disposicion-transitoria-final-46",
+        "disposicion-transitoria-final-47",
+        "disposicion-transitoria-final-48",
+        "disposicion-transitoria-final-49",
+        "disposicion-transitoria-final-50",
+        "disposicion-transitoria-final-51",
+        "disposicion-transitoria-final-52",
+        "disposicion-transitoria-final-53",
+        "disposicion-transitoria-final-54",
+        "disposicion-transitoria-final-55"
+      ]
+    }
+  ]
+}

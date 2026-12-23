@@ -1,0 +1,52 @@
+{
+  "id": "art-53",
+  "label": "Artículo 53",
+  "heading": {
+    "text": "Tasas sobre la renta neta global",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "2004-12-09",
+      "norm": "original",
+      "text": [
+        "El impuesto a cargo de las personas naturales, sociedades conyugales, de ser el caso, y sucesiones indivisas, domiciliadas, se determinará aplicando sobre la renta neta global anual, la escala progresiva acumulativa siguiente:",
+        "Renta Neta Global | Tasa",
+        "Hasta 27 UIT | 15%",
+        "Por el exceso de 27 UIT y hasta 54 UIT | 21%",
+        "Por el exceso de 54 UIT | 30%",
+        "La renta neta global anual comprende las rentas de primera, segunda, cuarta y quinta categorías, además de la determinada conforme al Artículo 51 de esta Ley, con excepción de lo señalado en el párrafo siguiente.",
+        "Los dividendos y cualquier otra forma de distribución de utilidades a que se refiere el inciso i) del Artículo 24 de la Ley estarán gravados con la tasa de cuatro punto uno por ciento (4.1%). La renta neta global anual no comprende los dividendos ni cualquier otra forma de distribución de utilidades a que se refiere el inciso i) del Artículo 24 de la Ley."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2009-01-01",
+      "norm": "dleg-972",
+      "text": [
+        "El impuesto a cargo de personas naturales, sucesiones indivisas y sociedades conyugales que optaron por tributar como tal, domiciliadas en el país, se determina aplicando a la suma de su renta neta del trabajo y la renta de fuente extranjera a que se refiere el artículo 51 de esta Ley, la escala progresiva acumulativa siguiente:",
+        "Suma de la Renta Neta del Trabajo y renta de fuente extranjera | Tasa",
+        "Hasta 27 UIT | 15%",
+        "Por el exceso de 27 UIT y hasta 54 UIT | 21%",
+        "Por el exceso de 54 UIT | 30%"
+      ],
+      "checked": "2026-12-23",
+      "heading": "Tasas sobre la renta del trabajo de domiciliados"
+    },
+    {
+      "from": "2015-01-01",
+      "norm": "ley-30296",
+      "text": [
+        "El impuesto a cargo de personas naturales, sucesiones indivisas y sociedades conyugales que optaron por tributar como tales, domiciliadas en el país, se determina aplicando a la suma de su renta neta del trabajo y la renta de fuente extranjera a que se refiere el artículo 51 de esta Ley, la escala progresiva acumulativa de acuerdo a lo siguiente:",
+        "A partir del ejercicio gravable 2015:",
+        "Suma de la Renta Neta de Trabajo y de la Renta de Fuente Extranjera | Tasa",
+        "Hasta 5 UIT | 8%",
+        "Más de 5 UIT hasta 20 UIT | 14%",
+        "Más de 20 UIT hasta 35 UIT | 17%",
+        "Más de 35 UIT hasta 45 UIT | 20%",
+        "Más de 45 UIT | 30%"
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}
