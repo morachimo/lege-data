@@ -1,0 +1,26 @@
+{
+  "id": "art-83",
+  "label": "Artículo 83",
+  "heading": {
+    "text": "Tasa del Impuesto Especial a las Ventas",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2000-11-01",
+      "norm": "ley-27350",
+      "text": [
+        "La tasa por concepto del Impuesto Especial a las Ventas aplicable a la importación y venta de bienes afectos será del 4% (cuatro por ciento) sobre la base imponible."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2001-05-01",
+      "norm": "dleg-918",
+      "text": [],
+      "note": "Derogado por el Decreto Legislativo 918. Con él desapareció el Impuesto Especial a las Ventas.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

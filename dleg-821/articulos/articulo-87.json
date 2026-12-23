@@ -1,0 +1,27 @@
+{
+  "id": "art-87",
+  "label": "Artículo 87",
+  "heading": {
+    "text": "Comprobantes de pago y registros",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2000-11-01",
+      "norm": "ley-27350",
+      "text": [
+        "Los contribuyentes del Impuesto Especial a las Ventas deberán entregar comprobantes de pago por las operaciones que realicen, consignando en éstos el precio o valor global, sin discriminar el Impuesto; dichos comprobantes de pago serán emitidos en la forma y condiciones que establezca la SUNAT. El comprador del bien está obligado a aceptar el traslado del Impuesto.",
+        "Los contribuyentes del Impuesto Especial a las Ventas están obligados a llevar un Registro de Ventas e Ingresos y otro de Compras en los que anotarán las operaciones que realicen, de acuerdo a las normas que señale el Reglamento,"
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2001-05-01",
+      "norm": "dleg-918",
+      "text": [],
+      "note": "Derogado por el Decreto Legislativo 918. Con él desapareció el Impuesto Especial a las Ventas.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "art-17",
+  "label": "Artículo 17",
+  "heading": {
+    "text": "Tasa del impuesto",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1999-04-16",
+      "norm": "original",
+      "text": [
+        "La tasa del impuesto es 16%."
+      ],
+      "note": "Entre agosto de 2003 y febrero de 2011 la tasa que se cobró fue 17 %, no 16 %: varias leyes la subieron año por año sin cambiar este texto. A esa tasa se le suma el impuesto de promoción municipal.",
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2026-01-01",
+      "norm": "ley-32387",
+      "text": [
+        "La tasa del impuesto es 14 %."
+      ],
+      "note": "La tasa de 14 % todavía no regiría: la Ley 32387 la baja por etapas y sube en la misma medida el impuesto de promoción municipal. El impuesto general es 15,5 % en 2026, 15 % en 2027, 14,5 % en 2028 y 14 % desde 2029; sumado al municipal sigue siendo 18 %.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "art-13",
+  "label": "Artículo 13",
+  "heading": {
+    "text": "Base imponible",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1999-04-16",
+      "norm": "original",
+      "text": [
+        "La base imponible está constituida por:",
+        "a) El valor de venta, en las ventas de bienes.",
+        "b) El total de la retribución, en la prestación o utilización de servicios.",
+        "c) El valor de construcción, en los contratos de construcción.",
+        "d) El ingreso percibido, en la venta de inmuebles, con exclusión del correspondiente al valor del terreno.",
+        "e) El valor CIF aduanero determinado con arreglo a la legislación pertinente, más los derechos e impuestos que afecten la importación con excepción del Impuesto General a las Ventas, en las importaciones."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2004-01-01",
+      "norm": "dleg-944",
+      "text": [
+        "La base imponible está constituida por:",
+        "a) El valor de venta, en las ventas de bienes.",
+        "b) El total de la retribución, en la prestación o utilización de servicios.",
+        "c) El valor de construcción, en los contratos de construcción.",
+        "d) El ingreso percibido, en la venta de inmuebles, con exclusión del correspondiente al valor del terreno.",
+        "e) El Valor en Aduana determinado con arreglo a la legislación pertinente, más los derechos e impuestos que afecten la importación con excepción del Impuesto General a las Ventas, en las importaciones."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2014-12-01",
+      "norm": "ley-30264",
+      "text": [
+        "La base imponible está constituida por:",
+        "a) El valor de venta, en las ventas de bienes e importaciones de bienes intangibles.",
+        "b) El total de la retribución, en la prestación o utilización de servicios.",
+        "c) El valor de construcción, en los contratos de construcción.",
+        "d) El ingreso percibido, en la venta de inmuebles, con exclusión del correspondiente al valor del terreno.",
+        "e) El Valor en Aduana determinado con arreglo a la legislación pertinente, más los derechos e impuestos que afecten la importación con excepción del Impuesto General a las Ventas, en las importaciones de bienes corporales."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2017-02-01",
+      "norm": "ley-30536",
+      "text": [
+        "La base imponible está constituida por:",
+        "a) El valor de venta, en las ventas de bienes e importaciones intangibles. Para los casos de venta de vehículos automóviles inmatriculados que hayan sido adquiridos de personas naturales que no realizan actividad empresarial ni son habituales en la realización de este tipo de operaciones, la base imponible se determina deduciendo del valor de venta del vehículo, el valor de su adquisición, el mismo que tendrá como sustento el acta de transferencia vehicular suscrita ante notario.",
+        "b) El total de la retribución, en la prestación o utilización de servicios.",
+        "c) El valor de construcción, en los contratos de construcción.",
+        "d) El ingreso percibido, en la venta de inmuebles, con exclusión del correspondiente al valor del terreno.",
+        "e) El Valor en Aduana determinado con arreglo a la legislación pertinente, más los derechos e impuestos que afecten la importación con excepción del Impuesto General a las Ventas, en las importaciones de bienes corporales."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

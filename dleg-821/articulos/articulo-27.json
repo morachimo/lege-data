@@ -1,0 +1,37 @@
+{
+  "id": "art-27",
+  "label": "Artículo 27",
+  "heading": {
+    "text": "Deducciones del crédito fiscal",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1999-04-16",
+      "norm": "original",
+      "text": [
+        "Del crédito fiscal se deducirá:",
+        "a) El Impuesto Bruto correspondiente al importe de los descuentos que el sujeto hubiera obtenido con posterioridad a la emisión del comprobante de pago que respalde la adquisición que origina dicho crédito fiscal, presumiéndose, sin admitir prueba en contrario, que los descuentos obtenidos operan en proporción a la base imponible consignada en el citado documento.",
+        "Los descuentos a que se hace referencia en el párrafo anterior, son aquellos que no constituyan retiro de bienes;",
+        "b) El Impuesto Bruto correspondiente a la parte proporcional del valor de venta de los bienes que el sujeto hubiera devuelto o de la retribución del servicio no realizado;",
+        "c) El exceso del Impuesto Bruto consignado en los comprobantes de pago correspondientes a las adquisiciones que originan dicho crédito fiscal.",
+        "Las deducciones deberán estar respaldadas por las notas de crédito a que se refiere el último párrafo del artículo anterior."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2012-08-01",
+      "norm": "dleg-1116",
+      "text": [
+        "Del crédito fiscal se deducirá:",
+        "a) El Impuesto Bruto correspondiente al importe de los descuentos que el sujeto hubiera obtenido con posterioridad a la emisión del comprobante de pago que respalde la adquisición que origina dicho crédito fiscal, presumiéndose, sin admitir prueba en contrario, que los descuentos obtenidos operan en proporción a la base imponible consignada en el citado documento.",
+        "Los descuentos a que se hace referencia en el párrafo anterior, son aquellos que no constituyan retiro de bienes;",
+        "b) El Impuesto Bruto correspondiente a la parte proporcional del valor de venta de los bienes que el sujeto hubiera devuelto o de la retribución del servicio no realizado restituida. En el caso que los bienes no se hubieran entregado al adquirente por anulación de ventas, se deducirá el Impuesto Bruto correspondiente a la parte proporcional del monto devuelto.",
+        "c) El exceso del Impuesto Bruto consignado en los comprobantes de pago correspondientes a las adquisiciones que originan dicho crédito fiscal.",
+        "Las deducciones deberán estar respaldadas por las notas de crédito a que se refiere el último párrafo del artículo anterior."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

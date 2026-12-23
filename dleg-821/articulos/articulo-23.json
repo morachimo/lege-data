@@ -1,0 +1,32 @@
+{
+  "id": "art-23",
+  "label": "Artículo 23",
+  "heading": {
+    "text": "Operaciones gravadas y no gravadas",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1999-04-16",
+      "norm": "original",
+      "text": [
+        "Para efecto de la determinación del crédito fiscal, cuando el sujeto del Impuesto realice conjuntamente operaciones gravadas y no gravadas, deberá seguirse el procedimiento que señale el reglamento.",
+        "Sólo para efecto del presente artículo y tratándose de las operaciones comprendidas en el inciso d) del Artículo 1 del presente dispositivo, se considerarán como operaciones no gravadas, la transferencia del terreno."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2018-10-01",
+      "norm": "dleg-1395",
+      "text": [
+        "Cuando el sujeto del Impuesto realice conjuntamente operaciones gravadas y no gravadas, solo podrá utilizar como crédito fiscal el Impuesto que haya gravado la adquisición de bienes, servicios, contratos de construcción e importaciones, destinados a operaciones gravadas y de exportación.",
+        "Para tal efecto, deberá contabilizar separadamente la adquisición de bienes, servicios, contratos de construcción e importaciones destinados exclusivamente a operaciones gravadas y de exportación, de aquellas destinadas a operaciones no gravadas.",
+        "Si en un periodo de doce (12) meses, incluyendo el mes al que corresponde el crédito fiscal, el sujeto del impuesto hubiera realizado cuando menos una vez operaciones gravadas y no gravadas, y tuviese en el mes adquisiciones que no pueda determinar su destino a operaciones gravadas o no con el impuesto, el crédito fiscal que corresponda a tales adquisiciones se deberá calcular proporcionalmente conforme al procedimiento que establezca el reglamento.",
+        "Tratándose de contribuyentes que inicien o reinicien actividades, el periodo a que hace referencia el párrafo anterior se computará desde el mes en que iniciaron o reiniciaron actividades hasta completar los doce (12) meses.",
+        "Solo para efecto del presente artículo y tratándose de las operaciones comprendidas en el inciso d) del artículo 1 del presente dispositivo, se considerará como operación no gravada, la transferencia del terreno."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

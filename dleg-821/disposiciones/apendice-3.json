@@ -1,0 +1,44 @@
+{
+  "id": "apendice-3",
+  "label": "Apéndice III",
+  "heading": {
+    "text": "Bienes afectos al Impuesto Selectivo al Consumo",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2022-04-04",
+      "norm": "ds-068-2022-ef",
+      "text": [
+        "Partidas nacionales | Productos | Monto en soles",
+        "2701.11.00.00 | Antracitas para uso energético | 51,72 por tonelada",
+        "2701.12.00.00-\n2701.19.00.00 | Hulla bituminosa para uso energético y las demás hullas | 55,19 por tonelada",
+        "2710.12.13.10\n2710.12.19.00\n2710.12.20.00\n2710.20.00.90 | Gasolina para motores con un número de Octano Research (RON) inferior a 84 | 1,27 por galón",
+        "2710.12.13.21\n2710.12.19.00\n2710.12.20.00\n2710.20.00.90 | Gasolina para motores con 7,8% en volumen de alcohol carburante, con un número de Octano Research (RON) superior o igual a 84, pero inferior a 90 | 1,22 por galón",
+        "2710.12.13.29\n2710.12.19.00\n2710.12.20.00\n2710.20.00.90 | Las demás gasolinas para motores, con un número de Octano Research (RON) superior o igual a 84, pero inferior a 90 | 1,27 por galón",
+        "2710.12.13.31\n2710.12.19.00\n2710.12.20.00\n2710.20.00.90 | Gasolina para motores con 7,8% en volumen de alcohol carburante, con un número de Octano Research (RON) superior o igual a 90, pero inferior a 95 | 1,16 por galón",
+        "2710.12.13.39\n2710.12.19.00\n2710.12.20.00\n2710.20.00.90 | Las demás gasolinas para motores, con un número de Octano Research (RON) superior o igual a 90, pero inferior a 95 | 1,21 por galón",
+        "2710.12.13.41\n2710.12.19.00\n2710.12.20.00\n2710.20.00.90 | Gasolina para motores con 7,8% en volumen de alcohol carburante, con un número de Octano Research (RON) superior o igual a 95, pero inferior a 97 | 1,13 por galón",
+        "2710.12.13.49\n2710.12.19.00\n2710.12.20.00\n2710.20.00.90 | Las demás gasolinas para motores, con un número de Octano Research (RON) superior o igual a 95, pero inferior a 97 | 1.17 por galón",
+        "2710.12.13.51\n2710.12.19.00\n2710.12.20.00\n2710.20.00.90 | Gasolina para motores con 7,8% en volumen de alcohol carburante, con un número de Octano Research (RON) superior o igual a 97 | 1.13 por galón",
+        "2710.12.13.59\n2710.12.19.00\n2710.12.20.00\n2710.20.00.90 | Las demás gasolinas para motores, con un número de Octano Research (RON) superior o igual a 97 | 1.17 por galón",
+        "2710.19.14.00-\n2710.19.15.90 | Queroseno y Carburorreactores tipo queroseno para reactores y turbinas (Turbo A1), excepto la venta en el país o la importación para aeronaves de:\n- Entidades del Gobierno General, de conformidad con lo dispuesto en el numeral 1 del artículo 2 de la Ley N.° 28411 – Ley General del Sistema Nacional de Presupuesto.\n- Gobiernos Extranjeros, entendiéndose como tales, los gobiernos reconocidos de cada país, representados por sus Ministerios de Relaciones Exteriores o equivalentes en su territorio y por sus misiones diplomáticas, incluyendo embajadas, jefes de misión, agentes diplomáticos, oficinas consulares, y las agencias oficiales de cooperación.\n- Explotadores aéreos de conformidad con lo dispuesto en el artículo 71 de la Ley N.° 27261 – Ley de Aeronáutica Civil, certificados por la Dirección General de Aeronáutica Civil del Ministerio de Transportes y Comunicaciones, para operar aeronaves.\nTambién se encuentran dentro de la excepción dispuesta en el párrafo anterior la venta en el país o la importación para Comercializadores de combustibles de aviación que cuenten con la constancia de registro vigente emitida por la Dirección General de Hidrocarburos del Ministerio de Energía y Minas. | 1.93 por galón",
+        "2710.19.21.11/\n2710.19.21.99 | Gasoils – (gasóleo) | 1,58 por galón",
+        "2710.19.21.11/\n2710.19.21.99 | Los demás gasoils -excepto los Diesel B2 y B5 - | 1,26 por galón",
+        "2710.19.21.21 | Diesel B2, con un contenido de azufre menor o igual a 50 ppm | 1,04 por galón",
+        "2710.19.21.29 | Los demás Diesel B2 | 1,24 por galón",
+        "2710.19.21.31 | Diesel B5, con un contenido de azufre menor o igual a 50 ppm | 1,01 por galón",
+        "2710.19.21.39 | Los demás Diesel B5 | 1,20 por galón",
+        "2710.19.22.10 | Residual 6, excepto la venta en el país o la importación para Comercializadores de combustibles para embarcaciones que cuenten con la constancia de registro vigente emitida por la Dirección General de Hidrocarburos del Ministerio de Energía y Minas. | 0,92 por galón",
+        "2710.19.22.90 | Los demás fueloils (fuel) | 1,00 por galón",
+        "2710.20.00.11 | Diesel B2, con un contenido de azufre menor o igual a 50 ppm | 1,70 por galón",
+        "2710.20.00.12/\n2710.20.00.13 | Diesel B5 y Diesel B20, con un contenido de azufre menor o igual a 50 ppm | 1,49 por galón",
+        "2710.20.00.19 | Las demás mezclas de Diesel 2 con Biodiésel B 100 | 1,70 por galón",
+        "2711.12.00.00/\n2711.19.00.00 | Gas Licuado de Petróleo | 0.00 por galón"
+      ],
+      "note": "Lege no muestra la redacción anterior: el historial de los apéndices todavía no está en Lege.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

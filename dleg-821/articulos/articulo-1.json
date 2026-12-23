@@ -1,0 +1,28 @@
+{
+  "id": "art-1",
+  "label": "Artículo 1",
+  "heading": {
+    "text": "Operaciones gravadas",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1999-04-16",
+      "norm": "original",
+      "text": [
+        "El Impuesto General a las Ventas grava las siguientes operaciones:",
+        "a) La venta en el país de bienes muebles;",
+        "b) La prestación o utilización de servicios en el país;",
+        "c) Los contratos de construcción;",
+        "d) La primera venta de inmuebles que realicen los constructores de los mismos.",
+        "Asimismo, la posterior venta del inmueble que realicen las empresas vinculadas con el constructor, cuando el inmueble haya sido adquirido directamente de éste o de empresas vinculadas económicamente con el mismo.",
+        "Lo dispuesto en el párrafo anterior no será de aplicación cuando se demuestre que el precio de la venta realizada es igual o mayor al valor de mercado. Se entiende por valor de mercado el que normalmente se obtiene en las operaciones onerosas que el constructor o la empresa realizan con terceros no vinculados, o el valor de tasación, el que resulte mayor.",
+        "Para efecto de establecer la vinculación económica es de aplicación lo dispuesto en el Artículo 54 del presente dispositivo.",
+        "También se considera como primera venta la que se efectúe con posterioridad a la reorganización o traspaso de empresas.",
+        "e) La importación de bienes."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

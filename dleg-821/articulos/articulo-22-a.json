@@ -1,0 +1,30 @@
+{
+  "id": "art-22-a",
+  "label": "Artículo 22-A",
+  "heading": {
+    "text": "Adquisiciones que otorgan derecho a crédito fiscal",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2011-01-02",
+      "norm": "ley-29646",
+      "text": [
+        "Los bienes, servicios y contratos de construcción que se destinen a operaciones gravadas o que se destinen a servicios prestados en el exterior no gravados con el impuesto a los que se refiere el artículo 34-A de la Ley, y cuya adquisición o importación dan derecho a crédito fiscal son:",
+        "a) Los insumos, materias primas, bienes intermedios y servicios afectos, utilizados en la elaboración de los bienes que se producen o en los servicios que se presten.",
+        "b) Los bienes de activo fijo, tales como inmuebles, maquinarias y equipos, así como sus partes, piezas, repuestos y accesorios.",
+        "c) Los bienes adquiridos para ser vendidos.",
+        "d) Otros bienes, servicios y contratos de construcción cuyo uso o consumo sea necesario para la realización de las operaciones gravadas y que su importe sea permitido deducir como gasto o costo de la empresa.\" (1) (2)"
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2012-08-01",
+      "norm": "dleg-1116",
+      "text": [],
+      "note": "Derogado por el Decreto Legislativo 1116.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

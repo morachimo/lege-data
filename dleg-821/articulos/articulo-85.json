@@ -1,0 +1,27 @@
+{
+  "id": "art-85",
+  "label": "Artículo 85",
+  "heading": {
+    "text": "Crédito fiscal",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2000-11-01",
+      "norm": "ley-27350",
+      "text": [
+        "El Impuesto General a las Ventas pagado por la adquisición o por la importación de bienes o servicios, o contratos de construcción, no constituye crédito fiscal para los sujetos que realicen la venta en el país de bienes afectos al Impuesto Especial a las Ventas.",
+        "Los contribuyentes del Régimen General del Impuesto General a las Ventas no podrán aplicar como crédito fiscal el Impuesto Especial a las Ventas que haya gravado la adquisición de bienes afectos."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2001-05-01",
+      "norm": "dleg-918",
+      "text": [],
+      "note": "Derogado por el Decreto Legislativo 918. Con él desapareció el Impuesto Especial a las Ventas.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

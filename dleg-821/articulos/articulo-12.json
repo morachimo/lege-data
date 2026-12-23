@@ -1,0 +1,20 @@
+{
+  "id": "art-12",
+  "label": "Artículo 12",
+  "heading": {
+    "text": "Impuesto bruto",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1999-04-16",
+      "norm": "original",
+      "text": [
+        "El Impuesto Bruto correspondiente a cada operación gravada es el monto resultante de aplicar la tasa del Impuesto sobre la base imponible.",
+        "El Impuesto Bruto correspondiente al contribuyente por cada período tributario, es la suma de los Impuestos Brutos determinados conforme al párrafo precedente por las operaciones gravadas de ese período."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

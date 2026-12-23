@@ -1,0 +1,21 @@
+{
+  "id": "art-35",
+  "label": "Artículo 35",
+  "heading": {
+    "text": "Aplicación del saldo a favor",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1999-04-16",
+      "norm": "original",
+      "text": [
+        "El saldo a favor establecido en el artículo anterior se deducirá del Impuesto Bruto, si lo hubiere, de cargo del mismo sujeto. De no ser posible esa deducción en el período por no existir operaciones gravadas o ser éstas insuficientes para absorber dicho saldo, el exportador podrá compensarlo automáticamente con la deuda tributaria por pagos a cuenta y de regularización del Impuesto a la Renta.",
+        "Si no tuviera Impuesto a la Renta que pagar durante el año o en el transcurso de algún mes o éste fuera insuficiente para absorber dicho saldo, podrá compensarlo con la deuda tributaria correspondiente a cualquier otro tributo que sea ingreso del Tesoro Público respecto de los cuales el sujeto tenga la calidad de contribuyente.",
+        "En el caso que no fuera posible lo señalado anteriormente, procederá la devolución, la misma que se realizará de acuerdo a lo establecido en la norma reglamentaria pertinente."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

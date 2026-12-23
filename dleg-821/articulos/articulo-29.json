@@ -1,0 +1,31 @@
+{
+  "id": "art-29",
+  "label": "Artículo 29",
+  "heading": {
+    "text": "Declaración y pago",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1999-04-16",
+      "norm": "original",
+      "text": [
+        "Los sujetos del Impuesto, sea en calidad de contribuyentes como de responsables, deberán presentar una declaración jurada sobre las operaciones gravadas y exoneradas realizadas en el período tributario del mes calendario anterior, en la cual dejarán constancia del Impuesto mensual, del crédito fiscal y, en su caso, del Impuesto retenido. Igualmente determinarán y pagarán el Impuesto resultante o, si correspondiere, determinarán el saldo del crédito fiscal que haya excedido al Impuesto del respectivo período.",
+        "Los exportadores estarán obligados a presentar la declaración jurada a que se hace referencia en el párrafo anterior, en la que consignarán los montos que consten en los comprobantes de pago por exportaciones, aún cuando no se hayan realizado los embarques respectivos.",
+        "La SUNAT podrá establecer o exceptuar de la obligación de presentar declaraciones juradas en los casos que estime conveniente, a efecto de garantizar una mejor administración o recaudación del Impuesto."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2004-03-01",
+      "norm": "dleg-950",
+      "text": [
+        "Los sujetos del Impuesto, sea en calidad de contribuyentes como de responsables, deberán presentar una declaración jurada sobre las operaciones gravadas y exoneradas realizadas en el período tributario del mes calendario anterior, en la cual dejarán constancia del Impuesto mensual, del crédito fiscal y, en su caso, del Impuesto retenido o percibido. Igualmente determinarán y pagarán el Impuesto resultante o, si correspondiere, determinarán el saldo del crédito fiscal que haya excedido al Impuesto del respectivo período.",
+        "Los exportadores estarán obligados a presentar la declaración jurada a que se hace referencia en el párrafo anterior, en la que consignarán los montos que consten en los comprobantes de pago por exportaciones, aún cuando no se hayan realizado los embarques respectivos.",
+        "La SUNAT podrá establecer o exceptuar de la obligación de presentar declaraciones juradas en los casos que estime conveniente, a efecto de garantizar una mejor administración o recaudación del Impuesto."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

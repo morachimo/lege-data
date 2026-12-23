@@ -1,0 +1,20 @@
+{
+  "id": "art-5",
+  "label": "Artículo 5",
+  "heading": {
+    "text": "Operaciones exoneradas",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1999-04-16",
+      "norm": "original",
+      "text": [
+        "Están exoneradas del Impuesto General a las Ventas las operaciones contenidas en los Apéndices I y II.",
+        "También se encuentran exonerados los contribuyentes del Impuesto cuyo giro o negocio consiste en realizar exclusivamente las operaciones exoneradas a que se refiere el párrafo anterior u operaciones inafectas, cuando vendan bienes que fueron adquiridos o producidos para ser utilizados en forma exclusiva en dichas operaciones exoneradas o inafectas."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

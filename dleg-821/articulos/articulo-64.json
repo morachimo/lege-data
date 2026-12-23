@@ -1,0 +1,27 @@
+{
+  "id": "art-64",
+  "label": "Artículo 64",
+  "heading": {
+    "text": "Pago por productores o importadores de bienes afectos",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "1999-04-16",
+      "norm": "original",
+      "text": [
+        "El pago del Impuesto Selectivo al Consumo a cargo de los productores o importadores de cerveza, licores, bebidas alcohólicas, bebidas gasificadas, jarabeadas o no, aguas minerales, naturales o artificiales, combustibles derivados del petróleo y cigarrillos, se sujetará a las normas que establezca el reglamento."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2004-01-01",
+      "norm": "dleg-944",
+      "text": [
+        "El pago del Impuesto Selectivo al Consumo a cargo de los productores o importadores de cerveza, licores, bebidas alcohólicas, bebidas gasificadas, jarabeadas o no, aguas minerales, naturales o artificiales, combustibles derivados del petróleo y cigarrillos, se sujetará a las normas que establezca el Reglamento."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}
