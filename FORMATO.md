@@ -216,7 +216,7 @@ Los `id` (`art-2`, `art-2-inc-24-a`, `titulo-1-cap-2`) forman las direcciones de
 - El `id` sigue al número, no a la materia. Si una reforma renumera una lista, cada inciso conserva el `id` de su número y una `note` explica qué cambió de lugar.
 - Un `id` derogado no se reutiliza para otra disposición.
 
-La exportación a Akoma Ntoso (estándar OASIS LegalDocML) deriva sus identificadores (`eId`) de estos, sin cambiarlos. Por ejemplo, `art-2` → `art_2`, `art-2-inc-1` → `art_2__para_1`, `art-2-inc-24-a` → `art_2__para_24__point_a`, `art-32-cierre` → `art_32__wrapUp`.
+El sitio publica también cada ley en Akoma Ntoso (estándar OASIS LegalDocML), y sus identificadores (`eId`) salen de estos y de los rótulos (`label`), según la convención de nombres del estándar: `art-2` → `art_2`, `art-7-a` → `art_7A`, `art-2-inc-1` → `art_2__para_1`, `art-2-inc-24-a` → `art_2__para_24__point_a`, `art-32-cierre` → `art_32__wrapup`. Un numeral con el número del artículo lo conserva: «Numeral 13.5» → `art_13__para_13-5`. Tampoco cambian una vez publicados, así que no conviene cambiar el número de un `label`.
 
 ## Fuentes y verificación
 
