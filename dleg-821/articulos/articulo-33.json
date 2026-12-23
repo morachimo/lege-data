@@ -40,7 +40,6 @@
         "Las operaciones consideradas como exportación de servicios son las contenidas en el Apéndice V. Dicho Apéndice podrá ser modificado mediante Decreto Supremo refrendado por el Ministro de Economía y Finanzas.",
         "El Reglamento establecerá los requisitos que deben cumplir los servicios contenidos en el Apéndice V."
       ],
-      "approx": true,
       "checked": "2026-12-23"
     },
     {
@@ -185,6 +184,7 @@
         "También, a solicitud de parte, se podrán incorporar nuevos servicios al Apéndice V. Para tal efecto, el solicitante deberá presentar una solicitud ante el Ministerio de Economía y Finanzas y el Ministerio de Comercio Exterior y Turismo para que, mediante decreto supremo, dispongan que el servicio objeto de la solicitud califica como exportación bajo alguna de las modalidades señaladas en el Apéndice V de la Ley y sea agregado a dicho Apéndice.",
         "El reglamento establecerá los requisitos que deben cumplir los servicios contenidos en el Apéndice V."
       ],
+      "heading": "Exportación de bienes o servicios",
       "checked": "2026-12-23"
     },
     {
@@ -267,6 +267,7 @@
         "ñ. Estacionamiento de la aeronave.",
         "Se considera exportador al productor de bienes que venda sus productos a clientes del exterior, a través de comisionistas que operen únicamente como intermediarios encargados de realizar los despachos de exportación, sin agregar valor al bien, siempre que cumplan con las disposiciones establecidas por Aduanas sobre el particular."
       ],
+      "heading": "Exportación de bienes y servicios",
       "note": "Ese mismo día también rigen cambios del Decreto Legislativo 1125 y del Decreto Legislativo 1116.",
       "checked": "2026-12-23"
     },
@@ -379,7 +380,7 @@
       "checked": "2026-12-23"
     },
     {
-      "from": "2023-10-05",
+      "from": "2023-11-01",
       "norm": "dleg-1552",
       "text": [
         "La exportación de bienes o servicios, así como los contratos de construcción ejecutados en el exterior, no están afectos al Impuesto General a las Ventas.",
@@ -440,6 +441,7 @@
         "La SUNAT puede establecer la forma, plazo y condiciones para solicitar y atender dicha prórroga, así como los mecanismos necesarios para controlar la adecuada aplicación de lo dispuesto en el presente numeral, que incluye, entre otros, los comprobantes de pagos, registros y documentos de control.",
         "Se considera exportador al productor de bienes que venda sus productos a clientes del exterior, a través de comisionistas que operen únicamente como intermediarios encargados de realizar los despachos de exportación, sin agregar valor al bien, siempre que cumplan con las disposiciones establecidas por Aduanas sobre el particular."
       ],
+      "note": "Este cambio rige desde que entró en vigencia su reglamento, el Decreto Supremo 214-2023-EF.",
       "checked": "2026-12-23"
     }
   ]
