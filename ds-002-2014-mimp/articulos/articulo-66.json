@@ -1,0 +1,39 @@
+{
+  "id": "art-66",
+  "label": "Artículo 66",
+  "heading": {
+    "text": "Acceso a programas sociales",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-66-inc-1",
+      "label": "Párrafo 66.1",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "66.1 El Ministerio de la Mujer y Poblaciones Vulnerables, a través del CONADIS, diseña e implementa un sistema de información accesible, en coordinación con el gobierno nacional, regional y local, para que se facilite el acceso a los programas sociales o de subsidios del Estado a las personas con discapacidad que cumplan con los criterios de elegibilidad establecidos por el respectivo programa social o de subsidios del Estado y de corresponder, con la certificación de la clasificación socioeconómica del Padrón General de Hogares - PGH, de la Unidad Central de Focalización - UCF del Sistema de Focalización de Hogares - SISFOH."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-66-inc-2",
+      "label": "Párrafo 66.2",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "66.2 Los programas sociales o de subsidios del Estado priorizan la atención de mujeres, niños y niñas, con discapacidad que viven en situación de pobreza."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

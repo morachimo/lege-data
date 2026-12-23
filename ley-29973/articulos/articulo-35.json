@@ -1,0 +1,39 @@
+{
+  "id": "art-35",
+  "label": "Artículo 35",
+  "heading": {
+    "text": "Derecho a la educación",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-35-inc-1",
+      "label": "Párrafo 35.1",
+      "versions": [
+        {
+          "from": "2012-12-25",
+          "norm": "original",
+          "text": [
+            "35.1 La persona con discapacidad tiene derecho a recibir una educación de calidad, con enfoque inclusivo, que responda a sus necesidades y potencialidades, en el marco de una efectiva igualdad de oportunidades. El Ministerio de Educación regula, promueve, supervisa, controla y garantiza su matrícula en las instituciones educativas públicas y privadas de las diferentes etapas, modalidades y niveles del sistema educativo nacional."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-35-inc-2",
+      "label": "Párrafo 35.2",
+      "versions": [
+        {
+          "from": "2012-12-25",
+          "norm": "original",
+          "text": [
+            "35.2 Ninguna institución educativa pública o privada puede negar el acceso o permanencia de una persona por motivos de discapacidad."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

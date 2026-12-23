@@ -1,0 +1,39 @@
+{
+  "id": "art-45",
+  "label": "Artículo 45",
+  "heading": {
+    "text": "Derecho al trabajo",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-45-inc-1",
+      "label": "Párrafo 45.1",
+      "versions": [
+        {
+          "from": "2012-12-25",
+          "norm": "original",
+          "text": [
+            "45.1 La persona con discapacidad tiene derecho a trabajar, en igualdad de condiciones que las demás, en un trabajo libremente elegido o aceptado, con igualdad de oportunidades y de remuneración por trabajo de igual valor, y con condiciones de trabajo justas, seguras y saludables."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-45-inc-2",
+      "label": "Párrafo 45.2",
+      "versions": [
+        {
+          "from": "2012-12-25",
+          "norm": "original",
+          "text": [
+            "45.2 El Ministerio de Trabajo y Promoción del Empleo, el Consejo Nacional para la Integración de la Persona con Discapacidad (Conadis) y los gobiernos regionales promueven y garantizan el respeto y el ejercicio de los derechos laborales de la persona con discapacidad, así como el desarrollo de sus capacidades y habilidades, a través de las distintas unidades orgánicas que tengan esas funciones."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

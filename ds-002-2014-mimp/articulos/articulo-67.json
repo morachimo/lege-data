@@ -1,0 +1,99 @@
+{
+  "id": "art-67",
+  "label": "Artículo 67",
+  "heading": {
+    "text": "Certificación de la persona con discapacidad",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-67-inc-1",
+      "label": "Párrafo 67.1",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "67.1 Las personas con discapacidad o sus representantes legales, padres, tutores, curadores e interesados en obtener la certificación de la discapacidad, deben solicitarlo en los servicios de los hospitales que señala el artículo 76 de la Ley."
+          ],
+          "checked": "2026-12-23"
+        },
+        {
+          "from": "2019-07-22",
+          "norm": "ds-013-2019-mimp",
+          "text": [
+            "67.1 La persona con discapacidad interesada en obtener la certificación de la discapacidad debe solicitarlo en las Instituciones Prestadoras de Servicios de Salud - IPRESS certificadoras de la discapacidad, públicas, privadas o mixtas a nivel nacional, en forma personal o mediante sus padres, tutores, representantes o apoyos designados."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-67-inc-2",
+      "label": "Párrafo 67.2",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "67.2 La evaluación, calificación y certificación de la discapacidad son gratuitas por única vez."
+          ],
+          "checked": "2026-12-23"
+        },
+        {
+          "from": "2019-07-22",
+          "norm": "ds-013-2019-mimp",
+          "text": [
+            "67.2 El proceso para la certificación de la discapacidad comprende la evaluación, calificación y certificación. Conforme al numeral 76.1 del artículo 76 de la Ley, la evaluación es financiada por las Instituciones Administradoras de Fondos de Aseguramiento en Salud - IAFAS a la que esté afiliada la persona con discapacidad."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-67-inc-3",
+      "label": "Párrafo 67.3",
+      "versions": [
+        {
+          "from": "2019-07-22",
+          "norm": "ds-013-2019-mimp",
+          "text": [
+            "67.3 En el caso de la persona con discapacidad que no se encuentre afiliada a una Institución Administradora de Fondos de Aseguramiento en Salud - IAFAS, el personal de salud de las Instituciones Prestadoras de Servicios de Salud - IPRESS analiza y orienta su afiliación a aquella que le corresponda.",
+            "De no lograr la afiliación a una Institución Administradora de Fondos de Aseguramiento en Salud - IAFAS, la evaluación, calificación y certificación se realiza, de manera gratuita, en las Instituciones Prestadoras de Servicios de Salud - IPRESS certificadoras del Ministerio de Salud."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-67-inc-4",
+      "label": "Párrafo 67.4",
+      "versions": [
+        {
+          "from": "2019-07-22",
+          "norm": "ds-013-2019-mimp",
+          "text": [
+            "67.4 Las personas con discapacidad que presenten deficiencias evidentes o congénitas son certificadas una vez constatada la deficiencia por el médico certificador de la discapacidad, sin la necesidad de exámenes auxiliares que lo corroboren."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-67-inc-5",
+      "label": "Párrafo 67.5",
+      "versions": [
+        {
+          "from": "2019-07-22",
+          "norm": "ds-013-2019-mimp",
+          "text": [
+            "67.5 La Dirección Regional de Salud, la Gerencia Regional de Salud, la Dirección de Redes Integradas de Salud o quien haga sus veces, realiza una evaluación preliminar para determinar qué especialidad médica se requiere para la certificación que no puede ser atendida por sus dependencias; de tal manera que el Ministerio de Salud pueda disponer el recurso humano necesario para la atención de la demanda de certificación, por parte de las Brigadas Itinerantes Calificadoras de Discapacidad (BICAD).",
+            "Las organizaciones de y para personas con discapacidad pueden solicitar la atención de Brigadas Itinerantes Calificadoras de Discapacidad (BICAD) ante la Dirección Regional de Salud, a la Gerencia Regional de Salud y a la Dirección de Redes Integradas de Salud o quien haga sus veces. La información contenida en dichas solicitudes es analizada e incluida, de ser pertinente, en la evaluación de necesidades que dichas dependencias elaboran para justificar la solicitud de las Brigadas Itinerantes Calificadoras de Discapacidad (BICAD) ante el Ministerio de Salud."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

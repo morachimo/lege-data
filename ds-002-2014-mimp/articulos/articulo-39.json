@@ -1,0 +1,39 @@
+{
+  "id": "art-39",
+  "label": "Artículo 39",
+  "heading": {
+    "text": "Permanencia de la persona con discapacidad en las instituciones de educación superior",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-39-inc-1",
+      "label": "Párrafo 39.1",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "39.1 Las universidades, institutos y escuelas superiores, públicos y privados, a través de las instancias responsables de administrar los planes operativos, así como las oficinas ejecutoras de proyectos y presupuestos, incorporan acciones que permitan al estudiante con discapacidad desarrollar su actividad académica de manera satisfactoria garantizando su permanencia, para lo cual, sus instalaciones deben contar con adecuaciones arquitectónicas, adaptaciones tecnológicas, mobiliarios, bibliotecas y equipos accesibles, entre otros."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-39-inc-2",
+      "label": "Párrafo 39.2",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "39.2 Las universidades, institutos y escuelas superiores, públicos y privados, garantizan al estudiante con discapacidad la libertad de elección de los distintos formatos y medios utilizables para su comunicación; asimismo, capacitan a los docentes en aspectos relacionados a las adaptaciones curriculares, metodológicas, materiales y evaluación."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

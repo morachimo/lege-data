@@ -1,0 +1,82 @@
+{
+  "id": "art-101",
+  "label": "Artículo 101",
+  "heading": {
+    "text": "Inspecciones preliminares",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-101-inc-1",
+      "label": "Párrafo 101.1",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "101.1 Sin perjuicio de lo dispuesto en el artículo 99, la Presidencia del CONADIS puede ordenar la realización de inspecciones preliminares, de carácter inopinado y reservado, a efectos de determinar la existencia de circunstancias o indicios que justifiquen la instauración del procedimiento sancionador.",
+            "Para el efecto, simultáneamente, con la notificación de la denuncia, puede efectuarse una inspección, a pedido del denunciante o de oficio, en caso de que sea pertinente."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-101-inc-2",
+      "label": "Párrafo 101.2",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "101.2 Sin perjuicio de utilizar otros medios tecnológicos que permitan el registro de los hechos, realizada la inspección se levanta un acta que es firmada por quien se encuentre a cargo de aquélla, por el denunciado y por el representante legal, según corresponda."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-101-inc-3",
+      "label": "Párrafo 101.3",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "101.3 La institución investigada designará a una persona para que facilite y colabore con el desarrollo de la diligencia. Sin embargo, la ausencia de aquélla no constituye impedimento para la realización de ésta. La falta de designación de dicha persona será merituada al momento de graduar la sanción, si ésta corresponde."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-101-inc-4",
+      "label": "Párrafo 101.4",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "101.4 En caso de que el denunciado o el representante legal de la entidad se niegue a la inspección, se deja constancia en el acta respectiva."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-101-inc-5",
+      "label": "Párrafo 101.5",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "101.5 Sólo puede considerarse las observaciones que formule el denunciado o representante legal de la entidad si suscriben el acta correspondiente."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

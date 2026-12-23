@@ -1,0 +1,71 @@
+{
+  "id": "art-75",
+  "label": "Artículo 75",
+  "heading": {
+    "text": "Requisitos para ejercer la Presidencia del Consejo Nacional para la Integración de la Persona con Discapacidad (CONADIS)",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2014-04-09",
+      "norm": "original",
+      "text": [
+        "Para ejercer la Presidencia se requiere además de los requisitos establecidos en el numeral 66.2 del artículo 66 de la Ley, los siguientes:"
+      ],
+      "checked": "2026-12-23"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-75-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "a) Ser ciudadano peruano."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-75-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "b) Trayectoria acreditada de 5 años en el reconocimiento de los derechos de las personas con discapacidad."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-75-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "c) Experiencia acreditada en gestión pública."
+          ],
+          "checked": "2026-12-23"
+        },
+        {
+          "from": "2017-06-16",
+          "norm": "ds-066-2017-pcm",
+          "text": [
+            "c) Experiencia acreditada en gestión en el sector público y/o privado."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

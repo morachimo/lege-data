@@ -1,0 +1,69 @@
+{
+  "id": "art-17",
+  "label": "Artículo 17",
+  "heading": {
+    "text": "Condiciones de las edificaciones públicas y privadas",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-17-inc-1",
+      "label": "Párrafo 17.1",
+      "versions": [
+        {
+          "from": "2012-12-25",
+          "norm": "original",
+          "text": [
+            "17.1 Las edificaciones públicas y privadas que brinden u ofrezcan servicios al público deben contar con ambientes y rutas accesibles para permitir el libre desplazamiento y atención de la persona con discapacidad en igualdad de condiciones que las demás, de conformidad con las normas técnicas de accesibilidad para personas con discapacidad."
+          ],
+          "checked": "2026-12-23"
+        },
+        {
+          "from": "2017-07-06",
+          "norm": "ley-30603",
+          "text": [
+            "17.1 Las edificaciones públicas y privadas que brinden u ofrezcan servicios al público deben contar con ambientes y rutas accesibles para permitir el libre desplazamiento y atención de la persona con discapacidad en igualdad de condiciones que las demás, de conformidad con las normas técnicas de accesibilidad para las personas con discapacidad."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-17-inc-2",
+      "label": "Párrafo 17.2",
+      "versions": [
+        {
+          "from": "2012-12-25",
+          "norm": "original",
+          "text": [
+            "17.2 Los propietarios, administradores, promotores u organizadores que realizan actividades y espectáculos públicos habilitan y acondicionan ingresos, áreas, ambientes y servicios higiénicos para el uso de la persona con discapacidad, así como la señalización correspondiente."
+          ],
+          "checked": "2026-12-23"
+        },
+        {
+          "from": "2017-07-06",
+          "norm": "ley-30603",
+          "text": [
+            "17.2 Los espacios públicos y privados de uso público con fines recreacionales que cuenten con juegos infantiles, deben ser accesibles para niños, niñas y adolescentes con discapacidad y cumplir con los estándares de diseño universal."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-17-inc-3",
+      "label": "Párrafo 17.3",
+      "versions": [
+        {
+          "from": "2017-07-06",
+          "norm": "ley-30603",
+          "text": [
+            "17.3 Los propietarios, administradores, promotores u organizadores que realizan actividades y espectáculos públicos habilitan y acondicionan ingresos, áreas, ambientes y servicios higiénicos para el uso de la persona con discapacidad, así como la señalización correspondiente."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

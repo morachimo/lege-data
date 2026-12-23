@@ -1,0 +1,28 @@
+{
+  "id": "art-5",
+  "label": "Artículo 5",
+  "heading": {
+    "text": "Rol de la familia",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2012-12-25",
+      "norm": "original",
+      "text": [
+        "El Estado reconoce el rol de la familia en la inclusión y participación efectiva en la vida social de la persona con discapacidad. Le presta orientación y capacitación integral sobre la materia, y facilita su acceso a servicios y programas de asistencia social."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2023-06-17",
+      "norm": "ley-31789",
+      "text": [
+        "5.1 El Estado reconoce el rol de la familia en la inclusión y participación efectiva en la vida social de la persona con discapacidad. Le presta orientación y capacitación integral sobre la materia, y facilita su acceso a servicios y programas de asistencia social.",
+        "5.2 El Estado promueve y facilita el acceso al empleo para las personas que realicen el cuidado de personas con discapacidad dependientes."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

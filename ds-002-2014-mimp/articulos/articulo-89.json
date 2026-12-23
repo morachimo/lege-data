@@ -1,0 +1,30 @@
+{
+  "id": "art-89",
+  "label": "Artículo 89",
+  "heading": {
+    "text": "De los mecanismos de participación ciudadana en el SINAPEDIS",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2014-04-09",
+      "norm": "original",
+      "text": [
+        "Los Gobiernos Regionales y Gobiernos Locales, a través de sus instancias de coordinación, promueven y aseguran la efectividad de los diversos mecanismos de participación de los ciudadanos con discapacidad en el diseño y gestión de las políticas públicas que los involucran."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2021-06-05",
+      "norm": "ds-005-2021-mimp",
+      "text": [
+        "El CONADIS identifica el conjunto de bienes, servicios y regulaciones dirigidos a las personas con discapacidad, de acuerdo a su curso de vida, que son necesarios para coadyuvar a lograr su desarrollo integral, y ante la existencia de brechas, coordina con la entidad competente en el proceso del diseño, formulación, planeamiento e implementación del bien, servicio o la regulación."
+      ],
+      "status": "replaced",
+      "heading": "De la identificación de bienes y servicios que atiendan a la persona con discapacidad de acuerdo a su curso de vida",
+      "note": "El Decreto Supremo 005-2021-MIMP puso en este número un artículo sobre otra materia.",
+      "checked": "2026-12-23"
+    }
+  ]
+}

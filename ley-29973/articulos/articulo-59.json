@@ -1,0 +1,27 @@
+{
+  "id": "art-59",
+  "label": "Artículo 59",
+  "heading": {
+    "text": "Pensiones no contributivas por discapacidad severa",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2012-12-25",
+      "norm": "original",
+      "text": [
+        "La persona con discapacidad severa que se encuentre en situación de pobreza bajo los criterios del Sistema de Focalización de Hogares (Sisfoh) y que no tenga un ingreso o pensión que provenga del ámbito público o privado recibe una pensión no contributiva a cargo del Estado. Corresponde a las direcciones de Salud expedir los certificados de discapacidad severa y a Conadis registrarlos. El reglamento fija las condiciones y requisitos para el progresivo acceso a este beneficio."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2026-07-03",
+      "norm": "ley-32683",
+      "text": [
+        "La persona con discapacidad severa que se encuentre en situación de pobreza bajo los criterios del Sistema de Focalización de Hogares (SISFOH) y que no tenga una pensión que provenga del ámbito público o privado recibe una pensión no contributiva a cargo del Estado. Corresponde a las direcciones de Salud expedir los certificados de discapacidad severa, al Ministerio de Salud entregar la información a las instancias correspondientes para el sustento de la entrega de la pensión no contributiva y al Consejo Nacional para la Integración de la Persona con Discapacidad (CONADIS) registrar dicha información. El reglamento fija las condiciones y requisitos para el progresivo acceso a este beneficio."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "art-85",
+  "label": "Artículo 85",
+  "heading": {
+    "text": "Encuentro Nacional del SINAPEDIS",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2014-04-09",
+      "norm": "original",
+      "text": [
+        "Es la instancia que reúne una vez al año a representantes de los Gobiernos Regionales y Gobiernos Locales, con la finalidad de intercambiar experiencias, contribuir a su formación y recibir sus aportes con relación a la perspectiva de discapacidad. El CONADIS es el encargado de su organización."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2021-06-05",
+      "norm": "ds-005-2021-mimp",
+      "text": [
+        "85.1 El Encuentro Nacional del SINAPEDIS es un mecanismo de intercambio de experiencias en gestión pública y conocimientos sobre discapacidad.",
+        "85.2 El CONADIS es el encargado de su gestión y centraliza las diferentes acciones en materia de discapacidad que se han implementado."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

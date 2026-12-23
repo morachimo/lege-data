@@ -1,0 +1,39 @@
+{
+  "id": "art-52",
+  "label": "Artículo 52",
+  "heading": {
+    "text": "Conservación del empleo",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-52-inc-1",
+      "label": "Párrafo 52.1",
+      "versions": [
+        {
+          "from": "2012-12-25",
+          "norm": "original",
+          "text": [
+            "52.1 Los programas de readaptación y rehabilitación profesional del Seguro Social de Salud (EsSalud) y del Ministerio de Salud promueven y garantizan la reintegración al trabajo de la persona que adquiere una discapacidad por accidente o enfermedad."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-52-inc-2",
+      "label": "Párrafo 52.2",
+      "versions": [
+        {
+          "from": "2012-12-25",
+          "norm": "original",
+          "text": [
+            "52.2 El personal que adquiere una discapacidad durante la relación laboral tiene derecho a conservar su puesto de trabajo cuando, realizados los ajustes razonables correspondientes, esta no es determinante para el desempeño de sus tareas. Caso contrario, dicho personal es transferido a un puesto que sea compatible con sus capacidades y aptitudes, en la medida que exista vacante, y que no implique riesgos para su seguridad y su salud o las de otras personas."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "art-44",
+  "label": "Artículo 44",
+  "heading": {
+    "text": "Instalaciones, equipamiento y recursos en la actividad deportiva de la persona con discapacidad",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-44-inc-1",
+      "label": "Párrafo 44.1",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "44.1 El Instituto Peruano del Deporte - IPD, a través de la Oficina de Infraestructura, organiza, dirige, coordina, controla, y supervisa las acciones de construcción, rehabilitación y conservación de las edificaciones e infraestructura deportiva, a fin que contribuya a la formación de deportistas con discapacidad en actividades deportivas de alta competencia."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-44-inc-2",
+      "label": "Párrafo 44.2",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "44.2 El Plan Nacional de Deporte incorpora la perspectiva de discapacidad, a fin que la infraestructura deportiva que administra el Instituto Peruano del Deporte cumpla con las normas técnicas de accesibilidad para personas con discapacidad. Asimismo, se implementen las condiciones de equipamiento necesarias para que la persona con discapacidad desarrolle la actividad deportiva."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-44-inc-3",
+      "label": "Párrafo 44.3",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "44.3 Los Gobiernos Regionales y Locales prevén en sus planes de desarrollo concertado la implementación de infraestructura deportiva y recreativa accesible para la población con discapacidad e incluyen proyectos en sus presupuestos participativos para dicho fin."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

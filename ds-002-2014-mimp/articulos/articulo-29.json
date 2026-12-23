@@ -1,0 +1,67 @@
+{
+  "id": "art-29",
+  "label": "Artículo 29",
+  "heading": {
+    "text": "Servicios de Intervención Temprana",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-29-inc-1",
+      "label": "Párrafo 29.1",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "29.1 El Ministerio de Salud establece los procedimientos para la intervención en prevención, detección, diagnóstico, atención, habilitación y rehabilitación en materia de salud de los niños y niñas menores de tres años con discapacidad o con riesgo de adquirirla. Asimismo, establece los mecanismos necesarios para que los establecimientos de salud dispongan de un registro nominal de los niños y niñas nacidos con discapacidad o con riesgo de adquirirla, disponibles para que el sector educación de su jurisdicción pueda implementar intervenciones educativas tempranas."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-29-inc-2",
+      "label": "Párrafo 29.2",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "29.2 El Ministerio de Educación establece los procedimientos para la intervención en prevención, detección y atención en materia educativa de los niños y niñas menores a tres años con discapacidad o con riesgo de adquirirla. Además articula con los demás sectores en materia de intervención temprana y brinda la información correspondiente."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-29-inc-3",
+      "label": "Párrafo 29.3",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "29.3 El Ministerio de la Mujer y Poblaciones Vulnerables, el Ministerio de Salud y el Ministerio de Educación, en coordinación con los gobiernos regionales y locales, implementan estrategias transversales de atención prioritaria a los niños y niñas menores de tres años nacidos con discapacidad o con riesgo de adquirirla, a través de los programas sociales a su cargo, considerando los criterios de selección establecidos en cada uno de ellos."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-29-inc-4",
+      "label": "Párrafo 29.4",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "29.4 El Ministerio de Desarrollo e Inclusión Social, a través de sus programas sociales, facilita al Ministerio de Salud y al Ministerio de Educación, el acceso a información para la implementación de programas de intervención temprana, para la atención prioritaria de los niños y niñas menores de tres años con discapacidad o con riesgo de adquirirla."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

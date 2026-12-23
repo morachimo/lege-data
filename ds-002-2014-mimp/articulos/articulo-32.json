@@ -1,0 +1,90 @@
+{
+  "id": "art-32",
+  "label": "Artículo 32",
+  "heading": {
+    "text": "Medicamentos, tecnologías de apoyo, dispositivos y ayuda compensatoria",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-32-inc-1",
+      "label": "Párrafo 32.1",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "32.1 El Ministerio de Salud y los Gobiernos Regionales y Locales emiten lineamientos y planes que permitan a la persona con discapacidad en situación de pobreza, acceder oportunamente a los medicamentos de calidad, tecnologías de apoyo, dispositivos y ayudas compensatorias para su atención, habilitación y rehabilitación."
+          ],
+          "checked": "2026-12-23"
+        },
+        {
+          "from": "2019-03-12",
+          "norm": "ds-006-2019-mimp",
+          "text": [
+            "32.1 El Ministerio de Salud y los gobiernos regionales y locales emiten lineamientos y planes que permitan a la persona con discapacidad acceder oportunamente a los medicamentos de calidad, tecnologías de apoyo, dispositivos y ayudas compensatorias para su atención, habilitación y rehabilitación, considerando la condición socioeconómica, geográfica y cultural de la persona con discapacidad."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-32-inc-2",
+      "label": "Párrafo 32.2",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "32.2 Los servicios de medicina, habilitación y rehabilitación del Seguro Social de Salud (ESSALUD), y los Hospitales de los Ministerios de Defensa y del Interior, de acuerdo a su competencia o responsabilidad otorgan directamente los medicamentos de calidad, tecnologías de apoyo y ayudas biomecánicas a las personas con discapacidad."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-32-inc-3",
+      "label": "Párrafo 32.3",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "32.3 El Ministerio de Salud, a través del Instituto Nacional de Rehabilitación, implementa un mecanismo que permita registrar a los beneficiarios de ayudas biomecánicas."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-32-inc-4",
+      "label": "Párrafo 32.4",
+      "versions": [
+        {
+          "from": "2019-03-12",
+          "norm": "ds-006-2019-mimp",
+          "text": [
+            "32.4 El Ministerio de Salud, el Ministerio de la Mujer y Poblaciones Vulnerables, a través del CONADIS, en coordinación con los gobiernos regionales elaboran una Estrategia Nacional multianual para promover el acceso a las tecnologías de apoyo, dispositivos y ayudas compensatorias, teniendo en cuenta la condición socioeconómica, geográfica y cultural de las personas con discapacidad.",
+            "Dicha estrategia es implementada por el gobierno regional y local, contando con la participación de las Oficinas Regionales de Atención a las Personas con Discapacidad (OREDIS) y de las Oficinas Municipales de Atención a las Personas con Discapacidad (OMAPED) y la asistencia técnica del Ministerio de Salud."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-32-inc-5",
+      "label": "Párrafo 32.5",
+      "versions": [
+        {
+          "from": "2019-03-12",
+          "norm": "ds-006-2019-mimp",
+          "text": [
+            "32.5 El Ministerio de Educación, a través de los órganos competentes, promueve acciones estratégicas a efecto que las universidades, institutos y escuelas de educación superior y centros de educación técnico-productiva en el marco de su autonomía y según corresponda, consideren el diseño, manufactura, suministro, entrega de servicios, mantenimiento y refacción de vehículos especiales, tecnologías de apoyo, dispositivos y ayudas compensatorias para personas con discapacidad como parte de los contenidos curriculares de los programas de estudio que resulten pertinentes, así como para la formulación y actualización de su oferta formativa, de acuerdo a lo establecido en los artículos 25 y 39 de la Ley Nº 29973, Ley General de la Persona con Discapacidad."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

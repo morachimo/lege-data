@@ -1,0 +1,53 @@
+{
+  "id": "art-7",
+  "label": "Artículo 7",
+  "heading": {
+    "text": "Derecho a la vida y la integridad de la persona con discapacidad",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-7-inc-1",
+      "label": "Párrafo 7.1",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "7.1 Las investigaciones médicas o científicas que involucren a una persona con discapacidad no se podrán llevar a cabo sin el consentimiento previo, libre e informado de ésta o de su representante legal, con el objeto de preservar su salud o aptitud psíquica o física, para lo cual deberá cumplirse con las normas emitidas por el sector salud."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-7-inc-2",
+      "label": "Párrafo 7.2",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "7.2 Las instituciones prestadoras de servicios de salud desarrollan y aplican protocolos de comunicación accesibles que permitan brindar información suficiente a las personas con discapacidad."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-7-inc-3",
+      "label": "Párrafo 7.3",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "7.3 El Ministerio de Salud promueve y desarrolla actividades y programas científicos en el ámbito de la genética y da especial atención a la investigación médica y científica, ligada a proporcionar una mejor calidad de vida."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

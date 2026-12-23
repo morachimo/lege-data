@@ -1,0 +1,777 @@
+{
+  "id": "art-3",
+  "label": "Artículo 3",
+  "heading": {
+    "text": "Definiciones",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2014-04-09",
+      "norm": "original",
+      "text": [
+        "Para la aplicación de la Ley y el presente Reglamento se entenderán como definiciones las siguientes:"
+      ],
+      "checked": "2026-12-23"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-3-inc-1",
+      "label": "Párrafo 3.1",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "3.1 Accesibilidad : Asegurar el acceso de las personas con discapacidad en igualdad de condiciones con las demás al entorno físico, los medios de transporte, la información y las comunicaciones, incluidos los sistemas y las tecnologías de la información y la comunicación y a otros servicios e instalaciones abiertos al público o de uso público, tanto en zonas urbanas como rurales, a fin de que puedan vivir en forma independiente y participar plenamente en todos los aspectos de la vida."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-2",
+      "label": "Párrafo 3.2",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "3.2 Ajustes Razonables : Son las modificaciones y adaptaciones necesarias y adecuadas requeridas en un caso particular que, sin imponer una carga desproporcionada o indebida, sirven para garantizar a la persona con discapacidad el goce o ejercicio, en igualdad de condiciones con los demás, de todos los derechos humanos y libertades fundamentales."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-3",
+      "label": "Párrafo 3.3",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "3.3 Dignidad : Valor intrínseco de la naturaleza humana. Principio-derecho fundante del ordenamiento jurídico y por tanto del Estado, que garantizan un conjunto de condiciones materiales concretas de existencia."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-4",
+      "label": "Párrafo 3.4",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "3.4 Diseño Universal : Diseño de productos, entornos, programas y servicios que puedan usar todas las personas, en la mayor medida posible, sin necesidad de adaptación ni diseño especializado 1."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-5",
+      "label": "Párrafo 3.5",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "3.5 Educación Inclusiva : Proceso de fortalecimiento de la capacidad del sistema educativo para llegar a todos los educandos; por lo tanto puede entenderse como una estrategia clave para alcanzar la educación para todos."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-5a",
+      "label": "Párrafo 3.5-A",
+      "versions": [
+        {
+          "from": "2019-03-12",
+          "norm": "ds-006-2019-mimp",
+          "text": [
+            "3.5-A Espacios privados de acceso y uso público con fines recreacionales que cuenten con juegos infantiles: Son aquellas áreas de propiedad privada de acceso y uso público que cuentan con instalaciones y/o equipamientos que tienen por finalidad la recreación y el esparcimiento, que incluyen juegos infantiles como parte de su mobiliario. Se encuentran incluidos los establecimientos regulados contemplados en la normativa vigente sobre licencias de funcionamiento."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-5b",
+      "label": "Párrafo 3.5-B",
+      "versions": [
+        {
+          "from": "2019-03-12",
+          "norm": "ds-006-2019-mimp",
+          "text": [
+            "3.5-B Espacios públicos con fines recreacionales que cuenten con juegos infantiles: Son aquellas áreas de propiedad del Estado, de uso público, que tienen por finalidad la recreación y esparcimiento y que incluyen juegos infantiles como parte de su mobiliario urbano."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-6",
+      "label": "Párrafo 3.6",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "3.6 Espectáculo : Evento celebrado en un teatro, circo, o en cualquier otro edificio, local, lugar o espacio en que se congreguen personas para presenciarlo."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-7",
+      "label": "Párrafo 3.7",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "3.7 Formatos y medios accesibles : Mecanismos que garantizan la comunicación de la persona con discapacidad, dentro de los cuales se encuentran la lengua de señas, el sistema braille, la comunicación táctil, los Macrotipos, la visualización de texto, los dispositivos multimedia, el lenguaje escrito, los sistemas auditivos, el lenguaje sencillo, los medios de voz digitalizados, los medios aumentativos o alternativos de comunicación y otros modos."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-8",
+      "label": "Párrafo 3.8",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "3.8 Igualdad de oportunidades para la persona con discapacidad : Principio que garantiza que los niños, niñas, hombres y mujeres con discapacidad, en su calidad de ciudadanos tengan los mismos derechos y obligaciones que los demás, a fin de lograr su participación plena y efectiva."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-9",
+      "label": "Párrafo 3.9",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "3.9 Igualdad entre el hombre y la mujer con discapacidad : Principio basado en el enfoque de género y la adopción de acciones positivas que garanticen la igualdad de oportunidades y la igualdad de trato para los hombres y las mujeres con discapacidad, proscribiendo cualquier acto, hecho o conducta discriminatoria por razón de sexo."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-10",
+      "label": "Párrafo 3.10",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "3.10 Inclusión Social : Situación en la que todas las personas puedan ejercer sus derechos, aprovechar sus habilidades y tomar ventaja de las oportunidades que se presentan en su medio."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-11",
+      "label": "Párrafo 3.11",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "3.11 Interculturalidad : Aceptación y reconocimiento de la idiosincrasia como resultado de la diversidad cultural e influencia histórica, ancestral y generacional, favoreciendo la integración y convivencia social."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-12",
+      "label": "Párrafo 3.12",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "3.12 Interpretación en el lenguaje de señas : Sistema que emplea una persona oyente intérprete de lenguaje de señas, quien se encuentra en una zona aparte, que es enfocada en un recuadro a uno de los lados de la pantalla, que traduce con las manos la información que recibe del programa que se está emitiendo."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-13",
+      "label": "Párrafo 3.13",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "3.13 Intervención Temprana : Conjunto de servicios interdisciplinarios que se proveen a niños que presentan vulnerabilidades en su desarrollo o incapacidades, en el período que transcurre desde el nacimiento hasta los 3 años de edad, abarcando estos servicios también a sus familias."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-14",
+      "label": "Párrafo 3.14",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "3.14 Juegos de Lotería : Sorteo público autorizado de dinero o bienes, entre los adquirentes de los respectivos billetes o papeletas emitidos por sus organizadores; cuya venta forma un fondo o pozo para el pago de los premios."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-14a",
+      "label": "Párrafo 3.14-A",
+      "versions": [
+        {
+          "from": "2019-03-12",
+          "norm": "ds-006-2019-mimp",
+          "text": [
+            "3.14-A Juegos infantiles: Para efectos de la Ley y el presente Reglamento, se entiende por juegos infantiles a aquellos mobiliarios urbanos instalados, de naturaleza permanente, que se ubican en espacios públicos o privados de uso público con fines recreacionales y cumplen con los estándares de diseño universal, que permiten a los niños, niñas y adolescentes realizar actividades lúdico-recreacionales, de acuerdo a su edad, de manera autónoma, segura y en igualdad de condiciones."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-15",
+      "label": "Párrafo 3.15",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "3.15 Ley : La Ley Nº 29973, Ley General de la Persona con Discapacidad."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-16",
+      "label": "Párrafo 3.16",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "3.16 Macrotipos : Sistema de impresión en tinta con caracteres ampliados."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-17",
+      "label": "Párrafo 3.17",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "3.17 Organismos vinculados a la administración de Justicia y mecanismos alternativos de resolución de conflictos : Son las Entidades que conforman el Poder Judicial, Tribunal Constitucional, Ministerio Público, Consejo Nacional de la Magistratura, el Ministerio de Justicia y Derechos Humanos, fuero Policial Militar, y demás instituciones u operadores que aplican mecanismos de resolución de conflictos."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-18",
+      "label": "Párrafo 3.18",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "3.18 Prohibición de discriminación de la persona con discapacidad : Prohibición de realizar algún acto de distinción, exclusión o restricción basada en una discapacidad, antecedente de discapacidad, consecuencia de discapacidad anterior o percepción de una discapacidad presente o pasada, que tenga el efecto o propósito de impedir o anular el reconocimiento, goce o ejercicio por parte de las personas con discapacidad, de sus derechos humanos y libertades fundamentales."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-19",
+      "label": "Párrafo 3.19",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "3.19 Participación e inclusión plena y efectiva en la sociedad de la persona con discapacidad : Proceso mediante el cual se fortalecen las facultades de la persona con discapacidad, a fin de que pueda integrarse en los diferentes aspectos de la sociedad."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-20",
+      "label": "Párrafo 3.20",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "3.20 Planes de Aseguramiento en Salud : Listas de condiciones asegurables e intervenciones y prestaciones que son financiadas por las administradoras de fondo de aseguramiento y se clasifican en los siguientes grupos: Plan Esencial de Aseguramiento en Salud (PEAS), Planes Complementarios y Planes Específicos."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-21",
+      "label": "Párrafo 3.21",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "3.21 Perspectiva de Discapacidad : Considerar que la discapacidad es el resultado de la interacción entre impedimentos físicos, mentales o sensoriales y la cultura, las instituciones sociales y los medios físicos, lo que compromete la responsabilidad del Estado y la sociedad de tomar medidas dirigidas a remover las barreras que impiden su participación plena y efectiva en la sociedad, sin discriminación y en igualdad de condiciones con las demás personas."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-22",
+      "label": "Párrafo 3.22",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "3.22 Pensión no Contributiva : Prestación monetaria, de monto mensualizado y uniforme, de carácter no heredable, inembargable e intransferible, de entrega periódica, otorgada por el Estado, sin la realización de aportaciones, a favor de la persona con discapacidad severa en situación de pobreza."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-23",
+      "label": "Párrafo 3.23",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "3.23 Productividad potencial : Máximo de recursos que pueden generarse a partir de una combinación idónea de insumos, personas u otros factores de producción."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-24",
+      "label": "Párrafo 3.24",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "3.24 Política Nacional de Promoción de Oportunidades de Empleo para la Persona con Discapacidad : Promueve la inserción formal y adecuada de la persona con discapacidad en el mercado de trabajo, aplicando estrategias tanto de diseño universal como especializadas, que se orienten a mejorar sus competencias, reconocer sus capacidades y habilidades y fomentar entornos laborales inclusivos."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-25",
+      "label": "Párrafo 3.25",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "3.25 Razonabilidad : Principio basado en la proporcionalidad entre el ejercicio de las facultades atribuidas en el marco de la ley y la finalidad a tutelar."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-26",
+      "label": "Párrafo 3.26",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "3.26 Rehabilitación Basada en la Comunidad : Estrategia dentro del desarrollo general de la comunidad para la rehabilitación, la reducción de la pobreza, la equiparación de oportunidades y la inclusión social de todas las personas con discapacidad, promoviendo la puesta en práctica de programas de Rehabilitación Basada en la Comunidad, mediante los esfuerzos combinados de las mismas personas con discapacidad, sus familias, las organizaciones y comunidades y los servicios relevantes gubernamentales y no gubernamentales de salud, educación, servicios vocacionales, sociales y otros servicios."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-27",
+      "label": "Párrafo 3.27",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "3.27 Servicio de Habilitación : Asistencia prestada a personas que sufriendo de una incapacidad congénita o desde temprana edad, no han adquirido aún suficiente capacidad o habilidad para actuar en la vida educativa, profesional y/o social, en igualdad de condiciones que las demás personas."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-28",
+      "label": "Párrafo 3.28",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "3.28 Servicio de Rehabilitación : Servicio brindado por profesionales interdisciplinarios, que con el apoyo de técnicas y tratamientos especializados recuperan o incrementan la funcionalidad de un órgano, sistema o aparato alterado por una enfermedad incapacitante."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-29",
+      "label": "Párrafo 3.29",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "3.29 Similar a un Juego de lotería : Se considera juego semejante o análogo a la lotería aquél que comparte con éste su carácter público, la presencia del azar y el otorgamiento de un premio, el mismo que está dirigido a un número plural de personas."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-30",
+      "label": "Párrafo 3.30",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "3.30 Sistema Nacional para la Integración de la Persona con Discapacidad - SINAPEDIS : Sistema funcional encargado de asegurar el cumplimiento de las políticas públicas que orientan la intervención del Estado en materia de Discapacidad, en los diferentes niveles de gobierno articulando intersectorialmente."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-31",
+      "label": "Párrafo 3.31",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "3.31 Sistemas de Apoyo : Mecanismos proporcionales y adaptados a los requerimientos de la persona con discapacidad, cuyo objeto es garantizar el pleno ejercicio de su capacidad jurídica."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-32",
+      "label": "Párrafo 3.32",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "3.32 Sistema Electoral : Conjunto de principios, normas, reglas, procedimientos técnicos legalmente establecidos, enlazados entre sí, por medio de los cuales los electores expresan su voluntad política. Está conformado por el Registro Nacional de Identificación y Estado Civil - RENIEC, la Oficina Nacional de Procesos Electorales - ONPE y el Jurado Nacional de Elecciones - JNE."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-33",
+      "label": "Párrafo 3.33",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "3.33 S istema Nacional para la Población en Riesgo : Es un sistema funcional encargado de dirigir las actividades del Estado para la promoción, atención y apoyo a niños y niñas, las y los adolescentes, mujeres, jóvenes y personas adultas mayores, y en general toda persona en situación de riesgo y abandono o con problemas síquicos, sociales o corporales que menoscaben su desarrollo humano. Conformado, entre otras entidades, por las Sociedades de Beneficencia Pública y Juntas de Participación Social, siendo el Ministerio de la Mujer y Poblaciones Vulnerables el ente rector."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-34",
+      "label": "Párrafo 3.34",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "3.34 Subtitulación : Sistema que permite visualizar textos que aparecen enmarcados en una ventana incrustada sobre la imagen del video. La visualización es voluntaria. La subtitulación tiene diversas modalidades como los textos preparados que tienen una sincronización perfecta con la imagen, textos semipreparados, que pueden no sincronizar previamente con la imagen y textos directos en donde no hay un conocimiento del texto de antemano como entrevistas en directo, debates en directo, entre otros."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-35",
+      "label": "Párrafo 3.35",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "3.35 Tecnologías de la información y la comunicación : Conjunto de tecnologías desarrolladas para gestionar información y enviarla de un lugar a otro. Incluyen las tecnologías para almacenar información y recuperarla después, enviar y recibir información de un sitio a otro, o procesar información para poder calcular resultados y elaborar informes."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-35a",
+      "label": "Párrafo 3.35-A",
+      "versions": [
+        {
+          "from": "2017-04-27",
+          "norm": "ds-003-2017-mimp",
+          "text": [
+            "3.35-A Servicio de Transporte Público Terrestre urbano e interurbano.- Para efectos del adecuado ejercicio de los derechos de las personas con discapacidad, establecido en el numeral 4 del artículo 20 de la Ley Nº 30412, Ley que modifica a la Ley General de la Persona con Discapacidad, se entiende por servicio de transporte público terrestre urbano e interurbano como aquel servicio de transporte público regular de personas de ámbito provincial. Incluyéndose dentro de dicha definición a la Red Básica del Metro de Lima y Callao, o quien haga sus veces."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-36",
+      "label": "Párrafo 3.36",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "3.36 UIT : La Unidad Impositiva Tributaria es un valor usado en las normas tributarias para determinar las bases imponibles, deducciones y límites de afectación; así como para imponer sanciones y determinar obligaciones contables o para inscribirse en el registro de contribuyentes."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-37",
+      "label": "Párrafo 3.37",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "3.37 Vehículo Especial : Medio de transporte destinado al uso o traslado de la persona con discapacidad."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-38",
+      "label": "Párrafo 3.38",
+      "versions": [
+        {
+          "from": "2026-04-09",
+          "norm": "ds-001-2026-mimp",
+          "text": [
+            "3.38. Asistente personal: Es la persona que brinda apoyo humano, con retribución dineraria, a la persona con discapacidad en situación de dependencia, que es mayor de edad y que ejerce libre determinación y manifiesta su voluntad, sin tener un vínculo familiar con esta, asegurando una relación profesional. Su labor se enfoca en facilitar una vida autónoma y en igualdad de condiciones para la persona asistida. Este cuenta con formación y/o capacitación que incluya competencias para ofrecer una asistencia flexible y personalizada, adaptándose a las necesidades individuales y circunstancias vitales de cada persona asistida."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-39",
+      "label": "Párrafo 3.39",
+      "versions": [
+        {
+          "from": "2026-04-09",
+          "norm": "ds-001-2026-mimp",
+          "text": [
+            "3.39. Asistencia personal: Es un servicio dirigido a la persona con discapacidad en situación de dependencia que sea mayor de edad y que manifieste su voluntad de recibir dicho servicio. Este consiste en brindarle apoyo humano específico para realizar actividades cotidianas, de gestión y sostenibilidad de la vida, orientado a promover su vida autónoma y en igualdad de condiciones. El servicio se presta de forma personalizada, bajo la dirección y control pleno de la persona asistida, conforme a los principios de libre determinación y autonomía. La asistencia personal es un servicio con retribución dineraria, mediante contrato entre la persona con discapacidad asistida y quien brinda el servicio, sin posibilidad de ser transferido ni compartido sin la autorización expresa de la persona con discapacidad asistida. En aquellos casos en los que otra persona sea quien contrate el servicio de asistencia personal, es la persona con discapacidad en situación de dependencia quien sigue detentando el poder de decisión respecto del servicio, respetándose en todo momento sus preferencias y necesidades individuales."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-40",
+      "label": "Párrafo 3.40",
+      "versions": [
+        {
+          "from": "2026-04-09",
+          "norm": "ds-001-2026-mimp",
+          "text": [
+            "3.40. Autocuidado: Capacidad de las personas, las familias y las comunidades para promover la salud, prevenir enfermedades, mantener la salud y hacer frente a las enfermedades y discapacidades con o sin el apoyo de un proveedor de atención médica. En el campo del trabajo de cuidado, alude al conjunto de actividades realizadas por el cuidador para preservar su bienestar (físico, mental y social) y prevenir el síndrome del cuidador."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-41",
+      "label": "Párrafo 3.41",
+      "versions": [
+        {
+          "from": "2026-04-09",
+          "norm": "ds-001-2026-mimp",
+          "text": [
+            "3.41. Persona cuidadora: Es la persona que brinda los cuidados a la persona con discapacidad en situación de dependencia, menor o mayor de edad, que, por diversos factores, puede o no ejercer libre determinación o expresar su voluntad, siendo familiar o no de la persona que recibe los cuidados y que se desempeña con o sin retribución dineraria."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-42",
+      "label": "Párrafo 3.42",
+      "versions": [
+        {
+          "from": "2026-04-09",
+          "norm": "ds-001-2026-mimp",
+          "text": [
+            "3.42. Familiar cuidador: Es la persona que, con relación laboral existente en el sector privado o público, por razón de vínculo familiar hasta el cuarto grado de consanguinidad o segundo de afinidad, asume además la responsabilidad de brindar cuidados, sin retribución dineraria, a una persona con discapacidad en situación de dependencia."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-43",
+      "label": "Párrafo 3.43",
+      "versions": [
+        {
+          "from": "2026-04-09",
+          "norm": "ds-001-2026-mimp",
+          "text": [
+            "3.43. Cuidados para personas con discapacidad en situación de dependencia: Es el conjunto amplio de actividades orientadas a proteger, mantener, recuperar y promover las capacidades y el desarrollo de la autonomía de la persona con discapacidad en situación de dependencia, menor o mayor de edad, tanto dentro como fuera del hogar, contribuyendo con su bienestar físico, biológico, emocional, afectivo y social a lo largo de todo su ciclo de vida, adaptándose a distintas formas y necesidades. Asimismo, estas actividades abarcan desde el autocuidado hasta el cuidado intenso, extenso y especializado, directo o indirecto, de la persona con discapacidad en situación de dependencia e implican la provisión de las condiciones necesarias para su realización y la gestión integral del cuidado, orientada a contribuir con su proyecto de vida. Los cuidados pueden variar según el contexto de la persona con discapacidad en situación de dependencia y pueden ser remunerados o no."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-44",
+      "label": "Párrafo 3.44",
+      "versions": [
+        {
+          "from": "2026-04-09",
+          "norm": "ds-001-2026-mimp",
+          "text": [
+            "3.44. Espacios de respiro: Espacios físicos diseñados para ofrecer apoyo y descanso temporal al familiar cuidador en la labor del cuidado, a fin de prevenir la posible sobrecarga o síndrome del familiar cuidador. Estos espacios temporales y accesibles pueden incluir actividades recreativas, terapias, servicios de psicología, talleres, cuidados a domicilio, o simplemente un tiempo de relajación, u otros que promuevan el autocuidado y permitan tomar un descanso mientras la persona con discapacidad en situación de dependencia a la que cuida se encuentra en un ambiente seguro y accesible, el cual puede ubicarse en el mismo espacio de respiro."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-45",
+      "label": "Párrafo 3.45",
+      "versions": [
+        {
+          "from": "2026-04-09",
+          "norm": "ds-001-2026-mimp",
+          "text": [
+            "3.45. Persona con discapacidad en situación de dependencia: Es aquella persona con discapacidad que requiere apoyos específicos y/o permanentes y/o especializados, de corresponder, para desarrollar actividades de la vida diaria y satisfacer sus necesidades básicas, las cuales se evalúan desde un enfoque interdisciplinario para promover una vida independiente. La situación de dependencia no impide que la persona con discapacidad pueda manifestar su voluntad o ejercer libre determinación."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-46",
+      "label": "Párrafo 3.46",
+      "versions": [
+        {
+          "from": "2026-04-09",
+          "norm": "ds-001-2026-mimp",
+          "text": [
+            "3.46. Plan de asistencia personal: Es un documento orientativo para brindar el servicio de asistencia personal respetando la libre determinación y autonomía, en el cual se detallan las actividades diarias, de gestión y sostenibilidad de la vida, personalizadas según las necesidades, preferencias y circunstancias individuales de cada persona con discapacidad en situación de dependencia."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-47",
+      "label": "Párrafo 3.47",
+      "versions": [
+        {
+          "from": "2026-04-09",
+          "norm": "ds-001-2026-mimp",
+          "text": [
+            "3.47. Servicios turísticos: Se entiende por servicios turísticos a aquellos que tienen el objeto principal de proporcionar servicios turísticos directos de utilidad básica e indispensable para el desarrollo de las actividades de los turistas, los cuales pueden ser brindados a través de personas naturales o jurídicas que participan en la actividad turística, de acuerdo con el Anexo N° I de la Ley N° 32392, Nueva Ley General de Turismo."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-48",
+      "label": "Párrafo 3.48",
+      "versions": [
+        {
+          "from": "2026-04-09",
+          "norm": "ds-001-2026-mimp",
+          "text": [
+            "3.48. Servicios de restauración: Se entiende por servicios de restauración aquellos dirigidos al expendio de alimentos y bebidas al público, que cuenten con Registro Único de Contribuyentes (RUC) y la debida licencia municipal para su funcionamiento y la actividad comercial vinculada."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-49",
+      "label": "Párrafo 3.49",
+      "versions": [
+        {
+          "from": "2026-04-09",
+          "norm": "ds-001-2026-mimp",
+          "text": [
+            "3.49. Oferta de los servicios turísticos: Se entiende como el conjunto de productos y/o servicios puestos a disposición del usuario para su adquisición o disfrute. Esto incluye, pero no se limita a actividades, paquetes turísticos, recorridos, experiencias, guías, transporte turístico, alojamiento y otros servicios definidos en el marco de la Ley N° 32392, Nueva Ley General de Turismo; así como las disposiciones normativas especiales, propias de cada actividad, según corresponda."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-3-inc-50",
+      "label": "Párrafo 3.50",
+      "versions": [
+        {
+          "from": "2026-04-09",
+          "norm": "ds-001-2026-mimp",
+          "text": [
+            "3.50. Oferta de los servicios de restauración: Se entiende como el conjunto de opciones de alimentos y bebidas detalladas en las cartas de platos como los menús fijos, platos a la carta, opciones promocionales, bebidas disponibles para el cliente, entre otros que se dispongan."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

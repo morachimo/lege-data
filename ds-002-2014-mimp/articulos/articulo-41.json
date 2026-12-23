@@ -1,0 +1,39 @@
+{
+  "id": "art-41",
+  "label": "Artículo 41",
+  "heading": {
+    "text": "Bibliotecas Accesibles",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-41-inc-1",
+      "label": "Párrafo 41.1",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "41.1 El Ministerio de Educación y el Ministerio de Cultura desarrollan acciones conjuntas con otros organismos del sector público y privado para la ejecución de mecanismos orientados a la creación e implementación de bibliotecas accesibles, como fuente fundamental de acceso a la cultura, la formación y el disfrute intelectual, a fin de lograr el acceso a la información de la persona con discapacidad en igualdad de oportunidades."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-41-inc-2",
+      "label": "Párrafo 41.2",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "41.2 Las bibliotecas accesibles diseñan e implementan el servicio de acceso a los equipos electrónicos, tecnológicos, informáticos y audiovisuales, mediante ordenadores con conexión a internet, software que transforme el texto digital en voz y otros equipos accesibles para las personas con discapacidad."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

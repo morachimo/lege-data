@@ -1,0 +1,113 @@
+{
+  "id": "art-83-b",
+  "label": "Artículo 83-B",
+  "heading": {
+    "text": "Rol de los Gobiernos Locales en el SINAPEDIS",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2021-06-05",
+      "norm": "ds-005-2021-mimp",
+      "text": [
+        "Los gobiernos locales, en el marco del SINAPEDIS, tienen los siguientes roles:"
+      ],
+      "checked": "2026-12-23"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-83-b-inc-a",
+      "label": "Literal a",
+      "versions": [
+        {
+          "from": "2021-06-05",
+          "norm": "ds-005-2021-mimp",
+          "text": [
+            "a) Formular, ejecutar, realizar el seguimiento y evaluar las intervenciones en discapacidad a nivel local, acorde con las políticas nacionales aprobadas en la materia."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-83-b-inc-b",
+      "label": "Literal b",
+      "versions": [
+        {
+          "from": "2021-06-05",
+          "norm": "ds-005-2021-mimp",
+          "text": [
+            "b) Liderar la organización y canalización de la participación de las personas con discapacidad, sus familias, y organizaciones que reivindican sus derechos para programar intervenciones que logren su plena inclusión."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-83-b-inc-c",
+      "label": "Literal c",
+      "versions": [
+        {
+          "from": "2021-06-05",
+          "norm": "ds-005-2021-mimp",
+          "text": [
+            "c) Canalizar las necesidades y demandas basadas en evidencia de las personas con discapacidad con los gobiernos regionales para la provisión de bienes y servicios."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-83-b-inc-d",
+      "label": "Literal d",
+      "versions": [
+        {
+          "from": "2021-06-05",
+          "norm": "ds-005-2021-mimp",
+          "text": [
+            "d) Incorporar en su accionar la perspectiva de discapacidad de manera transversal en el diseño, implementación, seguimiento y evaluación de sus intervenciones."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-83-b-inc-e",
+      "label": "Literal e",
+      "versions": [
+        {
+          "from": "2021-06-05",
+          "norm": "ds-005-2021-mimp",
+          "text": [
+            "e) Desarrollar los procesos de consulta previo a la aprobación de normas legislativas y administrativas, políticas y programas sobre cuestiones relativas a la discapacidad, de acuerdo a los mecanismos e instrumentos establecidos por el CONADIS."
+          ],
+          "checked": "2026-12-23"
+        },
+        {
+          "from": "2026-04-09",
+          "norm": "ds-001-2026-mimp",
+          "text": [
+            "e) Desarrollar los procesos de consulta previos a la aprobación de normas legislativas y administrativas, políticas y programas sobre cuestiones relativas a la discapacidad, de acuerdo con las disposiciones e instrumentos establecidos por el CONADIS."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-83-b-inc-f",
+      "label": "Literal f",
+      "versions": [
+        {
+          "from": "2021-06-05",
+          "norm": "ds-005-2021-mimp",
+          "text": [
+            "f) Colaborar con otras entidades del sector público o privado para la prestación de bienes y servicios a favor de las personas con discapacidad, a través de convenios interinstitucionales de cogestión o cofinanciamiento para optimizar sus operaciones o gestión interna para prestar sus servicios y trámites."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

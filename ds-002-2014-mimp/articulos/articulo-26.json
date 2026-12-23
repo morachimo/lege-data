@@ -1,0 +1,39 @@
+{
+  "id": "art-26",
+  "label": "Artículo 26",
+  "heading": {
+    "text": "Aseguramiento universal",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-26-inc-1",
+      "label": "Párrafo 26.1",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "26.1 El Ministerio de Salud emite disposiciones normativas, a fin de incorporar a las personas con discapacidad en los Planes de Aseguramiento en Salud, los mismos que son ejecutados por las instituciones administradoras de fondos de aseguramiento en salud y las instituciones prestadoras del servicio de salud."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-26-inc-2",
+      "label": "Párrafo 26.2",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "26.2 El Seguro Social de Salud - ESSALUD, emite las disposiciones normativas a fin de incorporar a las Personas con Discapacidad en los seguros sociales de salud que administra. Diseña e implementa acciones en base a las necesidades de salud, rehabilitación funcional, rehabilitación socio-laboral o profesional y apoyo de aquella población con discapacidad asegurada, conforme a las facultades conferidas en la Ley Nº 27056, Ley de Creación del Seguro Social de Salud, y sus respectivas normas reglamentarias."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

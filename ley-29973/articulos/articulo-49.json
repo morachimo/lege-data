@@ -1,0 +1,67 @@
+{
+  "id": "art-49",
+  "label": "Artículo 49",
+  "heading": {
+    "text": "Cuota de empleo",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-49-inc-1",
+      "label": "Párrafo 49.1",
+      "versions": [
+        {
+          "from": "2012-12-25",
+          "norm": "original",
+          "text": [
+            "49.1 Las entidades públicas están obligadas a contratar personas con discapacidad en una proporción no inferior al 5% de la totalidad de su personal, y los empleadores privados con más de cincuenta trabajadores en una proporción no inferior al 3%."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-49-inc-2",
+      "label": "Párrafo 49.2",
+      "versions": [
+        {
+          "from": "2012-12-25",
+          "norm": "original",
+          "text": [
+            "49.2 Previamente a toda convocatoria, las entidades públicas verifican el cumplimiento de la cuota del 5%, con independencia del régimen laboral al que pertenecen. La entidad pública que no cumpla con la cuota de empleo se sujeta al procedimiento establecido en el reglamento de la presente Ley."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-49-inc-3",
+      "label": "Párrafo 49.3",
+      "versions": [
+        {
+          "from": "2012-12-25",
+          "norm": "original",
+          "text": [
+            "49.3 Las multas por el incumplimiento de la cuota de empleo de personas con discapacidad en el Sector Público se destinan a financiar programas de formación laboral y actualización, así como programas de colocación y de empleo para personas con discapacidad. Corresponde al Ministerio de Trabajo y Promoción del Empleo la fiscalización en el ámbito privado y a la Autoridad Nacional del Servicio Civil, en coordinación con el Consejo Nacional para la Integración de la Persona con Discapacidad (Conadis), en el Sector Público."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-49-inc-4",
+      "label": "Párrafo 49.4",
+      "versions": [
+        {
+          "from": "2012-12-25",
+          "norm": "original",
+          "text": [
+            "49.4 La vacante producida por la renuncia, el despido justificado, la jubilación o el fallecimiento de un trabajador con discapacidad en una entidad pública es cubierta por otra persona con discapacidad, previo concurso."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

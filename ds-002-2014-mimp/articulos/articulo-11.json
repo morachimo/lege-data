@@ -1,0 +1,53 @@
+{
+  "id": "art-11",
+  "label": "Artículo 11",
+  "heading": {
+    "text": "Derecho asociativo",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-11-inc-1",
+      "label": "Párrafo 11.1",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "11.1 El Consejo Nacional para la Integración de la Persona con Discapacidad - CONADIS, promueve, desarrolla e implementa acciones, para facilitar la conformación, formalización y fortalecimiento de las organizaciones de y para las personas con discapacidad, en coordinación con los diferentes sectores y niveles de gobiernos, en el marco de sus competencias."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-11-inc-2",
+      "label": "Párrafo 11.2",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "11.2 El Ministerio de Relaciones Exteriores, la Agencia Peruana de Cooperación Internacional - APCI y el CONADIS realizan acciones para promover que la cooperación internacional no reembolsable apoye las iniciativas, programas y proyectos de las asociaciones de y para personas con discapacidad. Para este fin estas asociaciones deben inscribirse en los registros correspondientes que conduce la APCI."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-11-inc-3",
+      "label": "Párrafo 11.3",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "11.3 Los gobiernos nacional, regional y local reconocen a las asociaciones de y para personas con discapacidad, implementan programas de formación y desarrollo de sus capacidades en el marco de sus competencias a fin de incorporarlas en los espacios de concertación y participación institucionalizados"
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

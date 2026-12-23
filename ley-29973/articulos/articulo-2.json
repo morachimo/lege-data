@@ -1,0 +1,25 @@
+{
+  "id": "art-2",
+  "label": "Artículo 2",
+  "heading": {
+    "text": "Definición de persona con discapacidad",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2012-12-25",
+      "norm": "original",
+      "text": [
+        "La persona con discapacidad es aquella que tiene una o más deficiencias físicas, sensoriales, mentales o intelectuales de carácter permanente que, al interactuar con diversas barreras actitudinales y del entorno, no ejerza o pueda verse impedida en el ejercicio de sus derechos y su inclusión plena y efectiva en la sociedad, en igualdad de condiciones que las demás."
+      ],
+      "checked": "2026-12-23"
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "La Ley 30687, de 2017, precisa que las personas de talla baja están comprendidas en los alcances, beneficios y derechos de esta ley."
+    }
+  ]
+}

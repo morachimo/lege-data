@@ -1,0 +1,107 @@
+{
+  "id": "art-79",
+  "label": "Artículo 79",
+  "heading": {
+    "text": "Oficina Municipal de Atención a las Personas con Discapacidad - OMAPED",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2014-04-09",
+      "norm": "original",
+      "text": [],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2021-06-05",
+      "norm": "ds-005-2021-mimp",
+      "text": [],
+      "heading": "Oficinas Municipales de Atención a las Personas con Discapacidad - OMAPED",
+      "checked": "2026-12-23"
+    }
+  ],
+  "parts": [
+    {
+      "id": "art-79-inc-1",
+      "label": "Párrafo 79.1",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "79.1 Los Gobiernos Locales adecúan su estructura orgánica y sus instrumentos de gestión, a fin de incorporar la Oficina Municipal de Atención a las Personas con Discapacidad - OMAPED. Asimismo, llevan a cabo el diseño para el funcionamiento de la OMAPED.",
+            "La implementación y funcionamiento de la Oficina Municipal de Atención a las Personas con Discapacidad - OMAPED se financia con cargo al presupuesto institucional del Gobierno Local correspondiente, en el marco de la normativa vigente."
+          ],
+          "checked": "2026-12-23"
+        },
+        {
+          "from": "2021-06-05",
+          "norm": "ds-005-2021-mimp",
+          "text": [
+            "79.1 Los Gobiernos Locales adecuan su estructura orgánica y sus instrumentos de gestión, a fin de incorporar las funciones que correspondan a las Oficinas Municipales de Atención a las Personas con Discapacidad (OMAPED), o las que hagan sus veces, siguiendo las normas que regulan la materia la estructura, organización y funcionamiento del Estado; así como las orientaciones que establezca el CONADIS, respecto del cumplimiento de dichas funciones."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-79-inc-2",
+      "label": "Párrafo 79.2",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "79.2 Los Gobiernos Locales incorporan la perspectiva de discapacidad con enfoque transversal de discapacidad en la ejecución de sus políticas, programas y planes locales."
+          ],
+          "checked": "2026-12-23"
+        },
+        {
+          "from": "2021-06-05",
+          "norm": "ds-005-2021-mimp",
+          "text": [
+            "79.2. Las Oficinas Municipales de Atención a las Personas con Discapacidad (OMAPED), o las que hagan sus veces, articulan las intervenciones en materia de discapacidad, en el marco de sus competencias, a través de las unidades de organización de línea de la municipalidad, bajo el marco estratégico establecido por el Gobierno Regional o de la Municipalidad Metropolitana de Lima."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-79-inc-3",
+      "label": "Párrafo 79.3",
+      "versions": [
+        {
+          "from": "2014-04-09",
+          "norm": "original",
+          "text": [
+            "79.3 Los Gobiernos Locales crean las Oficinas Municipales de Atención a las Personas con Discapacidad - OMAPEDS, conforme a la normativa vigente."
+          ],
+          "checked": "2026-12-23"
+        },
+        {
+          "from": "2021-06-05",
+          "norm": "ds-005-2021-mimp",
+          "text": [
+            "79.3 La implementación y funcionamiento de la Oficina Municipal de Atención a las Personas con Discapacidad - OMAPED se financia con cargo al presupuesto institucional del Gobierno Local, en el marco de la normativa vigente."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-79-inc-4",
+      "label": "Párrafo 79.4",
+      "versions": [
+        {
+          "from": "2026-04-09",
+          "norm": "ds-001-2026-mimp",
+          "text": [
+            "79.4 Las Oficinas Municipales de Atención a las Personas con Discapacidad (OMAPED) garantizan la participación de las organizaciones que están conformadas o que representan a las personas con discapacidad, bajo las disposiciones establecidas por el CONADIS, considerando identificar las barreras que enfrentan, sus necesidades y expectativas."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

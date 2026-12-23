@@ -1,0 +1,36 @@
+{
+  "id": "art-72",
+  "label": "Artículo 72",
+  "heading": {
+    "text": "Sistema Nacional para la Integración de la Persona con Discapacidad (Sinapedis)",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2012-12-25",
+      "norm": "original",
+      "text": [
+        "Créase el Sistema Nacional para la Integración de la Persona con Discapacidad (Sinapedis) como sistema funcional encargado de asegurar el cumplimiento de las políticas públicas que orientan la intervención del Estado en materia de discapacidad."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2023-06-17",
+      "norm": "ley-31789",
+      "text": [
+        "Créase el Sistema Nacional para la Integración de la Persona con Discapacidad (Sinapedis) como sistema funcional encargado de asegurar el cumplimiento de las políticas públicas que orientan la intervención del Estado en materia de discapacidad.",
+        "El Sinapedis promueve las condiciones que garantizan el derecho a la igualdad en favor de las personas con discapacidad en situación de dependencia que requieren de asistencia personal."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2023-10-19",
+      "norm": "ley-31901",
+      "text": [
+        "Créase el Sistema Nacional para la Integración de la Persona con Discapacidad (Sinapedis) como sistema funcional encargado de asegurar el cumplimiento de las políticas públicas que orientan la intervención del Estado en materia de discapacidad en los niveles de Gobierno Nacional, gobierno regional y gobierno local."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

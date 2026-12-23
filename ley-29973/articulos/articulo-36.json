@@ -1,0 +1,39 @@
+{
+  "id": "art-36",
+  "label": "Artículo 36",
+  "heading": {
+    "text": "Accesibilidad a las instituciones educativas",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-36-inc-1",
+      "label": "Párrafo 36.1",
+      "versions": [
+        {
+          "from": "2012-12-25",
+          "norm": "original",
+          "text": [
+            "36.1 El Ministerio de Educación y los gobiernos regionales garantizan la adecuación de la infraestructura física, mobiliario y equipos de las instituciones educativas para la atención de la persona con discapacidad, así como la distribución de material educativo adaptado y accesible."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-36-inc-2",
+      "label": "Párrafo 36.2",
+      "versions": [
+        {
+          "from": "2012-12-25",
+          "norm": "original",
+          "text": [
+            "36.2 El Ministerio de Educación y los gobiernos locales y regionales promueven y garantizan el aprendizaje del sistema braille, la lengua de señas y otros modos, medios y formatos de comunicación en las instituciones educativas."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

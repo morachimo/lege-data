@@ -1,0 +1,39 @@
+{
+  "id": "art-66",
+  "label": "Artículo 66",
+  "heading": {
+    "text": "Presidencia del Consejo Nacional para la Integración de la Persona con Discapacidad (Conadis)",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "parts": [
+    {
+      "id": "art-66-inc-1",
+      "label": "Párrafo 66.1",
+      "versions": [
+        {
+          "from": "2012-12-25",
+          "norm": "original",
+          "text": [
+            "66.1 El presidente del Consejo Nacional para la Integración de la Persona con Discapacidad (Conadis) es designado por el Presidente de la República de una terna propuesta por la Presidencia del Consejo de Ministros. La selección de la terna se realiza respetando el derecho de consulta establecido en el artículo 14."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "art-66-inc-2",
+      "label": "Párrafo 66.2",
+      "versions": [
+        {
+          "from": "2012-12-25",
+          "norm": "original",
+          "text": [
+            "66.2 Para asumir la presidencia del Consejo Nacional para la Integración de la Persona con Discapacidad (Conadis) se requiere poseer experiencia en gestión y una trayectoria mínima de cinco años en el reconocimiento de los derechos de las personas con discapacidad. El presidente del Conadis es titular del pliego presupuestal y ejerce la representación legal de la institución. Asiste a las sesiones del Consejo de Ministros con voz pero sin voto."
+          ],
+          "checked": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}
