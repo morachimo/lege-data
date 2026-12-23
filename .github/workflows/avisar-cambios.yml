@@ -1,0 +1,22 @@
+# Cuando se une a main un cambio en los textos, avisa a Bing y a otros buscadores (IndexNow) apenas se ve en el sitio.
+# El aviso diario (avisar-buscadores.yml) sigue: recoge lo que este no alcance a avisar. Van en archivos separados
+# porque el diario cuenta desde su propio último aviso.
+name: Avisar cambios a los buscadores
+on:
+  push:
+    branches: [main]
+    paths: ['*/articulos/**', '*/disposiciones/**', '*/*.json']
+permissions:
+  contents: read
+jobs:
+  avisar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node scripts/indexnow.mjs cambios ${{ github.event.before }} ${{ github.sha }}
