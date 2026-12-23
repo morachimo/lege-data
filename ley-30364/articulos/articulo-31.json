@@ -1,0 +1,30 @@
+{
+  "id": "art-31",
+  "label": "Artículo 31",
+  "heading": {
+    "text": "Responsabilidad funcional",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "numbers": {
+    "ley-30364": "21"
+  },
+  "versions": [
+    {
+      "from": "2015-11-24",
+      "norm": "original",
+      "text": [
+        "Quien omite, rehúsa o retarda algún acto a su cargo, en los procesos originados por hechos que constituyen actos de violencia contra las mujeres o contra los integrantes del grupo familiar comete delito sancionado en los artículos 377 o 378 del Código Penal, según corresponda."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2018-09-05",
+      "norm": "dleg-1386",
+      "text": [
+        "Quien omite, rehúsa o retarda algún acto a su cargo, en los procesos originados por hechos que constituyen actos de violencia contra las mujeres o contra los integrantes del grupo familiar comete delito sancionado en los artículos 377 o 378 del Código Penal, según corresponda; sin perjuicio de la responsabilidad civil y/o administrativa que corresponda, de acuerdo a ley."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

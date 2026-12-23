@@ -1,0 +1,216 @@
+{
+  "id": "ley-30364",
+  "title": "Ley para prevenir, sancionar y erradicar la violencia contra las mujeres y los integrantes del grupo familiar",
+  "subtitle": "Ley 30364",
+  "published": "2015-11-23",
+  "inForce": "2015-11-24",
+  "checked": "2026-12-23",
+  "about": "Los artículos llevan el número del texto único ordenado (TUO) de 2020, aprobado por el Decreto Supremo 004-2020-MIMP. Las leyes posteriores lo modifican usando los números de la Ley 30364, y los textos anteriores a septiembre de 2020 citan los artículos con esos números.",
+  "numbering": {
+    "ley-30364": {
+      "label": "Ley 30364",
+      "title": "Numeración de la propia Ley 30364",
+      "present": true
+    }
+  },
+  "structure": [
+    {
+      "id": "titulo-1",
+      "kind": "titulo",
+      "label": "Título I",
+      "heading": "Disposiciones sustantivas para la prevención, sanción y erradicación de la violencia contra las mujeres y los integrantes del grupo familiar",
+      "children": [
+        {
+          "id": "titulo-1-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Disposiciones generales",
+          "articles": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ]
+        },
+        {
+          "id": "titulo-1-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Definición y tipos de violencia contra las mujeres y los integrantes del grupo familiar",
+          "articles": [
+            "5",
+            "6",
+            "7",
+            "8"
+          ]
+        },
+        {
+          "id": "titulo-1-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "Derechos de las mujeres y del grupo familiar",
+          "articles": [
+            "9",
+            "10",
+            "11",
+            "12"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-2",
+      "kind": "titulo",
+      "label": "Título II",
+      "heading": "Procesos de tutela frente a la violencia contra las mujeres y los integrantes del grupo familiar",
+      "children": [
+        {
+          "id": "titulo-2-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Proceso especial",
+          "articles": [
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26",
+            "27",
+            "28",
+            "29",
+            "30",
+            "31"
+          ]
+        },
+        {
+          "id": "titulo-2-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Medidas de protección",
+          "articles": [
+            "32",
+            "33",
+            "34",
+            "35",
+            "36",
+            "37",
+            "38",
+            "39",
+            "40",
+            "41"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-3",
+      "kind": "titulo",
+      "label": "Título III",
+      "heading": "Prevención de la violencia, atención y recuperación de víctimas y reeducación de personas agresoras",
+      "children": [
+        {
+          "id": "titulo-3-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Prevención de la violencia, atención y recuperación de víctimas",
+          "articles": [
+            "42",
+            "43",
+            "44"
+          ]
+        },
+        {
+          "id": "titulo-3-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Reeducación de las personas agresoras",
+          "articles": [
+            "45",
+            "46",
+            "47"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-4",
+      "kind": "titulo",
+      "label": "Título IV",
+      "heading": "Sistema Nacional para la Prevención, Sanción y Erradicación de la Violencia contra las Mujeres y los Integrantes del Grupo Familiar",
+      "articles": [
+        "48",
+        "49",
+        "50",
+        "51",
+        "52",
+        "53",
+        "54",
+        "39-a-ley-30364",
+        "39-b-ley-30364",
+        "55",
+        "56",
+        "57",
+        "58",
+        "59",
+        "60",
+        "61",
+        "62"
+      ]
+    },
+    {
+      "id": "disposiciones-complementarias-finales",
+      "kind": "disposiciones",
+      "heading": "Disposiciones complementarias finales",
+      "disposiciones": [
+        "disposicion-complementaria-final-1",
+        "disposicion-complementaria-final-2",
+        "disposicion-complementaria-final-3",
+        "disposicion-complementaria-final-4",
+        "disposicion-complementaria-final-5",
+        "disposicion-complementaria-final-6"
+      ]
+    },
+    {
+      "id": "disposiciones-complementarias-transitorias",
+      "kind": "disposiciones",
+      "heading": "Disposiciones complementarias transitorias",
+      "disposiciones": [
+        "disposicion-complementaria-transitoria-1",
+        "disposicion-complementaria-transitoria-2",
+        "disposicion-complementaria-transitoria-3",
+        "disposicion-complementaria-transitoria-4",
+        "disposicion-complementaria-transitoria-5",
+        "disposicion-complementaria-transitoria-6"
+      ]
+    },
+    {
+      "id": "disposiciones-complementarias-modificatorias",
+      "kind": "disposiciones",
+      "heading": "Disposiciones complementarias modificatorias",
+      "disposiciones": [
+        "disposicion-complementaria-modificatoria-1",
+        "disposicion-complementaria-modificatoria-2",
+        "disposicion-complementaria-modificatoria-3",
+        "disposicion-complementaria-modificatoria-4"
+      ]
+    },
+    {
+      "id": "disposiciones-complementarias-derogatorias",
+      "kind": "disposiciones",
+      "heading": "Disposiciones complementarias derogatorias",
+      "disposiciones": [
+        "disposicion-complementaria-derogatoria-1",
+        "disposicion-complementaria-derogatoria-2"
+      ]
+    }
+  ]
+}

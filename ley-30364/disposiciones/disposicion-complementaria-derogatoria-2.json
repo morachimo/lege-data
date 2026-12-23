@@ -1,0 +1,28 @@
+{
+  "id": "disposicion-complementaria-derogatoria-2",
+  "label": "Segunda disposición complementaria derogatoria",
+  "heading": {
+    "text": "Derogación de la Ley Nº 26260, Ley de Protección frente a la Violencia Familiar",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2015-11-24",
+      "norm": "original",
+      "text": [
+        "Deróganse la Ley 26260, Ley de Protección frente a la Violencia Familiar, y las demás leyes y disposiciones que se opongan a la presente Ley."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2020-09-07",
+      "norm": "ds-004-2020-mimp",
+      "text": [
+        "Deróganse la Ley Nº 26260, Ley de Protección frente a la Violencia Familiar, y las demás leyes y disposiciones que se opongan a la presente Ley."
+      ],
+      "status": "renumbered",
+      "checked": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "art-23",
+  "label": "Artículo 23",
+  "heading": {
+    "text": "Investigación del delito",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "numbers": {
+    "ley-30364": "16-D"
+  },
+  "versions": [
+    {
+      "from": "2018-09-05",
+      "norm": "dleg-1386",
+      "text": [
+        "La fiscalía penal actúa de acuerdo a lo señalado por el Código Procesal Penal vigente y puede requerir información al juzgado de familia, a fin de conocer si persiste y continúa el ejercicio de violencia. Asimismo, debe requerir información a la Policía Nacional del Perú y al Poder Judicial sobre los antecedentes de violencia de la persona denunciada, cuando estos no obren en el expediente."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2018-10-26",
+      "norm": "ley-30862",
+      "text": [
+        "La fiscalía penal actúa de acuerdo a lo señalado por el Código Procesal Penal vigente, realiza todas las actuaciones necesarias para la investigación de los hechos y puede requerir información al juzgado de familia, a fin de conocer si persiste y continúa el ejercicio de violencia. Asimismo, debe requerir información a la Policía Nacional del Perú y al Poder Judicial sobre los antecedentes de violencia de la persona denunciada, cuando estos no obren en el expediente.",
+        "Las Fiscalías Penales o las que cumplen sus funciones priorizarán la tramitación de los casos de riesgo severo."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

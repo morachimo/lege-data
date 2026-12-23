@@ -1,0 +1,28 @@
+{
+  "id": "disposicion-complementaria-final-3",
+  "label": "Tercera disposición complementaria final",
+  "heading": {
+    "text": "Implementación del Observatorio Nacional de la Violencia contra las Mujeres y los Integrantes del Grupo Familiar y del Centro de Altos Estudios",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2015-11-24",
+      "norm": "original",
+      "text": [
+        "La implementación del Observatorio Nacional de la Violencia contra las Mujeres y los Integrantes del Grupo Familiar y del Centro de Altos Estudios contra la Violencia contra las Mujeres y los Integrantes del Grupo Familiar, a que se refieren los artículos 43 y 44 de la presente Ley, estará sujeto a la disponibilidad presupuestal que para tal efecto disponga el Ministerio de la Mujer y Poblaciones Vulnerables."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2020-09-07",
+      "norm": "ds-004-2020-mimp",
+      "text": [
+        "La implementación del Observatorio Nacional de la Violencia contra las Mujeres y los Integrantes del Grupo Familiar y del Centro de Altos Estudios contra la Violencia contra las Mujeres y los Integrantes del Grupo Familiar, a que se refieren los artículos 58 y 59 de la presente Ley, estará sujeto a la disponibilidad presupuestal que para tal efecto disponga el Ministerio de la Mujer y Poblaciones Vulnerables."
+      ],
+      "status": "renumbered",
+      "checked": "2026-12-23"
+    }
+  ]
+}

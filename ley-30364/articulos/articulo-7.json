@@ -1,0 +1,31 @@
+{
+  "id": "art-7",
+  "label": "Artículo 7",
+  "heading": {
+    "text": "Sujetos de protección de la Ley",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2015-11-24",
+      "norm": "original",
+      "text": [
+        "Son sujetos de protección de la Ley:",
+        "a. Las mujeres durante todo su ciclo de vida: niña, adolescente, joven, adulta y adulta mayor.",
+        "b. Los miembros del grupo familiar. Entiéndase como tales, a los cónyuges, excónyuges, convivientes, exconvivientes; padrastros, madrastras; ascendientes y descendientes; los parientes colaterales de los cónyuges y convivientes hasta el cuarto grado de consanguinidad y segundo de afinidad; y a quienes, sin tener cualquiera de las condiciones antes señaladas, habitan en el mismo hogar, siempre que no medien relaciones contractuales o laborales; y quienes hayan procreado hijos en común, independientemente que convivan o no, al momento de producirse la violencia."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2018-10-26",
+      "norm": "ley-30862",
+      "text": [
+        "Son sujetos de protección de la Ley:",
+        "a. Las mujeres durante todo su ciclo de vida: niña, adolescente, joven, adulta y adulta mayor.",
+        "b. Los miembros del grupo familiar. Entiéndase como tales, a los cónyuges, excónyuges, convivientes, exconvivientes; padrastros, madrastras; o quienes tengan hijas o hijos en común; las y los ascendientes o descendientes por consanguinidad, adopción o por afinidad; parientes colaterales hasta el cuarto grado de consanguinidad o adopción y segundo grado de afinidad; y quienes habiten en el mismo hogar siempre que no medien relaciones contractuales o laborales, al momento de producirse la violencia."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

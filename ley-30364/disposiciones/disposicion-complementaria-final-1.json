@@ -1,0 +1,28 @@
+{
+  "id": "disposicion-complementaria-final-1",
+  "label": "Primera disposición complementaria final",
+  "heading": {
+    "text": "Reglamentación",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2015-11-24",
+      "norm": "original",
+      "text": [
+        "El reglamento de la presente Ley se expide por el Poder Ejecutivo en un plazo no mayor a noventa días calendario desde su entrada en vigencia. Para tal efecto, se convoca a una comisión conformada por el Ministerio de Justicia y Derechos Humanos, el Ministerio de la Mujer y Poblaciones Vulnerables, el Ministerio del Interior, el Poder Judicial y el Ministerio Público."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2020-09-07",
+      "norm": "ds-004-2020-mimp",
+      "text": [
+        "El reglamento de la presente Ley se expide por el Poder Ejecutivo en un plazo no mayor a noventa días (90) calendario desde su entrada en vigencia. Para tal efecto, se convoca a una comisión conformada por el Ministerio de Justicia y Derechos Humanos, el Ministerio de la Mujer y Poblaciones Vulnerables, el Ministerio del Interior, el Poder Judicial y el Ministerio Público."
+      ],
+      "status": "renumbered",
+      "checked": "2026-12-23"
+    }
+  ]
+}

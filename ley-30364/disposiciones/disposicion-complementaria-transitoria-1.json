@@ -1,0 +1,19 @@
+{
+  "id": "disposicion-complementaria-transitoria-1",
+  "label": "Primera disposición complementaria transitoria",
+  "heading": {
+    "text": "Procesos en trámite",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2015-11-24",
+      "norm": "original",
+      "text": [
+        "Los procesos que se encuentren en trámite continuarán rigiéndose bajo las normas con que se iniciaron hasta su conclusión."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}
