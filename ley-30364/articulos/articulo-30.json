@@ -1,0 +1,23 @@
+{
+  "id": "art-30",
+  "label": "Artículo 30",
+  "heading": {
+    "text": "Comunicación de sentencia firme y de disposición de archivo",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "numbers": {
+    "ley-30364": "20-A"
+  },
+  "versions": [
+    {
+      "from": "2018-09-05",
+      "norm": "dleg-1386",
+      "text": [
+        "Los juzgados penales, los juzgados de paz letrado o los juzgados de paz, así como las fiscalías penales, remiten copia certificada de la sentencia firme o de la disposición de archivo, respectivamente, al juzgado de familia que emitió las medidas de protección y cautelares para su conocimiento y nueva evaluación de los factores de riesgo, a fin de decidir su vigencia, sustitución o ampliación. En caso no exista riesgo alguno, el juzgado de familia procede al archivo del cuaderno respectivo.",
+        "La remisión de dichos documentos debe ser dentro de los cinco (5) días siguientes a su expedición."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

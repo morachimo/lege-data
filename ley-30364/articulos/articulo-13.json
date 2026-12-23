@@ -1,0 +1,36 @@
+{
+  "id": "art-13",
+  "label": "Artículo 13",
+  "heading": {
+    "text": "Norma aplicable",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "versions": [
+    {
+      "from": "2015-11-24",
+      "norm": "original",
+      "text": [
+        "Las denuncias por actos de violencia contra las mujeres y los integrantes del grupo familiar se regulan por las normas previstas en la presente Ley y, de manera supletoria, por el Código Procesal Penal, promulgado por el Decreto Legislativo 957, y la Ley 27337, Código de los Niños y Adolescentes."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2018-10-26",
+      "norm": "ley-30862",
+      "text": [
+        "Las denuncias por actos de violencia contra las mujeres y los integrantes del grupo familiar se regulan por las normas previstas en la presente Ley y, de manera supletoria, por el Código Procesal Penal, promulgado por el Decreto Legislativo 957, la Ley 27337, Código de los Niños y Adolescentes, y en lo que corresponda por el Código Procesal Civil, promulgado por el Decreto Legislativo 768."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2020-09-07",
+      "norm": "ds-004-2020-mimp",
+      "text": [
+        "Las denuncias por actos de violencia contra las mujeres y los integrantes del grupo familiar se regulan por las normas previstas en la presente Ley y, de manera supletoria, por el Código Procesal Penal, promulgado por el Decreto Legislativo 957, la Ley 27337, Código de los Niños y Adolescentes, y en lo que corresponda por el Código Procesal Civil, promulgado por el Decreto Legislativo Nº 768."
+      ],
+      "status": "renumbered",
+      "checked": "2026-12-23"
+    }
+  ]
+}

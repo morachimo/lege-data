@@ -1,0 +1,32 @@
+{
+  "id": "art-17",
+  "label": "Artículo 17",
+  "heading": {
+    "text": "Trámite de la denuncia presentada ante el Ministerio Público",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "numbers": {
+    "ley-30364": "15-B"
+  },
+  "versions": [
+    {
+      "from": "2018-09-05",
+      "norm": "dleg-1386",
+      "text": [
+        "La fiscalía penal o de familia, según corresponda, aplica la ficha de valoración de riesgo y dispone la realización de los exámenes y diligencias correspondientes, remitiendo los actuados en el plazo de veinticuatro (24) horas al juzgado de familia para la emisión de las medidas de protección y cautelares a que hubiera lugar.",
+        "Las fiscalías penales, paralelamente, deben continuar con el trámite correspondiente, de acuerdo a sus competencias."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2018-10-26",
+      "norm": "ley-30862",
+      "text": [
+        "La fiscalía penal o de familia, según corresponda, aplica la ficha de valoración de riesgo y dispone la realización de los exámenes y diligencias correspondientes, remitiendo los actuados en el plazo de veinticuatro (24) horas al juzgado de familia, solicitando la emisión de las medidas de protección y cautelares a que hubiera lugar.",
+        "Las fiscalías penales, paralelamente, deben continuar con el trámite correspondiente, de acuerdo a sus competencias."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}

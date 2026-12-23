@@ -1,0 +1,33 @@
+{
+  "id": "art-21",
+  "label": "Artículo 21",
+  "heading": {
+    "text": "Remisión de actuados a la fiscalía penal y formación del cuaderno de medidas de protección",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "numbers": {
+    "ley-30364": "16-B"
+  },
+  "versions": [
+    {
+      "from": "2018-09-05",
+      "norm": "dleg-1386",
+      "text": [
+        "El juzgado de familia remite los actuados en original a la fiscalía penal para el inicio de la investigación penal, o al juzgado de paz letrado o al que haga sus veces para el inicio del proceso por faltas, según corresponda, conforme a sus competencias, quedándose con copias certificadas para formar un cuaderno relativo a las medidas de protección adoptadas, a fin de garantizar su cumplimiento y posterior evaluación.",
+        "Cuando el juzgado de familia toma conocimiento de la continuidad del ejercicio de violencia o incumplimiento de las medidas de protección, tiene la obligación de sustituirlas o ampliarlas, a fin de salvaguardar la vida e integridad de la víctima. En los casos de incumplimiento de las medidas de protección o cautelares, pone en conocimiento del Ministerio Público para que investigue por la comisión del delito a que se refiere el artículo 24."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2020-09-07",
+      "norm": "ds-004-2020-mimp",
+      "text": [
+        "El juzgado de familia remite los actuados en original a la fiscalía penal para el inicio de la investigación penal, o al juzgado de paz letrado o al que haga sus veces para el inicio del proceso por faltas, según corresponda, conforme a sus competencias, quedándose con copias certificadas para formar un cuaderno relativo a las medidas de protección adoptadas, a fin de garantizar su cumplimiento y posterior evaluación.",
+        "Cuando el juzgado de familia toma conocimiento de la continuidad del ejercicio de violencia o incumplimiento de las medidas de protección, tiene la obligación de sustituirlas o ampliarlas, a fin de salvaguardar la vida e integridad de la víctima. En los casos de incumplimiento de las medidas de protección o cautelares, pone en conocimiento del Ministerio Público para que investigue por la comisión del delito a que se refiere el artículo 39."
+      ],
+      "status": "renumbered",
+      "checked": "2026-12-23"
+    }
+  ]
+}

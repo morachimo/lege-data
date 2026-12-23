@@ -1,0 +1,42 @@
+{
+  "id": "art-28",
+  "label": "Artículo 28",
+  "heading": {
+    "text": "Declaración de la víctima y entrevista única",
+    "official": true,
+    "checked": "2026-12-23"
+  },
+  "numbers": {
+    "ley-30364": "19"
+  },
+  "versions": [
+    {
+      "from": "2015-11-24",
+      "norm": "original",
+      "text": [
+        "Cuando la víctima sea niña, niño, adolescente o mujer, su declaración debe practicarse bajo la técnica de entrevista única, la misma que tiene la calidad de prueba preconstituida. La declaración de la víctima mayor de edad, a criterio del fiscal, puede realizarse bajo la misma técnica.",
+        "El juez solo puede practicar una diligencia de declaración ampliatoria de la víctima, en los casos que requiera aclarar, complementar o precisar algún punto sobre su declaración."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2018-09-05",
+      "norm": "dleg-1386",
+      "text": [
+        "Cuando la víctima sea niña, niño y adolescente o mujer, su declaración debe practicarse bajo la técnica de entrevista única y se tramita como prueba anticipada. La declaración de la víctima mayor de edad a criterio del fiscal puede realizarse bajo la misma técnica.",
+        "El juez solo puede practicar una diligencia de declaración ampliatoria de la víctima, en los casos que requiera aclarar, complementar o precisar algún punto sobre su declaración."
+      ],
+      "checked": "2026-12-23"
+    },
+    {
+      "from": "2018-10-26",
+      "norm": "ley-30862",
+      "text": [
+        "Cuando la víctima sea niña, niño y adolescente o mujer, su declaración debe practicarse bajo la técnica de entrevista única y se tramita como prueba anticipada. La declaración de la víctima mayor de edad a criterio del fiscal puede realizarse bajo la misma técnica.",
+        "En cualquiera de estos casos se llevará a cabo en un ambiente privado, cómodo y seguro.",
+        "El juez solo puede practicar una diligencia de declaración ampliatoria de la víctima, en los casos que requiera aclarar, complementar o precisar algún punto sobre su declaración."
+      ],
+      "checked": "2026-12-23"
+    }
+  ]
+}
