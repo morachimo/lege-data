@@ -1,5 +1,5 @@
 {
-  "id": "ley-telecomunicaciones",
+  "id": "dleg-702",
   "title": "Ley de Telecomunicaciones",
   "subtitle": "Decreto Supremo 013-93-TCC",
   "published": "1993-05-06",
@@ -16,13 +16,13 @@
       ]
     },
     {
-      "id": "titulo-2",
+      "id": "titulo-1",
       "kind": "titulo",
       "label": "Título I",
       "heading": "Normas generales",
       "children": [
         {
-          "id": "titulo-2-cap-1",
+          "id": "titulo-1-cap-1",
           "kind": "capitulo",
           "label": "Capítulo I",
           "heading": "Disposiciones generales",
@@ -37,7 +37,7 @@
           ]
         },
         {
-          "id": "titulo-2-cap-2",
+          "id": "titulo-1-cap-2",
           "kind": "capitulo",
           "label": "Capítulo II",
           "heading": "Servicios de telecomunicaciones clasificación general",
@@ -47,7 +47,7 @@
           ]
         },
         {
-          "id": "titulo-2-cap-3",
+          "id": "titulo-1-cap-3",
           "kind": "capitulo",
           "label": "Capítulo III",
           "heading": "Servicios portadores",
@@ -58,7 +58,7 @@
           ]
         },
         {
-          "id": "titulo-2-cap-4",
+          "id": "titulo-1-cap-4",
           "kind": "capitulo",
           "label": "Capítulo IV",
           "heading": "Teleservicios o servicios finales",
@@ -70,7 +70,7 @@
           ]
         },
         {
-          "id": "titulo-2-cap-5",
+          "id": "titulo-1-cap-5",
           "kind": "capitulo",
           "label": "Capítulo V",
           "heading": "Disposiciones comunes a los servicios portadores y a los teleservicios o servicios finales",
@@ -81,7 +81,7 @@
           ]
         },
         {
-          "id": "titulo-2-cap-6",
+          "id": "titulo-1-cap-6",
           "kind": "capitulo",
           "label": "Capítulo VI",
           "heading": "Servicios de difusión",
@@ -98,7 +98,7 @@
           ]
         },
         {
-          "id": "titulo-2-cap-7",
+          "id": "titulo-1-cap-7",
           "kind": "capitulo",
           "label": "Capítulo VII",
           "heading": "Servicios de valor añadido",
@@ -111,7 +111,7 @@
           ]
         },
         {
-          "id": "titulo-2-cap-8",
+          "id": "titulo-1-cap-8",
           "kind": "capitulo",
           "label": "Capítulo VIII",
           "heading": "Disposiciones comunes a los servicios de telecomunicaciones",
@@ -126,7 +126,7 @@
           ]
         },
         {
-          "id": "titulo-2-cap-9",
+          "id": "titulo-1-cap-9",
           "kind": "capitulo",
           "label": "Capítulo IX",
           "heading": "Servicios públicos, privados y de radiodifusión",
@@ -139,7 +139,7 @@
           ]
         },
         {
-          "id": "titulo-2-cap-10",
+          "id": "titulo-1-cap-10",
           "kind": "capitulo",
           "label": "Capítulo X",
           "heading": "Excepciones a la presente ley",
@@ -151,13 +151,13 @@
       ]
     },
     {
-      "id": "titulo-3",
+      "id": "titulo-2",
       "kind": "titulo",
       "label": "Título II",
       "heading": "Condiciones de operación",
       "children": [
         {
-          "id": "titulo-3-cap-1",
+          "id": "titulo-2-cap-1",
           "kind": "capitulo",
           "label": "Capítulo I",
           "heading": "Concesiones, autorizaciones, permisos y licencias",
@@ -176,7 +176,7 @@
           ]
         },
         {
-          "id": "titulo-3-cap-2",
+          "id": "titulo-2-cap-2",
           "kind": "capitulo",
           "label": "Capítulo II",
           "heading": "Espectro de frecuencias radioeléctricas o espectro radiolectrico",
@@ -190,7 +190,7 @@
           ]
         },
         {
-          "id": "titulo-3-cap-3",
+          "id": "titulo-2-cap-3",
           "kind": "capitulo",
           "label": "Capítulo III",
           "heading": "Normalización y homologación de equipos y aparatos de telecomunicaciones",
@@ -202,7 +202,7 @@
           ]
         },
         {
-          "id": "titulo-3-cap-4",
+          "id": "titulo-2-cap-4",
           "kind": "capitulo",
           "label": "Capítulo IV",
           "heading": "Mercado de servicios",
@@ -220,13 +220,13 @@
       ]
     },
     {
-      "id": "titulo-4",
+      "id": "titulo-3",
       "kind": "titulo",
       "label": "Título III",
       "heading": "Organismos competentes",
       "children": [
         {
-          "id": "titulo-4-cap-1",
+          "id": "titulo-3-cap-1",
           "kind": "capitulo",
           "label": "Capítulo I",
           "heading": "Funciones del Ministerio de Transportes, Comunicaciones, Vivienda y Construcción en materia de telecomunicaciones",
@@ -235,7 +235,7 @@
           ]
         },
         {
-          "id": "titulo-4-cap-2",
+          "id": "titulo-3-cap-2",
           "kind": "capitulo",
           "label": "Capítulo II",
           "heading": "Organismo Supervisor de Inversión Privada en Telecomunicaciones",
@@ -256,13 +256,13 @@
       ]
     },
     {
-      "id": "titulo-5",
+      "id": "titulo-4",
       "kind": "titulo",
       "label": "Título IV",
       "heading": "Régimen sancionador",
       "children": [
         {
-          "id": "titulo-5-cap-1",
+          "id": "titulo-4-cap-1",
           "kind": "capitulo",
           "label": "Capítulo I",
           "heading": "Sujetos de infracciones",
@@ -271,7 +271,7 @@
           ]
         },
         {
-          "id": "titulo-5-cap-2",
+          "id": "titulo-4-cap-2",
           "kind": "capitulo",
           "label": "Capítulo II",
           "heading": "Infracciones",
@@ -282,7 +282,7 @@
           ]
         },
         {
-          "id": "titulo-5-cap-3",
+          "id": "titulo-4-cap-3",
           "kind": "capitulo",
           "label": "Capítulo III",
           "heading": "Sanciones",
@@ -296,7 +296,7 @@
           ]
         },
         {
-          "id": "titulo-5-cap-4",
+          "id": "titulo-4-cap-4",
           "kind": "capitulo",
           "label": "Capítulo IV",
           "heading": "Medidas cautelares",
@@ -307,7 +307,7 @@
           ]
         },
         {
-          "id": "titulo-5-cap-5",
+          "id": "titulo-4-cap-5",
           "kind": "capitulo",
           "label": "Capítulo V",
           "heading": "Destino de bienes incautados",
@@ -317,7 +317,7 @@
           ]
         },
         {
-          "id": "titulo-5-cap-6",
+          "id": "titulo-4-cap-6",
           "kind": "capitulo",
           "label": "Capítulo VI",
           "heading": "Aplicación de los ingresos",
