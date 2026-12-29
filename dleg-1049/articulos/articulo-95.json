@@ -1,0 +1,27 @@
+{
+  "id": "art-95",
+  "label": "Artículo 95",
+  "heading": {
+    "text": "Clases de certificaciones",
+    "official": true,
+    "checked": "2026-12-29"
+  },
+  "versions": [
+    {
+      "from": "2008-06-27",
+      "norm": "original",
+      "text": [
+        "Son certificaciones:",
+        "a) La entrega de cartas notariales.",
+        "b) La expedición de copias certificadas.",
+        "c) La certificación de firmas.",
+        "d) La certificación de reproducciones.",
+        "e) La certificación de apertura de libros.",
+        "f) La constatación de supervivencia.",
+        "g) La constatación domiciliaria; y,",
+        "h) Otras que la ley determine."
+      ],
+      "checked": "2026-12-29"
+    }
+  ]
+}

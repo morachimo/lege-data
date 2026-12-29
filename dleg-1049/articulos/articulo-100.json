@@ -1,0 +1,19 @@
+{
+  "id": "art-100",
+  "label": "Artículo 100",
+  "heading": {
+    "text": "Definición",
+    "official": true,
+    "checked": "2026-12-29"
+  },
+  "versions": [
+    {
+      "from": "2008-06-27",
+      "norm": "original",
+      "text": [
+        "El notario certificará la entrega de cartas e instrumentos que los interesados le soliciten, a la dirección del destinatario, dentro de los límites de su jurisdicción, dejando constancia de su entrega o de las circunstancias de su diligenciamiento en el duplicado que devolverá a los interesados."
+      ],
+      "checked": "2026-12-29"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "art-123-a",
+  "label": "Artículo 123-A",
+  "heading": {
+    "text": "Nulidad de escrituras públicas y certificaciones de firmas",
+    "official": true,
+    "checked": "2026-12-29"
+  },
+  "versions": [
+    {
+      "from": "2015-09-27",
+      "norm": "dleg-1232",
+      "text": [
+        "Son nulas de pleno derecho las escrituras públicas de actos de disposición o de constitución de gravamen, realizados por personas naturales sobre predios ubicados fuera del ámbito territorial del notario. Asimismo, la nulidad alcanza a las certificaciones de firmas realizadas por el notario, en virtud de una norma especial en los formularios o documentos privados; sin perjuicio que de oficio se instaure al notario el proceso disciplinario establecido en el Título IV de la presente ley. La presente disposición no se aplica al cónsul cuando realiza funciones notariales."
+      ],
+      "checked": "2026-12-29"
+    },
+    {
+      "from": "2016-12-31",
+      "norm": "dleg-1310",
+      "text": [
+        "Son nulas de pleno derecho las escrituras públicas de actos de disposición o de constitución de gravamen, realizados por personas naturales sobre predios ubicados fuera del ámbito territorial del notario. Asimismo, la nulidad alcanza a las certificaciones de firmas realizadas por el notario, en virtud de una norma especial en los formularios o documentos privados; sin perjuicio de que de oficio se instaure al notario el proceso disciplinario establecido en el Título IV de la presente ley.",
+        "La presente disposición no se aplica al cónsul cuando realiza funciones notariales.",
+        "Asimismo, la restricción no alcanza a los servicios notariales que utilizan el sistema de identificación de comparación biométrica de las huellas dactilares que brinda el Registro Nacional de Identificación y Estado Civil, RENIEC. En caso de extranjeros identificados con carné de extranjería, las transacciones o actuaciones pueden realizarse ante notario de cualquier circunscripción que cuente con acceso a la base de datos de la Superintendencia Nacional de Migraciones.",
+        "Los Colegios de Notarios llevarán un registro de los notarios que cuenten con herramientas tecnológicas acreditadas para la plena identificación de las personas naturales que intervienen en los actos que se refiere el presente artículo y lo publique en su portal institucional."
+      ],
+      "checked": "2026-12-29"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "art-3",
+  "label": "Artículo 3",
+  "heading": {
+    "text": "Ejercicio de la Función Notarial",
+    "official": true,
+    "checked": "2026-12-29"
+  },
+  "versions": [
+    {
+      "from": "2008-06-27",
+      "norm": "original",
+      "text": [
+        "El notario ejerce su función en forma personal, autónoma, exclusiva e imparcial."
+      ],
+      "checked": "2026-12-29"
+    },
+    {
+      "from": "2015-09-27",
+      "norm": "dleg-1232",
+      "text": [
+        "El notario ejerce su función en forma personal, autónoma, exclusiva e imparcial.",
+        "El ejercicio personal de la función notarial no excluye la colaboración de dependientes del despacho notarial para realizar actos complementarios o conexos que coadyuven a su desarrollo, manteniéndose la responsabilidad exclusiva del notario."
+      ],
+      "checked": "2026-12-29"
+    }
+  ]
+}

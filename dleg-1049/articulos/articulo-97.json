@@ -1,0 +1,29 @@
+{
+  "id": "art-97",
+  "label": "Artículo 97",
+  "heading": {
+    "text": "Autorización de Instrumentos Extra - protocolares",
+    "official": true,
+    "checked": "2026-12-29"
+  },
+  "versions": [
+    {
+      "from": "2008-06-27",
+      "norm": "original",
+      "text": [
+        "La autorización del notario de un instrumento público extra protocolar, realizada con arreglo a las prescripciones de esta ley, da fe de la realización del acto, hecho o circunstancia, de la identidad de las personas u objetos, de la suscripción de documentos, confiriéndole fecha cierta."
+      ],
+      "checked": "2026-12-29"
+    },
+    {
+      "from": "2015-09-27",
+      "norm": "dleg-1232",
+      "text": [
+        "La autorización del notario de un instrumento público extra protocolar, realizada con arreglo a las prescripciones de esta ley, da fe de la realización del acto, hecho o circunstancia, de la identidad de las personas u objetos, de la suscripción de documentos, confiriéndole fecha cierta.",
+        "Para garantizar la seguridad jurídica de dicho instrumento en que se efectúe la identificación de las personas, el notario podrá utilizar el sistema de comparación biométrica de huellas dactilares a través del servicio que brinda el Registro Nacional de Identidad y Estado Civil - RENIEC."
+      ],
+      "heading": "Autorización de Instrumentos Públicos Extra - protocolares",
+      "checked": "2026-12-29"
+    }
+  ]
+}

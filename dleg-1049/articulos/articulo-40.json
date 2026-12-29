@@ -1,0 +1,19 @@
+{
+  "id": "art-40",
+  "label": "Artículo 40",
+  "heading": {
+    "text": "Foliación de los Registros",
+    "official": true,
+    "checked": "2026-12-29"
+  },
+  "versions": [
+    {
+      "from": "2008-06-27",
+      "norm": "original",
+      "text": [
+        "Las fojas de cada registro serán numeradas en forma correlativa, respetándose la serie de su emisión."
+      ],
+      "checked": "2026-12-29"
+    }
+  ]
+}

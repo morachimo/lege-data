@@ -1,0 +1,19 @@
+{
+  "id": "art-101",
+  "label": "Artículo 101",
+  "heading": {
+    "text": "Cartas por correo certificado",
+    "official": true,
+    "checked": "2026-12-29"
+  },
+  "versions": [
+    {
+      "from": "2008-06-27",
+      "norm": "original",
+      "text": [
+        "El notario podrá cursar las cartas por correo certificado, a una dirección situada fuera de su jurisdicción, agregando al duplicado que devolverá a los interesados, la constancia expedida por la oficina de correo."
+      ],
+      "checked": "2026-12-29"
+    }
+  ]
+}

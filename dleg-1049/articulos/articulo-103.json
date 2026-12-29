@@ -1,0 +1,19 @@
+{
+  "id": "art-103",
+  "label": "Artículo 103",
+  "heading": {
+    "text": "Registro cronológico de Cartas",
+    "official": true,
+    "checked": "2026-12-29"
+  },
+  "versions": [
+    {
+      "from": "2008-06-27",
+      "norm": "original",
+      "text": [
+        "El notario llevará un registro en el que anotará, en orden cronológico, la entrega de cartas o instrumentos notariales, el que expresará la fecha de ingreso, el nombre del remitente y del destinatario y la fecha del diligenciamiento."
+      ],
+      "checked": "2026-12-29"
+    }
+  ]
+}

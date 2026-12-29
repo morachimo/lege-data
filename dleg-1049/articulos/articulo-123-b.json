@@ -1,0 +1,23 @@
+{
+  "id": "art-123-b",
+  "label": "Artículo 123-B",
+  "heading": {
+    "text": "Excepciones a la nulidad prevista en el artículo 123-A",
+    "official": true,
+    "checked": "2026-12-29"
+  },
+  "versions": [
+    {
+      "from": "2015-09-27",
+      "norm": "dleg-1232",
+      "text": [
+        "No están sujetos a la nulidad prevista en el artículo 123-A, los siguientes supuestos:",
+        "a) Actos de disposición o de constitución de gravamen mortis causa.",
+        "b) Actos de disposición o de constitución de gravamen que comprenda predios ubicados en diferentes provincias o un predio ubicado en más de una, siempre que el oficio notarial se ubique en alguna de dichas provincias.",
+        "c) Fideicomiso.",
+        "d) Arrendamiento Financiero o similar con opción de compra."
+      ],
+      "checked": "2026-12-29"
+    }
+  ]
+}

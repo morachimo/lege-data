@@ -1,0 +1,23 @@
+{
+  "id": "art-81",
+  "label": "Artículo 81",
+  "heading": {
+    "text": "El Archivo Notarial",
+    "official": true,
+    "checked": "2026-12-29"
+  },
+  "versions": [
+    {
+      "from": "2008-06-27",
+      "norm": "original",
+      "text": [
+        "El archivo notarial se integra por:",
+        "a) Los registros físicos, en soporte de papel o medio magnético, que lleva el notario conforme a ley.",
+        "b) Los tomos de minutas extendidas en el registro.",
+        "c) Los documentos protocolizados conforme a ley; y,",
+        "d) Los índices que señala esta ley."
+      ],
+      "checked": "2026-12-29"
+    }
+  ]
+}

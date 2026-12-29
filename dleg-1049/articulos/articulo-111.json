@@ -1,0 +1,19 @@
+{
+  "id": "art-111",
+  "label": "Artículo 111",
+  "heading": {
+    "text": "Facultad del Notario",
+    "official": true,
+    "checked": "2026-12-29"
+  },
+  "versions": [
+    {
+      "from": "2008-06-27",
+      "norm": "original",
+      "text": [
+        "En caso que el documento presente enmendaduras el notario, a su criterio, podrá denegar la certificación que se le solicita o expedirla dejando constancia de la existencia de las mismas."
+      ],
+      "checked": "2026-12-29"
+    }
+  ]
+}

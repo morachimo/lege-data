@@ -1,0 +1,42 @@
+{
+  "id": "art-37",
+  "label": "Artículo 37",
+  "heading": {
+    "text": "Registros Protocolares",
+    "official": true,
+    "checked": "2026-12-29"
+  },
+  "versions": [
+    {
+      "from": "2008-06-27",
+      "norm": "original",
+      "text": [
+        "Forman el protocolo notarial los siguientes registros:",
+        "a) De escrituras públicas.",
+        "b) De testamentos.",
+        "c) De protesto.",
+        "d) De actas de transferencia de bienes muebles registrables.",
+        "e) De actas y escrituras de procedimientos no contenciosos.",
+        "f) De instrumentos protocolares denominados de constitución de garantía mobiliaria y otras afectaciones sobre bienes muebles; y,",
+        "g) Otros que señale la ley."
+      ],
+      "checked": "2026-12-29"
+    },
+    {
+      "from": "2017-01-07",
+      "norm": "dleg-1332",
+      "text": [
+        "Forman el protocolo notarial los siguientes registros:",
+        "a) De escrituras públicas.",
+        "b) De escrituras públicas unilaterales para la constitución de empresas, a través de los Centros de Desarrollo Empresarial autorizados por el Ministerio de la Producción.",
+        "c) De testamentos.",
+        "d) De protesto.",
+        "e) De actas de transferencia de bienes muebles registrables.",
+        "f) De actas y escrituras de procedimientos no contenciosos.",
+        "g) De instrumentos protocolares denominados de constitución de garantía mobiliaria y otras afectaciones sobre bienes muebles; y,",
+        "h) Otros que señale la ley."
+      ],
+      "checked": "2026-12-29"
+    }
+  ]
+}

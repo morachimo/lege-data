@@ -1,0 +1,19 @@
+{
+  "id": "art-83",
+  "label": "Artículo 83",
+  "heading": {
+    "text": "El Testimonio",
+    "official": true,
+    "checked": "2026-12-29"
+  },
+  "versions": [
+    {
+      "from": "2008-06-27",
+      "norm": "original",
+      "text": [
+        "El testimonio contiene la transcripción íntegra del instrumento público notarial con la fe que da el notario de su identidad con la matriz, la indicación de su fecha y foja donde corre, la constancia de encontrarse suscrito por los otorgantes y autorizado por él, rubricado en cada una de sus fojas y expedido con su sello y firma, con la mención de la fecha en que lo expide."
+      ],
+      "checked": "2026-12-29"
+    }
+  ]
+}
