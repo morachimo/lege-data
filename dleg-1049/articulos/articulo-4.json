@@ -1,0 +1,37 @@
+{
+  "id": "art-4",
+  "label": "Artículo 4",
+  "heading": {
+    "text": "Ámbito territorial",
+    "official": true,
+    "checked": "2026-12-29"
+  },
+  "versions": [
+    {
+      "from": "2008-06-27",
+      "norm": "original",
+      "text": [
+        "El ámbito territorial del ejercicio de la función notarial es provincial no obstante la localización distrital que la presente ley determina."
+      ],
+      "checked": "2026-12-29"
+    },
+    {
+      "from": "2015-03-27",
+      "norm": "ley-30313",
+      "text": [
+        "El ámbito territorial del ejercicio de la función notarial es provincial no obstante la localización distrital que la presente ley determina.",
+        "Son nulas de pleno derecho las actuaciones notariales referidas a actos de disposición o gravamen intervivos de bienes inmuebles ubicados fuera del ámbito territorial del notario provincial, sin perjuicio que de oficio se instaure al notario el proceso disciplinario establecido en el Título IV de la presente ley. La presente disposición no se aplica al cónsul cuando realiza funciones notariales.",
+        "Cuando el acto de disposición o gravamen comprenda más de un inmueble ubicado en diferentes provincias es competente el notario del lugar donde se encuentre cualquiera de ellos, quedando autorizado para ejercer función notarial fuera de los límites de la provincia para la cual ha sido nombrado."
+      ],
+      "checked": "2026-12-29"
+    },
+    {
+      "from": "2015-09-27",
+      "norm": "dleg-1232",
+      "text": [
+        "El ámbito territorial del ejercicio de la función notarial es provincial no obstante la localización distrital que la presente ley determina."
+      ],
+      "checked": "2026-12-29"
+    }
+  ]
+}

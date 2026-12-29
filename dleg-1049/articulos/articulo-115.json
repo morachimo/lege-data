@@ -1,0 +1,28 @@
+{
+  "id": "art-115",
+  "label": "Artículo 115",
+  "heading": {
+    "text": "Cierre y Apertura de Libros",
+    "official": true,
+    "checked": "2026-12-29"
+  },
+  "versions": [
+    {
+      "from": "2008-06-27",
+      "norm": "original",
+      "text": [
+        "Para solicitar la certificación de un segundo libro u hojas sueltas, deberá acreditarse el hecho de haberse concluido el anterior o la presentación de certificación que demuestre en forma fehaciente su pérdida."
+      ],
+      "checked": "2026-12-29"
+    },
+    {
+      "from": "2015-09-27",
+      "norm": "dleg-1232",
+      "text": [
+        "Para solicitar la certificación de un segundo libro u hojas sueltas, deberá acreditarse el hecho de haberse concluido el anterior o la presentación de certificación que demuestre en forma fehaciente su pérdida.",
+        "Tratándose de la pérdida del libro de actas de una persona jurídica, se deberá presentar el acta de sesión del órgano colegiado de administración o el acta de la junta o asamblea general, en hojas simples, donde se informe de la pérdida del libro, con la certificación notarial de la firma de cada interviniente en el acuerdo, debiendo el notario verificar la autenticidad de las firmas."
+      ],
+      "checked": "2026-12-29"
+    }
+  ]
+}

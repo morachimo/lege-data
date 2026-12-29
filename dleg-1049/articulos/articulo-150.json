@@ -1,0 +1,36 @@
+{
+  "id": "art-150",
+  "label": "Artículo 150",
+  "heading": {
+    "text": "Tipos de Sanciones",
+    "official": true,
+    "checked": "2026-12-29"
+  },
+  "versions": [
+    {
+      "from": "2008-06-27",
+      "norm": "original",
+      "text": [
+        "Las sanciones que pueden aplicarse en el procedimiento disciplinario son:",
+        "a) Amonestación privada.",
+        "b) Amonestación pública.",
+        "c) Suspensión temporal del notario del ejercicio de la función hasta por un máximo de un año.",
+        "d) Destitución.",
+        "Las sanciones se aplicarán sin necesidad de seguir la prelación precedente, según la gravedad del daño al interés público y/o el bien jurídico protegido. Adicionalmente podrá tenerse en cuenta la existencia o no de intencionalidad en la conducta del infractor, la repetición y/o continuidad en la comisión de la infracción y/o el perjuicio causado."
+      ],
+      "checked": "2026-12-29"
+    },
+    {
+      "from": "2015-09-27",
+      "norm": "dleg-1232",
+      "text": [
+        "Las sanciones que pueden aplicarse en el procedimiento disciplinario son:",
+        "a) En caso de infracciones disciplinarias leves: la amonestación privada o la amonestación pública y una multa no mayor a una (1) UIT.",
+        "b) En caso de infracciones disciplinarias graves: la suspensión temporal del notario del ejercicio de la función hasta por un máximo de un (01) año y una multa no mayor a diez (10) UIT.",
+        "c) En caso de infracciones disciplinarias muy graves: la destitución y una multa mayor de 10 UIT y hasta 20 UIT.",
+        "La multa impuesta será destinada a favor del órgano que impone la misma."
+      ],
+      "checked": "2026-12-29"
+    }
+  ]
+}

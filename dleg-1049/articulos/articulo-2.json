@@ -1,0 +1,20 @@
+{
+  "id": "art-2",
+  "label": "Artículo 2",
+  "heading": {
+    "text": "El Notario",
+    "official": true,
+    "checked": "2026-12-29"
+  },
+  "versions": [
+    {
+      "from": "2008-06-27",
+      "norm": "original",
+      "text": [
+        "El notario es el profesional del derecho que está autorizado para dar fe de los actos y contratos que ante él se celebran. Para ello formaliza la voluntad de los otorgantes, redactando los instrumentos a los que confiere autenticidad, conserva los originales y expide los traslados correspondientes.",
+        "Su función también comprende la comprobación de hechos y la tramitación de asuntos no contenciosos previstos en las leyes de la materia."
+      ],
+      "checked": "2026-12-29"
+    }
+  ]
+}

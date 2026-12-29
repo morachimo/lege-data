@@ -1,0 +1,38 @@
+{
+  "id": "art-65",
+  "label": "Artículo 65",
+  "heading": {
+    "text": "Contenido del Acta de Protocolización",
+    "official": true,
+    "checked": "2026-12-29"
+  },
+  "versions": [
+    {
+      "from": "2008-06-27",
+      "norm": "original",
+      "text": [
+        "El acta de protocolización contendrá:",
+        "a) Lugar, fecha y nombre del notario.",
+        "b) Materia del documento.",
+        "c) Los nombres de los intervinientes.",
+        "d) El número de fojas de que conste; y,",
+        "e) Nombre del juez que ordena la protocolización y del secretario cursor y mención de la resolución que ordena la protocolización con la indicación de estar consentida o ejecutoriada o denominación de la entidad que solicita la protocolización."
+      ],
+      "checked": "2026-12-29"
+    },
+    {
+      "from": "2015-09-27",
+      "norm": "dleg-1232",
+      "text": [
+        "El acta de protocolización contendrá:",
+        "a) Lugar, fecha y nombre del notario.",
+        "b) Materia del documento.",
+        "c) Los nombres de los intervinientes.",
+        "d) El número de fojas de que conste.",
+        "e) Nombre del juez que ordena la protocolización y del secretario cursor y mención de la resolución que ordena la protocolización con la indicación de estar consentida o ejecutoriada o denominación de la entidad que solicita la protocolización.",
+        "f) Tratándose de la protocolización de laudos arbitrales deberá requerirse la comparecencia del árbitro o uno de ellos designados por el Tribunal Arbitral para su identificación."
+      ],
+      "checked": "2026-12-29"
+    }
+  ]
+}

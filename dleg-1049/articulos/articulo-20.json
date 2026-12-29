@@ -1,0 +1,19 @@
+{
+  "id": "art-20",
+  "label": "Artículo 20",
+  "heading": {
+    "text": "Encargo del Oficio Notarial",
+    "official": true,
+    "checked": "2026-12-29"
+  },
+  "versions": [
+    {
+      "from": "2008-06-27",
+      "norm": "original",
+      "text": [
+        "En caso de vacaciones o licencia, el colegio de notarios, a solicitud del interesado, designará otro notario de la misma provincia para que se encargue del oficio del titular. Para estos efectos, el colegio de notarios designará al notario propuesto por el notario a reemplazar."
+      ],
+      "checked": "2026-12-29"
+    }
+  ]
+}

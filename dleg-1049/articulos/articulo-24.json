@@ -1,0 +1,20 @@
+{
+  "id": "art-24",
+  "label": "Artículo 24",
+  "heading": {
+    "text": "Fe Pública",
+    "official": true,
+    "checked": "2026-12-29"
+  },
+  "versions": [
+    {
+      "from": "2008-06-27",
+      "norm": "original",
+      "text": [
+        "Los instrumentos públicos notariales otorgados con arreglo a lo dispuesto en la ley, producen fe respecto a la realización del acto jurídico y de los hechos y circunstancias que el notario presencie.",
+        "Asimismo, producen fe aquellos que autoriza el notario utilizando la tecnología de firmas y certificados digitales de acuerdo a la ley de la materia."
+      ],
+      "checked": "2026-12-29"
+    }
+  ]
+}

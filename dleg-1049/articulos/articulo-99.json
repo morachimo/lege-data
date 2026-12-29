@@ -1,0 +1,19 @@
+{
+  "id": "art-99",
+  "label": "Artículo 99",
+  "heading": {
+    "text": "Identificación del notario",
+    "official": true,
+    "checked": "2026-12-29"
+  },
+  "versions": [
+    {
+      "from": "2008-06-27",
+      "norm": "original",
+      "text": [
+        "Antes de la facción del acta, el notario dará a conocer su condición de tal y que ha sido solicitada su intervención para autorizar el instrumento público extraprotocolar."
+      ],
+      "checked": "2026-12-29"
+    }
+  ]
+}

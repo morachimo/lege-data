@@ -1,0 +1,20 @@
+{
+  "id": "art-73",
+  "label": "Artículo 73",
+  "heading": {
+    "text": "Inscripción del Testamento",
+    "official": true,
+    "checked": "2026-12-29"
+  },
+  "versions": [
+    {
+      "from": "2008-06-27",
+      "norm": "original",
+      "text": [
+        "El notario solicitará la inscripción del testamento en escritura pública al registro de testamentos que corresponda, mediante parte que contendrá la fecha de su otorgamiento, fojas donde corre extendido en el registro, nombre del notario, del testador y de los testigos, con la constancia de su suscripción.",
+        "En caso de revocatoria, indicará en el parte esta circunstancia."
+      ],
+      "checked": "2026-12-29"
+    }
+  ]
+}

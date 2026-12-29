@@ -1,0 +1,28 @@
+{
+  "id": "art-85",
+  "label": "Artículo 85",
+  "heading": {
+    "text": "El Parte",
+    "official": true,
+    "checked": "2026-12-29"
+  },
+  "versions": [
+    {
+      "from": "2008-06-27",
+      "norm": "original",
+      "text": [
+        "El parte contiene la transcripción íntegra del instrumento público notarial con la fe que da el notario de su identidad con la matriz, la indicación de su fecha y con la constancia de encontrarse suscrito por los otorgantes y autorizado por él, rubricado en cada una de sus fojas y expedido con su sello y firma, con la mención de la fecha en que lo expide."
+      ],
+      "checked": "2026-12-29"
+    },
+    {
+      "from": "2015-09-27",
+      "norm": "dleg-1232",
+      "text": [
+        "El parte contiene la transcripción íntegra del instrumento público notarial con la fe que da el notario de su identidad con la matriz, la indicación de su fecha y con la constancia de encontrarse suscrito por los otorgantes y autorizado por él, rubricado en cada una de sus fojas y expedido con su sello y firma, con la mención de la fecha en que lo expide.",
+        "El parte debe constar en papel notarial de seguridad que incorpore características especiales que eviten la falsificación o alteración de su contenido."
+      ],
+      "checked": "2026-12-29"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "art-116",
+  "label": "Artículo 116",
+  "heading": {
+    "text": "Solicitud de Certificación",
+    "official": true,
+    "checked": "2026-12-29"
+  },
+  "versions": [
+    {
+      "from": "2008-06-27",
+      "norm": "original",
+      "text": [
+        "La certificación a que se refiere esta sección deberá ser solicitada por el interesado o su representante, el que acreditará su calidad de tal ante el notario."
+      ],
+      "checked": "2026-12-29"
+    },
+    {
+      "from": "2015-09-27",
+      "norm": "dleg-1232",
+      "text": [
+        "La certificación a que se refiere esta sección deberá ser solicitada por:",
+        "a) La persona natural, o su apoderado o representante legal.",
+        "b) El apoderado o representante legal de la persona jurídica. En el caso de Libro de actas, matrícula de acciones y de padrón de socios, el apoderado o representante legal deberá ser identificado conforme al artículo 55 de la presente ley."
+      ],
+      "checked": "2026-12-29"
+    }
+  ]
+}

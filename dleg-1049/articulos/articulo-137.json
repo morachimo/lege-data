@@ -1,0 +1,27 @@
+{
+  "id": "art-137",
+  "label": "Artículo 137",
+  "heading": {
+    "text": "El Consejo Directivo",
+    "official": true,
+    "checked": "2026-12-29"
+  },
+  "versions": [
+    {
+      "from": "2008-06-27",
+      "norm": "original",
+      "text": [
+        "El consejo directivo estará compuesto por un presidente, tres vicepresidentes, elegidos entre los decanos del Norte, Centro y Sur de la República, un secretario y un tesorero."
+      ],
+      "checked": "2026-12-29"
+    },
+    {
+      "from": "2015-09-27",
+      "norm": "dleg-1232",
+      "text": [
+        "El Consejo Directivo estará compuesto por un presidente, tres vicepresidentes, elegidos entre los decanos del Norte, Centro y Sur de la república, un secretario y un tesorero. La presidencia del Consejo Directivo recae en el Decano del Colegio de Notarios con mayor número de agremiados."
+      ],
+      "checked": "2026-12-29"
+    }
+  ]
+}

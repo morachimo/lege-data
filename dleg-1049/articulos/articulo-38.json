@@ -1,0 +1,34 @@
+{
+  "id": "art-38",
+  "label": "Artículo 38",
+  "heading": {
+    "text": "Forma de llevar los Registros",
+    "official": true,
+    "checked": "2026-12-29"
+  },
+  "versions": [
+    {
+      "from": "2008-06-27",
+      "norm": "original",
+      "text": [
+        "El registro se compondrá de cincuenta fojas ordenadas correlativamente según su numeración.",
+        "Podrán ser llevados de dos maneras:",
+        "a) En veinticinco pliegos de papel emitido por el colegio de notarios, los mismos que se colocarán unos dentro de otros, de modo que las fojas del primer pliego sean la primera y la última; que las del segundo pliego sean la segunda y la penúltima y así sucesivamente; y,",
+        "b) En cincuenta hojas de papel emitido por el colegio de notarios, que se colocarán en el orden de su numeración seriada, para permitir el uso de sistemas de impresión computarizado."
+      ],
+      "checked": "2026-12-29"
+    },
+    {
+      "from": "2021-08-12",
+      "norm": "ley-31338",
+      "text": [
+        "El registro se compondrá de cincuenta fojas ordenadas correlativamente según su numeración.",
+        "Podrán ser llevados de dos maneras:",
+        "a) En veinticinco pliegos de papel emitido por el colegio de notarios, los mismos que se colocarán unos dentro de otros, de modo que las fojas del primer pliego sean la primera y la última; que las del segundo pliego sean la segunda y la penúltima y así sucesivamente; y,",
+        "b) En cincuenta hojas de papel emitido por el colegio de notarios, que se colocarán en el orden de su numeración seriada, para permitir el uso de sistemas de impresión computarizado, de tecnología informática u otros de naturaleza similar, o para que el registro se efectúe a mano."
+      ],
+      "note": "Cambia el literal b).",
+      "checked": "2026-12-29"
+    }
+  ]
+}

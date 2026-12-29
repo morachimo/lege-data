@@ -1,0 +1,29 @@
+{
+  "id": "art-106",
+  "label": "Artículo 106",
+  "heading": {
+    "text": "Definición",
+    "official": true,
+    "checked": "2026-12-29"
+  },
+  "versions": [
+    {
+      "from": "2008-06-27",
+      "norm": "original",
+      "text": [
+        "El notario certificará firmas en documentos privados cuando le hayan sido suscritas en su presencia o cuando le conste de modo indubitable su autenticidad.",
+        "Carece de validez la certificación de firma en cuyo texto se señale que la misma se ha efectuado por vía indirecta o por simple comparación con el documento nacional de identidad o los documentos de identidad para extranjeros."
+      ],
+      "checked": "2026-12-29"
+    },
+    {
+      "from": "2015-09-27",
+      "norm": "dleg-1232",
+      "text": [
+        "El notario certificará firmas en documentos privados cuando hayan sido suscritos en su presencia o cuando le conste de modo indubitable la autenticidad de la firma, verificando en ambos casos la identidad de los firmantes, bajo responsabilidad.",
+        "Carece de validez la certificación de firma en cuyo texto se señale que la misma se ha efectuado por vía indirecta o por simple comparación con el documento nacional de identidad o los documentos de identidad para extranjeros."
+      ],
+      "checked": "2026-12-29"
+    }
+  ]
+}

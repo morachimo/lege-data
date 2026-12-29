@@ -1,0 +1,34 @@
+{
+  "id": "art-5",
+  "label": "Artículo 5",
+  "heading": {
+    "text": "Creación de Plazas Notariales",
+    "official": true,
+    "checked": "2026-12-29"
+  },
+  "versions": [
+    {
+      "from": "2008-06-27",
+      "norm": "original",
+      "text": [
+        "5.1. El número de notarios en el territorio de la República se establece de la siguiente manera:",
+        "a. Una provincia que cuente con al menos cincuenta mil habitantes deberá contar con no menos de dos Notarios.",
+        "b. Por cada cincuenta mil habitantes adicionales, se debe contar con un Notario adicional.",
+        "5.2. La localización de las plazas son determinados por el Consejo del Notariado. En todo caso, no se puede reducir el número de las plazas existentes."
+      ],
+      "checked": "2026-12-29"
+    },
+    {
+      "from": "2015-09-27",
+      "norm": "dleg-1232",
+      "text": [
+        "5.1. El número de notarios en el territorio de la República se establece de la siguiente manera:",
+        "a. Una provincia que cuente con al menos cincuenta mil habitantes deberá contar con no menos de dos Notarios.",
+        "b. Por cada cincuenta mil habitantes adicionales, se debe contar con un Notario adicional.",
+        "c. En función a la magnitud de la actividad económica o tráfico comercial de la provincia.",
+        "5.2. La localización de las plazas son determinados por el Consejo del Notariado. En todo caso, no se puede reducir el número de las plazas existentes."
+      ],
+      "checked": "2026-12-29"
+    }
+  ]
+}

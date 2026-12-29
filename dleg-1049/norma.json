@@ -1,0 +1,486 @@
+{
+  "id": "dleg-1049",
+  "title": "Ley del Notariado",
+  "subtitle": "Decreto Legislativo 1049",
+  "published": "2008-06-26",
+  "inForce": "2008-06-27",
+  "checked": "2026-12-29",
+  "structure": [
+    {
+      "id": "titulo-1",
+      "kind": "titulo",
+      "label": "Título I",
+      "heading": "Del notariado y de la función notarial",
+      "children": [
+        {
+          "id": "titulo-1-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Disposiciones generales",
+          "articles": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        {
+          "id": "titulo-1-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Del ingreso a la función notarial",
+          "articles": [
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12"
+          ]
+        },
+        {
+          "id": "titulo-1-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "De los deberes del notario",
+          "articles": [
+            "13",
+            "14",
+            "15",
+            "16"
+          ]
+        },
+        {
+          "id": "titulo-1-cap-4",
+          "kind": "capitulo",
+          "label": "Capítulo IV",
+          "heading": "De las prohibiciones al notario",
+          "articles": [
+            "17",
+            "18"
+          ]
+        },
+        {
+          "id": "titulo-1-cap-5",
+          "kind": "capitulo",
+          "label": "Capítulo V",
+          "heading": "De los derechos del notario",
+          "articles": [
+            "19",
+            "20"
+          ]
+        },
+        {
+          "id": "titulo-1-cap-6",
+          "kind": "capitulo",
+          "label": "Capítulo VI",
+          "heading": "Del cese del notario",
+          "articles": [
+            "21",
+            "21-a",
+            "22"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-2",
+      "kind": "titulo",
+      "label": "Título II",
+      "heading": "De los instrumentos públicos notariales",
+      "children": [
+        {
+          "id": "titulo-2-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Disposiciones generales",
+          "articles": [
+            "23",
+            "24",
+            "25",
+            "26",
+            "27",
+            "28",
+            "29",
+            "30",
+            "31",
+            "32",
+            "33",
+            "34",
+            "35"
+          ]
+        },
+        {
+          "id": "titulo-2-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "De los instrumentos públicos protocolares",
+          "children": [
+            {
+              "id": "titulo-2-cap-2-sec-1",
+              "kind": "seccion",
+              "label": "Sección Primera",
+              "heading": "Del registro de escrituras públicas",
+              "articles": [
+                "50",
+                "51",
+                "52",
+                "53",
+                "54",
+                "55",
+                "56",
+                "57",
+                "58",
+                "59",
+                "60",
+                "61",
+                "62",
+                "63",
+                "64",
+                "65",
+                "66"
+              ]
+            },
+            {
+              "id": "titulo-2-cap-2-sec-2",
+              "kind": "seccion",
+              "label": "Sección Segunda",
+              "heading": "Del registro de testamentos",
+              "articles": [
+                "67",
+                "68",
+                "69",
+                "70",
+                "71",
+                "72",
+                "73",
+                "74"
+              ]
+            },
+            {
+              "id": "titulo-2-cap-2-sec-3",
+              "kind": "seccion",
+              "label": "Sección Tercera",
+              "heading": "Del registro de protestos",
+              "articles": [
+                "75",
+                "76",
+                "77"
+              ]
+            },
+            {
+              "id": "titulo-2-cap-2-sec-4",
+              "kind": "seccion",
+              "label": "Sección Cuarta",
+              "heading": "Del registro de actas de transferencia de bienes muebles registrables",
+              "articles": [
+                "78",
+                "79",
+                "80"
+              ]
+            },
+            {
+              "id": "titulo-2-cap-2-sec-5",
+              "kind": "seccion",
+              "label": "Sección Quinta",
+              "heading": "Del archivo notarial y de los traslados",
+              "articles": [
+                "81",
+                "82",
+                "83",
+                "84",
+                "85",
+                "86",
+                "87",
+                "88",
+                "89",
+                "90",
+                "91",
+                "92",
+                "93"
+              ]
+            }
+          ],
+          "articles": [
+            "36",
+            "37",
+            "38",
+            "39",
+            "40",
+            "41",
+            "42",
+            "43",
+            "44",
+            "45",
+            "46",
+            "47",
+            "48",
+            "49"
+          ]
+        },
+        {
+          "id": "titulo-2-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "De los instrumentos públicos extraprotocolares",
+          "children": [
+            {
+              "id": "titulo-2-cap-3-sec-1",
+              "kind": "seccion",
+              "label": "Sección Primera",
+              "heading": "Disposiciones generales",
+              "articles": [
+                "94",
+                "95",
+                "96",
+                "97"
+              ]
+            },
+            {
+              "id": "titulo-2-cap-3-sec-2",
+              "kind": "seccion",
+              "label": "Sección Segunda",
+              "heading": "De las actas extraprotocolares",
+              "articles": [
+                "98",
+                "99"
+              ]
+            },
+            {
+              "id": "titulo-2-cap-3-sec-3",
+              "kind": "seccion",
+              "label": "Sección Tercera",
+              "heading": "De la certificación de entrega de cartas notariales",
+              "articles": [
+                "100",
+                "101",
+                "102",
+                "103"
+              ]
+            },
+            {
+              "id": "titulo-2-cap-3-sec-4",
+              "kind": "seccion",
+              "label": "Sección Cuarta",
+              "heading": "De la expedición de copias certificadas",
+              "articles": [
+                "104",
+                "105"
+              ]
+            },
+            {
+              "id": "titulo-2-cap-3-sec-5",
+              "kind": "seccion",
+              "label": "Sección Quinta",
+              "heading": "De la certificación de firmas",
+              "articles": [
+                "106",
+                "107",
+                "108",
+                "109"
+              ]
+            },
+            {
+              "id": "titulo-2-cap-3-sec-6",
+              "kind": "seccion",
+              "label": "Sección Sexta",
+              "heading": "De la certificación de reproducciones",
+              "articles": [
+                "110",
+                "111"
+              ]
+            },
+            {
+              "id": "titulo-2-cap-3-sec-7",
+              "kind": "seccion",
+              "label": "Sección Sétima",
+              "heading": "De la certificación de apertura de libros",
+              "articles": [
+                "112",
+                "113",
+                "114",
+                "115",
+                "116"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "titulo-2-cap-4",
+          "kind": "capitulo",
+          "label": "Capítulo IV",
+          "heading": "De los poderes",
+          "articles": [
+            "117",
+            "118",
+            "119",
+            "120",
+            "121",
+            "122"
+          ]
+        },
+        {
+          "id": "titulo-2-cap-5",
+          "kind": "capitulo",
+          "label": "Capítulo V",
+          "heading": "De la nulidad de los instrumentos públicos notariales",
+          "articles": [
+            "123",
+            "123-a",
+            "123-b",
+            "124",
+            "125",
+            "126"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-3",
+      "kind": "titulo",
+      "label": "Título III",
+      "heading": "De la organización del notariado",
+      "children": [
+        {
+          "id": "titulo-3-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Del distrito notarial",
+          "articles": [
+            "127",
+            "128"
+          ]
+        },
+        {
+          "id": "titulo-3-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "De los Colegios de Notarios",
+          "articles": [
+            "129",
+            "130",
+            "131",
+            "132",
+            "133",
+            "134"
+          ]
+        },
+        {
+          "id": "titulo-3-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "De la Junta de Decanos de los Colegios de Notarios del Perú",
+          "articles": [
+            "135",
+            "136",
+            "137",
+            "138",
+            "139"
+          ]
+        },
+        {
+          "id": "titulo-3-cap-4",
+          "kind": "capitulo",
+          "label": "Capítulo IV",
+          "heading": "Del Consejo del Notariado",
+          "articles": [
+            "140",
+            "141",
+            "142",
+            "142-a",
+            "143"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-4",
+      "kind": "titulo",
+      "label": "Título IV",
+      "heading": "De la vigilancia del notariado",
+      "children": [
+        {
+          "id": "titulo-4-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "De la responsabilidad en el ejercicio de la función",
+          "articles": [
+            "144",
+            "145",
+            "146"
+          ]
+        },
+        {
+          "id": "titulo-4-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Del régimen disciplinario",
+          "articles": [
+            "147",
+            "148"
+          ]
+        },
+        {
+          "id": "titulo-4-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "De las infracciones administrativas disciplinarias",
+          "articles": [
+            "149",
+            "149-a",
+            "149-b",
+            "149-c"
+          ]
+        },
+        {
+          "id": "titulo-4-cap-4",
+          "kind": "capitulo",
+          "label": "Capítulo IV",
+          "heading": "De las sanciones, del procedimiento y la medida cautelar",
+          "articles": [
+            "150",
+            "151",
+            "152",
+            "153"
+          ]
+        },
+        {
+          "id": "titulo-4-cap-5",
+          "kind": "capitulo",
+          "label": "Capítulo V",
+          "heading": "De la prescripción de la acción disciplinaria",
+          "articles": [
+            "154",
+            "155",
+            "156"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "disposiciones-complementarias",
+      "kind": "disposiciones",
+      "heading": "Disposiciones complementarias, transitorias y finales",
+      "disposiciones": [
+        "disposicion-complementaria-transitoria-final-1",
+        "disposicion-complementaria-transitoria-final-2",
+        "disposicion-complementaria-transitoria-final-3",
+        "disposicion-complementaria-transitoria-final-4",
+        "disposicion-complementaria-transitoria-final-5",
+        "disposicion-complementaria-transitoria-final-6",
+        "disposicion-complementaria-transitoria-final-7",
+        "disposicion-complementaria-transitoria-final-8",
+        "disposicion-complementaria-transitoria-final-9",
+        "disposicion-complementaria-transitoria-final-10",
+        "disposicion-complementaria-transitoria-final-11",
+        "disposicion-complementaria-transitoria-final-12",
+        "disposicion-complementaria-transitoria-final-13",
+        "disposicion-complementaria-transitoria-final-14",
+        "disposicion-complementaria-transitoria-final-15",
+        "disposicion-complementaria-transitoria-final-16"
+      ]
+    }
+  ]
+}

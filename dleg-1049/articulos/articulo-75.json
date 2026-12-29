@@ -1,0 +1,20 @@
+{
+  "id": "art-75",
+  "label": "Artículo 75",
+  "heading": {
+    "text": "Registro de Protestos",
+    "official": true,
+    "checked": "2026-12-29"
+  },
+  "versions": [
+    {
+      "from": "2008-06-27",
+      "norm": "original",
+      "text": [
+        "En este registro se anotarán los protestos de títulos valores, asignando una numeración correlativa a cada título, según el orden de presentación por parte de los interesados para los fines de su protesto, observando las formalidades señaladas en la ley de la materia.",
+        "Igualmente, en este mismo registro se anotarán los pagos parciales, negación de firmas en los títulos valores protestados u otras manifestaciones que deseen dejar constancia las personas a quienes se dirija la notificación del protesto, en el curso del día de dicha notificación y hasta el día hábil siguiente."
+      ],
+      "checked": "2026-12-29"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "art-30",
+  "label": "Artículo 30",
+  "heading": {
+    "text": "Aplicación de Otros Idiomas",
+    "official": true,
+    "checked": "2026-12-29"
+  },
+  "versions": [
+    {
+      "from": "2008-06-27",
+      "norm": "original",
+      "text": [
+        "Cuando alguno de los interesados no conozca el idioma usado en la extensión del instrumento, el notario exigirá la intervención de intérprete, nombrado por la parte que ignora el idioma, el que hará la traducción simultánea, declarando bajo su responsabilidad en el instrumento público la conformidad de la traducción.",
+        "El notario a solicitud expresa y escrita del otorgante, insertará el texto en el idioma del interesado o adherirlo, en copia legalizada notarialmente, al instrumento original, haciendo mención de este hecho."
+      ],
+      "checked": "2026-12-29"
+    },
+    {
+      "from": "2018-09-05",
+      "norm": "dleg-1384",
+      "text": [
+        "Cuando alguno de los interesados no conozca el idioma usado en la extensión del instrumento, el notario exige la intervención de intérprete, nombrado por la parte que ignora el idioma, el que hace la traducción simultánea, declarando bajo su responsabilidad en el instrumento público la conformidad de la traducción.",
+        "De igual modo, se debe asegurar la intervención de un intérprete para sordos o un guía intérprete en caso de las personas sordociegas, de ser necesario.",
+        "El notario a solicitud expresa y escrita del otorgante, inserta el texto en el idioma del interesado o adherirlo, en copia legalizada notarialmente, al instrumento original, haciendo mención de este hecho."
+      ],
+      "checked": "2026-12-29"
+    }
+  ]
+}

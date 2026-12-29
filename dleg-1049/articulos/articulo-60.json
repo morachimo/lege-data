@@ -1,0 +1,21 @@
+{
+  "id": "art-60",
+  "label": "Artículo 60",
+  "heading": {
+    "text": "Minutario",
+    "official": true,
+    "checked": "2026-12-29"
+  },
+  "versions": [
+    {
+      "from": "2008-06-27",
+      "norm": "original",
+      "text": [
+        "En las minutas se anotará la foja del registro y la fecha en que se extendió el instrumento.",
+        "Se formará un tomo de minutas cuando su cantidad lo requiera, ordenándolas según el número que les corresponda.",
+        "Los tomos se numerarán correlativamente."
+      ],
+      "checked": "2026-12-29"
+    }
+  ]
+}
