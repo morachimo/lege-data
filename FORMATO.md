@@ -208,8 +208,9 @@ Los incisos con sub-numerales (los numerales 1 a 5 dentro del inciso 5 del artí
 
 ## Identificadores estables
 
-Los `id` (`art-2`, `art-2-inc-24-a`, `titulo-1-cap-2`) forman las direcciones del sitio (`/constitucion/articulo-2/`, `#art-2-inc-24-a`) y los enlaces que la gente comparte. Por eso **un `id` publicado no cambia nunca**:
+Los `id` (`art-2`, `art-2-inc-24-a`, `titulo-1-cap-2`) forman las direcciones del sitio (`/constitucion/articulo-2/`, `#inc-24-a`) y los enlaces que la gente comparte. Por eso **un `id` publicado no cambia nunca**:
 
+- En la página de un artículo, el ancla omite el `id` del artículo, que ya está en la dirección: `art-2-inc-24-a` es `/constitucion/articulo-2/#inc-24-a`, y `art-32-cierre` es `/constitucion/articulo-32/#cierre`. En el texto completo se usa el `id` entero (`/constitucion/#art-2-inc-24-a`), porque ahí debe ser único. Los enlaces antiguos con el `id` entero en la página del artículo siguen funcionando.
 - Se forman siempre igual: `art-N` para el artículo (`art-7-a` para el 7-A), `-inc-N` para el inciso y `-L` para el literal (`art-2-inc-24-a`), en minúsculas y con guiones.
 - Los literales y numerales que son párrafos del texto, sin `parts` propias, no llevan `id` en los datos: el sitio se lo da al mostrarlos, a partir de la letra o el número que ya está escrito. En un artículo es `art-8-inc-a` (para no confundirlo con el artículo 8-A, `art-8-a`); dentro de un inciso, `art-9-inc-2-a`; si el mismo texto repite la letra en otra lista, `art-11-inc-a-bis`.
 - Si un artículo o inciso se deroga, conserva su `id` y su archivo; su última versión lleva `"text": []`.
