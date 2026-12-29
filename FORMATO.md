@@ -32,12 +32,39 @@ Las claves están en inglés porque las lee el código del sitio; los textos est
 | `structure` | Títulos (`kind: "titulo"`) con sus capítulos (`kind: "capitulo"`). Cada capítulo lista sus artículos en orden (`articles: ["1", "2"]`). Un título sin capítulos lista sus artículos directamente. Los grupos `kind: "disposiciones"` listan archivos de `disposiciones/` por su nombre; su `heading` es opcional (el preámbulo y la declaración no lo llevan). Los códigos tienen más niveles: `libro`, `seccion`, `titulo`, `capitulo` y `subcapitulo`, en ese orden, y cada uno puede faltar. En el Código Penal las secciones van dentro de los capítulos. |
 | `headingsNote` | Qué valor tienen las sumillas de la norma, si hace falta decirlo. Ver «Sumillas». |
 | `about` | Una nota corta para el lector sobre el texto que está leyendo, si hace falta. En la Ley 27444, con qué texto único ordenado coincide. |
+| `annexes` | Los anexos en PDF, si los hay. Ver [Anexos](#anexos). |
 | `numbering` | Otras numeraciones que tuvieron los mismos artículos: una clave por cada texto único ordenado que los renumeró, con `label` («TUO de 2019») y `title` (qué norma lo aprobó y hasta cuándo rigió). Los números van en `numbers`, en cada artículo. `present: true` si esa numeración sigue vigente y el sitio debe decir «es el artículo» en lugar de «era». |
 | `regulates` | Solo en un reglamento: la carpeta de la ley que desarrolla |
 | `replaces` | La carpeta de la norma que esta reemplazó por completo. Ver «Una norma que reemplaza a otra». |
 | `repealed` | Solo en una norma derogada: `from` (desde cuándo dejó de regir), `by` (la carpeta de la norma que la reemplazó) y `note` (en qué casos se sigue aplicando) |
 
 Los epígrafes de títulos y capítulos (`heading`) se copian tal como están en el texto oficial vigente. Si la fuente los trae en mayúsculas, se escriben en minúsculas y con tildes. El Título Preliminar y el Título Final pueden no llevarlo. Si una reforma cambió el epígrafe, `note` dice qué norma lo hizo y cómo decía antes.
+
+## Anexos
+
+El PDF oficial de un anexo va en `<carpeta>/anexos/`, tal como se publicó, y se declara en `annexes` de `norma.json`:
+
+```json
+{
+  "id": "formularios-01-02",
+  "name": "Formularios 01 y 02",
+  "title": "Formularios 01 y 02: notificación de accidentes de trabajo…",
+  "file": "formularios-01-02.pdf",
+  "source": { "label": "SPIJ, con las páginas de El Peruano del 25 de abril de 2012", "url": "https://spij.minjus.gob.pe/…" },
+  "until": "2014-11-01",
+  "norm": "ds-012-2014-tr"
+}
+```
+
+| Clave | Qué es |
+|---|---|
+| `name`, `title` | El nombre corto (para el botón de la ley) y el título completo |
+| `file` | El archivo dentro de `anexos/` |
+| `source` | De dónde salió el PDF. Siempre se cita |
+| `note` | Algo que el lector deba saber antes de abrirlo, si hace falta |
+| `until`, `norm` | Solo si quedó sin efecto: el primer día en que ya no rige y la norma que lo dispuso |
+
+Los formularios en blanco quedan en PDF. Un anexo vigente que sea texto o tablas puede además tener una versión en HTML; su formato se definirá con el primero.
 
 ## `modificatorias.json`
 

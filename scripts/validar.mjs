@@ -35,6 +35,16 @@ for (const work of works) {
 
   if (norma.about !== undefined && (typeof norma.about !== 'string' || !norma.about)) fail(`${work}/norma.json`, 'about debe ser un texto');
   // otras numeraciones de los mismos artículos (un texto único ordenado que los renumeró)
+  // anexos en PDF: cada uno con su archivo en anexos/ y, si quedó sin efecto, desde cuándo y por qué norma
+  for (const a of norma.annexes || []) {
+    const w = `${work}/norma.json annexes ${a.id}`;
+    only(a, ['id', 'name', 'title', 'file', 'source', 'note', 'until', 'norm'], w);
+    if (!a.id || !a.name || !a.title || !a.source?.label || !a.source?.url) fail(w, 'faltan id, name, title o source (label y url)');
+    if (!/^[a-z0-9-]+\.pdf$/.test(a.file || '') || !existsSync(join(root, work, 'anexos', a.file))) fail(w, `file: no existe anexos/${a.file}`);
+    if ((a.until === undefined) !== (a.norm === undefined)) fail(w, 'until y norm van juntos');
+    if (a.until !== undefined && !isDate(a.until)) fail(w, 'until no es una fecha AAAA-MM-DD');
+    if (a.norm !== undefined && !modif[a.norm]) fail(w, `la norma "${a.norm}" no está en modificatorias.json`);
+  }
   const numberings = norma.numbering || {};
   for (const [k, n] of Object.entries(numberings)) {
     only(n, ['label', 'title', 'present'], `${work}/norma.json numbering ${k}`);
