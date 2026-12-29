@@ -4,7 +4,7 @@
 name: Vigilar El Peruano
 on:
   schedule:
-    - cron: '10 14 * * *' # 9:10 a. m. en Lima
+    - cron: '10 11 * * *' # 6:10 a. m. en Lima; GitHub suele empezar tarde
   workflow_dispatch:
     inputs:
       desde:
