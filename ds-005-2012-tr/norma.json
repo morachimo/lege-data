@@ -6,7 +6,7 @@
   "inForce": "2012-04-26",
   "checked": "2026-12-29",
   "regulates": "ley-29783",
-  "about": "No incluye los artículos del decreto que aprobó el reglamento. Sus dos anexos, los Formularios 01 y 02 para notificar accidentes y enfermedades, quedaron sin efecto desde el 1 de noviembre de 2014 (Decreto Supremo 012-2014-TR); los formularios que rigen hoy se aprobaron fuera del reglamento.",
+  "about": "No incluye los artículos del decreto que aprobó el reglamento. Sus dos anexos, los Formularios 01 y 02 para notificar accidentes y enfermedades, quedaron sin efecto desde el 1 de noviembre de 2014 (Decreto Supremo 012-2014-TR); los formularios que rigen hoy se aprobaron fuera del reglamento. El PDF original está en «Anexos».",
   "structure": [
     {
       "id": "titulo-1",
@@ -348,6 +348,21 @@
       "disposiciones": [
         "glosario"
       ]
+    }
+  ],
+  "annexes": [
+    {
+      "id": "formularios-01-02",
+      "name": "Formularios 01 y 02",
+      "title": "Formularios 01 y 02: notificación de accidentes de trabajo, incidentes peligrosos y enfermedades ocupacionales, con sus tablas",
+      "file": "formularios-01-02.pdf",
+      "source": {
+        "label": "SPIJ, con las páginas de El Peruano del 25 de abril de 2012",
+        "url": "https://spij.minjus.gob.pe/Graficos/Peru/2012/Abril/25/DS-005-2012-TR.pdf"
+      },
+      "note": "La última página del PDF trae además otras resoluciones publicadas ese día.",
+      "until": "2014-11-01",
+      "norm": "ds-012-2014-tr"
     }
   ]
 }
