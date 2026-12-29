@@ -1,0 +1,30 @@
+{
+  "id": "art-102",
+  "label": "Artículo 102",
+  "heading": {
+    "text": "Comunicación de los resultados médicos",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "2012-04-26",
+      "norm": "original",
+      "text": [
+        "De acuerdo a lo previsto en el artículo 71 de la Ley, los resultados de los exámenes médicos deben ser informados al trabajador únicamente por el médico del Servicio de Seguridad y Salud en el Trabajo, quien le hará entrega del informe escrito debidamente firmado.",
+        "Al tratarse de una información de carácter confidencial, el médico informa al empleador las condiciones generales del estado de salud de los trabajadores, con el objetivo de diseñar medidas de prevención adecuadas."
+      ],
+      "checked": "2026-12-29"
+    },
+    {
+      "from": "2021-01-30",
+      "norm": "ds-001-2021-tr",
+      "text": [
+        "De acuerdo a lo previsto en el artículo 71 de la Ley, los resultados de los exámenes médicos son informados al/a la trabajador/a únicamente por el/la médico de la vigilancia de la salud, quien hace entrega del informe escrito debidamente firmado, que contiene lo siguiente:",
+        "a) Los resultados del examen médico ocupacional completo, de acuerdo al protocolo de exámenes médicos establecidos por el/la médico de la vigilancia de la salud de los/las trabajadores/as a cargo del/de la empleador/a.",
+        "b) El certificado de aptitud médico ocupacional de la evaluación física y psíquica del/de la trabajador/a para el puesto de trabajo, en los casos de evaluación médica pre ocupacional y periódica, o el informe médico ocupacional, en el caso de evaluación médica de retiro.",
+        "Por la confidencialidad de la información contenida en los resultados de los exámenes, el/la médico de la vigilancia de la salud, informa al/a la empleador/a únicamente las condiciones generales del estado de salud colectiva de los/las trabajadores/as, con la finalidad de diseñar medidas de prevención y de mejora continua, eficaces para la reducción de enfermedades profesionales y/o accidentes laborales."
+      ],
+      "checked": "2026-12-29"
+    }
+  ]
+}

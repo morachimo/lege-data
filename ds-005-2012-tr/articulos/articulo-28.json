@@ -1,0 +1,26 @@
+{
+  "id": "art-28",
+  "label": "Artículo 28",
+  "heading": {
+    "text": "Capacitación dentro de la jornada y a cargo del empleador",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "2012-04-26",
+      "norm": "original",
+      "text": [
+        "La capacitación, cualquiera que sea su modalidad, debe realizarse dentro de la jornada de trabajo. La capacitación puede ser impartida por el empleador, directamente o través de terceros. En ningún caso el costo de la formación recae sobre los trabajadores, debiendo ser asumido íntegramente por el empleador."
+      ],
+      "checked": "2026-12-29"
+    },
+    {
+      "from": "2014-08-10",
+      "norm": "ds-006-2014-tr",
+      "text": [
+        "La capacitación, cualquiera que sea su modalidad, debe realizarse dentro de la jornada de trabajo. La capacitación puede ser impartida directamente por el empleador, mediante terceros o por la Autoridad Administrativa de Trabajo. En ningún caso el costo de la capacitación recae sobre los trabajadores."
+      ],
+      "checked": "2026-12-29"
+    }
+  ]
+}

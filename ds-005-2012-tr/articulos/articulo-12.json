@@ -1,0 +1,20 @@
+{
+  "id": "art-12",
+  "label": "Artículo 12",
+  "heading": {
+    "text": "Sesiones del Pleno e informe anual",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "2012-04-26",
+      "norm": "original",
+      "text": [
+        "Las sesiones del Pleno son convocadas por su Presidente en un plazo no menor a cinco (5) días hábiles, remitiéndose a cada miembro la citación con el orden del día y la documentación correspondiente.",
+        "El Pleno se reúne en sesión ordinaria al menos una (1) vez al mes, pudiendo ser convocada extraordinariamente por el Presidente a propia iniciativa o a solicitud de la mayoría simple de los representantes por sector.",
+        "El informe anual del Consejo Nacional de Seguridad y Salud en el Trabajo es elaborado en enero de cada año."
+      ],
+      "checked": "2026-12-29"
+    }
+  ]
+}
