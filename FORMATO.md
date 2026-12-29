@@ -137,7 +137,7 @@ En las leyes ordinarias, el nombre del archivo sigue el nombre que la ley da a s
 
 Cada ley nombra a su manera los elementos de sus listas. El `label` usa el nombre de la propia ley («Inciso 5» en la Constitución, «Numeral 5» o «Numeral 13.5» en la Ley 29733); el `id` siempre se forma con `-inc-` y el último número (`art-13-inc-5`).
 
-En los reglamentos, los párrafos numerados («37.1») se llaman «Párrafo 37.1», como los llama la propia norma, y las listas que llevan dentro son párrafos de esa misma parte. Si el texto oficial repite un número (los dos 34.6 del Decreto Supremo 016-2024-JUS), el segundo lleva `-bis` en el `id` y «(repetido)» en el `label`. Los artículos con números romanos se llaman igual que los demás: `articulo-iii.json`, `art-iii`, «Artículo III».
+En los reglamentos, los párrafos numerados («37.1») se llaman «Párrafo 37.1», como los llama la propia norma, y las listas que llevan dentro son párrafos de esa misma parte. Si esos párrafos vuelven a numerarse dentro de un literal, el `id` cuelga del literal: los «1.1» a «1.4» bajo el literal b) del párrafo 56.4 del Decreto Supremo 002-2014-MIMP son `art-56-inc-4-b-1` a `art-56-inc-4-b-4`. Si el texto oficial repite un número (los dos 34.6 del Decreto Supremo 016-2024-JUS), el segundo lleva `-bis` en el `id` y «(repetido)» en el `label`. Los artículos con números romanos se llaman igual que los demás: `articulo-iii.json`, `art-iii`, «Artículo III».
 
 Un cuadro dentro del texto se guarda como un párrafo por fila, con las columnas separadas por ` | `. La primera fila son los títulos, salvo que traiga un porcentaje: entonces es un cuadro sin títulos. Si una celda tiene varios párrafos o viñetas, se separan con un salto de línea (`\n`) dentro de la celda.
 

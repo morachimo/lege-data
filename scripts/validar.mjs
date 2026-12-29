@@ -81,6 +81,11 @@ for (const work of works) {
 
   // lo que comparten los artículos y las disposiciones
   const checkProvision = (a, w) => {
+    // cada id es el ancla de un pasaje en el sitio: no puede repetirse
+    const ids = [], add = p => { ids.push(p.id); (p.parts || []).forEach(add); };
+    add(a);
+    if (a.closing) ids.push(a.closing.id);
+    for (const id of new Set(ids.filter((x, i) => ids.indexOf(x) !== i))) fail(w, `el id "${id}" está repetido`);
     only(a, ['id', 'label', 'heading', 'numbers', 'versions', 'parts', 'closing', 'notes'], w);
     for (const [k, n] of Object.entries(a.numbers || {})) {
       if (!numberings[k]) fail(w, `numbers: "${k}" no está en numbering de norma.json`);
