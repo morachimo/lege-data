@@ -27,7 +27,7 @@ Cada carpeta con un archivo `norma.json` es una ley, y se llama igual que su dir
 | `<ley>/disposiciones/` | Lo que no es un artículo: el preámbulo y las disposiciones finales y transitorias. |
 | `<ley>/correspondencias.json` | Solo si la norma reemplazó por completo a otra: de dónde viene cada artículo y qué cambió. |
 | `particularidades/` | Lo propio de algunas leyes: cómo se llaman sus listas, qué no se incluye, de dónde sale un texto. |
-| `scripts/` | La comprobación del formato y el aviso a los buscadores. |
+| `scripts/` | La comprobación del formato, la revisión diaria de El Peruano y el aviso a los buscadores. |
 
 Cada versión de un artículo dice desde cuándo rige (`from`), qué norma la introdujo (`norm`) y qué texto tenía (`text`, un elemento por párrafo). Esta es una del artículo 90 de la Constitución, abreviada:
 
@@ -46,8 +46,9 @@ El formato completo está en [FORMATO.md](FORMATO.md). Los identificadores publi
 
 ## De dónde salen
 
-- El **SPIJ** (Sistema Peruano de Información Jurídica, Ministerio de Justicia y Derechos Humanos) tiene la última palabra sobre el texto: de ahí se toman los textos.
-- **El Peruano** se usa para las fechas de publicación y como contraste.
+- Del **SPIJ** (Sistema Peruano de Información Jurídica, Ministerio de Justicia y Derechos Humanos) se toman el texto y la historia de cada ley cuando se agrega a Lege.
+- De **El Peruano**, el diario oficial, se toman los cambios posteriores, sin esperar al SPIJ, y las fechas de publicación. Unos 30 días después, cada cambio se compara con el SPIJ. Si difieren, decide el PDF de El Peruano, salvo que el SPIJ traiga un texto que El Peruano no publicó completo.
+- Un programa lee El Peruano todos los días (`scripts/vigilar.mjs`) y deja en la rama [`vigilancia`](../../tree/vigilancia) las normas que mencionan una ley de Lege. Cada una se revisa antes de cambiar un texto.
 - Las fechas de vigencia marcadas como aproximadas (`"approx": true`, «≈» en el sitio) están pendientes de verificar.
 - Las notas son de Lege; no se copian las remisiones del SPIJ. Las sumillas con `"official": false` también las escribió Lege y no forman parte de la ley.
 - `checked`, en `norma.json`, es el último día en que se comparó toda la ley con la fuente.
