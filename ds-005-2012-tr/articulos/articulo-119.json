@@ -1,0 +1,21 @@
+{
+  "id": "art-119",
+  "label": "Artículo 119",
+  "heading": {
+    "text": "Fiscalización y sistema de alerta",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "2012-04-26",
+      "norm": "original",
+      "text": [
+        "El Sistema de Inspección del Trabajo es responsable de ejecutar las acciones de fiscalización necesarias para cautelar el cumplimiento de la normativa vigente en materia de seguridad y salud en el trabajo, de conformidad con lo establecido en el artículo 92 de la Ley; respecto de los empleadores que tengan trabajadores sujetos al régimen laboral privado.",
+        "Para dichos efectos, el sistema informático contará con un sistema de alerta que notificará al Sistema Integrado de Inspección del Trabajo (SIIT) la realización de la diligencia de inspección. El Director o Gerente Regional de Trabajo y Promoción del Empleo, o quien haga sus veces, es responsable por el cumplimiento oportuno de las fiscalizaciones, debiendo adoptar las medidas administrativas, logísticas o de gestión necesarias para garantizar su implementación.",
+        "En cualquier caso, y de acuerdo a los reportes generados por el sistema, la Dirección de Inspección del Trabajo prioriza la inmediata fiscalización de los accidentes de trabajo mortales y enfermedades ocupacionales. Excepcionalmente, si las circunstancias o urgencia del caso lo amerita, las Direcciones o Gerencias Regionales de Trabajo y Promoción del Empleo, o los que hagan sus veces, podrán solicitar a la Dirección General de Inspección del Trabajo el apoyo de inspectores especializados para la realización de las diligencias requeridas.",
+        "La información que se recabe durante la inspección debe ser complementada en el Sistema Informático por el inspector encargado de efectuar dicha diligencia, en un plazo no mayor de tres (03) días hábiles de realizada, bajo responsabilidad."
+      ],
+      "checked": "2026-12-29"
+    }
+  ]
+}

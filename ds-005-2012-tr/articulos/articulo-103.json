@@ -1,0 +1,33 @@
+{
+  "id": "art-103",
+  "label": "Artículo 103",
+  "heading": {
+    "text": "Exposición a riesgos psicosociales",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "2012-04-26",
+      "norm": "original",
+      "text": [
+        "De conformidad con el artículo 56 de la Ley, se considera que existe exposición a los riesgos psicosociales cuando se perjudica la salud de los trabajadores, causando estrés y, a largo plazo, una serie de sintomatologías clínicas como enfermedades cardiovasculares, respiratorias, inmunitarias, gastrointestinales, dermatológicas, endocrinológicas, músculo esqueléticas, mentales, entre otras.",
+        "La sintomatología clínica debe sustentarse en un certificado médico emitido por centros médicos o profesionales médicos debidamente calificados."
+      ],
+      "checked": "2026-12-29"
+    },
+    {
+      "from": "2021-01-30",
+      "norm": "ds-001-2021-tr",
+      "text": [
+        "De conformidad con el artículo 56 de la Ley, el/la empleador/a realiza actividades de vigilancia de la salud de los/las trabajadores/as, que incluyen exámenes médico ocupacionales, de acuerdo a lo dispuesto en el artículo 104 del presente Reglamento, así como evaluaciones cualitativas y cuantitativas de los factores de riesgo para la salud de los/las trabajadores/as, en función de la matriz IPERC y otros documentos que contribuyan a determinar el estado de salud colectivo o individual de los/las trabajadores/as.",
+        "Las evaluaciones de los factores de riesgo para la salud abarcan a los agentes físicos, químicos, biológicos, ergonómicos y psicosociales.",
+        "El/la empleador/a es responsable de realizar el análisis de los factores de riesgo encontrados a través de la matriz IPERC y monitoreos periódicos en relación a los resultados de la vigilancia de la salud colectiva de los/las trabajadores/as, a fin de adoptar acciones de mejora eficaces para garantizar la salud de los/las trabajadores/as, y hacer seguimiento a su implementación.",
+        "Los resultados obtenidos y las acciones de mejora a adoptar son presentados al Comité de Seguridad y Salud en el Trabajo; o, al/ a la Supervisor/a de Seguridad y Salud en el Trabajo."
+      ],
+      "checked": "2026-12-29",
+      "heading": "Vigilancia de la salud de los trabajadores",
+      "note": "El artículo pasó a tratar la vigilancia de la salud; antes definía la exposición a riesgos psicosociales.",
+      "status": "replaced"
+    }
+  ]
+}

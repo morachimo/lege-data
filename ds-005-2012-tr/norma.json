@@ -1,0 +1,353 @@
+{
+  "id": "ds-005-2012-tr",
+  "title": "Reglamento de la Ley de Seguridad y Salud en el Trabajo",
+  "subtitle": "Decreto Supremo 005-2012-TR",
+  "published": "2012-04-25",
+  "inForce": "2012-04-26",
+  "checked": "2026-12-29",
+  "regulates": "ley-29783",
+  "about": "No incluye los artículos del decreto que aprobó el reglamento. Sus dos anexos, los Formularios 01 y 02 para notificar accidentes y enfermedades, quedaron sin efecto desde el 1 de noviembre de 2014 (Decreto Supremo 012-2014-TR); los formularios que rigen hoy se aprobaron fuera del reglamento.",
+  "structure": [
+    {
+      "id": "titulo-1",
+      "kind": "titulo",
+      "label": "Título I",
+      "heading": "Disposiciones generales",
+      "articles": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    {
+      "id": "titulo-2",
+      "kind": "titulo",
+      "label": "Título II",
+      "heading": "Política Nacional de Seguridad y Salud en el Trabajo",
+      "articles": [
+        "5",
+        "6"
+      ]
+    },
+    {
+      "id": "titulo-3",
+      "kind": "titulo",
+      "label": "Título III",
+      "heading": "Del Sistema Nacional de Seguridad y Salud en el Trabajo",
+      "children": [
+        {
+          "id": "titulo-3-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Del Consejo Nacional de Seguridad y Salud en el Trabajo",
+          "articles": [
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21"
+          ]
+        },
+        {
+          "id": "titulo-3-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "De los Consejos Regionales de Seguridad y Salud en el Trabajo",
+          "articles": [
+            "22"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-4",
+      "kind": "titulo",
+      "label": "Título IV",
+      "heading": "Sistema de gestión de la seguridad y salud en el trabajo",
+      "children": [
+        {
+          "id": "titulo-4-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Principios",
+          "articles": [
+            "23",
+            "24"
+          ]
+        },
+        {
+          "id": "titulo-4-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Política del Sistema de Gestión de la Seguridad y Salud en el Trabajo",
+          "articles": [
+            "25"
+          ]
+        },
+        {
+          "id": "titulo-4-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "Organización del Sistema de Gestión de la Seguridad y Salud en el Trabajo",
+          "articles": [
+            "26",
+            "26-a",
+            "27",
+            "27-a",
+            "28",
+            "29",
+            "30",
+            "31",
+            "32",
+            "33",
+            "34",
+            "35",
+            "36",
+            "37"
+          ]
+        },
+        {
+          "id": "titulo-4-cap-4",
+          "kind": "capitulo",
+          "label": "Capítulo IV",
+          "heading": "Del comité o supervisor de seguridad y salud en el trabajo",
+          "articles": [
+            "38",
+            "39",
+            "40",
+            "41",
+            "42",
+            "43",
+            "44",
+            "44-a",
+            "45",
+            "46",
+            "47",
+            "48",
+            "49",
+            "50",
+            "51",
+            "52",
+            "53",
+            "54",
+            "55",
+            "56",
+            "57",
+            "58",
+            "59",
+            "60",
+            "61",
+            "62",
+            "63",
+            "64",
+            "65",
+            "66",
+            "67",
+            "68",
+            "69",
+            "70",
+            "71",
+            "72",
+            "73"
+          ]
+        },
+        {
+          "id": "titulo-4-cap-5",
+          "kind": "capitulo",
+          "label": "Capítulo V",
+          "heading": "Del reglamento interno de seguridad y salud en el trabajo",
+          "articles": [
+            "74",
+            "75"
+          ]
+        },
+        {
+          "id": "titulo-4-cap-6",
+          "kind": "capitulo",
+          "label": "Capítulo VI",
+          "heading": "Planificación y aplicación del Sistema de Gestión de la Seguridad y Salud en el Trabajo",
+          "articles": [
+            "76",
+            "77",
+            "78"
+          ]
+        },
+        {
+          "id": "titulo-4-cap-7",
+          "kind": "capitulo",
+          "label": "Capítulo VII",
+          "heading": "Planificación, desarrollo y aplicación",
+          "articles": [
+            "79",
+            "80",
+            "81",
+            "82",
+            "83",
+            "84"
+          ]
+        },
+        {
+          "id": "titulo-4-cap-8",
+          "kind": "capitulo",
+          "label": "Capítulo VIII",
+          "heading": "Evaluación del Sistema de Gestión de la Seguridad y Salud en el Trabajo",
+          "articles": [
+            "85",
+            "86",
+            "87",
+            "88"
+          ]
+        },
+        {
+          "id": "titulo-4-cap-9",
+          "kind": "capitulo",
+          "label": "Capítulo IX",
+          "heading": "Acción para la mejora continua",
+          "articles": [
+            "89",
+            "90",
+            "91"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-5",
+      "kind": "titulo",
+      "label": "Título V",
+      "heading": "Derechos y obligaciones",
+      "children": [
+        {
+          "id": "titulo-5-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Derechos y obligaciones de los empleadores",
+          "articles": [
+            "92",
+            "93",
+            "94",
+            "95",
+            "96",
+            "97",
+            "98",
+            "99",
+            "100",
+            "101",
+            "102",
+            "103",
+            "104"
+          ]
+        },
+        {
+          "id": "titulo-5-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Derechos y obligaciones de los trabajadores",
+          "articles": [
+            "105",
+            "106",
+            "107",
+            "108",
+            "109"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-6",
+      "kind": "titulo",
+      "label": "Título VI",
+      "heading": "Notificación de los accidentes de trabajo y enfermedades profesionales",
+      "articles": [
+        "110",
+        "111",
+        "112",
+        "113",
+        "114",
+        "115",
+        "116"
+      ],
+      "children": [
+        {
+          "id": "titulo-6-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Recopilación y publicación de estadísticas",
+          "articles": [
+            "117",
+            "118"
+          ]
+        },
+        {
+          "id": "titulo-6-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Investigación de accidentes de trabajo, enfermedades ocupacionales e incidentes peligrosos",
+          "articles": [
+            "119",
+            "120",
+            "121",
+            "122"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-7",
+      "kind": "titulo",
+      "label": "Título VII",
+      "heading": "De la supervisión, fiscalización y sanción de las actividades sectoriales",
+      "articles": [
+        "123"
+      ]
+    },
+    {
+      "id": "disposiciones-complementarias-finales",
+      "kind": "disposiciones",
+      "heading": "Disposición complementaria final",
+      "disposiciones": [
+        "disposicion-complementaria-final-1"
+      ]
+    },
+    {
+      "id": "disposiciones-complementarias-transitorias",
+      "kind": "disposiciones",
+      "heading": "Disposiciones complementarias transitorias",
+      "disposiciones": [
+        "disposicion-complementaria-transitoria-1",
+        "disposicion-complementaria-transitoria-2",
+        "disposicion-complementaria-transitoria-3",
+        "disposicion-complementaria-transitoria-4",
+        "disposicion-complementaria-transitoria-5",
+        "disposicion-complementaria-transitoria-6",
+        "disposicion-complementaria-transitoria-7",
+        "disposicion-complementaria-transitoria-8",
+        "disposicion-complementaria-transitoria-9",
+        "disposicion-complementaria-transitoria-10",
+        "disposicion-complementaria-transitoria-11",
+        "disposicion-complementaria-transitoria-12",
+        "disposicion-complementaria-transitoria-13",
+        "disposicion-complementaria-transitoria-14"
+      ]
+    },
+    {
+      "id": "glosario-de-terminos",
+      "kind": "disposiciones",
+      "heading": "Glosario de términos",
+      "disposiciones": [
+        "glosario"
+      ]
+    }
+  ]
+}

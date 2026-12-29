@@ -1,0 +1,27 @@
+{
+  "id": "disposicion-complementaria-transitoria-4",
+  "label": "Cuarta disposición complementaria transitoria",
+  "heading": {
+    "text": "Auditorías obligatorias desde 2013",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "2012-04-26",
+      "norm": "original",
+      "text": [
+        "Las auditorías a que hace referencia el artículo 43 de la Ley Nº 29783 son obligatorias a partir del 1 de enero de 2013. El Ministerio de Trabajo y Promoción del Empleo regulará el registro y acreditación de los auditores autorizados, así como la periodicidad de éstas. Excepcionalmente durante el año 2012, los empleadores del sector energía y minas deben ser auditados por quienes figuren en el Registro de Empresas Supervisoras del OSINERGMIN."
+      ],
+      "checked": "2026-12-29"
+    },
+    {
+      "from": "2013-12-25",
+      "norm": "ds-014-2013-tr",
+      "text": [
+        "Las auditorías a que hace referencia el artículo 43 de la Ley Nº 29783 son obligatorias a partir del 1 de enero de 2015. El Ministerio de Trabajo y Promoción del Empleo regulará el registro y acreditación de los auditores autorizados, así como la periodicidad de éstas. Excepcionalmente hasta la entrada en vigencia del Registro de auditores autorizados, los empleadores del sector energía y minas deben ser auditados por quienes figuren en el Registro de Empresas Supervisoras del OSINERGMIN."
+      ],
+      "checked": "2026-12-29",
+      "heading": "Auditorías obligatorias desde 2015"
+    }
+  ]
+}
