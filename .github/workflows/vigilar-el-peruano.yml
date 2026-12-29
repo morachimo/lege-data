@@ -1,0 +1,64 @@
+# Cada mañana busca en El Peruano las normas que mencionan una ley de Lege (scripts/vigilar.mjs).
+# La lista queda en la rama "vigilancia", aparte de los textos: así no vuelve a publicar el sitio.
+# Revisa siempre los últimos 7 días: si GitHub se salta un día, el siguiente lo recupera. Si falla, GitHub avisa por correo.
+name: Vigilar El Peruano
+on:
+  schedule:
+    - cron: '10 11 * * *' # 6:10 a. m. en Lima; GitHub suele empezar tarde
+  workflow_dispatch:
+    inputs:
+      desde:
+        description: Desde qué día (AAAA-MM-DD); vacío, los últimos 7 días
+      hasta:
+        description: Hasta qué día (AAAA-MM-DD); vacío, hoy
+  pull_request: # solo prueba: muestra la lista y no guarda nada
+    paths: ['scripts/vigilar.mjs', '.github/workflows/vigilar-el-peruano.yml']
+permissions:
+  contents: read
+concurrency: vigilar-el-peruano-${{ github.event_name == 'pull_request' && github.ref || 'main' }}
+jobs:
+  probar:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+      - run: node scripts/vigilar.mjs
+  vigilar:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+      - name: Traer la lista
+        run: |
+          if git ls-remote --exit-code origin vigilancia > /dev/null; then
+            git fetch --depth 1 origin vigilancia
+            git worktree add -B vigilancia registro FETCH_HEAD
+          else
+            git worktree add --detach registro
+            cd registro && git checkout --orphan vigilancia && git rm -rfq .
+          fi
+      - name: Leer El Peruano
+        env:
+          DESDE: ${{ inputs.desde }}
+          HASTA: ${{ inputs.hasta }}
+        run: node scripts/vigilar.mjs --registro registro ${DESDE:+--desde "$DESDE"} ${HASTA:+--hasta "$HASTA"}
+      - name: Guardar la lista
+        working-directory: registro
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -qm "Revisión de El Peruano del $(TZ=America/Lima date +%F)"
+          git push origin HEAD:vigilancia
