@@ -1,0 +1,34 @@
+{
+  "id": "art-51",
+  "label": "Artículo 51",
+  "heading": {
+    "text": "Tasas del impuesto a los juegos",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1994-01-01",
+      "norm": "original",
+      "text": [
+        "En los supuestos previstos en los incisos a) y d) del artículo precedente, la tasa del impuesto es de 10%."
+      ]
+    },
+    {
+      "from": "1997-06-20",
+      "norm": "ley-26812",
+      "text": [
+        "En los supuestos previstos en los incisos a) y d) del artículo precedente, la tasa del impuesto es de 10%; y en los incisos b) y c) del mismo artículo, la tasa es del 3% y 7%, respectivamente."
+      ]
+    },
+    {
+      "from": "2004-03-01",
+      "norm": "dleg-952",
+      "text": [
+        "El Impuesto se determina aplicando las siguientes tasas:",
+        "a) Bingos, Rifas y Sorteos: 10%.",
+        "b) Pimball, juegos de video y demás juegos electrónicos: 10%.",
+        "c) Loterías y otros juegos de azar: 10%."
+      ]
+    }
+  ]
+}

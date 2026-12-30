@@ -1,0 +1,25 @@
+{
+  "id": "art-33",
+  "label": "Artículo 33",
+  "heading": {
+    "text": "Tasa del impuesto vehicular",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1994-01-01",
+      "norm": "original",
+      "text": [
+        "La tasa del impuesto es de 1%, aplicable sobre el valor del vehículo. En ningún caso, el monto a pagar será inferior al 1.5% de la UIT vigente al 1 de enero del año al que corresponde el impuesto."
+      ]
+    },
+    {
+      "from": "2022-01-01",
+      "norm": "dleg-1520",
+      "text": [
+        "La tasa del impuesto es de 1%, aplicable sobre el valor del vehículo. En ningún caso, el monto a pagar será inferior al 1.5% de la UIT vigente al 1 de enero del año al que corresponde el impuesto.",
+        "En el caso de vehículos que hubiesen sido objeto de robo, hurto o siniestro que disminuya el valor afecto en 50% o más, la tasa aplicable es de 0% a partir del ejercicio siguiente de producidos tales hechos y mientras mantengan dicha condición."
+      ]
+    }
+  ]
+}

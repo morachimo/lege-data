@@ -1,0 +1,33 @@
+{
+  "id": "art-25",
+  "label": "Artículo 25",
+  "heading": {
+    "text": "Tasa aplicable",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1994-01-01",
+      "norm": "original",
+      "text": [
+        "La tasa del impuesto es de 3%, siendo de cargo exclusivo del comprador, sin admitir pacto en contrario.",
+        "No está afecto al Impuesto de Alcabala, el tramo comprendido por las primeras 25 UIT del valor del inmueble, calculado conforme a lo dispuesto en el artículo precedente."
+      ]
+    },
+    {
+      "from": "2002-01-01",
+      "norm": "ley-27616",
+      "text": [
+        "La tasa del impuesto es de 3%, siendo de cargo exclusivo del comprador, sin admitir pacto en contrario."
+      ]
+    },
+    {
+      "from": "2003-05-18",
+      "norm": "ley-27963",
+      "text": [
+        "La tasa del impuesto es de 3%, siendo de cargo exclusivo del comprador, sin admitir pacto en contrario.",
+        "No está afecto al Impuesto de Alcabala, el tramo comprendido por las primeras 10 UIT del valor del inmueble, calculado conforme a lo dispuesto en el artículo precedente."
+      ]
+    }
+  ]
+}

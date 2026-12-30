@@ -1,0 +1,50 @@
+{
+  "id": "art-6",
+  "label": "Artículo 6",
+  "heading": {
+    "text": "Lista de impuestos municipales",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1994-01-01",
+      "norm": "original",
+      "text": [
+        "Los impuestos municipales son, exclusivamente, los siguientes:",
+        "a) Impuesto Predial.",
+        "b) Impuesto de Alcabala.",
+        "c) Impuesto al Patrimonio Automotriz.",
+        "d) Impuesto a las Apuestas.",
+        "e) Impuesto a los Juegos.",
+        "f) Impuesto a los Espectáculos Públicos."
+      ]
+    },
+    {
+      "from": "2004-03-01",
+      "norm": "dleg-952",
+      "text": [
+        "Los impuestos municipales son, exclusivamente, los siguientes:",
+        "a) Impuesto Predial.",
+        "b) Impuesto de Alcabala.",
+        "c) Impuesto al Patrimonio Automotriz.",
+        "d) Impuesto a las Apuestas.",
+        "e) Impuesto a los Juegos.",
+        "f) Impuesto a los Espectáculos Públicos no Deportivos."
+      ]
+    },
+    {
+      "from": "2005-01-01",
+      "norm": "dleg-952",
+      "text": [
+        "Los impuestos municipales son, exclusivamente, los siguientes:",
+        "a) Impuesto Predial.",
+        "b) Impuesto de Alcabala.",
+        "c) Impuesto al Patrimonio Vehicular.",
+        "d) Impuesto a las Apuestas.",
+        "e) Impuesto a los Juegos.",
+        "f) Impuesto a los Espectáculos Públicos no Deportivos."
+      ],
+      "note": "El cambio del literal c) es de un impuesto anual: rige desde 2005."
+    }
+  ]
+}

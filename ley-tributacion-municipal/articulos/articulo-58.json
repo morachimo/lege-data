@@ -1,0 +1,38 @@
+{
+  "id": "art-58",
+  "label": "Artículo 58",
+  "heading": {
+    "text": "Forma de pago",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1994-01-01",
+      "norm": "original",
+      "text": [
+        "El impuesto se pagará en la forma siguiente:",
+        "a) Tratándose de espectáculos permanentes, el segundo día hábil de cada semana, por los espectáculos realizados en la semana anterior.",
+        "b) En caso de espectáculos temporales o eventuales, el quinto día hábil siguiente a su realización."
+      ]
+    },
+    {
+      "from": "2004-03-01",
+      "norm": "dleg-952",
+      "text": [
+        "El impuesto se pagará en la forma siguiente:",
+        "a) Tratándose de espectáculos permanentes, el segundo día hábil de cada semana, por los espectáculos realizados en la semana anterior.",
+        "b) En caso de espectáculos temporales o eventuales, el segundo día hábil siguiente a su realización."
+      ]
+    },
+    {
+      "from": "2008-01-01",
+      "norm": "ley-29168",
+      "text": [
+        "El Impuesto se pagará de la forma siguiente:",
+        "a) Tratándose de espectáculos permanentes, el segundo día hábil de cada semana, por los espectáculos realizados en la semana anterior.",
+        "b) En el caso de espectáculos temporales o eventuales, el segundo día hábil siguiente a su realización.",
+        "Excepcionalmente, en el caso de espectáculos eventuales y temporales, y cuando existan razones que hagan presumir el incumplimiento de la obligación tributaria, la Administración Tributaria Municipal está facultada a determinar y exigir el pago del Impuesto en la fecha y lugar de realización del evento."
+      ]
+    }
+  ]
+}

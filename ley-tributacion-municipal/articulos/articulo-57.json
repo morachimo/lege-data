@@ -1,0 +1,61 @@
+{
+  "id": "art-57",
+  "label": "Artículo 57",
+  "heading": {
+    "text": "Tasas del Impuesto",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1994-01-01",
+      "norm": "original",
+      "text": [
+        "El impuesto se aplicará con las siguientes tasas:",
+        "a) Espectáculos taurinos y carreras de caballos | 30%",
+        "b) Espectáculos cinematográficos | 10%",
+        "c) Otros espectáculos | 15%"
+      ]
+    },
+    {
+      "from": "2002-01-01",
+      "norm": "ley-27616",
+      "text": [
+        "El impuesto se aplicará con las siguientes tasas:",
+        "a) Espectáculos Taurinos : 15%",
+        "b) Carreras de caballos : 15%",
+        "c) Espectáculos cinematográficos : 10%",
+        "d) Otros espectáculos : 15%"
+      ]
+    },
+    {
+      "from": "2005-12-30",
+      "norm": "ley-28657",
+      "text": [
+        "El impuesto se aplicará con las tasas siguientes:",
+        "a) Espectáculos Taurinos: 5% para aquellos espectáculos cuyo valor promedio ponderado de la entrada sea superior al 0.5% de la Unidad Impositiva Tributaria (UIT) y aquellos espectáculos taurinos cuyo valor promedio ponderado sea inferior al 0.5% de la UIT no estarán afectos a este impuesto.",
+        "b) Carreras de caballos : 15%",
+        "c) Espectáculos cinematográficos : 10%",
+        "d) Otros espectáculos : 15%"
+      ]
+    },
+    {
+      "from": "2008-01-01",
+      "norm": "ley-29168",
+      "text": [
+        "El Impuesto se calcula aplicando sobre la base imponible las tasas siguientes:",
+        "a) Espectáculos taurinos: Diez por ciento (10%) para aquellos espectáculos cuyo valor promedio ponderado de la entrada sea superior al 0,5% de la Unidad Impositiva Tributaria (UIT) y cinco por ciento (5%) para aquellos espectáculos cuyo valor promedio ponderado de la entrada sea inferior al 0,5% de la Unidad Impositiva Tributaria (UIT).",
+        "b) Carreras de caballos: Quince por ciento (15%).",
+        "c) Espectáculos cinematográficos: Diez por ciento (10%).",
+        "d) Conciertos de música en general: Cero por ciento (0%).",
+        "e) Espectáculos de folclor nacional, teatro cultural, zarzuela, conciertos de música clásica, ópera, opereta, ballet y circo: Cero por ciento (0%).",
+        "f) Otros espectáculos públicos: Diez por ciento (10%)."
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "El Tribunal Constitucional (Expediente 00042-2004-AI/TC, publicado en 2005) señaló que los espectáculos taurinos no estaban exonerados y debían pagar la tasa de este artículo."
+    }
+  ]
+}

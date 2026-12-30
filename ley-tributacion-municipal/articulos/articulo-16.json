@@ -1,0 +1,22 @@
+{
+  "id": "art-16",
+  "label": "Artículo 16",
+  "heading": {
+    "text": "Pago del impuesto predial al transferir el predio",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1994-01-01",
+      "norm": "original",
+      "text": [
+        "Tratándose de las transferencias a que se refiere el inciso b) del artículo 14, el transferente deberá cancelar el íntegro del impuesto adeudado hasta el último día hábil del mes siguiente de producida la transferencia."
+      ]
+    },
+    {
+      "from": "2022-01-01",
+      "norm": "dleg-1520",
+      "text": []
+    }
+  ]
+}

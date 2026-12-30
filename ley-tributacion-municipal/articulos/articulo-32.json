@@ -1,0 +1,24 @@
+{
+  "id": "art-32",
+  "label": "Artículo 32",
+  "heading": {
+    "text": "Base imponible del impuesto vehicular",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1994-01-01",
+      "norm": "original",
+      "text": [
+        "La base imponible del impuesto está constituida por el valor original de adquisición, importación o de ingreso al patrimonio, el que en ningún caso será menor a la tabla referencial que anualmente apruebe el Ministerio de Economía y Finanzas."
+      ]
+    },
+    {
+      "from": "2005-01-01",
+      "norm": "dleg-952",
+      "text": [
+        "La base imponible del impuesto está constituida por el valor original de adquisición, importación o de ingreso al patrimonio, el que en ningún caso será menor a la tabla referencial que anualmente debe aprobar el Ministerio de Economía y Finanzas, considerando un valor de ajuste por antigüedad del vehículo."
+      ]
+    }
+  ]
+}

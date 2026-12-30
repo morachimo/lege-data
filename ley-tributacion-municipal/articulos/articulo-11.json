@@ -1,0 +1,47 @@
+{
+  "id": "art-11",
+  "label": "Artículo 11",
+  "heading": {
+    "text": "Base imponible del impuesto predial",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1994-01-01",
+      "norm": "original",
+      "text": [
+        "La base imponible para la determinación del impuesto está constituida por el valor total de los predios del contribuyente ubicados en cada jurisdicción distrital.",
+        "A efectos de determinar el valor total de los predios, se aplicará los valores arancelarios de terrenos y valores unitarios oficiales de edificación vigentes al 31 de diciembre del año anterior y las tablas de depreciación por antigüedad y estado de conservación, que formula el Consejo Nacional de Tasaciones y aprueba anualmente el Ministro de Transportes, Comunicaciones, Vivienda y Construcción mediante Resolución Ministerial.",
+        "En el caso de terrenos que no hayan sido considerados en los planos básicos arancelarios oficiales, el valor de los mismos será estimado por la Municipalidad Distrital respectiva o, en defecto de ella, por el contribuyente, tomando en cuenta el valor arancelario más próximo a un terreno de iguales características."
+      ]
+    },
+    {
+      "from": "2005-01-01",
+      "norm": "dleg-952",
+      "text": [
+        "La base imponible para la determinación del impuesto está constituida por el valor total de los predios del contribuyente ubicados en cada jurisdicción distrital.",
+        "A efectos de determinar el valor total de los predios, aplicará los valores arancelarios de terrenos y valores unitarios oficiales de edificación vigentes al 31 de octubre del año anterior y las tablas de depreciación por antigüedad y estado de conservación, que formula el Consejo Nacional de Tasaciones - CONATA y aprueba anualmente el Ministro de Vivienda, Construcción y Saneamiento mediante Resolución Ministerial.",
+        "Las instalaciones fijas y permanentes serán valorizadas por el contribuyente de acuerdo a la metodología aprobada en el Reglamento Nacional de Tasaciones y de acuerdo a lo que establezca el reglamento, y considerando una depreciación de acuerdo a su antigüedad y estado de conservación. Dicha valorización esta sujeta a fiscalización posterior por parte de la Municipalidad respectiva.",
+        "En el caso de terrenos que no hayan sido considerados en los planos básicos arancelarios oficiales, el valor de los mismos será estimado por la Municipalidad Distrital respectiva o, en defecto de ella, por el contribuyente, tomando en cuenta el valor arancelario más próximo a un terreno de iguales características."
+      ]
+    },
+    {
+      "from": "2022-01-01",
+      "norm": "ley-31313",
+      "text": [
+        "La base imponible para la determinación del impuesto está constituida por el valor total de los predios del contribuyente ubicados en cada jurisdicción distrital.",
+        "A efectos de determinar el valor total de los predios, aplicarán los valores arancelarios de terrenos y valores unitarios oficiales de edificación vigentes al 31 de octubre del año anterior y las tablas de depreciación por antigüedad y estado de conservación, que formula y aprueba anualmente el Ministerio de Vivienda, Construcción y Saneamiento mediante Resolución Ministerial.",
+        "Para el cálculo y actualización periódica de los valores arancelarios de terrenos se deberá considerar, en cuanto resulte aplicable, el mayor valor del suelo generado por las acciones en las que haya participado total o parcialmente el Estado.",
+        "Las instalaciones fijas y permanentes serán valorizadas por el contribuyente de acuerdo a la metodología aprobada en el Reglamento Nacional de Tasaciones y de acuerdo a lo que establezca el reglamento, y considerando una depreciación de acuerdo a su antigüedad y estado de conservación. Dicha valorización está sujeta a fiscalización posterior por parte del gobierno local respectivo.",
+        "En el caso de terrenos que no hayan sido considerados en los planos básicos arancelarios oficiales, el valor de los mismos será estimado por la municipalidad distrital respectiva o, en defecto de ella, por el contribuyente, tomando en cuenta el valor arancelario más próximo a un terreno de iguales características."
+      ],
+      "note": "Por ser un impuesto anual, rige desde el 1 de enero siguiente a su publicación (artículo 74 de la Constitución)."
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "El Decreto Legislativo 1557 (2023) precisa que el Ministerio de Economía y Finanzas formula y aprueba los valores arancelarios de terrenos a los que se refiere este artículo."
+    }
+  ]
+}

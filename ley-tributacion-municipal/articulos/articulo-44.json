@@ -1,0 +1,29 @@
+{
+  "id": "art-44",
+  "label": "Artículo 44",
+  "heading": {
+    "text": "Reparto del impuesto a las apuestas",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1994-01-01",
+      "norm": "original",
+      "text": [
+        "El monto que resulte de la aplicación del impuesto se distribuirá conforme a los siguientes criterios:",
+        "a) 60% se destinará a la Municipalidad Provincial.",
+        "b) 15% se destinará a la Municipalidad Distrital donde se desarrolle el evento.",
+        "c) 25% se destinará al Fondo de Compensación Municipal."
+      ]
+    },
+    {
+      "from": "2004-03-01",
+      "norm": "dleg-952",
+      "text": [
+        "El monto que resulte de la aplicación del impuesto se distribuirá conforme a los siguientes criterios:",
+        "a) 60% se destinará a la Municipalidad Provincial.",
+        "b) 40% se destinará a la Municipalidad Distrital donde se desarrolle el evento."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "art-49",
+  "label": "Artículo 49",
+  "heading": {
+    "text": "Quién paga el impuesto a los juegos",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1994-01-01",
+      "norm": "original",
+      "text": [
+        "El sujeto pasivo del impuesto es la empresa o institución que realiza las actividades gravadas, así como quienes obtienen los premios.",
+        "En caso que el impuesto recaiga sobre las apuestas, las empresas o personas organizadoras actuarán como agentes retenedores."
+      ]
+    },
+    {
+      "from": "2004-03-01",
+      "norm": "dleg-952",
+      "text": [
+        "El sujeto pasivo del impuesto es la empresa o institución que realiza las actividades gravadas, así como quienes obtienen los premios.",
+        "En caso que el impuesto recaiga sobre los premios, las empresas o personas organizadoras actuarán como agentes retenedores."
+      ]
+    }
+  ]
+}

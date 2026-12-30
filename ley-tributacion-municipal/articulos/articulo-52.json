@@ -1,0 +1,26 @@
+{
+  "id": "art-52",
+  "label": "Artículo 52",
+  "heading": {
+    "text": "Quién recauda el impuesto a los juegos",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1994-01-01",
+      "norm": "original",
+      "text": [
+        "En los casos previstos en los incisos a) y b) del artículo 50, la recaudación, administración y fiscalización del impuesto es de competencia de la Municipalidad Distrital en cuya jurisdicción se realice la actividad gravada o se instale los juegos.",
+        "En los casos previstos en los incisos c) y d) del artículo 50, la recaudación, administración y fiscalización del impuesto es de competencia de la Municipalidad Provincial en cuya jurisdicción se encuentren ubicadas las máquinas tragamonedas o similares, o donde se encuentre ubicada la sede social de las empresas organizadoras de juegos de azar."
+      ]
+    },
+    {
+      "from": "2004-03-01",
+      "norm": "dleg-952",
+      "text": [
+        "En los casos previstos en el inciso a) del Artículo 50, la recaudación, administración y fiscalización del impuesto es de competencia de la Municipalidad Distrital en cuya jurisdicción se realice la actividad gravada o se instale los juegos.",
+        "En los casos previstos en el inciso b) del Artículo 50, la recaudación, administración y fiscalización del impuesto es de competencia de la Municipalidad Provincial en cuya jurisdicción se encuentre ubicada la sede social de las empresas organizadoras de juegos de azar."
+      ]
+    }
+  ]
+}

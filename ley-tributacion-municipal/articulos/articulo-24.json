@@ -1,0 +1,25 @@
+{
+  "id": "art-24",
+  "label": "Artículo 24",
+  "heading": {
+    "text": "Base imponible de la alcabala",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1994-01-01",
+      "norm": "original",
+      "text": [
+        "La base imponible del impuesto es el valor de autovalúo del predio correspondiente al ejercicio en que se produce la transferencia, ajustado por el Indice de Precios al por Mayor (IPM) para Lima Metropolitana que determina el Instituto Nacional de Estadística e Informática."
+      ]
+    },
+    {
+      "from": "2004-03-01",
+      "norm": "dleg-952",
+      "text": [
+        "La base imponible del impuesto es el valor de transferencia, el cual no podrá ser menor al valor de autovalúo del predio correspondiente al ejercicio en que se produce la transferencia ajustado por el Índice de Precios al por Mayor (IPM) para Lima Metropolitana que determina el Instituto Nacional de Estadística e Informática.",
+        "El ajuste es aplicable a las transferencias que se realicen a partir del 1 de febrero de cada año y para su determinación, se tomará en cuenta el índice acumulado del ejercicio, hasta el mes precedente a la fecha que se produzca la transferencia."
+      ]
+    }
+  ]
+}

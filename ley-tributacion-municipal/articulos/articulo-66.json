@@ -1,0 +1,26 @@
+{
+  "id": "art-66",
+  "label": "Artículo 66",
+  "heading": {
+    "text": "Qué son las tasas municipales",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1994-01-01",
+      "norm": "original",
+      "text": [
+        "Las tasas municipales son los tributos creados por los Concejos Municipales, cuya obligación tiene como hecho generador la prestación efectiva por la Municipalidad de un servicio público o administrativo, reservado a las Municipalidades de conformidad con su Ley Orgánica y normas con rango de ley.",
+        "No es tasa, el pago que se recibe por un servicio de índole contractual."
+      ]
+    },
+    {
+      "from": "2000-01-01",
+      "norm": "ley-27180",
+      "text": [
+        "Las tasas municipales son los tributos creados por los Concejos Municipales cuya obligación tiene como hecho generador la prestación efectiva por la Municipalidad de un servicio público o administrativo, reservado a las Municipalidades de acuerdo con la Ley Orgánica de Municipalidades.",
+        "No es tasa el pago que se recibe por un servicio de índole contractual."
+      ]
+    }
+  ]
+}

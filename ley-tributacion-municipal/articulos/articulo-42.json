@@ -1,0 +1,25 @@
+{
+  "id": "art-42",
+  "label": "Artículo 42",
+  "heading": {
+    "text": "Tasa Porcentual del Impuesto a las Apuestas",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1994-01-01",
+      "norm": "original",
+      "text": [
+        "La tasa del impuesto es del 20%."
+      ]
+    },
+    {
+      "from": "2003-01-01",
+      "norm": "ley-27924",
+      "text": [
+        "La Tasa Porcentual del Impuesto a las Apuestas es de 20%. La Tasa Porcentual del Impuesto a las Apuestas Hípicas es de 12%."
+      ],
+      "note": "La propia ley fijó esta fecha, anterior a su publicación."
+    }
+  ]
+}
