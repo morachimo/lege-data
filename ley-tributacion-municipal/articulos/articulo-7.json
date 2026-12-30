@@ -1,0 +1,52 @@
+{
+  "id": "art-7",
+  "label": "Artículo 7",
+  "heading": {
+    "text": "Acreditar el pago para inscribir transferencias",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1994-01-01",
+      "norm": "original",
+      "text": [
+        "En ningún caso, los Registros Públicos, sea cual fuere su naturaleza o denominación, ni los Notarios Públicos, podrán requerir se acredite el pago de los impuestos a que alude el artículo precedente para la inscripción o formalización de actos jurídicos."
+      ]
+    },
+    {
+      "from": "2002-01-01",
+      "norm": "ley-27616",
+      "text": [
+        "Los Registradores y Notarios Públicos deberán requerir que se acredite el pago de los impuestos señalados en los incisos a), b) y c) a que alude el artículo precedente, en los casos que se transfieran los bienes gravados con dichos impuestos, para la inscripción o formalización de actos jurídicos."
+      ]
+    },
+    {
+      "from": "2004-03-01",
+      "norm": "dleg-952",
+      "text": [
+        "Los Registradores y Notarios Públicos deberán requerir que se acredite el pago de los impuestos señalados en los incisos a), b) y c) a que alude el artículo precedente, en los casos que se transfieran los bienes gravados con dichos impuestos, para la inscripción o formalización de actos jurídicos. La exigencia de la acreditación del pago se limita al ejercicio fiscal en que se efectuó el acto que se pretende inscribir o formalizar, aún cuando los períodos de vencimiento no se hubieran producido."
+      ]
+    },
+    {
+      "from": "2010-07-29",
+      "norm": "ley-29566",
+      "text": [
+        "Los notarios públicos deberán requerir que se acredite el pago de los impuestos señalados en los incisos a), b) y c) del artículo 6, en el caso de que se transfieran los bienes gravados con dichos impuestos, para la inscripción o formalización de actos jurídicos. La exigencia de la acreditación del pago se limita al ejercicio fiscal en que se efectuó el acto que se pretende inscribir o formalizar, aun cuando los períodos de vencimiento no se hubieran producido."
+      ]
+    },
+    {
+      "from": "2022-01-01",
+      "norm": "dleg-1520",
+      "text": [
+        "Los notarios públicos deben requerir que se acredite el pago de los impuestos señalados en los incisos a), b) y c) del artículo 6, en el caso de que se transfieran los bienes gravados con dichos impuestos, para la inscripción o formalización de actos jurídicos.",
+        "La exigencia de la acreditación del pago se refiere a los períodos en los cuales mantuvo la condición de contribuyente. No es oponible para efectos de la inscripción o formalización de los actos jurídicos de transferencia, la existencia de alguna omisión al pago detectada o comunicada con posterioridad a la emisión de la certificación, constancia o documento similar, extendida por la municipalidad, sin perjuicio de las acciones de cobranza que se ejecuten para la recuperación de la deuda."
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "La Ley 29208 (2008) eximió de esta exigencia, de forma excepcional, a notarios y registradores de las zonas afectadas por los sismos de 2007."
+    }
+  ]
+}

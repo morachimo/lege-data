@@ -1,0 +1,25 @@
+{
+  "id": "art-38",
+  "label": "Artículo 38",
+  "heading": {
+    "text": "Impuesto a las apuestas: qué grava",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1994-01-01",
+      "norm": "original",
+      "text": [
+        "El Impuesto a las Apuestas grava los ingresos de las entidades organizadoras de eventos hípicos y similares, en las que se realice apuestas.",
+        "Los Casinos de Juego continuarán rigiéndose por sus normas especiales."
+      ]
+    },
+    {
+      "from": "1999-07-10",
+      "norm": "ley-27153",
+      "text": [
+        "El Impuesto a las Apuestas grava los ingresos de las entidades organizadoras de eventos hípicos y similares, en las que se realice apuestas."
+      ]
+    }
+  ]
+}

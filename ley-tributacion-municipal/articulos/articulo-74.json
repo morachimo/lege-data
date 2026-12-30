@@ -1,0 +1,32 @@
+{
+  "id": "art-74",
+  "label": "Artículo 74",
+  "heading": {
+    "text": "Renovación de licencias",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1994-01-01",
+      "norm": "original",
+      "text": [
+        "La renovación de las licencias de funcionamiento es automática, en tanto no haya cambio de uso o zonificación.",
+        "El cambio de zonificación no es oponible al titular de la licencia dentro de los primeros cinco (5) años de otorgada."
+      ]
+    },
+    {
+      "from": "2000-01-01",
+      "norm": "ley-27180",
+      "text": [
+        "La renovación de la licencia de apertura de establecimiento sólo procede cuando se produzca el cambio de giro, uso o zonificación en el área donde se encuentre el establecimiento.",
+        "El cambio de zonificación no es oponible al titular de la licencia dentro de los primeros 5 (cinco) años de producido dicho cambio."
+      ]
+    },
+    {
+      "from": "2007-08-05",
+      "norm": "ley-28976",
+      "text": [],
+      "note": "Derogado por la Novena Disposición Final de la Ley 28976, que entró en vigencia 180 días después de su publicación."
+    }
+  ]
+}

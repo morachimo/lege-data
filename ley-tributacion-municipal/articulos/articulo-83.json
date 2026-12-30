@@ -1,0 +1,24 @@
+{
+  "id": "art-83",
+  "label": "Artículo 83",
+  "heading": {
+    "text": "Quién recauda el impuesto a las embarcaciones",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1994-01-01",
+      "norm": "original",
+      "text": [
+        "El impuesto será fiscalizado y recaudado por la Capitanía de Puerto en donde se encuentre inscrita la embarcación."
+      ]
+    },
+    {
+      "from": "2005-01-01",
+      "norm": "dleg-952",
+      "text": [
+        "El impuesto será fiscalizado y recaudado por la Superintendencia Nacional de Administración Tributaria - SUNAT, y se cancelará dentro del plazo establecido en el Código Tributario."
+      ]
+    }
+  ]
+}

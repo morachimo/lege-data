@@ -1,0 +1,24 @@
+{
+  "id": "art-21",
+  "label": "Artículo 21",
+  "heading": {
+    "text": "Impuesto de alcabala: qué grava",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1994-01-01",
+      "norm": "original",
+      "text": [
+        "El Impuesto de Alcabala grava las transferencias de inmuebles urbanos y rústicos a título oneroso o gratuito, cualquiera sea su forma o modalidad, inclusive las ventas con reserva de dominio."
+      ]
+    },
+    {
+      "from": "2004-03-01",
+      "norm": "dleg-952",
+      "text": [
+        "El Impuesto de Alcabala es de realización inmediata y grava las transferencias de propiedad de bienes inmuebles urbanos o rústicos a título oneroso o gratuito, cualquiera sea su forma o modalidad, inclusive las ventas con reserva de dominio; de acuerdo a lo que establezca el reglamento."
+      ]
+    }
+  ]
+}

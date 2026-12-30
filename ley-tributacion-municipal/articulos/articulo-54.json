@@ -1,0 +1,52 @@
+{
+  "id": "art-54",
+  "label": "Artículo 54",
+  "heading": {
+    "text": "Hecho gravado",
+    "official": true
+  },
+  "versions": [
+    {
+      "from": "1994-01-01",
+      "norm": "original",
+      "text": [
+        "Créase un Impuesto a los Espectáculos Públicos no deportivos, que grava el monto que se abona por concepto de ingreso a espectáculos públicos no deportivos en locales o parques cerrados, con excepción de los espectáculos culturales debidamente autorizados por el Instituto Nacional de Cultura.",
+        "La obligación tributaria se origina al momento del pago del derecho a presenciar el espectáculo."
+      ]
+    },
+    {
+      "from": "2002-01-01",
+      "norm": "ley-27616",
+      "text": [
+        "Créase un impuesto a los espectáculos públicos no deportivos que grava el monto que se abona por concepto de ingreso a espectáculos públicos no deportivos en locales y parques cerrados con excepción de los espectáculos culturales debidamente calificados por el Instituto Nacional de Cultura.",
+        "La obligación tributaria se origina al momento del pago del derecho a presenciar el espectáculo."
+      ]
+    },
+    {
+      "from": "2004-03-01",
+      "norm": "dleg-952",
+      "text": [
+        "El Impuesto a los Espectáculos Públicos no Deportivos grava el monto que se abona por concepto de ingreso a espectáculos públicos no deportivos en locales y parques cerrados con excepción de los espectáculos en vivo de teatro, zarzuela, conciertos de música clásica, ópera, opereta, ballet, circo y folclore nacional, calificados como espectáculos públicos culturales por el Instituto Nacional de Cultura.",
+        "La obligación tributaría se origina al momento del pago del derecho a presenciar el espectáculo."
+      ]
+    },
+    {
+      "from": "2008-01-01",
+      "norm": "ley-29168",
+      "text": [
+        "El Impuesto a los Espectáculos Públicos no Deportivos grava el monto que se abona por presenciar o participar en espectáculos públicos no deportivos que se realicen en locales y parques cerrados.",
+        "La obligación tributaria se origina al momento del pago del derecho de ingreso para presenciar o participar en el espectáculo."
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "El Tribunal Constitucional (Expediente 00042-2004-AI/TC, publicado en 2005) declaró infundada la demanda contra este artículo y lo interpretó así: la calificación cultural del Instituto Nacional de Cultura es declarativa, no constitutiva, y no puede extenderse por analogía a espectáculos no previstos."
+    },
+    {
+      "kind": "nota",
+      "text": "La Ley 28657 (2005) precisó que los espectáculos taurinos calificados como culturales por el Instituto Nacional de Cultura estuvieron exonerados de este impuesto desde que rige la ley hasta el 18 de agosto de 2005."
+    }
+  ]
+}

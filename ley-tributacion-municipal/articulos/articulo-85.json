@@ -1,0 +1,31 @@
+{
+  "id": "art-85",
+  "label": "Artículo 85",
+  "heading": {
+    "text": "Embarcaciones que no pagan",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1994-01-01",
+      "norm": "original",
+      "text": [
+        "No están afectas al impuesto las embarcaciones de recreo de personas jurídicas, que no formen parte de su activo fijo."
+      ]
+    },
+    {
+      "from": "2027-01-01",
+      "norm": "ley-32707",
+      "text": [
+        "No están afectas al impuesto las embarcaciones náuticas a vela con una eslora menor a ocho metros ni las embarcaciones náuticas de propiedad de personas jurídicas, siempre que no formen parte de su activo fijo."
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "La Ley 32707 cambia este artículo desde el 1 de enero de 2027.",
+      "norm": "ley-32707"
+    }
+  ]
+}

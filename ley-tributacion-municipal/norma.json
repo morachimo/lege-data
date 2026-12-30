@@ -1,0 +1,295 @@
+{
+  "id": "ley-tributacion-municipal",
+  "title": "Ley de Tributación Municipal",
+  "subtitle": "Decreto Legislativo 776; texto único ordenado aprobado por el Decreto Supremo 156-2004-EF",
+  "published": "1993-12-31",
+  "inForce": "1994-01-01",
+  "checked": "2026-12-30",
+  "about": "Es la ley de los impuestos, contribuciones y tasas municipales (Decreto Legislativo 776). Su texto único ordenado de 2004 (Decreto Supremo 156-2004-EF) reunió los cambios hechos hasta entonces. El historial de Lege empieza con el texto de 1994 y muestra también los cambios posteriores al texto único.",
+  "structure": [
+    {
+      "id": "titulo-1",
+      "kind": "titulo",
+      "label": "Título I",
+      "heading": "Disposiciones generales",
+      "articles": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    {
+      "id": "titulo-2",
+      "kind": "titulo",
+      "label": "Título II",
+      "heading": "De los impuestos municipales",
+      "articles": [
+        "5",
+        "6",
+        "7"
+      ],
+      "children": [
+        {
+          "id": "titulo-2-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Del impuesto predial",
+          "articles": [
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "13-A",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20"
+          ]
+        },
+        {
+          "id": "titulo-2-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Del impuesto de alcabala",
+          "articles": [
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26",
+            "27",
+            "28",
+            "29"
+          ]
+        },
+        {
+          "id": "titulo-2-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "Del impuesto al patrimonio vehicular",
+          "articles": [
+            "30",
+            "30-A",
+            "31",
+            "32",
+            "33",
+            "34",
+            "35",
+            "36",
+            "37"
+          ]
+        },
+        {
+          "id": "titulo-2-cap-4",
+          "kind": "capitulo",
+          "label": "Capítulo IV",
+          "heading": "Del impuesto a las apuestas",
+          "articles": [
+            "38",
+            "39",
+            "40",
+            "41",
+            "42",
+            "43",
+            "44",
+            "45",
+            "46",
+            "47"
+          ]
+        },
+        {
+          "id": "titulo-2-cap-5",
+          "kind": "capitulo",
+          "label": "Capítulo V",
+          "heading": "Del impuesto a los juegos",
+          "articles": [
+            "48",
+            "49",
+            "50",
+            "51",
+            "52",
+            "53"
+          ]
+        },
+        {
+          "id": "titulo-2-cap-6",
+          "kind": "capitulo",
+          "label": "Capítulo VI",
+          "heading": "Del impuesto a los espectáculos públicos no deportivos",
+          "articles": [
+            "54",
+            "55",
+            "56",
+            "57",
+            "58",
+            "59"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-3",
+      "kind": "titulo",
+      "label": "Título III",
+      "heading": "Marco normativo para las contribuciones y tasas municipales",
+      "articles": [
+        "60",
+        "61"
+      ],
+      "children": [
+        {
+          "id": "titulo-3-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "De la contribución especial de obras públicas",
+          "articles": [
+            "62",
+            "63",
+            "64",
+            "65",
+            "65-A"
+          ]
+        },
+        {
+          "id": "titulo-3-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "De las tasas",
+          "articles": [
+            "66",
+            "67",
+            "68",
+            "69",
+            "69-A",
+            "69-B",
+            "70",
+            "71",
+            "72",
+            "73",
+            "74",
+            "75"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-4",
+      "kind": "titulo",
+      "label": "Título IV",
+      "heading": "De los tributos nacionales creados en favor de las municipalidades",
+      "children": [
+        {
+          "id": "titulo-4-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Del impuesto de promoción municipal",
+          "articles": [
+            "76",
+            "77"
+          ]
+        },
+        {
+          "id": "titulo-4-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Del impuesto al rodaje",
+          "articles": [
+            "78",
+            "79"
+          ]
+        },
+        {
+          "id": "titulo-4-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "De la participación en renta de aduanas",
+          "articles": [
+            "80"
+          ]
+        },
+        {
+          "id": "titulo-4-cap-4",
+          "kind": "capitulo",
+          "label": "Capítulo IV",
+          "heading": "Del impuesto a las embarcaciones de recreo",
+          "articles": [
+            "81",
+            "82",
+            "83",
+            "84",
+            "85"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-5",
+      "kind": "titulo",
+      "label": "Título V",
+      "heading": "Del Fondo de Compensación Municipal",
+      "articles": [
+        "86",
+        "87",
+        "88",
+        "89"
+      ]
+    },
+    {
+      "id": "titulo-6",
+      "kind": "titulo",
+      "label": "Título VI",
+      "heading": "De los convenios de cooperación",
+      "articles": [
+        "90",
+        "91",
+        "92",
+        "93"
+      ]
+    },
+    {
+      "id": "disposiciones-transitorias",
+      "kind": "disposiciones",
+      "label": "Disposiciones transitorias",
+      "disposiciones": [
+        "disposicion-transitoria-1",
+        "disposicion-transitoria-2",
+        "disposicion-transitoria-3",
+        "disposicion-transitoria-4",
+        "disposicion-transitoria-5",
+        "disposicion-transitoria-6",
+        "disposicion-transitoria-7",
+        "disposicion-transitoria-8",
+        "disposicion-transitoria-9",
+        "disposicion-transitoria-10",
+        "disposicion-transitoria-11",
+        "disposicion-transitoria-12",
+        "disposicion-transitoria-13",
+        "disposicion-transitoria-14",
+        "disposicion-transitoria-15",
+        "disposicion-transitoria-16",
+        "disposicion-transitoria-17",
+        "disposicion-transitoria-18",
+        "disposicion-transitoria-19"
+      ]
+    },
+    {
+      "id": "disposiciones-finales",
+      "kind": "disposiciones",
+      "label": "Disposiciones finales",
+      "disposiciones": [
+        "disposicion-final-1",
+        "disposicion-final-2",
+        "disposicion-final-3",
+        "disposicion-final-4",
+        "disposicion-final-5"
+      ]
+    }
+  ]
+}

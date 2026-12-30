@@ -1,0 +1,32 @@
+{
+  "id": "art-73",
+  "label": "Artículo 73",
+  "heading": {
+    "text": "Monto de la tasa de licencia",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1994-01-01",
+      "norm": "original",
+      "text": [
+        "La tasa por licencias de funcionamiento no podrá ser mayor a un monto equivalente a 1 UIT anual."
+      ]
+    },
+    {
+      "from": "2000-01-01",
+      "norm": "ley-27180",
+      "text": [
+        "La tasa por licencia de apertura de establecimiento es abonada por única vez, y no puede ser mayor a 1 (una) UIT, vigente al momento de efectuar el pago.",
+        "Las municipalidades deben fijar el monto de la tasa en función del costo administrativo del servicio en concordancia con el Artículo 70 del presente Decreto Legislativo.",
+        "En el caso de contribuyentes que estén sujetos al régimen del RUS la tasa por licencia de apertura de establecimiento no puede superar el 10% (diez por ciento) de la UIT."
+      ]
+    },
+    {
+      "from": "2007-08-05",
+      "norm": "ley-28976",
+      "text": [],
+      "note": "Derogado por la Novena Disposición Final de la Ley 28976, que entró en vigencia 180 días después de su publicación."
+    }
+  ]
+}

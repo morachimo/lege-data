@@ -1,0 +1,33 @@
+{
+  "id": "art-29",
+  "label": "Artículo 29",
+  "heading": {
+    "text": "Para quién es la alcabala",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1994-01-01",
+      "norm": "original",
+      "text": [
+        "El rendimiento del impuesto constituye renta de las Municipalidades Distritales en cuya jurisdicción se encuentre ubicado el inmueble materia de transferencia.",
+        "En caso de Municipalidades Provinciales que tengan constituidos Fondos de Inversión Municipal, las Municipalidades Distritales deberán transferir, bajo responsabilidad, el 50% del rendimiento del Impuesto de Alcabala a la cuenta de dicho fondo."
+      ]
+    },
+    {
+      "from": "2002-01-01",
+      "norm": "ley-27616",
+      "text": [
+        "El impuesto constituye renta de las Municipalidades en cuya jurisdicción se encuentre ubicado el inmueble materia de transferencia.",
+        "En el caso de Municipalidades Provinciales que tengan constituidos Fondos de Inversión Municipal, éstas serán las acreedoras del impuesto y transferirán, bajo responsabilidad del titular de la entidad y dentro de los diez (10) días hábiles siguientes al último día del mes que se recibe el pago, el 50% del impuesto a la Municipalidad Distrital donde se ubique el inmueble materia de transferencia y el 50% restante al Fondo de Inversión que corresponda."
+      ]
+    },
+    {
+      "from": "2004-03-01",
+      "norm": "dleg-952",
+      "text": [
+        "El impuesto constituye renta de la Municipalidad Distrital en cuya jurisdicción se encuentre ubicado el inmueble materia de la transferencia. En el caso de Municipalidades Provinciales que tengan constituidos Fondos de Inversión Municipal, éstas serán las acreedoras del impuesto y transferirán, bajo responsabilidad del titular de la entidad y dentro de los diez (10) días hábiles siguientes al último día del mes que se recibe el pago, el 50% del impuesto a la Municipalidad Distrital donde se ubique el inmueble materia de transferencia y el 50% restante al Fondo de Inversión que corresponda."
+      ]
+    }
+  ]
+}

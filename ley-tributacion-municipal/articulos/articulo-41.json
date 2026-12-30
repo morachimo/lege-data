@@ -1,0 +1,31 @@
+{
+  "id": "art-41",
+  "label": "Artículo 41",
+  "heading": {
+    "text": "Cómo se calcula el impuesto a las apuestas",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1994-01-01",
+      "norm": "original",
+      "text": [
+        "El impuesto es de periodicidad mensual y se calcula sobre la diferencia resultante entre el ingreso total percibido en un mes por concepto de apuestas y el monto total de los premios otorgados el mismo mes."
+      ]
+    },
+    {
+      "from": "2002-01-01",
+      "norm": "ley-27616",
+      "text": [
+        "El impuesto es de periodicidad mensual y se calcula sobre la diferencia resultante entre el ingreso percibido en un mes por concepto de apuestas y el monto total de los premios efectivamente pagados en el mismo mes a las personas que han realizado apuestas."
+      ]
+    },
+    {
+      "from": "2002-02-22",
+      "norm": "ley-27675",
+      "text": [
+        "El Impuesto es de periodicidad mensual. Se calcula sobre la diferencia resultante entre el ingreso total percibido en un mes por concepto de apuestas y el monto total de los premios otorgados el mismo mes."
+      ]
+    }
+  ]
+}

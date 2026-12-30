@@ -1,0 +1,26 @@
+{
+  "id": "art-26",
+  "label": "Artículo 26",
+  "heading": {
+    "text": "Plazo de pago de la alcabala",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1994-01-01",
+      "norm": "original",
+      "text": [
+        "El pago del impuesto debe realizarse dentro del mes calendario siguiente a la fecha de efectuada la transferencia.",
+        "El pago se efectuará al contado, sin que para ello sea relevante la forma de pago del precio de venta del bien materia del impuesto, acordada por las partes."
+      ]
+    },
+    {
+      "from": "2004-03-01",
+      "norm": "dleg-952",
+      "text": [
+        "El pago del impuesto debe realizarse hasta el último día hábil del mes calendario siguiente a la fecha de efectuada la transferencia.",
+        "El pago se efectuará al contado, sin que para ello sea relevante la forma de pago del precio de venta del bien materia del impuesto, acordada por las partes."
+      ]
+    }
+  ]
+}

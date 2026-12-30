@@ -1,0 +1,39 @@
+{
+  "id": "art-18",
+  "label": "Artículo 18",
+  "heading": {
+    "text": "Predios que pagan sobre la mitad de su valor",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1994-01-01",
+      "norm": "original",
+      "text": [
+        "Los predios a que alude el presente artículo efectuarán una deducción del 50% en su base imponible, para efectos de la determinación del impuesto:",
+        "a) Predios rústicos destinados y dedicados a la actividad agraria, siempre que no se encuentren comprendidos en los planos básicos arancelarios de áreas urbanas.",
+        "b) Predios urbanos declarados monumentos históricos, siempre y cuando sean dedicados a casa habitación o sean declarados inhabitables por la Municipalidad respectiva."
+      ]
+    },
+    {
+      "from": "1998-01-01",
+      "norm": "ley-26836",
+      "text": [
+        "Los predios a que alude el presente artículo efectuarán una deducción del 50% en su base imponible, para efectos de la determinación del impuesto:",
+        "a) Predios rústicos destinados y dedicados a la actividad agraria, siempre que no se encuentren comprendidos en los planos básicos arancelarios de áreas urbanas.",
+        "b) Predios urbanos declarados monumentos históricos, siempre y cuando sean dedicados a casa habitación o sean declarados inhabitables por la Municipalidad respectiva.",
+        "c) Los predios urbanos donde se encuentran instalados los Sistemas de Ayuda a la Aeronavegación, siempre y cuando se dediquen exclusivamente a este fin."
+      ],
+      "note": "Por ser un impuesto anual, rige desde el 1 de enero siguiente a su publicación (artículo 74 de la Constitución)."
+    },
+    {
+      "from": "2002-01-01",
+      "norm": "ley-27616",
+      "text": [
+        "Los predios a que alude el presente artículo efectuarán una deducción del 50% en su base imponible, para efectos de la determinación del impuesto:",
+        "a) Predios rústicos destinados y dedicados a la actividad agraria, siempre que no se encuentren comprendidos en los planos básicos arancelarios de áreas urbanas.",
+        "c) Los predios urbanos donde se encuentran instalados los Sistemas de Ayuda a la Aeronavegación, siempre y cuando se dediquen exclusivamente a este fin."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "art-50",
+  "label": "Artículo 50",
+  "heading": {
+    "text": "Base imponible del impuesto a los juegos",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1994-01-01",
+      "norm": "original",
+      "text": [
+        "La base imponible del impuesto es la siguiente, según el caso:",
+        "a) Para el juego bingo, rifas, sorteos y similares: el valor nominal de los cartones de juego o de los boletos de juego.",
+        "b) Para el juego pimball: el 3% de la Unidad Impositiva Tributaria (UIT) vigente al 01 de febrero del mismo ejercicio gravable, por cada máquina.",
+        "c) Para los tragamonedas y otros aparatos electrónicos que entregan premios canjeables por dinero en efectivo: el 7% de la Unidad Impositiva Tributaria (UIT) vigente al 01 de febrero del mismo ejercicio gravable, por cada máquina.",
+        "d) Para las loterías: el monto o valor de los premios. En caso de premios en especie, se utilizará como base imponible el valor de mercado del bien.",
+        "Las modalidades de cálculo del impuesto previstas en el presente artículo son excluyentes entre sí."
+      ]
+    },
+    {
+      "from": "1997-06-20",
+      "norm": "ley-26812",
+      "text": [
+        "La base imponible del impuesto es la siguiente, según el caso:",
+        "a) Para el juego de bingo, rifas, sorteos y similares: el valor nominal de los cartones de juego o de los boletos de juego.",
+        "b) Para el juego de pimball: una Unidad Impositiva Tributaria (UIT), vigente al 1 de febrero del mismo ejercicio gravable, por cada máquina.",
+        "c) Para los tragamonedas y otros aparatos electrónicos que entregan premios canjeables por dinero en efectivo: Una Unidad Impositiva Tributaria (UIT) vigente al 1 de febrero del mismo ejercicio gravable, por cada máquina.",
+        "d) Para las Loterías: el monto o valor de los premios. En caso de premios en especie, se utilizarán como base imponible el valor del mercado del bien.",
+        "Las modalidades de cálculo del impuesto previstas en el presente artículo son excluyentes entre sí."
+      ]
+    },
+    {
+      "from": "1999-07-10",
+      "norm": "ley-27153",
+      "text": [
+        "La base imponible del impuesto es la siguiente, según el caso:",
+        "a) Para el juego de bingo, rifas, sorteos y similares: el valor nominal de los cartones de juego o de los boletos de juego.",
+        "b) Para el juego de pimball: una Unidad Impositiva Tributaria (UIT), vigente al 1 de febrero del mismo ejercicio gravable, por cada máquina.",
+        "d) Para las Loterías: el monto o valor de los premios. En caso de premios en especie, se utilizarán como base imponible el valor del mercado del bien.",
+        "Las modalidades de cálculo del impuesto previstas en el presente artículo son excluyentes entre sí."
+      ]
+    },
+    {
+      "from": "2004-03-01",
+      "norm": "dleg-952",
+      "text": [
+        "La base imponible del Impuesto es la siguiente, según el caso:",
+        "a) Para el juego de bingo, rifas, sorteos y similares, así como para el juego de pimball, juegos de video y demás juegos electrónicos: el valor nominal de los cartones de juego, de los boletos de juego, de la ficha o cualquier otro medio utilizado en el funcionamiento o alquiler de los juegos, según sea el caso.",
+        "b) Para las Loterías y otros juegos de azar: el monto o valor de los premios. En caso de premios en especie, se utilizarán como base imponible el valor del mercado del bien.",
+        "Las modalidades de cálculo del impuesto previstas en el presente artículo son excluyentes entre sí."
+      ]
+    }
+  ]
+}

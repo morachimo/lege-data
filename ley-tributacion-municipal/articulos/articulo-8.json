@@ -1,0 +1,44 @@
+{
+  "id": "art-8",
+  "label": "Artículo 8",
+  "heading": {
+    "text": "Impuesto predial: qué grava",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1994-01-01",
+      "norm": "original",
+      "text": [
+        "El Impuesto Predial grava el valor de los predios urbanos y rústicos.",
+        "Se considera predios a los terrenos, las edificaciones e instalaciones fijas y permanentes que constituyan partes integrantes del mismo, que no puedan ser separadas sin alterar, deteriorar o destruir la edificacion.",
+        "La recaudación, administración y fiscalización del impuesto corresponde a la Municipalidad Distrital donde se encuentre ubicado el predio."
+      ]
+    },
+    {
+      "from": "2001-01-01",
+      "norm": "ley-27305",
+      "text": [
+        "El Impuesto Predial grava el valor de los predios urbanos y rústicos.",
+        "Se considera predios a los terrenos, incluyendo los terrenos ganados al mar, a los ríos y a otros espejos de agua, así como las edificaciones e instalaciones fijas y permanentes que constituyan partes integrantes de dichos predios, que no pudieran ser separadas sin alterar, deteriorar o destruir la edificación."
+      ],
+      "note": "Por ser un impuesto anual, rige desde el 1 de enero siguiente a su publicación (artículo 74 de la Constitución)."
+    },
+    {
+      "from": "2005-01-01",
+      "norm": "dleg-952",
+      "text": [
+        "El Impuesto Predial es de periodicidad anual y grava el valor de los predios urbanos y rústicos.",
+        "Para efectos del Impuesto se considera predios a los terrenos, incluyendo los terrenos ganados al mar, a los ríos y a otros espejos de agua, así como las edificaciones e instalaciones fijas y permanentes que constituyan partes integrantes de dichos predios, que no pudieran ser separadas sin alterar, deteriorar o destruir la edificación.",
+        "La recaudación, administración y fiscalización del impuesto corresponde a la Municipalidad Distrital donde se encuentre ubicado el predio."
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "La Ley 27305 precisó que, para este impuesto, no son predios las instalaciones portuarias fijas construidas sobre el mar (como muelles y canales de acceso) ni las vías terrestres de uso público.",
+      "norm": "ley-27305"
+    }
+  ]
+}

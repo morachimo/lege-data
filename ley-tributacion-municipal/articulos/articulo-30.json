@@ -1,0 +1,31 @@
+{
+  "id": "art-30",
+  "label": "Artículo 30",
+  "heading": {
+    "text": "Impuesto vehicular: qué grava",
+    "official": false
+  },
+  "versions": [
+    {
+      "from": "1994-01-01",
+      "norm": "original",
+      "text": [
+        "Créase el Impuesto a la Propiedad Vehicular, de periodicidad anual, que grava la propiedad de los vehículos, automóviles, camionetas y station wagons con una antigüedad no mayor de tres (3) años."
+      ]
+    },
+    {
+      "from": "2002-01-01",
+      "norm": "ley-27616",
+      "text": [
+        "El Impuesto al Patrimonio Vehicular, de periodicidad anual, grava la propiedad de los vehículos, automóviles, camionetas, station wagons, camiones, buses y ómnibuses, con una antigüedad no mayor de tres (3) años. Dicho plazo se computará a partir de la primera inscripción en el Registro de Propiedad Vehicular."
+      ]
+    },
+    {
+      "from": "2022-01-01",
+      "norm": "dleg-1520",
+      "text": [
+        "El Impuesto al Patrimonio Vehicular, de periodicidad anual, grava la propiedad de los vehículos, automóviles, camionetas, station wagons, camiones, buses, ómnibuses y remolcadores o tracto camiones, con una antigüedad no mayor de tres (3) años. Dicho plazo se computa a partir de la primera inscripción en el Registro de Propiedad Vehicular."
+      ]
+    }
+  ]
+}
