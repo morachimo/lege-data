@@ -276,5 +276,50 @@
         "extracto": "e la ley no podra ser deducido al amparo del encabezado del primer parrafo del articulo 37, del inciso x) del articulo 37 o del inciso b) del articulo 49 de la ley del impuesto a la renta. 5.3 (…) a) solo pueden deducir como gasto las donaciones o aportes que efectuen a los beneficiarios senalados en el articulo 2, sie"
       }
     }
+  },
+  {
+    "id": "EX/2587824-3",
+    "tipo": "DECRETO SUPREMO",
+    "numero": "020-2026-VIVIENDA",
+    "titulo": "Decreto Supremo que aprueba la exoneración del pago de tasas y derechos registrales a favor del Organismo de Formalización de la Propiedad Informal (COFOPRI)",
+    "fecha": "2026-12-29",
+    "url": "https://busquedas.elperuano.pe/dispositivo/EX/2587824-3",
+    "hallada": "2026-12-30",
+    "leyes": {
+      "codigo-tributario": {
+        "cambio": false,
+        "extracto": "dispone que los aranceles y tasas se regulan mediante decreto supremo; en concordancia con ello, la norma iv del titulo preliminar del texto unico ordenado del codigo tributario, aprobado por el decreto supremo 133-2013-ef, establece que mediante decreto supremo refrendado por el ministro del sector competente y el min"
+      }
+    }
+  },
+  {
+    "id": "NL/2587827-1",
+    "tipo": "LEY",
+    "numero": "32759",
+    "titulo": "Ley que modifica la Ley del Impuesto a la Renta, a fin de establecer el pago como requisito para la deducción de las retribuciones de los directores de sociedades anónimas",
+    "fecha": "2026-12-30",
+    "url": "https://busquedas.elperuano.pe/dispositivo/NL/2587827-1",
+    "hallada": "2026-12-30",
+    "leyes": {
+      "dleg-774": {
+        "cambio": true,
+        "extracto": "sto a la renta, modificado por la presente ley, dentro de los alcances de la cuadragesimo octava disposicion transitoria y final del texto unico ordenado de la ley del impuesto a la renta, aprobado por el decreto supremo 179-2004-ef. comuniquese a la senora presidenta de la republica para su promulgacion. en lima, a lo"
+      }
+    }
+  },
+  {
+    "id": "NL/2587830-4",
+    "tipo": "DECRETO SUPREMO",
+    "numero": "325-2026-EF",
+    "titulo": "Decreto Supremo que aprueba el valor de la Unidad Impositiva Tributaria durante el año 2027",
+    "fecha": "2026-12-30",
+    "url": "https://busquedas.elperuano.pe/dispositivo/NL/2587830-4",
+    "hallada": "2026-12-30",
+    "leyes": {
+      "codigo-tributario": {
+        "cambio": false,
+        "extracto": "ributaria durante el ano 2027 decreto supremo 325-2026-ef la presidenta de la republica considerando: que, de acuerdo con la norma xv del titulo preliminar del codigo tributario, cuyo texto unico ordenado ha sido aprobado mediante el decreto supremo 133-2013-ef, la unidad impositiva tributaria (uit) es un valor de refe"
+      }
+    }
   }
 ]
