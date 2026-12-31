@@ -1,0 +1,20 @@
+{
+  "id": "art-3",
+  "label": "Artículo 3",
+  "heading": {
+    "text": "Atribución exclusiva",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2004-12-01",
+      "norm": "original",
+      "text": [
+        "En ningún caso se puede promover contienda de competencia o de atribuciones al Tribunal respecto de los asuntos que le son propios de acuerdo con la Constitución y la presente Ley.",
+        "El Tribunal resuelve de oficio su falta de competencia o de atribuciones."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

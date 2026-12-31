@@ -1,0 +1,91 @@
+{
+  "id": "ley-28301",
+  "title": "Ley Orgánica del Tribunal Constitucional",
+  "subtitle": "Ley 28301",
+  "published": "2004-07-23",
+  "inForce": "2004-12-01",
+  "checked": "2026-12-31",
+  "structure": [
+    {
+      "id": "titulo-1",
+      "kind": "titulo",
+      "label": "Título I",
+      "heading": "Del Tribunal Constitucional",
+      "children": [
+        {
+          "id": "titulo-1-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Organización y atribuciones",
+          "articles": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7"
+          ]
+        },
+        {
+          "id": "titulo-1-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Magistrados del Tribunal Constitucional",
+          "articles": [
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-2",
+      "kind": "titulo",
+      "label": "Título II",
+      "heading": "Del personal al servicio del Tribunal Constitucional",
+      "articles": [
+        "20",
+        "21"
+      ]
+    },
+    {
+      "id": "titulo-3",
+      "kind": "titulo",
+      "label": "Título III",
+      "heading": "Del Centro de Estudios Constitucionales",
+      "articles": [
+        "22"
+      ]
+    },
+    {
+      "id": "disposiciones-finales",
+      "kind": "disposiciones",
+      "heading": "Disposiciones finales",
+      "disposiciones": [
+        "disposicion-final-1",
+        "disposicion-final-2",
+        "disposicion-final-3",
+        "disposicion-final-4"
+      ]
+    },
+    {
+      "id": "disposiciones-derogatorias",
+      "kind": "disposiciones",
+      "heading": "Disposición derogatoria",
+      "disposiciones": [
+        "disposicion-derogatoria-1"
+      ]
+    }
+  ]
+}

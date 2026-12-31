@@ -1,0 +1,20 @@
+{
+  "id": "art-18",
+  "label": "Artículo 18",
+  "heading": {
+    "text": "Suspensión de Magistrados",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2004-12-01",
+      "norm": "original",
+      "text": [
+        "Los Magistrados del Tribunal pueden ser suspendidos por el pleno, como medida previa, siempre que incurran en delito flagrante.",
+        "La suspensión requiere no menos de cuatro votos conformes."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

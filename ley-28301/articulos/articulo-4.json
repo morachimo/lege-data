@@ -1,0 +1,19 @@
+{
+  "id": "art-4",
+  "label": "Artículo 4",
+  "heading": {
+    "text": "Iniciativa legislativa",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2004-12-01",
+      "norm": "original",
+      "text": [
+        "El Tribunal Constitucional tiene iniciativa en la formación de las leyes, en las materias que le son propias, conforme al artículo 107 de la Constitución."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

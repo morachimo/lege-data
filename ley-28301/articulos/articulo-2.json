@@ -1,0 +1,20 @@
+{
+  "id": "art-2",
+  "label": "Artículo 2",
+  "heading": {
+    "text": "Competencia",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2004-12-01",
+      "norm": "original",
+      "text": [
+        "El Tribunal Constitucional es competente para conocer de los procesos que contempla el artículo 202 de la Constitución.",
+        "El Tribunal puede dictar reglamentos para su propio funcionamiento, así como sobre el régimen de trabajo de su personal y servidores dentro del ámbito de la presente Ley. Dichos reglamentos, una vez aprobados por el pleno del Tribunal y autorizados por su Presidente, se publican en el Diario Oficial El Peruano."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

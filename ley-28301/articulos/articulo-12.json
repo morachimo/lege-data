@@ -1,0 +1,24 @@
+{
+  "id": "art-12",
+  "label": "Artículo 12",
+  "heading": {
+    "text": "Impedimentos",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2004-12-01",
+      "norm": "original",
+      "text": [
+        "No pueden ser elegidos miembros del Tribunal:",
+        "1. Los Magistrados del Poder Judicial o del Ministerio Público que hayan sido objeto de separación o destitución por medida disciplinaria;",
+        "2. Los abogados que han sido inhabilitados por sentencia judicial o por resolución del Congreso de la República;",
+        "3. Los que han sido condenados o que se encuentran siendo procesados por delito doloso;",
+        "4. Los que han sido declarados en estado de insolvencia o de quiebra; y,",
+        "5. Los que han ejercido cargos políticos o de confianza en gobiernos de facto."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

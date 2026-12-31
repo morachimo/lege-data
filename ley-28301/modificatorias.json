@@ -1,0 +1,38 @@
+{
+  "original": {
+    "kind": "ley",
+    "label": "Texto original",
+    "title": "Ley Orgánica del Tribunal Constitucional",
+    "published": "2004-07-23"
+  },
+  "ley-28764": {
+    "kind": "ley-reforma",
+    "label": "Ley 28764",
+    "title": "Elección de magistrados por votación pública",
+    "published": "2006-06-23"
+  },
+  "ley-28943": {
+    "kind": "ley-reforma",
+    "label": "Ley 28943",
+    "title": "Aviso anticipado y continuidad de los magistrados",
+    "published": "2006-12-22"
+  },
+  "ley-29882": {
+    "kind": "ley-reforma",
+    "label": "Ley 29882",
+    "title": "Modalidades ordinaria y especial de elección",
+    "published": "2012-06-07"
+  },
+  "ley-29926": {
+    "kind": "ley-reforma",
+    "label": "Ley 29926",
+    "title": "Número de candidatos que selecciona la comisión",
+    "published": "2012-10-30"
+  },
+  "ley-31031": {
+    "kind": "ley-reforma",
+    "label": "Ley 31031",
+    "title": "Elección de magistrados por concurso público de méritos",
+    "published": "2020-07-23"
+  }
+}

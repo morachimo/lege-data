@@ -1,0 +1,22 @@
+{
+  "id": "art-6",
+  "label": "Artículo 6",
+  "heading": {
+    "text": "Elección de Presidente y Vicepresidente",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2004-12-01",
+      "norm": "original",
+      "text": [
+        "Los Magistrados del Tribunal, en pleno y mediante votación secreta, eligen, entre sus miembros, al Presidente.",
+        "Para la elección, en primera votación, se requieren no menos de cinco votos. Si no se alcanzan, se procede a una segunda votación, en la que resulta elegido quien obtiene mayor número de votos. En caso de empate se efectúa una última votación. Si el empate se repite, se elige al de mayor antigüedad en el cargo y, en caso de igualdad, al de mayor antigüedad en la colegiación profesional.",
+        "El cargo de Presidente del Tribunal dura dos años. Puede reelegirse sólo por un año más.",
+        "Por el mismo procedimiento señalado en este artículo se elige al Vicepresidente, a quien corresponde sustituir al Presidente en caso de ausencia temporal u otro impedimento. En caso de vacancia, el Vicepresidente concluye el período del Presidente; para este último caso, en defecto del Vicepresidente, el Magistrado más antiguo en el cargo y, en caso de igual antigüedad, el de mayor edad lo sustituye en caso de ausencia temporal u otro impedimento."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}
