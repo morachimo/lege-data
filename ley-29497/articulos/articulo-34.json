@@ -1,0 +1,34 @@
+{
+  "id": "art-34",
+  "label": "Artículo 34",
+  "heading": {
+    "text": "Causales del recurso de casación",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2010-07-15",
+      "norm": "original",
+      "text": [
+        "El recurso de casación se sustenta en la infracción normativa que incida directamente sobre la decisión contenida en la resolución impugnada o en el apartamiento de los precedentes vinculantes dictados por el Tribunal Constitucional o la Corte Suprema de Justicia de la República."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2023-04-30",
+      "norm": "ley-31699",
+      "text": [
+        "Son causales para interponer recurso de casación:",
+        "1. Si la sentencia o auto ha sido expedido con inobservancia de alguna de las garantías constitucionales de carácter procesal o material, o con una indebida o errónea aplicación de dichas garantías.",
+        "2. Si la sentencia o auto incurre o deriva de una inobservancia de las normas legales de carácter procesal sancionadas con la nulidad.",
+        "3. Si la sentencia o auto contiene una indebida aplicación, una errónea interpretación o una falta de aplicación de la ley, tratados o acuerdos internacionales ratificados por el Perú en materia laboral y de seguridad social, o de otras normas jurídicas necesarias para su aplicación.",
+        "4. Si la sentencia o auto ha sido expedido con falta de motivación o manifiesta ilogicidad de la motivación o cuando el vicio resulte de su propio tenor.",
+        "5. Si la sentencia o auto se aparta de las decisiones vinculantes del Tribunal Constitucional o de la Corte Suprema de Justicia de la República."
+      ],
+      "checked": "2026-12-31",
+      "note": "Los procesos iniciados antes de la Ley 31699 se adecúan a ella si no tenían sentencia de segunda instancia.",
+      "heading": "Causales para interponer recurso de casación"
+    }
+  ]
+}

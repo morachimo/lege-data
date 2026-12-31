@@ -1,0 +1,20 @@
+{
+  "id": "art-22",
+  "label": "Artículo 22",
+  "heading": {
+    "text": "Prueba de oficio",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2010-07-15",
+      "norm": "original",
+      "text": [
+        "Excepcionalmente, el juez puede ordenar la práctica de alguna prueba adicional, en cuyo caso dispone lo conveniente para su realización, procediendo a suspender la audiencia en la que se actúan las pruebas por un lapso adecuado no mayor a treinta (30) días hábiles, y a citar, en el mismo acto, fecha y hora para su continuación. Esta decisión es inimpugnable.",
+        "Esta facultad no puede ser invocada encontrándose el proceso en casación. La omisión de esta facultad no acarrea la nulidad de la sentencia."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

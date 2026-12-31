@@ -1,0 +1,304 @@
+{
+  "id": "ley-29497",
+  "title": "Nueva Ley Procesal del Trabajo",
+  "subtitle": "Ley 29497",
+  "published": "2010-01-15",
+  "inForce": "2010-07-15",
+  "checked": "2026-12-31",
+  "inForceNote": "La ley se aplicó por etapas, distrito judicial por distrito judicial, según el calendario del Poder Judicial. Donde todavía no se aplicaba, seguía rigiendo la Ley 26636.",
+  "structure": [
+    {
+      "id": "titulo-preliminar",
+      "kind": "titulo",
+      "label": "Título Preliminar",
+      "articles": [
+        "i",
+        "ii",
+        "iii",
+        "iv"
+      ]
+    },
+    {
+      "id": "titulo-1",
+      "kind": "titulo",
+      "label": "Título I",
+      "heading": "Disposiciones generales",
+      "children": [
+        {
+          "id": "titulo-1-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Competencia",
+          "articles": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7"
+          ]
+        },
+        {
+          "id": "titulo-1-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Comparecencia",
+          "articles": [
+            "8",
+            "9",
+            "10"
+          ]
+        },
+        {
+          "id": "titulo-1-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "Actuaciones procesales",
+          "children": [
+            {
+              "id": "titulo-1-cap-3-subcap-1",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo I",
+              "heading": "Reglas de conducta y oralidad",
+              "articles": [
+                "11",
+                "12"
+              ]
+            },
+            {
+              "id": "titulo-1-cap-3-subcap-2",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo II",
+              "heading": "Notificaciones",
+              "articles": [
+                "13"
+              ]
+            },
+            {
+              "id": "titulo-1-cap-3-subcap-3",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo III",
+              "heading": "Costas y costos",
+              "articles": [
+                "14"
+              ]
+            },
+            {
+              "id": "titulo-1-cap-3-subcap-4",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo IV",
+              "heading": "Multas",
+              "articles": [
+                "15"
+              ]
+            },
+            {
+              "id": "titulo-1-cap-3-subcap-5",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo V",
+              "heading": "Admisión y procedencia",
+              "articles": [
+                "16",
+                "17",
+                "18",
+                "19",
+                "20"
+              ]
+            },
+            {
+              "id": "titulo-1-cap-3-subcap-6",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo VI",
+              "heading": "Actividad probatoria",
+              "articles": [
+                "21",
+                "22",
+                "23",
+                "24",
+                "25",
+                "26",
+                "27",
+                "28",
+                "29"
+              ]
+            },
+            {
+              "id": "titulo-1-cap-3-subcap-7",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo VII",
+              "heading": "Formas especiales de conclusión del proceso",
+              "articles": [
+                "30"
+              ]
+            },
+            {
+              "id": "titulo-1-cap-3-subcap-8",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo VIII",
+              "heading": "Sentencia",
+              "articles": [
+                "31"
+              ]
+            },
+            {
+              "id": "titulo-1-cap-3-subcap-9",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo IX",
+              "heading": "Medios impugnatorios",
+              "articles": [
+                "32",
+                "33",
+                "34",
+                "35",
+                "36",
+                "37",
+                "37-a",
+                "38",
+                "39",
+                "40",
+                "41"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-2",
+      "kind": "titulo",
+      "label": "Título II",
+      "heading": "Procesos laborales",
+      "children": [
+        {
+          "id": "titulo-2-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Proceso ordinario laboral",
+          "articles": [
+            "42",
+            "43",
+            "44",
+            "45",
+            "46",
+            "47"
+          ]
+        },
+        {
+          "id": "titulo-2-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Proceso abreviado laboral",
+          "articles": [
+            "48",
+            "49"
+          ]
+        },
+        {
+          "id": "titulo-2-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "Proceso impugnativo de laudos arbitrales económicos",
+          "articles": [
+            "50",
+            "51",
+            "52",
+            "53"
+          ]
+        },
+        {
+          "id": "titulo-2-cap-4",
+          "kind": "capitulo",
+          "label": "Capítulo IV",
+          "heading": "Proceso cautelar",
+          "articles": [
+            "54",
+            "55",
+            "56"
+          ]
+        },
+        {
+          "id": "titulo-2-cap-5",
+          "kind": "capitulo",
+          "label": "Capítulo V",
+          "heading": "Proceso de ejecución",
+          "articles": [
+            "57",
+            "58",
+            "59",
+            "60",
+            "61",
+            "62",
+            "63"
+          ]
+        },
+        {
+          "id": "titulo-2-cap-6",
+          "kind": "capitulo",
+          "label": "Capítulo VI",
+          "heading": "Procesos no contenciosos",
+          "articles": [
+            "64",
+            "65",
+            "66",
+            "67",
+            "68"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "disposiciones-complementarias",
+      "kind": "disposiciones",
+      "heading": "Disposiciones complementarias",
+      "disposiciones": [
+        "disposicion-complementaria-1",
+        "disposicion-complementaria-2",
+        "disposicion-complementaria-3",
+        "disposicion-complementaria-4",
+        "disposicion-complementaria-5",
+        "disposicion-complementaria-6",
+        "disposicion-complementaria-7",
+        "disposicion-complementaria-8",
+        "disposicion-complementaria-9",
+        "disposicion-complementaria-10",
+        "disposicion-complementaria-11",
+        "disposicion-complementaria-12"
+      ]
+    },
+    {
+      "id": "disposiciones-transitorias",
+      "kind": "disposiciones",
+      "heading": "Disposiciones transitorias",
+      "disposiciones": [
+        "disposicion-transitoria-1",
+        "disposicion-transitoria-2",
+        "disposicion-transitoria-3",
+        "disposicion-transitoria-4",
+        "disposicion-transitoria-5",
+        "disposicion-transitoria-6",
+        "disposicion-transitoria-7",
+        "disposicion-transitoria-8"
+      ]
+    },
+    {
+      "id": "disposiciones-modificatorias",
+      "kind": "disposiciones",
+      "heading": "Disposiciones modificatorias",
+      "disposiciones": [
+        "disposicion-modificatoria-1",
+        "disposicion-modificatoria-2"
+      ]
+    },
+    {
+      "id": "disposiciones-derogatorias",
+      "kind": "disposiciones",
+      "heading": "Disposiciones derogatorias",
+      "disposiciones": [
+        "disposicion-derogatoria-1",
+        "disposicion-derogatoria-2",
+        "disposicion-derogatoria-3"
+      ]
+    }
+  ]
+}

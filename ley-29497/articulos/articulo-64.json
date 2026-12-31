@@ -1,0 +1,19 @@
+{
+  "id": "art-64",
+  "label": "Artículo 64",
+  "heading": {
+    "text": "Consignación",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2010-07-15",
+      "norm": "original",
+      "text": [
+        "La consignación de una obligación exigible no requiere que el deudor efectúe previamente su ofrecimiento de pago, ni que solicite autorización del juez para hacerlo."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

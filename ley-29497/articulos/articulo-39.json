@@ -1,0 +1,36 @@
+{
+  "id": "art-39",
+  "label": "Artículo 39",
+  "heading": {
+    "text": "Consecuencias del recurso de casación declarado fundado",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2010-07-15",
+      "norm": "original",
+      "text": [
+        "Si el recurso de casación es declarado fundado, la Sala Suprema casa la resolución recurrida y resuelve el conflicto sin devolver el proceso a la instancia inferior. El pronunciamiento se limita al ámbito del derecho conculcado y no abarca, si los hubiere, los aspectos de cuantía económica, los cuales deben ser liquidados por el juzgado de origen.",
+        "En caso de que la infracción normativa estuviera referida a algún elemento de la tutela jurisdiccional o el debido proceso, la Sala Suprema dispone la nulidad de la misma y, en ese caso, ordena que la sala laboral emita un nuevo fallo, de acuerdo a los criterios previstos en la resolución casatoria; o declara nulo todo lo actuado hasta la etapa en que la infracción se cometió."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2023-04-30",
+      "norm": "ley-31699",
+      "text": [
+        "1. Si la Sala Constitucional y Social de la Corte Suprema de Justicia de la República declara fundado el recurso de casación, sea por infracción de una norma de derecho material o procesal, o por apartamiento inmotivado del precedente judicial o constitucional, la resolución impugnada debe revocarse, íntegra o parcialmente, según corresponda.",
+        "2. Si la infracción de la norma procesal produjo la afectación del derecho a la tutela jurisdiccional efectiva o del debido proceso del recurrente, la Corte Suprema casa la resolución impugnada y, además, según corresponda:",
+        "a) Ordena a la sala superior que expida nueva resolución.",
+        "b) Anula lo actuado hasta la foja que contiene la infracción inclusive o hasta donde alcancen los efectos de la nulidad declarada.",
+        "c) Anula la resolución apelada y ordena al juez del primer grado que expida otra.",
+        "3. En cualquiera de estos supuestos, la sentencia casatoria tiene fuerza vinculante para el órgano jurisdiccional respectivo.",
+        "4. El texto íntegro de todas las sentencias casatorias, incluso los precedentes judiciales, se publican obligatoriamente en el diario oficial El Peruano y en la página web del Poder Judicial."
+      ],
+      "checked": "2026-12-31",
+      "note": "Los procesos iniciados antes de la Ley 31699 se adecúan a ella si no tenían sentencia de segunda instancia.",
+      "heading": "Consecuencias del recurso de casación"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "art-25",
+  "label": "Artículo 25",
+  "heading": {
+    "text": "Declaración de parte",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2010-07-15",
+      "norm": "original",
+      "text": [
+        "La parte debe declarar personalmente. Las personas jurídicas prestan su declaración a través de cualquiera de sus representantes, quienes tienen el deber de acudir informados sobre los hechos que motivan el proceso."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

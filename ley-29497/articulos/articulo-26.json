@@ -1,0 +1,20 @@
+{
+  "id": "art-26",
+  "label": "Artículo 26",
+  "heading": {
+    "text": "Declaración de testigos",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2010-07-15",
+      "norm": "original",
+      "text": [
+        "Los testigos no presencian el desarrollo de la audiencia y solo ingresan a ella en el momento que les corresponda.",
+        "El secretario del juzgado expide al testigo una constancia de asistencia a fin de acreditar el cumplimiento de su deber ciudadano. Tratándose de un trabajador, dicha constancia sirve para sustentar ante su empleador la inasistencia y el pago de la remuneración por el tiempo de ausencia."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

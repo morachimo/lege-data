@@ -1,0 +1,20 @@
+{
+  "id": "art-66",
+  "label": "Artículo 66",
+  "heading": {
+    "text": "Retiro de la consignación",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2010-07-15",
+      "norm": "original",
+      "text": [
+        "El retiro de la consignación se hace a la sola petición del acreedor, sin trámite alguno, incluso si hubiese formulado contradicción.",
+        "El retiro de la consignación surte los efectos del pago, salvo que el acreedor hubiese formulado contradicción."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}
