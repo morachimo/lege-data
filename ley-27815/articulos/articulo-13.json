@@ -1,0 +1,28 @@
+{
+  "id": "art-13",
+  "label": "Artículo 13",
+  "heading": {
+    "text": "Registro de Sanciones",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2002-08-14",
+      "norm": "original",
+      "text": [
+        "13.1 Amplíese el contenido del Registro Nacional de Sanciones de Destitución y Despido, establecido en el artículo 242 de la Ley del Procedimiento Administrativo General, Ley Nº 27444, y anótese en él las sanciones producidas por la transgresión del presente Código.",
+        "13.2 El Registro deberá contener los datos personales del servidor, la sanción impuesta, el tiempo de duración y la causa de la misma.",
+        "13.3 La inscripción en el Registro tiene una duración de un año contado desde la culminación de la sanción."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2014-06-14",
+      "norm": "ley-30057",
+      "text": [],
+      "checked": "2026-12-31",
+      "note": "La Ley del Servicio Civil derogó este artículo sobre el registro de sanciones. La derogación rige desde que se publicaron sus reglamentos."
+    }
+  ]
+}

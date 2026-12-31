@@ -1,0 +1,64 @@
+{
+  "id": "ley-27815",
+  "title": "Ley del Código de Ética de la Función Pública",
+  "subtitle": "Ley 27815",
+  "published": "2002-08-13",
+  "inForce": "2002-08-14",
+  "checked": "2026-12-31",
+  "structure": [
+    {
+      "id": "capitulo-1",
+      "kind": "capitulo",
+      "label": "Capítulo I",
+      "heading": "De la función pública",
+      "articles": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    {
+      "id": "capitulo-2",
+      "kind": "capitulo",
+      "label": "Capítulo II",
+      "heading": "Principios y deberes éticos del servidor público",
+      "articles": [
+        "6",
+        "7"
+      ]
+    },
+    {
+      "id": "capitulo-3",
+      "kind": "capitulo",
+      "label": "Capítulo III",
+      "heading": "Prohibiciones éticas del servidor público",
+      "articles": [
+        "8"
+      ]
+    },
+    {
+      "id": "capitulo-4",
+      "kind": "capitulo",
+      "label": "Capítulo IV",
+      "heading": "Incentivos, sanciones y procedimiento",
+      "articles": [
+        "9",
+        "10",
+        "11",
+        "12",
+        "13"
+      ]
+    },
+    {
+      "id": "disposiciones-complementarias-finales",
+      "kind": "disposiciones",
+      "heading": "Disposiciones complementarias y finales",
+      "disposiciones": [
+        "disposicion-complementaria-final-1",
+        "disposicion-complementaria-final-2"
+      ]
+    }
+  ]
+}

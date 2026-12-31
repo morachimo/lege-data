@@ -1,0 +1,32 @@
+{
+  "id": "art-4",
+  "label": "Artículo 4",
+  "heading": {
+    "text": "Servidor Público",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2002-08-14",
+      "norm": "original",
+      "text": [
+        "4.1 A los efectos del presente Código se considera como servidor público a todo funcionario, servidor o empleado de las entidades de la Administración Pública, en cualquiera de los niveles jerárquicos sea éste nombrado, contratado, designado, de confianza o electo que desempeñe actividades o funciones en nombre o al servicio del Estado.",
+        "4.2 Para tal efecto, no importa el régimen jurídico de la entidad en la que se preste servicios ni el régimen laboral o de contratación al que esté sujeto.",
+        "4.3 El ingreso a la función pública implica tomar conocimiento del presente Código y asumir el compromiso de su debido cumplimiento."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2005-04-17",
+      "norm": "ley-28496",
+      "text": [
+        "4.1 Para los efectos del presente Código se considera como empleado público a todo funcionario o servidor de las entidades de la Administración Pública en cualquiera de los niveles jerárquicos sea éste nombrado, contratado, designado, de confianza o electo que desempeñe actividades o funciones en nombre del servicio del Estado.",
+        "4.2 Para tal efecto, no importa el régimen jurídico de la entidad en la que se preste servicios ni el régimen laboral o de contratación al que esté sujeto.",
+        "4.3 El ingreso a la función pública implica tomar conocimiento del presente Código y asumir el compromiso de su debido cumplimiento."
+      ],
+      "checked": "2026-12-31",
+      "heading": "Empleado público"
+    }
+  ]
+}

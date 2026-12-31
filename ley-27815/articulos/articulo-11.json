@@ -1,0 +1,28 @@
+{
+  "id": "art-11",
+  "label": "Artículo 11",
+  "heading": {
+    "text": "Obligación de comunicar transgresión del Código",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2002-08-14",
+      "norm": "original",
+      "text": [
+        "Todo servidor público que tenga conocimiento de cualquier acto contrario a lo normado por el presente Código tiene la obligación de informar a la Comisión Permanente de Procesos Administrativos disciplinarios de la entidad afectada, o al órgano que haga sus veces, para la conducción del respectivo proceso, bajo responsabilidad."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2005-04-17",
+      "norm": "ley-28496",
+      "text": [
+        "Todo empleado público, bajo responsabilidad, tiene el deber de comunicar, así como la persona natural o jurídica tiene el derecho de denunciar, los actos contrarios a lo normado en el presente Código, ante la Comisión Permanente de Procesos Administrativos Disciplinarios de la entidad afectada o al órgano que haga sus veces."
+      ],
+      "checked": "2026-12-31",
+      "heading": "Obligación de comunicar o denunciar los actos contrarios al Código"
+    }
+  ]
+}
