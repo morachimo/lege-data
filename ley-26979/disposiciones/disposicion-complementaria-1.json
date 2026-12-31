@@ -1,0 +1,28 @@
+{
+  "id": "disposicion-complementaria-1",
+  "label": "Primera disposición complementaria y transitoria",
+  "heading": {
+    "text": "Arancel de costas procesales",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1998-09-24",
+      "norm": "original",
+      "text": [
+        "Cada Gobierno Local aprobará mediante Ordenanza el Arancel de Gastos y Costas Procesales de los Procedimientos, el cual tendrá como tope máximo el que establezca el Ministerio de Economía y Finanzas mediante Resolución Ministerial.",
+        "El Poder Ejecutivo aprobará el arancel de Gastos y Costas Procesales de los Procedimientos Coactivos, regulados por esta ley, salvo el de los gobiernos locales, en un plazo de treinta (30) días contados a partir de su vigencia."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2006-10-16",
+      "norm": "ley-28892",
+      "text": [
+        "El Ministerio de Economía y Finanzas deberá, mediante decreto supremo, aprobar en un plazo no mayor de sesenta (60) días, los topes máximos de aranceles de gastos y costas procesales de los procedimientos coactivos, que serán de obligatoria aplicación del Gobierno Nacional y de los gobiernos regionales y locales."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

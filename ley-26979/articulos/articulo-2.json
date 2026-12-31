@@ -1,0 +1,39 @@
+{
+  "id": "art-2",
+  "label": "Artículo 2",
+  "heading": {
+    "text": "Definiciones",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1998-09-24",
+      "norm": "original",
+      "text": [
+        "Para efecto de la presente ley, se entenderá por:",
+        "a) Entidad o Entidades: Aquélla de la Administración Pública Nacional, que está facultada por ley a exigir coactivamente el pago de una acreencia o la ejecución de una obligación de hacer o no hacer;",
+        "b) Obligado: Toda persona natural, persona jurídica, sucesión indivisa, sociedad conyugal, sociedad de hecho y similares, que sea sujeto de un procedimiento de ejecución coactiva o de una medida cautelar previa;",
+        "c) Ejecutor Coactivo o Ejecutor: El funcionario responsable del Procedimiento de Ejecución Coactiva;",
+        "d) Auxiliar Coactivo o Auxiliar: Aquél que tiene como función colaborar con el Ejecutor;",
+        "e) Procedimiento: El conjunto de actos administrativos destinados al cumplimiento de la Obligación materia de ejecución coactiva;",
+        "f) Obligación: A la acreencia impaga de naturaleza tributaria o no tributaria, debidamente actualizada, o a la ejecución incumplida de una prestación de hacer o no hacer a favor de una Entidad de la Administración Pública Nacional, proveniente de relaciones jurídicas de derecho público."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2004-01-11",
+      "norm": "ley-28165",
+      "text": [
+        "Para efecto de la presente ley, se entenderá por:",
+        "a) Entidad o Entidades.- Aquellas de la Administración Pública Nacional, Regional y Local, que están facultadas por ley a exigir coactivamente el pago de una acreencia o la ejecución de una obligación de hacer o no hacer.",
+        "b) Obligado: Toda persona natural, persona jurídica, sucesión indivisa, sociedad conyugal, sociedad de hecho y similares, que sea sujeto de un procedimiento de ejecución coactiva o de una medida cautelar previa;",
+        "c) Ejecutor Coactivo o Ejecutor: El funcionario responsable del Procedimiento de Ejecución Coactiva;",
+        "d) Auxiliar Coactivo o Auxiliar: Aquél que tiene como función colaborar con el Ejecutor;",
+        "e) Procedimiento: El conjunto de actos administrativos destinados al cumplimiento de la Obligación materia de ejecución coactiva;",
+        "f) Obligación: A la acreencia impaga de naturaleza tributaria o no tributaria, debidamente actualizada, o a la ejecución incumplida de una prestación de hacer o no hacer a favor de una Entidad de la Administración Pública Nacional, proveniente de relaciones jurídicas de derecho público."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

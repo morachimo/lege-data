@@ -1,0 +1,19 @@
+{
+  "id": "disposicion-complementaria-5",
+  "label": "Quinta disposición complementaria y transitoria",
+  "heading": {
+    "text": "Suspensión del procedimiento coactivo",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1998-09-24",
+      "norm": "original",
+      "text": [
+        "En el procedimiento coactivo de los órganos de la Administración Tributaria distintos a los Gobiernos Locales, el Ejecutor procederá a la suspensión del procedimiento cuando dentro de un proceso de acción de amparo exista medida cautelar firme."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

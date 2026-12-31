@@ -1,0 +1,105 @@
+{
+  "id": "ley-26979",
+  "title": "Ley de Procedimiento de Ejecución Coactiva",
+  "subtitle": "Ley 26979",
+  "published": "1998-09-23",
+  "inForce": "1998-09-24",
+  "checked": "2026-12-31",
+  "structure": [
+    {
+      "id": "capitulo-1",
+      "kind": "capitulo",
+      "label": "Capítulo I",
+      "heading": "Disposiciones generales",
+      "articles": [
+        "1",
+        "2",
+        "3",
+        "3-a",
+        "4",
+        "5",
+        "6",
+        "7"
+      ]
+    },
+    {
+      "id": "capitulo-2",
+      "kind": "capitulo",
+      "label": "Capítulo II",
+      "heading": "Procedimiento de ejecución coactiva de obligaciones no tributarias",
+      "articles": [
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "23-a"
+      ]
+    },
+    {
+      "id": "capitulo-3",
+      "kind": "capitulo",
+      "label": "Capítulo III",
+      "heading": "Procedimiento de cobranza coactiva para obligaciones tributarias de los gobiernos locales",
+      "articles": [
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "33-a",
+        "33-b",
+        "33-c",
+        "33-d",
+        "33-e",
+        "34",
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "40"
+      ]
+    },
+    {
+      "id": "disposiciones-complementarias-y-transitorias",
+      "kind": "disposiciones",
+      "heading": "Disposiciones complementarias y transitorias",
+      "disposiciones": [
+        "disposicion-complementaria-1",
+        "disposicion-complementaria-2",
+        "disposicion-complementaria-3",
+        "disposicion-complementaria-4",
+        "disposicion-complementaria-5",
+        "disposicion-complementaria-6",
+        "disposicion-complementaria-7"
+      ]
+    },
+    {
+      "id": "disposiciones-finales",
+      "kind": "disposiciones",
+      "heading": "Disposiciones finales",
+      "disposiciones": [
+        "disposicion-final-1",
+        "disposicion-final-2",
+        "disposicion-final-3"
+      ]
+    }
+  ]
+}

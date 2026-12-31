@@ -1,0 +1,25 @@
+{
+  "id": "disposicion-final-2",
+  "label": "Segunda disposición final",
+  "heading": {
+    "text": "Aplicación supletoria de otras normas",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1998-09-24",
+      "norm": "original",
+      "text": [
+        "En todo lo no previsto en la presente ley, se aplicarán supletoriamente las disposiciones contenidas en el Texto Unico Ordenado de la Ley de Normas Generales de Procedimientos Administrativos y en el Código Procesal Civil, en lo que resulte pertinente."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2004-01-11",
+      "norm": "ley-28165",
+      "text": [],
+      "checked": "2026-12-31"
+    }
+  ]
+}

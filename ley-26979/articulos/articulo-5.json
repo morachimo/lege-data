@@ -1,0 +1,25 @@
+{
+  "id": "art-5",
+  "label": "Artículo 5",
+  "heading": {
+    "text": "Función del Auxiliar Coactivo",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1998-09-24",
+      "norm": "original",
+      "text": [
+        "El Auxiliar tiene como función colaborar con el Ejecutor, delegándole éste las siguientes facultades:",
+        "a) Tramitar y custodiar el expediente coactivo a su cargo;",
+        "b) Elaborar los diferentes documentos que sean necesarios para el impulso del Procedimiento;",
+        "c) Realizar las diligencias ordenadas por el Ejecutor;",
+        "d) Suscribir las notificaciones, actas de embargo y demás documentos que lo ameriten;",
+        "e) Emitir los informes pertinentes;",
+        "f) Dar fe de los actos en los que interviene en el ejercicio de sus funciones."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

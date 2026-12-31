@@ -1,0 +1,29 @@
+{
+  "id": "art-38",
+  "label": "Artículo 38",
+  "heading": {
+    "text": "Recurso de queja",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1998-09-24",
+      "norm": "original",
+      "text": [
+        "38.1. El Obligado podrá interponer recurso de queja ante el Tribunal Fiscal contra las actuaciones o procedimientos del Ejecutor o Auxiliar que lo afecten directamente e infrinjan lo establecido en el presente capítulo.",
+        "38.2. El Tribunal Fiscal resolverá dentro de los veinte (20) días hábiles de presentado el recurso, pudiendo ordenar la suspensión del Procedimiento o la suspensión de una o más medidas cautelares."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2004-01-11",
+      "norm": "ley-28165",
+      "text": [
+        "38.1. El Obligado podrá interponer recurso de queja ante el Tribunal Fiscal contra las actuaciones o procedimientos del Ejecutor o Auxiliar que lo afecten directamente e infrinjan lo establecido en el presente capítulo.",
+        "38.2 El Tribunal Fiscal resolverá dentro de los veinte (20) días hábiles de presentado el recurso. Si de los hechos expuestos en el recurso de queja se acreditara la verosimilitud de la actuación o procedimiento denunciado y el peligro en la demora en la resolución de queja, y siempre que lo solicite el obligado, el Tribunal Fiscal podrá ordenar la suspensión temporal del procedimiento de ejecución coactiva o de la medida cautelar dictada, en el término de tres (3) días hábiles y sin necesidad de correr traslado de la solicitud a la entidad ejecutante ni al Ejecutor coactivo."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}
