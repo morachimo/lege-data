@@ -21,6 +21,7 @@ Cada carpeta con un archivo `norma.json` es una ley, y se llama igual que su dir
 
 | Archivo | Contenido |
 |---|---|
+| `revisado.json` | Hasta qué día se revisó El Peruano en busca de cambios. Vale para todas las leyes. |
 | `<ley>/norma.json` | El nombre de la ley, sus fechas y su estructura: libros, títulos y capítulos. |
 | `<ley>/modificatorias.json` | Las normas que la han modificado: leyes, decretos, sentencias del Tribunal Constitucional. |
 | `<ley>/articulos/` | Un archivo por artículo, con cada versión de su texto. |

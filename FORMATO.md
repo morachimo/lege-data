@@ -66,6 +66,10 @@ El PDF oficial de un anexo va en `<carpeta>/anexos/`, tal como se publicó, y se
 
 Los formularios en blanco quedan en PDF. Un anexo vigente que sea texto o tablas puede además tener una versión en HTML; su formato se definirá con el primero.
 
+## `revisado.json`
+
+Un solo archivo en la raíz: `{ "elPeruano": "2026-12-31" }`. Es el último día que cubre la revisión de El Peruano (lunes y jueves). El sitio muestra esa fecha en cada artículo, salvo en las normas derogadas. Solo se cambia cuando una revisión terminó; si falla, se queda como estaba. No es lo mismo que `checked` en `norma.json`, que es el último día en que se comparó toda una ley con la fuente.
+
 ## `modificatorias.json`
 
 Una entrada por cada norma que cambia el texto, con una clave corta que usan los artículos. La primera entrada, `original`, es el propio texto de 1993, para que la primera versión de cada artículo también tenga de dónde viene:
