@@ -191,5 +191,12 @@ for (const work of works) {
   console.log(`${work}: ${found.length} artículos, ${foundDisp.length} disposiciones y otros textos, ${Object.keys(modif).length} entradas en modificatorias.json`);
 }
 
+// revisado.json: hasta qué día se revisó El Peruano en busca de cambios. El sitio muestra esa fecha en cada artículo.
+try {
+  const { elPeruano } = JSON.parse(readFileSync(join(root, 'revisado.json'), 'utf8'));
+  const valid = /^\d{4}-\d{2}-\d{2}$/.test(elPeruano) && new Date(elPeruano).toISOString().startsWith(elPeruano);
+  if (!valid || elPeruano > new Date().toISOString().slice(0, 10)) fail('revisado.json', `elPeruano "${elPeruano}" no es una fecha válida o es futura`);
+} catch (e) { fail('revisado.json', e.message); }
+
 if (errors.length) { console.error(errors.map(e => '✗ ' + e).join('\n')); process.exit(1); }
 console.log('✓ Todo en orden');
