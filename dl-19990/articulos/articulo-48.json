@@ -1,0 +1,19 @@
+{
+  "id": "art-48",
+  "label": "Artículo 48",
+  "heading": {
+    "text": "Monto de la pensión del régimen especial",
+    "official": false,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1973-05-01",
+      "norm": "original",
+      "text": [
+        "El monto de la pensión que se otorgue a los asegurados comprendidos en el artículo anterior, que acrediten las edades señaladas en el artículo 38, será equivalente al cincuenta por ciento de la remuneración de referencia por los primeros cinco años completos de aportación. Dicho porcentaje se incrementará en uno punto dos por ciento si son hombres y uno punto cinco por ciento si son mujeres, por cada año completo adicional de aportación."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

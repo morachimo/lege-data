@@ -1,0 +1,19 @@
+{
+  "id": "art-23",
+  "label": "Artículo 23",
+  "heading": {
+    "text": "Rentabilidad mínima de las inversiones",
+    "official": false,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1973-05-01",
+      "norm": "original",
+      "text": [
+        "Las inversiones del fondo de reserva sólo podrán realizarse sí los estudios y proyectos demuestran para cada una de ellas una rentabilidad efectiva neta no menor que la tasa de interés de depósito bancario a plazo fijo, luego de deducidos los gastos de administración que requiere cada inversión."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

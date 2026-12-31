@@ -1,0 +1,52 @@
+{
+  "id": "art-45",
+  "label": "Artículo 45",
+  "heading": {
+    "text": "Pensión y trabajo remunerado",
+    "official": false,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1973-05-01",
+      "norm": "original",
+      "text": [
+        "Es incompatible la percepción de pensión de jubilación por un pensionista que hubiese sido asegurado obligatorio o facultativo a que se refiere el inciso b) del artículo 4, con el desempeño de trabajo remunerado para cualquier empleador o en cualquier empresa de propiedad social, cooperativa o similar.",
+        "Asimismo, es incompatible la percepción de pensión de jubilación por un pensionista a que hubiese sido asegurado facultativo a que se refiere el inciso a) del artículo 4, con el desempeño de la misma actividad económica independiente por la que se pagó aportaciones o de trabajo remunerado para cualquier empleador o en cualquier empresa de propiedad social, cooperativa o similar.",
+        "El desempeño por el pensionista de trabajo remunerado o de la misma actividad económica independiente, según el caso, dará lugar a la suspensión del pago de la pensión estando obligado a devolver las pensiones recibidas durante el tiempo que hubiese obtenido remuneraciones o ingresos provenientes de dicho trabajo o actividad.",
+        "Al cesar el trabajo o actividad, se reiniciará el pago de la pensión a que tenía derecho. Dicha pensión será aumentada en la cantidad que resulte de multiplicar el porcentaje de incremento anual que corresponda de conformidad con los artículos 41 ó 48 por los nuevos años completos de aportación, teniendo como base la nueva remuneración o el nuevo ingreso de referencia."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "1974-05-08",
+      "norm": "dl-20604",
+      "text": [
+        "Es incompatible la percepción de pensión de jubilación por un pensionista que hubiese sido asegurado obligatorio o facultativo a que se refiere el inciso b) del Art. 4, con el desempeño de trabajo remunerado para cualquier empleador o en cualquier empresa de propiedad social, cooperativa o similar.",
+        "Asimismo, es incompatible la percepción de pensión de jubilación por un pensionista que hubiese sido asegurado facultativo a que se refiere el inciso a) del Art. 4, con el desempeño de la misma actividad económica independiente por la que se pagó aportaciones, de trabajo remunerado para cualquier empleador o en cualquier empresa de propiedad social, cooperativa o similar.",
+        "El desempeño por el pensionista de trabajo remunerado y de la misma actividad económica independiente, según el caso, dará lugar a la suspensión del pago de la pensión estando obligado a devolver las pensiones recibidas durante el tiempo que hubiese obtenido remuneraciones o ingresos provenientes de dicho trabajo o actividad.",
+        "A este efecto, Seguro Social del Perú recuperará mediante acción coactiva las sumas indebidamente cobrada pudiendo también compensar las sumas que se le adeudare por tal concepto, reteniendo una suma igual al 60 por ciento de las pensiones que pudieren corresponder al pensionista cuando cesare en el trabajo o actividad remunerada, hasta cubrir el importe de las prestaciones cobradas indebidamente.",
+        "Al cesar en el trabajo o actividad, se procederá a una nueva liquidación de la pensión, sobre la base de la nueva remuneración o ingreso de referencia, la misma que para este efecto no podrá exceder a la anterior en una cifra superior a una remuneración mínima vital del hogar de trabajo habitual del, asegurado."
+      ],
+      "checked": "2026-12-31",
+      "approx": true
+    },
+    {
+      "from": "2006-05-02",
+      "norm": "ley-28678",
+      "text": [
+        "El Pensionista que se reincorpore a la actividad laboral como trabajador dependiente o independiente elegirá entre la remuneración o retribución que perciba por sus servicios prestados o su pensión generada por el Sistema Nacional de Pensiones. Al cese de su actividad laboral percibirá el monto de su pensión primitiva con los reajustes que se hayan efectuado, así como los derechos que hubiera generado en el Sistema Privado de Pensiones, la misma que se restituirá en un plazo no mayor a sesenta (60) días.",
+        "Excepcionalmente, el pensionista trabajador podrá percibir simultáneamente pensión y remuneración o retribución, cuando la suma de estos conceptos no supere el cincuenta por ciento (50%) de la UIT vigente.",
+        "La ONP mediante acción coactiva recuperará las sumas indebidamente cobradas, en caso de que superen el cincuenta por ciento (50%) de la UIT y no se suspenda la pensión por el Sistema Nacional de Pensiones. Para tal caso pueden también ser compensadas las sumas que se le adeudare por tal concepto, reteniendo una suma igual al sesenta por ciento (60%) de las pensiones que pudieran corresponder al pensionista cuando cese en el trabajo, hasta cubrir el importe de las prestaciones cobradas indebidamente.",
+        "El aporte de los trabajadores pensionistas será tanto en la pensión como en la remuneración de acuerdo al porcentaje estipulado en la ley para cada uno de estos ingresos."
+      ],
+      "checked": "2026-12-31"
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "La Ley 31301 (2021) extinguió las deudas que los pensionistas tenían por haber aplicado este artículo, sin devolución de lo ya cobrado o retenido. Según la ONP (2022), este artículo quedó modificado de forma tácita por los artículos 4 a 6 de la Ley 31301 (2021), que creó pensiones proporcionales para quienes aportaron menos de 20 años."
+    }
+  ]
+}

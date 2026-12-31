@@ -1,0 +1,19 @@
+{
+  "id": "disposicion-transitoria-1",
+  "label": "Primera disposición transitoria",
+  "heading": {
+    "text": "Inicio del Sistema",
+    "official": false,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1973-05-01",
+      "norm": "original",
+      "text": [
+        "El Sistema Nacional de Pensiones entrará en vigencia a partir del primero de mayo de mil novecientos setentitrés."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "art-25",
+  "label": "Artículo 25",
+  "heading": {
+    "text": "Requisitos de la pensión de invalidez",
+    "official": false,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1973-05-01",
+      "norm": "original",
+      "text": [
+        "Tiene derecho a pensión de invalidez el asegurado:",
+        "a) Cuya invalidez, cualquiera que fuere su causa, se haya producido después de haber aportado cuando menos quince años, aunque a la fecha de sobrevenirle la invalidez no se encuentre aportando;",
+        "b) Que teniendo más de tres y menos de quince años completos de aportación, al momento de sobrevenirle la invalidez, cualquiera que fuere su causa, contase por lo menos con doce meses de aportación en los treinta y seis meses anteriores a aquél en que se produjo la invalidez;",
+        "c) Que al momento de sobrevenirle la invalidez, cualquiera que fuere su causa, tenga por lo menos tres años de aportación, de los cuales por lo menos la mitad corresponda a los últimos treinta y seis meses anteriores a aquél en que se produjo la invalidez, aunque a dicha fecha no se encuentre aportando; y",
+        "d) Cuya invalidez se haya producido por accidente común o de trabajo, o enfermedad profesional, siempre que a la fecha de producirse el riesgo haya estado aportando."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "1974-05-08",
+      "norm": "dl-20604",
+      "text": [
+        "Tiene derecho a pensión de invalidez el asegurado:",
+        "a) Cuya invalidez, cualquiera que fuere su causa, se haya producido después de haber a portado cuando menos 15 años, aunque a La fecha de sobrevenirle la invalide no se encuentre aportando;",
+        "b) Que teniendo más de 3 y menos de 15 años completos de aportación, al momento de sobrevenirle la invalidez, cualquiera que fuere su causa, contase por lo menos con 12 meses de aportación en los 36 meses anteriores a aquél en que produjo la invalidez, aunque a dicha fecha no se encuentre aportando;",
+        "c) Que al momento de sobrevenirle la invalidez, cualquiera que fuere su causa, tenga por lo menos 3 años de aportación, de los cuales por lo menos la mitad corresponda a los últimos 36 meses anteriores a aquél en que se produjo la invalidez, aunque a dicha fecha no se encuentre aportando; y",
+        "d) Cuya invalidez se haya producido por accidente común o de trabajo, o enfermedad profesional, siempre que a la fecha de producirse el riesgo haya estado aportando.",
+        "En ningún caso el pensionista de jubilación tendrá derecho a pensión de invalidez."
+      ],
+      "checked": "2026-12-31",
+      "approx": true
+    }
+  ]
+}

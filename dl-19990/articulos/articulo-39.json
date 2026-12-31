@@ -1,0 +1,28 @@
+{
+  "id": "art-39",
+  "label": "Artículo 39",
+  "heading": {
+    "text": "Tope de la pensión de jubilación",
+    "official": false,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1973-05-01",
+      "norm": "original",
+      "text": [
+        "El monto máximo de la pensión mensual de jubilación es igual al ochenta por ciento de la remuneración o ingreso de referencia, y se otorgará a los asegurados y aseguradas que acrediten las edades señaladas en el artículo 38º y tengan treinta o veinticinco años completos de aportación, respectivamente."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "1974-05-08",
+      "norm": "dl-20604",
+      "text": [
+        "La suma total que por concepto de pensión de jubilación se otorgue, incluidos los incrementos a que se refiere el Art.43, no podrá exceder de la remuneración o ingreso de referencia ni del monto máximo a que se refiere el Art. 78."
+      ],
+      "checked": "2026-12-31",
+      "approx": true
+    }
+  ]
+}

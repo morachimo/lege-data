@@ -1,0 +1,28 @@
+{
+  "id": "disposicion-transitoria-2",
+  "label": "Segunda disposición transitoria",
+  "heading": {
+    "text": "Asegurados y pensionistas de las antiguas cajas",
+    "official": false,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1973-05-01",
+      "norm": "original",
+      "text": [
+        "Los asegurados y pensionistas de las Cajas de Pensiones de la Caja Nacional de Seguro Social y del Seguro Social del Empleado quedarán integrados, a partir del primero de mayo de mil novecientos setentitrés, al Sistema Nacional de Pensiones, siéndoles aplicables todas las disposiciones del presente Decreto Ley."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "1974-05-08",
+      "norm": "dl-20604",
+      "text": [
+        "Los asegurados y pensionistas de las Cajas de Pensionistas de la Caja Nacional de Seguro Social y del Seguro Social del Empleado o así como los pensionistas de invalidez del régimen de la Ley Nº 8433 quedarán integrados, a partir del 1 de mayo de 1973, al Sistema Nacional de Pensiones, siéndoles aplicables todas las disposiciones del presente Decreto - Ley."
+      ],
+      "checked": "2026-12-31",
+      "approx": true
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "art-71",
+  "label": "Artículo 71",
+  "heading": {
+    "text": "Períodos de aportación de los asegurados facultativos",
+    "official": false,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1973-05-01",
+      "norm": "original",
+      "text": [
+        "Para los asegurados facultativos se considera como períodos de aportación los meses por los que paguen aportaciones. Para estos asegurados se considera, además, los períodos durante los cuales hubiesen sido asegurados obligatorios.",
+        "No serán consideradas para el otorgamiento y cálculo de las prestaciones, las aportaciones de los asegurados facultativos correspondientes al período anterior a la fecha en que se produjo el riesgo, que hubiesen sido abonadas con posterioridad a dicha fecha."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "art-65",
+  "label": "Artículo 65",
+  "heading": {
+    "text": "Caducidad de la pensión de sobrevivientes",
+    "official": false,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1973-05-01",
+      "norm": "original",
+      "text": [
+        "Caduca la pensión de sobrevivientes según el caso, por:",
+        "a) Contraer matrimonio el beneficiario;",
+        "b) Recuperar el beneficiario inválido la capacidad laboral;",
+        "c) Alcanzar el huérfano la edad máxima para el goce del beneficio o interrumpir sus estudios; y",
+        "d) Fallecimiento del beneficiario."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

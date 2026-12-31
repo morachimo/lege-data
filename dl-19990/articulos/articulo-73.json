@@ -1,0 +1,38 @@
+{
+  "id": "art-73",
+  "label": "Artículo 73",
+  "heading": {
+    "text": "Remuneración de referencia",
+    "official": false,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1973-05-01",
+      "norm": "original",
+      "text": [
+        "El monto de las prestaciones para los asegurados obligatorios y para los facultativos a que se refiere el inciso b) del artículo 4, se determinará en base a la remuneración de referencia.",
+        "La remuneración de referencia es igual al promedio mensual de las remuneraciones asegurables, definidas por el artículo 8º, percibidas por el asegurado en los últimos treintiséis meses consecutivos inmediatamente anteriores al último mes de aportación, salvo que el promedio mensual de los últimos cuarentiocho o sesenta meses sea mayor, en cuyo caso se tomará en cuenta el más elevado.",
+        "Si durante dichos treintiséis, cuarentiocho o sesenta meses, según el caso, existiesen períodos en que no se hubiese aportado por falta de prestación de servicios en razón de accidente, enfermedad, maternidad o paro forzoso, se tomarán en cuenta dichos períodos hasta un máximo de seis meses, para el cálculo de la remuneración de referencia, en la forma que determine el Reglamento."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "1974-05-08",
+      "norm": "dl-20604",
+      "text": [
+        "El monto de las prestaciones, para los asegurados obligatorios y los facultativos a que se refiere el inciso b) del Art. 4, se determinará en base a la remuneración se de referencia.",
+        "La remuneración de referencia es igual al promedio mensual que resulte de dividir entre 12 el total de remuneraciones asegurables, definidas por el Art. 8, percibidas por el asegurado en los últimos 12 meses consecutivos inmediatamente anteriores al último mes aportación, salvo que el promedio mensual de los últimos 36 o 60 meses sea mayor, en cuyo caso se tomará en cuenta el más elevado.",
+        "Si durante dichos 12, 36 ó 60 meses no se hubiese aportado por falta de prestación de servicios en razón de accidente, enfermedad maternidad, licencia con goce de haber de conformidad con la Ley Nº 11377, o paro forzoso, se sustituirá dichos periodos por igual número de meses consecutivos inmediatamente anteriores."
+      ],
+      "checked": "2026-12-31",
+      "approx": true
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "La Ley 27617 (2002) permite cambiar por decreto supremo la forma de calcular la remuneración de referencia y los porcentajes de la pensión de los artículos 41, 44 y 73. Según la Ley 30927 (2019), la remuneración de referencia se calcula con las remuneraciones efectivamente percibidas: los períodos sin trabajo se reemplazan por los períodos anteriores en los que hubo remuneración."
+    }
+  ]
+}

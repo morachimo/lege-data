@@ -1,0 +1,27 @@
+{
+  "id": "art-24",
+  "label": "Artículo 24",
+  "heading": {
+    "text": "Definición de invalidez",
+    "official": false,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1973-05-01",
+      "norm": "original",
+      "text": [
+        "Se considera inválido:",
+        "a) Al asegurado que se encuentra en incapacidad física o mental prolongada o presumida permanente, que le impide ganar más de la tercera parte de la remuneración o ingreso asegurable que percibiría otro trabajador de la misma categoría, en un trabajo igual o similar en la misma región; y",
+        "b) Al asegurado que, habiendo gozado de subsidio de enfermedad durante el tiempo máximo establecido por la Ley continúa incapacitado para el trabajo."
+      ],
+      "checked": "2026-12-31"
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Según la ONP (2022), este artículo quedó modificado de forma tácita por los artículos 4 a 6 de la Ley 31301 (2021), que creó pensiones proporcionales para quienes aportaron menos de 20 años."
+    }
+  ]
+}

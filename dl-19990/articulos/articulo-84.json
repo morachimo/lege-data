@@ -1,0 +1,35 @@
+{
+  "id": "art-84",
+  "label": "Artículo 84",
+  "heading": {
+    "text": "Embargo de las pensiones",
+    "official": false,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1973-05-01",
+      "norm": "original",
+      "text": [
+        "Las pensiones del Sistema Nacional de Pensiones de la Seguridad Social serán embargables hasta el cincuenta por ciento por deudas provenientes de pensiones alimenticias. Serán también embargables hasta el sesenta por ciento para el pago de la reparación civil por delitos en agravio del Estado. Si concurrieran embargos por ambas causas tendrán prioridad los de alimentos.",
+        "En ningún caso se podrá embargar más del sesenta por ciento de la pensión.",
+        "Sin perjuicio de lo dispuesto en los párrafos anteriores, la Caja Nacional de Pensiones podrá retener hasta el diez por ciento de la pensión por adeudos provenientes de pensiones pagadas en exceso por causas no imputables al pensionista.",
+        "La Caja Nacional de Pensiones descontará del capital de defunción el importe de las pensiones pagadas en exceso al pensionista fallecido."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "1974-05-08",
+      "norm": "dl-20604",
+      "text": [
+        "Las pensiones del Sistema Nacional de Pensiones de la seguridad Social serán embargables hasta el 50 por ciento por deudas provenientes de pensiones alimenticias.",
+        "Serán también embargables hasta el 60 por ciento para el pago de la reparación civil por delitos contra el patrimonio en agravio del Estado o el que incluye el del Sector Público Nacional. Si concurrieran embargos por ambas causes tendrán prioridad los de alimentos.",
+        "En ningún caso se podrá embargar más del 60 por ciento de la pensión.",
+        "Sin perjuicio de lo dispuesto en los párrafos anteriores y en el cuarto párrafo del Art. 45 Seguro Social del Perú podrá retener hasta el 20 por ciento de la pensión por adeudos provenientes de prestaciones pagadas en exceso por causas no imputables al pensionista. La retención y los embargos no podrán exceder del 70 por ciento de la pensión.",
+        "Seguro Social del Perú descontará del capital de defunción el importe de las pensiones pagadas en exceso al pensionista Fallecido."
+      ],
+      "checked": "2026-12-31",
+      "approx": true
+    }
+  ]
+}

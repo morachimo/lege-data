@@ -1,0 +1,19 @@
+{
+  "id": "art-1",
+  "label": "Artículo 1",
+  "heading": {
+    "text": "Creación del Sistema Nacional de Pensiones",
+    "official": false,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1973-05-01",
+      "norm": "original",
+      "text": [
+        "Créase el Sistema Nacional de Pensiones de la Seguridad Social, en sustitución de los sistemas de pensiones de las Cajas de Pensiones de la Caja Nacional de Seguro Social y del Seguro Social del Empleado y del Fondo Especial de Jubilación de Empleados Particulares."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

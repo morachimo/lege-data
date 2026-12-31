@@ -1,0 +1,20 @@
+{
+  "id": "art-19",
+  "label": "Artículo 19",
+  "heading": {
+    "text": "Régimen financiero de prima escalonada",
+    "official": false,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1973-05-01",
+      "norm": "original",
+      "text": [
+        "El régimen financiero del Sistema Nacional de Pensiones operará en base al sistema de prima escalonada.",
+        "Bajo responsabilidad del Gerente General de la Caja Nacional de Pensiones, en períodos no mayores de cinco años, se efectuará obligatoriamente estudios actuariales para determinar si los ingresos y reservas del Sistema Nacional de Pensiones garantizan su equilibrio financiero."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "art-6",
+  "label": "Artículo 6",
+  "heading": {
+    "text": "Fuentes de financiamiento",
+    "official": false,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1973-05-01",
+      "norm": "original",
+      "text": [
+        "Constituyen fuentes de financiamiento del Sistema Nacional de Pensiones de la Seguridad Social:",
+        "a) Las aportaciones de los empleadores y de los asegurados;",
+        "b) El producto de las multas y recargos por las infracciones a este Decreto Ley y su Reglamento;",
+        "c) El rendimiento de sus inversiones;",
+        "d) Los intereses de sus capitales y reservas; y",
+        "e) Las donaciones que por cualquier concepto reciba."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

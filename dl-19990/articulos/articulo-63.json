@@ -1,0 +1,20 @@
+{
+  "id": "art-63",
+  "label": "Artículo 63",
+  "heading": {
+    "text": "Reajuste cuando cambia el número de beneficiarios",
+    "official": false,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1973-05-01",
+      "norm": "original",
+      "text": [
+        "De aumentar o reducirse el número de beneficiarios los montos de las pensiones se reajustarán en forma proporcional, sin que en ningún caso se sobrepase el porcentaje máximo que se puede percibir por cada pensión.",
+        "Si como resultado de haber aumentado el número de beneficiarios desapareciera el saldo que dio origen a pensión de ascendientes, se extinguirá el derecho a ésta."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}
