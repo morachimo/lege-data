@@ -1,0 +1,109 @@
+{
+  "id": "art-304",
+  "label": "Artículo 304",
+  "heading": {
+    "text": "Plazo de interposición",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-304-inc-1",
+      "label": "Párrafo 304.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "304.1. La apelación contra el otorgamiento de la buena pro o contra los actos dictados con anterioridad a ella en los procedimientos de selección competitivos, debe interponerse, como máximo, dentro de los ocho días hábiles siguientes de haberse notificado el otorgamiento de la buena pro a través de la Pladicop."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-304-inc-2",
+      "label": "Párrafo 304.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "304.2. En los casos de concurso público abreviado, licitación pública abreviada, selección de expertos y comparación de precios, la apelación se presenta dentro de los cinco días hábiles siguientes de haberse notificado el otorgamiento de la buena pro."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-304-inc-3",
+      "label": "Párrafo 304.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "304.3. En el caso de Subasta Inversa Electrónica, el plazo para la interposición del recurso de apelación es de cinco días hábiles siguientes de haberse notificado el otorgamiento de la buena pro, salvo que su cuantía corresponda a la de una licitación pública o un concurso público, en cuyo caso el plazo es de ocho días hábiles."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-304-inc-4",
+      "label": "Párrafo 304.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "304.4 En el caso de la apelación contra los actos dictados con posterioridad al otorgamiento de la buena pro, contra la declaración de nulidad, cancelación y declaratoria de desierto del procedimiento, los plazos indicados en los numerales precedentes se contabilizan desde que se toma conocimiento del acto que se desea impugnar."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-304-inc-5",
+      "label": "Párrafo 304.5",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "304.5. En caso de la implementación, extensión de vigencia o incorporación en los catálogos electrónicos de acuerdo marco, el plazo para la interposición del recurso de apelación es de ocho días hábiles contabilizados desde la publicación de los resultados."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-304-inc-6",
+      "label": "Párrafo 304.6",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "304.6. El plazo para interponer el recurso de apelación en el caso de un procedimiento de selección, derivado de uno declarado desierto, se rige por las disposiciones del nuevo procedimiento de selección convocado."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-304-inc-7",
+      "label": "Párrafo 304.7",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "304.7. Los plazos indicados resultan aplicables a todo recurso de apelación, sea que se interponga ante la entidad contratante o ante el TCP, según corresponda."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

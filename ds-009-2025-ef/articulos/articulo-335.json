@@ -1,0 +1,53 @@
+{
+  "id": "art-335",
+  "label": "Artículo 335",
+  "heading": {
+    "text": "Arbitraje ad hoc",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-335-inc-1",
+      "label": "Párrafo 335.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "335.1. El arbitraje ad hoc se inicia con la solicitud de arbitraje dirigida a la otra parte por escrito, con indicación del convenio arbitral, un resumen de la o las controversias a ser sometidas a arbitraje y su cuantía, incluyendo la propuesta del árbitro, que debe formar parte de una nómina de las Instituciones Arbitrales inscritas en el REGAJU."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-335-inc-2",
+      "label": "Párrafo 335.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "335.2. La solicitud a la entidad contratante o al contratista es dirigida al último domicilio válidamente señalado para efectos de la ejecución contractual."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-335-inc-3",
+      "label": "Párrafo 335.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "335.3. El OECE aprueba mediante directiva una tabla de gastos arbitrales, la que resulta aplicable a los arbitrajes ad hoc, no pudiéndose pactar en contrario."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "art-104",
+  "label": "Artículo 104",
+  "heading": {
+    "text": "Contenido del contrato",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-104-inc-1",
+      "label": "Párrafo 104.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "104.1. El contrato está conformado por el documento que lo contiene, las bases integradas que establezcan reglas definitivas, la oferta ganadora, los documentos derivados del procedimiento de selección que establezcan obligaciones para las partes, incluyendo las modificaciones contractuales y adendas aprobadas por la entidad contratante durante la fase de ejecución contractual, de ser el caso."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-104-inc-2",
+      "label": "Párrafo 104.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "104.2. El contrato se ajusta a la proforma incluida en las bases del respectivo procedimiento de selección y se publica en la Pladicop."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

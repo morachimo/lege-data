@@ -1,0 +1,39 @@
+{
+  "id": "art-222",
+  "label": "Artículo 222",
+  "heading": {
+    "text": "Gerente de proyecto",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-222-inc-1",
+      "label": "Párrafo 222.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "222.1. La aplicación de estos contratos requiere que la entidad contratante asigne al contrato un gerente de proyecto, quien se encarga de gestionar las actividades correspondientes de acuerdo con las facultades que el contrato suscrito establezca."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-222-inc-2",
+      "label": "Párrafo 222.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "222.2. El gerente de proyecto es un profesional colegiado y habilitado de la carrera de ingeniería, arquitectura o afines a la gestión de proyectos, con no menos de cinco años de experiencia como gerente de proyecto, coordinador de obra, coordinador de proyecto, administrador de obra, administrador de proyecto y/o similares que cuenta con certificación oficial en el contrato estandarizado elegido."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "art-209",
+  "label": "Artículo 209",
+  "heading": {
+    "text": "Reajustes en obras y consultoría de obras",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-209-inc-1",
+      "label": "Párrafo 209.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "209.1. Los reajustes se realizan aplicando lo dispuesto por la directiva emitida por la DGA respecto a las fórmulas polinómicas."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-209-inc-2",
+      "label": "Párrafo 209.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "209.2. En el caso de obras pactadas en moneda nacional o extranjera, la entidad contratante aplica los reajustes para para las valorizaciones de acuerdo con las fórmulas polinómicas establecidas en el expediente técnico aprobado y en el caso de adicionales, con la fórmula polinómica del presupuesto del adicional. El contratista calcula y consigna en su valorización el monto resultante de la aplicación de dichas fórmulas, cuyas variaciones son mensuales, hasta la fecha de pago prevista en el contrato respectivo, utilizando los Índices Únificados de Precios de la Construcción publicados por el INEI a la fecha de solicitud de pago. Una vez publicados los índices correspondientes al mes en que debió efectuarse el pago, se realizan las regularizaciones necesarias."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-209-inc-3",
+      "label": "Párrafo 209.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "209.3. En el caso de consultoría de obras pactados en moneda nacional o extranjera, la entidad contratante aplica los reajustes que correspondan en los pagos de acuerdo con las fórmulas monómicas o polinómicas, según corresponda, previstas en las bases. Los reajustes se calculan utilizando los Índices de Precios al Consumidor publicados por el INEI a la fecha de facturación. Una vez publicados los índices correspondientes al mes en que debió efectuarse el pago, se realizan las regularizaciones necesarias."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-209-inc-4",
+      "label": "Párrafo 209.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "209.4. Es potestad del contratista solicitar la aplicación y pago de los reajustes en las valorizaciones o en la liquidación."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

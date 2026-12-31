@@ -1,0 +1,39 @@
+{
+  "id": "art-68",
+  "label": "Artículo 68",
+  "heading": {
+    "text": "Presentación de las ofertas",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-68-inc-1",
+      "label": "Párrafo 68.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "68.1. La presentación de ofertas se realiza a través de la Pladicop en un plazo no menor de siete días hábiles contabilizados desde la publicación de la integración de bases o el pronunciamiento con la integración definitiva de bases por parte del OECE, según corresponda, salvo en las modalidades abreviadas de procedimientos de selección, en cuyo caso el plazo de presentación de ofertas es no menor de tres días hábiles contabilizados desde la publicación de la integración de bases."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-68-inc-2",
+      "label": "Párrafo 68.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "68.2. En los procedimientos de selección en los que no se contemple la etapa de consultas y observaciones, la presentación de ofertas se realiza en un plazo no menor de seis días hábiles contabilizados desde la convocatoria, salvo en el caso de la comparación de precios, en cuyo caso se puede establecer un plazo no menor de tres días hábiles desde la convocatoria."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

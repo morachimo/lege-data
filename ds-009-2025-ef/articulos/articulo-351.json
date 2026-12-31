@@ -1,0 +1,81 @@
+{
+  "id": "art-351",
+  "label": "Artículo 351",
+  "heading": {
+    "text": "Prevención de desacuerdos",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-351-inc-1",
+      "label": "Párrafo 351.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "351.1. La JPRD promueve la prevención de desacuerdos, asistiendo a las partes a buscar entendimientos."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-351-inc-2",
+      "label": "Párrafo 351.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "351.2. Si en cualquier momento, en particular durante las reuniones o visitas al sitio o terreno de la obra, la JPRD identifica la existencia de cualquier circunstancia que pueda constituir un potencial desacuerdo, y recomienda a las partes evitar la discrepancia por sí mismas."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-351-inc-3",
+      "label": "Párrafo 351.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "351.3. De no lograr acuerdo, a iniciativa de la propia JPRD o a petición de una de las partes y con el asentimiento de la otra, la JPRD asiste a las partes para lograr entendimientos o acuerdos, los cuales se dejan registrados por escrito."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-351-inc-4",
+      "label": "Párrafo 351.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "351.4. La asistencia para la prevención de desacuerdos prestada por la JPRD puede realizarse mediante conversaciones entre esta y las partes o mediante reuniones separadas con el previo asentimiento de la otra, apreciaciones o comentarios expresadas de manera oral o escrita, o de cualquier otra forma de asistencia que a juicio de la JPRD pueda ayudar a las partes a evitar el desacuerdo y llegar acuerdos."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-351-inc-5",
+      "label": "Párrafo 351.5",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "351.5. Ninguna de las opiniones, comentarios o propuestas que ofrezca la JPRD durante el ejercicio de la asistencia para la prevención de desacuerdos, la obliga a emitir una opinión consultiva o una decisión vinculante en el mismo sentido."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

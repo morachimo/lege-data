@@ -1,0 +1,42 @@
+{
+  "id": "art-206",
+  "label": "Artículo 206",
+  "heading": {
+    "text": "Actualización de programa de ejecución en consultoría de obras y en obras bajo los sistemas de entrega de solo construcción y diseño y construcción",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-206-inc-1",
+      "label": "Párrafo 206.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "206.1. El contratista presenta el programa de ejecución y calendarios contractuales actualizados al supervisor en los siguientes casos:",
+            "a) Cuando se presente el Plan de trabajo de cada componente.",
+            "b) Por la aprobación modificaciones contractuales, cuando corresponda.",
+            "c) Por solicitud de la entidad contratante previo sustento."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-206-inc-2",
+      "label": "Párrafo 206.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "206.2. El supervisor evalúa y remite a la entidad contratante la versión definitiva del programa de ejecución y calendarios actualizados para su aprobación. De considerar que existen observaciones, el supervisor las comunica al contratista para que las subsane."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "disposicion-complementaria-final-14",
+  "label": "Decimocuarta disposición complementaria final",
+  "heading": {
+    "text": "Implementación del nuevo modelo de certificación de los compradores públicos en el marco de la profesionalización",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2025-04-22",
+      "norm": "original",
+      "text": [
+        "En un plazo no mayor de dieciocho meses desde la entrada en vigencia del presente Reglamento, el OECE implementa el nuevo modelo de certificación de los compradores públicos regulado en el artículo 16 del Reglamento."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2026-01-14",
+      "norm": "ds-001-2026-ef",
+      "text": [
+        "En un plazo no mayor de dieciocho meses desde la entrada en vigencia del presente Reglamento, el OECE implementa el nuevo modelo de certificación regulado en el artículo 16 del Reglamento."
+      ],
+      "checked": "2026-12-31",
+      "heading": "Implementación del nuevo modelo de certificación en el marco de la profesionalización"
+    },
+    {
+      "from": "2026-10-22",
+      "norm": "ds-222-2026-ef",
+      "text": [
+        "El OECE establece, mediante comunicado, la fecha de inicio de la implementación progresiva del nuevo modelo de certificación regulado en el artículo 16 del Reglamento. El inicio de dicha implementación tiene como fecha límite el 30 de abril de 2028."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "art-277",
+  "label": "Artículo 277",
+  "heading": {
+    "text": "Condiciones para el uso de catálogos electrónicos de acuerdo marco",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-277-inc-1",
+      "label": "Párrafo 277.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "277.1. De conformidad con lo previsto en el artículo 43 de la Ley, la contratación a través de catálogos electrónicos de acuerdo marco es realizada por las entidades contratantes sin mediar procedimiento de selección, siempre y cuando los bienes y/o servicios formen parte de dichos catálogos electrónicos. El acceso a la Plataforma de los catálogos electrónicos de acuerdo marco se realiza a través de la Pladicop."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-277-inc-2",
+      "label": "Párrafo 277.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "277.2. Para las entidades contratantes son aplicables al proceso de contratación mediante el catálogo electrónico de acuerdo marco las disposiciones generales referidas a la fase de actuaciones preparatorias del Reglamento, salvo en aquello que expresamente se hubiera exceptuado en los documentos asociados en la convocatoria del procedimiento de selección para la gestión del respectivo catálogo electrónico."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "277.2. Para las contrataciones mediante catálogo electrónico de acuerdo marco, en las actuaciones preparatorias solo resultan aplicables las disposiciones referidas al requerimiento según lo previsto en el artículo 44. A dichas contrataciones no les resultan aplicables las disposiciones sobre segmentación, interacción con el mercado ni aprobación del expediente de contratación. La estrategia de contratación se realiza considerando las particularidades de los catálogos electrónicos de acuerdo marco."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-277-inc-3",
+      "label": "Párrafo 277.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "277.3. El contrato se perfecciona con la aceptación de la orden de compra u orden de servicio emitida a través del catálogo electrónico de acuerdo marco."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

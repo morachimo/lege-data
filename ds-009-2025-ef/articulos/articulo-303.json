@@ -1,0 +1,26 @@
+{
+  "id": "art-303",
+  "label": "Artículo 303",
+  "heading": {
+    "text": "Actos no impugnables",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2025-04-22",
+      "norm": "original",
+      "text": [
+        "No son impugnables:",
+        "a) Los actos y actuaciones realizadas en la fase de actuaciones preparatorias, incluyendo la interacción con el mercado y la estrategia de contratación.",
+        "b) Los actos y actuaciones realizadas en los procesos de contratación de contratos menores.",
+        "c) Las bases y/o su integración.",
+        "d) Las actuaciones referidas al registro de participantes.",
+        "e) Los actos y actuaciones realizados en las etapas de negociación y diálogo competitivo.",
+        "f) El puntaje en el factor de evaluación “diseño arquitectónico” en los concursos de proyectos arquitectónicos y urbanísticos.",
+        "g) Los procedimientos no competitivos."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

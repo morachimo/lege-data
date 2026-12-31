@@ -1,0 +1,53 @@
+{
+  "id": "art-181",
+  "label": "Artículo 181",
+  "heading": {
+    "text": "Entrega de adelantos para materiales e insumos, equipamiento y mobiliario en obras bajo los sistemas de entrega de solo construcción y diseño y construcción",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-181-inc-1",
+      "label": "Párrafo 181.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "181.1. En caso las bases hayan establecido el otorgamiento del adelanto de materiales e insumos, equipamiento y mobiliario en el sistema de entrega de solo construcción, o en el componente de obra en el sistema de entrega de diseño y construcción, el mismo involucra a los materiales e insumos a ser utilizados en la ejecución de la obra, así como a los equipamientos y mobiliarios que sean incorporados en ella."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-181-inc-2",
+      "label": "Párrafo 181.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "181.2. Las solicitudes de estos adelantos proceden una vez iniciado el plazo de ejecución de la obra y son presentadas por el contratista a la supervisión, teniendo en consideración el Calendario de Adquisición de Materiales, Insumos, Equipamientos y Mobiliario presentado por el contratista y los plazos establecidos en las bases para entregar dichos adelantos. Es responsabilidad del supervisor verificar la oportunidad y el contenido técnico de la solicitud de los adelantos para materiales, insumos, equipamiento y mobiliario, de acuerdo con el calendario correspondiente."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-181-inc-3",
+      "label": "Párrafo 181.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "181.3 La garantía se mantiene vigente hasta la utilización de los materiales e insumos, equipamiento y mobiliario a satisfacción de la entidad contratante, pudiendo reducirse de manera proporcional de acuerdo con el desarrollo respectivo."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

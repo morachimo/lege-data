@@ -1,0 +1,41 @@
+{
+  "id": "art-360",
+  "label": "Artículo 360",
+  "heading": {
+    "text": "Autoridades competentes del procedimiento administrativo sancionador",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-360-inc-1",
+      "label": "Párrafo 360.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "360.1. El procedimiento administrativo sancionador se desarrolla, a través de la fase instructiva y fase sancionadora, encontrándose a cargo de las siguientes autoridades:",
+            "a) Fase instructiva: Esta etapa es conducida a través de secretarías técnicas del procedimiento administrativo sancionador del TCP (ST PAS), que se desempeñan como órganos instructores, según la conformación del TCP.",
+            "b) Fase sancionadora: De conformidad con lo establecido en el artículo 88 de la Ley, la potestad de sancionar recae en el TCP, a través de las Salas que las conforman."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-360-inc-2",
+      "label": "Párrafo 360.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "360.2. El TCP, es la autoridad competente para conocer y resolver los recursos de reconsideración interpuestos al culminar la fase sancionadora de los procedimientos administrativos sancionadores."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

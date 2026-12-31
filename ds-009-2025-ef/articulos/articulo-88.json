@@ -1,0 +1,61 @@
+{
+  "id": "art-88",
+  "label": "Artículo 88",
+  "heading": {
+    "text": "Requisitos para perfeccionar el contrato",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-88-inc-1",
+      "label": "Párrafo 88.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "88.1. Para perfeccionar el contrato, el postor ganador de la buena pro presenta, además de lo previsto en las bases, lo siguiente:",
+            "a) Garantías, salvo casos de excepción.",
+            "b) Contrato de consorcio, de ser el caso.",
+            "c) Código de cuenta interbancaria (CCI) o, en el caso de proveedores no domiciliados, el número de cuenta bancaria y nombre de la entidad bancaria en el exterior.",
+            "d) Documento que acredite que cuenta con facultades para perfeccionar el contrato, cuando corresponda.",
+            "e) Propuesta de la Institución Arbitral elegida por el postor, de corresponder.",
+            "f) Propuesta del centro de administración de la JPRD elegida por el postor, de corresponder.",
+            "g) En el caso de obras o consultoría de obras, los documentos que acrediten el requisito de calificación referidos a la capacidad técnica y profesional, de corresponder."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "88.1. Para perfeccionar el contrato, el postor ganador de la buena pro presenta, además de lo previsto en las bases, lo siguiente:",
+            "a) Garantías, salvo casos de excepción.",
+            "b) Contrato de consorcio, de ser el caso.",
+            "c) Código de cuenta interbancaria (CCI) o, en el caso de proveedores no domiciliados, el número de cuenta bancaria y nombre de la entidad bancaria en el exterior.",
+            "d) Documento que acredite que cuenta con facultades para perfeccionar el contrato, cuando corresponda.",
+            "e) Institución Arbitral elegida del listado de instituciones arbitrales propuesto por la entidad contratante o propuesta de tres instituciones arbitrales, de acuerdo con el numeral 332.2 del artículo 332.",
+            "f) Centro de administración de la JPRD elegido del listado de centros de administración propuesto por la entidad contratante o propuesta de tres centros de administración de la JPRD, de acuerdo con el numeral 346.3 del artículo 346.",
+            "g) En el caso de obras o consultoría de obras, los documentos que acrediten el requisito de calificación referidos a la capacidad técnica y profesional, de corresponder."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-88-inc-2",
+      "label": "Párrafo 88.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "88.2. Estos requisitos no son exigibles cuando el contratista sea otra entidad contratante, cualquiera sea el procedimiento de selección, con excepción de las empresas del Estado."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

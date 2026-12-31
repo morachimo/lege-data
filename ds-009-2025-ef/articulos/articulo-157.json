@@ -1,0 +1,69 @@
+{
+  "id": "art-157",
+  "label": "Artículo 157",
+  "heading": {
+    "text": "Especialidad, subespecialidad y tipología de obras",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-157-inc-1",
+      "label": "Párrafo 157.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "157.1. Al aprobar el expediente de contratación, la entidad debe identificar y registrar en la Pladicop la clasificación de la obra a convocar según: i) especialidad, ii) subespecialidad y iii) tipología."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-157-inc-2",
+      "label": "Párrafo 157.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "157.2. La especialidad puede ser:",
+            "a) Obras o consultoría de obras en edificaciones y afines",
+            "Construcción, reconstrucción, remodelación, refacción, ampliación, mejoramiento y/o rehabilitación de establecimientos administrativos o de atención al público, edificación educativa, establecimientos o espacios deportivos, establecimientos de salud, establecimientos de seguridad y vigilancia, establecimientos penitenciarios, espacios públicos y recreacionales, obras rurales de la especialidad y afines a los antes mencionados.",
+            "b) Obras o consultoría en obras viales, puertos y afines",
+            "Construcción, reconstrucción, remodelación, refacción, mejoramiento, ampliación y/o rehabilitación de obras viales, vías urbanas infraestructura ferroviaria, infraestructura aeroportuaria, infraestructura portuaria, infraestructura pesquera, obras rurales de la especialidad y afines a los antes mencionados.",
+            "c) Obras o consultoría en obras de saneamiento y afines",
+            "Construcción, refacción, instalación, ampliación, mejoramiento, reconstrucción y/o rehabilitación de Infraestructura para agua potable, infraestructura para alcantarillado, infraestructura para drenaje, obras rurales de la especialidad y afines a los antes mencionados.",
+            "d) Obras o consultoría en obras electromecánicas, energéticas, telecomunicaciones y afines",
+            "Construcción, reconstrucción, refacción, rehabilitación, instalación, ampliación y/o mejoramiento de infraestructura para energía eléctrica, infraestructura para telecomunicaciones e infraestructura para hidrocarburos, y afines a los antes mencionados.",
+            "e) Obras o consultoría en obras de represas, irrigaciones y afines",
+            "Construcción, instalación, refacción mejoramiento, ampliación, rehabilitación y/o reconstrucción de represas, infraestructura para riego e infraestructura para encauzamiento, obras rurales de la especialidad y afines a los antes mencionados."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-157-inc-3",
+      "label": "Párrafo 157.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "157.3. La subespecialidad y la tipología se establece en un listado aprobado por la DGA mediante resolución. Las obras rurales que por su naturaleza correspondan a cada una de las subespecialidades, son incluidas en dicho listado."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Mientras la Pladicop no permita registrarla, la clasificación de la obra o consultoría de obra se identifica en el documento de aprobación del expediente de contratación (Resolución Directoral 0016-2025-EF/54.01)."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "disposicion-complementaria-transitoria-5",
+  "label": "Quinta disposición complementaria transitoria",
+  "heading": {
+    "text": "Implementación de la Ficha Única de Proveedor",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2025-04-22",
+      "norm": "original",
+      "text": [
+        "1. La inclusión en la FUP de la información referida en el artículo 36 es progresiva.",
+        "2. El OECE prioriza la inclusión en la FUP de la información obrante en el SEACE sobre los procedimientos de selección en los que han participado y los contratos que han suscrito los proveedores, para lo cual puede solicitar a los proveedores que declaren o validen la información correspondiente.",
+        "3. El OECE informa mediante comunicado la implementación de los rubros de información que componen la FUP, así como la fecha a partir de la cual las entidades contratantes no pueden exigir la presentación a los proveedores de dicha documentación en los procedimientos de selección, debiendo verificarla directamente en la FUP.",
+        "4. Hasta que se implemente en la FUP la funcionalidad que permita visualizar la experiencia de los consultores de obra en especialidad, subespecialidad y tipología, se mantiene su inscripción en el RNP en la especialidad y la categoría establecidas en el Reglamento de la Ley Nº 30225, Ley de Contrataciones del Estado, aprobado por Decreto Supremo Nº 344-2018-EF. Durante este periodo, para poder participar en procedimientos de selección de consultoría de obra, los proveedores requieren contar con RNP de dicho objeto y acreditan su experiencia mediante la presentación de la documentación correspondiente, la cual es verificada por los evaluadores respecto del cumplimiento de los requisitos de calificación de la especialidad, subespecialidad y tipología.",
+        "5. En tanto se implemente en la FUP la funcionalidad que permita visualizar la experiencia de los ejecutores de obra en especialidad, subespecialidad y tipología, dichos proveedores acreditan su experiencia mediante la presentación de la documentación correspondiente, la cual es verificada por los evaluadores respecto del cumplimiento de los requisitos de calificación de la especialidad, subespecialidad y tipología.",
+        "6. El OECE informa mediante comunicado desde cuando se realiza la verificación de cada uno de los impedimentos detallados en el numeral 31.2 del artículo 31 de la Ley, así como de la información respecto de la experiencia de los consultores de obra y ejecutores de obra, se realiza exclusivamente por la FUP."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

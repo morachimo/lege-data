@@ -1,0 +1,75 @@
+{
+  "id": "art-170",
+  "label": "Artículo 170",
+  "heading": {
+    "text": "Expediente técnico de obra",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-170-inc-1",
+      "label": "Párrafo 170.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "170.1. El expediente técnico de la obra guarda coherencia con los objetivos, alcances y parámetros que sustentan la viabilidad o aprobación de las inversiones."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-170-inc-2",
+      "label": "Párrafo 170.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "170.2. El expediente técnico comprende el diseño de la obra y puede ser elaborado por la entidad contratante, a través del órgano encargado de la elaboración, aprobación y/o conformidad de la elaboración de expedientes técnicos de acuerdo a sus documentos de gestión, o a través de un contratista bajo supervisión, para lo cual se contrata una consultoría de obra conforme los sistemas de entrega contemplados en el artículo 159 o en conjunto con la ejecución de la obra bajo el sistema de entrega de diseño y construcción."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-170-inc-3",
+      "label": "Párrafo 170.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "170.3. La elaboración del expediente técnico incluye un análisis del proceso constructivo que contemple eficiencia constructiva y prácticas de sostenibilidad."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-170-inc-4",
+      "label": "Párrafo 170.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "170.4. Cuando un contratista elabore el expediente técnico, son aplicables los plazos para la conformidad de los entregables de consultorías previstos en los numerales 144.3 al 144.7 del artículo 144."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "170.4. Cuando un contratista elabore el expediente técnico, son aplicables los plazos para la conformidad de los entregables de consultorías en general previstos en los numerales 144.3 al 144.7 del artículo 144. Los mismos plazos son aplicables para la ejecución contractual del componente de formulación."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "art-173",
+  "label": "Artículo 173",
+  "heading": {
+    "text": "Aprobación del expediente técnico",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-173-inc-1",
+      "label": "Párrafo 173.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "173.1. El órgano a cargo de la aprobación del expediente técnico emite la resolución correspondiente en un plazo no mayor de diez días hábiles desde la conformidad otorgada al contratista que elaboró el expediente técnico. Este plazo no es aplicable cuando la entidad contratante haya elaborado directamente el expediente técnico a través de su órgano competente."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-173-inc-2",
+      "label": "Párrafo 173.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "173.2. Terminada la elaboración del expediente técnico, el área usuaria debe proporcionar retroalimentación a la Unidad Formuladora que viabilizó el proyecto, en los aspectos referidos a cambios de alcance, costos y plazos."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

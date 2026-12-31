@@ -1,0 +1,89 @@
+{
+  "id": "art-107",
+  "label": "Artículo 107",
+  "heading": {
+    "text": "Suspensión del plazo de ejecución contractual",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-107-inc-1",
+      "label": "Párrafo 107.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "107.1. Cuando se produzcan eventos no atribuibles a las partes que originen la interrupción de la ejecución de las prestaciones, estas pueden acordar por escrito la suspensión del plazo de ejecución contractual, hasta la culminación de dicho evento, sin que ello suponga el reconocimiento de mayores gastos generales y/o costos directos; salvo aquellos que resulten necesarios para viabilizar la suspensión."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-107-inc-2",
+      "label": "Párrafo 107.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "107.2. Culminado el evento que produjo la interrupción de la ejecución de las prestaciones, las partes suscriben un acta, acordando la fecha de su reinicio. En caso no exista acuerdo, la entidad contratante determina la fecha de reinicio."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-107-inc-3",
+      "label": "Párrafo 107.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "107.3. La entidad contratante suspende el plazo de ejecución de los contratos directamente vinculados al contrato suspendido, cuando corresponda. Culminado el plazo de suspensión se suscribe un acta en la que se indique la fecha de reinicio de la ejecución contractual."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-107-inc-4",
+      "label": "Párrafo 107.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "107.4. Durante la suspensión del plazo de ejecución, no se realizan actividades del alcance del contrato; sin embargo, las partes pueden realizar trámites propios de la gestión de contrato, tales como aquellos destinados a la aprobación de prestaciones adicionales, valorizaciones pendientes u otro tipo de modificaciones contractuales, siempre que ello resulte posible y no contravenga otras disposiciones del Reglamento."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-107-inc-5",
+      "label": "Párrafo 107.5",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "107.5. Previa autorización de la autoridad de la gestión administrativa, las partes pueden acordar la suspensión del plazo de ejecución, aun cuando el evento se deba a causa imputable a la entidad contratante, sin perjuicio de iniciarse el respectivo deslinde de responsabilidades."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "107.5. Previa autorización de la autoridad de la gestión administrativa, las partes pueden acordar la suspensión del plazo de ejecución cuando el evento se deba a causa imputable a la entidad contratante, sin perjuicio de iniciarse el respectivo deslinde de responsabilidades."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

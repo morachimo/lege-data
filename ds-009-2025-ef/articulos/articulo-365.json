@@ -1,0 +1,39 @@
+{
+  "id": "art-365",
+  "label": "Artículo 365",
+  "heading": {
+    "text": "Retención de la multa",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-365-inc-1",
+      "label": "Párrafo 365.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "365.1. La entidad contratante verifica en la Pladicop de manera previa a la suscripción del contrato si el proveedor cuenta con multas impagas. En caso se verifique que el proveedor tiene multas impagas que no se encuentren en procedimiento coactivo, se incorpora al contrato una cláusula de compromiso de pago de la multa, estableciéndose que durante la ejecución del contrato la entidad contratante retiene de forma prorrateada hasta el 10% del monto del contrato, para el pago o amortización de multas."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-365-inc-2",
+      "label": "Párrafo 365.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "365.2. El OECE mediante directiva regula el procedimiento operativo sobre el cobro de la multa, la cobranza coactiva y las retenciones."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

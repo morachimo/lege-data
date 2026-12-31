@@ -1,0 +1,39 @@
+{
+  "id": "art-280",
+  "label": "Artículo 280",
+  "heading": {
+    "text": "Posibilidad de restringir una solicitud de cotización",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-280-inc-1",
+      "label": "Párrafo 280.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "280.1. El proveedor que forma parte del catálogo electrónico de acuerdos marco, puede restringir una solicitud de cotización cuando: i) la entidad contratante mantenga retrasos en el pago de deudas derivadas de cualquier tipo de obligación con dicho proveedor, o ii) la entidad contratante mantenga retrasos en el pago de las obligaciones asumidas en los Catálogos Electrónicos frente a otro proveedor que forma parte del Catálogo Electrónico."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-280-inc-2",
+      "label": "Párrafo 280.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "280.2. Perú Compras puede establecer, en la documentación asociada a la convocatoria, otros supuestos de restricción o de rechazo de la contratación."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

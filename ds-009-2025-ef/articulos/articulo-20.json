@@ -1,0 +1,23 @@
+{
+  "id": "art-20",
+  "label": "Artículo 20",
+  "heading": {
+    "text": "Área usuaria",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2025-04-22",
+      "norm": "original",
+      "text": [
+        "El área usuaria es responsable, entre otras que establezca la Ley y el Reglamento, de las siguientes funciones:",
+        "a) Formular adecuadamente su requerimiento de bienes, servicios u obras, en coordinación con la DEC, el cual debe estar previsto en el CMN.",
+        "b) Verificar el cumplimiento de las obligaciones de los contratos.",
+        "c) Emitir la conformidad de la ejecución de los contratos de bienes, servicios u obras.",
+        "d) Emitir la no objeción correspondiente a las modificaciones efectuadas al requerimiento, conforme las disposiciones del presente Reglamento."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

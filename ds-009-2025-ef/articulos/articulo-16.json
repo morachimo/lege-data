@@ -1,0 +1,36 @@
+{
+  "id": "art-16",
+  "label": "Artículo 16",
+  "heading": {
+    "text": "Certificación de los Compradores Públicos",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2025-04-22",
+      "norm": "original",
+      "text": [
+        "16.1. Los compradores públicos cuentan como mínimo con título profesional técnico o bachiller universitario y deben encontrarse certificados por el OECE. La certificación considera los siguientes niveles: básico, intermedio y avanzado.",
+        "16.2. El procedimiento de certificación se realiza a través del Sistema Informático de Certificación de Acuerdo a Niveles (SICAN), el cual forma parte de la Pladicop.",
+        "16.3. Para que un comprador público sea designado como oficial de compra o integre un comité debe contar con certificación de nivel intermedio o nivel avanzado.",
+        "16.4. El responsable de la DEC cuenta con certificación en el nivel avanzado.",
+        "16.5. La autoridad de la gestión administrativa verifica que los servidores de la DEC se encuentren certificados como compradores públicos conforme al nivel que corresponda a las actividades que realiza."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2026-01-14",
+      "norm": "ds-001-2026-ef",
+      "text": [
+        "16.1. Para certificarse, se debe contar, como mínimo, con título profesional técnico o grado de bachiller universitario. La certificación considera los siguientes niveles: básico, intermedio y avanzado.",
+        "16.2. El procedimiento de certificación se realiza a través del Sistema Informático de Certificación de Acuerdo a Niveles (SICAN), el cual forma parte de la Pladicop.",
+        "16.3. Para que un comprador público sea designado como oficial de compra o integre un comité debe contar con certificación de nivel intermedio o nivel avanzado.",
+        "16.4. El responsable de la DEC cuenta con certificación en el nivel avanzado.",
+        "16.5. La autoridad de la gestión administrativa verifica que los servidores de la DEC se encuentren certificados conforme al nivel que corresponda a las actividades que realizan."
+      ],
+      "checked": "2026-12-31",
+      "heading": "Certificación a cargo del OECE"
+    }
+  ]
+}

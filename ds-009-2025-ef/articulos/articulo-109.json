@@ -1,0 +1,57 @@
+{
+  "id": "art-109",
+  "label": "Artículo 109",
+  "heading": {
+    "text": "Reducción de prestaciones",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-109-inc-1",
+      "label": "Párrafo 109.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "109.1. La autoridad de la gestión administrativa, mediante resolución, puede ordenar la reducción de prestaciones hasta por el 25% del monto del contrato original, lo cual implica una disminución en el monto del contrato, siempre que el área usuaria sustente lo siguiente:",
+            "a) La falta de ejecución de dichas prestaciones no impida alcanzar la finalidad del contrato.",
+            "b) La prestación o prestaciones por reducir no hayan sido ejecutadas y deben ser cuantificables y divisibles.",
+            "c) Su aprobación se efectúe antes de la conformidad final o suscripción del acta de recepción de la obra, según corresponda.",
+            "d) Se cuente con opinión del supervisor, en el caso de obras y consultoría de obras, de corresponder."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-109-inc-2",
+      "label": "Párrafo 109.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "109.2. En la misma resolución se determina si la reducción de prestaciones implica la reducción del plazo de ejecución contractual."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-109-inc-3",
+      "label": "Párrafo 109.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "109.3. No es necesario suscribir una adenda, bastando con la publicación a través de la Pladicop de la resolución que lo aprueba."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

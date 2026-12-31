@@ -1,0 +1,170 @@
+{
+  "id": "art-44",
+  "label": "Artículo 44",
+  "heading": {
+    "text": "Requerimiento",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-44-inc-1",
+      "label": "Párrafo 44.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "44.1. Al determinar sus requerimientos las entidades contratantes atienden una necesidad para el cumplimiento de la finalidad pública, promoviendo el valor por dinero."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-44-inc-2",
+      "label": "Párrafo 44.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "44.2. El área usuaria remite el requerimiento a la DEC. El requerimiento contiene las condiciones de contratación, que incluyen como mínimo lo siguiente, de corresponder:",
+            "a) El alcance de la contratación, y las condiciones de ejecución, en función de su desempeño y funcionalidad.",
+            "b) Propuesta de requisitos de calificación y/o precalificación.",
+            "c) Propuesta de modalidad de pago y sistema de entrega.",
+            "d) Equipamiento, permisos, entre otros recursos que el contratista necesite para ejecutar la contratación.",
+            "e) Fórmula de reajuste."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-44-inc-3",
+      "label": "Párrafo 44.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "44.3. Al elaborar el requerimiento se inicia la identificación y evaluación de riesgos asociados al proceso de contratación, así como su asignación a alguna de las partes, lo cual sirve de insumo para la elaboración de la estrategia de contratación."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-44-inc-4",
+      "label": "Párrafo 44.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "44.4. Asimismo, en el caso de bienes y obras, se evalúa la necesidad de contar con prestaciones accesorias como el mantenimiento y la operación, considerando el ciclo de vida del activo."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-44-inc-5",
+      "label": "Párrafo 44.5",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "44.5. El requerimiento incluye lo previsto en leyes, reglamentos, normas metrológicas, y normas técnicas de naturaleza obligatoria vinculadas con el objeto de la contratación. Puede incluir disposiciones previstas en normas técnicas de carácter voluntario, siempre que se sustente en la estrategia de contratación, que: i) sirvan para asegurar el cumplimiento de los requisitos funcionales o técnicos; ii) se verifique que existe en el mercado alguna entidad u organismo que pueda acreditar el cumplimiento de dicha norma técnica; iii) se basen en normas internacionales, cuando éstas existan y puedan ser aplicadas en el territorio nacional; y, iv) no contravengan las normas técnicas de cumplimiento obligatorio."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-44-inc-6",
+      "label": "Párrafo 44.6",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "44.6. El requerimiento no incluye exigencias desproporcionadas e innecesarias que limiten la concurrencia o favorezcan a determinado proveedor ni hace referencia a procedencia, fabricante, marca, patente, origen o tipos de producción, ni descripción que oriente la contratación hacia ellos, salvo que la autoridad de la gestión administrativa haya aprobado el correspondiente proceso de compatibilización del requerimiento, conforme a las disposiciones que establezca la DGA mediante directiva."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-44-inc-7",
+      "label": "Párrafo 44.7",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "44.7. La DEC verifica que el requerimiento cumpla las disposiciones de la Ley y el Reglamento y, de ser el caso, propone mejoras considerando sus funciones y especialidad, pudiendo modificar su contenido en cualquier momento de las actuaciones preparatorias, para lo cual solicita al área usuaria la no objeción al requerimiento modificado, a fin de que continúe con el trámite correspondiente."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-44-inc-8",
+      "label": "Párrafo 44.8",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "44.8. El área usuaria puede objetar la modificación del requerimiento propuesto por la DEC sólo cuando exista el riesgo de que no se satisfaga su necesidad y no se cumpla la finalidad pública de la contratación."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-44-inc-9",
+      "label": "Párrafo 44.9",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "44.9. La DEC verifica si el requerimiento se encuentra incluido en una ficha de homologación vigente o en una ficha técnica vigente. En dichos casos, el requerimiento recoge las características técnicas ya definidas, así como los requisitos de calificación contemplados en éstas o en los documentos de información complementaria, según corresponda."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-44-inc-10",
+      "label": "Párrafo 44.10",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "44.10. El objeto del requerimiento se determina en función a la naturaleza de la contratación. En el caso de contrataciones que involucren diversos tipos de prestaciones, el objeto se determina en función a la prestación que represente el mayor costo, siempre que no desvirtúe la naturaleza de la contratación."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-44-inc-11",
+      "label": "Párrafo 44.11",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "44.11. En los procedimientos de selección que incluyan la subetapa de dialogo competitivo, estos se convocan a partir de un requerimiento preliminar que contiene únicamente la descripción de la necesidad y los objetivos, metas o funcionalidades concretas que se pretenden satisfacer, y su finalidad pública."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

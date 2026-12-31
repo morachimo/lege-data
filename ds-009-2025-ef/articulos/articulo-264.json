@@ -1,0 +1,81 @@
+{
+  "id": "art-264",
+  "label": "Artículo 264",
+  "heading": {
+    "text": "Ficha técnica",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-264-inc-1",
+      "label": "Párrafo 264.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "264.1. A través de la ficha técnica se estandarizan los requerimientos de bienes y servicios comunes."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-264-inc-2",
+      "label": "Párrafo 264.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "264.2. La ficha técnica es aprobada, modificada o excluida por el Jefe de Perú Compras mediante resolución, la cual es publicada en la Pladicop."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-264-inc-3",
+      "label": "Párrafo 264.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "264.3. Los requerimientos de bienes y servicios que cuenten con ficha técnica se contratan mediante el procedimiento de selección de Subasta Inversa Electrónica."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-264-inc-4",
+      "label": "Párrafo 264.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "264.4. Perú Compras, al aprobar o modificar una ficha técnica, puede disponer que la utilización del procedimiento de selección de Subasta Inversa Electrónica no sea obligatoria, en cuyo caso la entidad contratante puede utilizar el procedimiento de selección que corresponda."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-264-inc-5",
+      "label": "Párrafo 264.5",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "264.5. La autoridad de la gestión administrativa puede aprobar que no se utilice la subasta inversa para la contratación de un bien o servicio que cuente con ficha técnica, cuando de la estrategia de contratación se determina que existe el riesgo objetivamente sustentado de que no se presenten suficientes proveedores para realizar la puja correspondiente, debiendo remitir a Perú Compras la documentación que sustenta dicha aprobación en un plazo no mayor de cinco días hábiles de su aprobación. En este caso, la entidad contratante utiliza el procedimiento de selección que corresponda, para lo cual utiliza obligatoriamente la ficha técnica respectiva."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

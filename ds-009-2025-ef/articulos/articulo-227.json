@@ -1,0 +1,89 @@
+{
+  "id": "art-227",
+  "label": "Artículo 227",
+  "heading": {
+    "text": "Requerimiento de Contratos Menores",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-227-inc-1",
+      "label": "Párrafo 227.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "227.1. El área usuaria, elabora el requerimiento de conformidad con el artículo 46 de la Ley, bajo un enfoque de valor por dinero, y lo remite a la DEC. La necesidad contenida en el requerimiento debe estar incluido en el CMN aprobado para el ejercicio fiscal y sus modificatorias."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-227-inc-2",
+      "label": "Párrafo 227.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "227.2. La DEC verifica que el requerimiento cumpla las disposiciones y principios de la Ley y, de ser el caso, propone mejoras considerando sus funciones, pudiendo modificar directamente su contenido, para lo cual solicita al área usuaria la no objeción al requerimiento modificado, antes de solicitar cotizaciones. El área usuaria puede objetar de manera sustentada la modificación del requerimiento cuando no satisfaga su necesidad."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-227-inc-3",
+      "label": "Párrafo 227.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "227.3. La DEC verifica si el requerimiento se encuentra incluido en una ficha de homologación o en una ficha técnica. En dichos casos, el requerimiento recoge las características técnicas ya definidas."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-227-inc-4",
+      "label": "Párrafo 227.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "227.4. En el caso de bienes, la DEC verifica que no se cuenta con existencias disponibles en el almacén o con bienes muebles patrimoniales sin asignar, que pueden atender la necesidad del área usuaria."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-227-inc-5",
+      "label": "Párrafo 227.5",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "227.5. El requerimiento incluye las cláusulas señaladas en el artículo 60 de la Ley."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "227.5. El requerimiento incluye las cláusulas señaladas en los literales b), c) y d) del artículo 60 de la Ley. Cuando la entidad contratante prevea el pago anticipado de acuerdo con el numeral 67.2 del artículo 67 de la Ley y el numeral 145.2 del artículo 145, el requerimiento incluye, además, la cláusula señalada en el literal a) del artículo 60 de la Ley."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

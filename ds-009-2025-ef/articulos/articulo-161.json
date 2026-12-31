@@ -1,0 +1,51 @@
+{
+  "id": "art-161",
+  "label": "Artículo 161",
+  "heading": {
+    "text": "Modalidades de pago en ejecución para obras y consultoría de obras",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-161-inc-1",
+      "label": "Párrafo 161.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "161.1. Las modalidades de pago que pueden ser empleadas para la contratación de obra bajo los sistemas de entrega de solo construcción, diseño y construcción y las consultorías de obras distintas a supervisión de obras son:",
+            "a) Suma alzada",
+            "b) Precios unitarios",
+            "c) Esquema mixto",
+            "d) Costo reembolsable"
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-161-inc-2",
+      "label": "Párrafo 161.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "161.2. Para la supervisión de la elaboración del expediente técnico y la ejecución de obras se utiliza la modalidad de pago por tarifas o el esquema mixto."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "161.2. Para la supervisión de la elaboración del expediente técnico y la supervisión de la ejecución de obra se utiliza la modalidad de pago por tarifas o el esquema mixto."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

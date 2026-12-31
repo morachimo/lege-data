@@ -1,0 +1,39 @@
+{
+  "id": "art-273",
+  "label": "Artículo 273",
+  "heading": {
+    "text": "Disposiciones comunes a los acuerdos marco para la gestión de catálogos electrónicos",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-273-inc-1",
+      "label": "Párrafo 273.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "273.1. Los acuerdos marco incluyen las cláusulas obligatorias señaladas en el artículo 60 de la Ley."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-273-inc-2",
+      "label": "Párrafo 273.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "273.2. El perfeccionamiento de un acuerdo marco entre Perú Compras y los proveedores adjudicatarios, supone para estos últimos la aceptación y adhesión de los términos y condiciones establecidas en la documentación asociada a la convocatoria."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

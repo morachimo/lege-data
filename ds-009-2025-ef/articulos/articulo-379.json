@@ -1,0 +1,39 @@
+{
+  "id": "art-379",
+  "label": "Artículo 379",
+  "heading": {
+    "text": "Prescripción",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-379-inc-1",
+      "label": "Párrafo 379.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "379.1. Las infracciones establecidas en la Ley, para efectos de las sanciones prescriben a los cuatro años, de acuerdo con el numeral 100.3 del artículo 100 de la Ley. El plazo de prescripción se sujeta a las reglas generales contenidas en la LPAG, salvo lo relativo a la suspensión del plazo de prescripción."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-379-inc-2",
+      "label": "Párrafo 379.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "379.2. El plazo de prescripción se suspende con la notificación del inicio del procedimiento sancionador y hasta el vencimiento del plazo con que se cuenta para emitir la sanción. Si la unidad de organización correspondiente no se pronuncia dentro del plazo indicado, la prescripción reanuda su curso, adicionándose el periodo transcurrido con anterioridad a la suspensión."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

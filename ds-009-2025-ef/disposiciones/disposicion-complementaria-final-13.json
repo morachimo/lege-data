@@ -1,0 +1,19 @@
+{
+  "id": "disposicion-complementaria-final-13",
+  "label": "Decimotercera disposición complementaria final",
+  "heading": {
+    "text": "Integración de la Pladicop con los bloques básicos para la interoperabilidad",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2025-04-22",
+      "norm": "original",
+      "text": [
+        "Los responsables de las herramientas digitales que forman parte de la Pladicop, según corresponda y de forma progresiva, integran la Pladicop con los bloques básicos para la interoperabilidad técnica definidos conforme a la normativa en materia de Gobierno y Transformación Digital."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "art-194",
+  "label": "Artículo 194",
+  "heading": {
+    "text": "Prestaciones adicionales de obra bajo el sistema de entrega solo construcción",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-194-inc-1",
+      "label": "Párrafo 194.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "194.1. De conformidad con el artículo 64 de la Ley, la autoridad de la gestión administrativa o el titular de la entidad, según corresponda, mediante resolución previa, puede disponer la ejecución de prestaciones adicionales en las obras bajo el sistema de entrega de solo construcción siempre que resulte indispensable debido a: i) deficiencias en el expediente técnico o ii) por causas no previsibles en el expediente técnico de obra o no previsibles posterior al perfeccionamiento del contrato y que no son responsabilidad del contratista."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-194-inc-2",
+      "label": "Párrafo 194.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "194.2. La aprobación de las prestaciones adicionales se realiza conforme a lo siguiente:",
+            "a) La necesidad de ejecutar una prestación adicional es anotada en el cuaderno de incidencias por el contratista, a través del residente de obra o por la supervisión, según corresponda.",
+            "b) En un plazo máximo de cinco días contabilizados a partir del día siguiente de realizada la anotación, el supervisor envía un informe técnico a la entidad contratante en el que sustente su posición respecto a la necesidad de ejecutar la prestación adicional y el riesgo que conlleva su aprobación respecto al plan de trabajo aprobado.",
+            "c) La entidad contratante determina en las bases a quien le corresponde la elaboración del expediente técnico del adicional de obra, que puede ser: i) la entidad contratante a través de su órgano especializado en elaboración, conformidad o aprobación de expedientes técnicos, ii) el contratista, o iii) el supervisor. En el caso de los numerales ii) y iii) el costo de la elaboración forma parte del presupuesto del adicional.",
+            "d) El expediente técnico del adicional de obra para revisión de la supervisión y de la entidad contratante, es presentado por quien corresponda en un plazo de quince días contabilizados desde el día siguiente de la anotación en el cuaderno de incidencias, siempre que el supervisor haya ratificado la necesidad de ejecutar la prestación adicional. En caso de prestaciones adicionales que requieran estudios o ensayos especializado de alta complejidad, permisos o autorizaciones de terceros y/o el adicional involucre una sofisticación técnica, la entidad contratante puede otorgar un plazo adicional mínimo de quince días para la presentación del expediente técnico del adicional.",
+            "e) En caso el expediente técnico del adicional haya sido elaborado por el contratista, la supervisión se pronuncia sobre el expediente técnico de la prestación adicional de obra en un plazo máximo de diez días contabilizados desde el día siguiente de su presentación.",
+            "f) La entidad contratante notifica la resolución que se pronuncia sobre la solicitud de la prestación adicional en un plazo máximo de doce días hábiles contabilizados desde el día siguiente de recibida la opinión del supervisor o el expediente técnico elaborado por éste, según corresponda.",
+            "g) Previo a la aprobación del adicional, la entidad contratante solicita la opinión técnica del órgano de la entidad contratante que tuviera como función la elaboración, conformidad o aprobación de los expedientes técnicos, o del proyectista, en caso no hubiera transcurrido más de un año de otorgada la conformidad de la elaboración del expediente técnico. Está opinión es emitida durante el plazo previsto en el literal e)."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-194-inc-3",
+      "label": "Párrafo 194.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "194.3. No corresponde suscribir una adenda al contrato por la aprobación del adicional, bastando con su publicación en la Pladicop para que surta todos sus efectos."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "194.3. No corresponde suscribir una adenda al contrato por la aprobación de la prestación adicional, bastando con su publicación en la Pladicop para que surta todos sus efectos. Se encuentra prohibida la aprobación de prestaciones adicionales en vía de regularización."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-194-inc-4",
+      "label": "Párrafo 194.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "194.4. En el caso de prestaciones adicionales de obra de carácter de emergencia, cuya falta de ejecución pueda afectar el ambiente o poner en peligro a la población, a los trabajadores o a la integridad de la misma obra, las partes coordinan a fin de agilizar el procedimiento. La entidad contratante autoriza a la supervisión para disponer la ejecución inmediata de las prestaciones adicionales, mientras que su regularización se da conforme al procedimiento establecido en el numeral 194.2. Una vez emitida la resolución correspondiente, se procede a la valorización del adicional."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-194-inc-5",
+      "label": "Párrafo 194.5",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "194.5. Las prestaciones adicionales en obras bajo el sistema de entrega de solo construcción, en conjunto, no pueden superar el cincuenta por ciento (50%) del monto del contrato original. En caso de que superen este límite, se procede a la resolución del contrato."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

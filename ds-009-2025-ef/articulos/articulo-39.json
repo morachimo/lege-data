@@ -1,0 +1,67 @@
+{
+  "id": "art-39",
+  "label": "Artículo 39",
+  "heading": {
+    "text": "Disposiciones para la verificación de impedimentos",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-39-inc-1",
+      "label": "Párrafo 39.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "39.1. A través de la FUP, la entidad contratante visualiza si el proveedor se encuentra incurso en los impedimentos para contratar con el Estado, establecidos en el numeral 31.2 del artículo 31 de la Ley."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-39-inc-2",
+      "label": "Párrafo 39.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "39.2. Para acreditar la inaplicación del impedimento Tipo 4.D del inciso 4 del numeral 30.1 del artículo 30 de la Ley, referido a las personas inscritas en el Registro de Deudores Alimentarios Morosos del Poder Judicial (Redam), el proveedor debe presentar lo siguiente: (i) la comunicación al juzgado correspondiente acreditando la cancelación respectiva de su deuda, la cual tiene carácter de declaración jurada, sujetándose al principio de presunción de veracidad o, en su defecto, (ii) la autorización de descuento del monto de la pensión mensual en el proceso de alimentos, adjuntado su sentencia y la información que la entidad solicite para realizar el descuento."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-39-inc-3",
+      "label": "Párrafo 39.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "39.3. Para efectos de la aplicación del impedimento Tipo 3.C del inciso 3 del numeral 30.1 del artículo 30 de la Ley, se considera como órganos de administración los siguientes: gerente general, directorio, administradores, junta directiva, junta de administración, consejo de administración, consejo universitario o consejo directivo, o el órgano equivalente inscrito ante autoridad competente en el país de origen, en el caso de personas jurídicas extranjeras."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-39-inc-4",
+      "label": "Párrafo 39.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "39.4. Para los casos de excepción de las causales de impedimento debido a parentesco, establecido en el inciso 2 del numeral 30.1 del artículo 30 de la Ley, el proveedor, al registrarse como participante, presenta una declaración jurada de desafectación del impedimento, e incluye como requisito adicional de admisión de su oferta la acreditación documental de su condición de desafectación. En la oportunidad de la suscripción del contrato, actualiza la declaración jurada de desafectación con la acreditación documental correspondiente."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

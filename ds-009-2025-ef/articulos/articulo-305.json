@@ -1,0 +1,53 @@
+{
+  "id": "art-305",
+  "label": "Artículo 305",
+  "heading": {
+    "text": "Efectos de la interposición",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-305-inc-1",
+      "label": "Párrafo 305.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "305.1. La interposición del recurso de apelación suspende el procedimiento de selección. Si el procedimiento de selección fue convocado según relación de ítems, la suspensión afecta únicamente al ítem impugnado."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-305-inc-2",
+      "label": "Párrafo 305.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "305.2. La interposición del recurso de apelación no suspende la incorporación de proveedores a los Catálogos Electrónicos de Acuerdo Marco ni la extensión de vigencia de dichos catálogos."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-305-inc-3",
+      "label": "Párrafo 305.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "305.3. La entidad contratante o el TCP, según corresponda, informa de la interposición del recurso de apelación a través de su registro en la Pladicop, hasta el día hábil siguiente de su interposición."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

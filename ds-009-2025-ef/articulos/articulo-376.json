@@ -1,0 +1,75 @@
+{
+  "id": "art-376",
+  "label": "Artículo 376",
+  "heading": {
+    "text": "Recurso de reconsideración",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-376-inc-1",
+      "label": "Párrafo 376.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "376.1. Contra lo resuelto en un procedimiento sancionador puede interponerse recurso de reconsideración dentro de un plazo máximo de quince días hábiles de haber sido notificada con la resolución de sanción, el mismo que es conocido por la unidad de organización del OECE a cargo de la fase sancionadora."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-376-inc-2",
+      "label": "Párrafo 376.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "376.2. Como requisito de admisibilidad del recurso de reconsideración se acompaña una garantía equivalente a 0.5 UIT, la que cumple con los requisitos previstos para las garantías contractuales reguladas en la Ley; asimismo, puede consistir en un depósito en cuenta bancaria del OECE. De no presentarse este requisito de admisibilidad, la mesa de partes de OECE o las oficinas desconcentradas del OECE otorgan al impugnante el plazo máximo de dos días hábiles para su subsanación. Transcurrido dicho plazo sin que se produzca dicha subsanación, el recurso de reconsideración se considera automáticamente como no presentado, sin necesidad de pronunciamiento alguno, y los recaudos se ponen a disposición del impugnante para que los recabe en la mesa de partes del OECE o las oficinas desconcentradas del OECE."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "376.2. Como requisito de admisibilidad del recurso de reconsideración se acompaña una garantía equivalente a 0.5 UIT, la que cumple con los requisitos previstos para las garantías contractuales reguladas en la Ley; asimismo, puede consistir en un depósito en cuenta bancaria del OECE. De no presentarse este requisito de admisibilidad, la mesa de partes única del OECE otorga al impugnante el plazo máximo de dos días hábiles para su subsanación. Transcurrido dicho plazo sin que se produzca dicha subsanación, el recurso de reconsideración se considera automáticamente como no presentado, sin necesidad de pronunciamiento alguno, y los recaudos se ponen a disposición del impugnante para que los recabe en la mesa de partes única del OECE."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-376-inc-3",
+      "label": "Párrafo 376.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "376.3. Cuando se declare fundado, en todo o en parte, el recurso de reconsideración o se declare nulo el procedimiento administrativo sancionador, se devuelve la garantía presentada. De declararse infundado o improcedente el recurso, se ejecuta la garantía."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-376-inc-4",
+      "label": "Párrafo 376.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "376.4. La unidad de organización a cargo de la fase sancionadora resuelve dentro del plazo de quince días hábiles, de presentado sin observaciones o subsanado el recurso de reconsideración, conforme lo establecido en la LPAG."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

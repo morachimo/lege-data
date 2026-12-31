@@ -1,0 +1,58 @@
+{
+  "id": "art-63",
+  "label": "Artículo 63",
+  "heading": {
+    "text": "Requisitos para convocar un procedimiento de selección",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-63-inc-1",
+      "label": "Párrafo 63.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "63.1. Para convocar un procedimiento de selección se debe contar con el expediente de contratación aprobado y las bases del procedimiento de selección elaboradas por los evaluadores o la DEC, según corresponda."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-63-inc-2",
+      "label": "Párrafo 63.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "63.2. La fase de selección inicia con la publicación en la Pladicop del aviso de convocatoria del procedimiento de selección, el cual contiene lo siguiente:",
+            "a) Identificación de la entidad contratante.",
+            "b) Identificación del procedimiento de selección y su objeto.",
+            "c) Cronograma del procedimiento de selección.",
+            "d) Indicación de los instrumentos internacionales bajo cuyos alcances se encuentra cubierto el procedimiento de selección.",
+            "e) Bases del procedimiento de selección, las cuales incluyen el requerimiento."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-63-inc-3",
+      "label": "Párrafo 63.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "63.3. Las entidades contratantes pueden utilizar otros medios para que los proveedores conozcan la convocatoria del procedimiento de selección."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

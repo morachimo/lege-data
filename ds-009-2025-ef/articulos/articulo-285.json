@@ -1,0 +1,36 @@
+{
+  "id": "art-285",
+  "label": "Artículo 285",
+  "heading": {
+    "text": "Cláusulas obligatorias en contratos de contingencia",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2025-04-22",
+      "norm": "original",
+      "text": [
+        "Los contratos de contingencia cuentan con las siguientes cláusulas:",
+        "a) Condición o evento futuro que activa la ejecución del contrato.",
+        "b) Condiciones de ampliación de plazo, en caso se utilice la modalidad de pago por disponibilidad.",
+        "c) Mecanismos de activación (protocolo), control, seguimiento y evaluación de la ejecución contractual, en base a la propuesta ganadora.",
+        "d) Causales de terminación anticipada del contrato, en el caso de usar el pago por disponibilidad, se debe señalar como una de las causales la verificación por parte de la entidad de que el contratista incumple con mantener la rotación, stock o capacidad de respuesta, según corresponda al objeto contractual."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2026-01-14",
+      "norm": "ds-001-2026-ef",
+      "text": [
+        "El requerimiento que conlleve a la suscripción de un contrato de contingencia incluye lo siguiente:",
+        "a) Condición o evento futuro que activa la ejecución del contrato.",
+        "b) Condiciones de ampliación del plazo de vigencia del contrato, en caso se utilice la modalidad de pago por disponibilidad o mixto.",
+        "c) Mecanismos de activación (protocolo), control, seguimiento y evaluación de la ejecución contractual, en base a la propuesta ganadora.",
+        "d) En caso de usar el pago por disponibilidad, se debe establecer que, ante la verificación por parte de la entidad contratante de que el contratista incumple con mantener la rotación, stock o capacidad de respuesta, según corresponda al objeto contractual, puede resolver el contrato por incumplimiento."
+      ],
+      "checked": "2026-12-31",
+      "heading": "Contenido del requerimiento para los contratos de contingencia"
+    }
+  ]
+}

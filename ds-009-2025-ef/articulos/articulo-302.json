@@ -1,0 +1,53 @@
+{
+  "id": "art-302",
+  "label": "Artículo 302",
+  "heading": {
+    "text": "Competencia",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-302-inc-1",
+      "label": "Párrafo 302.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "302.1. Los recursos de apelación son conocidos y resueltos por el TCP y por la autoridad de la gestión administrativa, según corresponda. En el caso de la autoridad de gestión administrativa esta facultad es indelegable."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-302-inc-2",
+      "label": "Párrafo 302.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "302.2. En los procedimientos de selección competitivos según relación de ítems, incluso los derivados de aquellos declarados desiertos, la cuantía total del procedimiento de selección original determina la autoridad ante la que se presenta el recurso de apelación."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-302-inc-3",
+      "label": "Párrafo 302.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "302.3. Con independencia de la cuantía del procedimiento de selección competitivo, la declaración de nulidad de oficio o la cancelación del procedimiento son impugnadas ante el TCP."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

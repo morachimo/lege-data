@@ -1,0 +1,41 @@
+{
+  "id": "art-246",
+  "label": "Artículo 246",
+  "heading": {
+    "text": "Proceso de contratación mediante acuerdo marco",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-246-inc-1",
+      "label": "Párrafo 246.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "246.1. El proceso de contratación mediante acuerdo marco está conformado por dos etapas:",
+            "a) La fase de selección de proveedores: En esta etapa se seleccionan al menos seis proveedores que conforman el acuerdo marco, por determinado periodo de tiempo. Puede suscribirse el acuerdo marco con al menos tres proveedores siempre que la DEC sustente, por condiciones de mercado, la imposibilidad de contar con seis proveedores.",
+            "b) La fase de adjudicación contractual: En esta etapa se adjudican los contratos entre los proveedores seleccionados o con todos ellos, de acuerdo con las condiciones previstas en el acuerdo marco."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-246-inc-2",
+      "label": "Párrafo 246.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "246.2. La DGA, mediante directiva, establece las disposiciones y condiciones específicas para el proceso de contratación mediante acuerdo marco."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

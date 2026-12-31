@@ -1,0 +1,61 @@
+{
+  "id": "art-15",
+  "label": "Artículo 15",
+  "heading": {
+    "text": "Compradores Públicos",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-15-inc-1",
+      "label": "Párrafo 15.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "15.1. Los compradores públicos son los funcionarios y servidores de la DEC que intervienen en el proceso de contratación de bienes, servicios y obras."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "15.1. Los compradores públicos son los funcionarios y servidores de la DEC que intervienen en el proceso de contratación de bienes, servicios y obras. Deben encontrarse certificados conforme a la Directiva que emita el OECE."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-15-inc-2",
+      "label": "Párrafo 15.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "15.2. Los compradores públicos forman parte de los responsables de la cadena de abastecimiento público, y se encuentran sujetos a las disposiciones que emita la DGA para su profesionalización, y la Autoridad Nacional del Servicio Civil en el marco de sus competencias, según lo dispuesto en la Octava Disposición Complementaria Final de la Ley."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-15-inc-3",
+      "label": "Párrafo 15.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "15.3. El OECE aprueba los lineamientos de conducta de los compradores públicos para el desarrollo de los procesos de contratación, entre otros aspectos que coadyuven a la prevención y la gestión oportuna de conflictos de interés y/o potenciales conflictos de interés, así como a la transparencia e imparcialidad de los compradores públicos."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

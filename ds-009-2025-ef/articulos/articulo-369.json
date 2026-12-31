@@ -1,0 +1,53 @@
+{
+  "id": "art-369",
+  "label": "Artículo 369",
+  "heading": {
+    "text": "Caducidad",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-369-inc-1",
+      "label": "Párrafo 369.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "369.1. El procedimiento sancionador no puede exceder el plazo de nueve meses, contado desde el día siguiente de la notificación de su inicio al administrado, transcurrido el cual, el TCP declara la caducidad de oficio y procede al archivo del expediente sancionador. Este plazo puede ser ampliado de manera excepcional, como máximo por tres meses, debiendo emitir una resolución debidamente sustentada, justificando la ampliación del plazo, previo a su vencimiento. El administrado se encuentra facultado para solicitar la caducidad administrativa del procedimiento en caso el TCP no la haya declarado de oficio. Si es alegada por el administrado, se resuelve sin necesidad de medio probatorio o actuación adicional, a partir de la sola constatación del plazo cumplido."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-369-inc-2",
+      "label": "Párrafo 369.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "369.2. En caso el inicio del procedimiento sancionador se haya notificado a dos o más administrados, el plazo de caducidad se cuenta desde el día siguiente de la fecha de la última notificación de inicio."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-369-inc-3",
+      "label": "Párrafo 369.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "369.3. La conclusión del procedimiento sancionador por caducidad da lugar al inicio de un nuevo procedimiento sancionador, siempre que la potestad sancionadora no hubiera prescrito."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "art-40",
+  "label": "Artículo 40",
+  "heading": {
+    "text": "Supuestos de inaplicación temporal de impedimentos por riesgo de desabastecimiento",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-40-inc-1",
+      "label": "Párrafo 40.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "40.1. La entidad contratante puede inaplicar temporalmente el impedimento para contratar con un proveedor conforme al numeral 30.2 del artículo 30 de la Ley, cuando exista el riesgo de desabastecimiento debidamente sustentado por la DEC."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-40-inc-2",
+      "label": "Párrafo 40.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "40.2. Para acreditar esta inaplicación temporal del impedimento se debe tener en cuenta lo siguiente:",
+            "a) La DEC sustenta que en la estrategia de contratación se ha verificado que el proveedor es el único con habilitación legal o con capacidad de brindar el servicio o con capacidad para proveer bienes en el momento de la contratación.",
+            "b) Que exista un riesgo de desabastecimiento de servicios públicos esenciales a cargo de la entidad contratante, o cuyo desabastecimiento ponga en peligro la salud, la vida o la integridad de las personas o el medio ambiente."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-40-inc-3",
+      "label": "Párrafo 40.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "40.3. La inaplicación del impedimento es sustentada por la entidad contratante previo a la aprobación del procedimiento de selección no competitivo por causal de desabastecimiento inminente o proveedor único, siempre que se cumplan las demás condiciones establecidas en los artículos 101, 102 y 103, según corresponda."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-40-inc-4",
+      "label": "Párrafo 40.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "40.4. Asimismo, la entidad contratante puede inaplicar temporalmente el impedimento para contratar al contratista en caso requiera realizar una contratación complementaria, bajo las mismas condiciones del numeral 40.2."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "40.4. Asimismo, la entidad contratante puede inaplicar temporalmente el impedimento para contratar al contratista en caso requiera realizar una contratación complementaria, bajo las mismas condiciones previstas en el literal b) del numeral 40.2."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-40-inc-5",
+      "label": "Párrafo 40.5",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "40.5. La entidad contratante publica en la Pladicop el informe de evaluación y el contrato suscrito."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

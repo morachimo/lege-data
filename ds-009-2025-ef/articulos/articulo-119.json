@@ -1,0 +1,53 @@
+{
+  "id": "art-119",
+  "label": "Artículo 119",
+  "heading": {
+    "text": "Penalidades",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-119-inc-1",
+      "label": "Párrafo 119.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "119.1. El contrato establece la penalidad por mora y otras penalidades aplicables al contratista ante el incumplimiento injustificado de sus obligaciones contractuales."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-119-inc-2",
+      "label": "Párrafo 119.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "119.2. La suma de la aplicación de las penalidades por mora y de otras penalidades no debe exceder el 10% del monto vigente del contrato o, de ser el caso, del ítem correspondiente."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-119-inc-3",
+      "label": "Párrafo 119.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "119.3. Estas penalidades se deducen de los pagos a cuenta, pagos parciales o del pago o liquidación final, según corresponda; o si fuera necesario, se descuenta del monto resultante de la ejecución de la garantía de fiel cumplimiento."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

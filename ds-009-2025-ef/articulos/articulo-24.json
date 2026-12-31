@@ -1,0 +1,22 @@
+{
+  "id": "art-24",
+  "label": "Artículo 24",
+  "heading": {
+    "text": "Excepciones",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2025-04-22",
+      "norm": "original",
+      "text": [
+        "No requieren inscribirse como proveedores en el RNP:",
+        "a) Las entidades contratantes comprendidas en el numeral 3.2 del artículo 3 de la Ley.",
+        "b) Los patrimonios autónomos para celebrar contratos sobre bienes y servicios; tales como sociedad conyugal, sucesión indivisa, masa hereditaria, fondo de garantía, fondos de inversión, entre otros conforme a la ley de la materia.",
+        "c) Aquellos proveedores cuyas contrataciones sean por montos iguales o menores a 1 UIT."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

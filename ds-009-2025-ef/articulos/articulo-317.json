@@ -1,0 +1,39 @@
+{
+  "id": "art-317",
+  "label": "Artículo 317",
+  "heading": {
+    "text": "Agotamiento de la vía administrativa",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-317-inc-1",
+      "label": "Párrafo 317.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "317.1. La resolución que resuelve el recurso de apelación o la denegatoria ficta, por no resolver ni notificar su pronunciamiento dentro del plazo respectivo, agotan la vía administrativa, por lo que no cabe interponer recurso administrativo alguno."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-317-inc-2",
+      "label": "Párrafo 317.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "317.2. La interposición de la acción contencioso-administrativa cabe únicamente contra la resolución o denegatoria ficta, que agotan la vía administrativa, y no suspende lo resuelto por la entidad contratante o por el TCP. Dicha acción se interpone dentro del plazo de la ley de la materia."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

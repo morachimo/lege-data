@@ -1,0 +1,67 @@
+{
+  "id": "art-148",
+  "label": "Artículo 148",
+  "heading": {
+    "text": "Diseño de la operación y/o mantenimiento",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-148-inc-1",
+      "label": "Párrafo 148.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "148.1. El diseño de operación y/o mantenimiento contiene como mínimo las actividades, la periodicidad, el cronograma, los costos de la operación y/o mantenimiento a efectos de alcanzar el nivel de servicio o estándar de calidad correspondiente."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-148-inc-2",
+      "label": "Párrafo 148.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "148.2. En el caso de los sistemas de entrega de obras en los que se incluya las actividades de operación y/o mantenimiento, el diseño referido en el literal d) del artículo 129 es elaborado y presentado por el contratista antes de la recepción total de la obra para su aprobación por parte de la entidad contratante. En los casos en que no se incluyan actividades de operación y/o mantenimiento, se aplican los sistemas de entrega previstos en los literales d) o e) del artículo 129."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-148-inc-3",
+      "label": "Párrafo 148.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "148.3. En el caso de contrataciones que incluyan el mantenimiento vial, el diseño de operación y/o mantenimiento equivale al plan de gestión vial."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-148-inc-4",
+      "label": "Párrafo 148.4",
+      "versions": [
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "148.4. En el caso de la elaboración del diseño de operación y mantenimiento correspondiente al Plan de Gestión Vial, la entidad contratante tiene un plazo máximo de veinte días hábiles contabilizados desde el día siguiente de la presentación del contratista para remitir su conformidad u observar el plan entregado. El contratista dispone de un plazo máximo de veinte días contabilizados desde el día siguiente de notificado para subsanar lo observado por la entidad contratante."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

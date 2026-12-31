@@ -1,0 +1,19 @@
+{
+  "id": "art-258",
+  "label": "Artículo 258",
+  "heading": {
+    "text": "Interoperabilidad de la Pladicop",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2025-04-22",
+      "norm": "original",
+      "text": [
+        "El Reniec, la Sunat, la Sunarp, el Indecopi, la SBS, el Poder Judicial, la PNP, y la CGR, u otras entidades, brindan y facilitan la interoperabilidad de la información que requieran los responsables de las herramientas digitales que forman parte de la Pladicop para su funcionamiento y mejora continua, incluyendo aquella que requiera el RNP a efectos que pueda verificar la información declarada por los proveedores, salvaguardando las reservas o excepciones previstas por ley. Las precitadas entidades publican y consumen servicios de información por medio de la PNI, conforme a la normativa de la materia"
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

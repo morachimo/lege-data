@@ -1,0 +1,39 @@
+{
+  "id": "art-13",
+  "label": "Artículo 13",
+  "heading": {
+    "text": "Registro de entidades contratantes",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-13-inc-1",
+      "label": "Párrafo 13.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "13.1. Las entidades contratantes señaladas en el artículo 3 de la Ley se registran en el REC que administra el OECE, conforme a la directiva que éste emita."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-13-inc-2",
+      "label": "Párrafo 13.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "13.2. Para la inclusión en el REC las entidades contratantes señaladas en el literal l) del numeral 3.2 del artículo 3 de la Ley, acreditan contar con una DEC propia dentro de su estructura organizacional."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "art-72",
+  "label": "Artículo 72",
+  "heading": {
+    "text": "Requisitos de calificación",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-72-inc-1",
+      "label": "Párrafo 72.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "72.1. Los requisitos de calificación permiten determinar si los postores cuentan con las capacidades y aptitudes para ejecutar el contrato. Los requisitos de calificación son establecidos en la estrategia de contratación y su cumplimiento es acreditado conforme indiquen las bases."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-72-inc-2",
+      "label": "Párrafo 72.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "72.2. Los evaluadores revisan los requisitos de calificación de las ofertas que sean admitidas."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "72.2. Los evaluadores revisan los requisitos de calificación de las ofertas que sean admitidas. En el caso de procedimientos de selección evaluados por jurados, los requisitos de calificación son revisados por la DEC, para lo cual puede solicitar opinión a los miembros del jurado."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-72-inc-3",
+      "label": "Párrafo 72.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "72.3. Los requisitos de calificación son de cinco tipos:",
+            "a) Capacidad legal: encontrarse apto para ejecutar la actividad económica materia de contratación, para lo cual se debe contar con las habilitaciones que corresponda conforme a la normativa que regule el objeto contractual.",
+            "b) Capacidad técnica y profesional: comprende la experiencia y calificaciones del personal clave, así como el equipamiento estratégico y/o infraestructura estratégica del proveedor necesario para la ejecución del contrato. En el caso de obras y consultoría de obras, la experiencia del personal clave corresponde a la especialidad y subespecialidad acorde al artículo 157. Asimismo, tratándose de obras y consultoría de obras, la capacidad técnica y profesional es verificada por la DEC para la suscripción del contrato de acuerdo al literal g) del numeral 88.1 del artículo 88, siempre que no se trate de un procedimiento con precalificación o no se hayan elegido factores de evaluación como la experiencia específica adicional o la formación adicional del personal clave, conforme a lo establecido en las bases estándar del procedimiento de selección.",
+            "c) Experiencia del postor en la especialidad: referida a la destreza adquirida por el postor en el desempeño de las labores consideradas iguales o similares al objeto de contratación. En el caso de obras y consultoría de obras, dicha experiencia corresponde a la acreditada en la especialidad y subespecialidad conforme a lo dispuesto en el artículo 157.",
+            "Las personas jurídicas resultantes de un proceso de reorganización societaria no pueden acreditar como experiencia del postor en la especialidad que le hubiesen transmitido como parte de dicha reorganización las personas jurídicas sancionadas con inhabilitación vigente o definitiva.",
+            "En el caso de consorcios, solo se considera la experiencia de aquellos integrantes que ejecutan conjuntamente el objeto del contrato.",
+            "d) Condiciones de participación en consorcio: número máximo de consorciados en función a la naturaleza de la prestación, porcentaje mínimo de participación de cada consorciado y/o que el integrante del consorcio que acredite mayor experiencia cumpla con un determinado porcentaje de participación.",
+            "e) Capacidad económica: condición obtenida a partir de la evaluación de los antecedentes financieros que demuestre que se encuentra posibilitado para cumplir con las obligaciones contractuales. Solo se aplica en procedimientos de selección con etapa de precalificación. Se sustenta con el volumen de ventas, estados financieros auditados u otros que establezcan las bases estándar."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-72-inc-4",
+      "label": "Párrafo 72.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "72.4. Las bases estándar determinan los tipos de requisitos de calificación a considerar dependiendo de la modalidad del procedimiento de selección."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

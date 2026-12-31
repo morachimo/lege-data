@@ -1,0 +1,23 @@
+{
+  "id": "art-81",
+  "label": "Artículo 81",
+  "heading": {
+    "text": "Criterios en caso de empate",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2025-04-22",
+      "norm": "original",
+      "text": [
+        "Cuando dos o más ofertas empaten, el otorgamiento de la buena pro se efectúa observando los siguientes criterios, en el siguiente orden de prelación:",
+        "a) La buena pro se otorga al postor que haya obtenido el mejor puntaje técnico.",
+        "b) La buena pro se otorga al postor que sea microempresa o pequeña empresa integrada por personas con discapacidad o a un consorcio conformado en su totalidad por estas empresas, siempre que acredite tener tales condiciones de acuerdo con la normativa de la materia.",
+        "c) La buena pro se otorga al postor que sea microempresa o pequeña empresa o a un consorcio conformado en su totalidad por éstas, siempre que estén debidamente acreditadas de acuerdo con la normativa de la materia.",
+        "d) A través de sorteo."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

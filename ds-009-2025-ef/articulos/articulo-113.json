@@ -1,0 +1,69 @@
+{
+  "id": "art-113",
+  "label": "Artículo 113",
+  "heading": {
+    "text": "Tipos de garantías contractuales",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-113-inc-1",
+      "label": "Párrafo 113.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "113.1. Garantía de fiel cumplimiento: El postor ganador entrega a la entidad contratante, como requisito indispensable para perfeccionar el contrato, una garantía de fiel cumplimiento por una suma equivalente al 10% del monto del contrato original, que puede ser: (i) fideicomiso, (ii) carta fianza financiera, (iii) contrato de seguro o (iv) retención de pago, conforme lo señalado en los artículos 114,115, 116 y los numerales 61.4 y 61.5 del artículo 61 de la Ley."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "113.1. Garantía de fiel cumplimiento: El postor ganador entrega a la entidad contratante, como requisito indispensable para perfeccionar el contrato, una garantía de fiel cumplimiento por una suma equivalente al 10% del monto del contrato original, que puede ser: (i) fideicomiso, (ii) carta fianza financiera, (iii) contrato de seguro o (iv) retención de pago, conforme lo señalado en los artículos 114,115, 116 del Reglamento y los numerales 61.4 y 61.5 del artículo 61 de la Ley."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-113-inc-2",
+      "label": "Párrafo 113.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "113.2. Garantía de fiel cumplimiento por prestaciones accesorias: En las contrataciones que conllevan la ejecución de prestaciones accesorias, tales como mantenimiento, reparación o actividades afines, se entrega una garantía adicional por una suma equivalente al 10% del monto contractual de la prestación accesoria, la cual puede ser: i) carta fianza financiera, ii) retención de pago o iii) contrato de seguro. Esta garantía es renovada periódicamente hasta la conformidad de las obligaciones garantizadas."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-113-inc-3",
+      "label": "Párrafo 113.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "113.3. Garantía por adelantos directos: La entidad contratante sólo puede entregar los adelantos directos contemplados en los artículos 137 y 179 del Reglamento cuando estos se garanticen por idéntico monto, sin excepción, que puede ser: (i) fideicomiso, (ii) carta fianza financiera o (iii) contrato de seguro. La garantía tiene un plazo mínimo de vigencia de tres meses, renovable por un plazo idéntico hasta la amortización total del adelanto otorgado, salvo que el plazo de ejecución contractual sea menor, en cuyo caso pueden ser emitidas con una vigencia menor, siempre que cubran la fecha prevista para la amortización total del adelanto otorgado. Dicha garantía puede reducirse a solicitud del contratista hasta el monto pendiente de amortizar."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "113.3. Garantía por adelantos: La entidad contratante sólo puede entregar los adelantos contemplados en los artículos 137, 178 y 179 del Reglamento cuando estos se garanticen por idéntico monto, sin excepción, que puede ser: (i) fideicomiso, (ii) carta fianza financiera o (iii) contrato de seguro. La garantía tiene un plazo mínimo de vigencia de tres meses, renovable por un plazo idéntico hasta la amortización total del adelanto otorgado, salvo que el plazo de ejecución contractual sea menor, en cuyo caso pueden ser emitidas con una vigencia menor, siempre que cubran la fecha prevista para la amortización total del adelanto otorgado. Dicha garantía puede reducirse a solicitud del contratista hasta el monto pendiente de amortizar."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

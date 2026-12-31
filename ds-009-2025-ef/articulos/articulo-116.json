@@ -1,0 +1,98 @@
+{
+  "id": "art-116",
+  "label": "Artículo 116",
+  "heading": {
+    "text": "Fideicomiso como garantía de fiel cumplimiento",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-116-inc-1",
+      "label": "Párrafo 116.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "116.1. En los contratos en los que se constituya un fideicomiso como garantía de fiel cumplimiento del contrato, el postor presenta junto con los requisitos para el perfeccionamiento del contrato una declaración jurada comprometiéndose a presentar dicha garantía en un plazo no mayor a veinte días hábiles contabilizados desde el día siguiente de perfeccionado el contrato. Si pese al plazo otorgado, el contratista no cumpliese con presentar la garantía, la entidad contratante puede otorgar al contratista un plazo adicional de hasta diez días hábiles, previa solicitud. No procede ningún pago o valorización del contrato previo a la constitución del fideicomiso. En caso de incumplimiento el contrato queda resuelto de pleno derecho."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-116-inc-2",
+      "label": "Párrafo 116.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "116.2. El contratista tiene a su cargo todos los trámites para la estructuración y pago de las comisiones y/o gastos asociados al fideicomiso como una obligación contractual."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-116-inc-3",
+      "label": "Párrafo 116.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "116.3. La entidad contratante solo suscribe los contratos de fideicomiso elaboradas por empresas de servicios fiduciarios y/o entidades financieras autorizadas a brindar servicios fiduciarios supervisadas por la SBS. El patrimonio fideicometido en garantía está conformado por activos líquidos o flujos dinerarios."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-116-inc-4",
+      "label": "Párrafo 116.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "116.4. El contrato de fideicomiso como garantía de fiel cumplimiento, cumple como mínimo con los siguientes requisitos:",
+            "a) El fideicomitente es el contratista.",
+            "b) El fideicomisario es la entidad contratante.",
+            "c) La institución fiduciaria está obligada a entregar el monto dinerario a la entidad contratante ante el incumplimiento del contratista, de manera incondicional e irrevocable al solo requerimiento de la entidad contratante."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-116-inc-5",
+      "label": "Párrafo 116.5",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "116.5. El contratista puede optar por constituir un único fideicomiso para administrar garantías de fiel cumplimiento de varios contratos con la misma entidad contratante, de ser el caso."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-116-inc-6",
+      "label": "Párrafo 116.6",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "116.6. En el caso que el contratista hubiera presentado un fideicomiso como garantía de fiel cumplimiento, puede solicitar a la entidad contratante su reemplazo por una carta fianza, en cualquier momento de la ejecución contractual, debiendo asumir los gastos y gestiones necesarios para dicho cambio, sin que esto genere responsabilidades adicionales para la entidad contratante."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

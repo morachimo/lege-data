@@ -1,0 +1,42 @@
+{
+  "id": "art-199",
+  "label": "Artículo 199",
+  "heading": {
+    "text": "Procedimiento de ampliación de plazo en consultoría de obras",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-199-inc-1",
+      "label": "Párrafo 199.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "199.1. En el caso de consultoría de obras, se sigue el siguiente procedimiento:",
+            "a) El contratista solicita la ampliación de plazo dentro de los diez días hábiles siguientes a la notificación de la aprobación de la prestación adicional o de finalizado el hecho generador del atraso o paralización. Dentro de dicho plazo, el contratista puede pedir una prórroga de hasta diez días hábiles adicionales para presentar la solicitud de ampliación de plazo. Las solicitudes extemporáneas de ampliación de plazo se tienen por no presentadas.",
+            "b) La autoridad de la gestión administrativa resuelve dicha solicitud y notifica su decisión al contratista dentro de los doce días hábiles, contabilizados desde el día siguiente de recibida la solicitud. De no existir pronunciamiento, se tiene por aprobada.",
+            "c) La ampliación de plazo da lugar al pago según la tarifa contratada, o en el caso que se haya optado por otra modalidad de pago, se reconoce el gasto general y el costo directo debidamente acreditado, además de la utilidad del rubro correspondiente."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-199-inc-2",
+      "label": "Párrafo 199.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "199.2. En el caso de contratos de supervisión de obras, en el mismo acto resolutivo que aprueba la ampliación de plazo de la obra, puede ampliarse el plazo de la supervisión."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

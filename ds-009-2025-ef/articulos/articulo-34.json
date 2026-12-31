@@ -1,0 +1,55 @@
+{
+  "id": "art-34",
+  "label": "Artículo 34",
+  "heading": {
+    "text": "Retiro definitivo del RNP",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-34-inc-1",
+      "label": "Párrafo 34.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "34.1. El retiro definitivo del RNP extingue la inscripción del proveedor en el RNP y puede ser a solicitud del proveedor, o de oficio cuando el OECE advierta alguna de las siguientes causales:",
+            "a) Muerte o extinción del proveedor.",
+            "b) Por haber sido sancionado con inhabilitación definitiva, conforme al artículo 91 de la Ley, mediante resolución firme."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-34-inc-2",
+      "label": "Párrafo 34.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "34.2. Un tercero puede solicitar el retiro definitivo del RNP de un proveedor por las mismas causales previstas en los literales del numeral anterior."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-34-inc-3",
+      "label": "Párrafo 34.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "34.3. En los casos de retiro definitivo a solicitud, el proveedor puede volver a incorporase al RNP a través del procedimiento de reinscripción."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

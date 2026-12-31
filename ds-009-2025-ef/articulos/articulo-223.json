@@ -1,0 +1,27 @@
+{
+  "id": "art-223",
+  "label": "Artículo 223",
+  "heading": {
+    "text": "Aseguramiento de calidad",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2025-04-22",
+      "norm": "original",
+      "text": [
+        "La contratación del servicio de supervisión para el aseguramiento de la calidad y de la seguridad, salud ocupacional y medio ambiente en la ejecución del proyecto se encuentra a cargo de la entidad contratante y se efectúa mediante el modelo de contratos estandarizados de ingeniería y construcción de uso internacional elegido."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2026-01-14",
+      "norm": "ds-001-2026-ef",
+      "text": [
+        "La contratación del servicio de supervisión para el aseguramiento de la calidad y de la seguridad, salud ocupacional y medio ambiente en la ejecución del proyecto se encuentra a cargo de la entidad contratante y se efectúa mediante el modelo de contrato estandarizado de ingeniería y construcción de uso internacional elegido. El proveedor de estos servicios de supervisión debe estar inscrito en el registro de proveedores de servicios del RNP."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "art-9",
+  "label": "Artículo 9",
+  "heading": {
+    "text": "Asistencia técnica y orientación brindada por el OECE",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-9-inc-1",
+      "label": "Párrafo 9.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "9.1. La asistencia técnica y orientación brindadas por el OECE tienen como objetivo brindar a la entidad contratante asistida acciones de coordinación y retroalimentación que le permita cumplir la normativa aplicable y adoptar buenas prácticas en sus procesos de contratación; asimismo, pueden incluir el acompañamiento permanente de los procesos de contratación priorizados."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-9-inc-2",
+      "label": "Párrafo 9.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "9.2. La autoridad de la gestión administrativa de la entidad contratante asistida es responsable de brindar las facilidades necesarias para el cumplimiento de los objetivos de ésta."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-9-inc-3",
+      "label": "Párrafo 9.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "9.3. Las entidades contratantes pueden solicitar al OECE asistencia técnica respecto a uno o más procesos de contratación específicos de carácter estratégico y prioritario. Mediante directiva del OECE se establecen los requisitos y las condiciones para la aprobación de esta solicitud."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-9-inc-4",
+      "label": "Párrafo 9.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "9.4. La asistencia técnica no implica responsabilidad administrativa, civil y/o penal del OECE en los actos que se realicen en los procesos de contratación ni sustituye el cumplimiento de las funciones y responsabilidades de la entidad contratante."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

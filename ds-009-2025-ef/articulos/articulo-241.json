@@ -1,0 +1,53 @@
+{
+  "id": "art-241",
+  "label": "Artículo 241",
+  "heading": {
+    "text": "Compra Corporativa Obligatoria",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-241-inc-1",
+      "label": "Párrafo 241.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "241.1. La DGA aprueba mediante resolución directoral la Compra Corporativa Obligatoria, en la cual establece los bienes y servicios en general a contratar, así como las entidades contratantes, pudiendo recibir propuestas de Perú Compras."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-241-inc-2",
+      "label": "Párrafo 241.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "241.2. Perú Compras, mediante directiva, emite las disposiciones que regulan los procedimientos y plazos para la gestión de las compras corporativas obligatorias, que incluye como mínimo la determinación del contenido, cantidad y oportunidad de remisión de la información de las entidades contratantes."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-241-inc-3",
+      "label": "Párrafo 241.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "241.3. Perú Compras desarrolla el proceso de contratación con las entidades contratantes que cumplen con remitir su requerimiento, certificación y/o previsión presupuestal e información en la oportunidad requerida. Las entidades omisas son excluidas del proceso, bajo responsabilidad."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "disposicion-complementaria-transitoria-19",
+  "label": "Decimonovena disposición complementaria transitoria",
+  "heading": {
+    "text": "Notificación de actos administrativos del RNP y de cobranza coactiva",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2025-04-22",
+      "norm": "original",
+      "text": [
+        "En tanto se implemente la notificación de los actos administrativos del RNP y de cobranza coactiva con los mecanismos de alerta previstos en la Ley Nº 31736, Ley que regula la notificación administrativa mediante casilla electrónica, esta se efectúa utilizando la casilla electrónica que tiene asignado cada proveedor inscrito en el RNP."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2026-01-14",
+      "norm": "ds-001-2026-ef",
+      "text": [
+        "En tanto se implemente la notificación de los actos administrativos del TCP, de la Dirección del Registro de Instituciones Arbitrales y Centros de Administración de Juntas de Prevención y Resolución de Disputas del OECE, RNP, y de cobranza coactiva con los mecanismos de alerta previstos en la Ley Nº 31736, Ley que regula la notificación administrativa mediante casilla electrónica, en los procedimientos que se siguen con proveedores, la citada notificación se efectúa utilizando la casilla electrónica que tiene asignada a cada uno de ellos en el RNP."
+      ],
+      "checked": "2026-12-31",
+      "heading": "Notificación de actos administrativos del TCP, de la Dirección del Registro de Instituciones Arbitrales y Centros de Administración de Juntas de Prevención y Resolución de Disputas del OECE, RNP, y de cobranza coactiva"
+    }
+  ]
+}

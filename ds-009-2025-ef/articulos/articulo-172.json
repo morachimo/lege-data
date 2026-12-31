@@ -1,0 +1,53 @@
+{
+  "id": "art-172",
+  "label": "Artículo 172",
+  "heading": {
+    "text": "Jefe de elaboración del expediente técnico",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-172-inc-1",
+      "label": "Párrafo 172.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "172.1. En caso un contratista se encuentre a cargo de la elaboración del expediente técnico, éste designa a un jefe de elaboración del expediente técnico, quien es el responsable técnico de su elaboración."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-172-inc-2",
+      "label": "Párrafo 172.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "172.2. El jefe de elaboración del expediente técnico es un profesional colegiado, habilitado y especializado designado por el contratista consultor de obra, quien es ingeniero o arquitecto, según el objeto de la obra. En la estrategia de contratación se determina el tiempo de experiencia en la especialidad y subespecialidad que debe acreditar en función de la envergadura y complejidad de este."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-172-inc-3",
+      "label": "Párrafo 172.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "172.3. En caso la entidad contratante elabore directamente el expediente técnico, el responsable de la elaboración, aprobación y/o conformidad de la elaboración de expedientes técnicos hace las veces de jefe de elaboración del expediente técnico."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

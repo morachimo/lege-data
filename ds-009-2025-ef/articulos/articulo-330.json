@@ -1,0 +1,53 @@
+{
+  "id": "art-330",
+  "label": "Artículo 330",
+  "heading": {
+    "text": "Conciliación",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-330-inc-1",
+      "label": "Párrafo 330.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "330.1. Son conciliables las controversias sobre indemnización por daños y perjuicios surgidas durante la ejecución contractual, prestaciones accesorias, vicios ocultos y otras obligaciones que se deben cumplir con posterioridad a la culminación de la ejecución de la prestación principal del contrato, en adición a las señaladas en el numeral 81.1 del artículo 81 de la Ley. Asimismo, todas las controversias que surjan entre las partes sobre la validez, nulidad, interpretación, ejecución, terminación o eficacia de los contratos menores se resuelven mediante conciliación, conforme lo dispuesto en el numeral 81.3 del artículo 81 de la Ley."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-330-inc-2",
+      "label": "Párrafo 330.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "330.2. De ser necesario contar con una resolución autoritativa para arribar a un acuerdo conciliatorio, el procedimiento conciliatorio se puede suspender hasta por un plazo de treinta días hábiles. Si ambas partes lo acuerdan, dicho plazo puede ser ampliado por treinta días hábiles adicionales. Si vencidos los plazos señalados la entidad contratante no presenta la resolución autoritativa ante el centro de conciliación, se entiende que no existe acuerdo y se concluye el procedimiento conciliatorio. En el caso de las contrataciones menores los indicados plazos se reducen a quince días hábiles."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-330-inc-3",
+      "label": "Párrafo 330.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "330.3. La DEC, previa comunicación de la Procuraduría Pública o quien haga sus veces, registra las actas de conciliación con acuerdo total o parcial o sin acuerdo en la Pladicop, dentro del plazo de diez días hábiles de suscritas, bajo responsabilidad."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

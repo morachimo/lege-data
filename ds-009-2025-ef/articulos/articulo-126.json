@@ -1,0 +1,109 @@
+{
+  "id": "art-126",
+  "label": "Artículo 126",
+  "heading": {
+    "text": "Requerimiento para bienes y servicios",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-126-inc-1",
+      "label": "Párrafo 126.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "126.1. El requerimiento de bienes se plasma en especificaciones técnicas, mientras que los servicios en términos de referencia."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-126-inc-2",
+      "label": "Párrafo 126.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "126.2. Los requerimientos de bienes o servicios rutinarios u operacionales, cuya provisión se realice de manera continua o periódica, no puede ser menor a un año. La entidad contratante puede evaluar la conveniencia de realizar contrataciones hasta por un periodo de tres años, salvo de que se trate del servicio especializado de gestión de instalaciones, servicio de mantenimiento vial o cuando por la naturaleza de la prestación o por leyes especiales se requieran plazos mayores, siempre y cuando se adopten las previsiones presupuestarias necesarias para garantizar el pago de las obligaciones, según las reglas previstas en la normativa del Sistema Nacional de Presupuesto Público."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-126-inc-3",
+      "label": "Párrafo 126.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "126.3. En el caso de bienes, la DEC verifica que no se cuenta con existencias disponibles en el almacén o con bienes muebles patrimoniales que pueden atender la necesidad del área usuaria."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-126-inc-4",
+      "label": "Párrafo 126.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "126.4. En el caso de la adquisición de bienes que califiquen como bienes muebles patrimoniales de acuerdo con las normas del SNA, la DEC debe coordinar con la Oficina de Control Patrimonial o la que haga sus veces, respecto a la denominación de los bienes que permita su posterior incorporación en los registros patrimoniales, según corresponda."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-126-inc-5",
+      "label": "Párrafo 126.5",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "126.5. Para el caso de suministros, el requerimiento debe contener el cronograma de entregas, y su distribución, según corresponda. Para la programación de entregas debe considerarse la capacidad del almacén de la entidad contratante y/o beneficiaria final de la contratación."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-126-inc-6",
+      "label": "Párrafo 126.6",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "126.6. En los casos de arrendamiento de bienes inmuebles de propiedad privada, el plazo puede ser hasta por un máximo de tres años prorrogables en forma sucesiva por igual o menor plazo en aplicación supletoria al artículo 1688 del Código Civil, sujetándose a los reajustes que pudieran acordarse al Índice de Precios al Consumidor de Lima Metropolitana que establece el INEI, en caso del bien arrendado se encuentre en dicha área geográfica, o nivel nacional, en los demás casos, reservándose la entidad contratante el derecho de resolver unilateralmente el contrato antes del vencimiento previsto, sin reconocimiento de lucro cesante ni daño emergente."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-126-inc-7",
+      "label": "Párrafo 126.7",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "126.7. Tratándose de material bibliográfico existente en el mercado, cuya adquisición obedezca a planes curriculares y/o pedagógicos, por su contenido temático, nivel de especialización u otras especificaciones debidamente justificadas por el área usuaria, se establece en el requerimiento el título, autor y edición que corresponda a las características requeridas."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

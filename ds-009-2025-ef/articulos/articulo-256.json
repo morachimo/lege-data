@@ -1,0 +1,39 @@
+{
+  "id": "art-256",
+  "label": "Artículo 256",
+  "heading": {
+    "text": "Operatividad de la Pladicop",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-256-inc-1",
+      "label": "Párrafo 256.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "256.1. La Pladicop es el conjunto de herramientas digitales que permiten la gestión e integración de la información sobre contrataciones en el ámbito del SNA y está integrada por el RNP, el SEACE, la plataforma para los catálogos electrónicos de acuerdo marco, el cuaderno de incidencias y la plataforma de contratos menores, incluyendo todas sus versiones y aquellos que los reemplacen."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-256-inc-2",
+      "label": "Párrafo 256.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "256.2. El OECE, Perú Compras y el MEF establecen en el marco de sus competencias mediante directiva las disposiciones referidas a la operatividad de las herramientas digitales que forman parte de la Pladicop, incluyendo los requisitos para el acceso, autenticación e interacción con ésta de los usuarios autorizados, e implementan mecanismos que garanticen su seguridad, interoperabilidad e integración, en cumplimiento de la normativa en materia de gobierno digital. Asimismo, incorporan dentro del alcance de su Sistema de Gestión de Seguridad de la Información (SGSI) a la Pladicop, la cual incluye la realización de auditorías como mínimo cada dos años, aplicando estándares internacionales de seguridad de la información, ciberseguridad y privacidad."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "art-1",
+  "label": "Artículo 1",
+  "heading": {
+    "text": "Objeto",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2025-04-22",
+      "norm": "original",
+      "text": [
+        "El presente Reglamento tiene por objeto establecer los procedimientos, requisitos y condiciones aplicables a las disposiciones previstas en la Ley Nº 32069, Ley General de Contrataciones Públicas."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

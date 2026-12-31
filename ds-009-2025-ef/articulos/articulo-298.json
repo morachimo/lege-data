@@ -1,0 +1,25 @@
+{
+  "id": "art-298",
+  "label": "Artículo 298",
+  "heading": {
+    "text": "Acuerdos MDA de tipo financiero",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2025-04-22",
+      "norm": "original",
+      "text": [
+        "El acuerdo MDA de tipo financiero busca maximizar la eficiencia de los recursos utilizados. Según la cantidad de productos, dosis o duración, puede estar sujeta a las siguientes modalidades y condiciones de pago:",
+        "a) Un descuento sobre el precio ofertado, que puede aplicarse al inicio de la ejecución contractual o a lo largo de todo el acuerdo. Este descuento puede establecerse en una cláusula sujeta a confidencialidad.",
+        "b) Una contraprestación definida hasta el tope de pacientes individuales o poblacionales, según el acuerdo. En caso de exceder el tope, el proveedor entrega las tecnologías sanitarias libre de costo.",
+        "c) Entrega de las tecnologías sanitarias libre de costo hasta un tope establecido en el acuerdo. En caso de exceder el tope, las tecnologías sanitarias son pagadas conforme a lo establecido en el acuerdo.",
+        "d) Precio fijo por paciente. En este caso el proveedor ofrece las tecnologías sanitarias a un determinado número de pacientes, fijándose un costo por cada paciente y por un periodo de tiempo previamente determinado entre la entidad contratante y el proveedor, independientemente del volumen requerido por cada paciente. En caso de incremento de pacientes, la entidad contratante y el proveedor pueden acordar mediante una adenda la inclusión de pacientes adicionales en base al monto fijo establecido en el acuerdo.",
+        "e) Precios escalonados. En dicho caso, el precio disminuye si aumenta el volumen de tecnologías sanitarias requeridas.",
+        "f) Otras que se evalúen durante el proceso de contratación."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

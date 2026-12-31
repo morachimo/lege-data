@@ -1,0 +1,39 @@
+{
+  "id": "art-49",
+  "label": "Artículo 49",
+  "heading": {
+    "text": "Consulta al mercado",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-49-inc-1",
+      "label": "Párrafo 49.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "49.1. Mediante la consulta al mercado, se propicia el intercambio de información de manera abierta y transparente con los proveedores."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-49-inc-2",
+      "label": "Párrafo 49.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "49.2. La consulta al mercado puede ser básica o avanzada. En el caso de la consulta al mercado básica, se emplea una sola herramienta de interacción, sea escrita o reuniones, mientras que para la avanzada se utilizan dos o más herramientas de la misma o distinta clasificación."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "id": "art-260",
+  "label": "Artículo 260",
+  "heading": {
+    "text": "Obligatoriedad de uso de la ficha técnica y de la ficha de homologación",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-260-inc-1",
+      "label": "Párrafo 260.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "260.1. A partir del día hábil siguiente de la publicación en la Pladicop de la ficha técnica o ficha de homologación, las entidades contratantes se encuentran obligadas a utilizar los citados instrumentos al elaborar sus requerimientos, siempre que no se haya convocado el procedimiento de selección correspondiente."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-260-inc-2",
+      "label": "Párrafo 260.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "260.2. Las resoluciones de exclusión de las fichas técnicas y de homologación surten efectos a partir del retiro de la ficha en la Pladicop."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-260-inc-3",
+      "label": "Párrafo 260.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "260.3. La DEC es responsable de verificar en la Pladicop si el requerimiento o parte de su contenido se encuentra estandarizado."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-260-inc-4",
+      "label": "Párrafo 260.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "260.4. El requerimiento cuyo contenido total o parcial se encuentre estandarizado no puede ser modificado por la entidad contratante. Asimismo, no corresponde utilizar como factores de evaluación conceptos que impliquen la modificación de los aspectos del requerimiento que hayan sido estandarizados."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "260.4. El requerimiento cuyo contenido se encuentra total o parcialmente estandarizado no puede ser modificado por la entidad contratante. No corresponde utilizar como factores de evaluación conceptos que impliquen la modificación de los aspectos del requerimiento que hayan sido estandarizados. Los requerimientos que cuenten con ficha de homologación se contratan mediante licitación o concurso público abreviados, según corresponda, salvo que la homologación sea parcial, en cuyo caso se utiliza el procedimiento de selección que corresponda."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-260-inc-5",
+      "label": "Párrafo 260.5",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "260.5. La ficha técnica y la ficha de homologación son de uso obligatorio para las entidades contratantes, con independencia del monto de contratación, incluyendo aquellas contrataciones que correspondan a supuestos excluidos o regímenes especiales de contratación."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-260-inc-6",
+      "label": "Párrafo 260.6",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "260.6. La obligatoriedad del uso de las fichas incluye a las contrataciones de servicios de alquiler y a las contrataciones por paquete; así como, a la formulación de proyectos de inversión y/o elaboración de expedientes técnicos, entre otros, y según corresponda, cuando se refieran o incluyan requerimientos estandarizados."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

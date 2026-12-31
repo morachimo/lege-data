@@ -1,0 +1,33 @@
+{
+  "id": "art-320",
+  "label": "Artículo 320",
+  "heading": {
+    "text": "Requisitos diferenciados para administrar arbitrajes de mayor envergadura",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2025-04-22",
+      "norm": "original",
+      "text": [
+        "Las Instituciones Arbitrales que administren arbitrajes que versen sobre controversias surgidas en contratos con montos originales iguales o superiores a las 20 000 UIT, deben acreditar ante el OECE el cumplimiento de los siguientes requisitos, adicionalmente a los señalados en el artículo 318:",
+        "a) Contar con no menos de diez años de experiencia en la organización y administración de procesos arbitrales.",
+        "b) Haber organizado y administrado más de cien procesos arbitrales que hayan concluido con laudo.",
+        "c) Certificación internacional respecto a la gestión de seguridad de la información."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2026-01-14",
+      "norm": "ds-001-2026-ef",
+      "text": [
+        "Las Instituciones Arbitrales que administren arbitrajes que versen sobre controversias surgidas en contratos con montos originales iguales o superiores a las 20 000 UIT, deben acreditar ante el OECE el cumplimiento de los siguientes requisitos, adicionalmente a los señalados en el artículo 318:",
+        "a) Contar con no menos de diez años de experiencia en la organización y administración de procesos arbitrales.",
+        "b) Haber organizado y administrado más de cincuenta procesos arbitrales que hayan concluido con laudo.",
+        "c) Certificación internacional respecto a la gestión de seguridad de la información."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "art-85",
+  "label": "Artículo 85",
+  "heading": {
+    "text": "Cancelación del procedimiento de selección",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-85-inc-1",
+      "label": "Párrafo 85.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "85.1. La autoridad de la gestión administrativa, mediante resolución, puede cancelar el procedimiento de selección, en cualquier momento previo a la adjudicación de la buena pro o la adjudicación para la innovación, por los supuestos señalados en el artículo 57 de la Ley, para lo cual la DEC emite el informe de sustento correspondiente. La cancelación impide convocar el mismo objeto contractual durante el ejercicio presupuestal, salvo que la causal de la cancelación sea la falta de presupuesto."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "85.1. La autoridad de la gestión administrativa, mediante resolución, puede cancelar el procedimiento de selección, en cualquier momento previo a la adjudicación de la buena pro o la adjudicación para la innovación, por los supuestos señalados en el artículo 57 de la Ley, para lo cual la DEC emite el informe de sustento correspondiente. La cancelación por desaparición de la necesidad impide convocar el mismo objeto contractual durante el ejercicio presupuestal."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-85-inc-2",
+      "label": "Párrafo 85.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "85.2. La resolución es notificada a los participantes o postores través de su publicación en la Pladicop."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-85-inc-3",
+      "label": "Párrafo 85.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "85.3. La entidad contratante no incurre en responsabilidad por la aplicación del presente artículo, respecto de los proveedores que hayan presentado ofertas."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

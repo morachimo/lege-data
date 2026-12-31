@@ -1,0 +1,55 @@
+{
+  "id": "art-82",
+  "label": "Artículo 82",
+  "heading": {
+    "text": "Consentimiento del otorgamiento de la buena pro",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-82-inc-1",
+      "label": "Párrafo 82.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "82.1. Cuando se hayan presentado dos o más ofertas definitivas, el consentimiento de la buena pro es publicado a través de la Pladicop al día siguiente de vencido el plazo correspondiente para interponer recurso de apelación, sin que los postores hubieran ejercido ese derecho."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "82.1. Cuando se hayan presentado dos o más ofertas, el consentimiento de la buena pro se produce y registra en la Pladicop al día siguiente de vencido el plazo correspondiente para interponer recurso de apelación, sin que los postores hubieran ejercido ese derecho."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-82-inc-2",
+      "label": "Párrafo 82.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "82.2. En caso de que se haya presentado una sola oferta, el consentimiento de la buena pro se produce el mismo día de la notificación de su otorgamiento."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "82.2. En caso de que se haya presentado una sola oferta, el consentimiento de la buena pro se produce el mismo día de la notificación de su otorgamiento y se registra en la Pladicop al día siguiente."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "art-268",
+  "label": "Artículo 268",
+  "heading": {
+    "text": "Imposibilidad de modificar la ficha de homologación",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2025-04-22",
+      "norm": "original",
+      "text": [
+        "Los requerimientos cuyo contenido o parte de él hubiera sido homologado, no pueden ser modificados por las entidades contratantes. No corresponde utilizar como factores de evaluación conceptos que impliquen la modificación de los aspectos del requerimiento que hayan sido estandarizados en la ficha de homologación."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

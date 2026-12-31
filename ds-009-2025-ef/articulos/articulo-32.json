@@ -1,0 +1,22 @@
+{
+  "id": "art-32",
+  "label": "Artículo 32",
+  "heading": {
+    "text": "Suspensión temporal de la inscripción",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2025-04-22",
+      "norm": "original",
+      "text": [
+        "El OECE, de oficio o a pedido de parte, dispone la suspensión temporal del RNP, afectando con ello la vigencia de la inscripción del proveedor en el RNP, en los siguientes casos:",
+        "a) Cuando incumple su obligación de actualizar su información según lo dispuesto en el artículo 26, pese a haber sido requerido previamente por el RNP.",
+        "b) Cuando de la evaluación de la información financiera el proveedor resulte insolvente conforme la directiva que emita el OECE.",
+        "c) A solicitud del proveedor."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

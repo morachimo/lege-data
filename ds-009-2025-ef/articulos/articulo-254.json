@@ -1,0 +1,43 @@
+{
+  "id": "art-254",
+  "label": "Artículo 254",
+  "heading": {
+    "text": "Control y monitoreo de la implementación de la solución innovadora",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-254-inc-1",
+      "label": "Párrafo 254.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "254.1. La entidad contratante establece mecanismos para el control y monitoreo de la ejecución del contrato, detectando y corrigiendo posibles desviaciones a efectos de garantizar el cumplimiento de su finalidad."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-254-inc-2",
+      "label": "Párrafo 254.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "254.2. El control y monitoreo incluye, según corresponda y como mínimo, lo siguiente:",
+            "a) El plan de trabajo y cronograma de ejecución,",
+            "b) El cumplimiento de los hitos parciales y de los indicadores claves de desempeño,",
+            "c) La gestión de riesgos,",
+            "d) El cumplimiento de las cláusulas contractuales, tales como la aplicación de penalidades, modificación y resolución del contrato."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

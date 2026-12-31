@@ -1,0 +1,51 @@
+{
+  "id": "art-52",
+  "label": "Artículo 52",
+  "heading": {
+    "text": "Agrupamiento de prestaciones",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-52-inc-1",
+      "label": "Párrafo 52.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "52.1. La entidad contratante puede agrupar la contratación de los bienes, servicios u obras esencialmente similares, con la finalidad de incentivar la mejora de precios y calidades por la competencia y economía de escala, así como simplificar las relaciones contractuales. El agrupamiento puede realizarse a través de los siguientes mecanismos:",
+            "a) Contratación por paquete: la entidad contratante agrupa varios bienes o servicios, distintos pero vinculados entre sí, en un mismo objeto contractual; o, agrupa obras o consultorías de obras de similar naturaleza cuando ésta resulte más eficaz y eficiente, en términos de calidad, precio y/o tiempo, que efectuar contrataciones por separado, en cuyo caso, se suscribe un contrato por consultoría de obra u obra.",
+            "b) Procedimiento según relación de ítems, lotes o tramos: La entidad contratante realiza en un único procedimiento de selección la contratación de bienes, servicios en general, consultorías u obras distintos pero vinculados entre sí, los cuales se agrupan, en diferentes ítems, lotes, o tramos, siempre que el valor de cada contratación individual sea superior al de un contrato menor. Cada ítem constituye un procedimiento independiente dentro de un procedimiento principal al que se le aplica las reglas correspondientes al principal."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "52.1. La entidad contratante puede agrupar la contratación de los bienes, servicios u obras esencialmente similares, con la finalidad de incentivar la mejora de precios y calidades por la competencia y economía de escala, así como simplificar las relaciones contractuales. El agrupamiento puede realizarse a través de los siguientes mecanismos:",
+            "a) Contratación por paquete: la entidad contratante agrupa varios bienes o servicios, distintos pero vinculados entre sí, en un mismo objeto contractual; o, agrupa obras o consultorías de obras de similar naturaleza cuando ésta resulte más eficaz y eficiente, en términos de calidad, precio y/o tiempo, que efectuar contrataciones por separado, en cuyo caso, se suscribe un contrato por consultoría de obra u obra.",
+            "b) Procedimiento según relación de ítems, lotes o tramos: La entidad contratante realiza en un único procedimiento de selección la contratación de bienes, servicios en general, consultorías u obras distintos pero vinculados entre sí, los cuales se agrupan, en diferentes ítems, lotes, o tramos, siempre que la cuantía de cada contratación individual sea superior al de un contrato menor. Cada ítem constituye un procedimiento independiente dentro de un procedimiento principal, al que se le aplica las reglas correspondientes al principal."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-52-inc-2",
+      "label": "Párrafo 52.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "52.2. La DEC sustenta en la estrategia de contratación que el agrupamiento de prestaciones resulta más eficiente que efectuar contrataciones separadas."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

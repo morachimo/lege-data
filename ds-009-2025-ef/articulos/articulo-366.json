@@ -1,0 +1,74 @@
+{
+  "id": "art-366",
+  "label": "Artículo 366",
+  "heading": {
+    "text": "Determinación de la gradualidad de la sanción",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-366-inc-1",
+      "label": "Párrafo 366.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "366.1. Son criterios de gradualidad de las sanciones de multa o de inhabilitación temporal a proveedores:",
+            "a) Naturaleza de la infracción.",
+            "b) Ausencia de intencionalidad del infractor.",
+            "c) La inexistencia o grado mínimo de daño causado a la entidad contratante.",
+            "d) Reconocimiento de la infracción.",
+            "e) Antecedentes de sanción impuestas por el TCP.",
+            "f) Conducta procesal.",
+            "g) Multa impaga."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-366-inc-2",
+      "label": "Párrafo 366.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "366.2. En el caso de los literales l) y m) del numeral 87.1 del artículo 87 de la Ley, la graduación puede dar lugar a sanciones por debajo del mínimo legal, siempre que se cumplan, de manera conjunta, las siguientes condiciones:",
+            "a) Se demuestre que la información inexacta o el documento falso o adulterado haya sido entregado al participante, postor, proveedor o subcontratista por un tercero distinto a él.",
+            "b) Corresponde al administrado, acreditar, con el medio probatorio correspondiente, el inicio de la acción penal respectiva, en el que se identifique al presunto autor de la entrega del documento falso o con información inexacta.",
+            "c) Se demuestre que este actuó con la diligencia para constatar la veracidad de la documentación o información presentada."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "366.2. En el caso de los literales l) y m) del numeral 87.1 del artículo 87 de la Ley, la graduación puede dar lugar a sanciones por debajo del mínimo legal, siempre que se cumplan, de manera conjunta, las siguientes condiciones:",
+            "a) Se demuestre que la información inexacta o el documento falso o adulterado haya sido entregado al participante, postor, proveedor o subcontratista por un tercero distinto a él.",
+            "b) Corresponde al administrado, acreditar, con el medio probatorio correspondiente, el inicio de la acción penal respectiva, el cual comprende, como mínimo, la formalización de la investigación preparatoria, en la que se identifique al presunto autor de la entrega del documento falso o con información inexacta.",
+            "c) Se demuestre que este actuó con la diligencia para constatar la veracidad de la documentación o información presentada."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-366-inc-3",
+      "label": "Párrafo 366.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "366.3. En los procedimientos sancionadores de competencia del TCP se aplican los supuestos eximentes de responsabilidad establecidos en la LPAG, en caso se adecúen a la conducta objeto de análisis, salvo para el supuesto del literal m) del numeral 87.1 del artículo 87 de la Ley."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

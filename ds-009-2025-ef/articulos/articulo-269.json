@@ -1,0 +1,53 @@
+{
+  "id": "art-269",
+  "label": "Artículo 269",
+  "heading": {
+    "text": "Plan multianual de homologación",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-269-inc-1",
+      "label": "Párrafo 269.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "269.1. El plan multianual de homologación es el instrumento que identifica oportunidades de homologación, y que sirve de apoyo a los Ministerios para planificar, ejecutar y realizar el seguimiento de los procesos de homologación de requerimientos en el ámbito de sus competencias."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-269-inc-2",
+      "label": "Párrafo 269.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "269.2 Los ministerios elaboran, modifican o aprueban su plan multianual de homologación mediante resolución ministerial, el cual incluye los requerimientos a homologar y la fecha estimada de inicio del proceso de homologación con un horizonte de tres años, fijando metas para cada uno de los tres ejercicios. La aprobación o la modificación del plan multianual de homologación es publicada en la Pladicop y en la sede digital de la Entidad."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-269-inc-3",
+      "label": "Párrafo 269.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "269.3. La autoridad de la gestión administrativa del Ministerio es la responsable de la publicación, modificación, seguimiento y monitoreo del plan multianual de homologación. Los avances en el cumplimiento del referido plan son comunicados a Perú Compras cuatrimestralmente. Perú Compras informa a la DGA del estado situacional de los planes multianuales de homologación a nivel nacional."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

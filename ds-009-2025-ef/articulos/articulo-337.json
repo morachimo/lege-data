@@ -1,0 +1,39 @@
+{
+  "id": "art-337",
+  "label": "Artículo 337",
+  "heading": {
+    "text": "Excepciones u objeciones al arbitraje ad hoc",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-337-inc-1",
+      "label": "Párrafo 337.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "337.1. Las excepciones u objeciones al arbitraje ad hoc cuya estimación impida entrar en el fondo de la controversia es resuelta al finalizar la etapa postulatoria y antes que se fijen los puntos controvertidos del proceso."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-337-inc-2",
+      "label": "Párrafo 337.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "337.2. El árbitro único o tribunal arbitral, bajo responsabilidad, verifica de oficio y emite pronunciamiento respecto a los plazos de caducidad, antes de la fijación de los puntos controvertidos, debiendo declarar la conclusión del proceso, de ser el caso."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "art-167",
+  "label": "Artículo 167",
+  "heading": {
+    "text": "Certificación presupuestal luego de la evaluación de la oferta económica en caso de obras y consultoría de obras",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-167-inc-1",
+      "label": "Párrafo 167.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "167.1. En el caso de obras y consultorías de obras, si la oferta económica del postor que obtiene el mejor puntaje total supera la cuantía del procedimiento de selección, la DEC gestiona la solicitud de la certificación y/o previsión presupuestal correspondiente. En caso la oficina de planeamiento y presupuesto, o la que haga sus veces, indique que no se cuenta con los recursos necesarios, previa a la adjudicación de la buena pro los evaluadores negocian con el postor que obtuvo el mejor puntaje total, lo siguiente, en este orden:",
+            "a) La reducción de su oferta económica. En el caso de los sistemas de entrega de: i) diseño y construcción y, ii) diseño, construcción, operación y mantenimiento, solo puede negociarse la reducción del rubro materia de calificación.",
+            "b) La reducción de determinadas prestaciones o condiciones del requerimiento, previa no objeción del área usuaria. No pueden negociarse las condiciones que dieron lugar al otorgamiento de puntaje en los factores de evaluación correspondientes a la oferta técnica o aquellos establecidos como no negociables en el requerimiento. La finalidad pública de la contratación no debe ser afectada."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-167-inc-2",
+      "label": "Párrafo 167.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "167.2. En caso el postor con el mejor puntaje no acepte la reducción del monto o la reducción de las prestaciones o condiciones del requerimiento, se procede a negociar con los siguientes postores en el orden de prelación que obtuvieron."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-167-inc-3",
+      "label": "Párrafo 167.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "167.3. Si producto de la negociación el postor reduce la oferta económica a un monto superior al de la cuantía del procedimiento de selección, se vuelve a solicitar a la oficina de planeamiento y presupuesto o quien haga sus veces la ampliación de la certificación de crédito presupuestario y/o previsión presupuestal correspondiente. En caso no se cuente con los recursos necesarios, se puede optar por negociar con los siguientes postores en el orden de prelación o declarar desierto el procedimiento de selección."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-167-inc-4",
+      "label": "Párrafo 167.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "167.4. La negociación se realiza preferentemente mediante medios digitales. En esta negociación participa el área usuaria. Las decisiones adoptadas por los evaluadores en la negociación constan en actas que se publican en la Pladicop, priorizando el cumplimiento de la finalidad pública de la contratación, de conformidad con el artículo 27 de la Ley."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

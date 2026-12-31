@@ -1,0 +1,67 @@
+{
+  "id": "art-342",
+  "label": "Artículo 342",
+  "heading": {
+    "text": "Abandono",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-342-inc-1",
+      "label": "Párrafo 342.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "342.1. Si cualquiera de las partes que haya presentado pretensiones no realiza acto que impulse el proceso arbitral durante cuatro meses, se declara el abandono del proceso arbitral de oficio o a pedido de parte."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-342-inc-2",
+      "label": "Párrafo 342.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "342.2. El abandono es declarado por el árbitro único o por el tribunal arbitral bajo responsabilidad, con la simple constatación de la falta de impulso por la parte demandante."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-342-inc-3",
+      "label": "Párrafo 342.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "342.3. En el caso que haya reconvención se computa de forma independiente la falta de impulso de la parte demandante o de la que formuló la reconvención, declarándose la conclusión del proceso arbitral, respecto de la parte que operó el abandono"
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-342-inc-4",
+      "label": "Párrafo 342.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "342.4. No cabe declarar el abandono por omisión que corresponda al árbitro único o al tribunal arbitral."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

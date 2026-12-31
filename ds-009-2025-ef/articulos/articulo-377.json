@@ -1,0 +1,19 @@
+{
+  "id": "art-377",
+  "label": "Artículo 377",
+  "heading": {
+    "text": "Concurso de infracciones",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2025-04-22",
+      "norm": "original",
+      "text": [
+        "En caso una misma conducta califique como más de una infracción por parte de una Institución Arbitral o un Centro de Administración de Junta de Prevención y Resolución de Disputas, se aplica la sanción prevista para la infracción de mayor gravedad. En el caso que concurran infracciones sancionadas con multa y retiro temporal, se aplica la sanción de retiro temporal. Cuando una institución sea a su vez un centro se entiende que el concurso de infracciones aplica sobre dicha institución."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

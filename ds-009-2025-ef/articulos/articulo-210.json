@@ -1,0 +1,165 @@
+{
+  "id": "art-210",
+  "label": "Artículo 210",
+  "heading": {
+    "text": "Pago de valorizaciones en contratos de obra bajo los sistemas de entrega de solo construcción y diseño y construcción",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-210-inc-1",
+      "label": "Párrafo 210.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "210.1. Las valorizaciones se realizan mensualmente y son consideradas pagos a cuenta. Las bases pueden establecer periodos distintos de valorización, en cuyo caso se debe contemplar el procedimiento correspondiente para su pago. En las valorizaciones, se incluyen las prestaciones adicionales de obra, mayores metrados, y/u otros pagos que provengan de una modificación contractual, que pueden ser calculados de manera independiente."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-210-inc-2",
+      "label": "Párrafo 210.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "210.2. El residente y el supervisor revisan de forma conjunta los metrados ejecutados para la presentación de las valorizaciones, luego de lo cual son presentadas por el contratista al supervisor y a la entidad dentro de los primeros tres días del mes siguiente al mes valorizado. En el plazo de cinco días contabilizados desde el día siguiente de presentada, el supervisor presenta a la entidad contratante su informe respecto a la valorización. Si el supervisor no se presenta para la valorización conjunta con el contratista, este la efectúa."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-210-inc-3",
+      "label": "Párrafo 210.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "210.3. La entidad contratante evalúa y paga la valorización hasta el último día del mes en que es presentada. De contar con observaciones se las comunica al supervisor y al contratista, otorgando un plazo para su subsanación. Cuando el contratista responde a las observaciones, la entidad contratante revisa en el plazo máximo de dos días hábiles contabilizados desde el día siguiente de recibida la subsanación y continúa con el trámite de pago."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-210-inc-4",
+      "label": "Párrafo 210.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "210.4. En caso las observaciones no sean subsanadas o no sean respondidas en el plazo otorgado, la entidad contratante realiza el pago del monto de la valorización no cuestionado."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-210-inc-5",
+      "label": "Párrafo 210.5",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "210.5. En caso de atrasos en la ejecución de la obra por causas imputables al contratista, que produzcan una extensión de los servicios de supervisión, generando un mayor costo, el contratista ejecutor de la obra asume el pago del monto correspondiente a dicha extensión, que se hace efectivo deduciendo dicho monto de las valorizaciones y/o de la liquidación del contrato de ejecución de obra. La entidad contratante puede asumir provisionalmente dichos costos durante la ejecución de la obra."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-210-inc-6",
+      "label": "Párrafo 210.6",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "210.6. En el caso de las obras contratadas bajo la modalidad de pago a suma alzada, durante la ejecución de la obra, las valorizaciones se formulan en función de los metrados ejecutados aplicando las partidas y precios unitarios del desagregado de partidas del presupuesto de obra contractual, agregando separadamente los montos proporcionales de gastos generales y utilidad; a este monto se agrega, de ser el caso, el porcentaje correspondiente al Impuesto General a las Ventas. En esta modalidad de pago se valoriza hasta el total de los metrados del presupuesto de obra contractual."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-210-inc-7",
+      "label": "Párrafo 210.7",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "210.7. En las obras contratadas bajo la modalidad de pago de precios unitarios se valoriza hasta el total de los metrados realmente ejecutados, agregando la utilidad pactada."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-210-inc-8",
+      "label": "Párrafo 210.8",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "210.8. El límite del monto a reconocer por concepto de gastos generales es aquel indicado en el presupuesto de obra contractual salvo que se apruebe una ampliación de plazo. Si, a través de las valorizaciones, no se llegase a completar dicho monto, en la liquidación final se define el saldo a favor del contratista."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-210-inc-9",
+      "label": "Párrafo 210.9",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "210.9. En el caso de obras contratadas a costo reembolsable, durante la ejecución de la obra, las valorizaciones se formulan en función de los metrados ejecutados con los costos unitarios reales en los que incurre el contratista, agregando separadamente los montos de gastos generales y utilidad; a este monto se agrega, de ser el caso, el porcentaje correspondiente al Impuesto General a las Ventas. Para ello, el contratista presenta toda la documentación que acredite el monto de los precios unitarios y gastos generales."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-210-inc-10",
+      "label": "Párrafo 210.10",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "210.10. En la última valorización, el contratista entrega los planos post construcción, de lo contrario la entidad suspende su pago."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-210-inc-11",
+      "label": "Párrafo 210.11",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "210.11. En el caso de diseño y construcción, se puede aplicar los numerales 210.1 al 210.4 al componente de diseño, en lo que resulte aplicable."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

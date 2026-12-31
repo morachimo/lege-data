@@ -1,0 +1,53 @@
+{
+  "id": "art-371",
+  "label": "Artículo 371",
+  "heading": {
+    "text": "Notificación y vigencia de las sanciones a proveedores",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-371-inc-1",
+      "label": "Párrafo 371.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "371.1. La notificación de los actos y/o actuaciones administrativas que se realicen en los procedimientos administrativos sancionadores a cargo del TCP se efectúa mediante casilla electrónica asignada a los proveedores, dentro del horario de atención del OECE. En caso la notificación electrónica se realice fuera de dicho horario, se entiende realizada el día hábil siguiente. La notificación se entiende válidamente efectuada con el depósito del documento que contiene los actos y/o actuaciones administrativas en la casilla electrónica."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-371-inc-2",
+      "label": "Párrafo 371.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "371.2. La sanción es efectiva desde el décimo sexto día hábil siguiente de la notificación electrónica. En el caso de la resolución de reconsideración es efectiva al día siguiente de la notificación."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-371-inc-3",
+      "label": "Párrafo 371.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "371.3. En caso de que, además de las infracciones administrativas, las conductas pudieran adecuarse a un ilícito penal, el TCP comunica al Ministerio Público para que interponga la acción penal correspondiente, indicando las piezas procesales que se remiten para tal efecto."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

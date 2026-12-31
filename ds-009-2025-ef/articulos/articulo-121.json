@@ -1,0 +1,19 @@
+{
+  "id": "art-121",
+  "label": "Artículo 121",
+  "heading": {
+    "text": "Resolución de contrato por terminación anticipada",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2025-04-22",
+      "norm": "original",
+      "text": [
+        "El contrato puede contener una cláusula de resolución por terminación anticipada cuando comprenda más de un componente o hito y el resultado de alguno de estos impida o haga innecesaria la continuidad del siguiente, sin que resulte atribuible a alguna de las partes. En este caso, corresponde el pago al contratista por los hitos o componentes ejecutados."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

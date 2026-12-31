@@ -1,0 +1,39 @@
+{
+  "id": "art-283",
+  "label": "Artículo 283",
+  "heading": {
+    "text": "Contrataciones para la preparación y prevención para situaciones de emergencia",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-283-inc-1",
+      "label": "Párrafo 283.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "283.1. Para la contratación de bienes y servicios que tengan como fin realizar acciones de prevención y preparación ante situaciones de emergencia o desastre las entidades contratantes priorizan el uso de acuerdos marco conforme lo dispuesto en el artículo 245."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-283-inc-2",
+      "label": "Párrafo 283.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "283.2. Para los acuerdos marco para la prevención de emergencias, las entidades contratantes están facultadas a utilizar los contratos de contingencia siempre que se cumplan las demás condiciones establecidas en el artículo 284."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

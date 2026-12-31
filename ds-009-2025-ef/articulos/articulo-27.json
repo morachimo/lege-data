@@ -1,0 +1,85 @@
+{
+  "id": "art-27",
+  "label": "Artículo 27",
+  "heading": {
+    "text": "Asignación de especialidad y de categoría a los consultores de obras",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-27-inc-1",
+      "label": "Párrafo 27.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "27.1. Al inscribirse en el RNP, se asigna una o varias especialidades y categorías a los consultores de obra, de acuerdo con la especialidad de la obra establecida en el artículo 157 del Reglamento. La categoría se otorga en función de la experiencia acreditada en consultorías de obra. En el caso de consultores sin experiencia, se asigna la categoría con un registro sin experiencia."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-27-inc-2",
+      "label": "Párrafo 27.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "27.2. Las categorías son las siguientes:",
+            "a) Formulación de fichas técnicas de inversiones o estudios de preinversión que contengan componente de edificación o infraestructura.",
+            "b) Elaboración del expediente técnico de obras.",
+            "c) Supervisión de la elaboración de expediente técnico de obra.",
+            "d) Supervisión de ejecución de obras."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-27-inc-3",
+      "label": "Párrafo 27.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "27.3. A las personas jurídicas se les puede otorgar todas las especialidades y categorías mientras que a las personas naturales solo las que correspondan de acuerdo con su profesión."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-27-inc-4",
+      "label": "Párrafo 27.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "27.4. Las categorías en las cuales no se acredite experiencia permiten a los consultores de obras suscribir únicamente contratos menores, a fin de que dicho proveedor pueda ir acumulando experiencia. El consultor que acredite experiencia ante el RNP puede participar en cualquier tipo de procedimiento de selección."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-27-inc-5",
+      "label": "Párrafo 27.5",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "27.5. Para implementar lo dispuesto en el presente artículo el OECE emite una directiva sobre los requisitos y procesos necesarios."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

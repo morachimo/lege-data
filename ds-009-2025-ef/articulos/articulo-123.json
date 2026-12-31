@@ -1,0 +1,89 @@
+{
+  "id": "art-123",
+  "label": "Artículo 123",
+  "heading": {
+    "text": "Efectos de la resolución",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-123-inc-1",
+      "label": "Párrafo 123.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "123.1. Si la parte perjudicada es la entidad contratante, ésta ejecuta las garantías que el contratista hubiera otorgado conforme lo dispuesto en el artículo 118, sin perjuicio de la indemnización por los daños y perjuicios que sean debidamente demostrados."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "123.1. Si la parte perjudicada es la entidad contratante, ésta ejecuta las garantías que el contratista hubiera otorgado conforme lo dispuesto en el numeral 118.1 del artículo 118, sin perjuicio de la indemnización por los daños y perjuicios irrogados que sean debidamente demostrados."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-123-inc-2",
+      "label": "Párrafo 123.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "123.2. Si la parte perjudicada es el contratista, la entidad contratante debe reconocer la respectiva indemnización por los daños y perjuicios debidamente acreditados."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-123-inc-3",
+      "label": "Párrafo 123.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "123.3. En los contratos que hayan constituido un fideicomiso, es obligación de la parte que resuelve el contrato informar a la empresa fiduciaria, sobre la resolución del contrato."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-123-inc-4",
+      "label": "Párrafo 123.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "123.4. La parte que comunica la resolución del contrato debe indicar, con al menos tres días hábiles de anticipación, la fecha y hora para realizar la constatación física e inventario en la obra. Este acto se lleva a cabo en presencia del supervisor y un notario o juez de paz, en el que se levanta un acta en la que se deje constancia del detalle los avances de obra, inventarios de materiales, insumos y equipamientos. Los bienes inventariados en la constatación física se encuentran bajo la responsabilidad del contratista hasta la culminación del acto. Culminado este acto, la obra queda bajo responsabilidad de la entidad contratante y se procede a su liquidación. Los gastos asociados a la tramitación de la resolución del contrato son asumidos por la parte que incurrió en la causal de resolución."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-123-inc-5",
+      "label": "Párrafo 123.5",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "123.5. En caso la resolución se dé por causa atribuible a la entidad contratante, ésta reconoce al contratista, en la liquidación que se practique, el 50% de la utilidad prevista, calculada sobre el saldo de obra que se deja de ejecutar, actualizado mediante las fórmulas de reajuste hasta la fecha en que se efectúe la resolución del contrato."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

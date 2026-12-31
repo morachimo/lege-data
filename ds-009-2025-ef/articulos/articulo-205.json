@@ -1,0 +1,67 @@
+{
+  "id": "art-205",
+  "label": "Artículo 205",
+  "heading": {
+    "text": "Propuestas de cambio de ingeniería de valor (PCIV)",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-205-inc-1",
+      "label": "Párrafo 205.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "205.1. Independientemente de la modalidad de pago del contrato de obra y/o consultoría de obra, el contratista desarrolla y presenta propuestas de cambio de ingeniería de valor (PCIV) de manera voluntaria."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-205-inc-2",
+      "label": "Párrafo 205.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "205.2. La supervisión emite pronunciamiento respecto de las propuestas de PCIV en un plazo máximo de diez días contabilizados desde el día siguiente de recibidas y, en el sistema de entrega de solo construcción, en caso no hubiera transcurrido más de un año de otorgada la conformidad de la elaboración del expediente técnico, las remite al proyectista, quien tiene un plazo máximo de diez días contabilizados desde el día siguiente de notificado para pronunciarse. La entidad contratante se pronuncia en un plazo máximo de diez días hábiles desde el día siguiente de recibido el pronunciamiento de la supervisión o, de corresponder, de recibida la opinión del proyectista."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-205-inc-3",
+      "label": "Párrafo 205.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "205.3. En el caso de PCIV referidas a la ejecución de obra, éstas deben reducir el costo total del contrato o generar ahorros durante la operación y mantenimiento de la edificación o infraestructura sin perjudicar sus características esenciales o funciones."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-205-inc-4",
+      "label": "Párrafo 205.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "205.4. Si la entidad contratante acepta las PCIV los ahorros generados son repartidos entre las partes según los porcentajes establecidos en las bases."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

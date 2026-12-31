@@ -1,0 +1,53 @@
+{
+  "id": "art-276",
+  "label": "Artículo 276",
+  "heading": {
+    "text": "Representante de marca para los catálogos electrónicos de acuerdo marco",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-276-inc-1",
+      "label": "Párrafo 276.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "276.1. Para el uso de los catálogos electrónicos de acuerdo marco, el representante de marca debe mantener durante su vigencia, los términos y condiciones que motivaron su acreditación en la categoría del catálogo electrónico correspondiente."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-276-inc-2",
+      "label": "Párrafo 276.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "276.2. Los bienes o servicios registrados por el representante de marca acreditado en los catálogos electrónicos de acuerdo marco deben cumplir con lo establecido en la estructura de ficha-producto, según corresponda, así como en la documentación asociada a la convocatoria."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-276-inc-3",
+      "label": "Párrafo 276.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "276.3. Las controversias que surjan de las actuaciones referidas a la gestión de acreditación son resueltas por Perú Compras."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

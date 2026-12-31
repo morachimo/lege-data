@@ -1,0 +1,81 @@
+{
+  "id": "art-266",
+  "label": "Artículo 266",
+  "heading": {
+    "text": "Ficha de homologación",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-266-inc-1",
+      "label": "Párrafo 266.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "266.1. Los ministerios, en el marco de su rectoría para diseñar, establecer, ejecutar y supervisar políticas nacionales, están facultados para estandarizar requerimientos, en el ámbito de sus competencias, a través de un proceso de homologación, conforme a la directiva aprobada por Perú Compras para tal efecto."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-266-inc-2",
+      "label": "Párrafo 266.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "266.2. Mediante el proceso de homologación, los ministerios estandarizan términos de referencia, especificaciones técnicas, requisitos de calificación y/o condiciones de ejecución contractual de los bienes, servicios, u obras, generando la ficha de homologación. No corresponde homologar bienes o servicios incluidos en el listado de fichas técnicas que administra Perú Compras."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-266-inc-3",
+      "label": "Párrafo 266.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "266.3. Perú Compras aprueba en el último trimestre de cada año un listado de objetos con potencialidad de ser homologados por los ministerios, el cual es remitido a estos para su evaluación y, de ser el caso, su inclusión en el Plan Multianual de Homologación. Durante el transcurso del año, Perú Compras puede incorporar nuevos ítems en el referido listado, cuando producto de un análisis, se determine la conveniencia económica o estratégica para el Estado, informando a los sectores de la modificación para su evaluación correspondiente."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-266-inc-4",
+      "label": "Párrafo 266.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "266.4. Perú Compras acompaña el proceso de homologación brindándoles asistencia técnica."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-266-inc-5",
+      "label": "Párrafo 266.5",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "266.5. Los ministerios incluyen de manera obligatoria en su plan multianual de homologación, los requerimientos que sean priorizados por la DGA mediante resolución directoral."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

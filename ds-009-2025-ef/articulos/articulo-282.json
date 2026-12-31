@@ -1,0 +1,39 @@
+{
+  "id": "art-282",
+  "label": "Artículo 282",
+  "heading": {
+    "text": "Aspectos generales para la prevención, respuesta, rehabilitación y reconstrucción ante situaciones de emergencia",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-282-inc-1",
+      "label": "Párrafo 282.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "282.1. Según las funciones asignadas en su documento de organización, la entidad contratante incluye en el CMN bienes, servicios y obras vinculadas a la gestión de riesgo de desastres, de conformidad con lo dispuesto en la normativa del Sistema Nacional de Gestión de Riesgo de Desastres."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-282-inc-2",
+      "label": "Párrafo 282.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "282.2. El presente título considera las definiciones contempladas en la Ley Nº 29664, Ley que crea el Sistema Nacional de Gestión del Riesgo de Desastres (Sinagerd) y su Reglamento, aprobado por Decreto Supremo Nº 048-2011-PCM."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "art-278",
+  "label": "Artículo 278",
+  "heading": {
+    "text": "Obligatoriedad del uso de catálogos electrónicos de acuerdo marco",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-278-inc-1",
+      "label": "Párrafo 278.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "278.1. La contratación a través de los catálogos electrónicos de acuerdos marco resulta obligatoria desde el día de su entrada en vigor, salvo que en los documentos asociados a la convocatoria se hayan establecido excepciones al alcance de la obligatoriedad para determinadas entidades contratantes."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-278-inc-2",
+      "label": "Párrafo 278.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "278.2. La DEC verifica que el bien y/o servicio que permita la atención del requerimiento se encuentre contenido en los catálogos electrónicos y que se cuente con la disponibilidad de recursos."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-278-inc-3",
+      "label": "Párrafo 278.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "278.3. Las entidades contratantes y los proveedores son responsables del correcto uso de la plataforma de catálogos electrónicos, estando prohibido el uso de la plataforma para fines distintos a la contratación y/o acciones que inobserven los principios de la contratación pública."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-278-inc-4",
+      "label": "Párrafo 278.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "278.4. En caso determinado bien y/o servicio se encuentre en el catálogo electrónico, la DEC verifica que los bienes y servicios materia de requerimiento correspondan a las características y condiciones establecidas en los catálogos electrónicos, por lo que, reajusta, en coordinación con el área usuaria, el requerimiento conforme a los bienes o servicios que forman parte del catálogo electrónico."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-278-inc-5",
+      "label": "Párrafo 278.5",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "278.5. En caso de que, con anterioridad del inicio de vigencia del catálogo electrónico, una entidad contratante haya convocado un procedimiento de selección sobre los mismos bienes y servicios, continua con éste. En caso de que dicho procedimiento sea declarado desierto, la siguiente convocatoria se efectúa a través del catálogo electrónico."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

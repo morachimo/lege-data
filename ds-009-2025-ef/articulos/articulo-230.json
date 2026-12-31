@@ -1,0 +1,47 @@
+{
+  "id": "art-230",
+  "label": "Artículo 230",
+  "heading": {
+    "text": "Inicio de la compra centralizada",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-230-inc-1",
+      "label": "Párrafo 230.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "230.1. El procedimiento de compra centralizada puede iniciarse a solicitud de una o más entidades encargantes o mediante el ofrecimiento de la entidad encargada."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "230.1. El procedimiento de compra centralizada puede iniciarse: i) por iniciativa de la DGA, ii) a solicitud de una o más entidades encargantes o, iii) mediante el ofrecimiento de la entidad encargada."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-230-inc-2",
+      "label": "Párrafo 230.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "230.2. Mediante resolución directoral de la DGA, se puede identificar los bienes y servicios a ser contratados mediante compra centralizada obligatoria, las entidades encargantes y las entidades encargadas."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

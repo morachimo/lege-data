@@ -1,0 +1,67 @@
+{
+  "id": "art-138",
+  "label": "Artículo 138",
+  "heading": {
+    "text": "Garantía de fiel cumplimiento para bienes y servicios",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-138-inc-1",
+      "label": "Párrafo 138.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "138.1. Para el caso de los contratos de bienes y servicios la garantía de fiel cumplimiento se mantiene vigente hasta la conformidad de la prestación a cargo del contratista."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-138-inc-2",
+      "label": "Párrafo 138.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "138.2. En caso de servicios que consideren una comisión de éxito, el monto de la garantía de fiel cumplimiento se constituye únicamente sobre la base del honorario fijo."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-138-inc-3",
+      "label": "Párrafo 138.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "138.3. El contratista puede solicitar la reducción proporcional de la garantía de fiel cumplimiento en contratos de suministro siempre que se cuente con la conformidad de al menos la primera mitad de entregables, sin haber incurrido en retrasos ni penalidades."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-138-inc-4",
+      "label": "Párrafo 138.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "138.4. En los contratos para la adquisición de bienes y servicios, la constitución de fideicomiso como garantía de fiel cumplimiento solo procede cuando el plazo de ejecución contractual es mayor a noventa días calendario."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "art-84",
+  "label": "Artículo 84",
+  "heading": {
+    "text": "Declaración de desierto",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-84-inc-1",
+      "label": "Párrafo 84.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "84.1. Un procedimiento de selección queda desierto total o parcialmente cuando no se reciban ofertas o cuando no exista ninguna oferta válida o cuando no se perfeccione el contrato de acuerdo con lo establecido en el artículo 91."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-84-inc-2",
+      "label": "Párrafo 84.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "84.2. En el caso de procedimientos de selección por ítems, la entidad contratante puede declarar desierto uno o más ítems cuando no se admita ninguna oferta, y continuar con las acciones siguientes para continuar la siguiente convocatoria de dichos ítems, independientemente del estado de los demás ítems."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-84-inc-3",
+      "label": "Párrafo 84.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "84.3. Posteriormente a la publicación de la declaratoria de desierto y previo a la siguiente convocatoria, se realiza lo siguiente:",
+            "a) Los evaluadores remiten a la DEC y al funcionario o servidor que aprobó el expediente de contratación un informe en el que identifiquen las causas que no permitieron el otorgamiento de la buena pro en el procedimiento de selección, que es registrado en la Pladicop.",
+            "b) En caso se determine que la causa del desierto se encuentra relacionada con el requerimiento, la DEC informa de ello al área usuaria para que modifique el requerimiento o realiza las modificaciones correspondientes y los remite al área usuaria para su no objeción.",
+            "c) En caso no se haya presentado ninguna oferta, este informe es realizado por la DEC y remitido al funcionario o servidor que tiene facultades para aprobar los expedientes de contratación en la entidad contratante, debiendo proponer las modificaciones a la estrategia de contratación o al requerimiento según corresponda."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-84-inc-4",
+      "label": "Párrafo 84.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "84.4. Las siguientes convocatorias de los procedimientos de selección que se realicen mediante las modalidades abreviadas, consideran el mismo tipo de evaluador del procedimiento original, y se rigen conforme las disposiciones específicas señaladas en las bases estándar para estos."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

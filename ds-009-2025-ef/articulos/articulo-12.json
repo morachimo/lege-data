@@ -1,0 +1,39 @@
+{
+  "id": "art-12",
+  "label": "Artículo 12",
+  "heading": {
+    "text": "Participación de Perú Compras en las contrataciones públicas",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-12-inc-1",
+      "label": "Párrafo 12.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "12.1. Perú Compras promueve, conduce y ejecuta los procesos de estandarización de los requerimientos que contrata el Estado, priorizando aquellos de uso masivo, frecuente o estratégico, y gestiona las modalidades y herramientas para la contratación pública eficiente que se encuentren a su cargo conforme a lo dispuesto en el Reglamento."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-12-inc-2",
+      "label": "Párrafo 12.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "12.2. Perú Compras realiza el acompañamiento a las entidades contratantes en los pilotos que se determine mediante resolución directoral de la DGA."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

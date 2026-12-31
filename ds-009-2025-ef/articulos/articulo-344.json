@@ -1,0 +1,53 @@
+{
+  "id": "art-344",
+  "label": "Artículo 344",
+  "heading": {
+    "text": "Laudo",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-344-inc-1",
+      "label": "Párrafo 344.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "344.1. El laudo, así como sus integraciones, exclusiones, interpretaciones y rectificaciones, es notificado a las partes a través de la Pladicop; para lo cual es responsabilidad del árbitro único o del presidente del tribunal arbitral registrar correctamente dichas decisiones en la referida plataforma, dentro de los diez días hábiles siguientes de haberse emitido dichas decisiones, constituyendo lo contrario, un incumplimiento al encargo como árbitro. La Pladicop no verifica ni aprueba la legalidad de los actos y actuaciones expedidos ni de la información registrada por los árbitros, siendo estos los únicos responsables de velar porque los mismos se sujeten a la normativa vigente y de la exactitud y veracidad de la información."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-344-inc-2",
+      "label": "Párrafo 344.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "344.2. El laudo vincula a las partes del arbitraje, no pudiendo afectar derechos ni facultades legales de personas ni autoridades ajenas al proceso. El laudo se encuentra motivado, sin que sea posible pactar en contrario."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-344-inc-3",
+      "label": "Párrafo 344.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "344.3. El pago reconocido al contratista como resultado de un proceso arbitral se realiza en la oportunidad que establezca el respectivo laudo y como máximo junto con la liquidación o conclusión del contrato, salvo que el proceso arbitral concluya con posterioridad. Para efectuar el pago ordenado en sede arbitral las entidades contratantes deben considerar las disposiciones de la normativa de la materia"
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

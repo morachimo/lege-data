@@ -1,0 +1,1144 @@
+{
+  "id": "ds-009-2025-ef",
+  "title": "Reglamento de la Ley General de Contrataciones Públicas",
+  "subtitle": "Decreto Supremo 009-2025-EF",
+  "published": "2025-01-22",
+  "inForce": "2025-04-22",
+  "checked": "2026-12-31",
+  "regulates": "ley-32069",
+  "structure": [
+    {
+      "id": "titulo-1",
+      "kind": "titulo",
+      "label": "Título I",
+      "heading": "Disposiciones generales",
+      "articles": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    {
+      "id": "titulo-2",
+      "kind": "titulo",
+      "label": "Título II",
+      "heading": "Actores involucrados en el proceso de contratación pública",
+      "children": [
+        {
+          "id": "titulo-2-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "DGA, OECE y Perú Compras",
+          "articles": [
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12"
+          ]
+        },
+        {
+          "id": "titulo-2-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Entidades contratantes",
+          "articles": [
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21"
+          ]
+        },
+        {
+          "id": "titulo-2-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "Proveedores",
+          "children": [
+            {
+              "id": "titulo-2-cap-3-subcap-1",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 1",
+              "heading": "Registro Nacional de Proveedores",
+              "articles": [
+                "22",
+                "23",
+                "24",
+                "25",
+                "26",
+                "27",
+                "28",
+                "29",
+                "30",
+                "31",
+                "32",
+                "33",
+                "34",
+                "35"
+              ]
+            },
+            {
+              "id": "titulo-2-cap-3-subcap-2",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 2",
+              "heading": "Ficha Única del Proveedor",
+              "articles": [
+                "36"
+              ]
+            },
+            {
+              "id": "titulo-2-cap-3-subcap-3",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 3",
+              "heading": "Evaluación del desempeño del proveedor",
+              "articles": [
+                "37",
+                "38"
+              ]
+            },
+            {
+              "id": "titulo-2-cap-3-subcap-4",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 4",
+              "heading": "Impedimentos",
+              "articles": [
+                "39",
+                "40"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-3",
+      "kind": "titulo",
+      "label": "Título III",
+      "heading": "Disposiciones generales a bienes, servicios y obras",
+      "children": [
+        {
+          "id": "titulo-3-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Actuaciones preparatorias",
+          "articles": [
+            "41"
+          ],
+          "children": [
+            {
+              "id": "titulo-3-cap-1-subcap-1",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 1",
+              "heading": "Segmentación de contrataciones y elaboración de requerimientos",
+              "articles": [
+                "42",
+                "43",
+                "44",
+                "45"
+              ]
+            },
+            {
+              "id": "titulo-3-cap-1-subcap-2",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 2",
+              "heading": "Estrategia de contratación",
+              "articles": [
+                "46",
+                "47",
+                "48",
+                "49",
+                "50",
+                "51",
+                "52",
+                "53",
+                "54",
+                "55"
+              ]
+            },
+            {
+              "id": "titulo-3-cap-1-subcap-3",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 3",
+              "heading": "Evaluadores",
+              "articles": [
+                "56",
+                "57",
+                "58",
+                "59",
+                "60",
+                "61"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "titulo-3-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Fase de selección",
+          "articles": [
+            "62"
+          ],
+          "children": [
+            {
+              "id": "titulo-3-cap-2-subcap-1",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 1",
+              "heading": "Convocatoria",
+              "articles": [
+                "63",
+                "64"
+              ]
+            },
+            {
+              "id": "titulo-3-cap-2-subcap-2",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 2",
+              "heading": "Registro de participantes",
+              "articles": [
+                "65"
+              ]
+            },
+            {
+              "id": "titulo-3-cap-2-subcap-3",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 3",
+              "heading": "Cuestionamientos a las bases",
+              "articles": [
+                "66",
+                "67"
+              ]
+            },
+            {
+              "id": "titulo-3-cap-2-subcap-4",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 4",
+              "heading": "Presentación y evaluación de ofertas",
+              "articles": [
+                "68",
+                "69",
+                "70",
+                "71",
+                "72",
+                "73",
+                "74",
+                "75",
+                "76",
+                "77",
+                "78",
+                "79"
+              ]
+            },
+            {
+              "id": "titulo-3-cap-2-subcap-5",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 5",
+              "heading": "Otorgamiento de la buena pro",
+              "articles": [
+                "80",
+                "81",
+                "82",
+                "83",
+                "84",
+                "85"
+              ]
+            },
+            {
+              "id": "titulo-3-cap-2-subcap-6",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 6",
+              "heading": "Perfeccionamiento del contrato",
+              "articles": [
+                "86",
+                "87",
+                "88",
+                "89",
+                "90",
+                "91",
+                "92"
+              ]
+            },
+            {
+              "id": "titulo-3-cap-2-subcap-7",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 7",
+              "heading": "Procedimiento de selección competitivos",
+              "articles": [
+                "93",
+                "94",
+                "95"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "titulo-3-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "Disposiciones especiales para las otras modalidades diferenciadas de procedimientos de selección",
+          "children": [
+            {
+              "id": "titulo-3-cap-3-subcap-1",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 1",
+              "heading": "Subasta inversa electrónica",
+              "articles": [
+                "96"
+              ]
+            },
+            {
+              "id": "titulo-3-cap-3-subcap-2",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 2",
+              "heading": "Comparación de precios",
+              "articles": [
+                "97",
+                "98",
+                "99"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "titulo-3-cap-4",
+          "kind": "capitulo",
+          "label": "Capítulo IV",
+          "heading": "Procedimientos de selección no competitivos",
+          "articles": [
+            "100",
+            "101",
+            "102",
+            "103"
+          ]
+        },
+        {
+          "id": "titulo-3-cap-5",
+          "kind": "capitulo",
+          "label": "Capítulo V",
+          "heading": "Disposiciones generales de ejecución contractual para bienes, servicios y obras",
+          "children": [
+            {
+              "id": "titulo-3-cap-5-subcap-1",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 1",
+              "heading": "Desarrollo de la ejecución contractual",
+              "articles": [
+                "104",
+                "105",
+                "106",
+                "107",
+                "108",
+                "109",
+                "110",
+                "111",
+                "112"
+              ]
+            },
+            {
+              "id": "titulo-3-cap-5-subcap-2",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 2",
+              "heading": "Garantías",
+              "articles": [
+                "113",
+                "114",
+                "115",
+                "116",
+                "117",
+                "118"
+              ]
+            },
+            {
+              "id": "titulo-3-cap-5-subcap-3",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 3",
+              "heading": "Incumplimiento del contrato",
+              "articles": [
+                "119",
+                "120",
+                "121",
+                "122",
+                "123",
+                "124"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-4",
+      "kind": "titulo",
+      "label": "Título IV",
+      "heading": "Proceso de contratación de bienes y servicios",
+      "children": [
+        {
+          "id": "titulo-4-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Disposiciones especiales de la fase de actuaciones preparatorias para bienes y servicios y segmentación de contrataciones",
+          "articles": [
+            "125",
+            "126",
+            "127",
+            "128",
+            "129",
+            "130"
+          ]
+        },
+        {
+          "id": "titulo-4-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Disposiciones especiales de la fase de selección para bienes y servicios",
+          "articles": [
+            "131",
+            "132",
+            "133",
+            "134",
+            "135"
+          ]
+        },
+        {
+          "id": "titulo-4-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "Disposiciones específicas de la fase de ejecución contractual para bienes y servicios",
+          "children": [
+            {
+              "id": "titulo-4-cap-3-subcap-1",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 1",
+              "heading": "Consideraciones sobre el contrato de bienes y servicios",
+              "articles": [
+                "136",
+                "137"
+              ]
+            },
+            {
+              "id": "titulo-4-cap-3-subcap-2",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 2",
+              "heading": "Garantías",
+              "articles": [
+                "138",
+                "139",
+                "140"
+              ]
+            },
+            {
+              "id": "titulo-4-cap-3-subcap-3",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 3",
+              "heading": "Modificaciones contractuales",
+              "articles": [
+                "141",
+                "142",
+                "143"
+              ]
+            },
+            {
+              "id": "titulo-4-cap-3-subcap-4",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 4",
+              "heading": "Culminación del contrato de bienes y servicios",
+              "articles": [
+                "144",
+                "145",
+                "146"
+              ]
+            },
+            {
+              "id": "titulo-4-cap-3-subcap-5",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 5",
+              "heading": "Servicio de operación y/o mantenimiento",
+              "articles": [
+                "147",
+                "148",
+                "149",
+                "150"
+              ]
+            },
+            {
+              "id": "titulo-4-cap-3-subcap-6",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 6",
+              "heading": "Asistencia técnica especializada en gestión de proyectos",
+              "articles": [
+                "151",
+                "152"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-5",
+      "kind": "titulo",
+      "label": "Título V",
+      "heading": "Proceso de contratación de obras y consultoría de obras",
+      "children": [
+        {
+          "id": "titulo-5-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Disposiciones especiales para la fase de actuaciones preparatorias en obras y consultoría de obras",
+          "articles": [
+            "153",
+            "154",
+            "155",
+            "156",
+            "157",
+            "158",
+            "159",
+            "160",
+            "161",
+            "162"
+          ]
+        },
+        {
+          "id": "titulo-5-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Disposiciones especiales de fase de selección para obras y consultoría de obras",
+          "articles": [
+            "163",
+            "164",
+            "165",
+            "166",
+            "167"
+          ]
+        },
+        {
+          "id": "titulo-5-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "Disposiciones específicas para la ejecución contractual de obras y consultoría de obras",
+          "children": [
+            {
+              "id": "titulo-5-cap-3-subcap-1",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 1",
+              "heading": "Contrato de obras y consultoría de obras",
+              "articles": [
+                "168",
+                "169"
+              ]
+            },
+            {
+              "id": "titulo-5-cap-3-subcap-2",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 2",
+              "heading": "Expediente técnico de obra",
+              "articles": [
+                "170",
+                "171",
+                "172",
+                "173",
+                "174",
+                "175"
+              ]
+            },
+            {
+              "id": "titulo-5-cap-3-subcap-3",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 3",
+              "heading": "Inicio de la ejecución contractual en obras y consultoría de obras",
+              "articles": [
+                "176",
+                "177"
+              ]
+            },
+            {
+              "id": "titulo-5-cap-3-subcap-4",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 4",
+              "heading": "Adelantos",
+              "articles": [
+                "178",
+                "179",
+                "180",
+                "181"
+              ]
+            },
+            {
+              "id": "titulo-5-cap-3-subcap-5",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 5",
+              "heading": "Garantías",
+              "articles": [
+                "182",
+                "183",
+                "184"
+              ]
+            },
+            {
+              "id": "titulo-5-cap-3-subcap-6",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 6",
+              "heading": "Supervisión",
+              "articles": [
+                "185",
+                "186",
+                "187"
+              ]
+            },
+            {
+              "id": "titulo-5-cap-3-subcap-7",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 7",
+              "heading": "Desarrollo y modificaciones contractuales",
+              "articles": [
+                "188",
+                "189",
+                "190",
+                "191",
+                "192",
+                "193",
+                "194",
+                "195",
+                "196",
+                "197",
+                "198",
+                "199",
+                "200",
+                "201",
+                "202",
+                "203",
+                "204",
+                "205",
+                "206",
+                "207",
+                "208",
+                "209"
+              ]
+            },
+            {
+              "id": "titulo-5-cap-3-subcap-8",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 8",
+              "heading": "Pago de valorizaciones en obras y consultoría de obras",
+              "articles": [
+                "210",
+                "211"
+              ]
+            },
+            {
+              "id": "titulo-5-cap-3-subcap-9",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 9",
+              "heading": "Recepción y liquidación de obras y consultoría de obras",
+              "articles": [
+                "212",
+                "213",
+                "214",
+                "215",
+                "216"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "titulo-5-cap-4",
+          "kind": "capitulo",
+          "label": "Capítulo IV",
+          "heading": "Contratos estandarizados",
+          "articles": [
+            "217",
+            "218",
+            "219",
+            "220",
+            "221",
+            "222",
+            "223",
+            "224",
+            "225"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-6",
+      "kind": "titulo",
+      "label": "Título VI",
+      "heading": "Modalidades de la contratación pública eficiente",
+      "children": [
+        {
+          "id": "titulo-6-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Contratos menores",
+          "articles": [
+            "226",
+            "227",
+            "228",
+            "229"
+          ]
+        },
+        {
+          "id": "titulo-6-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Compra centralizada",
+          "articles": [
+            "230",
+            "231",
+            "232",
+            "233",
+            "234",
+            "235",
+            "236"
+          ]
+        },
+        {
+          "id": "titulo-6-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "Compras por encargo",
+          "articles": [
+            "237",
+            "238",
+            "239"
+          ]
+        },
+        {
+          "id": "titulo-6-cap-4",
+          "kind": "capitulo",
+          "label": "Capítulo IV",
+          "heading": "Compra corporativa",
+          "articles": [
+            "240",
+            "241",
+            "242",
+            "243",
+            "244"
+          ]
+        },
+        {
+          "id": "titulo-6-cap-5",
+          "kind": "capitulo",
+          "label": "Capítulo V",
+          "heading": "Acuerdo marco",
+          "articles": [
+            "245",
+            "246"
+          ]
+        },
+        {
+          "id": "titulo-6-cap-6",
+          "kind": "capitulo",
+          "label": "Capítulo VI",
+          "heading": "Compras públicas de innovación",
+          "articles": [
+            "247",
+            "248",
+            "249",
+            "250",
+            "251",
+            "252",
+            "253",
+            "254",
+            "255"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-7",
+      "kind": "titulo",
+      "label": "Título VII",
+      "heading": "Herramientas facilitadoras de las contrataciones públicas",
+      "children": [
+        {
+          "id": "titulo-7-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Pladicop",
+          "articles": [
+            "256",
+            "257",
+            "258"
+          ]
+        },
+        {
+          "id": "titulo-7-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Estandarización de requerimientos",
+          "articles": [
+            "259",
+            "260",
+            "261",
+            "262",
+            "263",
+            "264",
+            "265",
+            "266",
+            "267",
+            "268",
+            "269",
+            "270"
+          ]
+        },
+        {
+          "id": "titulo-7-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "Catálogos electrónicos de acuerdo marco",
+          "articles": [
+            "271",
+            "272",
+            "273",
+            "274",
+            "275",
+            "276",
+            "277",
+            "278",
+            "279",
+            "280",
+            "281"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-8",
+      "kind": "titulo",
+      "label": "Título VIII",
+      "heading": "Contrataciones para la prevención y atención de emergencias",
+      "articles": [
+        "282",
+        "283",
+        "284",
+        "285",
+        "286",
+        "287",
+        "288",
+        "289",
+        "290",
+        "291",
+        "292"
+      ]
+    },
+    {
+      "id": "titulo-9",
+      "kind": "titulo",
+      "label": "Título IX",
+      "heading": "Contratación de bienes y servicios en salud",
+      "children": [
+        {
+          "id": "titulo-9-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Mecanismos diferenciados de adquisición",
+          "articles": [
+            "293",
+            "294",
+            "295",
+            "296",
+            "297",
+            "298",
+            "299",
+            "300"
+          ]
+        },
+        {
+          "id": "titulo-9-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Condiciones especiales para la adquisición de productos farmacéuticos y dispositivos médicos mediante subasta inversa electrónica",
+          "articles": [
+            "301"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-10",
+      "kind": "titulo",
+      "label": "Título X",
+      "heading": "Solución de controversias previas al perfeccionamiento del contrato",
+      "articles": [
+        "302",
+        "303",
+        "304",
+        "305",
+        "306",
+        "307",
+        "308",
+        "309",
+        "310",
+        "311",
+        "312",
+        "313",
+        "314",
+        "315",
+        "316",
+        "317"
+      ]
+    },
+    {
+      "id": "titulo-11",
+      "kind": "titulo",
+      "label": "Título XI",
+      "heading": "Solución de controversias desde el perfeccionamiento del contrato",
+      "children": [
+        {
+          "id": "titulo-11-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Registro de instituciones arbitrales y centros de administración de juntas de prevención y resolución de disputas",
+          "articles": [
+            "318",
+            "319",
+            "320",
+            "321",
+            "322",
+            "323",
+            "324",
+            "325",
+            "326"
+          ]
+        },
+        {
+          "id": "titulo-11-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Impedimentos y requisitos para los árbitros y adjudicadores",
+          "articles": [
+            "327",
+            "328",
+            "329"
+          ]
+        },
+        {
+          "id": "titulo-11-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "Mecanismos de solución de controversias contractuales",
+          "articles": [
+            "330"
+          ],
+          "children": [
+            {
+              "id": "titulo-11-cap-3-subcap-1",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 1",
+              "heading": "Arbitraje",
+              "articles": [
+                "331",
+                "332",
+                "333",
+                "334",
+                "335",
+                "336",
+                "337",
+                "338",
+                "339",
+                "340",
+                "341",
+                "342",
+                "343",
+                "344",
+                "345"
+              ]
+            },
+            {
+              "id": "titulo-11-cap-3-subcap-2",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo 2",
+              "heading": "Junta de Prevención y Resolución de Disputas",
+              "articles": [
+                "346",
+                "347",
+                "348",
+                "349",
+                "350",
+                "351",
+                "352",
+                "353",
+                "354"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-12",
+      "kind": "titulo",
+      "label": "Título XII",
+      "heading": "Régimen de infracciones y sanciones",
+      "children": [
+        {
+          "id": "titulo-12-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Procedimiento sancionador a proveedores, participantes, postores, contratistas y subcontratistas",
+          "articles": [
+            "355",
+            "356",
+            "357",
+            "358",
+            "359",
+            "360",
+            "361",
+            "362",
+            "363",
+            "364",
+            "365",
+            "366",
+            "367",
+            "368",
+            "369",
+            "370",
+            "371",
+            "372"
+          ]
+        },
+        {
+          "id": "titulo-12-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Procedimiento sancionador a instituciones arbitrales y centros de administración de juntas de prevención y resolución de disputas",
+          "articles": [
+            "373",
+            "374",
+            "375",
+            "376",
+            "377",
+            "378",
+            "379",
+            "380"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-13",
+      "kind": "titulo",
+      "label": "Título XIII",
+      "heading": "Condiciones y requisitos de los procedimientos administrativos y los servicios prestados en exclusividad del OECE",
+      "children": [
+        {
+          "id": "titulo-13-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Condiciones y requisitos de los procedimientos administrativos del OECE",
+          "articles": [
+            "381",
+            "382",
+            "383",
+            "384",
+            "385",
+            "386",
+            "387",
+            "388"
+          ]
+        },
+        {
+          "id": "titulo-13-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Requisitos de los servicios prestados en exclusividad del OECE",
+          "articles": [
+            "389"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "disposiciones-complementarias-finales",
+      "kind": "disposiciones",
+      "heading": "Disposiciones complementarias finales",
+      "disposiciones": [
+        "disposicion-complementaria-final-1",
+        "disposicion-complementaria-final-2",
+        "disposicion-complementaria-final-3",
+        "disposicion-complementaria-final-4",
+        "disposicion-complementaria-final-5",
+        "disposicion-complementaria-final-6",
+        "disposicion-complementaria-final-7",
+        "disposicion-complementaria-final-8",
+        "disposicion-complementaria-final-9",
+        "disposicion-complementaria-final-10",
+        "disposicion-complementaria-final-11",
+        "disposicion-complementaria-final-12",
+        "disposicion-complementaria-final-13",
+        "disposicion-complementaria-final-14"
+      ]
+    },
+    {
+      "id": "disposiciones-complementarias-transitorias",
+      "kind": "disposiciones",
+      "heading": "Disposiciones complementarias transitorias",
+      "disposiciones": [
+        "disposicion-complementaria-transitoria-1",
+        "disposicion-complementaria-transitoria-2",
+        "disposicion-complementaria-transitoria-3",
+        "disposicion-complementaria-transitoria-4",
+        "disposicion-complementaria-transitoria-5",
+        "disposicion-complementaria-transitoria-6",
+        "disposicion-complementaria-transitoria-7",
+        "disposicion-complementaria-transitoria-8",
+        "disposicion-complementaria-transitoria-9",
+        "disposicion-complementaria-transitoria-10",
+        "disposicion-complementaria-transitoria-11",
+        "disposicion-complementaria-transitoria-12",
+        "disposicion-complementaria-transitoria-13",
+        "disposicion-complementaria-transitoria-14",
+        "disposicion-complementaria-transitoria-15",
+        "disposicion-complementaria-transitoria-16",
+        "disposicion-complementaria-transitoria-17",
+        "disposicion-complementaria-transitoria-18",
+        "disposicion-complementaria-transitoria-19",
+        "disposicion-complementaria-transitoria-20",
+        "disposicion-complementaria-transitoria-21",
+        "disposicion-complementaria-transitoria-22"
+      ]
+    },
+    {
+      "id": "disposiciones-complementarias-derogatorias",
+      "kind": "disposiciones",
+      "heading": "Disposición complementaria derogatoria",
+      "disposiciones": [
+        "disposicion-complementaria-derogatoria-1"
+      ]
+    }
+  ],
+  "annexes": [
+    {
+      "id": "anexo-1",
+      "name": "Anexo I",
+      "title": "Anexo I: definiciones",
+      "file": "anexo-1-definiciones.pdf",
+      "source": {
+        "label": "El Peruano, separata especial del 22 de enero de 2025",
+        "url": "https://busquedas.elperuano.pe/dispositivo/SE/2364207-1"
+      },
+      "note": "Es el texto publicado en 2025. El Decreto Supremo 001-2026-EF cambió después las definiciones 13, 30 y 67."
+    },
+    {
+      "id": "anexo-2",
+      "name": "Anexo II",
+      "title": "Anexo II: formularios de los procedimientos administrativos a cargo del OECE",
+      "file": "anexo-2-formularios.pdf",
+      "source": {
+        "label": "El Peruano, separata especial del 22 de enero de 2025",
+        "url": "https://busquedas.elperuano.pe/dispositivo/SE/2364207-1"
+      },
+      "note": "Son los formularios publicados en 2025. La Resolución D000073-2026-OECE-PRE cambió después algunos de los referidos a instituciones arbitrales y centros de juntas de prevención y resolución de disputas."
+    }
+  ]
+}

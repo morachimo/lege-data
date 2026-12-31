@@ -1,0 +1,53 @@
+{
+  "id": "art-57",
+  "label": "Artículo 57",
+  "heading": {
+    "text": "Expertos",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-57-inc-1",
+      "label": "Párrafo 57.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "57.1. Para ser designado experto en un comité o jurado, se requiere poseer experiencia profesional y especialidad en el objeto de la contratación. Los perfiles y requisitos para ser experto son determinados en la estrategia de contratación o en cualquier momento luego de la aprobación del PAC del CMN, en caso se requiera realizar gestiones tempranas para contar con el o los expertos desde la estrategia de contratación."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-57-inc-2",
+      "label": "Párrafo 57.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "57.2. En el caso del jurado, los expertos cuentan con no menos de ocho años de experiencia general y cinco años de experiencia en la especialidad correspondiente al objeto de la convocatoria."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-57-inc-3",
+      "label": "Párrafo 57.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "57.3. Los expertos pueden ser servidores de la misma entidad contratante o de otra con la que se haya gestionado el apoyo para tal efecto. Asimismo, puede contratarse un proveedor para prestar el servicio de experto en uno o más procesos de contratación."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

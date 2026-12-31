@@ -1,0 +1,92 @@
+{
+  "id": "art-166",
+  "label": "Artículo 166",
+  "heading": {
+    "text": "Evaluación de ofertas económicas de obras y consultoría de obras bajo sistemas de entrega distintos a solo construcción",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-166-inc-1",
+      "label": "Párrafo 166.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "166.1. En los procedimientos de selección de obras bajo el sistema de entrega de diseño y construcción, los postores realizan una oferta económica que contienen dos rubros: i) costo de la ejecución de la obra, y ii) el costo del diseño. Del total contemplado como cuantía de la contratación, solo aquella correspondiente al rubro costo de la ejecución de la obra, es punto de referencia para las ofertas."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "166.1. En los procedimientos de selección de obras bajo el sistema de entrega de diseño y construcción, los postores realizan una oferta económica que contiene: i) el monto ofertado para el componente de ejecución de la obra, y ii) el monto ofertado para el componente de diseño. En las bases se indica la cuantía de la contratación de cada componente que son punto de referencia para la oferta."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-166-inc-2",
+      "label": "Párrafo 166.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "166.2. La evaluación económica se realiza sobre cien puntos únicamente respecto al rubro correspondiente al costo del diseño, mientras que el monto de la oferta económica del rubro correspondiente a la ejecución de la obra es fijo al 100%, por lo que no es materia de calificación. Los evaluadores descalifican las ofertas económicas que consideren una cuantía diferente al 100% en el rubro correspondiente a la ejecución de la obra. Esta evaluación también es aplicable al sistema de entrega diseño, construcción, operación y mantenimiento, en cuyo caso se incluye en el rubro materia de calificación el costo del diseño, la operación y el mantenimiento."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "166.2. El monto ofertado para el componente de diseño no debe ser menor al 90% de su cuantía y su evaluación se realiza sobre cien puntos. El monto ofertado para el componente de ejecución de la obra es fijo al 100%, por lo que no es materia de evaluación. Los evaluadores descalifican las ofertas económicas que consideren una cuantía diferente al 100% para el componente de ejecución de la obra. Estas evaluaciones son aplicables a los componentes de diseño y ejecución de obra, respectivamente, en el sistema de entrega diseño, construcción, operación y mantenimiento."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-166-inc-3",
+      "label": "Párrafo 166.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "166.3. En los procedimientos de selección de obras bajo los sistemas de entrega de gestión del diseño y construcción al riesgo, gestión del diseño y construcción de agencia y entrega integrada de proyecto o alianza; y en las consultorías de obras, la evaluación de las ofertas se realiza conforme lo dispuesto en las disposiciones generales del Reglamento y las bases estándar."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-166-inc-4",
+      "label": "Párrafo 166.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "166.4. En los procedimientos de selección de consultorías obras bajo sistema de entrega de solo formulación y solo diseño, así como en la supervisión de obras, la cuantía de la contratación determinada mediante una estructura de costos es punto de referencia para las ofertas, conforme a lo siguiente:",
+            "a) Oferta económica limitada: la oferta económica de los postores no debe ser menor al 90% de la cuantía de la contratación. Los evaluadores descalifican las propuestas que no cumplan el referido mínimo."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "166.4. En los procedimientos de selección de consultorías de obras, la cuantía de la contratación determinada mediante una estructura de costos es punto de referencia para las ofertas. En dichos procedimientos de selección, se aplica el método de evaluación de la oferta económica limitada, en la cual, la oferta económica de los postores no debe ser menor al 90% de la cuantía de la contratación. Los evaluadores descalifican las propuestas que no cumplan el referido mínimo."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

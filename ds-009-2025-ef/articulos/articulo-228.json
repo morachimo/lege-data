@@ -1,0 +1,81 @@
+{
+  "id": "art-228",
+  "label": "Artículo 228",
+  "heading": {
+    "text": "Tramitación de contratos menores",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-228-inc-1",
+      "label": "Párrafo 228.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "228.1. El requerimiento formulado por el área usuaria en coordinación con la DEC se registra en la Pladicop."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-228-inc-2",
+      "label": "Párrafo 228.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "228.2. La DEC, a través de la Pladicop, solicita y recibe cotizaciones de proveedores que cuenten con RNP y pertenezcan al rubro del objeto de la contratación y selecciona una oferta que cumpla con el requerimiento conforme al principio del valor por dinero."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-228-inc-3",
+      "label": "Párrafo 228.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "228.3. Una vez seleccionado el proveedor, se gestiona la certificación de crédito presupuestario y/o previsión presupuestaria."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-228-inc-4",
+      "label": "Párrafo 228.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "228.4. El contrato menor se perfecciona con la notificación de una orden de compra o de servicio al proveedor seleccionado a través de la Pladicop, o con la suscripción de un contrato que se publica en la Pladicop. El requerimiento forma parte del contrato menor. En caso la prestación supere el año fiscal, es perfeccionado mediante la suscripción de un contrato."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-228-inc-5",
+      "label": "Párrafo 228.5",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "228.5. El plazo de ejecución de los contratos menores inicia de acuerdo con lo establecido en el requerimiento, en su defecto, inicia al día siguiente de notificada la orden de compra o servicio o suscrito el contrato, según corresponda."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

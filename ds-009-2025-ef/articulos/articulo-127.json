@@ -1,0 +1,43 @@
+{
+  "id": "art-127",
+  "label": "Artículo 127",
+  "heading": {
+    "text": "Interacción con el mercado para bienes y servicios",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-127-inc-1",
+      "label": "Párrafo 127.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "127.1. La DEC, empleando como base la segmentación de contrataciones, utiliza los siguientes niveles de acuerdo con los tipos de interacción con el mercado:",
+            "a) Indagación básica: para requerimientos rutinarios.",
+            "b) Indagación avanzada: para requerimientos operacionales.",
+            "c) Consulta al mercado básica: para requerimientos críticos.",
+            "d) Consulta al mercado avanzada: para requerimientos estratégicos."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-127-inc-2",
+      "label": "Párrafo 127.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "127.2. La DEC puede utilizar un nivel más avanzado de interacción con el mercado para atender un requerimiento, de considerarlo pertinente en la estrategia de contratación."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

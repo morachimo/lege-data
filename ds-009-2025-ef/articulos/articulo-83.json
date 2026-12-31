@@ -1,0 +1,53 @@
+{
+  "id": "art-83",
+  "label": "Artículo 83",
+  "heading": {
+    "text": "Verificación posterior a la oferta ganadora",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-83-inc-1",
+      "label": "Párrafo 83.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "83.1. Dentro de los diez días hábiles posteriores al consentimiento de la buena pro, la DEC inicia la verificación posterior de los documentos de la oferta del postor ganador de la buena pro que no consten o no se hubieran verificado a través de la FUP."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-83-inc-2",
+      "label": "Párrafo 83.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "83.2. En caso de que, como producto de dicha verificación, se compruebe la inexactitud o falsedad en los documentos, información o declaraciones presentada, la autoridad de la gestión administrativa puede declarar la nulidad del otorgamiento de la buena pro o del contrato, dependiendo de la oportunidad en que se hizo la comprobación, de conformidad con lo establecido en la Ley y el Reglamento."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-83-inc-3",
+      "label": "Párrafo 83.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "83.3. Adicionalmente, la entidad contratante comunica al TCP para que inicie el procedimiento administrativo sancionador."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}
