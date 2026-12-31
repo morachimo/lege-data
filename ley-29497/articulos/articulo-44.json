@@ -1,0 +1,20 @@
+{
+  "id": "art-44",
+  "label": "Artículo 44",
+  "heading": {
+    "text": "Audiencia de juzgamiento",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2010-07-15",
+      "norm": "original",
+      "text": [
+        "La audiencia de juzgamiento se realiza en acto único y concentra las etapas de confrontación de posiciones, actuación probatoria, alegatos y sentencia.",
+        "La audiencia de juzgamiento se inicia con la acreditación de las partes o apoderados y sus abogados. Si ambas partes inasisten, el juez declara la conclusión del proceso si, dentro de los treinta (30) días naturales siguientes, ninguna de las partes hubiese solicitado fecha para nueva audiencia."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

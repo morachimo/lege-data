@@ -1,0 +1,21 @@
+{
+  "id": "art-50",
+  "label": "Artículo 50",
+  "heading": {
+    "text": "Admisión de la demanda",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2010-07-15",
+      "norm": "original",
+      "text": [
+        "Además de los requisitos de la demanda, la sala laboral verifica si esta se ha interpuesto dentro de los diez (10) días hábiles siguientes de haberse notificado el laudo arbitral que haciendo las veces de convenio colectivo resuelve el conflicto económico o de creación de derechos, o su aclaración; en caso contrario, declara la improcedencia de la demanda y la conclusión del proceso.",
+        "Esta resolución es apelable en el plazo de cinco (5) días hábiles.",
+        "Los únicos medios probatorios admisibles en este proceso son los documentos, los cuales deben ser acompañados necesariamente con los escritos de demanda y contestación."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

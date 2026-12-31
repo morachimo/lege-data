@@ -1,0 +1,19 @@
+{
+  "id": "art-58",
+  "label": "Artículo 58",
+  "heading": {
+    "text": "Competencia para la ejecución de resoluciones judiciales firmes y actas de conciliación judicial",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2010-07-15",
+      "norm": "original",
+      "text": [
+        "Las resoluciones judiciales firmes y actas de conciliación judicial se ejecutan exclusivamente ante el juez que conoció la demanda y dentro del mismo expediente. Si la demanda se hubiese iniciado ante una sala laboral, es competente el juez especializado de trabajo de turno."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

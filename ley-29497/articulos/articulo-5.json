@@ -1,0 +1,19 @@
+{
+  "id": "art-5",
+  "label": "Artículo 5",
+  "heading": {
+    "text": "Determinación de la cuantía",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2010-07-15",
+      "norm": "original",
+      "text": [
+        "La cuantía está determinada por la suma de todos los extremos contenidos en la demanda, tal como hayan sido liquidados por el demandante. Los intereses, las costas, los costos y los conceptos que se devenguen con posterioridad a la fecha de interposición de la demanda no se consideran en la determinación de la cuantía."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "art-i",
+  "label": "Artículo I",
+  "heading": {
+    "text": "Principios del proceso laboral",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2010-07-15",
+      "norm": "original",
+      "text": [
+        "El proceso laboral se inspira, entre otros, en los principios de inmediación, oralidad, concentración, celeridad, economía procesal y veracidad."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

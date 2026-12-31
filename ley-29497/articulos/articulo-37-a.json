@@ -1,0 +1,22 @@
+{
+  "id": "art-37-a",
+  "label": "Artículo 37-A",
+  "heading": {
+    "text": "Competencia",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2023-04-30",
+      "norm": "ley-31699",
+      "text": [
+        "1. El recurso atribuye a la Sala Constitucional y Social de la Corte Suprema de Justicia de la República el conocimiento del proceso solo en cuanto a las causales de casación expresamente invocadas por el recurrente.",
+        "2. La competencia de la Sala Constitucional y Social de la Corte Suprema de Justicia de la República se ejerce sobre los errores jurídicos que contenga la resolución recurrida. Está sujeta de manera absoluta a los hechos legalmente probados y establecidos en la sentencia o auto recurridos.",
+        "3. Los errores jurídicos de la sentencia recurrida que no influyan en su parte dispositiva no causan nulidad. La Sala Constitucional y Social de la Corte Suprema de Justicia de la República debe corregirlos en la sentencia casatoria."
+      ],
+      "checked": "2026-12-31",
+      "note": "Los procesos iniciados antes de la Ley 31699 se adecúan a ella si no tenían sentencia de segunda instancia."
+    }
+  ]
+}

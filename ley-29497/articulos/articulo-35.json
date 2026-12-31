@@ -1,0 +1,41 @@
+{
+  "id": "art-35",
+  "label": "Artículo 35",
+  "heading": {
+    "text": "Requisitos de admisibilidad del recurso de casación",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2010-07-15",
+      "norm": "original",
+      "text": [
+        "El recurso de casación se interpone:",
+        "1. Contra las sentencias y autos expedidos por las salas superiores que, como órganos de segundo grado, ponen fin al proceso. En el caso de sentencias el monto total reconocido en ella debe superar las cien (100) Unidades de Referencia Procesal (URP). No procede el recurso contra las resoluciones que ordenan a la instancia inferior emitir un nuevo pronunciamiento.",
+        "2. Ante el órgano jurisdiccional que emitió la resolución impugnada. La sala superior debe remitir el expediente a la Sala Suprema, sin más trámite, dentro del plazo de tres (3) días hábiles.",
+        "3. Dentro del plazo de diez (10) días hábiles siguientes de notificada la resolución que se impugna.",
+        "4. Adjuntando el recibo de la tasa respectiva. Si el recurso no cumple con este requisito, la Sala Suprema concede al impugnante un plazo de tres (3) días hábiles para subsanarlo. Vencido el plazo sin que se produzca la subsanación, se rechaza el recurso."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2023-04-30",
+      "norm": "ley-31699",
+      "text": [
+        "1. El recurso de casación se interpone contra las sentencias o autos que ponen fin al proceso, expedidos por las salas superiores como órganos de segundo grado. En caso de sentencias que obliguen a dar suma de dinero, el monto total reconocido en ella debe superar las quinientas unidades de referencia procesal.",
+        "2. El recurso se interpone:",
+        "a) Ante la sala superior que emitió la resolución impugnada.",
+        "b) Dentro del plazo de diez días, contados desde el día siguiente de notificada la resolución que se impugna más el término de la distancia cuando corresponda.",
+        "c) Adjuntando el recibo de pago del arancel judicial correspondiente.",
+        "3. Si no se cumple con lo previsto en el numeral 1 o los literales a) o b) del numeral 2, la sala superior declara inadmisible el recurso e impondrá una multa no menor de diez ni mayor de cincuenta unidades de referencia procesal en caso de que considere que su interposición tuvo como causa una conducta maliciosa o temeraria.",
+        "4. Si no se cumple con lo previsto en el literal c) del numeral 2, la sala superior concede al impugnante un plazo de tres días para su subsanación. Vencido el plazo sin que se produzca la subsanación, la sala superior declara inadmisible el recurso. Sin perjuicio de la inadmisibilidad, se sanciona con una multa no menor de diez ni mayor de veinte unidades de referencia procesal si se advierte una conducta maliciosa o temeraria.",
+        "5. La sala superior califica la admisibilidad del recurso dentro de un plazo máximo de veinte días hábiles contados desde su interposición.",
+        "6. Si la sala superior admite el recurso de casación, eleva copia de los principales actuados del expediente a la Corte Suprema de Justicia de la República, en un plazo máximo de cinco días hábiles. Dentro del mismo plazo, también notifica a las partes en sus respectivas casillas electrónicas con el auto de admisión del recurso y el recurso correspondiente."
+      ],
+      "checked": "2026-12-31",
+      "note": "Los procesos iniciados antes de la Ley 31699 se adecúan a ella si no tenían sentencia de segunda instancia.",
+      "heading": "Interposición y admisión del recurso de casación"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "art-6",
+  "label": "Artículo 6",
+  "heading": {
+    "text": "Competencia por territorio",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2010-07-15",
+      "norm": "original",
+      "text": [
+        "A elección del demandante es competente el juez del lugar del domicilio principal del demandado o el del último lugar donde se prestaron los servicios.",
+        "Si la demanda está dirigida contra quien prestó los servicios, sólo es competente el juez del domicilio de éste.",
+        "En la impugnación de laudos arbitrales derivados de una negociación colectiva es competente la sala laboral del lugar donde se expidió el laudo.",
+        "La competencia por razón de territorio sólo puede ser prorrogada cuando resulta a favor del prestador de servicios."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

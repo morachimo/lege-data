@@ -1,0 +1,29 @@
+{
+  "id": "art-10",
+  "label": "Artículo 10",
+  "heading": {
+    "text": "Defensa pública a cargo del Ministerio de Justicia",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2010-07-15",
+      "norm": "original",
+      "text": [
+        "La madre gestante, el menor de edad y la persona con discapacidad que trabajan tienen derecho a la defensa pública, regulada por la ley de la materia."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2026-01-25",
+      "norm": "dleg-1703",
+      "text": [
+        "La madre gestante, el menor de edad y la persona con discapacidad que trabajan tienen derecho a la defensa pública de la Superintendencia de Defensa Pública y Acceso a la Justicia, regulada por la ley de la materia."
+      ],
+      "checked": "2026-12-31",
+      "note": "El Decreto Legislativo 1703 crea la Superintendencia de Defensa Pública y prevé que empiece funciones cuando termine la fusión con la Dirección General de Defensa Pública, lo que declara el Ministerio de Justicia.",
+      "heading": "Defensa pública a cargo de la Superintendencia de Defensa Pública y Acceso a la Justicia"
+    }
+  ]
+}

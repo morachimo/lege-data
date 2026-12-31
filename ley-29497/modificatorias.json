@@ -1,0 +1,32 @@
+{
+  "original": {
+    "kind": "ley",
+    "label": "Texto original",
+    "title": "Nueva Ley Procesal del Trabajo",
+    "published": "2010-01-15"
+  },
+  "ley-30229": {
+    "kind": "ley-reforma",
+    "label": "Ley 30229",
+    "title": "Remates y notificaciones judiciales por medios electrónicos",
+    "published": "2014-07-12"
+  },
+  "ley-31699": {
+    "kind": "ley-reforma",
+    "label": "Ley 31699",
+    "title": "Optimiza el recurso de casación laboral",
+    "published": "2023-03-01"
+  },
+  "ley-32155": {
+    "kind": "ley-reforma",
+    "label": "Ley 32155",
+    "title": "Competencia de los juzgados laborales",
+    "published": "2024-11-07"
+  },
+  "dleg-1703": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1703",
+    "title": "Crea la Superintendencia de Defensa Pública",
+    "published": "2026-01-24"
+  }
+}

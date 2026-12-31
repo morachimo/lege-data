@@ -1,0 +1,21 @@
+{
+  "id": "art-19",
+  "label": "Artículo 19",
+  "heading": {
+    "text": "Requisitos de la contestación",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2010-07-15",
+      "norm": "original",
+      "text": [
+        "La contestación de la demanda se presenta por escrito y debe contener los requisitos y anexos establecidos en la norma procesal civil, sin incluir ningún pliego dirigido a la contraparte, los testigos o los peritos; sin embargo, debe indicarse la finalidad de cada medio de prueba.",
+        "La contestación contiene todas las defensas procesales y de fondo que el demandado estime convenientes. Si el demandado no niega expresamente los hechos expuestos en la demanda, estos son considerados admitidos.",
+        "La reconvención es improcedente."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

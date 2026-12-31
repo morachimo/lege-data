@@ -1,0 +1,19 @@
+{
+  "id": "art-41",
+  "label": "Artículo 41",
+  "heading": {
+    "text": "Publicación de sentencias",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2010-07-15",
+      "norm": "original",
+      "text": [
+        "El texto íntegro de todas las sentencias casatorias y las resoluciones que declaran improcedente el recurso de casación se publican obligatoriamente en el diario oficial El Peruano, aunque no establezcan precedente. La publicación se hace dentro de los sesenta (60) días de expedidas, bajo responsabilidad."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}
