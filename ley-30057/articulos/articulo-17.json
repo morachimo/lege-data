@@ -1,0 +1,29 @@
+{
+  "id": "art-17",
+  "label": "Artículo 17",
+  "heading": {
+    "text": "Reglas especiales para la formación laboral",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2013-07-05",
+      "norm": "original",
+      "text": [
+        "El personal del Servicio Civil puede acceder a la formación laboral con cargo a los recursos de la entidad. Los recursos asignados para la formación laboral, en el caso de los funcionarios públicos y servidores civiles de confianza, no puede exceder, por año, del doble del total de su compensación económica mensualizada.",
+        "Las oficinas de recursos humanos o las que hagan sus veces gestionan dicha capacitación, conforme a la presente Ley y sus disposiciones reglamentarias y complementarias."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2024-07-27",
+      "norm": "ley-32103",
+      "text": [
+        "El personal del Servicio Civil puede acceder a la formación laboral con cargo a los recursos de la entidad. Los recursos asignados para la formación laboral, en el caso de los funcionarios públicos y servidores civiles de confianza, no puede exceder de dos (02) Unidades Impositivas Tributarias (UIT) por año, por servidor.",
+        "Las oficinas de recursos humanos o las que hagan sus veces gestionan dicha capacitación, conforme a la presente Ley y sus disposiciones reglamentarias y complementarias."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

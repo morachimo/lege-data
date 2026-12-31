@@ -1,0 +1,33 @@
+{
+  "id": "art-42",
+  "label": "Artículo 42",
+  "heading": {
+    "text": "Solicitudes de cambio de condiciones de trabajo o condiciones de empleo",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2013-07-05",
+      "norm": "original",
+      "text": [
+        "Los servidores civiles tienen derecho a solicitar la mejora de sus compensaciones no económicas, incluyendo el cambio de condiciones de trabajo o condiciones de empleo, de acuerdo con las posibilidades presupuestarias y de infraestructura de la entidad y la naturaleza de las funciones que en ella se cumplen."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2016-05-05",
+      "norm": "tc-0025-2013",
+      "text": [
+        "Los servidores civiles tienen derecho a solicitar la mejora de sus condiciones de trabajo o condiciones de empleo, de acuerdo con las posibilidades presupuestarias y de infraestructura de la entidad y la naturaleza de las funciones que en ella se cumplen."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2021-05-03",
+      "norm": "ley-31188",
+      "text": [],
+      "checked": "2026-12-31"
+    }
+  ]
+}

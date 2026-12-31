@@ -1,0 +1,26 @@
+{
+  "id": "art-1",
+  "label": "Artículo 1",
+  "heading": {
+    "text": "Ámbito de aplicación",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2013-07-05",
+      "norm": "original",
+      "text": [
+        "El régimen del Servicio Civil se aplica a las entidades públicas de:",
+        "a) El Poder Ejecutivo, incluyendo Ministerios y Organismos Públicos.",
+        "b) El Poder Legislativo.",
+        "c) El Poder Judicial.",
+        "d) Los Gobiernos Regionales.",
+        "e) Los Gobiernos Locales.",
+        "f) Los Organismos a los que la Constitución Política del Perú y las leyes confieren autonomía.",
+        "g) Las demás entidades y organismos, proyectos y programas del Estado, cuyas actividades se realizan en virtud de potestades administrativas y, por tanto, se consideran sujetas a las normas comunes de derecho público."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}
