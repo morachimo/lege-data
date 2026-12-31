@@ -1,0 +1,26 @@
+{
+  "id": "art-1",
+  "label": "Artículo 1",
+  "heading": {
+    "text": "Ámbito de aplicación",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2002-08-14",
+      "norm": "original",
+      "text": [
+        "Los Principios, Deberes y Prohibiciones éticos que se establecen en el presente Código de Ética de la Función Pública rigen para los servidores públicos de las entidades de la Administración Pública, de acuerdo a lo establecido en el artículo 4 del presente Código.",
+        "Para los fines de la presente Ley se entenderá por entidad o entidades de la Administración Pública a las indicadas en el artículo 1 de la Ley Nº 27444, Ley del Procedimiento Administrativo General, incluyendo a las empresas públicas."
+      ],
+      "checked": "2026-12-31"
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "La Ley 28496 dispone que las menciones a «servidor público» en esta ley se entiendan hechas a «empleado público»."
+    }
+  ]
+}

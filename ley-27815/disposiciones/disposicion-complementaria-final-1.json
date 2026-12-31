@@ -1,0 +1,19 @@
+{
+  "id": "disposicion-complementaria-final-1",
+  "label": "Primera disposición complementaria y final",
+  "heading": {
+    "text": "Integración de Procedimientos Especiales",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2002-08-14",
+      "norm": "original",
+      "text": [
+        "El Código de Ética de la Función Pública es supletorio a las leyes, reglamentos y otras normas de procedimiento existentes en cuanto no lo contradigan o se opongan, en cuyo caso prevalecen las disposiciones especiales."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

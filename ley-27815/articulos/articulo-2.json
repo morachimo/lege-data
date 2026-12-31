@@ -1,0 +1,19 @@
+{
+  "id": "art-2",
+  "label": "Artículo 2",
+  "heading": {
+    "text": "Función Pública",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2002-08-14",
+      "norm": "original",
+      "text": [
+        "A los efectos del presente Código, se entiende por función pública toda actividad temporal o permanente, remunerada u honoraria, realizada por una persona en nombre o al servicio de las entidades de la Administración Pública, en cualquiera de sus niveles jerárquicos."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}
