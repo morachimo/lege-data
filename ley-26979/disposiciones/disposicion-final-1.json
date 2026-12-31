@@ -1,0 +1,19 @@
+{
+  "id": "disposicion-final-1",
+  "label": "Primera disposición final",
+  "heading": {
+    "text": "Normas derogadas",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1998-09-24",
+      "norm": "original",
+      "text": [
+        "Derógase el Decreto Ley Nº 17355, normas modificatorias y demás disposiciones que se opongan a la presente ley."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

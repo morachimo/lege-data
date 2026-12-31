@@ -1,0 +1,25 @@
+{
+  "id": "disposicion-final-3",
+  "label": "Tercera disposición final",
+  "heading": {
+    "text": "Procedimientos en trámite",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1998-09-24",
+      "norm": "original",
+      "text": [
+        "Los Procedimientos que se encuentren en trámite a partir de la vigencia de la presente ley se adecuarán, bajo responsabilidad del Ejecutor como de la Entidad, a las disposiciones que prevé esta ley."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2004-01-11",
+      "norm": "ley-28165",
+      "text": [],
+      "checked": "2026-12-31"
+    }
+  ]
+}

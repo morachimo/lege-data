@@ -1,0 +1,36 @@
+{
+  "id": "art-1",
+  "label": "Artículo 1",
+  "heading": {
+    "text": "Objeto de la ley",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1998-09-24",
+      "norm": "original",
+      "text": [
+        "La presente ley establece el marco legal de los actos de ejecución coactiva, que ejercen las entidades de la Administración Pública Nacional en virtud de las facultades otorgadas por las leyes de sus materias específicas. Asimismo, constituye el marco legal que garantiza a los Obligados el desarrollo de un debido procedimiento coactivo."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2004-01-11",
+      "norm": "ley-28165",
+      "text": [
+        "La presente Ley establece el marco legal de los actos de ejecución coactiva, que ejercen los órganos del gobierno central, regional y local, en virtud de las facultades otorgadas por las leyes específicas. Asimismo, constituye el marco legal que garantiza a los obligados el desarrollo de un debido procedimiento coactivo."
+      ],
+      "checked": "2026-12-31",
+      "heading": "Objeto de la Ley"
+    },
+    {
+      "from": "2006-10-16",
+      "norm": "ley-28892",
+      "text": [
+        "La presente Ley establece el marco legal de los actos de ejecución coactiva que corresponde a todas las entidades de la Administración Pública. Asimismo, constituye el marco legal que garantiza a los Obligados al desarrollo de un debido procedimiento coactivo."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

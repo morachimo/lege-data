@@ -1,0 +1,19 @@
+{
+  "id": "art-33-c",
+  "label": "Artículo 33-C",
+  "heading": {
+    "text": "Plazo para el levantamiento de las medidas cautelares",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2026-06-26",
+      "norm": "ley-32678",
+      "text": [
+        "Cancelada la obligación o aprobado el fraccionamiento de la deuda, el ejecutor coactivo debe emitir y oficiar la resolución correspondiente para el levantamiento de la medida cautelar de embargo sobre la cuenta bancaria dentro de las veinticuatro horas de cancelada o aprobado el fraccionamiento de la deuda."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

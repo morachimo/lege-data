@@ -1,0 +1,36 @@
+{
+  "id": "art-12",
+  "label": "Artículo 12",
+  "heading": {
+    "text": "Actos de ejecución forzosa",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1998-09-24",
+      "norm": "original",
+      "text": [
+        "Los actos de ejecución forzosa regulados en el presente capítulo son los siguientes:",
+        "a) Cobro de ingresos públicos distintos a los tributarios, nacidos en virtud de una relación jurídica regida por el derecho público, siempre que corresponda a las obligaciones a favor de cualquier Entidad, proveniente de sus bienes, derechos o servicios distintos de las obligaciones comerciales o civiles y demás del derecho privado;",
+        "b) Cobro de multas administrativas distintas a las tributarias, y obligaciones económicas provenientes de sanciones impuestas por el Poder Judicial;",
+        "c) Demoliciones, construcciones de cercos o similares; reparaciones urgentes en edificios, salas de espectáculos o locales públicos, clausura de locales o servicios; y, adecuación a reglamentos de urbanización o disposiciones municipales o similares, salvo regímenes especiales;",
+        "d) Todo acto de coerción para cobro o ejecución de obras, suspensiones, paralizaciones, modificación o destrucción de las mismas que provengan de actos administrativos de cualquier Entidad, excepto regímenes especiales."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2013-05-23",
+      "norm": "ley-30025",
+      "text": [
+        "Los actos de ejecución forzosa regulados en el presente capítulo son los siguientes:",
+        "a) Cobro de ingresos públicos distintos a los tributarios, nacidos en virtud de una relación jurídica regida por el derecho público, siempre que corresponda a las obligaciones a favor de cualquier Entidad, proveniente de sus bienes, derechos o servicios distintos de las obligaciones comerciales o civiles y demás del derecho privado;",
+        "b) Cobro de multas administrativas distintas a las tributarias, y obligaciones económicas provenientes de sanciones impuestas por el Poder Judicial;",
+        "c) Demoliciones, construcciones de cercos o similares; reparaciones urgentes en edificios, salas de espectáculos o locales públicos, clausura de locales o servicios; y, adecuación a reglamentos de urbanización o disposiciones municipales o similares, salvo regímenes especiales;",
+        "d) Todo acto de coerción para cobro o ejecución de obras, suspensiones, paralizaciones, modificación o destrucción de las mismas que provengan de actos administrativos de cualquier Entidad, excepto regímenes especiales.",
+        "e) Ejecución del lanzamiento o toma de posesión del bien necesario para la ejecución de obras de infraestructura declaradas de necesidad pública, seguridad nacional, interés nacional y/o de gran envergadura por Ley, así como de las obras de infraestructura concesionadas o entregadas al sector privado a través de cualquier otra modalidad de asociación público-privada."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

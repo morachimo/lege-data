@@ -1,0 +1,27 @@
+{
+  "id": "art-19",
+  "label": "Artículo 19",
+  "heading": {
+    "text": "Descerraje",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1998-09-24",
+      "norm": "original",
+      "text": [
+        "El Ejecutor sólo podrá hacer uso de medidas como el descerraje o similares previa autorización judicial, cuando medien circunstancias que impidan el desarrollo de las diligencias, y siempre que dicha situación sea constatada por personal de las fuerzas policiales. Para tal efecto, el Ejecutor deberá cursar solicitud motivada ante cualquier Juez Especializado en lo Civil, quien debe resolver en el término de veinticuatro (24) horas, sin correr traslado a la otra parte, bajo responsabilidad."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2024-05-26",
+      "norm": "ley-32035",
+      "text": [
+        "El Ejecutor solo puede hacer uso de medidas como el descerraje o similares previa autorización judicial, cuando medien circunstancias que impidan el desarrollo de las diligencias, y siempre que dicha situación sea constatada por personal de las fuerzas policiales. Para tal efecto, el Ejecutor cursa solicitud motivada ante cualquier Juez de Paz Letrado del distrito judicial donde se ubica el inmueble al cual se realizan las diligencias en la vía no contenciosa, quien resuelve en el término de veinticuatro horas, sin correr traslado a la otra parte, bajo responsabilidad."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}
