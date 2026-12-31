@@ -1,0 +1,53 @@
+{
+  "id": "dleg-1057",
+  "title": "Régimen especial de contratación administrativa de servicios (CAS)",
+  "subtitle": "Decreto Legislativo 1057",
+  "published": "2008-06-28",
+  "inForce": "2008-06-29",
+  "checked": "2026-12-31",
+  "structure": [
+    {
+      "id": "articulado",
+      "kind": "disposiciones",
+      "articles": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "6-a",
+        "6-b",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ]
+    },
+    {
+      "id": "disposiciones-complementarias-finales",
+      "kind": "disposiciones",
+      "heading": "Disposiciones complementarias finales",
+      "disposiciones": [
+        "disposicion-complementaria-final-1",
+        "disposicion-complementaria-final-2",
+        "disposicion-complementaria-final-3",
+        "disposicion-complementaria-final-4"
+      ]
+    },
+    {
+      "id": "disposiciones-complementarias-transitorias",
+      "kind": "disposiciones",
+      "heading": "Disposiciones complementarias transitorias",
+      "disposiciones": [
+        "disposicion-complementaria-transitoria-1",
+        "disposicion-complementaria-transitoria-2",
+        "disposicion-complementaria-transitoria-3",
+        "disposicion-complementaria-transitoria-4",
+        "disposicion-complementaria-transitoria-5"
+      ]
+    }
+  ]
+}

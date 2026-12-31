@@ -1,0 +1,68 @@
+{
+  "original": {
+    "kind": "decreto-legislativo",
+    "label": "Texto original",
+    "title": "Régimen especial de contratación administrativa de servicios",
+    "published": "2008-06-28"
+  },
+  "ley-29849": {
+    "kind": "ley-reforma",
+    "label": "Ley 29849",
+    "title": "Derechos laborales y eliminación progresiva del régimen CAS",
+    "published": "2012-04-06"
+  },
+  "dleg-1295": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1295",
+    "title": "Impedimentos para quienes tienen condena por ciertos delitos",
+    "published": "2016-12-30"
+  },
+  "dleg-1367": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1367",
+    "title": "Amplía los delitos que impiden contratar",
+    "published": "2018-07-29"
+  },
+  "du-028": {
+    "kind": "decreto-urgencia",
+    "label": "Decreto de Urgencia 028-2019",
+    "title": "Base del aporte a EsSalud",
+    "published": "2019-12-19"
+  },
+  "ley-31131": {
+    "kind": "ley-reforma",
+    "label": "Ley 31131",
+    "title": "Contrato CAS de tiempo indeterminado y despido con causa",
+    "published": "2021-03-09"
+  },
+  "ley-31703": {
+    "kind": "ley-reforma",
+    "label": "Ley 31703",
+    "title": "Ámbito de aplicación: excluye a personal de EsSalud",
+    "published": "2023-03-10"
+  },
+  "ley-31991": {
+    "kind": "ley-reforma",
+    "label": "Ley 31991",
+    "title": "Ámbito de aplicación: excluye a personal del Sernanp",
+    "published": "2024-03-23"
+  },
+  "ley-32223": {
+    "kind": "ley-reforma",
+    "label": "Ley 32223",
+    "title": "Cargos de confianza de trabajadores CAS indeterminados",
+    "published": "2024-12-31"
+  },
+  "ley-32563": {
+    "kind": "ley-reforma",
+    "label": "Ley 32563",
+    "title": "Derechos de los servidores CAS: duración, gratificaciones y CTS",
+    "published": "2026-03-23"
+  },
+  "ley-32732": {
+    "kind": "ley-reforma",
+    "label": "Ley 32732",
+    "title": "Vacaciones truncas y límite de edad",
+    "published": "2026-07-19"
+  }
+}

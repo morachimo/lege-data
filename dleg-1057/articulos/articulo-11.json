@@ -1,0 +1,19 @@
+{
+  "id": "art-11",
+  "label": "Artículo 11",
+  "heading": {
+    "text": "Boletas de pago",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2012-04-07",
+      "norm": "ley-29849",
+      "text": [
+        "Las entidades están en la obligación de emitir boletas de pago a los trabajadores bajo el régimen establecido en la presente norma."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}
