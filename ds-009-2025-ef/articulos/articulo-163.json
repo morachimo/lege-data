@@ -1,0 +1,39 @@
+{
+  "id": "art-163",
+  "label": "Artículo 163",
+  "heading": {
+    "text": "Convocatoria de los procedimientos de selección de obras bajo el sistema de entrega de solo construcción",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-163-inc-1",
+      "label": "Párrafo 163.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "163.1. Tratándose de procedimientos de selección para la ejecución de obras bajo el sistema de entrega de solo construcción, adicionalmente a los requisitos establecidos en el artículo 63, es requisito para convocar contar con el expediente técnico aprobado y la disponibilidad física del terreno."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-163-inc-2",
+      "label": "Párrafo 163.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "163.2. Para la contratación de obras con el sistema de entrega solo construcción, se publica en la convocatoria la cuantía de la contratación correspondiente al presupuesto definido en el expediente técnico."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

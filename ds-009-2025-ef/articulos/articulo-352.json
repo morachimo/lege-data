@@ -1,0 +1,81 @@
+{
+  "id": "art-352",
+  "label": "Artículo 352",
+  "heading": {
+    "text": "Opinión consultiva",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-352-inc-1",
+      "label": "Párrafo 352.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "352.1. Cualquiera de las partes puede solicitar directamente, pero siempre con el previo asentimiento escrito de la otra, que la JPRD absuelva consultas sobre algún aspecto de carácter contractual y/o técnico que sea fuente de una posible discrepancia y del que se necesite conocer su posición."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-352-inc-2",
+      "label": "Párrafo 352.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "352.2. La solicitud se presenta por escrito con el detalle y/o alcance sucinto de la consulta en forma de pregunta. La contraparte manifiesta su conformidad o precisión a la consulta por escrito en un plazo no mayor de dos días hábiles. Igual plazo opera de haber alguna precisión a la consulta. La JPRD puede ayudar a las partes a definir el alcance de la pregunta."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-352-inc-3",
+      "label": "Párrafo 352.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "352.3. La JPRD remite a las partes su opinión no vinculante en un plazo no mayor de quince días hábiles. Si la consulta tiene un nivel de complejidad alto, solicitan a las partes una extensión de plazo, antes del vencimiento del plazo original."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-352-inc-4",
+      "label": "Párrafo 352.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "352.4. Ninguna de las opiniones que emita la JPRD durante el ejercicio de esta función, la obliga a emitir una decisión vinculante en el mismo sentido."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-352-inc-5",
+      "label": "Párrafo 352.5",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "352.5. Recibida la opinión no vinculante, las partes pueden libremente buscar un entendimiento o en su caso, solicitar la prevención de desacuerdos de la JPRD para lograr algún acuerdo."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

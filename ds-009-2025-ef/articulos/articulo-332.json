@@ -1,0 +1,95 @@
+{
+  "id": "art-332",
+  "label": "Artículo 332",
+  "heading": {
+    "text": "Convenio arbitral",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-332-inc-1",
+      "label": "Párrafo 332.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "332.1. El convenio arbitral forma parte del contrato, como una cláusula de este, en el cual se identifica a la Institución Arbitral bajo cuyas reglas se rige el procedimiento arbitral, la cual debe contar con inscripción vigente en el REGAJU."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-332-inc-2",
+      "label": "Párrafo 332.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "332.2. La Institución Arbitral es elegida por el postor ganador de la buena pro de la lista de instituciones arbitrales que haya propuesto la entidad contratante en las bases del procedimiento de selección. Para dicho efecto, al remitir los documentos para la suscripción del contrato, el postor ganador de la buena pro comunica la Institución Arbitral elegida de la referida lista, caso contrario, acuerda con la entidad contratante una Institución Arbitral distinta. En caso de falta de acuerdo, la Institución Arbitral es elegida de la mencionada lista por la entidad contratante de manera definitiva."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "332.2. La Institución Arbitral es elegida mediante el siguiente procedimiento: i) la entidad contratante propone en las bases del procedimiento de selección tres instituciones arbitrales; ii) al remitir los documentos para la suscripción del contrato, el postor ganador de la buena pro comunica la Institución Arbitral elegida del listado propuesto por la entidad contratante; de no estar de acuerdo con ninguna de las Instituciones Arbitrales, el postor ganador de la buena pro propone tres Instituciones Arbitrales adicionales; iii) en este último supuesto, si la entidad contratante tampoco elige alguna de las Instituciones Arbitrales propuestas por el postor ganador de la buena pro, se consolida una lista con las seis Instituciones Arbitrales y se realiza un sorteo, a través de la Pladicop, para definir dicha institución."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-332-inc-3",
+      "label": "Párrafo 332.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "332.3. Las partes pueden establecer estipulaciones adicionales o modificatorias del convenio arbitral, en la medida que no contravengan las disposiciones de la normativa de contrataciones públicas y/o las disposiciones especiales contenidas en la normativa general de arbitraje."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-332-inc-4",
+      "label": "Párrafo 332.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "332.4. El arbitraje es resuelto por árbitro único o por un tribunal arbitral conformado por tres árbitros, según el acuerdo de las partes, conforme a lo dispuesto en numeral 84.2 del artículo 84 de la Ley. En caso de duda o falta de acuerdo, el arbitraje es resuelto por árbitro único, a no ser que la complejidad o cuantía de las controversias justifique la conformación de un tribunal arbitral, lo cual es determinado por las partes o conforme al Reglamento de la institución arbitral competente. En el caso de los arbitrajes ad hoc, la controversia es resuelta por arbitro único."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-332-inc-5",
+      "label": "Párrafo 332.5",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "332.5. Tanto en el arbitraje institucional como en el arbitraje ad hoc la designación del árbitro por parte de la entidad contratante es aprobada por la autoridad de la gestión administrativa a propuesta de la Procuraduría Pública respectiva o quien haga sus veces en defensa de los intereses del Estado."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Mientras la Pladicop no permita hacer los sorteos, lo que el OECE informa mediante comunicado, la entidad contratante elige la institución arbitral o el centro de juntas de prevención y resolución de disputas si las partes no se ponen de acuerdo (numeral 8 de la decimotercera disposición complementaria transitoria)."
+    }
+  ]
+}

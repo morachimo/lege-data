@@ -1,0 +1,85 @@
+{
+  "id": "art-359",
+  "label": "Artículo 359",
+  "heading": {
+    "text": "Obligación de informar sobre supuestas infracciones",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-359-inc-1",
+      "label": "Párrafo 359.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "359.1. El TCP toma conocimiento de hechos que pueden dar lugar a la imposición de sanción, referidos a las infracciones administrativas previstas en el artículo 87 de la Ley, por denuncia de la entidad contratante o de terceros, por petición motivada de las Salas del TCP, de otros órganos del OECE, de otras entidades contratantes o de oficio."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-359-inc-2",
+      "label": "Párrafo 359.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "359.2. Toda denuncia o petición contiene de forma mínima, lo siguiente:",
+            "a) Identificación del procedimiento de selección o el contrato o el contrato menor, según corresponda.",
+            "b) Identificación del presunto infractor.",
+            "c) Infracción imputada al presunto infractor, según lo previsto en el artículo 87 de la Ley.",
+            "d) Documentos que sustenten la denuncia, salvo la documentación que obra en la Pladicop."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-359-inc-3",
+      "label": "Párrafo 359.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "359.3. Cuando la infracción es detectada por la entidad contratante, esta se encuentra obligada a comunicar al TCP, bajo responsabilidad, remitiendo un informe técnico legal que, además de lo señalado en el numeral precedente, contenga una opinión sobre la existencia de la infracción y del daño causado."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-359-inc-4",
+      "label": "Párrafo 359.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "359.4. El incumplimiento de la obligación de la entidad contratante de comunicar la comisión de presuntas infracciones o no coadyuvar al esclarecimiento de los hechos que resulten ser materia del procedimiento sancionador genera responsabilidad administrativa."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-359-inc-5",
+      "label": "Párrafo 359.5",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "359.5. En todos los casos, la decisión de iniciar el correspondiente procedimiento administrativo sancionador corresponde al TCP."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

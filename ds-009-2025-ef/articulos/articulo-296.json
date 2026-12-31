@@ -1,0 +1,44 @@
+{
+  "id": "art-296",
+  "label": "Artículo 296",
+  "heading": {
+    "text": "Fase de selección en el MDA",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-296-inc-1",
+      "label": "Párrafo 296.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "296.1. La fase de selección se rige conforme lo dispuesto en las bases estándar consiste en las siguientes etapas:",
+            "a) Registro de participantes: El registro de participantes es bajo la modalidad lista cerrada, por lo que se procede a la invitación a él o los proveedores titulares del registro sanitario o aquellos que tengan los derechos exclusivos de comercialización de la tecnología sanitaria, adjuntando las bases del MDA.",
+            "b) Presentación de ofertas técnicas: En esta etapa, el o los participantes invitados presenta su oferta técnica preliminar, a fin de que sea negociada en las rondas de negociación.",
+            "c) Negociación: En esta etapa, se proceden a las rondas de negociación con los postores invitados, de conformidad con lo dispuesto en el artículo 76. En caso el procedimiento de selección esté evaluando más de una tecnología sanitaria para una misma patología, la negociación tiene como objetivo seleccionar a la tecnología sanitaria que ofrezca mejores condiciones para la entidad contratante y los beneficiarios como producto de la negociación, en base a una evaluación costo beneficio. Solo se invita a un proveedor para presentar su oferta definitiva.",
+            "d) Presentación de la oferta definitiva: Una vez culminada la negociación, el postor presenta su oferta definitiva, la cual contiene los resultados de la negociación y el proyecto de acuerdo consensuado en la negociación a suscribir.",
+            "e) Aprobación de la contratación directa: Una vez presentada la oferta definitiva, se procede a la aprobación de la contratación mediante procedimiento de selección no competitivo conforme a lo dispuesto en el artículo 102."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-296-inc-2",
+      "label": "Párrafo 296.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "296.2. De no llegarse a acuerdos durante las rondas de negociación, a consideración del MINSA la tecnología sanitaria ingresa a la lista de espera, previa evaluación de las razones que motivaron la falta de acuerdo, a través de un informe que se registra en la Pladicop."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

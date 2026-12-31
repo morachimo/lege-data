@@ -1,0 +1,27 @@
+{
+  "id": "art-211",
+  "label": "Artículo 211",
+  "heading": {
+    "text": "Valorización de la supervisión de la obra",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2025-04-22",
+      "norm": "original",
+      "text": [
+        "En el caso consultorías de obra para la supervisión de obra, previo al pago de su valorización, la entidad verifica que haya presentado su informe respecto a la valorización de la obra."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2026-01-14",
+      "norm": "ds-001-2026-ef",
+      "text": [
+        "Las valorizaciones se realizan mensualmente y son consideradas pagos a cuenta. Las bases pueden establecer periodos distintos de valorización, en cuyo caso contemplan el procedimiento correspondiente para su pago. En las valorizaciones, se incluyen las prestaciones adicionales, extensión de los servicios de supervisión y/u otros pagos que provengan de una modificación contractual, que pueden ser calculados de manera independiente."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

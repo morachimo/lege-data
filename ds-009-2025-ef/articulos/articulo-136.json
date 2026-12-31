@@ -1,0 +1,61 @@
+{
+  "id": "art-136",
+  "label": "Artículo 136",
+  "heading": {
+    "text": "Reajuste",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-136-inc-1",
+      "label": "Párrafo 136.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "136.1. Los reajustes se calculan de acuerdo con los índices unificados determinados por el INEI, conocidos hasta el momento de iniciar el trámite de pago y se recalculan con el mes en que se efectúa el pago."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "136.1. Los reajustes se calculan de acuerdo con el último Índice de Precios al Consumidor determinado por el INEI, conocido al momento de iniciar el trámite de pago y se recalculan con el mes en que se efectúa el pago."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-136-inc-2",
+      "label": "Párrafo 136.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "136.2. En los casos de contratos de ejecución periódica o continuada de bienes, servicios en general, consultorías en general, pactados en moneda nacional o extranjera, las bases pueden considerar fórmulas de reajuste de los pagos que corresponden al contratista, así como la oportunidad en la cual se hace efectivo el pago, conforme a la variación del Índice de Precios al Consumidor a nivel nacional o de Lima Metropolitana, correspondiente al mes en que se efectúa el pago, según el lugar donde se ejecute la prestación."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-136-inc-3",
+      "label": "Párrafo 136.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "136.3. Cuando se trate de bienes o servicios donde se utilicen bienes sujetos a cotización internacional o cuyos precios estén influidos por esta, no se aplica la limitación del Índice de Precios al Consumidor a que se refiere el numeral precedente."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

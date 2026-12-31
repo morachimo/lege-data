@@ -1,0 +1,89 @@
+{
+  "id": "art-91",
+  "label": "Artículo 91",
+  "heading": {
+    "text": "Supuestos en los que no se perfecciona el contrato",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-91-inc-1",
+      "label": "Párrafo 91.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "91.1. Cuando la entidad contratante no cumpla con perfeccionar el contrato dentro de los plazos establecidos en el artículo precedente, el postor ganador de la buena pro puede requerir su cumplimiento, dándole un plazo de cinco días hábiles contabilizados desde el día siguiente de haber sido requerida para proceder al perfeccionamiento del contrato."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-91-inc-2",
+      "label": "Párrafo 91.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "91.2. Vencido el plazo otorgado sin que la entidad contratante haya perfeccionado el contrato, el postor ganador deja de estar obligado a su suscripción o a la recepción de la orden de compra o de servicio."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-91-inc-3",
+      "label": "Párrafo 91.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "91.3. Cuando no se perfeccione el contrato por causa imputable al postor, éste pierde automáticamente la buena pro. En tal supuesto, en un plazo máximo de dos días hábiles contabilizados desde la finalización del plazo de consentimiento de la pérdida de la buena pro, la DEC requiere al postor que ocupó el segundo lugar en el orden de prelación que presente los requisitos para perfeccionar el contrato en el plazo previsto en el numeral 91.1."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "91.3. Cuando no se perfeccione el contrato por causa imputable al postor, éste pierde automáticamente la buena pro. En tal supuesto, en un plazo máximo de dos días hábiles contabilizados desde la finalización del plazo de consentimiento de la pérdida de la buena pro, la DEC requiere al postor que ocupó el segundo lugar en el orden de prelación que presente los requisitos para perfeccionar el contrato en el plazo previsto en el numeral 90.1 del artículo 90."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-91-inc-4",
+      "label": "Párrafo 91.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "91.4. Si el postor que ocupó el segundo lugar no perfecciona el contrato, se puede requerir de manera sucesiva a los postores que ocuparon los siguientes lugares en el orden de prelación que presenten los requisitos para perfeccionar el contrato, conforme lo dispuesto en el numeral precedente. En caso no se concrete la suscripción del contrato, la DEC devuelve el expediente de contratación a los evaluadores para que el procedimiento de selección se declare desierto."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-91-inc-5",
+      "label": "Párrafo 91.5",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "91.5. Cuando se trate de una subasta inversa electrónica, se llama hasta el tercer lugar de prelación identificado en caso el segundo lugar no perfeccione el contrato."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

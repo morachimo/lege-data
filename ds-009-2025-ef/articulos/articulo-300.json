@@ -1,0 +1,19 @@
+{
+  "id": "art-300",
+  "label": "Artículo 300",
+  "heading": {
+    "text": "Acuerdos MDA híbridos",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2025-04-22",
+      "norm": "original",
+      "text": [
+        "La entidad contratante puede celebrar acuerdos de tipo híbrido estableciendo al menos una condición de los acuerdos de tipo financiero y al menos una condición de los acuerdos de riesgo compartido."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

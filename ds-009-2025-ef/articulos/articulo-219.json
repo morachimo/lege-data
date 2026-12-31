@@ -1,0 +1,27 @@
+{
+  "id": "art-219",
+  "label": "Artículo 219",
+  "heading": {
+    "text": "Precisiones al requerimiento",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2025-04-22",
+      "norm": "original",
+      "text": [
+        "El área usuaria indica en el requerimiento el modelo y tipo de contrato estandarizado de ingeniería y construcción de uso internacional que se utiliza tras analizar las características del proyecto y aquellos factores relevantes del sistema de entrega, considerando, principalmente, los siguientes aspectos:",
+        "a) La complejidad según la clasificación del SNPMGI y/o cantidad de las obras, bienes y/o servicios necesarios durante la ejecución de la contratación.",
+        "b) Evaluación respecto a si corresponde el agrupamiento de prestaciones.",
+        "c) La gestión de subcontratistas, de corresponder.",
+        "d) La adecuada asignación de riesgos entre las partes.",
+        "e) Flexibilidad del modelo y tipo de contrato para efectuar adecuaciones para aclarar conceptos o establecer precisiones de índole técnica.",
+        "f) Mecanismos de seguimiento y cumplimiento contractual.",
+        "g) Mecanismos de solución de controversias.",
+        "h) Mecanismos para el cierre del contrato."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

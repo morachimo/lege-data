@@ -1,0 +1,57 @@
+{
+  "id": "art-50",
+  "label": "Artículo 50",
+  "heading": {
+    "text": "Herramientas de las consultas al mercado",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-50-inc-1",
+      "label": "Párrafo 50.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "50.1. Las herramientas de las consultas al mercado tienen la siguiente clasificación:",
+            "a) Escrita: se utiliza para obtener retroalimentación de varios proveedores, como la difusión del requerimiento conforme a lo dispuesto en el artículo 51 o solicitudes de información a los proveedores, entre otros.",
+            "b) Reuniones:",
+            "b.1 Uno a muchos: se utiliza para comunicar aspectos clave de la contratación a varios proveedores o a la industria, como reuniones informativas, talleres con la industria o eventos de exposición de proveedores o de proyectos de la entidad contratante, entre otros. Esta herramienta puede emplearse para atender varios requerimientos.",
+            "b.2 Uno a uno: se utiliza para obtener información detallada de una manera directa con el proveedor a través de reuniones individuales."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-50-inc-2",
+      "label": "Párrafo 50.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "50.2. De manera complementaria a las herramientas señaladas, la DEC puede realizar una indagación de conformidad con el artículo 48."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-50-inc-3",
+      "label": "Párrafo 50.3",
+      "versions": [
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "50.3. En el caso de la contratación de seguros patrimoniales, la entidad contratante puede obtener la información necesaria sobre el mercado asegurador nacional o internacional a través de un corredor de seguros inscrito en el Registro de Intermediarios y Auxiliares de Seguros de la SBS."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "art-257",
+  "label": "Artículo 257",
+  "heading": {
+    "text": "Obligatoriedad y valor legal del uso la Pladicop",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-257-inc-1",
+      "label": "Párrafo 257.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "257.1. Los actos y procedimientos de los contratos menores y aquellos correspondientes a las tres fases del proceso de contratación dentro del ámbito de la aplicación de la Ley y el Reglamento, se llevan a cabo a través de la Pladicop y tienen la misma validez y eficacia que las actuaciones y actos realizados por medios físicos tradicionales, sustituyéndolos para todos los efectos legales."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-257-inc-2",
+      "label": "Párrafo 257.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "257.2. Los actores involucrados en el proceso de contratación pueden hacer uso del documento nacional de identidad electrónico (DNIe) para la ejecución de los procedimientos y actividades comprendidas en éste, cuando corresponda."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-257-inc-3",
+      "label": "Párrafo 257.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "257.3. El MEF, OECE y Perú Compras notifican los actos que emiten en el ejercicio de sus funciones a través de la Pladicop, los que poseen la misma validez y eficacia, que los realizados por los medios manuales, en tanto se ajusten a los parámetros y requisitos establecidos en la normativa correspondiente."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

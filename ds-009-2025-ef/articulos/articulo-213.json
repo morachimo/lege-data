@@ -1,0 +1,53 @@
+{
+  "id": "art-213",
+  "label": "Artículo 213",
+  "heading": {
+    "text": "Liquidación parcial en obras bajo el sistema de entrega de diseño y construcción",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-213-inc-1",
+      "label": "Párrafo 213.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "213.1. En el caso de obras bajo el sistema de entrega de diseño y construcción, se realiza una liquidación parcial por cada componente."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-213-inc-2",
+      "label": "Párrafo 213.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "213.2. El contenido y plazos de la liquidación parcial se ciñen a los de la liquidación, de acuerdo con el objeto de cada componente, en lo que corresponda."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-213-inc-3",
+      "label": "Párrafo 213.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "213.3. En caso resulte un pago a favor del contratista o de la entidad contratante, este se sujeta al plazo dispuesto en el numeral 67.3 del artículo 67 de la Ley."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

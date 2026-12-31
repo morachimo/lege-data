@@ -1,0 +1,84 @@
+{
+  "id": "art-198",
+  "label": "Artículo 198",
+  "heading": {
+    "text": "Ampliación del plazo contractual en obras y consultoría de obras",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-198-inc-1",
+      "label": "Párrafo 198.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "198.1. En el caso de obras, el contratista puede solicitar la ampliación de plazo pactado por cualquiera de las siguientes causales, siempre que modifiquen la ruta crítica del programa de ejecución vigente al momento de la solicitud:",
+            "a) Por atrasos y/o paralizaciones por causas no atribuibles al contratista.",
+            "b) Cuando es necesario un plazo adicional para la ejecución de la prestación adicional de obra.",
+            "c) Cuando es necesario un plazo adicional para la ejecución de los mayores metrados, en contratos a precios unitarios o costo reembolsable."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "198.1. En el caso de obras, el contratista puede solicitar la ampliación de plazo pactado por cualquiera de las siguientes causales, siempre que modifiquen la ruta crítica del programa de ejecución vigente al momento de la solicitud:",
+            "a) Por atrasos y/o paralizaciones por causas no atribuibles al contratista.",
+            "b) Cuando es necesario un plazo adicional para la ejecución de la prestación adicional de obra.",
+            "c) Cuando es necesario un plazo adicional para la ejecución de los mayores metrados, en contratos a precios unitarios, costo reembolsable o esquema mixto."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-198-inc-2",
+      "label": "Párrafo 198.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "198.2. En el caso de consultorías de obra, el contratista puede solicitar la ampliación de plazo pactado por cualquiera de las siguientes causales:",
+            "a) Cuando se aprueba una prestación adicional del contrato, siempre y cuando afecte el plazo de ejecución.",
+            "b) Por atrasos y/o paralizaciones no imputables al contratista.",
+            "c) En el caso de los contratos de supervisión de obras o de elaboración de expedientes técnicos, cuando se aprueben modificaciones en el contrato supervisado que afecten el plazo de ejecución del contrato del supervisor."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-198-inc-3",
+      "label": "Párrafo 198.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "198.3. En la evaluación de la solicitud de ampliación de plazo, el supervisor y la entidad contratante privilegian el criterio técnico y el cumplimiento de la finalidad pública para su pronunciamiento por encima de las formalidades de la documentación presentada, siempre que el sustento otorgue certeza a la decisión."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-198-inc-4",
+      "label": "Párrafo 198.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "198.4. No corresponde suscribir una adenda al contrato por la aprobación de una ampliación de plazo, bastando con su publicación en la Pladicop para que surta todos sus efectos."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

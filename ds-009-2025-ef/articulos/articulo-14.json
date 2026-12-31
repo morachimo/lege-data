@@ -1,0 +1,50 @@
+{
+  "id": "art-14",
+  "label": "Artículo 14",
+  "heading": {
+    "text": "Dependencia encargada de las contrataciones",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-14-inc-1",
+      "label": "Párrafo 14.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "14.1. Cada entidad contratante identifica en su Reglamento de Organización y Funciones u otros documentos de organización y/o de gestión a la DEC."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-14-inc-2",
+      "label": "Párrafo 14.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "14.2. La DEC, a través de los compradores públicos, es responsable de las siguientes acciones, entre otras establecidas en la Ley y en el Reglamento:",
+            "a) Registrar, realizar o publicar oportunamente en la Pladicop todos los actos y actuaciones de las tres fases del proceso de contratación que realiza la entidad contratante, salvo aquellos que le corresponda registrar a los evaluadores o a otros actores conforme al presente Reglamento.",
+            "b) Participar en la elaboración y revisión de los requerimientos de las áreas usuarias o áreas técnicas estratégicas en lo referido al cumplimiento de la normativa de contratación pública. Esta participación no alcanza los aspectos técnicos relacionados a la necesidad del área usuaria, los cuales son responsabilidad de ésta.",
+            "c) Verificar que la necesidad objeto del requerimiento formulado por las áreas usuarias, se encuentre debidamente registrada y aprobada en su CMN y sus modificaciones, conforme la directiva para la PMBSO, de corresponder.",
+            "d) Verificar si la necesidad requerida por el área usuaria se encuentra definida en una ficha técnica o ficha de homologación, o en el catálogo electrónico de acuerdos marco.",
+            "e) Verificar, a partir de la información proporcionada por la oficina de almacén y la de patrimonio o las que hagan sus veces, si la necesidad requerida por el área usuaria puede cubrirse con las existencias de almacén disponibles o bienes patrimoniales sin asignar.",
+            "f) Elaborar la estrategia de contratación.",
+            "g) Realizar la interacción con el mercado cuando corresponda.",
+            "h) Verificar la documentación necesaria para el perfeccionamiento del contrato.",
+            "i) Realizar el monitoreo y evaluación de la ejecución contractual de todos los contratos suscritos por la entidad contratante bajo el ámbito de la Ley y el Reglamento, incluyendo el de los contratos menores, salvaguardando el cumplimiento de la normativa de contratación pública.",
+            "j) Solicitar a la oficina de presupuesto o la que haga sus veces la certificación o previsión presupuestal o su actualización, cuando corresponda.",
+            "k) Revisar la conformidad de la contratación emitida por el área usuaria, a fin de verificar el cumplimiento de la normativa de contratación pública en la ejecución contractual. Esta revisión no incluye la verificación del cumplimiento de las obligaciones contractuales o aspectos técnicos del requerimiento que corresponden al área usuaria."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

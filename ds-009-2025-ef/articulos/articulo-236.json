@@ -1,0 +1,39 @@
+{
+  "id": "art-236",
+  "label": "Artículo 236",
+  "heading": {
+    "text": "Compra centralizada de obras y consultoría de obras",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-236-inc-1",
+      "label": "Párrafo 236.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "236.1. Para el caso de compras centralizadas de obras, solo pueden encargarse la ejecución de obras que se ejecuten bajo el sistema de entrega de diseño y construcción o en el caso de sistemas de entrega de obras en los que se utilice contratos estandarizados de ingeniería y construcción de uso internacional."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-236-inc-2",
+      "label": "Párrafo 236.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "236.2. En el caso de que la compra centralizada tenga como objeto una consultoría de obra bajo el sistema de entrega de formulación y diseño, la(s) entidad(es) encargante(s) trasladan a la entidad encargada elegida la idea del proyecto, que incluye: (i) servicio, (ii) área de influencia, (iii) población afectada. Asimismo, garantiza que se cuenta con el terreno con el respectivo saneamiento físico legal. En estos casos, la entidad encargada, sujeta al SNPMGI, se constituye como la Unidad Formuladora y Unidad Ejecutora, respectivamente."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

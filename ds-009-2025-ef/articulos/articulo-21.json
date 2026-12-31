@@ -1,0 +1,39 @@
+{
+  "id": "art-21",
+  "label": "Artículo 21",
+  "heading": {
+    "text": "Área técnica estratégica",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-21-inc-1",
+      "label": "Párrafo 21.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "21.1. La autoridad de la gestión administrativa puede designar a una o más unidades orgánicas de la entidad contratante como áreas técnicas estratégicas, dadas sus funciones, especialidad o conocimientos técnicos, para la atención de una o más necesidades de otras áreas usuarias contenidas en el CMN aprobado. Esta designación es por un año como mínimo y se realiza mediante un documento de comunicación interna."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-21-inc-2",
+      "label": "Párrafo 21.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "21.2. El área técnica estratégica realiza todas las funciones del área usuaria en el proceso de contratación para el que ha sido designada, pudiendo recopilar información de las áreas usuarias titulares de la necesidad."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

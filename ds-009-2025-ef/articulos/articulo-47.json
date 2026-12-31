@@ -1,0 +1,39 @@
+{
+  "id": "art-47",
+  "label": "Artículo 47",
+  "heading": {
+    "text": "Interacción con el mercado",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-47-inc-1",
+      "label": "Párrafo 47.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "47.1. La interacción con el mercado consiste en un conjunto de actividades que sirven de insumo y forman parte de la estrategia de contratación y permite a la entidad contratante perfeccionar su requerimiento, actualizar la cuantía de la contratación considerada en el PAC del CMN, medir la existencia de oferta existente en el mercado y competencia y el riesgo de la frustración del procedimiento de selección, pudiendo considerar la capacidad, tamaño y tendencias del mercado. Los tipos de interacción con el mercado son los siguientes: i) indagación; y, ii) consulta al mercado."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-47-inc-2",
+      "label": "Párrafo 47.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "47.2. La entidad contratante guarda confidencialidad respecto de toda información, datos o documentación que no sea de acceso público, a la que tenga acceso directa o indirectamente como consecuencia del desarrollo de la interacción con el mercado, conforme a la normativa de la materia."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

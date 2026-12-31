@@ -1,0 +1,84 @@
+{
+  "id": "art-65",
+  "label": "Artículo 65",
+  "heading": {
+    "text": "Registro de participantes",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-65-inc-1",
+      "label": "Párrafo 65.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "65.1. El registro de participantes se realiza de forma gratuita a través de la Pladicop, de acuerdo con el cronograma del procedimiento de selección. Para registrarse como participante, el proveedor debe contar con inscripción vigente en el RNP, conforme al objeto de la contratación."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-65-inc-2",
+      "label": "Párrafo 65.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "65.2. El registro de participantes se lleva a cabo desde el día siguiente de la convocatoria hasta antes del inicio de la presentación de ofertas, según corresponda, salvo en los procedimientos de selección que cuenten con la etapa de precalificación, en cuyo caso el registro concluye antes de esta etapa."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-65-inc-3",
+      "label": "Párrafo 65.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "65.3. El proveedor que se registra como participante se adhiere al procedimiento de selección en el estado en que se encuentre."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-65-inc-4",
+      "label": "Párrafo 65.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "65.4. El registro de participantes puede ser de tres tipos, dependiendo de la modalidad del procedimiento de selección, conforme lo señalado en los artículos 93, 94 y 95:",
+            "a) Lista abierta: cualquier proveedor puede registrarse como participante en el procedimiento de selección.",
+            "b) Lista abierta con invitación: la entidad contratante invita a determinados proveedores a registrarse, lo que no obsta que puedan registrarse otros proveedores interesados.",
+            "c) Lista cerrada: Solo pueden registrarse los proveedores que la entidad contratante invita."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-65-inc-5",
+      "label": "Párrafo 65.5",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "65.5. En los procedimientos de selección que contemplen la posibilidad de invitar a proveedores, dicha invitación se realiza a través de la Pladicop y está a cargo de la DEC."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

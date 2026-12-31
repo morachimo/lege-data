@@ -1,0 +1,99 @@
+{
+  "id": "art-153",
+  "label": "Artículo 153",
+  "heading": {
+    "text": "Segmentación de contrataciones e interacción con el mercado para obras y consultorías de obras",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-153-inc-1",
+      "label": "Párrafo 153.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "153.1. En el caso de obras y consultorías de obra, la segmentación de contrataciones se realiza para determinar el tipo de consulta al mercado a realizar considerando las siguientes categorías:",
+            "a) Contrataciones básicas: consulta al mercado básica.",
+            "b) Contrataciones avanzadas: consulta al mercado avanzada."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-153-inc-2",
+      "label": "Párrafo 153.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "153.2. La contratación se considera básica, cuando: i) la inversión involucrada sea de bajo grado de innovación y de una complejidad baja o media, conforme la clasificación del SNPMGI, ii) la entidad contratante haya ejecutado previamente obras o consultorías de obras similares, iii) que el promedio de postores en los procedimientos de selección con objeto similar en los dos últimos años haya sido mayor o igual a tres y iv) no se trate de un saldo de obra. Los requerimientos de IOARR se consideran básicos."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "153.2. La contratación se considera básica, cuando se cumplan las siguientes condiciones de manera concurrente: i) la inversión involucrada sea de bajo grado de innovación y de una complejidad baja o media, conforme la clasificación del SNPMGI, ii) la entidad contratante haya ejecutado previamente obras o consultorías de obras similares, iii) que el promedio de postores en los procedimientos de selección con objeto similar en los dos últimos años haya sido mayor o igual a tres y iv) no se trate de un saldo de obra. Los requerimientos de IOARR se consideran básicos."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-153-inc-3",
+      "label": "Párrafo 153.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "153.3. En los supuestos en que no se cumplan las condiciones señaladas en el numeral precedente, se consideran contrataciones avanzadas."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "153.3. En los supuestos en que no se cumpla alguna de las condiciones señaladas en el numeral precedente, se consideran contrataciones avanzadas."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-153-inc-4",
+      "label": "Párrafo 153.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "153.4. La interacción con el mercado en el caso de obras bajo el sistema de entrega de solo construcción, mediante consulta al mercado básica o avanzada, prioriza la detección temprana de errores u omisiones en el expediente técnico, a fin de realizar las modificaciones al expediente técnico que sean necesarias."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-153-inc-5",
+      "label": "Párrafo 153.5",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "153.5. La interacción con el mercado en el caso de sistema de entrega de obras que incluyan el diseño sea consulta básica o avanzada, prioriza el sinceramiento y actualización de la cuantía del rubro de ejecución de obra determinado en el PAC del CMN."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

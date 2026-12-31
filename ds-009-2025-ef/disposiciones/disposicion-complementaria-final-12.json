@@ -1,0 +1,19 @@
+{
+  "id": "disposicion-complementaria-final-12",
+  "label": "Decimosegunda disposición complementaria final",
+  "heading": {
+    "text": "Datos abiertos en contratación pública",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2025-04-22",
+      "norm": "original",
+      "text": [
+        "Los responsables de las herramientas digitales que forman parte de la Pladicop publican en la Plataforma Nacional de Datos Abiertos (PNDA) datos sobre los proveedores sancionados, consorcios adjudicados y las órdenes de servicio y compra. De estas últimas, se publica, como mínimo, identificación de la entidad contratante, incluyendo su domicilio y RUC, fecha de registro, fecha de compromiso presupuestal, fecha de notificación, tipo de orden, número de orden, descripción de la orden, moneda, monto total de la orden, objeto contractual, estado de la contratación, tipo de contratación, nombre y RUC del contratista."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

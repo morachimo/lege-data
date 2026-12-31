@@ -1,0 +1,89 @@
+{
+  "id": "art-189",
+  "label": "Artículo 189",
+  "heading": {
+    "text": "Sustitución de integrante del plantel técnico en obras o consultoría de obras",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-189-inc-1",
+      "label": "Párrafo 189.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "189.1. Es responsabilidad del contratista ejecutar su prestación con el personal considerado en la oferta durante el procedimiento de selección."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-189-inc-2",
+      "label": "Párrafo 189.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "189.2. El contratista puede solicitar sustituir al personal clave de su plantel técnico, excepcionalmente y con el sustento debido, siempre que quien lo sustituya tenga un perfil igual o mayor a lo establecido en las bases y, en caso de haberse otorgado puntaje por el profesional reemplazado, el reemplazante debe cumplir las mismas condiciones que le ameritaron el puntaje al proveedor."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-189-inc-3",
+      "label": "Párrafo 189.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "189.3. La sustitución permanente del personal clave del plantel técnico debe solicitarse a la entidad contratante diez días hábiles antes de la fecha en la que operaría la sustitución. En caso ésta no se pronuncie en el plazo, se considera autorizada la sustitución. La entidad contratante aplica una penalidad al contratista si se produce una sustitución del mismo integrante del plantel técnico por segunda vez. El plazo y penalidad señalados no aplican cuando la sustitución se origine por caso fortuito o fuerza mayor o por un hecho sobreviniente no imputable al contratista."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "189.3. La sustitución permanente del personal clave del plantel técnico debe solicitarse a la entidad contratante diez días hábiles antes de la fecha en la que operaría la sustitución. En caso ésta no se pronuncie en el plazo del numeral 189.5, se considera autorizada la sustitución. La entidad contratante aplica una penalidad al contratista si se produce una sustitución del mismo integrante del plantel técnico a partir de la segunda vez. El plazo y penalidad señalados no aplican cuando la sustitución se origine por caso fortuito o fuerza mayor o por un hecho sobreviniente no imputable al contratista."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-189-inc-4",
+      "label": "Párrafo 189.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "189.4. La sustitución es temporal cuando la fecha de retorno se encuentra dentro del plazo de ejecución y se debe al régimen laboral aplicable del integrante. El contratista presenta su solicitud a la entidad contratante cumpliendo el plazo indicado en el numeral precedente, adjuntando la documentación de sustento. En este caso, el cambio no ocasiona la aplicación de penalidades."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-189-inc-5",
+      "label": "Párrafo 189.5",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "189.5. La entidad contratante autoriza o rechaza la solicitud de sustitución, de manera sustentada, en el plazo máximo de cinco días hábiles, contabilizados desde el día siguiente de presentada la solicitud."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

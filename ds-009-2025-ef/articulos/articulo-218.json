@@ -1,0 +1,116 @@
+{
+  "id": "art-218",
+  "label": "Artículo 218",
+  "heading": {
+    "text": "Proceso de contratación de los contratos estandarizados",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-218-inc-1",
+      "label": "Párrafo 218.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "218.1. Las fases de actuaciones preparatorias y de selección de los contratos estandarizados de ingeniería y construcción de uso internacional se rigen por la Ley y los capítulos correspondientes del Reglamento."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-218-inc-2",
+      "label": "Párrafo 218.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "218.2. La fase de ejecución contractual de los contratos estandarizados se rige por el contenido del contrato suscrito, la Ley en lo que corresponda y el presente capítulo del Reglamento y supletoriamente por el Código Civil."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-218-inc-3",
+      "label": "Párrafo 218.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "218.3. En las tres fases del proceso de contratación, los proveedores identifican como confidencial la información que consideren. La entidad contratante da el tratamiento correspondiente a dicha información de acuerdo con la normativa de la materia."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-218-inc-4",
+      "label": "Párrafo 218.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "218.4. En el contrato estandarizado de ingeniería y construcción de uso internacional se establecen las condiciones, limites, requisitos y otros para la contratación de subcontratistas."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "218.4. En el contrato estandarizado de ingeniería y construcción de uso internacional se establecen las condiciones, límites, requisitos y otros para la contratación de subcontratistas. El subcontratista no requiere contar con RNP, sin perjuicio de que acredite no estar impedido para contratar con el Estado."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-218-inc-5",
+      "label": "Párrafo 218.5",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "218.5. Para tomar decisiones durante la ejecución contractual, se toma en cuenta, en lo que corresponda, las buenas prácticas nacionales e internacionales que involucran el trabajo conjunto entre las partes para la obtención de soluciones para el proyecto y el cumplimiento de la finalidad del contrato, así como lo señalado en las guías de los contratos estandarizados de ingeniería y construcción de uso internacional elegidos, salvo que los contratos estandarizados elegidos no cuenten con guías oficiales."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-218-inc-6",
+      "label": "Párrafo 218.6",
+      "versions": [
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "218.6. Para participar en el procedimiento de selección de obra cuya contratación se ejecute mediante un contrato estandarizado de ingeniería y construcción de uso internacional se requiere inscripción en el RNP de acuerdo con el alcance de la contratación, según el siguiente detalle:",
+            "Sistema de entrega | RNP",
+            "a) Solo construcción | • Ejecutor de Obra",
+            "b) Diseño y Construcción | • Ejecutor de Obra y\n• Consultor de Obra",
+            "c) Diseño, Construcción, Operación y Mantenimiento | • Ejecutor de Obra y\n• Consultor de Obra y\n• Proveedor de servicios",
+            "d) Gestión del diseño y construcción al Riesgo | • Ejecutor de Obras y\n• Consultor de Obra, solo en caso el contratista elabore y asuma el riesgo del componente de diseño como parte del alcance de la contratación convocada.",
+            "e) Gestión del diseño y construcción de Agencia | • Proveedor de Servicios",
+            "f) Entrega Integrada de Proyectos | Según el alcance de la contratación y el componente por el cual cada proveedor compite."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "El uso de los contratos estandarizados es progresivo y se hace mediante pilotos, que establece la DGA (decimocuarta disposición complementaria transitoria)."
+    }
+  ]
+}

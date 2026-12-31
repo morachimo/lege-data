@@ -1,0 +1,45 @@
+{
+  "id": "art-7",
+  "label": "Artículo 7",
+  "heading": {
+    "text": "Supervisión del OECE",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-7-inc-1",
+      "label": "Párrafo 7.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "7.1. La supervisión del OECE busca identificar riesgos y transgresiones a la normativa de contratación pública que impidan el cumplimiento de la finalidad pública de los procesos de contratación, con énfasis en la promoción del valor por dinero y la competencia efectiva."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-7-inc-2",
+      "label": "Párrafo 7.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "7.2. Las acciones de supervisión del OECE incluyen, conforme a los criterios de selección o aleatoriedad que establezca el Plan Anual de Supervisión y Asistencia Técnica, lo siguiente:",
+            "a) Procedimientos de selección no competitivos.",
+            "b) Procesos de contratación que son objeto de alertas de vigilancia ciudadana.",
+            "c) Supuestos excluidos sujetos a supervisión y, como parte de estos, los regímenes especiales de contratación.",
+            "d) Contratos menores.",
+            "e) Procedimiento de selección para la generación o mantenimiento de catálogos electrónicos de acuerdo marco.",
+            "f) Otros que se consideren pertinentes."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

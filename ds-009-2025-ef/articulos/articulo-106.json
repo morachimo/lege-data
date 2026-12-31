@@ -1,0 +1,50 @@
+{
+  "id": "art-106",
+  "label": "Artículo 106",
+  "heading": {
+    "text": "Vigencia del contrato",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-106-inc-1",
+      "label": "Párrafo 106.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "106.1. El contrato tiene vigencia desde el día siguiente de su suscripción o, desde la notificación de la orden de compra o de servicio, o desde la fecha en que se cumplan las condiciones previstas para su inicio, según sea el caso."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "106.1. El contrato tiene vigencia desde el día siguiente de su suscripción o, desde la notificación de la orden de compra o de servicio, según sea el caso."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-106-inc-2",
+      "label": "Párrafo 106.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "106.2. El contrato rige:",
+            "a) Hasta que se efectúe el pago final, salvo que éste sea condición para la entrega de los bienes o la prestación de los servicios, en cuyo caso el contrato se encuentra vigente hasta la conformidad respectiva; o,",
+            "b) Hasta que se ejecuta la última prestación a cargo del contratista, cuando existan prestaciones que correspondan ser ejecutadas con posterioridad al pago.",
+            "c) Hasta el consentimiento de la liquidación final del contrato y el pago correspondiente, en el caso de obras y consultoría de obras."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

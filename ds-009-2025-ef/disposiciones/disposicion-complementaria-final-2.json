@@ -1,0 +1,20 @@
+{
+  "id": "disposicion-complementaria-final-2",
+  "label": "Segunda disposición complementaria final",
+  "heading": {
+    "text": "Ficha Única de Proveedor",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2025-04-22",
+      "norm": "original",
+      "text": [
+        "1. La FUP implementa el módulo de monitoreo que permite progresivamente supervisar su correcto funcionamiento, para identificar posibles inconsistencias de la información y atender las consultas referentes a su contenido, conforme a lo previsto en la directiva correspondiente.",
+        "2. La FUP considera la información de los proveedores desde el año 2013, pudiendo contemplar información anterior siempre que sea acreditada por el proveedor conforme la directiva que emita OECE para tal efecto."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

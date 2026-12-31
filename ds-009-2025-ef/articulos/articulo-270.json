@@ -1,0 +1,53 @@
+{
+  "id": "art-270",
+  "label": "Artículo 270",
+  "heading": {
+    "text": "Del equipo de homologación",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-270-inc-1",
+      "label": "Párrafo 270.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "270.1. Los ministerios designan mediante resolución ministerial uno o más equipos de homologación, conformados por representantes de los órganos de línea, programas o proyectos especializados en los rubros de los requerimientos que se pretenden homologar. En la resolución ministerial que designa cada equipo de homologación, se especifican los requerimientos respecto de los cuales el equipo realiza el proceso de homologación, según el Plan Multianual de Homologación, debiendo proveerles de los recursos necesarios para asegurar el cumplimiento de sus actividades, bajo responsabilidad."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-270-inc-2",
+      "label": "Párrafo 270.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "270.2. Los equipos de homologación son responsables de impulsar y ejecutar las actividades correspondientes al proceso de homologación de los requerimientos que les hayan sido asignados, así como coordinar con Perú Compras durante este proceso."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-270-inc-3",
+      "label": "Párrafo 270.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "270.3. La autoridad de la gestión administrativa del Ministerio es responsable de realizar el seguimiento de las actividades del equipo de homologación y coordinar con la Alta Dirección del Ministerio para el cumplimiento de sus objetivos."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

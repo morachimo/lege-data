@@ -1,0 +1,53 @@
+{
+  "id": "art-347",
+  "label": "Artículo 347",
+  "heading": {
+    "text": "Conformación de la JPRD",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-347-inc-1",
+      "label": "Párrafo 347.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "347.1. En el caso de contratos de obras, la JPRD puede estar integrada por uno o por tres miembros, según acuerden las partes. A falta de acuerdo entre las partes, la JPRD se integra por un miembro cuando el monto del respectivo contrato tenga un valor menor a S/ 50 000 000,00 (cincuenta millones y 00/100 soles); y, por tres miembros cuando el monto del respectivo contrato de obra tenga un valor igual o superior a dicho monto."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-347-inc-2",
+      "label": "Párrafo 347.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "347.2. En el caso de contratos de suministro, la JPRD se integra por un miembro."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-347-inc-3",
+      "label": "Párrafo 347.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "347.3. En el caso de contratos de obra bajo sistemas de entrega distintos a solo construcción, en las bases del procedimiento de selección se puede establecer que la JPRD puede modificar su conformación para cada uno de los componentes del contrato, tomando en cuenta la experiencia y especialización de los miembros de manera diferenciada. El presidente de la JPRD permanece como tal para todos los componentes del contrato."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

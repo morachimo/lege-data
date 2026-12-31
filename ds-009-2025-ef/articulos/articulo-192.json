@@ -1,0 +1,42 @@
+{
+  "id": "art-192",
+  "label": "Artículo 192",
+  "heading": {
+    "text": "Plazos aplicables durante la ejecución contractual de obras bajo sistemas de entrega de solo construcción y diseño y construcción",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-192-inc-1",
+      "label": "Párrafo 192.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "192.1. En los casos de actualización o intensificación del programa de ejecución se aplican los siguientes plazos, considerando el monto del contrato original:",
+            "Monto del contrato original | Plazo máximo del contratista (Contabilizado desde el día siguiente de configurado el supuesto correspondiente) | Plazo máximo de la supervisión (Contabilizados desde el día siguiente de la presentación efectuada por el contratista) | Plazo para pronunciamiento de la entidad contratante en el caso de la intensificación programa de ejecución de obra (Contabilizados desde el día siguiente de presentada la opinión de la supervisión o desde que vence su plazo)",
+            "8 UIT a 5 millones | cinco días | cinco días | cinco días hábiles",
+            "Más de 5 millones | siete días | siete días | diez días hábiles"
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-192-inc-2",
+      "label": "Párrafo 192.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "192.2. Cuando el Reglamento no establezca un plazo específico para la respuesta de las partes, se aplica el plazo máximo de respuesta establecido en el contrato, salvo que durante la ejecución las partes acuerden la prórroga para cada caso específico."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

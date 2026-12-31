@@ -1,0 +1,75 @@
+{
+  "id": "art-259",
+  "label": "Artículo 259",
+  "heading": {
+    "text": "Estandarización de requerimientos",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-259-inc-1",
+      "label": "Párrafo 259.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "259.1. El proceso de estandarización de requerimientos es realizado por Perú Compras o los Ministerios, el cual finaliza con la aprobación de una ficha técnica o una ficha de homologación, según corresponda."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-259-inc-2",
+      "label": "Párrafo 259.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "259.2. Perú Compras gestiona y mantiene actualizados los listados de fichas técnicas y de fichas de homologación vigentes, los mismos que se publican en la Pladicop, en la cual consta la fecha desde que son obligatorias."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "259.2. Perú Compras gestiona y mantiene actualizados los listados de fichas técnicas y de fichas de homologación vigentes, los mismos que se publican en la Pladicop, en los cuales consta la fecha en que se realizó la publicación de cada ficha."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-259-inc-3",
+      "label": "Párrafo 259.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "259.3. Perú Compras promueve el proceso de estandarización de los requerimientos que contrata el Estado, priorizando aquellos de uso masivo, frecuente o estratégico, así como su impacto en el gasto público."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-259-inc-4",
+      "label": "Párrafo 259.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "259.4. Perú Compras mediante directiva emite las disposiciones necesarias que regulan la generación y sostenimiento de los instrumentos para la estandarización de requerimientos, debiendo evaluar su actualización permanentemente."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "art-22",
+  "label": "Artículo 22",
+  "heading": {
+    "text": "Registro Nacional de Proveedores (RNP)",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-22-inc-1",
+      "label": "Párrafo 22.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "22.1. El RNP es el sistema de información oficial único de la administración pública que tiene por objeto registrar y mantener actualizada durante su permanencia en el registro, la información general y relevante de los proveedores interesados en participar en las contrataciones que realiza el Estado, así como implementar herramientas que permitan medir el desempeño de los proveedores que contratan con el Estado. El RNP forma parte de la Pladicop y se encuentra a cargo del OECE."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-22-inc-2",
+      "label": "Párrafo 22.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "22.2. Para ser participante, postor, contratista o subcontratista del Estado se requiere contar con inscripción vigente en el RNP y no encontrarse incurso en alguna causal de impedimento para contratar con el Estado."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-22-inc-3",
+      "label": "Párrafo 22.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "22.3. El RNP opera los siguientes registros: i) proveedores de bienes, ii) proveedores de servicios, iii) consultores de obras, y iv) ejecutores de obras."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-22-inc-4",
+      "label": "Párrafo 22.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "22.4. El RNP, de acuerdo con lo dispuesto en el numeral 92.6 del artículo 92 de la Ley, contiene una relación de proveedores sancionados por el TCP de los últimos cinco años, incluyendo la información de los socios o titulares y de los integrantes de los órganos de administración al momento de la imposición de la sanción."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-22-inc-5",
+      "label": "Párrafo 22.5",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "22.5. La información del RNP es de acceso público, salvo aquella información protegida por las leyes de la materia."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

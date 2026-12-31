@@ -1,0 +1,53 @@
+{
+  "id": "art-343",
+  "label": "Artículo 343",
+  "heading": {
+    "text": "Arbitraje de emergencia",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-343-inc-1",
+      "label": "Párrafo 343.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "343.1. Solo procede el arbitraje de emergencia en controversias relacionadas a contratación pública, cuando en el convenio arbitral se señale expresamente y siempre que este arbitraje sea conocido por la misma Institución Arbitral en la que se debe tramitar el arbitraje definitivo. Este tipo de arbitraje debe estar previsto en el reglamento de la institución arbitral correspondiente."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-343-inc-2",
+      "label": "Párrafo 343.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "343.2. No procede el arbitraje de emergencia en los arbitrajes ad hoc."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-343-inc-3",
+      "label": "Párrafo 343.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "343.3. La contravención a lo dispuesto en el presente artículo constituye la nulidad de pleno derecho de las medidas otorgadas por el árbitro de emergencia."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

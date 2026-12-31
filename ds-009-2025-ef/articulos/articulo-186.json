@@ -1,0 +1,139 @@
+{
+  "id": "art-186",
+  "label": "Artículo 186",
+  "heading": {
+    "text": "Supervisión de obras bajo sistemas de entrega de solo construcción y diseño y construcción",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-186-inc-1",
+      "label": "Párrafo 186.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "186.1. La supervisión de los contratos de obra es efectuada por el supervisor o el inspector. El inspector es un servidor de la entidad contratante que ha sido expresamente asignado por ésta, mientras que el supervisor es una persona natural o jurídica contratada para dicho fin, que cuenta con un jefe de supervisión. No se puede contar de manera simultánea con un inspector y un supervisor."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-186-inc-2",
+      "label": "Párrafo 186.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "186.2. El jefe de supervisión tiene al menos la misma experiencia y calificaciones profesionales establecidas para el residente de obra y desarrolla sus funciones de acuerdo con el artículo 187. El supervisor no puede ser ejecutor ni integrante del plantel técnico en un mismo proyecto."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-186-inc-3",
+      "label": "Párrafo 186.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "186.3. La Ley de Presupuesto del Sector Público del año fiscal correspondiente establece la cuantía de las obras en las que es obligatorio contar con un supervisor."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-186-inc-4",
+      "label": "Párrafo 186.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "186.4. Para iniciar la ejecución en el caso de obras, bajo el sistema de entrega de solo construcción, que requiera supervisor, puede designarse un inspector o un equipo de inspectores siempre que se encuentre convocado el procedimiento de selección para contratar al supervisor. En dicho caso, sólo puede mantenerse la participación del inspector o equipo de inspectores en tanto el monto de la valorización acumulada de la obra no supere el monto al que hace referencia el numeral 186.3."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "186.4. Para iniciar la ejecución en el caso de obras, bajo el sistema de entrega de solo construcción que requiera supervisor puede designarse un inspector o un equipo de inspectores, siempre que se encuentre convocado el procedimiento de selección para contratar al supervisor. El equipo de inspectores está conformado por profesionales de la entidad contratante expresamente asignados por ésta, y cuenta con un jefe de inspectores. Sólo puede mantenerse la participación del inspector o equipo de inspectores en tanto el monto de la valorización acumulada de la obra no supere el monto al que hace referencia el numeral 186.3."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-186-inc-5",
+      "label": "Párrafo 186.5",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "186.5. El plazo del contrato de supervisión de obra está vinculado al del contrato por supervisar y debe comprender, como mínimo, hasta la recepción de la obra. La supervisión puede comprender la liquidación de la obra cuando así lo contemplen las bases. En ese caso, el supervisor puede resolver el contrato si existe una controversia que se derive de la liquidación del contrato de obra."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "186.5. El plazo del contrato de supervisión de obra está vinculado al del contrato por supervisar y debe comprender, como mínimo, hasta la recepción de la obra. La supervisión puede comprender la liquidación de la obra cuando así lo contemplen las bases. En ese caso, el supervisor puede resolver el contrato si existe una controversia que se derive de la liquidación del contrato de obra, sin responsabilidad para las partes."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-186-inc-6",
+      "label": "Párrafo 186.6",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "186.6. En caso se resuelva o se declare la nulidad de un contrato de supervisión y la ejecución de obra bajo supervisión cuente con un saldo pendiente de ejecutar que no supere el monto al que hace referencia el numeral 186.3, la entidad contratante puede optar por designar un inspector o equipo de inspectores hasta la culminación del contrato principal o hasta que se contrate una nueva supervisión."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-186-inc-7",
+      "label": "Párrafo 186.7",
+      "versions": [
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "186.7. El jefe de supervisión de obra no puede prestar servicios en más de una obra a la vez, salvo en obras convocadas por paquete en las que la participación del supervisor es definida en las bases, bajo responsabilidad de la entidad contratante, teniendo en consideración la complejidad de las obras a ejecutar."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-186-inc-8",
+      "label": "Párrafo 186.8",
+      "versions": [
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "186.8. Para el supervisor de obra, se aplican los plazos para la conformidad de los entregables de consultorías previstos en los numerales 144.3 al 144.7 del artículo 144."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

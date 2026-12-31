@@ -1,0 +1,53 @@
+{
+  "id": "art-235",
+  "label": "Artículo 235",
+  "heading": {
+    "text": "Transferencia de prestaciones realizadas mediante Compra Centralizada",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-235-inc-1",
+      "label": "Párrafo 235.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "235.1. Culminada la fase de ejecución contractual, la(s) entidad(es) encargante(s) y la entidad encargada, suscriben un acta de transferencia de los bienes u obras. En el caso de servicios, se suscriben actas de haberse culminado la prestación del servicio."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-235-inc-2",
+      "label": "Párrafo 235.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "235.2. En el caso de contratos de obras o de bienes que contemplen entregas parciales, puede realizarse transferencias parciales, para lo cual se suscriben las actas correspondientes."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-235-inc-3",
+      "label": "Párrafo 235.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "235.3. La entidad encargada puede realizar la referida transferencia, aun cuando se encuentre en curso una controversia, salvo que las pretensiones del arbitraje se lo impidan."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

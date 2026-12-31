@@ -1,0 +1,53 @@
+{
+  "id": "art-38",
+  "label": "Artículo 38",
+  "heading": {
+    "text": "Incentivos para proveedores mejor calificados",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-38-inc-1",
+      "label": "Párrafo 38.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "38.1. El OECE clasifica a los proveedores en cinco categorías dependiendo del puntaje obtenido: A, B, C, D y E. La actualización de esta clasificación es trimestral."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-38-inc-2",
+      "label": "Párrafo 38.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "38.2. A los proveedores que cuenten con la categoría A, B, o C se les otorga puntaje en el factor de evaluación de desempeño, conforme a los rangos establecidos en las bases estándar y en los documentos asociados al catálogo electrónico de acuerdo marco, durante la vigencia de su clasificación. Los proveedores de las categorías D y E no obtienen puntaje en el respectivo factor de evaluación."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-38-inc-3",
+      "label": "Párrafo 38.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "38.3. Tratándose de consorcios corresponde otorgar el puntaje solo en caso de que el 50% o más de los consorciados que participan en la ejecución del objeto de la contratación hayan obtenido la calificación A, B o C."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

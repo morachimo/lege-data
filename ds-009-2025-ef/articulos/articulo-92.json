@@ -1,0 +1,34 @@
+{
+  "id": "art-92",
+  "label": "Artículo 92",
+  "heading": {
+    "text": "Culminación de la fase de selección",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2025-04-22",
+      "norm": "original",
+      "text": [
+        "La fase de selección culmina cuando:",
+        "a) Se perfecciona el contrato.",
+        "b) Se cancela el procedimiento de selección.",
+        "c) Se deja sin efecto el otorgamiento de la buena pro por causa imputable a la entidad contratante.",
+        "d) No se perfeccione el contrato por los supuestos establecidos en el artículo 91."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2026-01-14",
+      "norm": "ds-001-2026-ef",
+      "text": [
+        "La fase de selección culmina cuando:",
+        "a) Se perfecciona el contrato.",
+        "b) Se cancela el procedimiento de selección.",
+        "c) No se perfeccione el contrato por los supuestos establecidos en el numeral 86.2 del artículo 86 y en el numeral 91.2 del artículo 91."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "art-179",
+  "label": "Artículo 179",
+  "heading": {
+    "text": "Entrega del adelanto directo en obras y consultoría de obras",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-179-inc-1",
+      "label": "Párrafo 179.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "179.1. En caso las bases hayan establecido el otorgamiento de adelanto directo, el contratista, en el plazo de diez días contabilizados desde el día siguiente del perfeccionamiento del contrato, puede solicitar su entrega, adjuntando el mecanismo de garantía. Dentro del plazo señalado, el contratista puede solicitar hasta cinco días adicionales para remitir el mecanismo de garantía, con el debido sustento."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-179-inc-2",
+      "label": "Párrafo 179.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "179.2. La entidad contratante entrega el adelanto directo al contratista en un plazo máximo de siete días contabilizados desde el día siguiente de recibido el mecanismo de garantía."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-179-inc-3",
+      "label": "Párrafo 179.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "179.3. Para las obras bajo el sistema de entrega de diseño y construcción, el adelanto directo se sujeta al procedimiento de los numerales anteriores, considerando además lo siguiente:",
+            "a) Para cada componente el porcentaje se aplica al monto del contrato original correspondiente a dicho componente.",
+            "b) Para el componente de diseño, el plazo se computa desde la suscripción del contrato.",
+            "c) Para el componente de ejecución de obra, el plazo se computa desde la aprobación del expediente técnico."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "179.3. Para las obras bajo el sistema de entrega de diseño y construcción, el adelanto directo se sujeta al procedimiento de los numerales anteriores, considerando además lo siguiente:",
+            "a) Para el componente de diseño, el plazo se computa desde la suscripción del contrato.",
+            "b) Para el componente de ejecución de obra, el plazo se computa desde la aprobación del expediente técnico."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

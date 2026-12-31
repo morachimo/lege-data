@@ -1,0 +1,53 @@
+{
+  "id": "art-26",
+  "label": "Artículo 26",
+  "heading": {
+    "text": "Actualización de información",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-26-inc-1",
+      "label": "Párrafo 26.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "26.1. Los proveedores actualizan la información registrada en el RNP. La falta de actualización genera la suspensión temporal de la inscripción en el RNP."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-26-inc-2",
+      "label": "Párrafo 26.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "26.2. La actualización de la información de proveedores de bienes, servicios, consultorías de obras y ejecución de obras comprende la variación de la siguiente información: domicilio, condición de Habido/Activo en la SUNAT, nombre, denominación o razón social, profesión, transformación societaria, objeto social, la condición de domiciliado o no domiciliado del proveedor extranjero, fecha de designación del apoderado y/o del representante legal de la sucursal, fecha de la adquisición de la condición de socios, accionistas, participacionistas o titular, fecha de designación de los miembros de los órganos de administración, el capital social suscrito, pagado e inscrito, patrimonio, número total de acciones, participaciones o aportes, distribución de acciones o participaciones, valor nominal. La actualización de información se realiza hasta la finalización del mes siguiente de ocurrida la variación conforme a lo establecido en la directiva correspondiente."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-26-inc-3",
+      "label": "Párrafo 26.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "26.3. La actualización de la información financiera por parte de los ejecutores de obras y consultores de obras, personas naturales y jurídicas, según corresponda, se realiza anualmente para determinar la solvencia económica hasta el mes de junio de cada año si son proveedores nacionales y hasta el mes de setiembre de cada año en el caso de proveedores extranjeros, y de acuerdo con los demás supuestos y disposiciones establecidas en la directiva correspondiente."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

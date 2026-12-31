@@ -1,0 +1,53 @@
+{
+  "id": "art-293",
+  "label": "Artículo 293",
+  "heading": {
+    "text": "Mecanismos diferenciados de adquisición (MDA)",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-293-inc-1",
+      "label": "Párrafo 293.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "293.1. El Ministerio de Salud, el Seguro Social de Salud, las sanidades de la PNP y Fuerzas Armadas, así como las entidades contratantes del Sistema Nacional de Salud que autorice el Ministerio de Salud mediante resolución ministerial, pueden suscribir acuerdos mediante mecanismos diferenciados de adquisición (MDA) para contratar tecnologías sanitarias para el diagnóstico y tratamiento de enfermedades raras o huérfanas, enfermedades oncológicas y de enfermedades de alto costo, así como tecnologías sanitarias innovadoras."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-293-inc-2",
+      "label": "Párrafo 293.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "293.2. Mediante estos acuerdos, las entidades contratantes acceden a las referidas tecnologías sanitarias bajo determinadas condiciones que permitan gestionar la incertidumbre sobre la funcionalidad de nuevas tecnologías sanitarias o minimizar su impacto presupuestal. Estos acuerdos pueden ser de tipo financiero, acuerdos de riesgo compartido basados en desempeño o acuerdos híbridos."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-293-inc-3",
+      "label": "Párrafo 293.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "293.3. Las tecnologías sanitarias que se contraten mediante MDA deben contar con Registro Sanitario vigente o Registro Sanitario condicionado en el país, según corresponda, y superar el umbral de alto costo determinado por el MINSA."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

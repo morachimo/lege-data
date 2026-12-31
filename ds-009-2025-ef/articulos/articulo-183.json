@@ -1,0 +1,79 @@
+{
+  "id": "art-183",
+  "label": "Artículo 183",
+  "heading": {
+    "text": "Supuestos de devolución y reducción de la garantía de fiel cumplimiento en obras y consultorías de obra",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-183-inc-1",
+      "label": "Párrafo 183.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "183.1. La garantía de fiel cumplimiento en las obras y consultorías de obra es devuelta en los siguientes casos:",
+            "a) Si se practica la liquidación final y se determina un saldo a favor del contratista. Este supuesto aplica incluso si el contratista somete a controversia la cuantía de ese saldo a favor.",
+            "b) Si practicada la liquidación final, se determina un saldo a favor de la entidad contratante menor al de la garantía de fiel cumplimiento y el contratista somete a controversia la cuantía de ese saldo a favor, entregando una garantía por aquel saldo y manteniéndola vigente hasta la culminación de la controversia."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-183-inc-2",
+      "label": "Párrafo 183.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "183.2. Las garantías de fiel cumplimiento en obras y consultoría de obras se reducen en 5% de acuerdo con lo siguiente:",
+            "a) Para obras, a partir de la recepción de la obra y siempre que las penalidades aplicadas a ese hito hayan sido deducidas de las valorizaciones, el contratista puede solicitar la reducción de la garantía de fiel cumplimiento equivalente al 5% del monto vigente de la obra, siempre que mantenga un mecanismo de garantía equivalente al 5% del monto vigente de la obra.",
+            "b) Para consultoría de obras, a partir de la conformidad de la recepción de la prestación y siempre que se hayan deducido las penalidades correspondientes, para lo cual el contratista solicita la reducción de la garantía siempre que mantenga un mecanismo de garantía equivalente al 5% del monto del contrato vigente."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-183-inc-3",
+      "label": "Párrafo 183.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "183.3. Para esta reducción, en el caso de cartas fianzas o contratos de seguro, el contratista solicita su devolución previa presentación de un mecanismo de garantía equivalente del 5% del monto vigente de la obra. En caso de fideicomiso, la entidad autoriza la disminución del 5% del monto del fideicomiso al contratista. Esta reducción no es aplicable en caso se haya optado por la retención como mecanismo de garantía."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "183.3. Para esta reducción, en el caso de cartas fianzas financieras o contratos de seguro, el contratista solicita su devolución previa presentación de un mecanismo de garantía equivalente del 5% del monto del contrato vigente de obra o consultoría de obra. En caso de fideicomiso, la entidad contratante autoriza la disminución del 5% del monto del contrato vigente de obra o consultoría de obra al contratista. En caso de la retención, la entidad contratante devuelve el 5% del monto del contrato vigente de obra o consultoría de obra."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-183-inc-4",
+      "label": "Párrafo 183.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "183.4. Cuando el sistema de entrega tenga más de un componente, el contratista puede solicitar la reducción de la garantía luego de haber obtenido la conformidad del componente ejecutado. Dicha reducción se aplica de manera proporcional al monto de los componentes pendientes de ejecutar. En este supuesto, la garantía del último componente que se ejecuta se mantiene vigente hasta que la liquidación del contrato quede consentida."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

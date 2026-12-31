@@ -1,0 +1,67 @@
+{
+  "id": "art-354",
+  "label": "Artículo 354",
+  "heading": {
+    "text": "Retribución de los miembros de la JPRD y del centro de administración",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-354-inc-1",
+      "label": "Párrafo 354.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "354.1. La retribución, costos y/o gastos de la JPRD y del centro que los administra forman parte del presupuesto de la inversión pública."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-354-inc-2",
+      "label": "Párrafo 354.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "354.2. La retribución, costos y/o gastos se asigna a las partes y son asumidos en partes iguales, conforme a lo establecido en las respectivas tablas de honorarios de los centros de administración."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-354-inc-3",
+      "label": "Párrafo 354.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "354.3. En caso de falta de pago por una de las partes, la otra parte puede subrogarse y efectuar el pago, esto es incluido o descontado del pago de la valorización, según el caso que corresponda."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-354-inc-4",
+      "label": "Párrafo 354.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "354.4. La JPRD y/o el centro están facultados a suspender sus funciones cuando la falta de pago persista por el periodo indicado en el reglamento del centro. La suspensión no puede superar los treinta días hábiles; tras ello y de persistir la falta de pago, la JPRD puede disolverse."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

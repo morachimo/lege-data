@@ -1,0 +1,39 @@
+{
+  "id": "art-281",
+  "label": "Artículo 281",
+  "heading": {
+    "text": "Catálogos abiertos",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-281-inc-1",
+      "label": "Párrafo 281.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "281.1. En el caso de los catálogos abiertos, los proveedores que forman parte del catálogo electrónico de acuerdo marco pueden adicionar bienes o servicios que se ajusten a las especificaciones y condiciones establecidas en la correspondiente estructura de ficha producto, siempre y cuando estos hayan sido a través de la plataforma de catálogo electrónico, en cumplimiento a lo establecido en la documentación asociada a la convocatoria."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-281-inc-2",
+      "label": "Párrafo 281.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "281.2. Perú Compras, mediante resolución jefatural, establece disposiciones complementarias para la creación y administración de los catálogos abiertos a cargo de los proveedores seleccionados, considerando la optimización de recursos y acceso a tecnologías, los costos de administración y la estructuración de servicios no homologables a través de Fichas-producto."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

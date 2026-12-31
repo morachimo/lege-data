@@ -1,0 +1,75 @@
+{
+  "id": "art-53",
+  "label": "Artículo 53",
+  "heading": {
+    "text": "Cuantía de la contratación",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-53-inc-1",
+      "label": "Párrafo 53.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "53.1. A fin de gestionar la certificación y/o previsión presupuestal correspondiente, la DEC considera la cuantía de la contratación establecida en el PAC del CMN, la cual puede ser actualizada producto de la interacción con el mercado, según corresponda."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-53-inc-2",
+      "label": "Párrafo 53.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "53.2. La cuantía de la contratación incluye todos los conceptos que sean aplicables al bien, servicio u obra a contratar."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-53-inc-3",
+      "label": "Párrafo 53.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "53.3. En el caso de los procedimientos de selección según relación de ítems, lotes o tramos, la cuantía de la contratación se establece por la sumatoria de los valores de cada uno de los ítems, lotes o tramos considerados."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "53.3. En el caso de los procedimientos de selección según relación de ítems, lotes o tramos, la cuantía de la contratación se establece por la sumatoria de las cuantías de cada uno de los ítems, lotes o tramos considerados."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-53-inc-4",
+      "label": "Párrafo 53.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "53.4. No es obligatorio dar a conocer a los proveedores la cuantía de la contratación durante la fase de selección, salvo que ésta sea punto de referencia para la presentación de ofertas."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

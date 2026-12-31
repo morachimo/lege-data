@@ -1,0 +1,89 @@
+{
+  "id": "art-60",
+  "label": "Artículo 60",
+  "heading": {
+    "text": "Jurados",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-60-inc-1",
+      "label": "Párrafo 60.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "60.1. La autoridad de la gestión administrativa designa a los expertos integrantes del jurado. En el mismo acto de designación se incluye a un suplente, quien participa en ausencia de alguno de los demás miembros del jurado, tomando su lugar en adelante."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-60-inc-2",
+      "label": "Párrafo 60.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "60.2. Al elaborar las bases, la DEC puede solicitar la opinión y aportes de los miembros del jurado."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-60-inc-3",
+      "label": "Párrafo 60.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "60.3. Los jurados realizan individualmente la evaluación técnica y económica y remiten los puntajes asignados a la DEC. El puntaje total del postor se determina considerando los puntajes asignados individualmente por cada jurado. En caso requieran una prórroga para realizar la evaluación, lo comunican a la DEC para que ésta la registre en la Pladicop."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-60-inc-4",
+      "label": "Párrafo 60.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "60.4. En los procedimientos de selección con subetapas de negociación o diálogo competitivo, el jurado conduce las rondas a realizarse y determina de forma colegiada y por mayoría las decisiones que se adoptan en éstas. En estos casos, el jurado está conformado por al menos un servidor o funcionario del área usuaria, que para todos los efectos la representa con sus decisiones y emite la no objeción a las modificaciones al requerimiento en representación del área usuaria."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-60-inc-5",
+      "label": "Párrafo 60.5",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "60.5. La DEC se encarga de la recepción de ofertas, su remisión a cada uno de los jurados, así como del otorgamiento de la buena pro."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "60.5. La DEC se encarga de la recepción de ofertas y su remisión a cada uno de los jurados, previa revisión de los documentos para la admisión y de los requisitos de calificación, o los documentos de precalificación presentados en la fase inicial de la precalificación, cuando corresponda. Asimismo, la DEC se encarga del otorgamiento de la buena pro."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

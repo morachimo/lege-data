@@ -1,0 +1,39 @@
+{
+  "id": "art-147",
+  "label": "Artículo 147",
+  "heading": {
+    "text": "Actividades de operación y/o mantenimiento",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-147-inc-1",
+      "label": "Párrafo 147.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "147.1. El servicio de operación y/o mantenimiento se realiza en concordancia con los parámetros sectoriales vigentes. Las condiciones del servicio se detallan en un diseño de operación y/o mantenimiento."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-147-inc-2",
+      "label": "Párrafo 147.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "147.2. Las presentes disposiciones son aplicables al servicio especializado de gestión de instalaciones y al servicio de mantenimiento vial."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

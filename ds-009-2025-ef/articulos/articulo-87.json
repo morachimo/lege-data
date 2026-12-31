@@ -1,0 +1,53 @@
+{
+  "id": "art-87",
+  "label": "Artículo 87",
+  "heading": {
+    "text": "Perfeccionamiento del contrato",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-87-inc-1",
+      "label": "Párrafo 87.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "87.1. El contrato se perfecciona con la suscripción del documento que lo contiene, salvo en los contratos derivados de licitaciones públicas abreviadas para bienes, concursos públicos abreviados o comparación de precios, en los que el contrato se puede perfeccionar con la recepción de la orden de compra o de servicio, siempre que así haya sido previsto en las bases y que la ejecución contractual no supere el año fiscal. Esta excepción no aplica a aquellos contratos cuya primera convocatoria corresponda a procedimientos de selección distintos de los señalados en el presente numeral. En caso el contrato se perfeccione mediante una orden de compra o de servicio, esta contiene obligatoriamente la cláusula correspondiente al convenio arbitral conforme el numeral 83.2 del artículo 83 de la Ley."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-87-inc-2",
+      "label": "Párrafo 87.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "87.2. En el caso de subasta inversa electrónica y de un procedimiento de selección por relación de ítems, el contrato puede perfeccionarse mediante la recepción de la orden de compra o de servicio, siempre que el monto de la contratación no supere el establecido para una licitación pública abreviada para bienes o concurso público abreviado y que la ejecución contractual no supere el año fiscal."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-87-inc-3",
+      "label": "Párrafo 87.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "87.3. La entidad contratante suscribe el contrato mediante firma digital, en caso de que el postor adjudicado con la buena pro cuente con certificado digital emitido por una entidad de certificación, de acuerdo con la normativa de la materia. Excepcionalmente, la entidad contratante con el debido sustento puede proceder a la firma del contrato mediante medios manuales."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

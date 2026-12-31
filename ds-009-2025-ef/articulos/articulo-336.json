@@ -1,0 +1,39 @@
+{
+  "id": "art-336",
+  "label": "Artículo 336",
+  "heading": {
+    "text": "Respuesta a la solicitud de arbitraje ad hoc",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-336-inc-1",
+      "label": "Párrafo 336.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "336.1. La parte que reciba una solicitud de arbitraje ad hoc de conformidad con el artículo precedente, la responde por escrito dentro del plazo de diez días hábiles, contabilizados a partir del día siguiente de la recepción de la respectiva solicitud, incluyendo su posición respecto a la propuesta de árbitro único, la controversia y su cuantía."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-336-inc-2",
+      "label": "Párrafo 336.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "336.2. La falta de respuesta o toda oposición formulada en contra del arbitraje, no interrumpe su desarrollo ni de los respectivos procedimientos para que se lleve a cabo la conformación del tribunal arbitral o árbitro único y la tramitación del arbitraje."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

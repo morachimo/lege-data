@@ -1,0 +1,26 @@
+{
+  "id": "art-130",
+  "label": "Artículo 130",
+  "heading": {
+    "text": "Modalidades de pago para bienes y servicios:",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2025-04-22",
+      "norm": "original",
+      "text": [
+        "En el caso de bienes y servicios, la entidad contratante debe considerar alguna de las siguientes modalidades de pago, de acuerdo con el objeto contractual y lo determinado en la estrategia de contratación:",
+        "a) Suma alzada",
+        "b) Precios unitarios",
+        "c) Esquema mixto",
+        "d) Tarifas",
+        "e) En base a porcentajes",
+        "f) En base a un honorario fijo y una comisión de éxito",
+        "g) Pago por consumo"
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

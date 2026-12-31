@@ -1,0 +1,53 @@
+{
+  "id": "art-217",
+  "label": "Artículo 217",
+  "heading": {
+    "text": "Contratos estandarizados de ingeniería y construcción de uso internacional",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-217-inc-1",
+      "label": "Párrafo 217.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "217.1. Los contratos estandarizados de ingeniería y construcción de uso internacional son modelos predefinidos que, únicamente de manera excepcional, pueden adecuarse para aclarar conceptos o establecer precisiones de índole técnica. Para la adecuación del texto predefinido de cada contrato estandarizado de ingeniería y construcción de uso internacional debe realizarse una evaluación integral que asegure que guarde consistencia con los términos de las cláusulas estandarizadas para evitar la duplicidad o ambigüedad de la redacción."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-217-inc-2",
+      "label": "Párrafo 217.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "217.2. La DGA mediante resolución directoral establece los contratos estandarizados y los tipos de estos que pueden utilizarse en obras, consultoría de obras, el servicio especializado de gestión de instalaciones y el servicio de mantenimiento vial, de acuerdo con el sistema de entrega."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-217-inc-3",
+      "label": "Párrafo 217.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "217.3. Para la utilización de un contrato estandarizado, en la estrategia de contratación se debe evaluar la capacidad técnica de la entidad contratante, a fin de garantizar que la ejecución contractual cuente con el soporte técnico necesario para gestionar el contrato estandarizado elegido."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

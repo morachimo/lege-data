@@ -1,0 +1,45 @@
+{
+  "id": "art-152",
+  "label": "Artículo 152",
+  "heading": {
+    "text": "Alcances del ASISTE",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-152-inc-1",
+      "label": "Párrafo 152.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "152.1. El ASISTE contiene alguno de los siguientes alcances:",
+            "a) Diagnóstico, revisión técnica y propuesta de mejora de los estudios de preinversión, fichas técnicas, expedientes técnicos, informes o cualquier otro documento técnico vinculado a edificación o infraestructura.",
+            "b) Soporte técnico en el ciclo de la inversión: formulación y evaluación, ejecución (diseño y construcción) y funcionamiento (operación y mantenimiento), según corresponda.",
+            "c) Soporte técnico en las fases del proceso de contratación.",
+            "d) Soporte técnico en la implementación progresiva de métodos modernos de construcción, metodologías colaborativas y/o empleo de la metodología BIM (Building Information Modeling), a nivel organizacional y/o en el ciclo de vida de los proyectos.",
+            "e) Coadyuvar en la aplicación de metodologías de gestión de proyectos que aseguren una gobernanza clara, evaluaciones de la madurez organizacional y los controles de proyecto necesarios para una gestión eficiente.",
+            "f) Otros componentes especializados que evalúe la entidad contratante, según la naturaleza de sus contrataciones."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-152-inc-2",
+      "label": "Párrafo 152.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "152.2. La transferencia de conocimientos debe estar incluida en cada alcance contratado."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

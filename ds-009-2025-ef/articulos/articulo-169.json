@@ -1,0 +1,47 @@
+{
+  "id": "art-169",
+  "label": "Artículo 169",
+  "heading": {
+    "text": "Obligatoriedad de designar a un coordinador",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-169-inc-1",
+      "label": "Párrafo 169.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "169.1. Previo al inicio de la ejecución de un contrato de obra o de consultoría de obra, la entidad contratante designa a un coordinador, el cual se encarga de gestionar uno o más contratos que le sean asignados, sin hacerse responsable de las opiniones técnicas de la supervisión y/o proyectista."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "169.1. Previo al inicio de la ejecución de un contrato de obra o de consultoría de obra, la entidad contratante designa a un coordinador, el cual se encarga de gestionar uno o más contratos que le sean asignados, sin hacerse responsable de las opiniones técnicas de la supervisión y/o consultor de obra del diseño y/o consultor de obra a cargo de la formulación."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-169-inc-2",
+      "label": "Párrafo 169.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "169.2. El coordinador es un profesional colegiado y habilitado de la carrera de ingeniería o arquitectura, con no menos de dos años de experiencia en alguno de estos puestos o similares como coordinador de obra, coordinador de proyecto, administrador de obra, administrador de proyecto, jefe de unidad u oficina de ejecución de inversiones, y/o similares."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

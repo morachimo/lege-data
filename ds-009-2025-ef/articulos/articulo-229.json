@@ -1,0 +1,97 @@
+{
+  "id": "art-229",
+  "label": "Artículo 229",
+  "heading": {
+    "text": "Ejecución contractual en contratos menores",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-229-inc-1",
+      "label": "Párrafo 229.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "229.1. Las partes pueden acordar modificaciones al contrato menor, siempre que las mismas permitan alcanzar su finalidad de manera oportuna y eficiente y no aumenten el monto ni desnaturalicen el requerimiento. La modificación se perfecciona mediante un acta suscrita por ambas partes que se registra en la Pladicop."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "229.1. Las partes pueden acordar modificaciones al contrato menor, siempre que las mismas permitan alcanzar su finalidad de manera oportuna y eficiente y no aumenten el monto ni desnaturalicen el requerimiento. La modificación se perfecciona mediante un acta suscrita por ambas partes que se registra en la Pladicop, la cual forma parte del contrato menor. El servidor o funcionario que tenga facultades para suscribir los contratos menores, conforme a las normas de gestión interna de la entidad contratante, es quien se encuentra facultado para autorizar cualquier modificación a este y suscribir las actas respectivas, así como para resolver el contrato menor, de ser el caso. Cuando las normas de gestión interna no definan al servidor o funcionario, dichas acciones recaen en la DEC."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-229-inc-2",
+      "label": "Párrafo 229.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "229.2. La entidad contratante puede establecer penalidades en el contrato menor. La suma de la aplicación de las penalidades por mora y de otras penalidades no puede exceder el 10% del monto del entregable correspondiente."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "229.2. La entidad contratante puede establecer penalidades en el contrato menor. La suma de la aplicación de las penalidades por mora y de otras penalidades no puede exceder el 10% del monto del contrato menor correspondiente."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-229-inc-3",
+      "label": "Párrafo 229.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "229.3. La entidad contratante establece en el requerimiento las causales de resolución del contrato menor. La resolución del contrato menor se notifica a través de la Pladicop y se acompaña del respectivo sustento que genera la resolución. En el caso de la resolución por incumplimiento del contratista, la entidad contratante debe haber otorgado previamente un plazo de subsanación, salvo que el incumplimiento no pueda ser revertido."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-229-inc-4",
+      "label": "Párrafo 229.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "229.4. La recepción y conformidad se realiza de acuerdo con lo dispuesto en el artículo 144, en tanto que el pago se realiza conforme al artículo 67 de la Ley. La constancia de prestación se emite conforme al artículo 124."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-229-inc-5",
+      "label": "Párrafo 229.5",
+      "versions": [
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "229.5. A los contratos menores les son aplicables las causales de nulidad del contrato del numeral 71.1 del artículo 71 de la Ley, según corresponda."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

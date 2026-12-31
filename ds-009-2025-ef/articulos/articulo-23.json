@@ -1,0 +1,81 @@
+{
+  "id": "art-23",
+  "label": "Artículo 23",
+  "heading": {
+    "text": "Inscripción o reinscripción en el RNP",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-23-inc-1",
+      "label": "Párrafo 23.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "23.1. Se inscriben en el RNP todas las personas naturales o jurídicas, nacionales o extranjeras, interesadas en participar en las contrataciones que realiza el Estado, de manera individual o en consorcio, que cumplan con las condiciones y requisitos para su inscripción o reinscripción, establecidos en el Reglamento, el TUPA y la directiva que emita el OECE."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-23-inc-2",
+      "label": "Párrafo 23.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "23.2. El procedimiento de inscripción y de reinscripción para los proveedores de bienes y de servicios es de aprobación automática."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-23-inc-3",
+      "label": "Párrafo 23.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "23.3. Al momento de la inscripción o reinscripción, en el caso de consultores de obras, el RNP les asigna una categoría y una especialidad para cada categoría; y, en el caso de ejecutores de obras, una capacidad máxima de contratación. El procedimiento de inscripción y de reinscripción de aumento de capacidad máxima de contratación y de ampliación de categorías para los ejecutores de obras y consultores de obras es de evaluación previa con aplicación del silencio administrativo negativo y tiene un plazo de treinta días hábiles."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-23-inc-4",
+      "label": "Párrafo 23.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "23.4. Los proveedores son responsables por la información declarada, así como por la documentación presentada en cumplimiento de las reglas de actualización y de los procedimientos seguidos ante el RNP, las cuales tienen carácter de declaración jurada, sujetándose al principio de presunción de veracidad."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-23-inc-5",
+      "label": "Párrafo 23.5",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "23.5. El proveedor, su apoderado y/o representante legal, al utilizar el usuario y clave del RNP asignados, son responsables de su uso adecuado, así como de la información y de la documentación presentada. A partir del día siguiente de su inscripción o reinscripción en el RNP, el proveedor puede acceder electrónicamente a su constancia en la Pladicop."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "art-95",
+  "label": "Artículo 95",
+  "heading": {
+    "text": "Otras Modalidades diferenciadas",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2025-04-22",
+      "norm": "original",
+      "text": [
+        "Son otras modalidades diferenciadas:",
+        "Modalidad | Condiciones de uso | Anuncio de contratación futura | Etapas | Registro de participantes | Evaluadores | Elevación | Tipo de evaluación económica",
+        "Compra pública precomercial | Se trate de la contratación de soluciones innovadoras que comprenden investigación y desarrollo (I+D), y la creación de prototipos o las primeras pruebas de estos, con independencia de su cuantía. | No | a) Convocatoria\nb) Registro de participantes\nc) Precalificación con diálogo competitivo\nd) Evaluación de ofertas definitivas\ne) Otorgamiento de la buena pro | Abierto | Jurado | No | Posterior",
+        "Asociación para la innovación | Se trate de la contratación de soluciones innovadoras que no se encuentran en el mercado o, existiendo, son pasibles de ajuste, adaptación y/o mejora, las cuales comprendan tanto la investigación y desarrollo (I + D) como la contratación de la solución propuesta, con independencia de su cuantía. | No | a) Convocatoria\nb) Registro de participantes\nc) Precalificación con diálogo competitivo\nd) Evaluación de ofertas definitivas\ne) Adjudicación para la innovación\nf) Otorgamiento de la buena pro | Lista abierta con invitación | Jurado | No | Posterior",
+        "Subasta inversa electrónica | Se trate de bienes o servicios comunes que cuenten con ficha técnica, con independencia de su cuantía. | No | a) Convocatoria\nb) Registro de participantes\nc) Evaluación de ofertas.\nd) Otorgamiento de la buena pro | Lista abierta | Oficial de compra | No | Lances",
+        "Comparación de precios | Se trate de bienes o servicios cuya oferta en el mercado es estándar, que pueden ser entregados o implementados en un máximo de cinco días hábiles, sin necesidad de ser fabricados, producidos, modificados, suministrados o prestados siguiendo la descripción particular de la entidad contratante o que se encuentren en el Listado de Bienes y Servicios que pueden adquirirse por comparación de precios emitido por la DGA; cuya cuantía ascienda hasta S/ 100 000,00 (cien mil y 00/100 soles). | No | a) Convocatoria\nb) Evaluación de ofertas económicas\nc) Otorgamiento de la buena pro | Lista cerrada | Oficial de compra | No | Simultánea",
+        "Concurso de proyectos arquitectónicos y urbanísticos | Se trate de la contratación de consultorías de obra bajo los sistemas de entrega de solo diseño o de formulación y diseño, u obras bajo el sistema de entrega de diseño y construcción para obras urbanas, edificaciones y afines, previo sustento del área usuaria. | Opcional | a) Convocatoria\nb) Registro de participantes\nc) Consultas, observaciones e integración\nd) Evaluación de ofertas técnicas y económicas.\ne) Otorgamiento de la buena pro | Lista abierta | Jurado | Si | Posterior"
+      ],
+      "checked": "2026-12-31"
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "La compra pública precomercial y la asociación para la innovación se implementan en la Pladicop de forma progresiva: las entidades pueden usarlas cuando el OECE lo informe mediante comunicado (numeral 4 de la decimotercera disposición complementaria transitoria)."
+    }
+  ]
+}

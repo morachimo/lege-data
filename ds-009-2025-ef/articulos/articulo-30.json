@@ -1,0 +1,39 @@
+{
+  "id": "art-30",
+  "label": "Artículo 30",
+  "heading": {
+    "text": "Récord de Ejecución de Obras",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-30-inc-1",
+      "label": "Párrafo 30.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "30.1. El récord de ejecución de obras para la determinación de la CCLC se establece a partir de la información obrante en la Pladicop."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-30-inc-2",
+      "label": "Párrafo 30.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "30.2. A fin de determinar la CCLC, se tiene en cuenta la información obrante en la FUP de los contratos de obra suscritos con entidades contratantes, los cuales constituyen su récord de ejecución de obras. Se incluye la información correspondiente a las valorizaciones periódicas aprobadas por la supervisión, montos adicionales y/o deductivos aprobados por la entidad contratante si los hubiera. Los ejecutores de obra pueden solicitar la modificación o corrección de la referida información conforme a la directiva que emita el OECE."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

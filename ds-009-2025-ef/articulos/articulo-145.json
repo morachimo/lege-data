@@ -1,0 +1,39 @@
+{
+  "id": "art-145",
+  "label": "Artículo 145",
+  "heading": {
+    "text": "Pago",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-145-inc-1",
+      "label": "Párrafo 145.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "145.1. El pago se realiza de conformidad con lo establecido en el artículo 67 de la Ley."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-145-inc-2",
+      "label": "Párrafo 145.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "145.2. De conformidad con lo establecido en el numeral 67.2 del artículo 67 de la Ley, el pago anticipado se realiza previo otorgamiento de la correspondiente garantía por el mismo monto."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

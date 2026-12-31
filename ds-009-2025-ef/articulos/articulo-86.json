@@ -1,0 +1,67 @@
+{
+  "id": "art-86",
+  "label": "Artículo 86",
+  "heading": {
+    "text": "Obligación de contratar",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-86-inc-1",
+      "label": "Párrafo 86.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "86.1. Una vez que la buena pro ha quedado consentida o administrativamente firme, tanto la entidad contratante como el o los postores ganadores están obligados a contratar."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-86-inc-2",
+      "label": "Párrafo 86.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "86.2. La entidad contratante no puede negarse a contratar, a excepción de que ocurra alguno de los siguientes supuestos: i) recorte presupuestal correspondiente al objeto materia del procedimiento de selección, debidamente acreditado, ii) por disposición de norma expresa o, iii) por desaparición de la necesidad, debidamente acreditada. La negativa a contratar basada en el último supuesto implica la imposibilidad de convocar el mismo objeto contractual durante el mismo ejercicio presupuestal."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-86-inc-3",
+      "label": "Párrafo 86.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "86.3. La negativa a perfeccionar el contrato basada en otros motivos, genera responsabilidad funcional en la autoridad de la gestión administrativa y en el servidor facultado para suscribir el contrato."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-86-inc-4",
+      "label": "Párrafo 86.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "86.4. En caso de que el o los postores ganadores de la buena pro se nieguen a perfeccionar el contrato, son pasibles de sanción por el TCP, salvo imposibilidad física o jurídica sobrevenida al otorgamiento de la buena pro que no le sea atribuible, declarada por el TCP."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

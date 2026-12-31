@@ -1,0 +1,21 @@
+{
+  "id": "art-165",
+  "label": "Artículo 165",
+  "heading": {
+    "text": "Evaluación de ofertas económicas de obras bajo el sistema de entrega de solo construcción",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2025-04-22",
+      "norm": "original",
+      "text": [
+        "En los procedimientos de selección de obras bajo sistema de entrega de solo construcción, la cuantía de la contratación determinada en el expediente técnico es punto de referencia para las ofertas. En la estrategia de contratación se puede optar entre dos métodos de evaluación ofertas:",
+        "a) Oferta económica limitada: la oferta económica de los postores debe encontrarse en el rango entre el 95% y 110% de la cuantía de la contratación. Los evaluadores descalifican las propuestas que no cumplan el referido rango.",
+        "b) Oferta económica fija al 100%: la oferta económica de los postores corresponde al 100% de la cuantía de la contratación. En este caso, solo se realiza la evaluación técnica de las ofertas, sobre cien puntos."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

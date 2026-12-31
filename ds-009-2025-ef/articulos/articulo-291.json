@@ -1,0 +1,39 @@
+{
+  "id": "art-291",
+  "label": "Artículo 291",
+  "heading": {
+    "text": "Contrataciones para la atención de emergencias mediante compras centralizadas de emergencia",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-291-inc-1",
+      "label": "Párrafo 291.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "291.1. Adicionalmente al procedimiento de selección no competitivo señalado en el artículo 289, las entidades contratantes de las zonas afectadas mediante emergencias nivel 4 y 5, de conformidad con la tipología establecida en el Sinagerd, pueden solicitar a Perú Compras mediante comunicación suscrita por el titular de la entidad, que se les considere en una compra centralizada en conjunto con las entidades contratantes afectadas."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-291-inc-2",
+      "label": "Párrafo 291.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "291.2. Ante la ocurrencia de una emergencia nivel 4 y 5, Perú Compras y el Indeci inician las acciones inmediatas para coordinar con las entidades contratantes la realización de compras centralizadas de emergencia."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

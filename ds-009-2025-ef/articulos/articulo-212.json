@@ -1,0 +1,209 @@
+{
+  "id": "art-212",
+  "label": "Artículo 212",
+  "heading": {
+    "text": "Recepción de obra bajo los sistemas de entrega de solo construcción y diseño y construcción",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-212-inc-1",
+      "label": "Párrafo 212.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "212.1. Culminada la ejecución de la obra el contratista solicita al supervisor la recepción de la obra a través de una anotación en el cuaderno de incidencias. El supervisor corrobora el estricto cumplimiento de lo establecido en el expediente técnico y las modificaciones aprobadas por la entidad contratante. En un plazo de cinco días contabilizados desde el día siguiente de efectuada la anotación y de encontrarse conforme, el supervisor remite a la entidad contratante el certificado de conformidad técnica. De no constatar la culminación de la obra anota en el cuaderno de incidencias dicha circunstancia en el mismo plazo."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-212-inc-2",
+      "label": "Párrafo 212.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "212.2. Dentro de los cinco días hábiles siguientes de remitido el certificado de conformidad técnica, la entidad contratante designa un comité de recepción conformado por representantes de la entidad contratante de las carreras de ingeniería o arquitectura y/o expertos contratados para ese fin. El supervisor no forma parte del comité. El Colegio de Ingenieros, el Colegio de Arquitectos o el representante del Órgano de Control Institucional de la entidad contratante no forma parte del comité, pero puede estar presente en la recepción de la obra."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-212-inc-3",
+      "label": "Párrafo 212.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "212.3. En un plazo no mayor de quince días desde remitido el certificado de conformidad técnica, el comité de recepción de obra verifica in situ el cumplimiento contractual, así como el correcto funcionamiento u operatividad de la edificación o infraestructura culminada y equipos, en caso corresponda. De ser el caso dispone las pruebas para corroborar el cumplimiento de las especificaciones técnicas y/o las pruebas operativas que sean necesarias, siempre que estén dentro del alcance del contrato."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-212-inc-4",
+      "label": "Párrafo 212.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "212.4. Culminada la verificación y de no existir observaciones, el contratista, el supervisor y el comité de recepción suscriben el acta de recepción de obra. De existir observaciones, el comité de recepción emite un pliego de observaciones y no recibe la obra, comunicando dicha situación al contratista y a la entidad contratante."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-212-inc-5",
+      "label": "Párrafo 212.5",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "212.5. La supervisión es responsable por la verificación de las especificaciones técnicas de los materiales admitidos en obra que el comité de recepción de obra encuentra instalados; asimismo es responsable por cambios menores de ubicación en campo de algún punto de la instalación siempre que no afecte la cantidad, calidad, seguridad, ni el servicio que presta la edificación o infraestructura. El comité de recepción de obra no comparte la responsabilidad por la calidad, durabilidad, ni otras especificaciones técnicas de los materiales empleados o instalados, ya que la verificación es de exclusiva responsabilidad de la supervisión, como parte de sus funciones durante la ejecución."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-212-inc-6",
+      "label": "Párrafo 212.6",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "212.6. El contratista dispone de un décimo del plazo de ejecución vigente de la obra o cuarenta días, el que resulte menor para subsanar las observaciones, plazo que se computa a partir del día siguiente de la fecha de emisión del pliego de observaciones. El contratista puede presentar informes técnicos que sustenten las razones por las que no acoge una o más observaciones que consten en el pliego, con la finalidad de que sean dadas por subsanadas. Las prestaciones que se ejecuten en dicho periodo no dan derecho al pago de ningún concepto a favor del contratista, supervisor ni a la aplicación de penalidad alguna. Todo retraso en la subsanación de las observaciones que exceda del plazo otorgado se considera como demora para efectos de las penalidades que correspondan y puede dar lugar a que la entidad contratante resuelva el contrato por incumplimiento, previo apercibimiento."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-212-inc-7",
+      "label": "Párrafo 212.7",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "212.7. Culminado el levantamiento de las observaciones, el contratista solicita la recepción de la obra. Dentro de los cinco días siguientes, el supervisor se pronuncia respecto al levantamiento de observaciones y solicita la recepción de obra a la entidad contratante."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-212-inc-8",
+      "label": "Párrafo 212.8",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "212.8. Dentro de los cinco días hábiles siguientes de comunicado el levantamiento de las observaciones, el comité de recepción de obra verifica únicamente el levantamiento de las observaciones. No es posible formular nuevas observaciones."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-212-inc-9",
+      "label": "Párrafo 212.9",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "212.9. De existir discrepancias sobre las observaciones realizadas, el contratista deja constancia de sus argumentos en el pliego de observaciones, el cual se eleva a la autoridad de la gestión administrativa para su pronunciamiento sobre las mismas. Esta facultad es indelegable."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-212-inc-10",
+      "label": "Párrafo 212.10",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "212.10. Si en el proceso de verificación de la subsanación de las observaciones, el comité de recepción constata la existencia de vicios o defectos distintos a las observaciones antes formuladas, sin perjuicio de suscribir el Acta de Recepción de Obra, informa a la entidad contratante para que solicite por escrito al contratista las subsanaciones del caso, siempre que constituyan vicios ocultos."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-212-inc-11",
+      "label": "Párrafo 212.11",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "212.11. Si por causas ajenas al contratista la recepción de la obra se retrasa, superando los plazos establecidos en el presente artículo para tal acto, el lapso de la demora se adiciona al plazo de ejecución y se reconoce al contratista los gastos generales debidamente acreditados, en que se hubiese incurrido durante la demora."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-212-inc-12",
+      "label": "Párrafo 212.12",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "212.12. La entidad contratante puede asumir la subsanación de las observaciones con cargo a las valorizaciones pendientes de pago o liquidación en los siguientes casos:",
+            "a) Si vencido el 50% del plazo establecido para la subsanación, el supervisor verifica que no se ha iniciado los trabajos correspondientes, salvo circunstancias justificadas debidamente acreditadas por el contratista, informa de inmediato a la entidad contratante quien da por vencido dicho plazo y notifica ello al contratista.",
+            "b) Si la autoridad de la gestión administrativa ha definido que las observaciones del pliego son subsanables por la entidad contratante con cargo al contratista."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-212-inc-13",
+      "label": "Párrafo 212.13",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "212.13. La entidad contratante no incurre en fraccionamiento por las contrataciones realizadas para la subsanación de observaciones con cargo al contratista, mencionadas en el numeral precedente, siempre que estas no superen en conjunto 16 UIT."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-212-inc-14",
+      "label": "Párrafo 212.14",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "212.14. Se permite la recepción parcial de secciones terminadas de las obras cuando ello se hubiera previsto en las bases o forme parte del contrato o se acuerde entre las partes durante el proceso de recepción referido en el presente artículo. La recepción parcial no exime al contratista del cumplimiento del plazo de ejecución; caso contrario, se aplican las penalidades correspondientes. La recepción parcial se sujeta a los plazos y condiciones establecidos en el presente artículo."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "art-64",
+  "label": "Artículo 64",
+  "heading": {
+    "text": "Cronograma de los procedimientos de selección",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-64-inc-1",
+      "label": "Párrafo 64.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "64.1. En los procedimientos de selección competitivos el plazo entre la fecha de convocatoria y la presentación de ofertas o la presentación de los documentos para la precalificación no puede ser menor de veintidós días hábiles, salvo en el caso de las modalidades abreviadas y aquellas que no contemplen etapas de consultas y observaciones."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-64-inc-2",
+      "label": "Párrafo 64.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "64.2. La prórroga o postergación de las etapas de un procedimiento de selección son registradas en la Pladicop modificando el cronograma inicial."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-64-inc-3",
+      "label": "Párrafo 64.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "64.3. En los procedimientos de selección respecto de los cuales se hubiera publicado en la Pladicop y en la sede digital de la entidad contratante un anuncio de contratación futura con una anticipación no menor de cuarenta días calendario a la fecha de convocatoria, el plazo señalado en el numeral 64.1 puede reducirse conforme lo que señalen las bases estándar, no pudiendo ser menor a diez días calendario en ningún caso."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "64.3. En los procedimientos de selección respecto de los cuales se hubiera publicado en la Pladicop y en la sede digital de la entidad contratante, de contar con esta, un anuncio de contratación futura con una anticipación no menor de cuarenta días calendario a la fecha de convocatoria, el plazo señalado en el numeral 64.1 puede reducirse conforme lo que señalen las bases estándar, no pudiendo ser menor a diez días calendario en ningún caso."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "art-59",
+  "label": "Artículo 59",
+  "heading": {
+    "text": "Comité",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-59-inc-1",
+      "label": "Párrafo 59.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "59.1. La autoridad de la gestión administrativa designa a los integrantes titulares y suplentes de los comités. Los suplentes solo actúan en ausencia de los titulares, tomando su lugar en adelante. En dicho caso, la autoridad de la gestión administrativa evalúa el motivo de la ausencia del titular a efectos de determinar su responsabilidad, si la hubiere."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-59-inc-2",
+      "label": "Párrafo 59.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "59.2. Los integrantes del comité sólo pueden ser removidos por caso fortuito o fuerza mayor, por cese en el servicio, conflicto de intereses u otra situación justificada, mediante documento debidamente motivado. En el mismo documento puede designarse a un nuevo integrante."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-59-inc-3",
+      "label": "Párrafo 59.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "59.3. Los integrantes del comité que son compradores públicos de la entidad contratante no pueden renunciar al cargo encomendado, salvo conflicto de intereses debidamente acreditado. Incurre en responsabilidad quien alega un conflicto de intereses inexistente con la finalidad de sustraerse del cumplimiento de sus obligaciones como evaluador."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-59-inc-4",
+      "label": "Párrafo 59.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "59.4. Cuando la evaluación está a cargo de un comité, sus integrantes actúan y evalúan en forma colegiada, siendo solidariamente responsables por su actuación, salvo señalen en el acta correspondiente su voto en discordia con el respectivo sustento."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-59-inc-5",
+      "label": "Párrafo 59.5",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "59.5. Las sesiones o reuniones del comité pueden ser presenciales o mediante el uso de medios digitales. Para sesionar y adoptar acuerdos válidos, el comité se sujeta a las siguientes reglas:",
+            "a) El quórum para su funcionamiento se da con la presencia del número total de integrantes. En caso de ausencia de alguno de los titulares, se procede a su reemplazo con el respectivo suplente.",
+            "b) Los acuerdos se adoptan por unanimidad o por mayoría. No cabe la abstención por parte de ninguno de los integrantes.",
+            "c) Los acuerdos que adopte y los votos en discordia, con su respectiva fundamentación, constan en actas que se registran en la Pladicop."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

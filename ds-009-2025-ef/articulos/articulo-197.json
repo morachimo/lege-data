@@ -1,0 +1,67 @@
+{
+  "id": "art-197",
+  "label": "Artículo 197",
+  "heading": {
+    "text": "Mayores metrados en obras bajo los sistemas de entrega de solo construcción y diseño y construcción",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-197-inc-1",
+      "label": "Párrafo 197.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "197.1. Cuando en los contratos suscritos bajo la modalidad de pago de precios unitarios se requiera ejecutar mayores metrados, el contratista solicita su ejecución mediante anotación en cuaderno de incidencias y estos son autorizados por el supervisor en el mismo medio siempre que no se supere el límite establecido para las prestaciones adicionales de obra, considerando el monto acumulado de los mayores metrados y las prestaciones adicionales de obras, restándole los presupuestos deductivos."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-197-inc-2",
+      "label": "Párrafo 197.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "197.2. No se requiere la aprobación previa de la entidad contratante para la ejecución de mayores metrados, pero sí para su pago. El contratista presenta en su valorización los mayores metrados ejecutados durante el periodo valorizado, con la utilidad e Impuesto General a las Ventas (IGV) respectivos, y estos son autorizados para pago por la autoridad de la gestión administrativa. El procedimiento de pago se rige por lo señalado en el artículo 210."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-197-inc-3",
+      "label": "Párrafo 197.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "197.3. Cuando la ejecución de mayores metrados genere una ampliación de plazo, los mayores gastos generales se pagan de acuerdo con lo señalado en el artículo 201."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-197-inc-4",
+      "label": "Párrafo 197.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "197.4. En caso con la aprobación de los mayores metrados se supere el límite para prestaciones adicionales del 50% del componente obra, se procede a la resolución del contrato."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

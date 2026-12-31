@@ -1,0 +1,39 @@
+{
+  "id": "art-251",
+  "label": "Artículo 251",
+  "heading": {
+    "text": "Fase de selección en la CPI",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-251-inc-1",
+      "label": "Párrafo 251.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "251.1. La fase de selección de la CPP y la API se realizan conforme lo dispuesto en las bases estándar."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-251-inc-2",
+      "label": "Párrafo 251.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "251.2. Los postores presentan sus ofertas finales, pudiendo presentarlas en consorcio, con otro participante, que también haya participado del diálogo competitivo."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "art-245",
+  "label": "Artículo 245",
+  "heading": {
+    "text": "Condiciones para su uso",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-245-inc-1",
+      "label": "Párrafo 245.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "245.1. El acuerdo marco es una modalidad de compra pública eficiente que pueden utilizar las entidades contratantes y que no requiere la generación de un catálogo electrónico, caracterizado por que el proceso de contratación se realiza en dos etapas, una para seleccionar los proveedores que son parte del acuerdo marco y otra para adjudicar el contrato."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-245-inc-2",
+      "label": "Párrafo 245.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "245.2. Las entidades contratantes pueden contratar bienes o servicios, mediante un acuerdo marco cuando:",
+            "a) El objeto de la contratación es requerido de manera constante pero no se puede determinar con exactitud la oportunidad de la entrega o prestación durante el periodo previsto de ejecución contractual.",
+            "b) Como parte la planificación en materia de gestión del riesgo de desastres que desarrolla la entidad contratante en el marco del SINAGERD, se determina que el objeto de la contratación puede resultar urgentemente necesario ante una situación de emergencia o desastre."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-245-inc-3",
+      "label": "Párrafo 245.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "245.3. En el expediente de contratación se adjunta el informe técnico legal que sustente las razones por las que es necesario realizar el acuerdo marco, debiendo sustentarse que existe pluralidad de potenciales proveedores que pueden participar de éste."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-245-inc-4",
+      "label": "Párrafo 245.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "245.4. Mediante acuerdo marco solo se pueden adquirir bienes y servicios que no se encuentren incluidos en un Catálogo Electrónico de Acuerdo Marco gestionado por Perú Compras."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "El uso de los acuerdos marco es progresivo y se hace mediante pilotos: la DGA establece qué entidades pueden usarlos (decimosexta disposición complementaria transitoria)."
+    }
+  ]
+}

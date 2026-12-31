@@ -1,0 +1,45 @@
+{
+  "id": "art-226",
+  "label": "Artículo 226",
+  "heading": {
+    "text": "Disposiciones generales",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-226-inc-1",
+      "label": "Párrafo 226.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "226.1. Las entidades contratantes realizan contratos menores conforme a las disposiciones del presente capítulo. En lo no regulado en el presente capítulo, las entidades contratantes pueden establecer los procedimientos necesarios para su contratación, así como las condiciones o mecanismos que garanticen la transparencia, valor por dinero, simplificación y celeridad de su trámite."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-226-inc-2",
+      "label": "Párrafo 226.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "226.2. Las entidades contratantes, a través de la DEC, están obligadas a registrar en la Pladicop la información de los contratos menores, desde las actuaciones preparatorias hasta la ejecución del último pago."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "El uso de la Plataforma de Contratos Menores de la Pladicop se vuelve obligatorio por etapas, que determina la DGA. Mientras no lo sea, las entidades gestionan estos contratos por los medios físicos y digitales a su disposición (decimoséptima disposición complementaria transitoria)."
+    }
+  ]
+}

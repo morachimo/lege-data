@@ -1,0 +1,39 @@
+{
+  "id": "art-58",
+  "label": "Artículo 58",
+  "heading": {
+    "text": "Oficial de compra",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-58-inc-1",
+      "label": "Párrafo 58.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "58.1. El oficial de compra es el funcionario o servidor designado por la DEC, responsable de la fase de selección."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-58-inc-2",
+      "label": "Párrafo 58.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "58.2. Un oficial de compra puede ser designado en más de un procedimiento de selección simultáneamente."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

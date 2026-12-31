@@ -1,0 +1,97 @@
+{
+  "id": "art-42",
+  "label": "Artículo 42",
+  "heading": {
+    "text": "Segmentación de contrataciones",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-42-inc-1",
+      "label": "Párrafo 42.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "42.1. Mediante la segmentación la entidad contratante clasifica las contrataciones, consideradas en el PAC del CMN del ejercicio presupuestal en curso, con excepción de aquellas que correspondan a contratos menores. La segmentación de contrataciones tiene como objetivo coadyuvar a la determinación de la estrategia de contratación, incluyendo el tipo de interacción con el mercado a utilizarse, así como organizar y optimizar los recursos de la DEC y las áreas usuarias."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-42-inc-2",
+      "label": "Párrafo 42.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "42.2. Aprobado el CMN, la DEC informa mediante documento interno a todas las áreas usuarias la clasificación en categorías efectuada a sus contrataciones, adjuntando un cronograma para la presentación de los requerimientos correspondientes, el cual considera los plazos previstos para el desarrollo de las actuaciones preparatorias, a fin de que las áreas usuarias realicen las gestiones necesarias."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "42.2. Una vez realizada la segmentación, la DEC informa mediante documento interno a todas las áreas usuarias la clasificación efectuada a sus contrataciones en categorías, adjuntando un cronograma con las fechas estimadas para la presentación de los requerimientos correspondientes, el cual considera los plazos previstos para el desarrollo de las actuaciones preparatorias, a fin de que las áreas usuarias realicen las gestiones necesarias."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-42-inc-3",
+      "label": "Párrafo 42.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "42.3. En el caso de contrataciones no planificadas que no hubieran sido consideradas en el PAC del CMN, la DEC efectúa la segmentación de la contratación una vez que el área usuaria haya solicitado la modificación del CMN."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "42.3. En el caso de contrataciones no programadas y, siempre que la necesidad esté incluida en el CMN respectivo, la DEC efectúa la segmentación de la contratación luego de la recepción del requerimiento."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-42-inc-4",
+      "label": "Párrafo 42.4",
+      "versions": [
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "42.4. Cuando se trate de contrataciones de bienes y servicios realizadas mediante compras centralizadas y corporativas, la entidad encargada considera la contratación en la categoría estratégico. En el caso de compras centralizadas para la contratación de obras y consultorías de obras, la entidad encargada considera la contratación en la categoría de contratación avanzada. Tratándose de las contrataciones por encargo, la segmentación la realiza la respectiva entidad encargada al inicio de la fase de actuaciones preparatorias, en los casos en que el encargo contemple esta fase."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-42-inc-5",
+      "label": "Párrafo 42.5",
+      "versions": [
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "42.5. Las contrataciones correspondientes a catálogos electrónicos de acuerdo marco, procedimientos de selección no competitivos y supuestos excluidos no se segmentan."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

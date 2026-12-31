@@ -1,0 +1,61 @@
+{
+  "id": "art-191",
+  "label": "Artículo 191",
+  "heading": {
+    "text": "Modificaciones contractuales de obra bajo sistemas de entrega de solo construcción y diseño y construcción por intensificación del programa de ejecución",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-191-inc-1",
+      "label": "Párrafo 191.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "191.1. La intensificación del programa de ejecución permite la adición de recursos durante la ejecución del componente de obra, los cuales pueden formar parte del costo directo y/o mayores gastos generales, para acelerar la entrega parcial o total de la obra. La intensificación del programa de ejecución no implica la modificación del alcance de la obra."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-191-inc-2",
+      "label": "Párrafo 191.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "191.2. El área usuaria sustenta con un análisis costo beneficio la necesidad de entrega del proyecto en una fecha anterior a plazo de ejecución contractual vigente."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-191-inc-3",
+      "label": "Párrafo 191.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "191.3. Las partes acuerdan la intensificación del programa de ejecución, lo cual contempla la disminución de plazo y la variación en el monto contractual, cuando corresponda, así como la modificación de los contratos accesorios."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "191.3. Las partes acuerdan la intensificación del programa de ejecución, a través de la suscripción de una adenda, lo cual contempla la disminución de plazo y la variación en el monto contractual. La entidad contratante evalúa la necesidad de modificar los contratos vinculados. Para la modificación del monto contractual, se requiere la autorización previa de la autoridad de la gestión administrativa y la certificación o previsión de crédito presupuestario, según corresponda."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

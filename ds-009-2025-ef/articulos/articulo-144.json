@@ -1,0 +1,137 @@
+{
+  "id": "art-144",
+  "label": "Artículo 144",
+  "heading": {
+    "text": "Recepción y conformidad de bienes y servicios",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-144-inc-1",
+      "label": "Párrafo 144.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "144.1. El área usuaria es responsable de brindar la conformidad, para lo cual verifica el cumplimiento de las especificaciones técnicas o términos de referencia. En el caso de bienes, realiza el respectivo control de calidad, de haberse establecido en el requerimiento."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-144-inc-2",
+      "label": "Párrafo 144.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "144.2. En el caso de bienes, la recepción de los bienes adquiridos se rige de acuerdo con la normativa del Sistema Nacional de Abastecimiento."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-144-inc-3",
+      "label": "Párrafo 144.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "144.3. La conformidad se emite en un plazo máximo de siete días contabilizados desde el día siguiente de recibido el entregable, salvo que se requiera efectuar pruebas que permitan verificar el cumplimiento de la obligación, o si se trata de consultorías, en cuyo caso la conformidad se emite en un plazo máximo de veinte días, bajo responsabilidad del servidor o funcionario que debe emitir la conformidad. La sola recepción de bienes en la entidad o en el destino final, según sea el caso, no constituye la conformidad del área usuaria."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-144-inc-4",
+      "label": "Párrafo 144.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "144.4. De existir observaciones, la DEC las comunica al contratista, indicando claramente el sentido de estas, otorgándole un plazo para subsanar dependiendo de la complejidad o sofisticación de las subsanaciones a realizar. El plazo de subsanación no debe ser mayor del 30% del plazo del entregable correspondiente. Subsanadas las observaciones dentro del plazo otorgado, no corresponde la aplicación de penalidades."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-144-inc-5",
+      "label": "Párrafo 144.5",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "144.5. El mismo plazo establecido para la subsanación de observaciones resulta aplicable para que la entidad contratante se pronuncie sobre el levantamiento de observaciones."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-144-inc-6",
+      "label": "Párrafo 144.6",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "144.6. Cuando la entidad contratante exceda el plazo previsto para emitir la conformidad o pronunciarse sobre el levantamiento de las observaciones, los días de retraso no pueden ser imputados al contratista a efectos de la aplicación de penalidades."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-144-inc-7",
+      "label": "Párrafo 144.7",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "144.7 Si pese al plazo otorgado, el contratista no cumpliese a cabalidad con la subsanación, la entidad contratante puede otorgar al contratista periodos adicionales, conforme a lo señalado en el numeral 144.4, u optar por resolver el contrato, de acuerdo con el supuesto de resolución establecido en el literal b) del numeral 68.1 del artículo 68 de la Ley. En caso otorgue periodos adicionales corresponde aplicar la penalidad por mora desde el vencimiento del plazo inicial para subsanar, sin considerar los días en los que pudiera incurrir la entidad contratante para efectuar las revisiones y notificar las observaciones correspondientes."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-144-inc-8",
+      "label": "Párrafo 144.8",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "144.8. Este procedimiento no resulta aplicable cuando los bienes, servicios y/o consultorías manifiestamente no cumplan con las características y condiciones ofrecidas, en cuyo caso la entidad contratante no efectúa la recepción o no otorga la conformidad, según corresponda, debiendo considerarse como no ejecutada la prestación, aplicándose la penalidad que corresponda por cada día de atraso."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-144-inc-9",
+      "label": "Párrafo 144.9",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "144.9. La recepción conforme de la entidad contratante no obsta su derecho a reclamar posteriormente por defectos o vicios ocultos, de acuerdo con lo dispuesto en el literal c) del numeral 69.2 del artículo 69 de la Ley."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

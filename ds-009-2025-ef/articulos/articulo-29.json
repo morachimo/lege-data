@@ -1,0 +1,71 @@
+{
+  "id": "art-29",
+  "label": "Artículo 29",
+  "heading": {
+    "text": "Constancia de Capacidad Libre de Contratación",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-29-inc-1",
+      "label": "Párrafo 29.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "29.1. La CCLC es el documento expedido por el OECE que certifica el monto no comprometido de la capacidad máxima de contratación, hasta por el cual puede contratar un ejecutor de obras, acreditando que cuenta con capacidad suficiente para perfeccionar el contrato. De ser el caso, recoge información de los actos judiciales que suspenden la sanción impuesta por el TCP."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-29-inc-2",
+      "label": "Párrafo 29.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "29.2. La CCLC es solicitada al OECE por los ejecutores de obra a partir del registro en la Pladicop del consentimiento de la buena pro o de que esta haya quedado administrativamente firme. La CCLC habilita al ejecutor de obra a suscribir el contrato. El procedimiento de expedición de la CCLC es electrónico y de aprobación automática, sujeto a los requisitos y condiciones establecidos en el Reglamento y el TUPA del OECE."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-29-inc-3",
+      "label": "Párrafo 29.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "29.3. Son condiciones para solicitar la CCLC:",
+            "a) Contar con inscripción vigente en el RNP como ejecutor de obras.",
+            "b) No encontrarse sancionado por el TCP con sanción de inhabilitación temporal o definitiva.",
+            "c) El procedimiento de selección no debe encontrarse suspendido por una acción de supervisión del OECE.",
+            "d) Que el proveedor cuente con la capacidad libre de contratación necesaria por el monto con el cual participa en el procedimiento de selección; y, en el caso de consorcios, por el monto del porcentaje de obligaciones."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-29-inc-4",
+      "label": "Párrafo 29.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "29.4. A solicitud del proveedor, el OECE restituye el monto de la capacidad libre de contratación afectado, cuando se susciten circunstancias sobrevinientes a la emisión, tales como declaratoria de desierto, nulidad del proceso de contratación pública, entre otras, que el OECE define en la directiva correspondiente."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

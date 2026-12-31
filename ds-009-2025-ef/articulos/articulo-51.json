@@ -1,0 +1,97 @@
+{
+  "id": "art-51",
+  "label": "Artículo 51",
+  "heading": {
+    "text": "Difusión del requerimiento",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-51-inc-1",
+      "label": "Párrafo 51.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "51.1. La difusión del requerimiento es una herramienta de consulta al mercado, mediante la cual la entidad contratante publica en la Pladicop y/o en su sede digital el requerimiento de manera previa a la convocatoria, a fin de identificar posibles proveedores interesados y recibir retroalimentación de los proveedores respecto del requerimiento, a través de consultas técnicas que son absueltas obligatoriamente, luego de lo cual el requerimiento puede ser modificado por el área usuaria o por la DEC previa no objeción del área usuaria."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "51.1. La difusión del requerimiento es una herramienta de consulta al mercado, mediante la cual la entidad contratante publica en la Pladicop y en su sede digital, de contar con esta, el requerimiento de manera previa a la convocatoria, a fin de identificar posibles proveedores interesados y recibir retroalimentación de los proveedores respecto del requerimiento, a través de consultas técnicas que son absueltas obligatoriamente, luego de lo cual el requerimiento puede ser modificado por el área usuaria o por la DEC previa no objeción del área usuaria."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-51-inc-2",
+      "label": "Párrafo 51.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "51.2. La formulación de consultas y/o comentarios técnicos se realiza a través de la Pladicop en un plazo no menor de cinco días hábiles, contabilizados desde el día siguiente a la publicación de la difusión del requerimiento."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-51-inc-3",
+      "label": "Párrafo 51.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "51.3. En el plazo máximo de tres días hábiles de formuladas las referidas consultas y/o comentarios técnicos, el área usuaria y la DEC realizan la absolución, publicando en la Pladicop un acta que contenga el resultado de este proceso."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "51.3. En el plazo máximo de seis días hábiles de formuladas las referidas consultas y/o comentarios técnicos, el área usuaria y la DEC realizan la absolución, publicando en la Pladicop un acta que contenga el resultado de este proceso."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-51-inc-4",
+      "label": "Párrafo 51.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "51.4. Dentro de un plazo máximo de tres días hábiles de publicada la absolución de consultas y/o comentarios técnicos, la entidad contratante realiza una reunión de confirmación y/o aclaración, a fin de corroborar el correcto entendimiento de los proveedores sobre la absolución efectuada. La DEC es la encargada de dirigir la reunión y establece el orden de participación de los proveedores. El área usuaria absuelve y de ser necesario amplía el sustento técnico de la absolución preliminar. La reunión puede ser presencial o mediante el uso de plataformas digitales."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-51-inc-5",
+      "label": "Párrafo 51.5",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "51.5. Se elabora un acta de la reunión que es publicada en la Pladicop al día hábil siguiente de realizada la reunión."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

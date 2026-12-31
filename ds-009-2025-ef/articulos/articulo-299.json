@@ -1,0 +1,42 @@
+{
+  "id": "art-299",
+  "label": "Artículo 299",
+  "heading": {
+    "text": "Acuerdos MDA de riesgo compartido basados en desempeño",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-299-inc-1",
+      "label": "Párrafo 299.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "299.1. El MDA de riesgo compartido se basa en el desempeño. Se prioriza el resultado clínico acordado entre las partes, cuyo pago se encuentra sujeto al resultado óptimo del tratamiento en los pacientes elegidos por indicación médica o si se ha obtenido evidencia para verificar el beneficio terapéutico."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-299-inc-2",
+      "label": "Párrafo 299.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "299.2. Mediante este tipo de acuerdo MDA se establece al menos una de las siguientes condiciones:",
+            "a) El pago por la prestación está condicionado total o parcialmente a la obtención de determinados resultados médicos, por paciente o población, preestablecidos en el acuerdo. También se puede acordar la devolución del pago en caso no se obtenga la respuesta preestablecida.",
+            "b) El pago por la continuación del tratamiento está condicionado parcial o totalmente a la obtención de determinados resultados médicos, por paciente o población, preestablecidos en el acuerdo. También se puede acordar la devolución del pago en caso no se obtenga la respuesta preestablecida.",
+            "c) Otras que se evalúen durante el proceso de contratación."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

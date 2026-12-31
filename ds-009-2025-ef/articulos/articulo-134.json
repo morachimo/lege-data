@@ -1,0 +1,39 @@
+{
+  "id": "art-134",
+  "label": "Artículo 134",
+  "heading": {
+    "text": "Disposiciones especiales para el Concurso Público para la contratación de expertos o gerentes de proyecto",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-134-inc-1",
+      "label": "Párrafo 134.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "134.1. La oferta económica de los postores es fija y corresponde a la cuantía de la contratación, por lo que los evaluadores descalifican las ofertas que no correspondan a dicha cuantía."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-134-inc-2",
+      "label": "Párrafo 134.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "134.2. La evaluación de ofertas técnicas en el concurso público para la contratación de expertos y gerentes de proyecto se realiza sobre cien puntos, considerando los factores de evaluación obligatorios señalados en las bases estándar."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

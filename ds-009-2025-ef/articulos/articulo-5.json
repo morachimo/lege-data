@@ -1,0 +1,19 @@
+{
+  "id": "art-5",
+  "label": "Artículo 5",
+  "heading": {
+    "text": "Dirección General de Abastecimiento",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2025-04-22",
+      "norm": "original",
+      "text": [
+        "La DGA como ente rector y máxima autoridad técnico-normativa del Sistema Nacional de Abastecimiento, es el responsable de dictar las normas sobre contrataciones públicas, en el marco de la cadena de abastecimiento público, así como emitir opinión vinculante sobre la interpretación de la Ley y el Reglamento, conforme a la directiva que apruebe para tal efecto."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

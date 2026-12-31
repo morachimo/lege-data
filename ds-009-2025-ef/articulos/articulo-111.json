@@ -1,0 +1,53 @@
+{
+  "id": "art-111",
+  "label": "Artículo 111",
+  "heading": {
+    "text": "Nulidad del contrato",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-111-inc-1",
+      "label": "Párrafo 111.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "111.1. Cuando la entidad contratante advierta posibles vicios de nulidad del contrato, corre traslado a la otra parte, a través de la Pladicop, para que se pronuncie en un plazo máximo de cinco días hábiles contabilizados desde el día siguiente de recibida la notificación."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-111-inc-2",
+      "label": "Párrafo 111.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "111.2. Cuando la entidad contratante decida declarar la nulidad de oficio del contrato por alguna de las causales previstas en el numeral 71.1 del artículo 71 de la Ley, ésta se entiende notificada para todos sus efectos con la publicación en la Pladicop."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-111-inc-3",
+      "label": "Párrafo 111.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "111.3. En el caso de obras, cuando la declaración de nulidad sea por causa no atribuible al contratista, corresponde la constatación física de la obra y el inventario correspondiente."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

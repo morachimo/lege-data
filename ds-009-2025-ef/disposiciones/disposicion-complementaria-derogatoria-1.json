@@ -1,0 +1,22 @@
+{
+  "id": "disposicion-complementaria-derogatoria-1",
+  "label": "Única disposición complementaria derogatoria",
+  "heading": {
+    "text": "Derogatoria",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2025-04-22",
+      "norm": "original",
+      "text": [
+        "Derogar los siguientes dispositivos:",
+        "a) Decreto Supremo Nº 344-2018-EF, Reglamento de la Ley Nº 30225, Ley de Contrataciones del Estado, a partir de la entrada en vigencia del presente Reglamento.",
+        "b) Decreto Supremo Nº 236-2020-EF que aprueba el procedimiento para la contratación del Servicio de Asistencia Técnica Especializada para la gestión de inversiones, a partir de la entrada en vigencia del presente Reglamento.",
+        "c) Decreto Supremo Nº 011-79-VC, Implementan y adecúan Decreto Supremo sobre contratación de obras públicas, a partir de la entrada en vigencia de la directiva a la que hace referencia el numeral 209.1 del artículo 209 del presente Reglamento."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

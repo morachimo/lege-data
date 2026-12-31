@@ -1,0 +1,95 @@
+{
+  "id": "art-151",
+  "label": "Artículo 151",
+  "heading": {
+    "text": "Condiciones para el uso del ASISTE",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-151-inc-1",
+      "label": "Párrafo 151.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "151.1. El ASISTE puede ser contratado únicamente para carteras de proyectos de inversión y/o programas de inversión que sean viables y estén incluidas en la Programación Multianual de Inversiones (PMI) de la entidad contratante y cuyo monto mínimo sea de S/ 1 000 000 000,00 (mil millones y 00/100 soles)."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-151-inc-2",
+      "label": "Párrafo 151.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "151.2. En el caso de contrataciones que no estén sujetas al SNPMGI, se aplica el monto señalado en el numeral anterior."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-151-inc-3",
+      "label": "Párrafo 151.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "151.3. La entidad pública puede contratar el ASISTE, siempre que cuente con los recursos para su financiamiento, así como para el financiamiento de los proyectos de inversión y/o programas de inversión, en su presupuesto institucional y en la Asignación Presupuestaria Multianual, de corresponder."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-151-inc-4",
+      "label": "Párrafo 151.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "151.4. Para contratar el servicio de ASISTE la entidad contratante tiene una estructura de gestión de proyectos (EGP); o, en su defecto, el contrato de ASISTE contiene el desarrollo de la EGP, conforme a las disposiciones del SNPMGI."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-151-inc-5",
+      "label": "Párrafo 151.5",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "151.5. El proceso de contratación para el ASISTE se rige por las disposiciones aplicables para la contratación de servicios contempladas en el Reglamento."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-151-inc-6",
+      "label": "Párrafo 151.6",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "151.6. La entidad contratante debe contar con un solo contrato de ASISTE en ejecución."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

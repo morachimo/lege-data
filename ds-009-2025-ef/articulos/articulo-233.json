@@ -1,0 +1,53 @@
+{
+  "id": "art-233",
+  "label": "Artículo 233",
+  "heading": {
+    "text": "Transferencia presupuestaria en compra centralizada",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-233-inc-1",
+      "label": "Párrafo 233.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "233.1. Una vez formalizada la compra centralizada, y en caso el procedimiento de selección o modalidad de contratación pública eficiente se vaya a realizar en el siguiente año fiscal, tanto la(s) entidad(es) encargante(s) como la entidad encargada priorizan la inclusión de los requerimientos que son objeto de la compra centralizada en la Programación Multianual Presupuestaria de la entidad encargada, conforme lo dispuesto en el numeral 36.3 del artículo 36 de la Ley."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-233-inc-2",
+      "label": "Párrafo 233.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "233.2. En caso la transferencia de partidas se vaya a realizar en el año en curso, esta se realiza conforme lo señalado en la Ley de Presupuesto del respectivo año fiscal, conforme lo dispuesto en el numeral 36.2 del artículo 36 de la Ley. El monto por transferir corresponde a aquel que se ejecuta en el respectivo año según los montos establecidos en el CMN aprobado para los bienes, servicios y/u obras consideradas en la compra centralizada."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-233-inc-3",
+      "label": "Párrafo 233.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "233.3. Luego de realizada la transferencia señalada en el numeral precedente, y si la ejecución contractual supera el año fiscal, la entidad encargada incluye en su Programación Multianual Presupuestaria el monto estimado de la contratación por ejecutar en los años fiscales siguientes."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

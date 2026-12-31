@@ -1,0 +1,67 @@
+{
+  "id": "art-117",
+  "label": "Artículo 117",
+  "heading": {
+    "text": "Ampliación o reducción de garantías por modificaciones contractuales",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-117-inc-1",
+      "label": "Párrafo 117.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "117.1. Cuando como consecuencia de una modificación contractual se incremente el monto contractual, el contratista aumenta de forma proporcional las garantías que hubiese otorgado."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-117-inc-2",
+      "label": "Párrafo 117.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "117.2. Cuando la modificación contractual implique una ampliación del plazo del contrato, el contratista amplía el plazo de las garantías que hubiere otorgado, de corresponder."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-117-inc-3",
+      "label": "Párrafo 117.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "117.3. Cuando la modificación contractual implique una reducción del monto y/o plazo, el contratista puede solicitar la disminución proporcional del monto y/o plazo de las garantías que hubiera otorgado."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-117-inc-4",
+      "label": "Párrafo 117.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "117.4. Para los casos de modificaciones contractuales, la adecuación de la garantía debe efectuarse en el plazo máximo de diez días hábiles contabilizados desde el día siguiente de aprobada y publicada la modificación. La presentación del aumento de la garantía correspondiente es requisito para efectuar el pago."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

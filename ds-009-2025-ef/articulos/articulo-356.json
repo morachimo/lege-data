@@ -1,0 +1,39 @@
+{
+  "id": "art-356",
+  "label": "Artículo 356",
+  "heading": {
+    "text": "Sobre la tipificación de las infracciones",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-356-inc-1",
+      "label": "Párrafo 356.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "356.1. Para que se configure la infracción establecida en el literal a) del numeral 87.1 del artículo 87 de la Ley, la conducta se produce de manera reiterada, cuando se verifica que, respecto del proveedor, hubo un primer procedimiento sancionador en el que el TCP determinó un desistimiento injustificado."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-356-inc-2",
+      "label": "Párrafo 356.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "356.2. Para que se configure la infracción establecida en el literal l) del numeral 87.1 del artículo 87 de la Ley, la ventaja o beneficio concreto se obtiene cuando, con la información inexacta presentada, la oferta es admitida, se le asigna el puntaje requerido, es calificada, obtiene la buena pro, o se perfecciona el contrato o se consigue una decisión o prestación en la ejecución del contrato."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

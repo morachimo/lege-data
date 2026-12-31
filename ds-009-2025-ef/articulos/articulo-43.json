@@ -1,0 +1,35 @@
+{
+  "id": "art-43",
+  "label": "Artículo 43",
+  "heading": {
+    "text": "Anuncio de contratación futura",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2025-04-22",
+      "norm": "original",
+      "text": [
+        "La entidad contratante, a través de la DEC, puede publicar en la Pladicop y/o en su sede digital un anuncio de contratación futura de manera previa a la convocatoria en los procedimientos de selección que contemplen dicha opción, conforme a la Base Estándar correspondiente, a fin de dar a conocer de manera temprana a los potenciales proveedores la intención de convocar el procedimiento de selección, pudiendo aplicar lo dispuesto en el numeral 64.3 del artículo 64, incluyendo la siguiente información:",
+        "a) Los datos de la entidad contratante.",
+        "b) La descripción preliminar del requerimiento, que incluye como mínimo su alcance, el plazo de entrega de los bienes o el plazo total de ejecución del servicio u obra, y la cantidad aproximada de bienes a adquirirse.",
+        "c) El tipo de procedimiento de selección a utilizarse.",
+        "d) La fecha aproximada de convocatoria del procedimiento de selección."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2026-01-14",
+      "norm": "ds-001-2026-ef",
+      "text": [
+        "La entidad contratante, a través de la DEC, puede publicar en la Pladicop y en su sede digital, de contar con esta, un anuncio de contratación futura de manera previa a la convocatoria en los procedimientos de selección que contemplen dicha opción, conforme a la Base Estándar correspondiente, a fin de dar a conocer de manera temprana a los potenciales proveedores la intención de convocar el procedimiento de selección, pudiendo aplicar lo dispuesto en el numeral 64.3 del artículo 64, incluyendo la siguiente información:",
+        "a) Los datos de la entidad contratante.",
+        "b) La descripción preliminar del requerimiento, que incluye como mínimo su alcance, el plazo de entrega de los bienes o el plazo total de ejecución del servicio u obra, y la cantidad aproximada de bienes a adquirirse.",
+        "c) El tipo de procedimiento de selección a utilizarse.",
+        "d) La fecha aproximada de convocatoria del procedimiento de selección."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

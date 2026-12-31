@@ -1,0 +1,53 @@
+{
+  "id": "art-143",
+  "label": "Artículo 143",
+  "heading": {
+    "text": "Modificación contractual por mejoras en bienes y servicios",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-143-inc-1",
+      "label": "Párrafo 143.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "143.1. El contrato puede ser modificado cuando el contratista ofrezca bienes y/o servicios con iguales o mejores características técnicas con respecto a su oferta, siempre que tales bienes y/o servicios satisfagan la necesidad de la entidad contratante y no desvirtúen o desnaturalicen la prestación ni varíen el objeto contractual."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-143-inc-2",
+      "label": "Párrafo 143.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "143.2. La decisión de la entidad contratante de aceptar los bienes y/o servicios ofrecidos por el contratista según el numeral anterior debe contar con el sustento técnico emitido por el área usuaria que justifique dicha decisión y con la opinión favorable de la DEC respecto a que dicha modificación no varía las condiciones para seleccionar al contratista ni incrementa el monto contractual."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-143-inc-3",
+      "label": "Párrafo 143.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "143.3. Esta modificación se entiende aprobada con la suscripción de la adenda al contrato."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

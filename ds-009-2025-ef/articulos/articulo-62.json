@@ -1,0 +1,51 @@
+{
+  "id": "art-62",
+  "label": "Artículo 62",
+  "heading": {
+    "text": "Etapas del procedimiento de selección",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-62-inc-1",
+      "label": "Párrafo 62.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "62.1. Los procedimientos de selección competitivos pueden contener las siguientes etapas y subetapas, dependiendo de su tipo, objeto y modalidad:",
+            "1. Convocatoria",
+            "2. Registro de participantes",
+            "3. Cuestionamientos a las bases",
+            "a) Consultas y observaciones",
+            "b) Integración",
+            "4. Precalificación",
+            "a) Precalificación",
+            "b) Diálogo competitivo",
+            "c) Negociación",
+            "5. Evaluación de ofertas técnicas y económicas",
+            "6. Adjudicación para la innovación",
+            "7. Otorgamiento de la buena pro"
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-62-inc-2",
+      "label": "Párrafo 62.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "62.2. Los plazos en la fase de selección, hasta el perfeccionamiento del contrato, se contabilizan en días hábiles. No son hábiles los días sábado, domingo y feriados, y los declarados no laborables para el sector público. El plazo excluye el día inicial e incluye el día de vencimiento, salvo disposición distinta establecida en el Reglamento."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

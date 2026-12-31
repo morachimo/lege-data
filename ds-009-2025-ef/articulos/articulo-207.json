@@ -1,0 +1,121 @@
+{
+  "id": "art-207",
+  "label": "Artículo 207",
+  "heading": {
+    "text": "Monitoreo y control de obras y consultoría de obras",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-207-inc-1",
+      "label": "Párrafo 207.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "207.1. La supervisión emplea herramientas para realizar el monitoreo y control conforme al literal i) del numeral 187.3 del artículo 187. En caso de retraso injustificado, en los avances parciales, cuando el supervisor verifique que la valorización acumulada ejecutada sea menor al 80% de la valorización acumulada programada o exista atraso en la ruta crítica al momento de realizada dicha valorización, ordena la presentación de un nuevo programa de ejecución que contemple la aceleración de trabajos que garantice el cumplimiento de la obra dentro del plazo previsto, anotando ese hecho en el cuaderno de incidencias."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "207.1. La supervisión emplea herramientas para realizar el monitoreo y control conforme al literal i) del numeral 187.3 del artículo 187. En caso de retraso injustificado, en los avances parciales, cuando el supervisor verifique que la valorización acumulada ejecutada sea menor al 80% de la valorización acumulada programada o exista atraso en la ruta crítica al momento de realizada dicha valorización, ordena la presentación de un nuevo programa de ejecución acelerado y un nuevo calendario de avance de obra valorizado acelerado que contemple la aceleración de trabajos que garantice el cumplimiento de la obra dentro del plazo previsto, anotando ese hecho en el cuaderno de incidencias."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-207-inc-2",
+      "label": "Párrafo 207.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "207.2. El contratista debe presentar dentro de los siete días siguientes, el programa de ejecución para la revisión del supervisor de obra, quién a su vez en un plazo de cinco días remite su pronunciamiento a la entidad contratante, que se reserva la posibilidad de observarlo dentro de los siguientes siete días hábiles, caso contrario se considera aprobado."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "207.2. El contratista debe presentar los documentos señalados en el numeral anterior dentro de los siete días siguientes, para la revisión del supervisor de obra, quién a su vez en un plazo de cinco días remite su pronunciamiento a la entidad contratante, que se reserva la posibilidad de observarlo dentro de los siguientes siete días hábiles, caso contrario se considera aprobado."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-207-inc-3",
+      "label": "Párrafo 207.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "207.3. La falta de presentación de este programa de ejecución dentro del plazo señalado en el numeral precedente puede ser causal para que opere la intervención económica de la obra o la resolución del contrato. El nuevo calendario no exime al contratista de la responsabilidad por demoras injustificadas, ni es aplicable para el cálculo y control de reajustes ni para sustentar las solicitudes de ampliaciones de plazo."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "207.3. La falta de presentación de dichos documentos dentro del plazo señalado en el numeral precedente puede ser causal para que opere la intervención económica de la obra o la resolución del contrato. La información presentada no exime al contratista de la responsabilidad por demoras injustificadas, ni es aplicable para el cálculo y control de reajustes ni para sustentar las solicitudes de ampliaciones de plazo."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-207-inc-4",
+      "label": "Párrafo 207.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "207.4. El nuevo programa de ejecución solo se toma en cuenta para el control de los avances físicos reprogramados de la obra y no para el análisis de afectación de la ruta crítica con fines de trámite de ampliaciones de plazo, para cuyo caso se considera el último calendario actualizado vigente."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "207.4. El nuevo programa de ejecución acelerado solo se toma en cuenta para el control de los avances físicos reprogramados de la obra y no para el análisis de afectación de la ruta crítica con fines de trámite de ampliaciones de plazo, para cuyo caso se considera el programa de ejecución vigente."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-207-inc-5",
+      "label": "Párrafo 207.5",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "207.5. Cuando el monto de la valorización acumulada ejecutada es menor al 80% del monto acumulado programado del nuevo calendario, el supervisor anota el hecho en el cuaderno de incidencias e informa a la entidad contratante. Dicho retraso puede ser considerado como causal de resolución del contrato o de intervención económica de la obra, no siendo necesario apercibimiento alguno al contratista de obra."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "207.5. Cuando el monto de la valorización acumulada ejecutada es menor al 80% del monto acumulado programado del nuevo calendario de avance de obra valorizado acelerado, el supervisor anota el hecho en el cuaderno de incidencias e informa a la entidad contratante. Dicho retraso puede ser considerado como causal de resolución del contrato o de intervención económica de la obra, no siendo necesario apercibimiento alguno al contratista de obra."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

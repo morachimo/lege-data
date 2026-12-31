@@ -1,0 +1,95 @@
+{
+  "id": "art-370",
+  "label": "Artículo 370",
+  "heading": {
+    "text": "Recurso de reconsideración",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-370-inc-1",
+      "label": "Párrafo 370.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "370.1. Contra lo resuelto por el TCP en un procedimiento sancionador puede interponerse recurso de reconsideración dentro de los quince días hábiles de notificada la respectiva resolución."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-370-inc-2",
+      "label": "Párrafo 370.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "370.2. Como requisito de admisibilidad del recurso de reconsideración se acompaña una garantía equivalente a 1 UIT, la que cumple con las características indicadas en el artículo 61 de la Ley y tiene una vigencia mínima de sesenta días calendario; asimismo, puede consistir en un depósito en cuenta bancaria del OECE. De no presentarse este requisito de admisibilidad, se otorga al impugnante el plazo máximo de dos días hábiles para su subsanación. Transcurrido dicho plazo sin que se produzca dicha subsanación, el recurso de reconsideración se considera automáticamente como no presentado, sin necesidad de pronunciamiento alguno, y los recaudos se ponen a disposición del impugnante para que los recabe en la mesa de partes del TCP o sus oficinas desconcentradas."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-370-inc-3",
+      "label": "Párrafo 370.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "370.3. El pedido de audiencia pública solo puede formularse al interponerse el recurso de reconsideración."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-370-inc-4",
+      "label": "Párrafo 370.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "370.4. Cuando se declare fundado, en todo o en parte, el recurso de reconsideración o se declare nulo el procedimiento administrativo sancionador, se devuelve la garantía presentada. De declararse infundado o improcedente el recurso, se ejecuta la garantía."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-370-inc-5",
+      "label": "Párrafo 370.5",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "370.5. El TCP resuelve dentro del plazo de treinta días hábiles improrrogables de presentado, sin observaciones o subsanado, el recurso de reconsideración. En el caso de consorcios, el plazo se computa desde la presentación del último recurso presentado."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-370-inc-6",
+      "label": "Párrafo 370.6",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "370.6. La interposición del recurso de reconsideración difiere el inicio de la vigencia de la sanción mientras este no sea resuelto por el TCP."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

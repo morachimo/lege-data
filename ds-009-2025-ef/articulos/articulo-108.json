@@ -1,0 +1,69 @@
+{
+  "id": "art-108",
+  "label": "Artículo 108",
+  "heading": {
+    "text": "Subcontratación",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-108-inc-1",
+      "label": "Párrafo 108.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "108.1. Se puede subcontratar por un máximo del 40% del monto del contrato vigente de bienes, servicios u obras. En el caso de bienes y servicios las bases pueden especificar las prestaciones esenciales que no pueden ser materia de subcontratación o, de así haberse evaluado en la estrategia de contratación, que no se permite la subcontratación, con el sustento correspondiente."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-108-inc-2",
+      "label": "Párrafo 108.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "108.2. El contratista presenta a la entidad contratante la solicitud de subcontratación que contiene como mínimo lo siguiente:",
+            "a) El alcance de la subcontratación.",
+            "b) RNP vigente del subcontratista."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-108-inc-3",
+      "label": "Párrafo 108.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "108.3. La entidad contratante aprueba o deniega la subcontratación de manera previa, en un plazo de cinco días hábiles contabilizados desde el día siguiente de formulado el pedido, sustentando su decisión. De no pronunciarse en dicho plazo, se entiende denegada la solicitud."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-108-inc-4",
+      "label": "Párrafo 108.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "108.4. No cabe subcontratación en la contratación de evaluadores expertos o especialistas técnicos de los contratos estandarizados."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

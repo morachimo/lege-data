@@ -1,0 +1,53 @@
+{
+  "id": "art-339",
+  "label": "Artículo 339",
+  "heading": {
+    "text": "Independencia, imparcialidad y deber de información",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-339-inc-1",
+      "label": "Párrafo 339.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "339.1. Los árbitros son y permanecen durante el desarrollo del arbitraje independientes e imparciales, sin mantener con las partes relaciones personales, profesionales o comerciales."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-339-inc-2",
+      "label": "Párrafo 339.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "339.2. Todo árbitro, al momento de aceptar el cargo, informa sobre cualquier circunstancia acaecida dentro de los cinco años anteriores a su nombramiento, que pudiera generar dudas justificadas sobre su imparcialidad e independencia. Este deber de información comprende, además, la obligación de dar a conocer a las partes la ocurrencia de cualquier circunstancia sobrevenida a su aceptación que pudiera generar dudas sobre su imparcialidad e independencia."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-339-inc-3",
+      "label": "Párrafo 339.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "339.3. El árbitro designado presenta una declaración jurada expresa sobre su idoneidad para ejercer el cargo, señalando que cumple con los requisitos establecidos en la Ley y el Reglamento, para poder ejercer como tal, así como que cuenta con la disponibilidad de tiempo suficiente para llevar a cabo el arbitraje en forma satisfactoria."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

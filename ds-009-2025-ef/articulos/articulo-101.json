@@ -1,0 +1,69 @@
+{
+  "id": "art-101",
+  "label": "Artículo 101",
+  "heading": {
+    "text": "Actuaciones preparatorias y fase de selección en los procedimientos de selección no competitivos",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-101-inc-1",
+      "label": "Párrafo 101.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "101.1. El proceso de contratación se inicia con la elaboración del requerimiento de conformidad con el artículo 46 de la Ley, siendo aplicables las disposiciones generales de las actuaciones preparatorias contempladas en el Reglamento, con excepción de la interacción con el mercado. No corresponde realizar la segmentación de contrataciones. Durante la estrategia de contratación, la DEC identifica al proveedor que cumpla los requisitos de admisión y requisitos de calificación, según corresponda."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "101.1. El proceso de contratación se inicia con la elaboración del requerimiento de conformidad con el artículo 46 de la Ley, siendo aplicables las disposiciones generales de las actuaciones preparatorias contempladas en el Reglamento. No corresponde realizar la segmentación de contrataciones. Durante la estrategia de contratación, la DEC identifica al proveedor que cumpla con los requisitos de admisión y/o requisitos de calificación, pudiendo aplicar el artículo 47, según lo considere necesario."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-101-inc-2",
+      "label": "Párrafo 101.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "101.2. En los procedimientos de selección no competitivos, la fase de selección comienza luego de la aprobación del expediente de contratación y consiste únicamente en la invitación al proveedor identificado, adjuntando las bases de procedimientos de selección no competitivos conforme al formato aprobado por la DGA, y la presentación de las ofertas técnica y económica por parte de este, conforme a los artículos 68 y 69. En los procedimientos de selección no competitivos no se designan evaluadores ni hay evaluación técnica ni económica de ofertas. La DEC selecciona a un proveedor según la causal que se invoque, que cumpla los requisitos de admisión y los requisitos de calificación que se hubieran establecido en el requerimiento."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "101.2. En los procedimientos de selección no competitivos, la fase de selección comienza luego de la aprobación del expediente de contratación y consiste únicamente en la invitación al proveedor identificado, adjuntando las bases de procedimientos de selección no competitivos conforme al formato aprobado por la DGA, y la presentación de las ofertas técnica y económica por parte de este, conforme al contenido previsto en el artículo 69. En los procedimientos de selección no competitivos no se designan evaluadores ni hay evaluación técnica ni económica de ofertas. La DEC selecciona a un proveedor según la causal que se invoque, que cumpla los requisitos de admisión y los requisitos de calificación que se hubieran establecido en el requerimiento."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-101-inc-3",
+      "label": "Párrafo 101.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "101.3. Una vez seleccionado el proveedor, se procede a la aprobación del procedimiento de selección no competitivo."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

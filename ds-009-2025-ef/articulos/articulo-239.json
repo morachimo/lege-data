@@ -1,0 +1,67 @@
+{
+  "id": "art-239",
+  "label": "Artículo 239",
+  "heading": {
+    "text": "Disposiciones sobre el encargo",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-239-inc-1",
+      "label": "Párrafo 239.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "239.1. La entidad contratante es responsable de registrar en la Pladicop la documentación del proceso de contratación."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-239-inc-2",
+      "label": "Párrafo 239.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "239.2. Las obligaciones y/o responsabilidades de las partes durante la(s) fase(s) encargada(s) se precisan en el convenio respectivo."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-239-inc-3",
+      "label": "Párrafo 239.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "239.3. Una vez consentido o administrativamente firme el otorgamiento de la buena pro, se remite el expediente de contratación a la entidad contratante para el perfeccionamiento y ejecución del contrato respectivo. Todas aquellas situaciones que se presenten con posterioridad al consentimiento de la buena pro corresponden ser efectuadas por la entidad contratante; así como, la verificación posterior de la oferta ganadora."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-239-inc-4",
+      "label": "Párrafo 239.4",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "239.4. En caso de presentarse recurso de apelación, el mismo es resuelto por el titular de la entidad encargada o por el TCP, según corresponda. Tratándose de los encargos a Organismos Internacionales se aplican las reglas de sus respectivos procedimientos."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

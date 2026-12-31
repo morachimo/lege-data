@@ -1,0 +1,55 @@
+{
+  "id": "art-17",
+  "label": "Artículo 17",
+  "heading": {
+    "text": "Registro de compradores públicos",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-17-inc-1",
+      "label": "Párrafo 17.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "17.1. El OECE gestiona y publica el registro de compradores públicos, el cual incluye a todos los funcionarios y servidores que cuenten con la certificación vigente, así como el nivel alcanzado."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "17.1. El OECE gestiona y publica el registro de compradores públicos, el cual incluye a los compradores públicos y a todas aquellas personas que cuenten con la certificación vigente."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-17-inc-2",
+      "label": "Párrafo 17.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "17.2. En este registro de compradores públicos se encuentra la información referida al histórico de los procesos de contratación en los que han participado como evaluadores o como parte de la DEC, así como la fase correspondiente a su participación."
+          ],
+          "checked": "2026-12-31"
+        },
+        {
+          "from": "2026-01-14",
+          "norm": "ds-001-2026-ef",
+          "text": [
+            "17.2. En este registro se encuentra el nivel alcanzado, la información referida al histórico de los procesos de contratación en los que han participado como evaluadores o como parte de la DEC, así como la fase correspondiente a su participación."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

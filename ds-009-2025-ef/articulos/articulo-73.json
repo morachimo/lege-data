@@ -1,0 +1,53 @@
+{
+  "id": "art-73",
+  "label": "Artículo 73",
+  "heading": {
+    "text": "Evaluación de las ofertas técnicas",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-73-inc-1",
+      "label": "Párrafo 73.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "73.1. Las ofertas son evaluadas de acuerdo con los factores de evaluación establecidos en las bases integradas."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-73-inc-2",
+      "label": "Párrafo 73.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "73.2. Los factores de evaluación tienen como objetivo permitir la selección de la mejor oferta, conforme al principio de valor por dinero."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-73-inc-3",
+      "label": "Párrafo 73.3",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "73.3. Las bases estándar aprobadas incluyen factores de evaluación obligatorios y facultativos de acuerdo con el objeto del procedimiento de selección y su modalidad, así como la ponderación correspondiente a la evaluación técnica y económica."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "art-31",
+  "label": "Artículo 31",
+  "heading": {
+    "text": "Notificación de actos administrativos del RNP",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "parts": [
+    {
+      "id": "art-31-inc-1",
+      "label": "Párrafo 31.1",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "31.1. Los actos administrativos que emite el RNP en los procedimientos de su competencia, incluidas las resoluciones expedidas sobre recursos de reconsideración y apelación, nulidad, y suspensión temporal o retiro definitivo del RNP, se notifican a través de la casilla electrónica del OECE en la Pladicop, siendo responsabilidad del proveedor el permanente seguimiento de dicha casilla a partir de su inscripción."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "art-31-inc-2",
+      "label": "Párrafo 31.2",
+      "versions": [
+        {
+          "from": "2025-04-22",
+          "norm": "original",
+          "text": [
+            "31.2. La notificación se entiende efectuada el día del envío en la casilla electrónica del OECE, de acuerdo con la normativa de la materia."
+          ],
+          "checked": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}
