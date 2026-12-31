@@ -20,7 +20,8 @@
         "6.5 La afiliación a un régimen de pensiones es opcional para quienes ya vienen prestando servicios a favor del Estado y son contratados bajo el presente régimen; y, obligatoria para las personas que sean contratadas bajo este régimen a partir de su entrada en vigencia.",
         "A estos efectos, la persona debe elegir entre el Sistema Nacional de Pensiones o el Sistema Privado de Pensiones."
       ],
-      "checked": "2026-12-31"
+      "checked": "2026-12-31",
+      "note": "El numeral 6.4, sobre EsSalud, no se aplicó hasta que se aprobó su financiamiento (cuarta disposición complementaria transitoria)."
     },
     {
       "from": "2012-04-07",
@@ -136,6 +137,12 @@
         "Los derechos reconocidos en el presente artículo se financian con cargo al presupuesto institucional de cada entidad o pliego institucional, sin demandar recursos adicionales al Tesoro Público."
       ],
       "checked": "2026-12-31"
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Las gratificaciones (literal e) y la CTS (literal n) se pagan por partes: según el Decreto Supremo 142-2026-EF, la base de cálculo es del 10 % en 2026, 20 % en 2027, 30 % en 2028, 50 % en 2029 y 100 % desde 2030. Sobre el literal k: el Decreto de Urgencia 016-2020 precisa que la base imponible que allí se fija es un máximo."
     }
   ]
 }
