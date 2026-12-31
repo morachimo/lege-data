@@ -1,0 +1,25 @@
+{
+  "id": "art-2",
+  "label": "Artículo 2",
+  "heading": {
+    "text": "Organismo central del Sistema",
+    "official": false,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1973-05-01",
+      "norm": "original",
+      "text": [
+        "La Caja Nacional de Pensiones es el organismo central del Sistema Nacional de Pensiones de la Seguridad Social."
+      ],
+      "checked": "2026-12-31"
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Desde 1994 el Sistema Nacional de Pensiones lo administra la Oficina de Normalización Previsional (ONP), en lugar de la institución que menciona este artículo (Decreto Ley 25967)."
+    }
+  ]
+}

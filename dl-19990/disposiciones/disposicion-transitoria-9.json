@@ -1,0 +1,28 @@
+{
+  "id": "disposicion-transitoria-9",
+  "label": "Novena disposición transitoria",
+  "heading": {
+    "text": "Monto mínimo para obreros del régimen especial",
+    "official": false,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1973-05-01",
+      "norm": "original",
+      "text": [
+        "Las pensiones de jubilación de los trabajadores obreros del Régimen Especial de Jubilación no podrán ser inferiores a las que resultarían de aplicarse la fórmula de cálculo establecida en los artículos 84 y 85 del Reglamento de la Ley Nº 13640 que se deroga por el presente Decreto Ley."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "1974-05-08",
+      "norm": "dl-20604",
+      "text": [
+        "Las pensiones de jubilación de los trabajadores obreros del Régimen Especial de Jubilación en servicio al 1 De mayo de 1973 o de los que se los hubieren acogido a la jubilación con anterioridad a dicha fecha, no podrán ser inferiores a las que resultarían de aplicarse la fórmula de cálculo que a la misma fecha aplicaba la Caja Nacional de Seguro Social en interpretación en los Arts. 84 y 85 Del Reglamento de la Ley Nº 13640 que se deroga por el presente Decreto - Ley."
+      ],
+      "checked": "2026-12-31",
+      "approx": true
+    }
+  ]
+}

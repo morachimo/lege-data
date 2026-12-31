@@ -1,0 +1,62 @@
+{
+  "original": {
+    "kind": "ley",
+    "label": "Texto original",
+    "title": "Decreto Ley 19990, Sistema Nacional de Pensiones",
+    "published": "1973-04-30"
+  },
+  "dl-20604": {
+    "kind": "decreto-ley",
+    "label": "Decreto Ley 20604",
+    "title": "Cambios a las pensiones, las aportaciones y las disposiciones transitorias",
+    "published": "1974-05-07"
+  },
+  "ley-27023": {
+    "kind": "ley-reforma",
+    "label": "Ley 27023",
+    "title": "Certificado médico para la pensión de invalidez",
+    "published": "1998-12-24"
+  },
+  "ley-28071": {
+    "kind": "ley-reforma",
+    "label": "Ley 28071",
+    "title": "Monto del capital de defunción",
+    "published": "2003-09-26"
+  },
+  "ley-28678": {
+    "kind": "ley-reforma",
+    "label": "Ley 28678",
+    "title": "Pensionistas que vuelven a trabajar",
+    "published": "2006-03-03"
+  },
+  "ley-28991": {
+    "kind": "ley-reforma",
+    "label": "Ley 28991",
+    "title": "Períodos de aportación",
+    "published": "2007-03-27"
+  },
+  "ley-29451": {
+    "kind": "ley-reforma",
+    "label": "Ley 29451",
+    "title": "Jubilación de la sociedad conyugal y las uniones de hecho",
+    "published": "2009-11-20"
+  },
+  "ley-29711": {
+    "kind": "ley-reforma",
+    "label": "Ley 29711",
+    "title": "Acreditación de los aportes",
+    "published": "2011-06-18"
+  },
+  "ley-30907": {
+    "kind": "ley-reforma",
+    "label": "Ley 30907",
+    "title": "Pensión de viudez para las uniones de hecho",
+    "published": "2019-01-11"
+  },
+  "tc-050-2004": {
+    "kind": "sentencia-tc",
+    "label": "STC 0050-2004-AI/TC y acumulados",
+    "title": "Pensiones de viudez y de orfandad",
+    "published": "2005-06-12"
+  }
+}

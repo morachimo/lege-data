@@ -1,0 +1,23 @@
+{
+  "id": "art-64",
+  "label": "Artículo 64",
+  "heading": {
+    "text": "Suspensión de la pensión de sobrevivientes",
+    "official": false,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1973-05-01",
+      "norm": "original",
+      "text": [
+        "Se suspende el pago de la pensión de sobrevivientes sin derecho a reintegro, según el caso, por:",
+        "a) No acreditar semestralmente su supervivencia el beneficiario que no cobra personalmente su pensión;",
+        "b) No someterse el pensionista inválido a la evaluación de su estado en las oportunidades que se le indique;",
+        "c) No acreditar anualmente el beneficiario que se refiere el inciso a) del artículo 56 su derecho a continuar percibiendo la pensión; y",
+        "d) Percibir el beneficiario, con excepción de la viuda, remuneración o ingreso asegurables superiores a dos remuneraciones mínimas vitales del lugar de su trabajo habitual."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

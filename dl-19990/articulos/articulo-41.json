@@ -1,0 +1,28 @@
+{
+  "id": "art-41",
+  "label": "Artículo 41",
+  "heading": {
+    "text": "Monto de la pensión del régimen general",
+    "official": false,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1973-05-01",
+      "norm": "original",
+      "text": [
+        "El monto de la pensión que se otorgue a los asegurados que acrediten las edades señaladas en el artículo 38º será equivalente al cincuenta por ciento de su remuneración o ingreso de referencia siempre que tengan:",
+        "a) Los hombres quince años completos de aportación; y",
+        "b) Las mujeres trece años completos de aportación.",
+        "Dicho porcentaje se incrementará en dos por ciento si son hombres y dos y medio por ciento si son mujeres, por cada año adicional completo de aportación."
+      ],
+      "checked": "2026-12-31"
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Hoy la edad de jubilación es de 65 años para hombres y mujeres (artículo 9 de la Ley 26504, de 1995), y para tener pensión completa se necesitan por lo menos 20 años de aportación (artículo 1 del Decreto Ley 25967, de 1992). El texto de este artículo no se cambió. La Ley 27617 (2002) permite cambiar por decreto supremo la forma de calcular la remuneración de referencia y los porcentajes de la pensión de los artículos 41, 44 y 73."
+    }
+  ]
+}

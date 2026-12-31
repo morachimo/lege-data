@@ -1,0 +1,20 @@
+{
+  "id": "art-21",
+  "label": "Artículo 21",
+  "heading": {
+    "text": "Fondo de Reserva",
+    "official": false,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1973-05-01",
+      "norm": "original",
+      "text": [
+        "El Fondo de Reserva estará constituido por el monto capitalizado de los saldos líquidos de los ejercicios anuales, deducidos los gastos de prestaciones y administración.",
+        "El Fondo de Reserva no será destinado a atender el pago de prestaciones ni los gastos de administración de la Caja Nacional de Pensiones."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

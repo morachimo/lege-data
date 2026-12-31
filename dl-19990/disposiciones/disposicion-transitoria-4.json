@@ -1,0 +1,30 @@
+{
+  "id": "disposicion-transitoria-4",
+  "label": "Cuarta disposición transitoria",
+  "heading": {
+    "text": "Contingencias anteriores y posteriores al inicio",
+    "official": false,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1973-05-01",
+      "norm": "original",
+      "text": [
+        "Las prestaciones que acuerda el presente Decreto Ley se otorgarán por contingencias ocurridas a partir del primero de mayo de mil novecientos setentitrés.",
+        "Las prestaciones por contingencias ocurridas con anterioridad al primero de mayo de mil novecientos setentitrés, se otorgarán de conformidad con las disposiciones vigentes al momento en que se produjeron."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "1974-05-08",
+      "norm": "dl-20604",
+      "text": [
+        "Las prestaciones que acuerda el presente Decreto - Ley se otorgarán por contingencias ocurridas a partir del 01 de mayo de 1973.",
+        "Las prestaciones por contingencias ocurridas con anterioridad al 1 de Mayo de 1973, se otorgarán de conformidad con las disposiciones vigentes al momento en que se produjeron, siendo de aplicación lo dispuesto en el Art. 72 en los casos en que a dicha fecha no hubiera resolución consentida o ejecutoriada relativa a las prestaciones correspondientes."
+      ],
+      "checked": "2026-12-31",
+      "approx": true
+    }
+  ]
+}

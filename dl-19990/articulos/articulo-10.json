@@ -1,0 +1,21 @@
+{
+  "id": "art-10",
+  "label": "Artículo 10",
+  "heading": {
+    "text": "Remuneración máxima asegurable",
+    "official": false,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1973-05-01",
+      "norm": "original",
+      "text": [
+        "La remuneración máxima asegurable sobre la que se pagará aportaciones, por cada empleo, será fijada por Decreto Supremo con el voto aprobatorio del Consejo de Ministros, a propuesta del Consejo Directivo Unico de los Seguros Sociales y previo estudio actuarial.",
+        "Si la remuneración percibida superara dicha suma, el asegurado pagará, además, por el exceso, hasta una suma igual a la mitad de la remuneración máxima asegurable, el porcentaje que le corresponde sobre dicho exceso, por cada empleo.",
+        "El monto de la remuneración máxima asegurable deberá reajustarse en la proporción que se reajuste el monto de la pensión máxima que otorga la Caja a que se refiere el artículo 78."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

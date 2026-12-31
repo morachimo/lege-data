@@ -1,0 +1,27 @@
+{
+  "id": "art-7",
+  "label": "Artículo 7",
+  "heading": {
+    "text": "Porcentaje de las aportaciones",
+    "official": false,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1973-05-01",
+      "norm": "original",
+      "text": [
+        "Las aportaciones a que se refiere el inciso a) del artículo anterior equivalen a un porcentaje del monto de la remuneración asegurable que percibe el trabajador, porcentaje que se fijará, en cada caso, por Decreto Supremo con el voto aprobatorio del Consejo de Ministros, a propuesta del Consejo Directivo Unico de los Seguros Sociales y previo estudio actuarial. Dicho porcentaje será abonado en la forma siguiente:",
+        "a) Dos terceras partes por el empleador o la empresa de propiedad social, cooperativa o similar, según el caso; y",
+        "b) Una tercera parte por el asegurado."
+      ],
+      "checked": "2026-12-31"
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "El porcentaje vigente de la aportación es de 13 % de la remuneración asegurable y lo paga el trabajador (segunda disposición transitoria de la Ley 26504)."
+    }
+  ]
+}

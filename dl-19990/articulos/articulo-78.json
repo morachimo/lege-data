@@ -1,0 +1,25 @@
+{
+  "id": "art-78",
+  "label": "Artículo 78",
+  "heading": {
+    "text": "Pensión máxima",
+    "official": false,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1973-05-01",
+      "norm": "original",
+      "text": [
+        "El Consejo Directivo Unico de los Seguros Sociales previo estudio actuarial propondrá al Ministro de Trabajo el monto máximo de las pensiones que otorga el Sistema Nacional de Pensiones el que será fijado por Decreto Supremo con el voto aprobatorio del Consejo de Ministros."
+      ],
+      "checked": "2026-12-31"
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "La pensión máxima es de S/ 1000 desde enero de 2026 (artículo 4 del Decreto Supremo 330-2025-EF). La mínima, fijada por la Ley 32123 (2024) desde enero de 2025, es de S/ 600 para jubilación e invalidez y de S/ 400 para viudez, orfandad y ascendientes; las pensiones proporcionales tienen montos propios."
+    }
+  ]
+}

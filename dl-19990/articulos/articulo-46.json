@@ -1,0 +1,19 @@
+{
+  "id": "art-46",
+  "label": "Artículo 46",
+  "heading": {
+    "text": "Caducidad de la pensión de jubilación",
+    "official": false,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1973-05-01",
+      "norm": "original",
+      "text": [
+        "La pensión de jubilación caduca por fallecimiento del pensionista."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

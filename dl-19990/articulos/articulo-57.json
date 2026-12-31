@@ -1,0 +1,36 @@
+{
+  "id": "art-57",
+  "label": "Artículo 57",
+  "heading": {
+    "text": "Monto de la pensión de orfandad",
+    "official": false,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1973-05-01",
+      "norm": "original",
+      "text": [
+        "El monto máximo de la pensión de orfandad de cada hijo es igual al veinte por ciento del monto de la pensión de invalidez o jubilación que percibía o hubiera podido percibir el causante. En caso de huérfanos de padre y madre, la pensión máxima es equivalente al cuarenta por ciento. Si el padre y la madre hubieren sido asegurados o pensionistas, la pensión se calculará sobre la base de la pensión más elevada.",
+        "En su caso, los huérfanos a que se refiere el inciso b) del artículo anterior tendrán derecho a la bonificación señalada en el artículo 30º."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2005-06-13",
+      "norm": "tc-050-2004",
+      "text": [
+        "En caso de huérfanos de padre y madre, la pensión máxima es equivalente al cuarenta por ciento. Si el padre y la madre hubieren sido asegurados o pensionistas, la pensión se calculará sobre la base de la pensión más elevada.",
+        "En su caso, los huérfanos a que se refiere el inciso b) del artículo anterior tendrán derecho a la bonificación señalada en el artículo 30º."
+      ],
+      "checked": "2026-12-31",
+      "note": "Texto tal como lo fijó el fallo del Tribunal Constitucional."
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Desde el fallo del Tribunal Constitucional (2005), el máximo de la pensión de cada huérfano es el del artículo 54 (50 %). El 40 % de este artículo se refiere a los huérfanos de padre y madre."
+    }
+  ]
+}

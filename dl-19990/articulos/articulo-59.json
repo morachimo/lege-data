@@ -1,0 +1,19 @@
+{
+  "id": "art-59",
+  "label": "Artículo 59",
+  "heading": {
+    "text": "Monto de la pensión de ascendientes",
+    "official": false,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1973-05-01",
+      "norm": "original",
+      "text": [
+        "El monto máximo de la pensión de ascendientes será, para cada uno de ellos, igual al veinte por ciento de la pensión que percibía o hubiera podido percibir el causante."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "art-76",
+  "label": "Artículo 76",
+  "heading": {
+    "text": "Referencia cuando se aportó poco tiempo",
+    "official": false,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1973-05-01",
+      "norm": "original",
+      "text": [
+        "Si el total de meses aportados fuera inferior a treintiséis el promedio se calculará sobre la base de las remuneraciones o ingresos asegurables percibidos desde el primer mes hasta el último de aportación, aplicándose lo dispuesto en el segundo párrafo del artículo 73, si hubiese lugar. En caso de que el riesgo se hubiere producido antes de tener el asegurado un mes de aportación se considerará como remuneración o ingreso de referencia, el que hubiera podido percibir en un mes."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "1974-05-08",
+      "norm": "dl-20604",
+      "text": [
+        "Si el total de meses aportados fuera inferior a doce, o a 60 en el caso de asegurados facultativos a que se refiere el inciso a) del Art. 4, el promedio se calculará sobre la base de las remuneraciones o ingresos asegurables percibidos desde el primer mes hasta él ultimo de aportación. En caso de que el riesgo se hubiere producido antes de tener el asegurado un mes de aportación, se considerará como remuneración o ingreso de referencia, el que hubiera podido percibir en ese mes."
+      ],
+      "checked": "2026-12-31",
+      "approx": true
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Según la Ley 30927 (2019), en los reclamos y las demandas la ONP aplica este criterio: la remuneración de referencia se calcula con las remuneraciones efectivamente percibidas, y los períodos sin trabajo se reemplazan por períodos anteriores en los que hubo remuneración."
+    }
+  ]
+}

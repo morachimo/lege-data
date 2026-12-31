@@ -1,0 +1,22 @@
+{
+  "id": "art-50",
+  "label": "Artículo 50",
+  "heading": {
+    "text": "Clases de pensiones de sobrevivientes",
+    "official": false,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1973-05-01",
+      "norm": "original",
+      "text": [
+        "Son pensiones de sobrevivientes las siguientes:",
+        "a) De viudez;",
+        "b) De orfandad; y",
+        "c) De ascendientes."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

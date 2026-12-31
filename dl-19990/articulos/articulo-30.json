@@ -1,0 +1,31 @@
+{
+  "id": "art-30",
+  "label": "Artículo 30",
+  "heading": {
+    "text": "Bonificación por necesitar cuidado permanente",
+    "official": false,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1973-05-01",
+      "norm": "original",
+      "text": [
+        "Si el Inválido requiriera del cuidado permanente de otra persona para efectuar los actos ordinarios de la vida, se le otorgará además de la pensión, una bonificación mensual, cuyo monto no podrá exceder de una remuneración mínima vital correspondiente al lugar de su residencia ni ser inferior a la mitad de dicha remuneración. Esta bonificación seguirá siendo otorgada si el inválido fuere transferido a jubilación, pero no se tomará en cuenta para el cálculo de las pensiones de sobrevivientes.",
+        "La suma de la pensión de invalidez y de la bonificación mencionada podrá exceder del ochenta por ciento de la remuneración o ingreso de referencia pero no del monto máximo a que se refiere el artículo 78."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "1974-05-08",
+      "norm": "dl-20604",
+      "text": [
+        "Si él inválido requiriera del cuidado permanente de otra persona para efectuar los actos ordinarios de la vida, se le otorgará, además de la pensión, una bonificación mensual, cuyo monto será igual a una remuneración mínima vital correspondiente al lugar de su residencia.",
+        "Esta bonificación seguirá siendo otorga si el inválido luego transferido a jubilación pero no se tomará en cuenta para el cálculo de las pensiones de sobrevivientes ni del capital de defunción.",
+        "La suma de la pensión de invalidez o la de jubilación en el caso de transferencia y de bonificación mencionada, podrá exceder de la remuneración o ingreso de referencia pero no del monto máximo a que se refiere el Art. 78."
+      ],
+      "checked": "2026-12-31",
+      "approx": true
+    }
+  ]
+}

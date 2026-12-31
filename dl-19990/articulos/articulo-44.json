@@ -1,0 +1,40 @@
+{
+  "id": "art-44",
+  "label": "Artículo 44",
+  "heading": {
+    "text": "Jubilación adelantada",
+    "official": false,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1973-05-01",
+      "norm": "original",
+      "text": [
+        "Los asegurados, a partir de los cincuenticinco años de edad, si son hombres y cincuenta años si son mujeres, podrán jubilarse a condición de tener treinta o veinticinco años completos de aportación, respectivamente, reduciéndose en este caso la pensión en cinco por ciento por cada año de adelanto respecto de sesenta o cincuenticinco años de edad.",
+        "Si el pensionista a que se refiere el presente artículo reiniciara actividad remunerada, al cesar en ésta, se procederá a una nueva liquidación de su pensión, sobre la base de los tres últimos años aportados, aunque no fueran consecutivos, pero la nueva remuneración de referencia no podrá exceder a la anterior en una cifra superior a una remuneración mínima vital del lugar de su trabajo habitual.",
+        "En ningún caso se modificará el porcentaje de reducción por adelanto en la edad de jubilación ni se podrá adelantar por segunda vez esta edad."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "1974-05-08",
+      "norm": "dl-20604",
+      "text": [
+        "Los trabajadores que tengan cuando menos 55 o 50 años, de edad y 30 ó 25 años de aportación, según sean hombres o mujeres, respectivamente, tienen derecho a pensión de jubilación.",
+        "Asimismo, tienen derecho a pensión de jubilación en los casos de reducción o despedida total del personal, de conformidad con el Decreto Ley Nº 18471, los trabajadores afectados que tengan cuando menos 55 o 50 años de edad, y 15 o 13 años de aportación, según sean hombres o mujeres, respectivamente.",
+        "En los casos a que se refieren los 2 párrafos anteriores, la pensión se reducirá en 4 por ciento por cada año de adelanto respecto de 60 a 55 años de edad, según se bate de hombres o mujeres, respectivamente.",
+        "En ningún caso se modificará el porcentaje de reducción por adelanto en la edad de jubilación ni se podrá adelantar por segunda vez esta edad.",
+        "Si el pensionista a que se refiere el presente artículo reiniciare actividad remuneraría, al cesar ésta se procederá a una nueva liquidación de la pensión de conformidad con lo establecido en el quinto párrafo del Art. 45."
+      ],
+      "checked": "2026-12-31",
+      "approx": true
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Hoy pueden adelantar su jubilación los hombres y las mujeres con 50 años de edad y por lo menos 25 de aportación; la pensión se reduce en 4 % por cada año que falte para los 65 (artículo 4 de la Ley 31301, de 2021). Según el Decreto Supremo 282-2021-EF, esa edad solo se aplica al caso del primer párrafo. La Ley 27617 (2002) permite cambiar por decreto supremo la forma de calcular la remuneración de referencia y los porcentajes de la pensión de los artículos 41, 44 y 73."
+    }
+  ]
+}

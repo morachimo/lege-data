@@ -1,0 +1,45 @@
+{
+  "id": "art-26",
+  "label": "Artículo 26",
+  "heading": {
+    "text": "Declaración de la invalidez",
+    "official": false,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1973-05-01",
+      "norm": "original",
+      "text": [
+        "La Invalidez será declarada en primera instancia por el Gerente General de la Caja Nacional de Pensiones, previo informe de una comisión médica de un centro asistencial de Seguridad Social sobre el estado físico y/o mental del asegurado."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "1974-05-08",
+      "norm": "dl-20604",
+      "text": [
+        "La invalidez será declarada por el funcionario de Seguro Social del Perú que señale el Reglamento, previo informe de una comisión médica de un centro asistencial de la indicada Institución sobre el estado físico y/o mental del asegurado."
+      ],
+      "checked": "2026-12-31",
+      "approx": true
+    },
+    {
+      "from": "1998-12-25",
+      "norm": "ley-27023",
+      "text": [
+        "El asegurado del Sistema Nacional de Pensiones que solicite pensión de invalidez presentará junto con su Solicitud de pensión, un Certificado Médico de Invalidez emitido por el Instituto Peruano de Seguridad Social, establecimientos de salud pública del Ministerio de Salud o Entidades Prestadoras de Salud constituidas según Ley Nº 26790, de acuerdo al contenido que la Oficina de Normalización Previsional apruebe, previo examen de una Comisión Médica nombrada para tal efecto en cada una de dichas entidades.",
+        "En caso de enfermedad terminal o irreversible, no se exigirá la comprobación periódica del estado de invalidez.",
+        "Si efectuada la verificación posterior se comprobara que el Certificado Médico de Invalidez es falso o contiene datos inexactos, serán responsables de ello penal y administrativamente, el médico que emitió el certificado y cada uno de los integrantes de las Comisiones Médicas de las entidades referidas, y el propio solicitante."
+      ],
+      "checked": "2026-12-31",
+      "heading": "Certificado médico de invalidez"
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "La discapacidad también se puede acreditar con el certificado de calificación que emite la ONP a partir de evaluaciones médicas del Ministerio de Salud, EsSalud o una EPS (artículo 5 de la Ley 31301, de 2021, y artículo 61 del Decreto Supremo 354-2020-EF)."
+    }
+  ]
+}

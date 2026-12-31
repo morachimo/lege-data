@@ -1,0 +1,27 @@
+{
+  "id": "art-24",
+  "label": "Artículo 24",
+  "heading": {
+    "text": "Definición de invalidez",
+    "official": false,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1973-05-01",
+      "norm": "original",
+      "text": [
+        "Se considera inválido:",
+        "a) Al asegurado que se encuentra en incapacidad física o mental prolongada o presumida permanente, que le impide ganar más de la tercera parte de la remuneración o ingreso asegurable que percibiría otro trabajador de la misma categoría, en un trabajo igual o similar en la misma región; y",
+        "b) Al asegurado que, habiendo gozado de subsidio de enfermedad durante el tiempo máximo establecido por la Ley continúa incapacitado para el trabajo."
+      ],
+      "checked": "2026-12-31"
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Hoy se considera que hay discapacidad para el trabajo cuando la persona pierde el 50 % o más de su capacidad de trabajo habitual, de forma prolongada o que se presume permanente (artículo 5 de la Ley 31301, de 2021, y artículo 61 del Decreto Supremo 354-2020-EF)."
+    }
+  ]
+}

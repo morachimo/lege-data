@@ -1,0 +1,278 @@
+{
+  "id": "dl-19990",
+  "title": "Sistema Nacional de Pensiones",
+  "subtitle": "Decreto Ley 19990",
+  "published": "1973-04-30",
+  "inForce": "1973-05-01",
+  "checked": "2026-12-31",
+  "headingsNote": "El texto oficial no trae sumillas, salvo la del artículo 84-A, incorporado por la Ley 29451.",
+  "structure": [
+    {
+      "id": "titulo-1",
+      "kind": "titulo",
+      "label": "Título I",
+      "heading": "De la creación",
+      "articles": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "id": "titulo-2",
+      "kind": "titulo",
+      "label": "Título II",
+      "heading": "De los asegurados",
+      "articles": [
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    {
+      "id": "titulo-3",
+      "kind": "titulo",
+      "label": "Título III",
+      "heading": "De la organización financiera",
+      "articles": [
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23"
+      ]
+    },
+    {
+      "id": "titulo-4",
+      "kind": "titulo",
+      "label": "Título IV",
+      "heading": "De las prestaciones",
+      "children": [
+        {
+          "id": "titulo-4-cap-1",
+          "kind": "capitulo",
+          "label": "Capítulo I",
+          "heading": "Pensión de invalidez",
+          "articles": [
+            "24",
+            "25",
+            "26",
+            "27",
+            "28",
+            "29",
+            "30",
+            "31",
+            "32",
+            "33",
+            "34",
+            "35",
+            "36",
+            "37"
+          ]
+        },
+        {
+          "id": "titulo-4-cap-2",
+          "kind": "capitulo",
+          "label": "Capítulo II",
+          "heading": "Pensión de jubilación",
+          "articles": [
+            "38",
+            "39"
+          ],
+          "children": [
+            {
+              "id": "titulo-4-cap-2-subcap-1",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo I",
+              "heading": "Régimen general de jubilación",
+              "articles": [
+                "40",
+                "41",
+                "42",
+                "43",
+                "44",
+                "45",
+                "46"
+              ]
+            },
+            {
+              "id": "titulo-4-cap-2-subcap-2",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo II",
+              "heading": "Régimen especial de jubilación",
+              "articles": [
+                "47",
+                "48",
+                "49"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "titulo-4-cap-3",
+          "kind": "capitulo",
+          "label": "Capítulo III",
+          "heading": "Pensiones de sobrevivientes",
+          "articles": [
+            "50",
+            "51",
+            "52"
+          ],
+          "children": [
+            {
+              "id": "titulo-4-cap-3-subcap-1",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo I",
+              "heading": "Pensión de viudez",
+              "articles": [
+                "53",
+                "54",
+                "55"
+              ]
+            },
+            {
+              "id": "titulo-4-cap-3-subcap-2",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo II",
+              "heading": "Pensión de orfandad",
+              "articles": [
+                "56",
+                "57"
+              ]
+            },
+            {
+              "id": "titulo-4-cap-3-subcap-3",
+              "kind": "subcapitulo",
+              "label": "Subcapítulo III",
+              "heading": "Pensión de ascendientes",
+              "articles": [
+                "58",
+                "59"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "titulo-4-cap-4",
+          "kind": "capitulo",
+          "label": "Capítulo IV",
+          "heading": "Disposiciones generales sobre pensiones de sobrevivientes",
+          "articles": [
+            "60",
+            "61",
+            "62",
+            "63",
+            "64",
+            "65",
+            "66"
+          ]
+        },
+        {
+          "id": "titulo-4-cap-5",
+          "kind": "capitulo",
+          "label": "Capítulo V",
+          "heading": "Capital de defunción",
+          "articles": [
+            "67",
+            "68",
+            "69"
+          ]
+        },
+        {
+          "id": "titulo-4-cap-6",
+          "kind": "capitulo",
+          "label": "Capítulo VI",
+          "heading": "Disposiciones generales relativas a las prestaciones",
+          "articles": [
+            "70",
+            "71",
+            "72",
+            "73",
+            "74",
+            "75",
+            "76",
+            "77",
+            "78",
+            "79",
+            "80",
+            "81",
+            "82",
+            "83",
+            "84",
+            "84-a"
+          ]
+        },
+        {
+          "id": "titulo-4-cap-7",
+          "kind": "capitulo",
+          "label": "Capítulo VII",
+          "heading": "De las prestaciones de salud para pensionistas",
+          "articles": [
+            "85",
+            "86",
+            "87"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "titulo-5",
+      "kind": "titulo",
+      "label": "Título V",
+      "heading": "Disposiciones complementarias",
+      "articles": [
+        "88",
+        "89",
+        "90",
+        "91"
+      ]
+    },
+    {
+      "id": "disposiciones-transitorias",
+      "kind": "disposiciones",
+      "heading": "Disposiciones transitorias",
+      "disposiciones": [
+        "disposicion-transitoria-1",
+        "disposicion-transitoria-2",
+        "disposicion-transitoria-3",
+        "disposicion-transitoria-4",
+        "disposicion-transitoria-5",
+        "disposicion-transitoria-6",
+        "disposicion-transitoria-7",
+        "disposicion-transitoria-8",
+        "disposicion-transitoria-9",
+        "disposicion-transitoria-10",
+        "disposicion-transitoria-11",
+        "disposicion-transitoria-12",
+        "disposicion-transitoria-13",
+        "disposicion-transitoria-14",
+        "disposicion-transitoria-15",
+        "disposicion-transitoria-16",
+        "disposicion-transitoria-17",
+        "disposicion-transitoria-18",
+        "disposicion-transitoria-19",
+        "disposicion-transitoria-20"
+      ]
+    },
+    {
+      "id": "disposiciones-finales",
+      "kind": "disposiciones",
+      "heading": "Disposición final",
+      "disposiciones": [
+        "disposicion-final-1"
+      ]
+    }
+  ]
+}

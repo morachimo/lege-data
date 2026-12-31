@@ -1,0 +1,21 @@
+{
+  "id": "art-4",
+  "label": "Artículo 4",
+  "heading": {
+    "text": "Asegurados facultativos",
+    "official": false,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1973-05-01",
+      "norm": "original",
+      "text": [
+        "Podrán asegurarse facultativamente en el Sistema Nacional de Pensiones en las condiciones que fije el reglamento del presente Decreto Ley:",
+        "a) Las personas que realicen actividad económica independiente; y",
+        "b) Los asegurados obligatorios que cesen de prestar servicios y que opten por la continuación facultativa."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

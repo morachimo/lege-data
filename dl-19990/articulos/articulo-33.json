@@ -1,0 +1,22 @@
+{
+  "id": "art-33",
+  "label": "Artículo 33",
+  "heading": {
+    "text": "Caducidad de la pensión de invalidez",
+    "official": false,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1973-05-01",
+      "norm": "original",
+      "text": [
+        "Caduca la pensión de invalidez en cualesquiera de los siguientes casos:",
+        "a) Por haber recuperado el pensionista la capacidad física o mental o por haber alcanzado una capacidad, en ambos casos, en grado tal que le permita percibir una suma cuando menos equivalente al monto de la pensión que recibe;",
+        "b) Por pasar a la situación de jubilado a partir de los cincuenticinco años de edad los hombres y cincuenta las mujeres, siempre que tengan el tiempo necesario de aportación para alcanzar este derecho y el beneficio sea mayor; sin la reducción establecida en el artículo 44; y",
+        "c) Por fallecimiento del beneficiario."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

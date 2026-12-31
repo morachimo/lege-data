@@ -1,0 +1,28 @@
+{
+  "id": "art-69",
+  "label": "Artículo 69",
+  "heading": {
+    "text": "Monto del capital de defunción",
+    "official": false,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1973-05-01",
+      "norm": "original",
+      "text": [
+        "El capital de defunción no podrá exceder del monto de la pensión máxima mensual a que se refiere al artículo 78 y será equivalente a seis remuneraciones o ingresos de referencia."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2003-09-27",
+      "norm": "ley-28071",
+      "text": [
+        "El Capital de Defunción no podrá exceder del monto de la pensión máxima mensual a que se refiere el Sistema Nacional de Pensiones del Decreto Ley Nº 19990, vigente al momento del fallecimiento, dicho Capital de Defunción será equivalente a seis remuneraciones o ingresos de referencia.",
+        "De tratarse del fallecimiento de un pensionista que percibía pensión de jubilación o invalidez, y en caso que el Capital de Defunción resulte menor al monto que como pensión mínima le correspondía al momento de su fallecimiento y teniendo en cuenta los años de aportación reconocidos, el Capital de Defunción será nivelado a dicho monto."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}
