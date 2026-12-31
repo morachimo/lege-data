@@ -1,0 +1,19 @@
+{
+  "id": "disposicion-complementaria-final-1",
+  "label": "Primera disposición complementaria final",
+  "heading": {
+    "text": "Vigencia del Decreto Legislativo",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2017-02-24",
+      "norm": "original",
+      "text": [
+        "El presente Decreto Legislativo entra en vigencia al día siguiente de la publicación de su Reglamento."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}
