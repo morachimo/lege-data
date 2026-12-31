@@ -1,0 +1,19 @@
+{
+  "id": "art-42",
+  "label": "Artículo 42",
+  "heading": {
+    "text": "Estudios específicos y de especialidad de pregrado",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2014-07-10",
+      "norm": "original",
+      "text": [
+        "Son los estudios que proporcionan los conocimientos propios de la profesión y especialidad correspondiente. El periodo de estudios debe tener una duración no menor de ciento sesenta y cinco (165) créditos."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

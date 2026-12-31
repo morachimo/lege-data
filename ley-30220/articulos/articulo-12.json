@@ -1,0 +1,28 @@
+{
+  "id": "art-12",
+  "label": "Artículo 12",
+  "heading": {
+    "text": "Creación",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2014-07-10",
+      "norm": "original",
+      "text": [
+        "Créase la Superintendencia Nacional de Educación Superior Universitaria (SUNEDU) como Organismo Público Técnico Especializado adscrito al Ministerio de Educación, con autonomía técnica, funcional, económica, presupuestal y administrativa, para el ejercicio de sus funciones. Tiene naturaleza jurídica de derecho público interno y constituye pliego presupuestal. Tiene domicilio y sede principal en la ciudad de Lima y ejerce su jurisdicción a nivel nacional, con su correspondiente estructura orgánica."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2022-07-22",
+      "norm": "ley-31520",
+      "text": [
+        "Créase la Superintendencia Nacional de Educación Superior Universitaria (SUNEDU) como ente autónomo. Tiene naturaleza jurídica de derecho público interno y constituye pliego presupuestal. Tiene domicilio y sede principal en la ciudad de Lima y ejerce su jurisdicción a nivel nacional, con su correspondiente estructura orgánica."
+      ],
+      "checked": "2026-12-31",
+      "heading": "Creación de la SUNEDU"
+    }
+  ]
+}

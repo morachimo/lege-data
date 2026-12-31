@@ -1,0 +1,19 @@
+{
+  "id": "art-34",
+  "label": "Artículo 34",
+  "heading": {
+    "text": "Número de Departamentos",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2014-07-10",
+      "norm": "original",
+      "text": [
+        "El Estatuto de la universidad determina, por áreas de estudio diferenciadas, el número de Departamentos Académicos."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

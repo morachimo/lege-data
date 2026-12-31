@@ -1,0 +1,19 @@
+{
+  "id": "art-128",
+  "label": "Artículo 128",
+  "heading": {
+    "text": "Seguro universitario",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2014-07-10",
+      "norm": "original",
+      "text": [
+        "Las universidades pueden ofrecer un seguro a los miembros de la comunidad universitaria."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

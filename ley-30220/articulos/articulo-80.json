@@ -1,0 +1,22 @@
+{
+  "id": "art-80",
+  "label": "Artículo 80",
+  "heading": {
+    "text": "Docentes",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2014-07-10",
+      "norm": "original",
+      "text": [
+        "Los docentes son:",
+        "80.1 Ordinarios: principales, asociados y auxiliares.",
+        "80.2 Extraordinarios: eméritos, honorarios y similares dignidades que señale cada universidad, que no podrán superar el 10% del número total de docentes que dictan en el respectivo semestre.",
+        "8.3 Contratados: que prestan servicios a plazo determinado en los niveles y condiciones que fija el respectivo contrato."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

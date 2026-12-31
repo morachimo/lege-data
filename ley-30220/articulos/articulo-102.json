@@ -1,0 +1,20 @@
+{
+  "id": "art-102",
+  "label": "Artículo 102",
+  "heading": {
+    "text": "Matrícula condicionada por rendimiento académico",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2014-07-10",
+      "norm": "original",
+      "text": [
+        "La desaprobación de una misma materia por tres veces da lugar a que el estudiante sea separado temporalmente por un año de la universidad. Al término de este plazo, el estudiante solo se podrá matricular en la materia que desaprobó anteriormente, para retornar de manera regular a sus estudios en el ciclo siguiente. Si desaprueba por cuarta vez procede su retiro definitivo.",
+        "Lo dispuesto en el párrafo precedente no impide que el Estatuto de la universidad contemple la separación automática y definitiva por la desaprobación de una materia por tercera vez."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "art-1",
+  "label": "Artículo 1",
+  "heading": {
+    "text": "Objeto de la Ley",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2014-07-10",
+      "norm": "original",
+      "text": [
+        "La presente Ley tiene por objeto normar la creación, funcionamiento, supervisión y cierre de las universidades. Promueve el mejoramiento continuo de la calidad educativa de las instituciones universitarias como entes fundamentales del desarrollo nacional, de la investigación y de la cultura.",
+        "Asimismo, establece los principios, fines y funciones que rigen el modelo institucional de la universidad.",
+        "El Ministerio de Educación es el ente rector de la política de aseguramiento de la calidad de la educación superior universitaria."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2022-07-22",
+      "norm": "ley-31520",
+      "text": [
+        "La presente ley tiene por objeto establecer que las universidades están integradas por docentes, estudiantes y graduados. Se dedican al estudio, la investigación, la educación y la difusión del saber, la cultura, la ciencia y la tecnología, así como a la extensión y proyección social, en el marco del mejoramiento permanente de la calidad educativa.",
+        "Tienen autonomía en su régimen normativo, de gobierno, académico, administrativo y económico, conforme a lo establecido en el artículo 18 de la Constitución Política del Perú.",
+        "El estatuto de las universidades se desarrolla con respeto a la Constitución y las leyes."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "art-2",
+  "label": "Artículo 2",
+  "heading": {
+    "text": "Ámbito de aplicación",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2014-07-10",
+      "norm": "original",
+      "text": [
+        "La presente Ley regula a las universidades bajo cualquier modalidad, sean públicas o privadas, nacionales o extranjeras, que funcionen en el territorio nacional."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

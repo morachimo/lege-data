@@ -1,0 +1,28 @@
+{
+  "id": "art-54",
+  "label": "Artículo 54",
+  "heading": {
+    "text": "Centros de producción de bienes y servicios",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2014-07-10",
+      "norm": "original",
+      "text": [
+        "Las universidades pueden constituir centros de producción de bienes y servicios que están relacionados con sus especialidades, áreas académicas o trabajos de investigación. La utilidad resultante de dichas actividades constituye recursos de la universidad y se destinan prioritariamente a la investigación para el cumplimiento de sus fines."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2024-10-25",
+      "norm": "ley-32141",
+      "text": [
+        "Las universidades pueden constituir centros de producción de bienes y servicios relacionados con sus especialidades, áreas académicas, programas de investigación, proyección social y extensión universitaria.",
+        "Los ingresos de los centros de producción son recursos propios de la universidad y se destinan a cubrir sus costos operativos y, de la utilidad resultante, se prioriza la investigación y la mejora de las condiciones de calidad para el cumplimiento de las metas presupuestarias, pudiendo ser utilizada para retribuciones adicionales propias de las actividades de los centros de producción."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

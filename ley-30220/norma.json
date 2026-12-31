@@ -1,0 +1,376 @@
+{
+  "id": "ley-30220",
+  "title": "Ley Universitaria",
+  "subtitle": "Ley 30220",
+  "published": "2014-07-09",
+  "inForce": "2014-07-10",
+  "checked": "2026-12-31",
+  "structure": [
+    {
+      "id": "capitulo-1",
+      "kind": "capitulo",
+      "label": "Capítulo I",
+      "heading": "Disposiciones generales",
+      "articles": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
+      ]
+    },
+    {
+      "id": "capitulo-2",
+      "kind": "capitulo",
+      "label": "Capítulo II",
+      "heading": "Superintendencia Nacional de Educación Superior Universitaria (SUNEDU)",
+      "children": [
+        {
+          "id": "capitulo-2-subcap-1",
+          "kind": "subcapitulo",
+          "label": "Subcapítulo I",
+          "heading": "Superintendencia Nacional de Educación Superior Universitaria (SUNEDU)",
+          "articles": [
+            "12",
+            "13",
+            "14",
+            "15",
+            "15-a"
+          ]
+        },
+        {
+          "id": "capitulo-2-subcap-2",
+          "kind": "subcapitulo",
+          "label": "Subcapítulo II",
+          "heading": "Organización de la SUNEDU",
+          "articles": [
+            "16",
+            "17",
+            "18",
+            "19",
+            "20"
+          ]
+        },
+        {
+          "id": "capitulo-2-subcap-3",
+          "kind": "subcapitulo",
+          "label": "Subcapítulo III",
+          "heading": "Régimen sancionador",
+          "articles": [
+            "21"
+          ]
+        },
+        {
+          "id": "capitulo-2-subcap-4",
+          "kind": "subcapitulo",
+          "label": "Subcapítulo IV",
+          "heading": "Articulación y coordinación",
+          "articles": [
+            "22",
+            "23"
+          ]
+        },
+        {
+          "id": "capitulo-2-subcap-5",
+          "kind": "subcapitulo",
+          "label": "Subcapítulo V",
+          "heading": "Régimen económico y laboral",
+          "articles": [
+            "24",
+            "25"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "capitulo-3",
+      "kind": "capitulo",
+      "label": "Capítulo III",
+      "heading": "Creación y licenciamiento de universidades",
+      "articles": [
+        "26",
+        "27",
+        "28",
+        "29"
+      ]
+    },
+    {
+      "id": "capitulo-4",
+      "kind": "capitulo",
+      "label": "Capítulo IV",
+      "heading": "Evaluación, acreditación y certificación",
+      "articles": [
+        "30"
+      ]
+    },
+    {
+      "id": "capitulo-5",
+      "kind": "capitulo",
+      "label": "Capítulo V",
+      "heading": "Organización académica",
+      "articles": [
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "42-a",
+        "43",
+        "44",
+        "45",
+        "46",
+        "47"
+      ]
+    },
+    {
+      "id": "capitulo-6",
+      "kind": "capitulo",
+      "label": "Capítulo VI",
+      "heading": "Investigación",
+      "articles": [
+        "48",
+        "49",
+        "50",
+        "51",
+        "52",
+        "53",
+        "54"
+      ]
+    },
+    {
+      "id": "capitulo-7",
+      "kind": "capitulo",
+      "label": "Capítulo VII",
+      "heading": "Gobierno de la universidad",
+      "articles": [
+        "55",
+        "56",
+        "57",
+        "58",
+        "59",
+        "60",
+        "61",
+        "62",
+        "63",
+        "64",
+        "65",
+        "65-a",
+        "66",
+        "67",
+        "68",
+        "69",
+        "70",
+        "71",
+        "72",
+        "73",
+        "74",
+        "75",
+        "76",
+        "77",
+        "78"
+      ]
+    },
+    {
+      "id": "capitulo-8",
+      "kind": "capitulo",
+      "label": "Capítulo VIII",
+      "heading": "Docentes",
+      "articles": [
+        "79",
+        "80",
+        "81",
+        "82",
+        "83",
+        "84",
+        "85",
+        "86",
+        "87",
+        "88",
+        "89",
+        "90",
+        "91",
+        "92",
+        "93",
+        "94",
+        "95",
+        "96",
+        "96-a",
+        "96-b",
+        "96-c"
+      ]
+    },
+    {
+      "id": "capitulo-9",
+      "kind": "capitulo",
+      "label": "Capítulo IX",
+      "heading": "Estudiantes",
+      "articles": [
+        "97",
+        "98",
+        "99",
+        "100",
+        "101",
+        "102",
+        "103",
+        "104"
+      ]
+    },
+    {
+      "id": "capitulo-10",
+      "kind": "capitulo",
+      "label": "Capítulo X",
+      "heading": "Graduados",
+      "articles": [
+        "105",
+        "106",
+        "107",
+        "108",
+        "109"
+      ]
+    },
+    {
+      "id": "capitulo-11",
+      "kind": "capitulo",
+      "label": "Capítulo XI",
+      "heading": "Universidad pública",
+      "articles": [
+        "110",
+        "111",
+        "112",
+        "113",
+        "114"
+      ]
+    },
+    {
+      "id": "capitulo-12",
+      "kind": "capitulo",
+      "label": "Capítulo XII",
+      "heading": "Universidad privada",
+      "articles": [
+        "115",
+        "116",
+        "117",
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123"
+      ]
+    },
+    {
+      "id": "capitulo-13",
+      "kind": "capitulo",
+      "label": "Capítulo XIII",
+      "heading": "Responsabilidad social universitaria",
+      "articles": [
+        "124",
+        "125"
+      ]
+    },
+    {
+      "id": "capitulo-14",
+      "kind": "capitulo",
+      "label": "Capítulo XIV",
+      "heading": "Bienestar universitario",
+      "articles": [
+        "126",
+        "127",
+        "128",
+        "129",
+        "130",
+        "131"
+      ]
+    },
+    {
+      "id": "capitulo-15",
+      "kind": "capitulo",
+      "label": "Capítulo XV",
+      "heading": "Personal no docente",
+      "articles": [
+        "132"
+      ]
+    },
+    {
+      "id": "capitulo-16",
+      "kind": "capitulo",
+      "label": "Capítulo XVI",
+      "heading": "Defensoría universitaria",
+      "articles": [
+        "133"
+      ]
+    },
+    {
+      "id": "disposiciones-complementarias-transitorias",
+      "kind": "disposiciones",
+      "heading": "Disposiciones complementarias transitorias",
+      "disposiciones": [
+        "disposicion-complementaria-transitoria-1",
+        "disposicion-complementaria-transitoria-2",
+        "disposicion-complementaria-transitoria-3",
+        "disposicion-complementaria-transitoria-4",
+        "disposicion-complementaria-transitoria-5",
+        "disposicion-complementaria-transitoria-6",
+        "disposicion-complementaria-transitoria-7",
+        "disposicion-complementaria-transitoria-8",
+        "disposicion-complementaria-transitoria-9",
+        "disposicion-complementaria-transitoria-10",
+        "disposicion-complementaria-transitoria-11",
+        "disposicion-complementaria-transitoria-12",
+        "disposicion-complementaria-transitoria-13",
+        "disposicion-complementaria-transitoria-14"
+      ]
+    },
+    {
+      "id": "disposiciones-complementarias-modificatorias",
+      "kind": "disposiciones",
+      "heading": "Disposiciones complementarias modificatorias",
+      "disposiciones": [
+        "disposicion-complementaria-modificatoria-1",
+        "disposicion-complementaria-modificatoria-2"
+      ]
+    },
+    {
+      "id": "disposiciones-complementarias-finales",
+      "kind": "disposiciones",
+      "heading": "Disposiciones complementarias finales",
+      "disposiciones": [
+        "disposicion-complementaria-final-1",
+        "disposicion-complementaria-final-2",
+        "disposicion-complementaria-final-3",
+        "disposicion-complementaria-final-4",
+        "disposicion-complementaria-final-5",
+        "disposicion-complementaria-final-6",
+        "disposicion-complementaria-final-7",
+        "disposicion-complementaria-final-8",
+        "disposicion-complementaria-final-9",
+        "disposicion-complementaria-final-10",
+        "disposicion-complementaria-final-11",
+        "disposicion-complementaria-final-12",
+        "disposicion-complementaria-final-13",
+        "disposicion-complementaria-final-14"
+      ]
+    },
+    {
+      "id": "disposiciones-complementarias-derogatorias",
+      "kind": "disposiciones",
+      "heading": "Disposición complementaria derogatoria",
+      "disposiciones": [
+        "disposicion-complementaria-derogatoria-1"
+      ]
+    }
+  ]
+}
