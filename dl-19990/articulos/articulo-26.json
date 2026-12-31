@@ -35,5 +35,11 @@
       "checked": "2026-12-31",
       "heading": "Certificado médico de invalidez"
     }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "La discapacidad también se puede acreditar con el certificado de calificación que emite la ONP a partir de evaluaciones médicas del Ministerio de Salud, EsSalud o una EPS (artículo 5 de la Ley 31301, de 2021, y artículo 61 del Decreto Supremo 354-2020-EF)."
+    }
   ]
 }
