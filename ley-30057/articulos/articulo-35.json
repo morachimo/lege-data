@@ -8,7 +8,7 @@
   },
   "versions": [
     {
-      "from": "2013-07-05",
+      "from": "2014-06-14",
       "norm": "original",
       "text": [
         "El servidor civil tiene los siguientes derechos:",
@@ -28,6 +28,12 @@
         "n) Otros establecidos por ley."
       ],
       "checked": "2026-12-31"
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "El literal l) rige desde el 5 de julio de 2013; el resto del artículo, desde el 14 de junio de 2014 (novena disposición complementaria final)."
     }
   ]
 }

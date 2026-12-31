@@ -23,7 +23,7 @@
       "checked": "2026-12-31"
     },
     {
-      "from": "2016-05-05",
+      "from": "2017-07-27",
       "norm": "tc-0025-2013",
       "text": [
         "La negociación y los acuerdos en materia laboral se sujetan a lo siguiente:",
@@ -34,13 +34,15 @@
         "Son nulos los acuerdos adoptados en violación de lo dispuesto en el presente artículo.",
         "Están prohibidos de representar intereses contrarios a los del Estado en procesos arbitrales referidos a la materia de la presente Ley o en los casos previstos en el presente artículo quienes ejercen cargos de funcionarios o directivos públicos, incluso en los casos en que los mismos se realicen ad honorem o en órganos colegiados. Esta prohibición también alcanza a cualquiera que ejerza como árbitro o conciliador."
       ],
-      "checked": "2026-12-31"
+      "checked": "2026-12-31",
+      "approx": true
     },
     {
       "from": "2021-05-03",
       "norm": "ley-31188",
       "text": [],
-      "checked": "2026-12-31"
+      "checked": "2026-12-31",
+      "note": "Derogado por la única disposición complementaria derogatoria de la Ley 31188, de Negociación Colectiva en el Sector Estatal."
     }
   ]
 }

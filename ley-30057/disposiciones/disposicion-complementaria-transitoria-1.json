@@ -8,7 +8,7 @@
   },
   "versions": [
     {
-      "from": "2013-07-05",
+      "from": "2014-06-14",
       "norm": "original",
       "text": [
         "La implementación del régimen previsto en la presente Ley se realiza progresivamente, y concluye en un plazo máximo de seis (6) años, conforme a las reglas de gradualidad que establecen las normas reglamentarias, en el marco de la programación de las leyes anuales de presupuesto.",
@@ -25,6 +25,12 @@
         "La implementación, por las entidades públicas, del régimen previsto en la presente Ley se realiza progresivamente, conforme a las reglas de gradualidad que establecen las normas reglamentarias, en el marco de la programación de las leyes anuales de presupuesto."
       ],
       "checked": "2026-12-31"
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Según SERVIR (2025), esta disposición está derogada tácitamente por la única disposición complementaria derogatoria de la Ley 31188."
     }
   ]
 }
