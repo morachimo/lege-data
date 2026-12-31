@@ -1,0 +1,29 @@
+{
+  "id": "art-26",
+  "label": "Artículo 26",
+  "heading": {
+    "text": "Creación de universidades",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2014-07-10",
+      "norm": "original",
+      "text": [
+        "Las universidades públicas se crean mediante ley y las universidades privadas se constituyen por iniciativa de sus promotores.",
+        "Los proyectos de ley de creación de universidades públicas, deben contar con opinión previa favorable del Ministerio de Economía y Finanzas para su aprobación."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2018-09-17",
+      "norm": "dleg-1451",
+      "text": [
+        "Las universidades públicas se crean mediante ley y las universidades privadas se constituyen por iniciativa de sus promotores.",
+        "Los proyectos de ley de creación de universidades públicas debe contar con opinión técnica favorable del Ministerio de Educación y del Ministerio de Economía y Finanzas, a fin de asegurar su pertinencia, financiamiento y sostenibilidad."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

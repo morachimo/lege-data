@@ -1,0 +1,25 @@
+{
+  "id": "art-55",
+  "label": "Artículo 55",
+  "heading": {
+    "text": "Gobierno de la universidad",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2014-07-10",
+      "norm": "original",
+      "text": [
+        "El gobierno de la universidad es ejercido por las siguientes instancias:",
+        "55.1 La Asamblea Universitaria.",
+        "55.2 El Consejo Universitario.",
+        "55.3 El Rector.",
+        "55.4 Los Consejos de Facultad.",
+        "55.5 Los Decanos.",
+        "Para la instalación y funcionamiento de la Asamblea Universitaria, el Consejo Universitario y el Consejo de Facultad, el quórum es la mitad más uno de sus miembros hábiles."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "art-46",
+  "label": "Artículo 46",
+  "heading": {
+    "text": "Programas de formación continua",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2014-07-10",
+      "norm": "original",
+      "text": [
+        "Las universidades deben desarrollar programas académicos de formación continua, que buscan actualizar los conocimientos profesionales en aspectos teóricos y prácticos de una disciplina, o desarrollar y actualizar determinadas habilidades y competencias de los egresados.",
+        "Estos programas se organizan preferentemente bajo el sistema de créditos. No conducen a la obtención de grados o títulos, pero sí certifican a quienes los concluyan con nota aprobatoria."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}
