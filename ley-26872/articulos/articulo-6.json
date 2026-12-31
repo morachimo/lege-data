@@ -1,0 +1,63 @@
+{
+  "id": "art-6",
+  "label": "Artículo 6",
+  "heading": {
+    "text": "Carácter Obligatorio",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1998-01-12",
+      "norm": "original",
+      "text": [
+        "La Conciliación es un requisito de procedibilidad necesariamente previo a los procesos a que se refiere el Artículo 9.",
+        "La Conciliación Extrajudicial no es obligatoria cuando la parte emplazada domicilia en el extranjero y en los procesos cautelares, de ejecución y de garantías constitucionales."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2000-11-02",
+      "norm": "ley-27363",
+      "text": [
+        "La conciliación es un requisito de procedibilidad necesariamente previo a los procesos a los que se refiere el Artículo 9.",
+        "La conciliación extrajudicial no es obligatoria cuando la parte emplazada domicilia en el extranjero, así como en los procesos contencioso-administrativos, en los procesos cautelares, de ejecución y de garantías constitucionales."
+      ],
+      "checked": "2026-12-31",
+      "heading": "Carácter obligatorio"
+    },
+    {
+      "from": "2001-01-14",
+      "norm": "ley-27398",
+      "text": [
+        "El procedimiento conciliatorio es un requisito de admisibilidad para los procesos a que se refiere el Artículo 9.",
+        "No procede la conciliación extrajudicial cuando:",
+        "a) La parte emplazada domicilia en el extranjero;",
+        "b) En los procesos contencioso administrativos;",
+        "c) En los procesos cautelares;",
+        "d) De ejecución;",
+        "e) De garantías constitucionales;",
+        "f) Tercerías;",
+        "g) En los casos de violencia familiar; y,",
+        "h) Cuando se trate de derechos y bienes de incapaces a que se refieren los Artículos 43 y 44 del Código Civil.",
+        "La conciliación será facultativa en aquellos asuntos en los que el Estado sea parte."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2008-08-27",
+      "norm": "dleg-1070",
+      "text": [
+        "Si la parte demandante, en forma previa a interponer su demanda judicial, no solicita ni concurre a la Audiencia respectiva ante un Centro de Conciliación extrajudicial para los fines señalados en el artículo precedente, el Juez competente al momento de calificar la demanda, la declarará improcedente por causa de manifiesta falta de interés para obrar."
+      ],
+      "checked": "2026-12-31",
+      "heading": "Falta de intento Conciliatorio"
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "La obligación de intentar conciliar antes de demandar se aplazó (Ley 27218) y empezó en Lima y Callao el 1 de marzo de 2001. El Decreto Legislativo 1070 no rigió a la vez en todo el país. Se aplicó a los 60 días de su publicación (27 de agosto de 2008) en Lima, Trujillo, Arequipa y el Cono Norte de Lima (salvo Canta); en los demás distritos conciliatorios entra según un calendario que aprueba el Ejecutivo y que todavía no termina (Decreto Supremo 025-2025-JUS)."
+    }
+  ]
+}

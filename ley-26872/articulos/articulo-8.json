@@ -1,0 +1,28 @@
+{
+  "id": "art-8",
+  "label": "Artículo 8",
+  "heading": {
+    "text": "Confidencialidad",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1998-01-12",
+      "norm": "original",
+      "text": [
+        "Los que participan en la Conciliación deben mantener reserva de lo actuado. Nada de lo que se diga o proponga tendrá valor probatorio."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2008-08-27",
+      "norm": "dleg-1070",
+      "text": [
+        "Los que participan en la Audiencia de Conciliación deben mantener reserva de lo actuado. Todo lo sostenido o propuesto en ella carece de valor probatorio.",
+        "Se exceptúa de la regla de confidencialidad el conocimiento de hechos que conduzcan a establecer indicios razonables de la comisión de un delito o falta."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "art-38",
+  "label": "Artículo 38",
+  "heading": {
+    "text": "Registro de Actas de Conciliación",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1998-01-12",
+      "norm": "original",
+      "text": [
+        "Los Juzgados de Paz crearán el Libro de Registros de Actas de Conciliación, de donde se expedirán las copias certificadas que soliciten las partes."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2008-08-27",
+      "norm": "dleg-1070",
+      "text": [],
+      "checked": "2026-12-31"
+    }
+  ]
+}

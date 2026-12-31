@@ -1,0 +1,19 @@
+{
+  "id": "art-13-a",
+  "label": "Artículo 13-A",
+  "heading": {
+    "text": "Petición",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2021-06-06",
+      "norm": "ley-31165",
+      "text": [
+        "Las partes pueden solicitar la Conciliación Extrajudicial en forma conjunta o individual."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "art-5",
+  "label": "Artículo 5",
+  "heading": {
+    "text": "Definición",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1998-01-12",
+      "norm": "original",
+      "text": [
+        "La Conciliación Extrajudicial es una institución que se constituye como un mecanismo alternativo para la solución de conflictos, por el cual las partes acuden ante un Centro de Conciliación o al Juzgado de Paz Letrado a fin que se les asista en la búsqueda de una solución consensual al conflicto."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2008-08-27",
+      "norm": "dleg-1070",
+      "text": [
+        "La Conciliación es una institución que se constituye como un mecanismo alternativo para la solución de conflictos, por el cual las partes acuden ante un Centro de Conciliación extrajudicial a fin que se les asista en la búsqueda de una solución consensual al conflicto."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2021-06-06",
+      "norm": "ley-31165",
+      "text": [
+        "La conciliación es una institución que se constituye como un mecanismo alternativo para la solución de conflictos, por el cual las partes acuden ante un Centro de Conciliación Extrajudicial a fin de que se les asista en la búsqueda de una solución consensual al conflicto.",
+        "La conciliación puede ser presencial o a través de medios electrónicos u otros de naturaleza similar conforme a lo dispuesto en el Reglamento."
+      ],
+      "checked": "2026-12-31"
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "El Decreto Legislativo 1070 no rigió a la vez en todo el país. Se aplicó a los 60 días de su publicación (27 de agosto de 2008) en Lima, Trujillo, Arequipa y el Cono Norte de Lima (salvo Canta); en los demás distritos conciliatorios entra según un calendario que aprueba el Ejecutivo y que todavía no termina (Decreto Supremo 025-2025-JUS)."
+    }
+  ]
+}

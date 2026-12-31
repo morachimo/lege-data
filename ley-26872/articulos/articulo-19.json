@@ -1,0 +1,28 @@
+{
+  "id": "art-19",
+  "label": "Artículo 19",
+  "heading": {
+    "text": "Prescripción y Caducidad",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1998-01-12",
+      "norm": "original",
+      "text": [
+        "Los plazos de prescripción y caducidad establecidos en el Código Civil se suspenden a partir de la fecha de presentación de la solicitud de Conciliación Extrajudicial."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2008-08-27",
+      "norm": "dleg-1070",
+      "text": [
+        "Los plazos de prescripción establecidos en la normatividad vigente se suspenden a partir de la fecha de presentación de la solicitud de Conciliación Extrajudicial hasta la conclusión del proceso conciliatorio conforme al artículo 15."
+      ],
+      "checked": "2026-12-31",
+      "heading": "Prescripción"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "art-4",
+  "label": "Artículo 4",
+  "heading": {
+    "text": "Función no Jurisdiccional",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1998-01-12",
+      "norm": "original",
+      "text": [
+        "La Conciliación no constituye acto jurisdiccional."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "art-22",
+  "label": "Artículo 22",
+  "heading": {
+    "text": "Requisitos de los Conciliadores",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1998-01-12",
+      "norm": "original",
+      "text": [
+        "Para ser conciliador se requiere estar acreditado en un Centro de Conciliación y capacitado en técnicas de negociación y en medios alternativos de solución de conflictos."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2004-01-11",
+      "norm": "ley-28163",
+      "text": [
+        "Para ser conciliador se requiere estar capacitado en técnicas de negociación y en medios alternativos de solución de conflictos. Su acreditación se efectuará ante el Ministerio de Justicia y estará adscrito a un Centro de Conciliación autorizado."
+      ],
+      "checked": "2026-12-31",
+      "heading": "Requisitos de los conciliadores"
+    },
+    {
+      "from": "2008-08-27",
+      "norm": "dleg-1070",
+      "text": [
+        "Para ser conciliador se requiere:",
+        "a. Ser ciudadano en ejercicio.",
+        "b. Haber aprobado el Curso de Formación y Capacitación de Conciliadores dictado por entidad autorizada por el Ministerio de Justicia.",
+        "c. Carecer de antecedentes penales.",
+        "d. Cumplir con los demás requisitos que exija el Reglamento."
+      ],
+      "checked": "2026-12-31",
+      "heading": "Requisitos para ser acreditado como conciliador"
+    }
+  ]
+}

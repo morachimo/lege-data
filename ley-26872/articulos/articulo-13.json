@@ -1,0 +1,28 @@
+{
+  "id": "art-13",
+  "label": "Artículo 13",
+  "heading": {
+    "text": "Petición",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1998-01-12",
+      "norm": "original",
+      "text": [
+        "Las partes pueden solicitar la Conciliación Extrajudicial en forma conjunta o individual, con arreglo a las reglas generales de competencia establecidas en el Artículo 14 del Código Procesal Civil."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2021-06-06",
+      "norm": "ley-31165",
+      "text": [
+        "Los Centros de Conciliación Extrajudicial se rigen por las reglas de competencia territorial establecidas en los artículos 14, 15, 16, 17, 18, 24, 25 y 27 del Código Procesal Civil."
+      ],
+      "checked": "2026-12-31",
+      "heading": "Competencia territorial de los Centros de Conciliación Extrajudicial"
+    }
+  ]
+}

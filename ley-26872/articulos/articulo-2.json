@@ -1,0 +1,19 @@
+{
+  "id": "art-2",
+  "label": "Artículo 2",
+  "heading": {
+    "text": "Principios",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1998-01-12",
+      "norm": "original",
+      "text": [
+        "La Conciliación propicia una cultura de paz y se realiza siguiendo los principios éticos de equidad, veracidad, buena fe, confidencialidad, imparcialidad, neutralidad, legalidad, celeridad y economía."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "art-11",
+  "label": "Artículo 11",
+  "heading": {
+    "text": "Plazo",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1998-01-12",
+      "norm": "original",
+      "text": [
+        "El plazo de la Audiencia de Conciliación es de treinta (30) días calendario contados a partir de la primera citación a las partes. El plazo previsto puede ser prorrogado por acuerdo de las partes."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2008-08-27",
+      "norm": "dleg-1070",
+      "text": [
+        "El plazo de la Audiencia Única podrá ser de hasta treinta (30) días calendarios contados a partir de la fecha de la primera sesión realizada. Este plazo sólo podrá ser prorrogado por acuerdo de las partes."
+      ],
+      "checked": "2026-12-31",
+      "heading": "Duración de la Audiencia Única"
+    }
+  ]
+}

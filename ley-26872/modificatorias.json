@@ -1,0 +1,62 @@
+{
+  "original": {
+    "kind": "ley",
+    "label": "Texto original",
+    "title": "Ley de Conciliación",
+    "published": "1997-11-13"
+  },
+  "ley-27363": {
+    "kind": "ley-reforma",
+    "label": "Ley 27363",
+    "title": "Excluye los procesos contencioso administrativos",
+    "published": "2000-11-01"
+  },
+  "ley-27398": {
+    "kind": "ley-reforma",
+    "label": "Ley 27398",
+    "title": "Materias conciliables y obligatoriedad",
+    "published": "2001-01-13"
+  },
+  "ley-28163": {
+    "kind": "ley-reforma",
+    "label": "Ley 28163",
+    "title": "Conciliadores, capacitadores y centros de formación",
+    "published": "2004-01-10"
+  },
+  "dleg-1070": {
+    "kind": "ley-reforma",
+    "label": "Decreto Legislativo 1070",
+    "title": "Reforma general de la conciliación extrajudicial",
+    "published": "2008-06-28"
+  },
+  "ley-29876": {
+    "kind": "ley-reforma",
+    "label": "Ley 29876",
+    "title": "Casos en que la conciliación no es exigible",
+    "published": "2012-06-05"
+  },
+  "ley-29990": {
+    "kind": "ley-reforma",
+    "label": "Ley 29990",
+    "title": "La violencia familiar deja de ser conciliable",
+    "published": "2013-01-26"
+  },
+  "dleg-1196": {
+    "kind": "ley-reforma",
+    "label": "Decreto Legislativo 1196",
+    "title": "Desalojos que no se concilian",
+    "published": "2015-09-09"
+  },
+  "ley-30514": {
+    "kind": "ley-reforma",
+    "label": "Ley 30514",
+    "title": "Indemnizaciones que pide la Contraloría",
+    "published": "2016-11-10"
+  },
+  "ley-31165": {
+    "kind": "ley-reforma",
+    "label": "Ley 31165",
+    "title": "Conciliación por medios electrónicos",
+    "published": "2021-04-13"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "art-18",
+  "label": "Artículo 18",
+  "heading": {
+    "text": "Mérito y Ejecución del Acta de Conciliación",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1998-01-12",
+      "norm": "original",
+      "text": [
+        "El acta con acuerdo conciliatorio constituye título de ejecución.",
+        "Los derechos, deberes u obligaciones ciertas, expresas y exigibles que consten en dicha acta son exigibles a través del proceso de ejecución de resoluciones judiciales."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2008-08-27",
+      "norm": "dleg-1070",
+      "text": [
+        "El Acta con acuerdo conciliatorio constituye título de ejecución. Los derechos, deberes u obligaciones ciertas, expresas y exigibles que consten en dicha Acta se ejecutarán a través del proceso de ejecución de resoluciones judiciales."
+      ],
+      "checked": "2026-12-31",
+      "heading": "Mérito y ejecución del acta de conciliación"
+    },
+    {
+      "from": "2021-06-06",
+      "norm": "ley-31165",
+      "text": [
+        "El Acta con acuerdo conciliatorio constituye título ejecutivo. Los derechos, deberes u obligaciones ciertas, expresas y exigibles que consten en dicha Acta se ejecutan a través del Proceso Único de Ejecución."
+      ],
+      "checked": "2026-12-31",
+      "heading": "Mérito y ejecución del Acta de Conciliación"
+    }
+  ]
+}
