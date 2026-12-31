@@ -1,0 +1,26 @@
+{
+  "id": "art-33",
+  "label": "Artículo 33",
+  "heading": {
+    "text": "Compensación por tiempo de servicios",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2014-06-14",
+      "norm": "original",
+      "text": [
+        "El cálculo de la compensación por tiempo de servicios (CTS) equivale al 100% del promedio mensual del monto resultante de lavalorizaciones Principal y Ajustada que les fueron pagadas al servidor civil en cada mes durante los últimos treinta y seis (36) meses de trabajo efectivamente prestado, por cada año de servicios efectivamente prestados. En caso de que la antigüedad de trabajo efectivamente prestado sea menor a treinta y seis (36) meses, se hace el cálculo de manera proporcional.",
+        "El pago de la CTS es cancelatorio y solo se efectiviza a la culminación del vínculo del servidor con cada entidad."
+      ],
+      "checked": "2026-12-31"
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Según el Ministerio de Trabajo y Promoción del Empleo (2016), el segundo párrafo estaría derogado tácitamente por el artículo único de la Ley 30408."
+    }
+  ]
+}

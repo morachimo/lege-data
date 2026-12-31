@@ -1,0 +1,20 @@
+{
+  "id": "art-14",
+  "label": "Artículo 14",
+  "heading": {
+    "text": "Actividades y servidores excluidos de la capacitación",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2014-06-14",
+      "norm": "original",
+      "text": [
+        "No son consideradas como actividades de capacitación, los estudios primarios y secundarios ni los estudios de pregrado que conlleven a la obtención de un título profesional.",
+        "No están comprendidos dentro de los programas de capacitación, con excepción de aquellos destinados a la inducción, los servidores públicos contratados temporalmente a los cuales se refiere el artículo 84 de la presente Ley."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "disposicion-complementaria-transitoria-1",
+  "label": "Primera disposición complementaria transitoria",
+  "heading": {
+    "text": "Implementación progresiva de la Ley",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2014-06-14",
+      "norm": "original",
+      "text": [
+        "La implementación del régimen previsto en la presente Ley se realiza progresivamente, y concluye en un plazo máximo de seis (6) años, conforme a las reglas de gradualidad que establecen las normas reglamentarias, en el marco de la programación de las leyes anuales de presupuesto.",
+        "La implementación del régimen previsto en esta Ley se realiza por entidades públicas, a partir de criterios de composición de los regímenes al interior de las entidades, naturaleza de las funciones de la entidad, nivel de gobierno, presupuesto y las prioridades del Estado.",
+        "La Presidencia Ejecutiva de Servir emite una resolución de “inicio de proceso de implementación” y otra de “culminación del proceso de implementación” del nuevo régimen en una entidad pública.",
+        "Corresponde también a la Presidencia Ejecutiva de Servir declarar la culminación del proceso de implementación del Régimen de la Ley del Servicio Civil en el sector público."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2018-09-17",
+      "norm": "dleg-1450",
+      "text": [
+        "La implementación, por las entidades públicas, del régimen previsto en la presente Ley se realiza progresivamente, conforme a las reglas de gradualidad que establecen las normas reglamentarias, en el marco de la programación de las leyes anuales de presupuesto."
+      ],
+      "checked": "2026-12-31"
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Según SERVIR (2025), esta disposición está derogada tácitamente por la única disposición complementaria derogatoria de la Ley 31188."
+    }
+  ]
+}

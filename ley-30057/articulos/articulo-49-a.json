@@ -1,0 +1,25 @@
+{
+  "id": "art-49-a",
+  "label": "Artículo 49-A",
+  "heading": {
+    "text": "Término nulo del servicio civil",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2025-09-05",
+      "norm": "ley-32431",
+      "text": [
+        "Es nulo el término de un servidor civil por diagnóstico de cáncer, su tratamiento y los efectos derivados, incluso, si presta sus servicios por menos de cuatro horas diarias o se encuentra en período de prueba o tiene la condición de confianza."
+      ],
+      "checked": "2026-12-31"
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "La Ley 32431 dispone además que, si un trabajador con diagnóstico de cáncer no puede desempeñar su labor anterior por sus condiciones físicas o cognitivas, el empleador debe readaptar su puesto a sus nuevas condiciones, sin reducir su remuneración."
+    }
+  ]
+}

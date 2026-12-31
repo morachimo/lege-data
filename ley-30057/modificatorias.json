@@ -1,0 +1,86 @@
+{
+  "original": {
+    "kind": "ley",
+    "label": "Texto original",
+    "title": "Ley 30057, Ley del Servicio Civil",
+    "published": "2013-07-04"
+  },
+  "tc-00018-2013": {
+    "kind": "sentencia-tc",
+    "label": "STC 00018-2013-PI/TC",
+    "title": "Quita «o judicial» del traslado de servidores al nuevo régimen",
+    "published": "2014-05-29"
+  },
+  "tc-0025-2013": {
+    "kind": "sentencia-tc",
+    "label": "STC 0025-2013-PI/TC y acumulados",
+    "title": "Negociación colectiva, ámbito de la ley y abuso de autoridad",
+    "published": "2016-05-04"
+  },
+  "dleg-1337": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1337",
+    "title": "Secretarios generales y reglas de implementación",
+    "published": "2017-01-06"
+  },
+  "dleg-1410": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1410",
+    "title": "Hostigamiento sexual como falta",
+    "published": "2018-09-12"
+  },
+  "dleg-1450": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1450",
+    "title": "Sistema de recursos humanos e implementación del régimen",
+    "published": "2018-09-16"
+  },
+  "ley-31188": {
+    "kind": "ley-reforma",
+    "label": "Ley 31188",
+    "title": "Ley de Negociación Colectiva en el Sector Estatal",
+    "published": "2021-05-02"
+  },
+  "ley-31299": {
+    "kind": "ley-reforma",
+    "label": "Ley 31299",
+    "title": "Nepotismo entre progenitores de hijos en común",
+    "published": "2021-07-21"
+  },
+  "ley-31433": {
+    "kind": "ley-reforma",
+    "label": "Ley 31433",
+    "title": "Autoridades del procedimiento disciplinario",
+    "published": "2022-03-06"
+  },
+  "dleg-1602": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1602",
+    "title": "Implementación del régimen del Servicio Civil",
+    "published": "2023-12-21"
+  },
+  "ley-32103": {
+    "kind": "ley-reforma",
+    "label": "Ley 32103",
+    "title": "Formación laboral",
+    "published": "2024-07-26"
+  },
+  "dleg-1682": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1682",
+    "title": "Formación profesional y registro de grados",
+    "published": "2024-10-02"
+  },
+  "ley-32431": {
+    "kind": "ley-reforma",
+    "label": "Ley 32431",
+    "title": "Protección de los trabajadores con cáncer",
+    "published": "2025-09-04"
+  },
+  "ley-32507": {
+    "kind": "ley-reforma",
+    "label": "Ley 32507",
+    "title": "Funcionarios de libre designación",
+    "published": "2025-11-27"
+  }
+}

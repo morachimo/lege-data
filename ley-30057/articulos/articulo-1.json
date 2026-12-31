@@ -1,0 +1,32 @@
+{
+  "id": "art-1",
+  "label": "Artículo 1",
+  "heading": {
+    "text": "Ámbito de aplicación",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2014-06-14",
+      "norm": "original",
+      "text": [
+        "El régimen del Servicio Civil se aplica a las entidades públicas de:",
+        "a) El Poder Ejecutivo, incluyendo Ministerios y Organismos Públicos.",
+        "b) El Poder Legislativo.",
+        "c) El Poder Judicial.",
+        "d) Los Gobiernos Regionales.",
+        "e) Los Gobiernos Locales.",
+        "f) Los Organismos a los que la Constitución Política del Perú y las leyes confieren autonomía.",
+        "g) Las demás entidades y organismos, proyectos y programas del Estado, cuyas actividades se realizan en virtud de potestades administrativas y, por tanto, se consideran sujetas a las normas comunes de derecho público."
+      ],
+      "checked": "2026-12-31"
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "Quedan fuera del régimen de esta ley, por normas posteriores: los obreros de los gobiernos regionales y locales, que se rigen por el régimen privado del Decreto Legislativo 728 (Ley 30889, 2018); los trabajadores de la carrera judicial (Ley 30745, 2018); los auditores gubernamentales, cuya carrera es especial (Ley 32064, 2024), y el Cuerpo General de Bomberos Voluntarios del Perú y sus miembros (Decreto Legislativo 1260, 2016)."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "art-4",
+  "label": "Artículo 4",
+  "heading": {
+    "text": "Sistema administrativo de gestión de recursos humanos",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2013-07-05",
+      "norm": "original",
+      "text": [
+        "El sistema administrativo de gestión de recursos humanos establece, desarrolla y ejecuta la política de Estado respecto del Servicio Civil, a través del conjunto de normas, principios, recursos, métodos, procedimientos y técnicas utilizados por las entidades públicas en la gestión de los recursos humanos.",
+        "El sistema está integrado por:",
+        "a) La Autoridad Nacional del Servicio Civil (Servir).",
+        "b) Las oficinas de recursos humanos de las entidades o las que hagan sus veces.",
+        "c) El Tribunal del Servicio Civil."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2018-09-17",
+      "norm": "dleg-1450",
+      "text": [
+        "El sistema administrativo de gestión de recursos humanos establece, desarrolla y ejecuta la política de Estado respecto del Servicio Civil, a través del conjunto de normas, principios, recursos, métodos, procedimientos y técnicas utilizadas por las entidades públicas en la gestión de los recursos humanos.",
+        "El sistema está integrado por:",
+        "a) La Autoridad Nacional del Servicio Civil (SERVIR).",
+        "b) Las oficinas de recursos humanos de las entidades o las que hagan sus veces.",
+        "c) El Tribunal del Servicio Civil.",
+        "d) La Dirección General de Gestión Fiscal de los Recursos Humanos del Ministerio de Economía y Finanzas."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

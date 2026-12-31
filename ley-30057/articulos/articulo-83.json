@@ -1,0 +1,30 @@
+{
+  "id": "art-83",
+  "label": "Artículo 83",
+  "heading": {
+    "text": "Nepotismo",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2014-06-14",
+      "norm": "original",
+      "text": [
+        "Los servidores civiles incluyendo a los funcionarios que gozan de la facultad de nombramiento y contratación de personal o tengan injerencia directa o indirecta en el proceso de selección o contratación de personas, están prohibidos de ejercer dicha facultad en su entidad respecto a sus parientes hasta el cuarto grado de consanguinidad, segundo de afinidad y por razón de matrimonio. Son nulos los contratos o designaciones que se realicen en contravención de lo dispuesto en este artículo.",
+        "Se aplica las mismas reglas en el caso de convivientes o uniones de hecho."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2021-07-22",
+      "norm": "ley-31299",
+      "text": [
+        "Los servidores civiles incluyendo a los funcionarios que gozan de la facultad de nombramiento y contratación de personal o tengan injerencia directa o indirecta en el proceso de selección o contratación de personas, están prohibidos de ejercer dicha facultad en su entidad respecto a sus parientes hasta el cuarto grado de consanguinidad, segundo de afinidad y por razón de matrimonio. Son nulos los contratos o designaciones que se realicen en contravención de lo dispuesto en este artículo.",
+        "Se aplica las mismas reglas en el caso de convivientes o uniones de hecho o progenitores de sus hijos.",
+        "Para los efectos de la presente ley, el parentesco por afinidad se entiende también respecto del concubino, conviviente y progenitor del hijo."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

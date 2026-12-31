@@ -1,0 +1,19 @@
+{
+  "id": "art-i",
+  "label": "Artículo I",
+  "heading": {
+    "text": "Objeto de la Ley",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2014-06-14",
+      "norm": "original",
+      "text": [
+        "El objeto de la presente Ley es establecer un régimen único y exclusivo para las personas que prestan servicios en las entidades públicas del Estado, así como para aquellas personas que están encargadas de su gestión, del ejercicio de sus potestades y de la prestación de servicios a cargo de estas."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

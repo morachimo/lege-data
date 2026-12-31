@@ -1,0 +1,30 @@
+{
+  "id": "art-18",
+  "label": "Artículo 18",
+  "heading": {
+    "text": "Reglas especiales para la formación profesional",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2014-06-14",
+      "norm": "original",
+      "text": [
+        "Solo los servidores civiles de carrera pueden ser sujetos de formación profesional. Excepcionalmente, los directivos públicos que no sean de confianza pueden acceder a maestrías, siempre que ellas provengan de un fondo sectorial, de un ente rector o de algún fideicomiso del Estado para becas y créditos.",
+        "Aquellos servidores civiles que reciban formación profesional con cargo a recursos del Estado peruano tienen la obligación de devolver el costo de la misma en caso de que obtengan notas desaprobatorias o menores a las exigidas por la entidad pública antes del inicio de la capacitación."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2024-10-03",
+      "norm": "dleg-1682",
+      "text": [
+        "Los servidores civiles de carrera pueden ser sujetos de formación profesional. Excepcionalmente, los directivos públicos que no sean de confianza pueden acceder a maestrías, siempre que ellas provengan de un fondo sectorial, de un ente rector o de algún fideicomiso del Estado para becas y créditos.",
+        "Los servidores de actividades complementarias pueden acceder a las maestrías y doctorados impartidos por la Escuela Nacional de Administración Pública - ENAP, conforme a los lineamientos que establezca ENAP para la planificación, acceso y gestión de su oferta académica.",
+        "Aquellos servidores civiles que reciban formación profesional con cargo a recursos del Estado peruano tienen la obligación de devolver el costo de la misma en caso de que obtengan notas desaprobatorias o menores a las exigidas por la entidad pública antes del inicio de la capacitación."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

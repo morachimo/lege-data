@@ -1,0 +1,24 @@
+{
+  "id": "art-2",
+  "label": "Artículo 2",
+  "heading": {
+    "text": "Clasificación de los servidores civiles",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2014-06-14",
+      "norm": "original",
+      "text": [
+        "Los servidores civiles de las entidades públicas se clasifican en los siguientes grupos:",
+        "a) Funcionario público.",
+        "b) Directivo público.",
+        "c) Servidor Civil de Carrera.",
+        "d) Servidor de actividades complementarias.",
+        "En cualquiera de estos grupos pueden existir servidores de confianza."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}
