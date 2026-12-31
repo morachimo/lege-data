@@ -1,0 +1,19 @@
+{
+  "id": "art-1",
+  "label": "Artículo 1",
+  "heading": {
+    "text": "Interés Nacional",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1998-01-12",
+      "norm": "original",
+      "text": [
+        "Declárese de interés nacional la institucionalización y desarrollo de la Conciliación como mecanismo alternativo de solución de conflictos."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

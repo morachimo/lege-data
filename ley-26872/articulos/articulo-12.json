@@ -1,0 +1,53 @@
+{
+  "id": "art-12",
+  "label": "Artículo 12",
+  "heading": {
+    "text": "Fecha de Audiencia",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1998-01-12",
+      "norm": "original",
+      "text": [
+        "Recibida la solicitud el Centro de Conciliación designa al conciliador y éste a su vez notifica a las partes dentro de los cinco (5) días útiles siguientes. La Audiencia de Conciliación se realiza dentro de los diez (10) días útiles contados a partir de la primera notificación."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2004-01-11",
+      "norm": "ley-28163",
+      "text": [
+        "Recibida la solicitud, el Centro de Conciliación designa al conciliador, el cual invita a las partes dentro de los cinco días hábiles siguientes. La Audiencia de Conciliación se realiza dentro de los diez días hábiles contados a partir de la entrega de la última invitación a las partes."
+      ],
+      "checked": "2026-12-31",
+      "heading": "Fecha de audiencia"
+    },
+    {
+      "from": "2008-08-27",
+      "norm": "dleg-1070",
+      "text": [
+        "Recibida la solicitud, el Centro de Conciliación designará al conciliador al día hábil siguiente, teniendo éste dos días hábiles a fin de cursar las invitaciones a las partes para la realización de la audiencia de conciliación.",
+        "El plazo para la realización de la audiencia no superará los siete días hábiles contados a partir del día siguiente de cursadas las invitaciones, debiendo mediar entre la recepción de la invitación y la fecha de audiencia no menos de tres días hábiles.",
+        "De no concurrir una de las partes, el conciliador señalará una nueva fecha de audiencia notificando en el acto a la parte asistente, respetando los plazos señalados en el párrafo anterior."
+      ],
+      "checked": "2026-12-31",
+      "heading": "Procedimiento y plazos para la convocatoria"
+    },
+    {
+      "from": "2021-06-06",
+      "norm": "ley-31165",
+      "text": [
+        "El Centro de Conciliación Extrajudicial designa al conciliador hasta un día hábil después de recibida la solicitud, teniendo el conciliador tres días hábiles a fin de cursar las invitaciones a las partes para la realización de la audiencia de conciliación. El conciliador debe confirmar la identidad de las partes a notificar y los domicilios a notificar de acuerdo a lo establecido en el Reglamento.",
+        "El conciliador realiza gestiones para indagar si las partes desean ser notificadas electrónicamente, para así definir el medio de comunicación correspondiente. En caso contrario la notificación se realiza en el domicilio.",
+        "El plazo para la realización de la audiencia no puede exceder los diez días hábiles contados a partir del día siguiente de cursadas las invitaciones, debiendo mediar entre la recepción de la invitación y la fecha de audiencia no menos de tres días hábiles.",
+        "De no concurrir una de las partes a la audiencia de conciliación, en cualquiera de sus modalidades, el conciliador debe señalar una nueva fecha de audiencia notificando en el acto a la parte asistente, respetando los plazos señalados en el párrafo anterior.",
+        "En caso de que la audiencia sea presencial, se debe tomar en cuenta el Cuadro General de Términos de la Distancia del Poder Judicial para la determinación de los efectos de notificación.",
+        "Si la parte invitada a la audiencia de conciliación a realizarse por medios electrónicos u otros de naturaleza similar no cuenta con los medios tecnológicos para participar, debe asistir presencialmente a la audiencia a realizarse en el Centro de Conciliación Extrajudicial.",
+        "De haberse realizado la audiencia por medios electrónicos u otros de naturaleza similar y las partes o algunas de ellas no cuenten con firma digital, se suspende la audiencia, señalando una nueva fecha para la suscripción del acta de conciliación."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

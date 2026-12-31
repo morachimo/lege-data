@@ -1,0 +1,25 @@
+{
+  "id": "art-33",
+  "label": "Artículo 33",
+  "heading": {
+    "text": "Jueces de Paz",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1998-01-12",
+      "norm": "original",
+      "text": [
+        "La Conciliación se lleva a cabo ante el Juez de Paz Letrado y a falta de éstos ante el Juez de Paz."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2008-08-27",
+      "norm": "dleg-1070",
+      "text": [],
+      "checked": "2026-12-31"
+    }
+  ]
+}

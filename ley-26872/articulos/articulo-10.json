@@ -1,0 +1,37 @@
+{
+  "id": "art-10",
+  "label": "Artículo 10",
+  "heading": {
+    "text": "Audiencia Unica",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1998-01-12",
+      "norm": "original",
+      "text": [
+        "La Audiencia de Conciliación es una y comprende la sesión o sesiones necesarias para el cumplimiento de los fines previstos en la presente ley."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2008-08-27",
+      "norm": "dleg-1070",
+      "text": [
+        "La Audiencia de Conciliación es única y se realizará en el local del Centro de Conciliación autorizado en presencia del conciliador y de las partes, pudiendo comprender la sesión o sesiones necesarias para el cumplimiento de los fines previstos en la presente ley. Excepcionalmente el Ministerio de Justicia podrá autorizar la realización de la audiencia de conciliación en un local distinto, el cual deberá encontrarse adecuado para el desarrollo de la misma."
+      ],
+      "checked": "2026-12-31",
+      "heading": "Audiencia Única"
+    },
+    {
+      "from": "2021-06-06",
+      "norm": "ley-31165",
+      "text": [
+        "La audiencia de conciliación es única y se realizará en el local del Centro de Conciliación Extrajudicial autorizado en presencia del conciliador y de las partes, pudiendo comprender la sesión o sesiones necesarias para el cumplimiento de los fines previstos en la presente ley. Excepcionalmente el Ministerio de Justicia y Derechos Humanos puede autorizar la realización de la audiencia de conciliación en un local distinto, el cual debe encontrarse adecuado para el desarrollo de la misma.",
+        "La audiencia de conciliación también puede realizarse a través de medios electrónicos u otros de naturaleza similar que garanticen la identificación y la comunicación de las partes; asimismo, la autenticidad del contenido del acuerdo conciliatorio, conforme a los principios que rigen la conciliación. En este caso, el conciliador debe encontrarse en el local autorizado para el ejercicio de la función conciliadora."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

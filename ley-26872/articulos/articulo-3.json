@@ -1,0 +1,19 @@
+{
+  "id": "art-3",
+  "label": "Artículo 3",
+  "heading": {
+    "text": "Autonomía de la Voluntad",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1998-01-12",
+      "norm": "original",
+      "text": [
+        "La Conciliación es una institución consensual, en tal sentido los acuerdos adoptados obedecen única y exclusivamente a la voluntad de las partes."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

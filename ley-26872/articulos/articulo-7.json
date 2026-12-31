@@ -1,0 +1,38 @@
+{
+  "id": "art-7",
+  "label": "Artículo 7",
+  "heading": {
+    "text": "Vías Alternativas",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1998-01-12",
+      "norm": "original",
+      "text": [
+        "En la Conciliación Extrajudicial las partes pueden optar de manera excluyente por los Centros de Conciliación o recurrir ante los Jueces de Paz Letrados."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2008-08-27",
+      "norm": "dleg-1070",
+      "text": [
+        "Son materia de conciliación las pretensiones determinadas o determinables que versen sobre derechos disponibles de las partes.",
+        "En materia de familia, son conciliables aquellas pretensiones que versen sobre pensión de alimentos, régimen de visitas, tenencia, así como otras que se deriven de la relación familiar y respecto de las cuales las partes tengan libre disposición. El conciliador en su actuación deberá aplicar el Principio del Interés Superior del Niño.",
+        "La conciliación en materia laboral se llevará a cabo respetando el carácter irrenunciable de los derechos del trabajador reconocidos por la Constitución Política del Perú y la ley.",
+        "La materia laboral será atendida por los Centros de Conciliación Gratuitos del Ministerio de Justicia, Ministerio de Trabajo y Promoción del Empleo y por los Centros de conciliación privados para lo cual deberán de contar con conciliadores acreditados en esta materia por el Ministerio de Justicia. En la audiencia de conciliación en materia laboral las partes podrán contar con un abogado de su elección o, en su defecto, deberá de estar presente al inicio de la audiencia el abogado verificador de la legalidad de los acuerdos.",
+        "En materia contractual relativa a las contrataciones y adquisiciones del Estado, se llevará a cabo de acuerdo a la ley de la materia."
+      ],
+      "checked": "2026-12-31",
+      "heading": "Materias conciliables"
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "El Decreto Legislativo 1070, tercera disposición final, dispuso que la conciliación en materia laboral no se exige para admitir la demanda."
+    }
+  ]
+}

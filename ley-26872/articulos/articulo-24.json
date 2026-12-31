@@ -1,0 +1,47 @@
+{
+  "id": "art-24",
+  "label": "Artículo 24",
+  "heading": {
+    "text": "De los Centros de Conciliación",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1998-01-12",
+      "norm": "original",
+      "text": [
+        "Los Centros de Conciliación son entidades que tienen por objeto ejercer función conciliadora de conformidad con la presente ley.",
+        "Pueden constituir Centros de Conciliación las personas jurídicas de derecho público o privado sin fines de lucro, que tengan entre sus finalidades el ejercicio de la función conciliadora.",
+        "En caso que los servicios del Centro de Conciliación sean onerosos, la retribución será pagada por quien solicita la conciliación, salvo pacto en contrario, que deberá constar en el acta correspondiente."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2008-08-27",
+      "norm": "dleg-1070",
+      "text": [
+        "Los Centros de Conciliación son entidades que tienen por objeto ejercer función conciliadora de conformidad con la Ley.",
+        "Pueden constituir Centros de Conciliación las personas jurídicas de derecho público o privado sin fines de lucro, que tengan entre su finalidad el ejercicio de la función conciliadora.",
+        "El Ministerio de Justicia autorizará el funcionamiento de Centros de Conciliación Privados únicamente en locales que reúnan las condiciones adecuadas para garantizar la calidad e idoneidad del servicio conciliatorio, conforme a los términos que se señalarán en el Reglamento.",
+        "Los servicios del Centro de Conciliación serán pagados por quien solicita la conciliación, salvo pacto en contrario.",
+        "La persona jurídica a la que se otorgó autorización de funcionamiento para constituir un Centro de Conciliación, al ser sancionada con desautorización, se encontrará impedida de solicitar una nueva autorización de funcionamiento por el lapso de dos años."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2021-06-06",
+      "norm": "ley-31165",
+      "text": [
+        "Los Centros de Conciliación Extrajudicial son entidades que tienen por objeto ejercer función conciliadora de conformidad con la ley.",
+        "Pueden constituir Centros de Conciliación Extrajudicial las personas jurídicas de derecho público o privado sin fines de lucro, que tengan entre su finalidad el ejercicio de la función conciliadora.",
+        "El Ministerio de Justicia y Derechos Humanos autoriza el funcionamiento de Centros de Conciliación Extrajudicial privados únicamente en locales que reúnen las condiciones adecuadas para garantizar la calidad e idoneidad del servicio conciliatorio conforme a los términos que se señalan en el Reglamento.",
+        "Los servicios del Centro de Conciliación Extrajudicial son pagados por quien solicita la conciliación, salvo pacto en contrario.",
+        "La persona jurídica a la que se otorga autorización de funcionamiento para constituir un Centro de Conciliación Extrajudicial, al ser sancionada con desautorización, se encuentra impedida de solicitar una nueva autorización de funcionamiento por el lapso de dos años.",
+        "El Centro de Conciliación Extrajudicial que tramite los procedimientos conciliatorios a través de medios electrónicos u otros de naturaleza similar, debe contar con las herramientas que hagan posible la comunicación entre el conciliador y cada una de las partes, además de plataformas o herramientas que posibiliten la firma digital, soporte que permita el alojamiento y conservación de la documentación generada digitalmente, herramientas de seguridad digital, entre otros medios tecnológicos, que son precisados en el Reglamento."
+      ],
+      "checked": "2026-12-31",
+      "heading": "Centros de Conciliación Extrajudicial"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "art-31",
+  "label": "Artículo 31",
+  "heading": {
+    "text": "Junta Nacional de Conciliación",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1998-01-12",
+      "norm": "original",
+      "text": [
+        "La Junta Nacional de Centros de Conciliación se constituye como una persona jurídica de derecho privado que integra a los Centros de Conciliación.",
+        "La Asamblea elige a su primera directiva y aprueba sus estatutos."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2008-08-27",
+      "norm": "dleg-1070",
+      "text": [],
+      "checked": "2026-12-31"
+    }
+  ]
+}

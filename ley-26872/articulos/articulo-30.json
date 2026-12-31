@@ -1,0 +1,28 @@
+{
+  "id": "art-30",
+  "label": "Artículo 30",
+  "heading": {
+    "text": "Información Estadística",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1998-01-12",
+      "norm": "original",
+      "text": [
+        "Los Centros de Conciliación deben elaborar semestralmente los resultados estadísticos de su institución, los mismos que deben ser remitidos al Ministerio de Justicia, exhibidos y difundidos para conocimiento del público."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2008-08-27",
+      "norm": "dleg-1070",
+      "text": [
+        "Los centros de conciliación deberán elaborar trimestralmente los resultados estadísticos de su institución los mismos que deben ser remitidos al Ministerio de Justicia, exhibidos y difundidos para el conocimiento del público."
+      ],
+      "checked": "2026-12-31",
+      "heading": "Información estadística"
+    }
+  ]
+}

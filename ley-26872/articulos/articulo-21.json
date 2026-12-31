@@ -1,0 +1,28 @@
+{
+  "id": "art-21",
+  "label": "Artículo 21",
+  "heading": {
+    "text": "Libertad de Acción",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "1998-01-12",
+      "norm": "original",
+      "text": [
+        "El conciliador conduce la Audiencia de Conciliación con libertad de acción, siguiendo los principios establecidos en la presente ley."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2008-08-27",
+      "norm": "dleg-1070",
+      "text": [
+        "El conciliador conduce el procedimiento conciliatorio con libertad de acción, siguiendo los principios establecidos en la presente Ley y su Reglamento."
+      ],
+      "checked": "2026-12-31",
+      "heading": "Conducción del procedimiento conciliatorio"
+    }
+  ]
+}
