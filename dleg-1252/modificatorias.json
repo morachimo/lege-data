@@ -1,0 +1,56 @@
+{
+  "original": {
+    "kind": "decreto-legislativo",
+    "label": "Texto original",
+    "title": "Decreto Legislativo que crea el Sistema Nacional de Programación Multianual y Gestión de Inversiones y deroga la Ley 27293",
+    "published": "2016-12-01"
+  },
+  "dleg-1341": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1341",
+    "title": "Programación de las inversiones que no son proyectos y de las emergencias",
+    "published": "2017-01-07"
+  },
+  "ley-30680": {
+    "kind": "ley-reforma",
+    "label": "Ley 30680",
+    "title": "Programa Multianual de Inversiones y fin del régimen de emergencia",
+    "published": "2017-11-14"
+  },
+  "dleg-1432": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1432",
+    "title": "Reforma del ciclo de inversión y nuevo capítulo sobre la integración con otros sistemas",
+    "published": "2018-09-16"
+  },
+  "dleg-1486": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1486",
+    "title": "Desactivación de inversiones y seguimiento de la ejecución",
+    "published": "2020-05-10"
+  },
+  "ley-31195": {
+    "kind": "ley-reforma",
+    "label": "Ley 31195",
+    "title": "Iniciativas de apoyo a la competitividad productiva",
+    "published": "2021-05-15"
+  },
+  "dleg-1553": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1553",
+    "title": "Centro de Excelencia en dirección de proyectos",
+    "published": "2023-05-10"
+  },
+  "dleg-1664": {
+    "kind": "decreto-legislativo",
+    "label": "Decreto Legislativo 1664",
+    "title": "Principios rectores y Lineamientos de Política Nacional de Inversión Pública",
+    "published": "2024-09-24"
+  },
+  "ley-32425": {
+    "kind": "ley-reforma",
+    "label": "Ley 32425",
+    "title": "Prioridad de muros de contención y escaleras de acceso",
+    "published": "2025-08-20"
+  }
+}

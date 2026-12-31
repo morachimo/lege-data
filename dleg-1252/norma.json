@@ -1,0 +1,85 @@
+{
+  "id": "dleg-1252",
+  "title": "Sistema Nacional de Programación Multianual y Gestión de Inversiones (Invierte.pe)",
+  "subtitle": "Decreto Legislativo 1252",
+  "published": "2016-12-01",
+  "inForce": "2017-02-24",
+  "checked": "2026-12-31",
+  "structure": [
+    {
+      "id": "capitulo-1",
+      "kind": "capitulo",
+      "label": "Capítulo I",
+      "heading": "Del Sistema Nacional de Programación Multianual y Gestión de Inversiones",
+      "articles": [
+        "1",
+        "2",
+        "3",
+        "3-a",
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "id": "capitulo-2",
+      "kind": "capitulo",
+      "label": "Capítulo II",
+      "heading": "De la integración intersistémica",
+      "articles": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
+      ]
+    },
+    {
+      "id": "disposiciones-complementarias-finales",
+      "kind": "disposiciones",
+      "heading": "Disposiciones complementarias finales",
+      "disposiciones": [
+        "disposicion-complementaria-final-1",
+        "disposicion-complementaria-final-2",
+        "disposicion-complementaria-final-3",
+        "disposicion-complementaria-final-4",
+        "disposicion-complementaria-final-5",
+        "disposicion-complementaria-final-6",
+        "disposicion-complementaria-final-7",
+        "disposicion-complementaria-final-8",
+        "disposicion-complementaria-final-9"
+      ]
+    },
+    {
+      "id": "disposiciones-complementarias-transitorias",
+      "kind": "disposiciones",
+      "heading": "Disposiciones complementarias transitorias",
+      "disposiciones": [
+        "disposicion-complementaria-transitoria-1",
+        "disposicion-complementaria-transitoria-2",
+        "disposicion-complementaria-transitoria-3",
+        "disposicion-complementaria-transitoria-4",
+        "disposicion-complementaria-transitoria-5"
+      ]
+    },
+    {
+      "id": "disposiciones-complementarias-derogatorias",
+      "kind": "disposiciones",
+      "heading": "Disposición complementaria derogatoria",
+      "disposiciones": [
+        "disposicion-complementaria-derogatoria-1"
+      ]
+    },
+    {
+      "id": "disposiciones-dleg-1432",
+      "kind": "disposiciones",
+      "heading": "Disposiciones del Decreto Legislativo 1432 incluidas en el TUO",
+      "disposiciones": [
+        "disposicion-dleg-1432-1",
+        "disposicion-dleg-1432-2",
+        "disposicion-dleg-1432-3",
+        "disposicion-dleg-1432-4"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "disposicion-complementaria-final-3",
+  "label": "Tercera disposición complementaria final",
+  "heading": {
+    "text": "Requisito de la programación multianual de inversiones para el financiamiento con transferencias",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2017-02-24",
+      "norm": "original",
+      "text": [
+        "Sólo podrán recibir transferencias del Gobierno Nacional, los Gobiernos Regionales o Gobiernos Locales cuyas inversiones están orientadas al cierre de brechas de infraestructura o de acceso a servicios públicos, verificados por el Sector competente, conforme a los planes sectoriales nacionales."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2018-09-17",
+      "norm": "dleg-1432",
+      "text": [
+        "Solo pueden recibir transferencias del Gobierno Nacional, los Gobiernos Regionales o Gobiernos Locales cuyas inversiones cumplan con los criterios de priorización que aprueben los Sectores."
+      ],
+      "checked": "2026-12-31",
+      "heading": "Criterios de priorización para el financiamiento con transferencias"
+    }
+  ]
+}

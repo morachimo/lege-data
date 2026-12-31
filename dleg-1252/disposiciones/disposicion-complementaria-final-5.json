@@ -1,0 +1,28 @@
+{
+  "id": "disposicion-complementaria-final-5",
+  "label": "Quinta disposición complementaria final",
+  "heading": {
+    "text": "Liquidación de proyectos de inversión culminados",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2017-02-24",
+      "norm": "original",
+      "text": [
+        "Dispóngase que cada Sector del Gobierno Nacional establezca los mecanismos para contar con un inventario de los activos existentes en los diferentes niveles de gobierno, correspondientes a la infraestructura o servicios públicos a su cargo, el cual deberá ser implementado y actualizado periódicamente por las entidades a cargo de su operación y mantenimiento, señalando aquellos activos que han sido dados de baja y registrando los activos generados mediante inversión pública, así como aquellos que se encuentren pendientes de liquidación a la fecha de publicación del presente Decreto Legislativo, conforme a los criterios señalados en el Reglamento del presente Decreto Legislativo."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2018-09-17",
+      "norm": "dleg-1432",
+      "text": [
+        "Las entidades del Sector Público a cargo de la operación y mantenimiento de los activos generados por la inversión pública deben contar con un inventario de tales activos, el cual debe ser actualizado periódicamente, de tal forma que facilite el monitoreo de su estado situacional, así como de aquellos que se encuentren pendientes de liquidación. Dicho inventario se compatibiliza con la normativa del Sistema Administrativo de Abastecimiento, en lo que corresponda."
+      ],
+      "checked": "2026-12-31",
+      "heading": "Información de los activos generados por la inversión pública"
+    }
+  ]
+}

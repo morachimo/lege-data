@@ -1,0 +1,25 @@
+{
+  "id": "art-1",
+  "label": "Artículo 1",
+  "heading": {
+    "text": "Objeto",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2017-02-24",
+      "norm": "original",
+      "text": [
+        "Créase el Sistema Nacional de Programación Multianual y Gestión de Inversiones como sistema administrativo del Estado, con la finalidad de orientar el uso de los recursos públicos destinados a la inversión para la efectiva prestación de servicios y la provisión de la infraestructura necesaria para el desarrollo del país y derógase la Ley Nº 27293, Ley del Sistema Nacional de Inversión Pública."
+      ],
+      "checked": "2026-12-31"
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "El Texto Único Ordenado de este decreto (Decreto Supremo 242-2018-EF) reúne sus artículos con las disposiciones del Decreto Legislativo 1432. No recoge los cambios posteriores a octubre de 2018, que sí están aquí."
+    }
+  ]
+}
