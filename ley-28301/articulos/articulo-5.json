@@ -1,0 +1,23 @@
+{
+  "id": "art-5",
+  "label": "Artículo 5",
+  "heading": {
+    "text": "Quórum",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2004-12-01",
+      "norm": "original",
+      "text": [
+        "El quórum del Tribunal Constitucional es de cinco de sus miembros. El Tribunal, en Sala Plena, resuelve y adopta acuerdos por mayoría simple de votos emitidos, salvo para resolver la inadmisibilidad de la demanda de inconstitucionalidad o para dictar sentencia que declare la inconstitucionalidad de una norma con rango de ley, casos en los que se exigen cinco votos conformes.",
+        "De no alcanzarse la mayoría calificada de cinco votos en favor de la inconstitucionalidad de la norma impugnada, el Tribunal dictará sentencia declarando infundada la demanda de inconstitucionalidad.",
+        "En ningún caso el Tribunal Constitucional deja de resolver. Los magistrados son irrecusables pero pueden abstenerse de conocer algún asunto cuando tengan interés directo o indirecto o por causal de decoro. Los magistrados tampoco pueden dejar de votar, debiendo hacerlo en favor o en contra en cada oportunidad. Los fundamentos de voto y los votos singulares se emiten juntamente con la sentencia, de conformidad a la ley especial.",
+        "Para conocer, en última y definitiva instancia, las resoluciones denegatorias de los procesos de amparo, hábeas corpus, hábeas data y de cumplimiento, iniciadas ante los jueces respectivos, el Tribunal está constituido por dos Salas, con tres miembros cada una. Las resoluciones requieren tres votos conformes.",
+        "En caso de no reunirse el número de votos requeridos cuando ocurra alguna de las causas de vacancia que enumera el artículo 16 de esta Ley, cuando alguno de sus miembros esté impedido o para dirimir la discordia se llama a los miembros de la otra Sala, en orden de antigüedad, empezando del menos antiguo al más antiguo y, en último caso, al Presidente del Tribunal."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

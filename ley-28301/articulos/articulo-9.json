@@ -1,0 +1,19 @@
+{
+  "id": "art-9",
+  "label": "Artículo 9",
+  "heading": {
+    "text": "Duración del cargo",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2004-12-01",
+      "norm": "original",
+      "text": [
+        "La designación para el cargo de Magistrado del Tribunal se hace por cinco años. No hay reelección inmediata."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

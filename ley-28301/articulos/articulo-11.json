@@ -1,0 +1,37 @@
+{
+  "id": "art-11",
+  "label": "Artículo 11",
+  "heading": {
+    "text": "Requisitos",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2004-12-01",
+      "norm": "original",
+      "text": [
+        "Para ser Magistrado del Tribunal se requiere:",
+        "1. Ser peruano de nacimiento.",
+        "2. Ser ciudadano en ejercicio.",
+        "3. Ser mayor de cuarenta y cinco años.",
+        "4. Haber sido Magistrado de la Corte Suprema o Fiscal Supremo, o Magistrado Superior o Fiscal Superior durante diez años, o haber ejercido la abogacía o la cátedra universitaria en materia jurídica durante quince años."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2020-07-24",
+      "norm": "ley-31031",
+      "text": [
+        "Para ser Magistrado del Tribunal se requiere:",
+        "1. Ser peruano de nacimiento.",
+        "2. Ser ciudadano en ejercicio.",
+        "3. Ser mayor de cuarenta y cinco años.",
+        "4. Haber sido Magistrado de la Corte Suprema o Fiscal Supremo, o Magistrado Superior o Fiscal Superior durante diez (10) años, o haber ejercido la abogacía o la cátedra universitaria en materia jurídica durante quince (15) años.",
+        "5. No ser objeto de investigación preparatoria ni tener condena penal por delito doloso.",
+        "6. Tener reconocida trayectoria profesional, solvencia e idoneidad moral, y probada trayectoria democrática de respeto y defensa del orden constitucional."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

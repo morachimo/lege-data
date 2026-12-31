@@ -1,0 +1,25 @@
+{
+  "id": "art-1",
+  "label": "Artículo 1",
+  "heading": {
+    "text": "Definición",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2004-12-01",
+      "norm": "original",
+      "text": [
+        "El Tribunal Constitucional es el órgano supremo de interpretación y control de la constitucionalidad. Es autónomo e independiente de los demás órganos constitucionales. Se encuentra sometido sólo a la Constitución y a su Ley Orgánica. El Tribunal Constitucional tiene como sede la ciudad de Arequipa. Puede, por acuerdo mayoritario de sus miembros, tener sesiones descentralizadas en cualquier otro lugar de la República."
+      ],
+      "checked": "2026-12-31"
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "El Tribunal Constitucional interpretó este artículo (expediente 00013-2010-PI/TC, publicado el 24 de enero de 2011): puede sesionar tanto en Arequipa, su sede, como en Lima, y por acuerdo de la mayoría puede hacerlo en cualquier otro lugar del país."
+    }
+  ]
+}
