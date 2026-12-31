@@ -1,0 +1,19 @@
+{
+  "id": "art-12",
+  "label": "Artículo 12",
+  "heading": {
+    "text": "Régimen tributario",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2012-04-07",
+      "norm": "ley-29849",
+      "text": [
+        "Para efectos del Impuesto a la Renta, las remuneraciones derivadas de los servicios prestados bajo el régimen de la presente Ley son calificadas como rentas de cuarta categoría."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "art-8",
+  "label": "Artículo 8",
+  "heading": {
+    "text": "Concurso público",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2012-04-07",
+      "norm": "ley-29849",
+      "text": [
+        "El acceso al régimen de Contratación Administrativa de Servicios se realiza obligatoriamente mediante concurso público.",
+        "La convocatoria se realiza a través del portal institucional de la entidad convocante, en el Servicio Nacional de Empleo del Ministerio de Trabajo y Promoción del Empleo y en el Portal del Estado Peruano, sin perjuicio de utilizarse, a criterio de la entidad convocante, otros medios de información."
+      ],
+      "checked": "2026-12-31"
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "La Ley 29849 exceptúa del concurso público al personal de los numerales 1, 2 y 3.a del artículo 4 de la Ley 28175: funcionarios públicos, empleados de confianza y directivos superiores (primera disposición complementaria final)."
+    }
+  ]
+}

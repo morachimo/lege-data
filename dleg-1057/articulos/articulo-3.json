@@ -1,0 +1,36 @@
+{
+  "id": "art-3",
+  "label": "Artículo 3",
+  "heading": {
+    "text": "Definición del contrato administrativo de servicios",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2008-06-29",
+      "norm": "original",
+      "text": [
+        "El contrato administrativo de servicios constituye una modalidad especial propia del derecho administrativo y privativa del Estado. Se regula por la presente norma, no se encuentra sujeto a la Ley de Bases de la Carrera Administrativa, al régimen laboral de la actividad privada ni a otras normas que regulan carreras administrativas especiales.",
+        "La presente norma no se aplica a los contratos de prestación de servicios de consultoría o de asesoría, siempre que se desarrollen de forma autónoma, fuera de los locales o centros de trabajo de la entidad."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2012-04-07",
+      "norm": "ley-29849",
+      "text": [
+        "El Contrato Administrativo de Servicios constituye una modalidad especial de contratación laboral, privativa del Estado. Se regula por la presente norma, no se encuentra sujeto a la Ley de Bases de la Carrera Administrativa, el régimen laboral de la actividad privada ni a otras normas que regulan carreras administrativas especiales. El Régimen Laboral Especial del Decreto Legislativo 1057 tiene carácter transitorio."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2026-03-24",
+      "norm": "ley-32563",
+      "text": [
+        "El Contrato Administrativo de Servicios constituye una modalidad especial de contratación laboral, privativa del Estado como único empleador. Se regula por la presente norma y supletoriamente por la Ley 30057, Ley del Servicio Civil, en lo que le favorezca al trabajador."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "art-2",
+  "label": "Artículo 2",
+  "heading": {
+    "text": "Ámbito de aplicación",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2008-06-29",
+      "norm": "original",
+      "text": [
+        "El régimen especial de contratación administrativa de servicios es aplicable a toda entidad pública sujeta al Decreto Legislativo Nº 276, Ley de Bases de la Carrera Administrativa y de Remuneraciones del Sector Público, y a otras normas que regulan carreras administrativas especiales; asimismo, a las entidades públicas sujetas al régimen laboral de la actividad privada, con excepción de las empresas del Estado."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2023-03-11",
+      "norm": "ley-31703",
+      "text": [
+        "El régimen especial de contratación administrativa de servicios es aplicable a toda entidad pública sujeta al Decreto Legislativo Nº 276, Ley de Bases de la Carrera Administrativa y de Remuneraciones del Sector Público, y a otras normas que regulan carreras administrativas especiales; asimismo, a las entidades públicas sujetas al régimen laboral de la actividad privada, con excepción de las empresas del Estado y el Seguro Social de Salud (ESSALUD)."
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "from": "2024-03-24",
+      "norm": "ley-31991",
+      "text": [
+        "El régimen especial de contratación administrativa de servicios es aplicable a toda entidad pública sujeta al Decreto Legislativo 276, Ley de Bases de la Carrera Administrativa y de Remuneraciones del Sector Público, y a otras normas que regulan carreras administrativas especiales; asimismo, a las entidades públicas sujetas al régimen laboral de la actividad privada, con excepción de las empresas del Estado, el Seguro Social de Salud (ESSALUD), y los guardaparques del Servicio Nacional de Áreas Naturales Protegidas por el Estado (SERNANP)."
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

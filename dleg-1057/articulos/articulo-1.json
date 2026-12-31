@@ -1,0 +1,25 @@
+{
+  "id": "art-1",
+  "label": "Artículo 1",
+  "heading": {
+    "text": "Finalidad",
+    "official": true,
+    "checked": "2026-12-31"
+  },
+  "versions": [
+    {
+      "from": "2008-06-29",
+      "norm": "original",
+      "text": [
+        "La presente norma regula el régimen especial de contratación administrativa de servicios, y tiene por objeto garantizar los principios de méritos y capacidad, igualdad de oportunidades y profesionalismo de la administración pública."
+      ],
+      "checked": "2026-12-31"
+    }
+  ],
+  "notes": [
+    {
+      "kind": "nota",
+      "text": "El Tribunal Constitucional declaró constitucional esta norma y dijo que el contrato administrativo de servicios debe entenderse como un régimen especial de contratación laboral del sector público (expediente 00002-2010-PI/TC, publicado el 20 de septiembre de 2010)."
+    }
+  ]
+}
