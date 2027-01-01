@@ -1,8 +1,10 @@
+<p><a href="https://lege.pe"><img src=".github/lege.svg" alt="Lege" width="208"></a></p>
+
 # Lege · datos
 
 Las leyes principales del Perú en JSON, con el historial de versiones de cada artículo. Son los textos que publica [Lege](https://lege.pe), donde está también la [lista de las leyes](https://lege.pe).
 
-Son datos libres ([CC0](LICENSE)). No son una publicación oficial.
+Son datos libres ([CC0](LICENSE)). No son una publicación oficial. El nombre y el logo de Lege no forman parte de esa dedicación.
 
 ## Cómo usar los datos
 
