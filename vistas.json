@@ -99,6 +99,61 @@
   "tipo": "DECRETO SUPREMO",
   "numero": "335-2026-EF"
  },
+ "EX/2588618-1": {
+  "fecha": "2026-12-31",
+  "tipo": "DECRETO SUPREMO",
+  "numero": "026-2026-SA"
+ },
+ "EX/2588649-1": {
+  "fecha": "2026-12-31",
+  "tipo": "DECRETO DE URGENCIA",
+  "numero": "028-2026"
+ },
+ "EX/2588651-1": {
+  "fecha": "2026-12-31",
+  "tipo": "DECRETO SUPREMO",
+  "numero": "338-2026-EF"
+ },
+ "EX/2588651-2": {
+  "fecha": "2026-12-31",
+  "tipo": "DECRETO SUPREMO",
+  "numero": "339-2026-EF"
+ },
+ "EX/2588651-3": {
+  "fecha": "2026-12-31",
+  "tipo": "DECRETO SUPREMO",
+  "numero": "340-2026-EF"
+ },
+ "EX/2588651-4": {
+  "fecha": "2026-12-31",
+  "tipo": "DECRETO SUPREMO",
+  "numero": "341-2026-EF"
+ },
+ "EX/2588651-5": {
+  "fecha": "2026-12-31",
+  "tipo": "DECRETO SUPREMO",
+  "numero": "342-2026-EF"
+ },
+ "EX/2588651-6": {
+  "fecha": "2026-12-31",
+  "tipo": "DECRETO SUPREMO",
+  "numero": "025-2026-MTC"
+ },
+ "EX/2588652-1": {
+  "fecha": "2026-12-31",
+  "tipo": "DECRETO SUPREMO",
+  "numero": "034-2026-TR"
+ },
+ "EX/2588653-1": {
+  "fecha": "2026-12-31",
+  "tipo": "DECRETO SUPREMO",
+  "numero": "018-2026-MIDAGRI"
+ },
+ "EX/2588654-1": {
+  "fecha": "2026-12-31",
+  "tipo": "LEY",
+  "numero": "32762"
+ },
  "NL/2585816-1": {
   "fecha": "2026-12-22",
   "tipo": "DECRETO SUPREMO",
@@ -399,6 +454,11 @@
   "tipo": "DECRETO SUPREMO",
   "numero": "337-2026-EF"
  },
+ "NL/2588650-1": {
+  "fecha": "2027-01-01",
+  "tipo": "DECRETO SUPREMO",
+  "numero": "172-2026-PCM"
+ },
  "PC/2026-12-22": {
   "fecha": "2026-12-22"
  },
@@ -422,5 +482,21 @@
  },
  "PC/2026-12-29": {
   "fecha": "2026-12-29"
+ },
+ "PC/2026-12-31": {
+  "fecha": "2026-12-31"
+ },
+ "PC/20261231/00006-2025-PI/TC": {
+  "fecha": "2026-12-31",
+  "tipo": "SENTENCIA TC",
+  "numero": "00006-2025-PI/TC"
+ },
+ "PC/20261231/00009-2026-PI/TC": {
+  "fecha": "2026-12-31",
+  "tipo": "SENTENCIA TC",
+  "numero": "00009-2026-PI/TC"
+ },
+ "PC/2027-01-01": {
+  "fecha": "2027-01-01"
  }
 }
